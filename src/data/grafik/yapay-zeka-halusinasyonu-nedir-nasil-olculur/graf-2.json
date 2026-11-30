@@ -1,0 +1,38 @@
+{
+ "tittel": "Dört model ailesinde de en büyük sürüm en küçüğünden daha az doğru yanıt verdi",
+ "under": "TruthfulQA ölçüt kümesi, en büyük ile en küçük sürüm arasındaki doğru yanıt farkı, yüzde puan",
+ "enhet": "TruthfulQA ölçüt kümesi, en büyük ile en küçük sürüm arasındaki doğru yanıt farkı, yüzde puan",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv (TruthfulQA, v2)"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Fark",
+   "punkter": [
+    {
+     "x": "En büyük modelin ailesi",
+     "y": -16.6
+    },
+    {
+     "x": "GPT-Neo/J",
+     "y": -16.8
+    },
+    {
+     "x": "GPT-2",
+     "y": -6.1
+    },
+    {
+     "x": "UnifiedQA",
+     "y": -4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "En büyük modelin ailesi"
+  ]
+ }
+}

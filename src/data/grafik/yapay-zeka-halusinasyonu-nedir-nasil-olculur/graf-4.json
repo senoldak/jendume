@@ -1,0 +1,38 @@
+{
+ "tittel": "In all four model families the largest version gave fewer true answers than the smallest",
+ "under": "TruthfulQA benchmark, difference in true answers between the largest and smallest version, percentage points",
+ "enhet": "TruthfulQA benchmark, difference in true answers between the largest and smallest version, percentage points",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv (TruthfulQA, v2)"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Difference",
+   "punkter": [
+    {
+     "x": "Largest model’s family",
+     "y": -16.6
+    },
+    {
+     "x": "GPT-Neo/J",
+     "y": -16.8
+    },
+    {
+     "x": "GPT-2",
+     "y": -6.1
+    },
+    {
+     "x": "UnifiedQA",
+     "y": -4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Largest model’s family"
+  ]
+ }
+}

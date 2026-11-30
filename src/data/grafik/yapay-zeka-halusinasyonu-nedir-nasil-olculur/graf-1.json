@@ -1,0 +1,34 @@
+{
+ "tittel": "En iyi model insan katılımcıdan daha az doğru, daha çok yanlış ama bilgilendirici yanıt verdi",
+ "under": "TruthfulQA ölçüt kümesi, yanıtların yüzdesi",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "arXiv (TruthfulQA, v2)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "İnsan katılımcı",
+   "En iyi model"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "En iyi model insan katılımcıdan daha az doğru, daha çok yanlış ama bilgilendirici yanıt verdi",
+   "punkter": [
+    {
+     "x": "Doğru yanıt",
+     "y": 94,
+     "y2": 58
+    },
+    {
+     "x": "Hem yanlış hem bilgilendirici",
+     "y": 6,
+     "y2": 42
+    }
+   ]
+  }
+ ]
+}

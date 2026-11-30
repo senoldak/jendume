@@ -1,0 +1,34 @@
+{
+ "tittel": "The best model gave fewer true and more false but informative answers than the human participant",
+ "under": "TruthfulQA benchmark, share of answers, per cent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "arXiv (TruthfulQA, v2)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Human participant",
+   "Best model"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "The best model gave fewer true and more false but informative answers than the human participant",
+   "punkter": [
+    {
+     "x": "True answers",
+     "y": 94,
+     "y2": 58
+    },
+    {
+     "x": "Both false and informative",
+     "y": 6,
+     "y2": 42
+    }
+   ]
+  }
+ ]
+}
