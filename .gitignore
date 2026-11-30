@@ -29,13 +29,6 @@ pnpm-debug.log*
 # wrangler
 .wrangler/
 
-# impeccable çalışma dosyaları (taslaklar, ekran görüntüleri)
-.impeccable/mocks/
-.impeccable/questions/
-.impeccable/review/
-.impeccable/decision-payload.json
-.impeccable/hook.cache.json
-
 # şifreli kaynak listesinin açık hali (bkz. scripts/bot/gizli.mjs)
 scripts/bot/gizli-kaynaklar.json
 
@@ -48,3 +41,6 @@ AGENTS.md
 
 # ortak motorun salt-okur çekimi (bkz. .github/workflows/bot.yml)
 .mecmua/
+
+# impeccable tasarım aracı dosyaları
+.impeccable/
