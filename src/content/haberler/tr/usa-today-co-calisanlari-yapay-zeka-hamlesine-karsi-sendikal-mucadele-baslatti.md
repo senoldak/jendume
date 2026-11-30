@@ -25,7 +25,7 @@ breaking: false
 draft: false
 ---
 
-Amerika Birleşik Devletleri'nin en büyük gazete zinciri olan USA Today Co., içerik üretimini otomatikleştirmek ve kitleleri daha iyi monetermize etmek amacıyla veri analitiği devi Palantir ile bir ortaklık kurdu. Şirket, bu kapsamda bas-aç videolar ve yapay zekâ yazımı haber özetleri gibi çeşitli otomasyon araçlarını devreye soktu. Ancak bu hamleler, haber odalarındaki gazeteciler arasında büyük bir rahatsızlık yarattı.
+Amerika Birleşik Devletleri'nin en büyük gazete zinciri olan USA Today Co., içerik üretimini otomatikleştirmek ve kitleleri daha iyi monetize etmek amacıyla veri analitiği devi Palantir ile bir ortaklık kurdu. Şirket, bu kapsamda bas-aç videolar ve yapay zekâ yazımı haber özetleri gibi çeşitli otomasyon araçlarını devreye soktu. Ancak bu hamleler, haber odalarındaki gazeteciler arasında büyük bir rahatsızlık yarattı.
 
 NewsGuild-CWA başkanı Jon Schleuss, medya sektöründeki bu yapay zekâ dalgasının gazetecilik etiğini ve okur güvenini zedelediğini belirtiyor. Ohio'daki iki gazetede okuyucuyla buluşan yapay zekâ tabanlı bir sohbet botunun, bir cinayet davasını takip eden muhabiri zanlı olarak göstermesi gibi hatalar (halüsinasyonlar) güven bunalımını derinleştirdi. Guild üyeleri, Palantir anlaşmasının iptal edilmesini ve iş sözleşmelerine yapay zekâ güvencelerinin eklenmesini talep ediyor.
 

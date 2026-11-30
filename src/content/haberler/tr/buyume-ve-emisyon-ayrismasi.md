@@ -17,7 +17,7 @@ key_points:
 
 Almanya'nın gayrisafi yurt içi hasılası (GSYH), sabit fiyatlarla 2000–2024 arasında %27,4 arttı. Aynı dönemde ülkenin karbondioksit emisyonu %33,5 azaldı. İki rakam yan yana okununca ekonomi ile emisyonun birlikte hareket etmesi gerektiği sezgisi çürüyor: Almanya'da iki eğri ayrıldı.
 
-Bu yazı sorunun daha geniş halini soruyor: hangi ülkelerde ekonomi büyürken emisyon azaldı, hangilerinde ikisi birlikte arttı ve ülkelerin tek tek gösterdiği ayrışma dünya toplamına nasıl yansıdı? Veri, Dünya Bankası'nın (World Bank) gösterge veritabanından geliyor. Emisyon serisini Dünya Bankası, Avrupa Komisyonu Ortak Araştırma Merkezi'nin (JRC) EDGAR veritabanından derliyor; kaynak üstverisi veri sağlayıcılar arasında Uluslararası Enerji Ajansı'nı (IEA) da anıyor; GSYH ise 2015 yılı fiyatlarıyla ABD doları cinsinden sabit fiyatlı seri.
+Bu yazı sorunun daha geniş halini soruyor: hangi ülkelerde ekonomi büyürken emisyon azaldı, hangilerinde ikisi birlikte arttı ve ülkelerin tek tek gösterdiği ayrışma dünya toplamına nasıl yansıdı? Veri, Dünya Bankası'nın (World Bank) gösterge veritabanından geliyor. Emisyon serisini Dünya Bankası, Avrupa Komisyonu Ortak Araştırma Merkezi'nin (JRC) EDGAR veritabanından derliyor; kaynak üst verisi veri sağlayıcılar arasında Uluslararası Enerji Ajansı'nı (IEA) da anıyor; GSYH ise 2015 yılı fiyatlarıyla ABD doları cinsinden sabit fiyatlı seri.
 
 ## İki ölçü, iki ayrı sonuç
 

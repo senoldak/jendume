@@ -37,4 +37,4 @@ Araştırmacılar tarafından duyurulan Faz 3 klinik deneme sonuçları, kişise
 
 Öte yandan Ulusal Kanser Enstitüsü'nün geliştirdiği PERCEPTION gibi araçlar, kanser hücrelerindeki gen aktivitesini inceleyerek hangi ilacın işe yarayacağını öngörüyor. Tümörlerin farklı hücre popülasyonları barındırması nedeniyle bu tür detaylı analizler hayati önem taşıyor. Google DeepMind tarafından geliştirilen AlphaFold ise 200 milyondan fazla protein yapısının tahminini araştırmacılara açarak ilaç keşif süreçlerini dakikalara indiriyor.
 
-Tüm bu teknolojik ilerlemelere rağmen, klinik denemelerin ve laboratuvar testlerinin doğrulanması büyük önem taşımaktadır. Genetik test maliyetleri ve uzman tesislere erişim gibi pratik zorluklar sürerken, yapay zekânın onologlara daha iyi veriler sunarak tedavi seçeneklerini genişletmesi hedeflenmektedir.
+Tüm bu teknolojik ilerlemelere rağmen, klinik denemelerin ve laboratuvar testlerinin doğrulanması büyük önem taşımaktadır. Genetik test maliyetleri ve uzman tesislere erişim gibi pratik zorluklar sürerken, yapay zekânın onkologlara daha iyi veriler sunarak tedavi seçeneklerini genişletmesi hedeflenmektedir.

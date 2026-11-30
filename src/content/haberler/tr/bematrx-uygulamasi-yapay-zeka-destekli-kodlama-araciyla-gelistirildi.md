@@ -11,7 +11,7 @@ why_matters: "Yapay zekâ kodlama araçları, yazılım bilgisi olmayan kişiler
 key_points:
   - "Uygulamanın kodu Claude Code ile yazıldı"
   - "Geliştirme süreci yaklaşık yedi ay sürdü"
-  - "Toplam maliyet yaklaşık bin ikiyüz dolar oldu"
+  - "Toplam maliyet yaklaşık bin iki yüz dolar oldu"
 rakamlar:
   - etiket: "Maliyet"
     deger: "1.200 dolar"
@@ -29,7 +29,7 @@ breaking: false
 draft: false
 ---
 
-Antalya'da yaşayan Sezgin Çetin, yazılım eğitimi almadan geliştirdiğini belirttiği mobil uygulaması BeMatrx'i App Store ve Google Play platformlarında kullanıcıların erişimine sundu. Uygulamanın geliştirme sürecinde Anthropic tarafından sunulan yapay zekâ tabanlı kodlama aracı Claude Code kullanıldı. Kurucu, her aşamayı kendi telefonunda test ederek yaklaşık yedi ay süren bir çalışma yürüttü. Projenin toplam maliyeti yaklaşık bin ikiyüz dolar olarak açıklandı ve dışarıdan herhangi bir yatırım alınmadı.
+Antalya'da yaşayan Sezgin Çetin, yazılım eğitimi almadan geliştirdiğini belirttiği mobil uygulaması BeMatrx'i App Store ve Google Play platformlarında kullanıcıların erişimine sundu. Uygulamanın geliştirme sürecinde Anthropic tarafından sunulan yapay zekâ tabanlı kodlama aracı Claude Code kullanıldı. Kurucu, her aşamayı kendi telefonunda test ederek yaklaşık yedi ay süren bir çalışma yürüttü. Projenin toplam maliyeti yaklaşık bin iki yüz dolar olarak açıklandı ve dışarıdan herhangi bir yatırım alınmadı.
 
 BeMatrx, sosyal medya unsurlarını ve yaşam simülasyonunu bir araya getiren bir yapı sunuyor. Kullanıcılar elli dört farklı ülkede yer alan doksan gerçek şehir arasından seçim yaparak meslek sahibi olabiliyor ve sanal bir yaşam kurabiliyor. Sistem içerisinde ev kiralama ve maaş ödemesi gibi ekonomik döngüler yer alıyor. Uygulama kapalı olsa bile şehirdeki simülasyon akışı devam ediyor.
 

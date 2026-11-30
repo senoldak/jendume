@@ -29,7 +29,7 @@ breaking: false
 draft: false
 ---
 
-İngiltere'nin en büyük elektrik santrali olan Drax sahasında, ülkenin en büyük yapay zekâ veri merkezinin kurulması için 20 milyar sterlinlik bir anlaşma imzalandı. Kuzey Yorkshire'da yer alan tesisin sahibi şirket, altyapı yatırımcısı Brookfield ve yapay zekâ platformu Radiant ile güçlerini birleştirerek dev bir veri merkezi projesine imza attı. Projenin kapasitesinin zamanla 1 gigawattın üzerine çıkması ve tesisin 2028 yılının başlarında faaliyete geçmesi planlanıyor.
+İngiltere'nin en büyük elektrik santrali olan Drax sahasında, ülkenin en büyük yapay zekâ veri merkezinin kurulması için 20 milyar sterlinlik bir anlaşma imzalandı. Kuzey Yorkshire'da yer alan tesisin sahibi şirket, altyapı yatırımcısı Brookfield ve yapay zekâ platformu Radiant ile güçlerini birleştirerek dev bir veri merkezi projesine imza attı. Projenin kapasitesinin zamanla 1 gigavatın üzerine çıkması ve tesisin 2028 yılının başlarında faaliyete geçmesi planlanıyor.
 
 İlk aşamada Drax, veri merkezi projesine arazi ve mevcut şebeke bağlantıları üzerinden ulusal elektrik şebekesine erişim sağlayacak. 2030'lu yılların başında ise veri merkezine doğrudan enerji sağlaması hedefleniyor. Drax Yöneticisi Will Gardiner, projenin sahanın geleceğini güvence altına alacağını, yüzlerce istihdamı koruyacağını ve bölgenin yeniden sanayileşmesine destek olacağını belirtti.
 

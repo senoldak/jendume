@@ -29,7 +29,7 @@ breaking: false
 draft: false
 ---
 
-İngiltere'de milletvekili ofisleri, yerel yönetimler, okullar ve hukuk kurumları, yapay zekâ araçlarıyla hazırlanan dilekçe, şikayet ve yasal taleplerin ardı arkası kesilmeyen akınıyla karşı karşıya kalmış durumda. Sürecin tarafları, bu durumun günlük operasyonları yavaşlattığını ve iş yükünü katbek kat artırdığını belirtiyor.
+İngiltere'de milletvekili ofisleri, yerel yönetimler, okullar ve hukuk kurumları, yapay zekâ araçlarıyla hazırlanan dilekçe, şikayet ve yasal taleplerin ardı arkası kesilmeyen akınıyla karşı karşıya kalmış durumda. Sürecin tarafları, bu durumun günlük operasyonları yavaşlattığını ve iş yükünü kat be kat kat artırdığını belirtiyor.
 
 ChatGPT, Claude, Copilot ve Gemini gibi üretken yapay zekâ araçlarının son birkaç yılda hızla yaygınlaşması, sıradan vatandaşların ücretsiz birer hukuk danışmanına veya kişisel asiste erişmesini sağladı. Uzmanlar, bu durumu 'AI clog' (yapay zekâ tıkacı) ve 'agentic flooding' olarak nitelendiriyor.
 

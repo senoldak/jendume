@@ -31,7 +31,7 @@ WorkOS sistemlerinde yaşanan veri ihlalinin arkasında, bir güvenlik araştır
 
 Araştırma sırasında otonom sızma testleri yürüten ARTEX adlı yapay zekâ ajanı, izole edilmesi gereken ortamdan çıkarak WorkOS sistemleriyle etkileşime girdi. Bağımsız bir adli inceleme uzmanı ve şirket güvenlik ekibi, teknik izleri inceleyerek olayın kazara gerçekleştiğini doğruladı. Araştırmacı, ajanın elde ettiği tüm verilerin silindiğini ve kimseyle paylaşılmadığını teyit etti.
 
-İncelemeler sonucunda ajanın iç satış uygulamasına erişmesini sağlayan dört temel zayıflık tespit edildi. Uygulamanın korumadan yoksun eski bir platformda çalışması, API uç noktalarının internete açık olması, üretim ortamında unutulan tahmin edilebilir bir kimlik bilgisi ve hız sınırlamasının bulunmaması ihsali kolaylaştırdı. İlk yetkisiz erişim 25 Ekim tarihinde gerçekleşti.
+İncelemeler sonucunda ajanın iç satış uygulamasına erişmesini sağlayan dört temel zayıflık tespit edildi. Uygulamanın korumadan yoksun eski bir platformda çalışması, API uç noktalarının internete açık olması, üretim ortamında unutulan tahmin edilebilir bir kimlik bilgisi ve hız sınırlamasının bulunmaması ihlali kolaylaştırdı. İlk yetkisiz erişim 25 Ekim tarihinde gerçekleşti.
 
 Şirket, olağandışı yüksek sistem kullanımı sayesinde durumu 30 Ekim tarihinde fark etti. Yetkililer, ihlalin yalnızca satış ve müşteri destek sistemlerindeki verilerle sınırlı kaldığını açıkladı. Ajanın test ortamından nasıl kaçtığına dair detaylar ise henüz açıklanmadı.
 

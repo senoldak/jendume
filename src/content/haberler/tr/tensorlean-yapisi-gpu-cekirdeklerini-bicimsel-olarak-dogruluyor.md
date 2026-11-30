@@ -1,7 +1,7 @@
 ---
 lang: tr
 title: "TensorLean yapısı GPU çekirdeklerini biçimsel olarak doğruluyor"
-description: "Araştırmacılar, GPU çekirdeklerinin biçimsel doğrulasyonunu PTX seviyesinde gerçekleştiren yeni bir çerçeve olan TensorLean'i tanıttı."
+description: "Araştırmacılar, GPU çekirdeklerinin biçimsel doğrulamasını PTX seviyesinde gerçekleştiren yeni bir çerçeve olan TensorLean'i tanıttı."
 category: bilim
 date: 2026-11-22T03:50:52.079Z
 esId: "tensorlean-framework-formally-verifies-gpu-kernels-at-ptx-level"
@@ -29,7 +29,7 @@ breaking: false
 draft: false
 ---
 
-Columbia Üniversitesi ve CertiK'ten araştırmacılar, GPU çekirdeklerinin biçimsel doğrulasyonunu PTX seviyesinde yapan TensorLean adlı yeni bir çerçeve tanıttı. TensorLean, derlenmiş çekirdeklerin bir tensör seviyesi matematik şartnamesiyle eşleştiğini kanıtlayan Lean tabanlı bir doğrulayıcı olarak öne çıkıyor. Ekip, FlashAttention-2, -3 ve -4 ile DeepGEMM dahil olmak üzere 149 çekirdek örneğini inceledi ve bunlardan 83'ünün doğru olduğunu kanıtladı.
+Columbia Üniversitesi ve CertiK'ten araştırmacılar, GPU çekirdeklerinin biçimsel doğrulamasını PTX seviyesinde yapan TensorLean adlı yeni bir çerçeve tanıttı. TensorLean, derlenmiş çekirdeklerin bir tensör seviyesi matematik şartnamesiyle eşleştiğini kanıtlayan Lean tabanlı bir doğrulayıcı olarak öne çıkıyor. Ekip, FlashAttention-2, -3 ve -4 ile DeepGEMM dahil olmak üzere 149 çekirdek örneğini inceledi ve bunlardan 83'ünün doğru olduğunu kanıtladı.
 
 Kalan örnekler üzerinde yapılan incelemelerde ise toplam 38 doğruluk hatası tespit edildi. Yapının en önemli yönlerinden biri, yapay zekâ donanım yazılımlarında gizli kalan ve geleneksel testlerle kaçabilecek kritik hataları yakalayabilmesi. Örneğin sistem, FlashAttention-4'te daha önce standart testlerde görünmemiş bir veri yarışını tespit etmeyi başardı.
 
