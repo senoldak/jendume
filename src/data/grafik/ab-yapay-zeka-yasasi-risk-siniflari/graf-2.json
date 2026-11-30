@@ -1,0 +1,35 @@
+{
+ "tittel": "The turnover cap is highest for prohibited practices",
+ "under": "Maximum administrative fine, share of worldwide annual turnover",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Turnover cap",
+   "punkter": [
+    {
+     "x": "Prohibited practices",
+     "y": 7
+    },
+    {
+     "x": "Obligations incl. transparency",
+     "y": 3
+    },
+    {
+     "x": "Incorrect information to authorities",
+     "y": 1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Prohibited practices"
+  ]
+ }
+}

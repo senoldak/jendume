@@ -1,0 +1,35 @@
+{
+ "tittel": "Ciro tavanı en yüksek yasaklı uygulamalarda",
+ "under": "İdari para cezası üst sınırı, dünya çapındaki yıllık cironun yüzdesi",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Ciro tavanı",
+   "punkter": [
+    {
+     "x": "Yasaklı uygulamalar",
+     "y": 7
+    },
+    {
+     "x": "Şeffaflık dahil yükümlülükler",
+     "y": 3
+    },
+    {
+     "x": "Makamlara yanlış bilgi",
+     "y": 1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Yasaklı uygulamalar"
+  ]
+ }
+}
