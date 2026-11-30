@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
-import { VERI, altBol, bloklar, grafVerisi, jsonMetni, resimler, uret, yilAdi } from './alt-metinden.mjs';
+import { VERI, altBol, bloklar, grafVerisi, jsonMetni, resimler, uret, yilAdi, zincirVerisiMi } from './alt-metinden.mjs';
 import { bi, setDil } from '../../src/lib/graf/felles.mjs';
 import { validerGraf } from '../../src/lib/graf/sema.mjs';
 
@@ -57,9 +57,20 @@ test('tür eşlemesi: bilinmeyen tür hata verir', () => {
   assert.throws(() => grafVerisi({ alt: `Radar grafik: ${BASLIK}: Pay: A: %1,5.`, baslik: BASLIK, dil: 'tr', kaynak: 'X' }), /ile başlamıyor/);
 });
 
-// ---- Gerçek içerik: 160 grafik resminin hepsi ------------------------------------------------------------------
+// ---- Gerçek içerik: alt metinden üretilen 160 grafik resminin hepsi ---------------------------------------------
+// Zincir paketiyle gelen grafikler (verisi 'dil' alanı taşımayan, Kasım 2026 sonrası) bu betiğin işi değildir:
+// verileri pakettendir; yalnız JSON'un var olduğu ve şemaya uyduğu denetlenir.
 
-const hepsi = resimler();
+const tum = resimler();
+const hepsi = tum.filter((r) => !zincirVerisiMi(r));
+const zincirden = tum.filter(zincirVerisiMi);
+
+test('zincir paketinden gelen grafiklerin JSON\'u var ve şemaya uyar', () => {
+  for (const r of zincirden) {
+    const dosya = path.join(VERI, r.yazi, `${r.graf}.json`);
+    assert.deepEqual(validerGraf(JSON.parse(readFileSync(dosya, 'utf8'))), [], `${r.dosya} ${r.yazi}/${r.graf}`);
+  }
+});
 
 test('160 grafik resmi bulunur, her tür eşlenir', () => {
   assert.equal(hepsi.length, 160);

@@ -27,8 +27,10 @@ test('sayı biçimi dile göre: tr 1.849,7 ve %4,85, en 1,849.7 ve 4.85%; eksi U
 });
 
 test('160 grafiğin hepsi şemaya uyar ve iki dilde çizilir; her değer çıktıda alt metindeki yazımla görünür', () => {
-  assert.equal(tumu.length, 160);
-  for (const { ad, d } of tumu) {
+  // 'dil' alanı alt metinden üretilen 160 grafikte var; zincir paketinden gelenler (Kasım 2026 sonrası) ayrı testte.
+  const altMetinden = tumu.filter(({ d }) => Object.hasOwn(d, 'dil'));
+  assert.equal(altMetinden.length, 160);
+  for (const { ad, d } of altMetinden) {
     assert.deepEqual(validerGraf(d), [], ad);
     const html = grafHtml(d, { id: 'g1', bildetekst: 'Açıklama. Kaynak: X.', dosya: 'x' });
     assert.ok(!/NaN|undefined|Infinity/.test(html), `${ad}: NaN/undefined`);
@@ -40,6 +42,22 @@ test('160 grafiğin hepsi şemaya uyar ve iki dilde çizilir; her değer çıkt�
     assert.ok(!/Vis tallene|Kilde|Siste|Forskjell|Andre|Resten|prosent/.test(html), `${ad}: Norveççe sözcük`);
     assert.ok(!/ style="/.test(html), `${ad}: satır içi stil`);
   }
+});
+
+test('zincir paketinden gelen grafikler (dil alanı yok) sayfanın diliyle şemaya uyar ve çizilir', async () => {
+  const { resimler } = await import('../../../scripts/grafik/alt-metinden.mjs');
+  const dilOf = new Map(resimler().map((r) => [`${r.yazi}/${r.graf}`, r.dil]));
+  for (const { ad, yazi, graf, d } of tumu.filter((t) => !Object.hasOwn(t.d, 'dil'))) {
+    const dil = dilOf.get(`${yazi}/${graf}`);
+    assert.ok(dil, `${ad}: hiçbir yazıda kullanılmıyor`);
+    assert.deepEqual(validerGraf(d), [], ad);
+    setDil(dil);
+    const html = grafHtml(d, { id: 'g1', bildetekst: 'Açıklama. Kaynak: X.', dosya: 'x' });
+    assert.ok(!/NaN|undefined|Infinity/.test(html), `${ad}: NaN/undefined`);
+    assert.ok(!/Vis tallene|Kilde|Siste|Forskjell|Andre|Resten|prosent/.test(html), `${ad}: Norveççe sözcük`);
+    assert.ok(!/ style="/.test(html), `${ad}: satır içi stil`);
+  }
+  setDil('tr');
 });
 
 test('okura giden etiketler sayfanın diline göre', () => {

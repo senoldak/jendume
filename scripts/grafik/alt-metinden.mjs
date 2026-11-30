@@ -308,6 +308,21 @@ export function resimler() {
   return ut;
 }
 
+/**
+ * Resmin verisi yazı işleri zincirinin paketinden mi geldi? Bu betiğin ürettiği JSON 'dil' alanı taşır; zincir paketi
+ * (Kasım 2026'dan beri) kendi, daha zengin verisini (alt başlık 'under', özgün seri adları) 'dil' olmadan yerleştirir.
+ * Zincirin verisi alt metinden yeniden üretilmez ve bu betik onu ezmez.
+ */
+export function zincirVerisiMi(r) {
+  const dosya = path.join(VERI, r.yazi, `${r.graf}.json`);
+  if (!existsSync(dosya)) return false;
+  try {
+    return !Object.hasOwn(JSON.parse(readFileSync(dosya, 'utf8')), 'dil');
+  } catch {
+    return false;
+  }
+}
+
 /** Bir resmin üretilmiş verisi; hata olursa { hata }. */
 export function uret(r) {
   try {
@@ -329,7 +344,7 @@ export function jsonMetni(d) {
 
 function main() {
   const kontrol = process.argv.includes('--kontrol');
-  const hepsi = resimler();
+  const hepsi = resimler().filter((r) => !zincirVerisiMi(r));
   let yazilan = 0, farkli = 0;
   const hatalar = [];
   for (const r of hepsi) {
