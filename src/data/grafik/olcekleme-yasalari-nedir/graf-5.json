@@ -1,0 +1,31 @@
+{
+ "tittel": "The smaller Chinchilla scored higher than Gopher on MMLU",
+ "under": "MMLU average accuracy, per cent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv (Training Compute-Optimal Large Language Models, 2203.15556v1)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "MMLU accuracy",
+   "punkter": [
+    {
+     "x": "Gopher",
+     "y": 60
+    },
+    {
+     "x": "Chinchilla",
+     "y": 67.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Chinchilla"
+  ]
+ }
+}

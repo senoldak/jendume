@@ -1,0 +1,39 @@
+{
+ "tittel": "Yeniden üretimde en çok veri terimi üssü değişti",
+ "under": "Kaybın parametrik modelinin katsayıları",
+ "enhet": "Kaybın parametrik modelinin katsayıları",
+ "desimaler": 4,
+ "kilde": {
+  "navn": "arXiv (Chinchilla Scaling: A replication attempt, 2404.10102v2)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Mart 2022",
+   "Nisan 2024"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Yeniden üretimde en çok veri terimi üssü değişti",
+   "punkter": [
+    {
+     "x": "Model terimi üssü",
+     "y": 0.3392,
+     "y2": 0.3478
+    },
+    {
+     "x": "Veri terimi üssü",
+     "y": 0.2849,
+     "y2": 0.3658
+    },
+    {
+     "x": "Model büyüme üssü",
+     "y": 0.454,
+     "y2": 0.5126
+    }
+   ]
+  }
+ ]
+}

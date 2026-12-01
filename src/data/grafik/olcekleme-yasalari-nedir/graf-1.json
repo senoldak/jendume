@@ -1,0 +1,38 @@
+{
+ "tittel": "İkinci makalede veri üssü model üssünü geçti",
+ "under": "Hesaplama bütçesi büyüdükçe en uygun model büyüklüğünün ve token sayısının büyüme üssü",
+ "enhet": "Hesaplama bütçesi büyüdükçe en uygun model büyüklüğünün ve token sayısının büyüme üssü",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "arXiv (Training Compute-Optimal Large Language Models, 2203.15556v1)"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Veri üssü",
+   "punkter": [
+    {
+     "x": "İlk makale",
+     "y": 0.27
+    },
+    {
+     "x": "Eş hesaplama",
+     "y": 0.51
+    }
+   ]
+  },
+  {
+   "navn": "Model üssü",
+   "punkter": [
+    {
+     "x": "İlk makale",
+     "y": 0.73
+    },
+    {
+     "x": "Eş hesaplama",
+     "y": 0.49
+    }
+   ]
+  }
+ ]
+}

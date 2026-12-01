@@ -1,0 +1,38 @@
+{
+ "tittel": "In the second paper, the data exponent overtook the model exponent",
+ "under": "Growth exponent of compute-optimal model size and token count as the compute budget rises",
+ "enhet": "Growth exponent of compute-optimal model size and token count as the compute budget rises",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "arXiv (Training Compute-Optimal Large Language Models, 2203.15556v1)"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Data exponent",
+   "punkter": [
+    {
+     "x": "First paper",
+     "y": 0.27
+    },
+    {
+     "x": "IsoFLOP",
+     "y": 0.51
+    }
+   ]
+  },
+  {
+   "navn": "Model exponent",
+   "punkter": [
+    {
+     "x": "First paper",
+     "y": 0.73
+    },
+    {
+     "x": "IsoFLOP",
+     "y": 0.49
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "tittel": "The data-term exponent changed most in the replication",
+ "under": "Coefficients of the parametric loss model",
+ "enhet": "Coefficients of the parametric loss model",
+ "desimaler": 4,
+ "kilde": {
+  "navn": "arXiv (Chinchilla Scaling: A replication attempt, 2404.10102v2)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "March 2022",
+   "April 2024"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "The data-term exponent changed most in the replication",
+   "punkter": [
+    {
+     "x": "Model-term exponent",
+     "y": 0.3392,
+     "y2": 0.3478
+    },
+    {
+     "x": "Data-term exponent",
+     "y": 0.2849,
+     "y2": 0.3658
+    },
+    {
+     "x": "Model growth exponent",
+     "y": 0.454,
+     "y2": 0.5126
+    }
+   ]
+  }
+ ]
+}

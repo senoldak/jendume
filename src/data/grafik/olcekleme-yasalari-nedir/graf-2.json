@@ -1,0 +1,31 @@
+{
+ "tittel": "Daha küçük Chinchilla MMLU'da Gopher'dan yüksek doğruluk aldı",
+ "under": "MMLU ortalama doğruluğu, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv (Training Compute-Optimal Large Language Models, 2203.15556v1)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "MMLU doğruluğu",
+   "punkter": [
+    {
+     "x": "Gopher",
+     "y": 60
+    },
+    {
+     "x": "Chinchilla",
+     "y": 67.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Chinchilla"
+  ]
+ }
+}
