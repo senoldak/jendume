@@ -1,49 +1,6 @@
 {
   "gorulen": {
-    "kb7f905:0b504ec0f5cae049": "2026-11-03T03:50:56.971Z",
-    "kad5125:0d4d4a0e46fa3950": "2026-11-03T03:50:56.971Z",
-    "k2d427e:26d44605c4e446b7": "2026-11-03T03:50:56.971Z",
-    "k2d427e:790d6ff8375a1d42": "2026-11-03T03:50:56.971Z",
-    "ke82007:d2e3790334f2fbd4": "2026-11-03T03:50:56.971Z",
-    "ke82007:c968f23fb4ed4a98": "2026-11-03T03:50:56.971Z",
-    "ke82007:c4f04564e1802325": "2026-11-03T03:50:56.971Z",
-    "openai:https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai": "2026-11-03T03:50:56.971Z",
-    "kea595f:f41435e6ef62c639": "2026-11-03T03:50:56.971Z",
-    "kad5125:3b3adcb29bbef221": "2026-11-03T03:50:56.971Z",
-    "k8601e1:c7c8154447fe0fd1": "2026-11-03T03:50:56.971Z",
-    "ke82007:3d483defa1ecb7f1": "2026-11-03T03:50:56.971Z",
-    "kb7f905:71103a3b7d3e5634": "2026-11-03T03:50:56.971Z",
-    "k2e841d:64f5f7b421c40195": "2026-11-03T03:50:56.971Z",
-    "kad5125:c7366b134d3ed78a": "2026-11-03T03:50:56.971Z",
-    "kd4ca61:85059fd4e3e7b4a7": "2026-11-03T03:50:56.971Z",
-    "kaec085:ce8f23d222162088": "2026-11-03T03:50:56.971Z",
-    "kb7f905:c264c9beedd5f630": "2026-11-03T03:50:56.971Z",
-    "k2e841d:626d9866877b8683": "2026-11-03T03:50:56.971Z",
-    "k2e841d:4d20dcb6d4898af5": "2026-11-03T03:50:56.971Z",
-    "kad5125:410bfce8017eae30": "2026-11-03T03:50:56.971Z",
-    "kd4ca61:aa98ace4ec70854c": "2026-11-03T03:50:56.971Z",
-    "k2e841d:5c5377c16c9ea62e": "2026-11-03T03:50:56.971Z",
-    "kd9a613:fb5a2cac711d1ce4": "2026-11-03T03:50:56.971Z",
-    "k2e841d:ce9c4e1bccbdd556": "2026-11-03T03:50:56.971Z",
-    "k8601e1:c0122cc8f368821e": "2026-11-03T03:50:56.971Z",
-    "k2d427e:96283d0364a79704": "2026-11-03T03:50:56.971Z",
-    "k2d427e:e2f23d2695c1f814": "2026-11-03T03:50:56.971Z",
-    "k2e841d:1757bba58295d324": "2026-11-03T03:50:56.971Z",
-    "openai:https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties": "2026-11-03T03:50:56.971Z",
-    "openai:https://openai.com/index/scaling-git-at-openai": "2026-11-03T03:50:56.971Z",
     "kb7f905:b3f68e5e2da2563f": "2026-11-03T09:50:57.338Z",
-    "k74f74a:bf05bc258be0ccaa": "2026-11-03T03:50:56.971Z",
-    "k2d427e:f174068fce42f334": "2026-11-03T03:50:56.971Z",
-    "k8601e1:ceabf25b9b91e6be": "2026-11-03T03:50:56.971Z",
-    "kd9a613:c4ba7201fb468f7d": "2026-11-03T03:50:56.971Z",
-    "kea595f:95c7f4d72442ba9c": "2026-11-03T03:50:56.971Z",
-    "kaec085:b1025c1eea6f1800": "2026-11-03T03:50:56.971Z",
-    "k2d427e:f36a3385e0f063c9": "2026-11-03T03:50:56.971Z",
-    "kd4ca61:7c2676e1a4d64b50": "2026-11-03T03:50:56.971Z",
-    "openai:https://openai.com/index/dan-driscoll-joins-openai": "2026-11-03T03:50:56.971Z",
-    "k8601e1:8484861658465056": "2026-11-03T03:50:56.971Z",
-    "ke82007:a07479e429b6e9c8": "2026-11-03T03:50:56.971Z",
-    "kb7f905:5d050b389d3fe736": "2026-11-03T03:50:56.971Z",
     "kad5125:63b66f90f55905af": "2026-11-03T05:50:59.870Z",
     "k36ff38:d578b2dbc4a862ab": "2026-11-03T05:50:59.870Z",
     "k4f0fb7:3df8d5108c9149f5": "2026-11-03T05:50:59.870Z",
@@ -10303,7 +10260,25 @@
     "k3595c8:36947780af07cb66": "2026-12-03T03:50:50.559Z",
     "ke82007:c988b48fb24c5524": "2026-12-03T03:50:50.559Z",
     "kd4ca61:cd7889ebe436c550": "2026-12-03T03:50:50.559Z",
-    "k2d427e:ef1a2d88458c948f": "2026-12-03T03:50:50.559Z"
+    "k2d427e:ef1a2d88458c948f": "2026-12-03T03:50:50.559Z",
+    "k78637d:3c3c465ee85954e0": "2026-12-03T05:50:53.763Z",
+    "k38ef42:752be8d8595f4d5a": "2026-12-03T05:50:53.763Z",
+    "k38ef42:8761ad7c052b07df": "2026-12-03T05:50:53.763Z",
+    "kea595f:28c88813386d9a11": "2026-12-03T05:50:53.763Z",
+    "kd4ca61:3ebb77e4a40f1737": "2026-12-03T05:50:53.763Z",
+    "ke82007:45983ba4a3489ff9": "2026-12-03T05:50:53.763Z",
+    "openai:https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-03T05:50:53.763Z",
+    "k38ef42:9852d7328cc6d2ba": "2026-12-03T05:50:53.763Z",
+    "k38ef42:a3807954b23369d6": "2026-12-03T05:50:53.763Z",
+    "k38ef42:46df6e0e0be2d5ea": "2026-12-03T05:50:53.763Z",
+    "k38ef42:93f5a3e5584b7881": "2026-12-03T05:50:53.763Z",
+    "k38ef42:c03b4d25719c19ca": "2026-12-03T05:50:53.763Z",
+    "k38ef42:f58bbec5ad14c4eb": "2026-12-03T05:50:53.763Z",
+    "k38ef42:e95aeb0f8d513085": "2026-12-03T05:50:53.763Z",
+    "kd9a613:6f9c3728adf432b8": "2026-12-03T05:50:53.763Z",
+    "hf-blog:https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T05:50:53.763Z",
+    "kad5125:bd0708a792686ad5": "2026-12-03T05:50:53.763Z",
+    "k38ef42:d997e2b3b0c7c13f": "2026-12-03T05:50:53.763Z"
   },
   "hatalar": {
     "kd9a613:6a07097c5decbbe9": {
@@ -10503,62 +10478,6 @@
     }
   },
   "ayrik": {
-    "haber:deepseek-urunleri-abd-federal-sivil-kurumlarinin-sistemlerinden-cikariliyor|k2d427e:f36a3385e0f063c9": "2026-11-03T03:50:56.971Z",
-    "haber:openai-modeli-milyonlarca-web-sunucusunu-etkileyen-iki-kritik-php-acigini-ortaya|k2d427e:f36a3385e0f063c9": "2026-11-03T03:50:56.971Z",
-    "haber:bedrock-robotics-otonom-ekskavatorler-icin-600-milyon-dolar-yatirim-aldi|kea595f:f41435e6ef62c639": "2026-11-03T03:50:56.971Z",
-    "haber:ilands-otonom-yapay-zeka-ajanlari-haber-sitelerine-yazarlik-teklifleri-gonderiyo|kea595f:f41435e6ef62c639": "2026-11-03T03:50:56.971Z",
-    "haber:otonom-robot-modelleri-komut-almadan-kendiliginden-hareket-ediyor|kea595f:f41435e6ef62c639": "2026-11-03T03:50:56.971Z",
-    "haber:android-auto-icin-gemini-kisisel-zeka-ozelligi-sunuluyor|kea595f:95c7f4d72442ba9c": "2026-11-03T03:50:56.971Z",
-    "haber:android-studio-rabbit-2-surumu-40-tan-fazla-kodlama-ajanina-destek-veriyor|kea595f:95c7f4d72442ba9c": "2026-11-03T03:50:56.971Z",
-    "haber:chatgpt-kullanicilarin-sohbetlerinden-gizli-psikolojik-profiller-cikariyor|kea595f:95c7f4d72442ba9c": "2026-11-03T03:50:56.971Z",
-    "haber:abd-hazine-bakanligi-yapay-zeka-yatirimlarina-kisitlama-getirmeye-hazirlaniyor|k2d427e:f36a3385e0f063c9": "2026-11-03T03:50:56.971Z",
-    "haber:alphabet-amazon-meta-ve-microsoft-altyapi-harcamalarini-artiriyor|kad5125:3b3adcb29bbef221": "2026-11-03T03:50:56.971Z",
-    "haber:amazon-bedrock-agentcore-oturum-uc-noktalari-ile-canli-web-onizlemesi-sunuyor|kad5125:3b3adcb29bbef221": "2026-11-03T03:50:56.971Z",
-    "haber:amazon-ceo-su-andy-jassy-ye-gore-aws-trilyon-dolarlik-dev-bir-sirket-olacak|kad5125:3b3adcb29bbef221": "2026-11-03T03:50:56.971Z",
-    "haber:alibaba-qwen-modelleri-istekleri-sirket-sunucularina-yonlendiriyor|k8601e1:c7c8154447fe0fd1": "2026-11-03T03:50:56.971Z",
-    "haber:anglia-ruskin-universitesi-arastirmacilari-yapay-zeka-yonetisimi-icin-yeni-bir-c|k8601e1:c7c8154447fe0fd1": "2026-11-03T03:50:56.971Z",
-    "haber:arastirmacilar-yalan-haberi-tespit-eden-yeni-yapay-zeka-sistemi-gelistirdi|k8601e1:c7c8154447fe0fd1": "2026-11-03T03:50:56.971Z",
-    "haber:apple-creator-studio-yeni-yapay-zeka-asistanlariyla-genisliyor|kb7f905:71103a3b7d3e5634": "2026-11-03T03:50:56.971Z",
-    "haber:apple-homeview-ultra-robotunun-cikisi-2028-yilina-ertelendi|kb7f905:71103a3b7d3e5634": "2026-11-03T03:50:56.971Z",
-    "haber:apple-intelligence-cin-de-4-kasim-da-gelistirici-testine-aciliyor|kb7f905:71103a3b7d3e5634": "2026-11-03T03:50:56.971Z",
-    "haber:moengage-agentcore-gateway-ile-400-dahili-api-yi-yapay-zeka-aracina-donusturdu|k2d427e:f174068fce42f334": "2026-11-03T03:50:56.971Z",
-    "haber:musteri-hizmetlerinde-yapay-zeka-calisanlarin-is-yukunu-ve-tukenmisligini-artiri|k2d427e:f174068fce42f334": "2026-11-03T03:50:56.971Z",
-    "haber:salesforce-rune-technologies-i-375-milyon-dolara-satin-aliyor|k2d427e:f174068fce42f334": "2026-11-03T03:50:56.971Z",
-    "haber:android-auto-icin-gemini-kisisel-zeka-ozelligi-sunuluyor|k2e841d:64f5f7b421c40195": "2026-11-03T03:50:56.971Z",
-    "haber:android-studio-rabbit-2-surumu-40-tan-fazla-kodlama-ajanina-destek-veriyor|k2e841d:64f5f7b421c40195": "2026-11-03T03:50:56.971Z",
-    "haber:apple-siri-ai-asistani-icin-yil-sonuna-kadar-turkce-dil-destegi-verecek|k2e841d:64f5f7b421c40195": "2026-11-03T03:50:56.971Z",
-    "haber:apple-creator-studio-yeni-yapay-zeka-asistanlariyla-genisliyor|kd4ca61:85059fd4e3e7b4a7": "2026-11-03T03:50:56.971Z",
-    "haber:apple-homeview-ultra-robotunun-cikisi-2028-yilina-ertelendi|kd4ca61:85059fd4e3e7b4a7": "2026-11-03T03:50:56.971Z",
-    "haber:apple-intelligence-cin-de-4-kasim-da-gelistirici-testine-aciliyor|kd4ca61:85059fd4e3e7b4a7": "2026-11-03T03:50:56.971Z",
-    "haber:y-combinator-ve-olam-labs-minecraft-dunyasinda-50-yapay-zeka-ajani-test-etti|kb7f905:c264c9beedd5f630": "2026-11-03T03:50:56.971Z",
-    "haber:neuralink-beyin-sinyalleriyle-uretilen-konusmayi-telefon-aramalarina-tasidi|k2e841d:626d9866877b8683": "2026-11-03T03:50:56.971Z",
-    "haber:akilli-gozlukler-gunluk-receteli-gozluklerin-yerini-alabilir-mi|kd9a613:c4ba7201fb468f7d": "2026-11-03T03:50:56.971Z",
-    "haber:apple-siri-ai-asistani-icin-yil-sonuna-kadar-turkce-dil-destegi-verecek|kd9a613:c4ba7201fb468f7d": "2026-11-03T03:50:56.971Z",
-    "haber:apple-yapay-zeka-destekli-ses-duzenleme-girisimi-samplab-i-satin-aldi|kd9a613:c4ba7201fb468f7d": "2026-11-03T03:50:56.971Z",
-    "haber:neuralink-beyin-sinyalleriyle-uretilen-konusmayi-telefon-aramalarina-tasidi|k2e841d:4d20dcb6d4898af5": "2026-11-03T03:50:56.971Z",
-    "haber:abd-veri-merkezleri-iklim-hedeflerini-geriye-goturuyor|kad5125:410bfce8017eae30": "2026-11-03T03:50:56.971Z",
-    "haber:amerikalilarin-cogunlugu-yapay-zekanin-toplum-icin-zararli-olduguna-inaniyor|kad5125:410bfce8017eae30": "2026-11-03T03:50:56.971Z",
-    "haber:chatgpt-kullanicilarin-sohbetlerinden-gizli-psikolojik-profiller-cikariyor|kad5125:410bfce8017eae30": "2026-11-03T03:50:56.971Z",
-    "haber:arastirmacilar-yalan-haberi-tespit-eden-yeni-yapay-zeka-sistemi-gelistirdi|k8601e1:c0122cc8f368821e": "2026-11-03T03:50:56.971Z",
-    "haber:anthropic-abd-devlet-kurumlarina-claude-modellerinde-yuzde-40-indirim-sagladi|kb7f905:b3f68e5e2da2563f": "2026-11-03T03:50:56.971Z",
-    "haber:anthropic-acik-kaynakli-projeler-icin-ucretsiz-guvenlik-tarayicisi-sundu|kb7f905:b3f68e5e2da2563f": "2026-11-03T03:50:56.971Z",
-    "haber:anthropic-acik-kaynakli-sandbox-runtime-araci-ile-yapay-zeka-ajanlarini-guvene-a|kb7f905:b3f68e5e2da2563f": "2026-11-03T03:50:56.971Z",
-    "haber:apple-creator-studio-yeni-yapay-zeka-asistanlariyla-genisliyor|k2d427e:96283d0364a79704": "2026-11-03T03:50:56.971Z",
-    "haber:deepseek-urunleri-abd-federal-sivil-kurumlarinin-sistemlerinden-cikariliyor|k2d427e:96283d0364a79704": "2026-11-03T03:50:56.971Z",
-    "haber:deepseek-yapay-zeka-modellerini-calistiran-deepinfer-yazilimini-acik-kaynakli-ha|k2d427e:96283d0364a79704": "2026-11-03T03:50:56.971Z",
-    "haber:dream-insaat-sektorunu-otomatize-etmek-icin-17-milyon-dolar-yatirim-aldi|k74f74a:bf05bc258be0ccaa": "2026-11-03T03:50:56.971Z",
-    "haber:palantir-nato-maven-yapay-zeka-sisteminin-uzaktan-kapatilamayacagini-acikladi|k74f74a:bf05bc258be0ccaa": "2026-11-03T03:50:56.971Z",
-    "haber:entire-yazilim-gelistirme-platformunu-yapay-zeka-ajanlari-icin-duyurdu|k8601e1:ceabf25b9b91e6be": "2026-11-03T03:50:56.971Z",
-    "haber:etsy-yapay-zekayla-uretilen-tarif-ve-kaliplarin-satisini-yasakladi|k8601e1:ceabf25b9b91e6be": "2026-11-03T03:50:56.971Z",
-    "haber:foxconn-ve-openai-yeni-bir-is-birligi-icin-gorusmeler-yurutuyor|k8601e1:ceabf25b9b91e6be": "2026-11-03T03:50:56.971Z",
-    "haber:anima-yapay-zeka-modelleriyle-klinik-telefon-beklemelerini-yuzde-75-azaltti|openai:https://openai.com/index/scaling-git-at-openai": "2026-11-03T03:50:56.971Z",
-    "haber:anthropic-claude-duet-adli-yeni-yapay-zeka-asistanini-tanitti|openai:https://openai.com/index/scaling-git-at-openai": "2026-11-03T03:50:56.971Z",
-    "haber:anthropic-openai-cloudflare-ve-google-guvenlik-taramasi-icin-yapay-zeka-ajanlari|openai:https://openai.com/index/scaling-git-at-openai": "2026-11-03T03:50:56.971Z",
-    "k2e841d:64f5f7b421c40195|kea595f:95c7f4d72442ba9c": "2026-11-03T03:50:56.971Z",
-    "k2d427e:f36a3385e0f063c9|openai:https://openai.com/index/scaling-git-at-openai": "2026-11-03T03:50:56.971Z",
-    "kad5125:3b3adcb29bbef221|kad5125:410bfce8017eae30": "2026-11-03T03:50:56.971Z",
-    "kb7f905:71103a3b7d3e5634|kd4ca61:85059fd4e3e7b4a7": "2026-11-03T03:50:56.971Z",
-    "k2e841d:4d20dcb6d4898af5|k2e841d:626d9866877b8683": "2026-11-03T03:50:56.971Z",
     "haber:anthropic-halka-arz-dosyasinda-biyoloji-ve-ilac-gelistirme-hedeflerini-acikladi|k2d427e:25c796748ae12430": "2026-11-03T05:50:59.870Z",
     "haber:anthropic-halka-arz-dosyasinda-veri-merkezlerinin-dogal-gaza-bagimliligini-payla|k2d427e:25c796748ae12430": "2026-11-03T05:50:59.870Z",
     "haber:anthropic-halka-arz-icin-basvuru-yapti-ve-regulasyon-riskleriyle-karsi-karsiya|k2d427e:25c796748ae12430": "2026-11-03T05:50:59.870Z",
@@ -25220,11 +25139,21 @@
     "k2d427e:ef1a2d88458c948f|kb7f905:231fe444f6730f0a": "2026-12-03T03:50:50.559Z",
     "k3595c8:36947780af07cb66|kb7f905:231fe444f6730f0a": "2026-12-03T03:50:50.559Z",
     "k2d427e:ef1a2d88458c948f|k3595c8:36947780af07cb66": "2026-12-03T03:50:50.559Z",
-    "k2d427e:ef1a2d88458c948f|openai:https://openai.com/business/customer-stories/momentic": "2026-12-03T03:50:50.559Z"
+    "k2d427e:ef1a2d88458c948f|openai:https://openai.com/business/customer-stories/momentic": "2026-12-03T03:50:50.559Z",
+    "haber:airbnb-yazilim-ajanlarini-amazon-bedrock-uzerinde-maliyet-odakli-yonetiyor|k38ef42:e95aeb0f8d513085": "2026-12-03T05:50:53.763Z",
+    "haber:amazon-1-1-trilyon-parametreli-acik-agirlikli-kodlama-modeli-ergo-yu-duyurdu|k38ef42:e95aeb0f8d513085": "2026-12-03T05:50:53.763Z",
+    "haber:amazon-anthropic-claude-modellerini-sirketlerin-veri-merkezlerine-tasiyor|k38ef42:e95aeb0f8d513085": "2026-12-03T05:50:53.763Z",
+    "haber:kioxia-ve-nvidia-yapay-zeka-icin-1-petabaytlik-depolama-sistemi-gelistirdi|k38ef42:d997e2b3b0c7c13f": "2026-12-03T05:50:53.763Z",
+    "haber:dijital-on-yil-hedef-mesafesi|kad5125:bd0708a792686ad5": "2026-12-03T05:50:53.763Z",
+    "haber:openai-yirmi-sehirde-kucuk-isletmelere-yonelik-openworks-programini-baslatti|kad5125:bd0708a792686ad5": "2026-12-03T05:50:53.763Z",
+    "haber:amazon-1-1-trilyon-parametreli-acik-agirlikli-kodlama-modeli-ergo-yu-duyurdu|hf-blog:https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T05:50:53.763Z",
+    "haber:miggo-security-yapay-zeka-destekli-saldirilara-karsi-calisma-zamani-korumasini-o|hf-blog:https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T05:50:53.763Z",
+    "haber:modellerin-arastirma-ve-gelistirme-yetenekleri-hizla-gelisiyor|hf-blog:https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T05:50:53.763Z",
+    "haber:google-belcika-daki-veri-merkezi-insaatini-durdurma-talimatiyla-karsi-karsiya|kd9a613:6f9c3728adf432b8": "2026-12-03T05:50:53.763Z",
+    "haber:okullasma-brut-ve-net|kd9a613:6f9c3728adf432b8": "2026-12-03T05:50:53.763Z",
+    "haber:spacex-yorungede-yapay-zeka-veri-merkezleri-kurmak-icin-onay-aldi|k38ef42:f58bbec5ad14c4eb": "2026-12-03T05:50:53.763Z"
   },
   "ayni": {
-    "k2d427e:f36a3385e0f063c9|kd4ca61:7c2676e1a4d64b50": "2026-11-03T03:50:56.971Z",
-    "k2d427e:f36a3385e0f063c9|openai:https://openai.com/index/dan-driscoll-joins-openai": "2026-11-03T03:50:56.971Z",
     "haber:microsoft-ve-spacex-yapay-zeka-terimini-terk-edip-super-zeka-ifadesine-gecti|k107ce4:f269b8c479cd1b57": "2026-11-03T05:50:59.870Z",
     "haber:donald-trump-resmi-belgelerde-yapay-zeka-yerine-super-zeka-terimini-istiyor|k107ce4:f269b8c479cd1b57": "2026-11-03T05:50:59.870Z",
     "k2d427e:e26d35eb9aef13d7|openai:https://openai.com/index/heimstaden": "2026-11-03T11:50:58.091Z",
@@ -25954,61 +25883,6 @@
     "k38ef42:965bd91c93899f4c|kd4ca61:3589e1aab39fd065": "2026-12-02T21:50:54.189Z"
   },
   "puan": {
-    "k38ef42:c876c7c0f3eb9da7+kea595f:0c309dacf16b8554": {
-      "puan": 45,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "k38ef42:23ea0b1068b72110": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "k38ef42:6e36201fede022cc": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "k38ef42:81d87fae53c5936f": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "k38ef42:ee3e4c0f1bcbc9e0": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "k38ef42:3ef44d74599ef7a5": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "k38ef42:7d85d5f0876fa4a6": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "k38ef42:62a75c823568f2d4": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "k38ef42:b69e45adeaf2fc94": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "kd4ca61:a1fc93a3af6b35cc": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
-    "k12b4a6:ab4baf992548185d": {
-      "puan": 0,
-      "olcek": 100,
-      "zaman": "2026-11-27T05:50:48.752Z"
-    },
     "k38ef42:0eca4097205c792e": {
       "puan": 0,
       "olcek": 100,
@@ -32918,6 +32792,61 @@
       "puan": 60,
       "olcek": 100,
       "zaman": "2026-12-03T03:50:50.559Z"
+    },
+    "k38ef42:9852d7328cc6d2ba": {
+      "puan": 0,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "k38ef42:a3807954b23369d6": {
+      "puan": 0,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "k38ef42:e95aeb0f8d513085": {
+      "puan": 85,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "k38ef42:46df6e0e0be2d5ea": {
+      "puan": 0,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "k38ef42:d997e2b3b0c7c13f": {
+      "puan": 72,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "k38ef42:93f5a3e5584b7881": {
+      "puan": 0,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "k38ef42:c03b4d25719c19ca": {
+      "puan": 0,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "kad5125:bd0708a792686ad5": {
+      "puan": 75,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "hf-blog:https://huggingface.co/blog/qvac/visionpsy2-blog": {
+      "puan": 78,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "kd9a613:6f9c3728adf432b8": {
+      "puan": 80,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
+    },
+    "k38ef42:f58bbec5ad14c4eb": {
+      "puan": 0,
+      "olcek": 100,
+      "zaman": "2026-12-03T05:50:53.763Z"
     }
   },
   "yayinlanan": {
@@ -33516,6 +33445,10 @@
     "bernie-sanders-yapay-zekayi-ulusal-acil-durum-ilan-etti-2-aralik-kapanis": {
       "zaman": "2026-12-03T03:50:50.559Z",
       "basliklarSifreli": "v1.yUpPwL7EQc6KWXr8.chQJUC2ySjkY1WJKKVaWycQlc9+ptSAcX+lKMqSx+ktTHZncY/er670MmRO0YZFj6GnW7YI3EQIGRLFxEGdFSAeoLeP3xPN9/b3q4NquQfsKFm357qO+6S4lCzXK2povAVE6h89JL4iQtI8rIc7I+0j70ChZ4V/mWnjnJNrHUBYOnun6jMIt8q+vt3c6S9WpgxJNL1YDUPL1utjq6Ek9YwXOWnrR969Oh+aMkzvbMEn9xhRLAMZ4djThhQYi6xk/eAUfpINdE7AHdI+CeX/fiaqIDBlmsK2E/f+LCBfgwIPimJqE5UIZ32rWoeI66g4RY1cRVu/upej2OD4+UBaxs5gfSCy6yy72NetUfe88Q09lbQaGiXhUoKMcNWrSElZ2u7GKjB49uC4JQy4MWcTaPweTMJlZY8g89ulYr6NES4QgyKqGvtvT1xcfr2Qy5Ttbjx23JEeAOTzj2pGSOexwnXQm/7X+E9iZ4Lagx2WHryFNlszFotZQFFx0mhZ/HdSKLbTG/VL+uPBSq8oLbYLIOQo5Gwpbov2HltirdXpXP+LQ6hjtF8ZsgcVYdAjht6b3lBjAbHADDnxCzfK2txZsMKyBi2vQuHJ68yqtNeV7r2E3rMar6SdSSFAuq2znqZgzwUNCAwvbFEYQaVC/CblGVhYXus/SZ/KE5MZFUy+zBjl2N1ZnbcvGUCIICdTrqhs+7bYWaFOebB8="
+    },
+    "axel-springer-bunyesindeki-medya-kurulusu-yapay-zeka-trafigi-nedeniyle-kadrosunu": {
+      "zaman": "2026-12-03T05:50:53.763Z",
+      "basliklarSifreli": "v1.TLaWSe9IeXo+1Ygs.iflv5UQGQW4ls60KgeKBS5MwFpB/DFrIyIMD3cSL8Q04YMDDkqzYFOWzBbQAZv1QeRbywz7xsBtZv87jFt5oM3LbsXAFX6MKE2GT0W0dEyF4vHUIB1KLXT6A14vHeORYQqffAw=="
     }
   },
   "havuz": [
@@ -33527,19 +33460,6 @@
     }
   ],
   "taranan": {
-    "kea595f:f41435e6ef62c639": "2026-11-03T03:50:56.971Z",
-    "k4f0fb7:b31ca1b278a6dec9": "2026-11-03T05:30:38.000Z",
-    "k4f0fb7:da7b973d5c4d9f28": "2026-11-03T05:00:30.000Z",
-    "k4f0fb7:3df8d5108c9149f5": "2026-11-03T04:00:55.000Z",
-    "k107ce4:f269b8c479cd1b57": "2026-11-03T04:18:47.000Z",
-    "k36ff38:d578b2dbc4a862ab": "2026-11-03T04:08:28.000Z",
-    "kea595f:946e8519b4e59461": "2026-11-03T04:00:01.000Z",
-    "k12b4a6:ac6cc43581b16c41": "2026-11-03T05:00:00.000Z",
-    "k12b4a6:2bdbb0023098318c": "2026-11-03T04:09:00.000Z",
-    "kad5125:63b66f90f55905af": "2026-11-03T04:51:58.000Z",
-    "k2d427e:25c796748ae12430": "2026-11-03T05:32:03.000Z",
-    "k2d427e:fdaed230e00f6b57": "2026-11-03T05:17:02.000Z",
-    "k2d427e:5a642b26daa06a44": "2026-11-03T04:44:05.000Z",
     "k621881:fccadc7a3072c124": "2026-11-03T07:00:00.000Z",
     "k4f0fb7:ba9da5a3d742978e": "2026-11-03T07:00:21.000Z",
     "kb7f905:4f19c6f7905badac": "2026-11-03T07:20:00.000Z",
@@ -34098,9 +34018,6 @@
     "k4f0fb7:2e87eec4eca200a0": "2026-11-03T09:00:26.000Z",
     "k4f0fb7:099d3fd9624beb42": "2026-11-03T08:21:04.000Z",
     "k4f0fb7:0634f1cc6f12062c": "2026-11-03T07:00:21.000Z",
-    "k4f0fb7:401090ff6f292db6": "2026-11-03T05:30:38.000Z",
-    "k4f0fb7:2e0eaacc1795d3f0": "2026-11-03T05:00:30.000Z",
-    "k4f0fb7:a7d9660b680d9723": "2026-11-03T04:00:55.000Z",
     "kb7f905:18318bc00bb71c47": "2026-11-04T16:51:35.000Z",
     "kb7f905:468a11353fde4c1e": "2026-11-04T16:17:22.000Z",
     "k59b8ca:9daec46c97fd98d7": "2026-11-04T16:05:39.000Z",
@@ -43781,6 +43698,24 @@
     "openai:https://openai.com/business/customer-stories/godaddy": "2026-12-02T00:00:00.000Z",
     "openai:https://openai.com/business/customer-stories/momentic": "2026-12-02T00:00:00.000Z",
     "hf-blog:https://huggingface.co/blog/voice-code-bench": "2026-12-02T00:00:00.000Z",
-    "nvidia-blog:https://blogs.nvidia.com/?p=100397": "2026-12-02T21:58:18.000Z"
+    "nvidia-blog:https://blogs.nvidia.com/?p=100397": "2026-12-02T21:58:18.000Z",
+    "kd9a613:6f9c3728adf432b8": "2026-12-03T05:00:44.000Z",
+    "ke82007:45983ba4a3489ff9": "2026-12-03T03:16:16.000Z",
+    "kea595f:28c88813386d9a11": "2026-12-03T04:39:22.000Z",
+    "k78637d:3c3c465ee85954e0": "2026-12-03T05:30:00.000Z",
+    "k38ef42:9852d7328cc6d2ba": "2026-12-03T05:42:00.000Z",
+    "k38ef42:a3807954b23369d6": "2026-12-03T05:36:00.000Z",
+    "k38ef42:e95aeb0f8d513085": "2026-12-03T05:35:00.000Z",
+    "k38ef42:46df6e0e0be2d5ea": "2026-12-03T05:30:00.000Z",
+    "k38ef42:d997e2b3b0c7c13f": "2026-12-03T05:25:00.000Z",
+    "k38ef42:93f5a3e5584b7881": "2026-12-03T05:23:00.000Z",
+    "k38ef42:c03b4d25719c19ca": "2026-12-03T05:20:00.000Z",
+    "k38ef42:752be8d8595f4d5a": "2026-12-03T05:14:00.000Z",
+    "k38ef42:8761ad7c052b07df": "2026-12-03T05:08:00.000Z",
+    "k38ef42:f58bbec5ad14c4eb": "2026-12-03T05:00:00.000Z",
+    "kad5125:bd0708a792686ad5": "2026-12-03T05:17:53.000Z",
+    "kd4ca61:3ebb77e4a40f1737": "2026-12-03T03:51:36.000Z",
+    "openai:https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-02T08:00:00.000Z",
+    "hf-blog:https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T05:01:31.000Z"
   }
 }
