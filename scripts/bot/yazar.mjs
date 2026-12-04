@@ -259,7 +259,7 @@ ${KAPSAM}
 Puanlar:
 0 = kapsam dışı.
 90–100 = alanda çok konuşulacak gelişme: büyük model/ürün çıkışı, önemli düzenleme ya da mahkeme kararı, büyük satın alma veya yatırım, çığır açan araştırma.
-70–89 = önemli gelişme: kayda değer model, araştırma sonucu, şirket ya da politika haberi.
+70–89 = önemli gelişme: kayda değer model, araştırma sonucu, şirket ya da politika haberi; günlük hayata dokunan somut yapay zekâ aracı veya önemli açık kaynak proje; eğitim, sağlık, bilim, iş gücü veya toplum üzerindeki belirgin yapay zekâ etkisi.
 50–69 = okura yeni bilgi veren sıradan yapay zekâ haberi.
 30–49 = zayıf: küçük özellik güncellemesi, tanıtım kokan duyuru, etkinlik.
 1–29 = okura neredeyse hiçbir şey söylemiyor (liste, rehber, yorum).
