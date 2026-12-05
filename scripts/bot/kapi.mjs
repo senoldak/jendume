@@ -113,7 +113,7 @@ export async function acilDurdurma({ site = 'jendume', env = process.env, durduM
 
 /**
  * Puanlama kapısı (fail-closed). puanla() olayların puan dizisini (olaylarla hizalı) döndürür; null dönerse ya da hata
- * fırlatırsa hiçbir olay geçmez (bekleyen = hepsi). Puansız (null) kalan olay da bekler. minDeger altı düşer.
+ * fırlatırsa hiçbir olay geçmez (bekleyen = hepsi). Puansız (null) kalan olay da bekler. minDeger altı düşer; minDeger sayı ya da olay → eşik işlevi olabilir (kaynağa göre eşik).
  * Döner: { gecen: olaylar, dusen: [{ g, puan }], bekleyen: olaylar, hata?: string, puanlar: Map }
  * Bekleyen olaylar görüldü işaretlenmez: sonraki turda yeniden denenir.
  */
@@ -132,7 +132,7 @@ export async function puanKapisi(olaylar, puanla, minDeger) {
   for (const g of olaylar) {
     const p = puanlar.get(g);
     if (!Number.isInteger(p)) bekleyen.push(g);
-    else if (p < minDeger) dusen.push({ g, puan: p });
+    else if (p < (typeof minDeger === 'function' ? minDeger(g) : minDeger)) dusen.push({ g, puan: p });
     else gecen.push(g);
   }
   return { gecen, dusen, bekleyen, puanlar };

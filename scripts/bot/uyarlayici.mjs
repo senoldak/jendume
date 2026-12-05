@@ -6,7 +6,7 @@
 // Sonuc = { kimlik, durum: 'yazildi' | 'elendi' | 'bekliyor', gerekce?, hata?, slug?, havuzda? }
 // Sonucu olmayan aday bekliyor kalır (puanlanamadı, düzeltme cevapsız, süre ya da Gemini payı doldu).
 import { KAYNAKLAR, anahtarlar, baslikTemiz, benzer, haberKimligi, tamMetin } from './kaynaklar.mjs';
-import { MIN_DEGER, onbellekliPuanla, taslakYaz, duzelt, derlemeYaz, derlemeUzat } from './yazar.mjs';
+import { esikBul, onbellekliPuanla, taslakYaz, duzelt, derlemeYaz, derlemeUzat } from './yazar.mjs';
 import { ayniOlayMi, ciftleriKur, onbellekliEsle, ozelAdlar, uygula } from './esleme.mjs';
 import { gommeliEsle } from './esleme-gomme.mjs';
 import { ortakOnbellek } from './vektorler.mjs';
@@ -288,7 +288,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
       }
     }
 
-    // c) Kapsam ve haber değeri: 0–100 puan; MIN_DEGER altı yazılmaz. Sıra: puan, yerli kaynak, yeniden eskiye.
+    // c) Kapsam ve haber değeri: 0–100 puan; Eşik puanın kaynağına göre (esikBul: Decisions 50, Flash 70) altı yazılmaz. Sıra: puan, yerli kaynak, yeniden eskiye.
     //    Emin değilsek yayımlamayız (standartlar Faz 0): puanlama hata verir, cevapsız kalır ya da bir başlığı puansız bırakırsa
     //    o olaylar bu tur yazılmaz; görüldü işaretlenmez, sonraki turda yeniden puanlanır.
     let puan = new Map();
@@ -302,12 +302,12 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
             durum.puan,
             { zaman: simdi.toISOString() },
           ),
-        MIN_DEGER,
+        (g) => esikBul(durum.puan[grupAnahtar(g)]?.kaynak),
       );
       if (k.hata) console.warn(`Ön eleme yapılamadı (${adresiSil(k.hata)}); emin olunamadığı için bu tur hiçbir olay yazılmıyor, sonraki turda yeniden denenecek.`);
       else if (k.bekleyen.length) console.warn(`Puanlanamayan ${k.bekleyen.length} olay bu tur yazılmıyor; sonraki turda yeniden denenecek.`);
       for (const { g, puan: p } of k.dusen) {
-        const gerekce = p === 0 ? 'kapsam dışı' : `düşük haber değeri (${p})`;
+        const gerekce = p === 0 ? 'kapsam dışı' : `düşük haber değeri (${p}, eşik ${esikBul(durum.puan[grupAnahtar(g)]?.kaynak)})`;
         log(`${gerekce}: ${g.uyeler[0].baslik}`);
         ele(g, gerekce);
       }

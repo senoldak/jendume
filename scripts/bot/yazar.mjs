@@ -3,6 +3,7 @@
 import { gemini, KATEGORILER } from './lib.mjs';
 import { ilgiliKisim, kelimeSayisi } from './denetci.mjs';
 import { derlemeHedefi } from './havuz.mjs';
+import { puanla, kararAcik, soruMetni } from './karar.mjs';
 
 export const DIL_BLOK_SEMASI = {
   type: 'object',
@@ -230,6 +231,11 @@ ${JSON.stringify({ tr: { title: taslak.tr?.title, description: taslak.tr?.descri
 // 2026-10-17 site sahibinin kararıyla ölçek 0–5'ten 0–100'e geçti ve eşik 3/5'ten 3,5/5'e, yani 70/100'e çıktı
 // (tam sayılı 0–5'te 3,5 pratikte 4 olurdu). Amaç: sıradan haberle siteyi doldurmamak.
 export const MIN_DEGER = 70;
+// Decisions API puanları Flash'tan yaklaşık 21 puan düşük çıkıyor (canlı ölçüm: docs/olcum-decisions-puan-2026-12-05.md).
+// 5 Aralık 2026, sahibinin kararıyla Decisions puanı için eşik 50; Flash puanı (GEMINI_KARAR=0 ya da yedek yol) için 70 kalır.
+export const MIN_DEGER_KARAR = 50;
+// kaynak: önbellek kaydındaki 'karar' | 'flash'; kaynağı olmayan aday eski eşiği (MIN_DEGER) kullanır.
+export const esikBul = (kaynak) => (kaynak === 'karar' ? MIN_DEGER_KARAR : MIN_DEGER);
 export const OLCEK = 100;
 const ELEME_SEMASI = {
   type: 'object',
@@ -275,23 +281,70 @@ ${basliklar.map((b, i) => `${i}. ${b}`).join('\n')}`,
 }
 
 
+// Decisions API ile puanlama (Gemini 'score' sorusu): model sayı üretmez, bantlara olasılık verir; puan = round(Σ p × temsil).
+// Etiketler onEle isteminin bant tanımlarının kısa hâli; temsil değerleri bant ortasına yakın seçildi.
+// Flash puanlarında eşik (MIN_DEGER = 70) değişmez, Decisions puanlarında MIN_DEGER_KARAR = 50 geçerlidir; 70–89 bandının temsili 80 olduğundan eşik bantlar arasında bir sınırdır.
+export const BANTLAR = [
+  { etiket: 'Kapsam dışı', temsil: 0 },
+  { etiket: 'Okura neredeyse hiçbir şey söylemiyor', temsil: 15 },
+  { etiket: 'Zayıf', temsil: 40 },
+  { etiket: 'Okura yeni bilgi veren sıradan haber', temsil: 60 },
+  { etiket: 'Önemli gelişme', temsil: 80 },
+  { etiket: 'Alanda çok konuşulacak gelişme', temsil: 95 },
+];
+
+// onEle isteminden yalnız sayı biçimi cümleleri atıldı (0–100 puan, ince ayar, "70 ve üstü yayımlanır", "Başlıklar:" listesi); kapsam ve bant tanımları aynı.
+export const PUAN_YONERGESI = `Sen JEN DUME ("kelimelerin ötesinde") yapay zekâ yayınının editörüsün. Sana tek bir haber başlığı sorulacak.
+Kapsam YALNIZCA yapay zekâdır (modeller, ajanlar, yapay zekâ çipleri/altyapısı, robotik, bilimde/toplumda/ekonomide yapay zekâ, yapay zekâ etiği ve düzenlemeleri). Yapay zekâ ile ilgisi olmayan genel siyaset, savaş, spor veya sıradan tüketici haberleri kapsam dışıdır.
+
+${KAPSAM}
+
+Düzeyler:
+Kapsam dışı = kapsam dışı.
+Alanda çok konuşulacak gelişme = büyük model/ürün çıkışı, önemli düzenleme ya da mahkeme kararı, büyük satın alma veya yatırım, çığır açan araştırma.
+Önemli gelişme = kayda değer model, araştırma sonucu, şirket ya da politika haberi; günlük hayata dokunan somut yapay zekâ aracı veya önemli açık kaynak proje; eğitim, sağlık, bilim, iş gücü veya toplum üzerindeki belirgin yapay zekâ etkisi.
+Okura yeni bilgi veren sıradan haber = okura yeni bilgi veren sıradan yapay zekâ haberi.
+Zayıf = küçük özellik güncellemesi, tanıtım kokan duyuru, etkinlik.
+Okura neredeyse hiçbir şey söylemiyor = liste, rehber, yorum.
+Yüksek düzeyler yalnız okurun gerçekten bilmesi gereken haberlere verilir. Emin değilsen düşük düzeyi seç.`;
+
+export const PUAN_SURUMU = 2;
+export const PUAN_SORUSU = (baslik) => `Haber başlığı: ${soruMetni(baslik)}
+Bu haberin JEN DUME okuru için haber değeri hangi düzeyde?`;
+
 /**
- * Önbellekli puanlama: önceki turlarda puanlanmış olay (kayit[anahtar] = { puan, olcek: 100, zaman }) yeniden sorulmaz.
- * Eski 0–5 ölçekli kayıtlar (olcek yok) yok sayılır, yeniden puanlanır.
- * Döner: basliklar ile hizalı puan dizisi; yeni puanlar kayda yazılır. Bir parça cevapsız kalırsa null; modelin puanlamadığı
+ * Önbellekli puanlama: önceki turlarda puanlanmış olay (kayit[anahtar] = { puan, olcek: 100, surum: 2, kaynak, zaman }) yeniden sorulmaz.
+ * Eski 0–5 ölçekli (olcek yok) ve eski sürümlü (surum yok ya da farklı) kayıtlar yok sayılır, yeniden puanlanır.
+ * Önce Decisions API (karar; GEMINI_API_KEY varsa ve GEMINI_KARAR=0 değilse), cevap alınamayan (undefined) başlıklar Flash-Lite'a (kall) gider;
+ * karar'ın "cevapsız" (null) dediği başlık null kalır ve kayda yazılmaz, Flash'a sorulmaz.
+ * Döner: basliklar ile hizalı puan dizisi; yeni puanlar kayda yazılır. Flash yolunda bir parça cevapsız kalırsa null; modelin puanlamadığı
  * başlığın puanı null kalır ve kayda yazılmaz (sonraki turda yeniden sorulur).
  */
-export async function onbellekliPuanla(basliklar, anahtarlar, kayit, { kall = gemini, parca = 60, zaman = new Date().toISOString() } = {}) {
-  const puan = anahtarlar.map((k) => (kayit[k]?.olcek === OLCEK ? kayit[k].puan : undefined));
+export async function onbellekliPuanla(basliklar, anahtarlar, kayit, { kall = gemini, parca = 60, zaman = new Date().toISOString(), karar = puanla, env = process.env } = {}) {
+  const gecerli = (k) => kayit[k]?.olcek === OLCEK && kayit[k]?.surum === PUAN_SURUMU;
+  const puan = anahtarlar.map((k) => (gecerli(k) ? kayit[k].puan : undefined));
   const sor = puan.map((p, i) => (p === undefined ? i : -1)).filter((i) => i >= 0);
-  for (let i = 0; i < sor.length; i += parca) {
-    const dilim = sor.slice(i, i + parca);
+  const yaz = (n, p, kaynak) => {
+    puan[n] = p;
+    kayit[anahtarlar[n]] = { puan: p, olcek: OLCEK, surum: PUAN_SURUMU, kaynak, zaman };
+  };
+  let flasha = sor;
+  if (sor.length && kararAcik(env)) {
+    const sonuc = await karar({ yonerge: PUAN_YONERGESI, metinler: sor.map((n) => basliklar[n]), bantlar: BANTLAR, soru: PUAN_SORUSU, amac: 'yazar/puan', env });
+    flasha = [];
+    sor.forEach((n, j) => {
+      if (sonuc[j] === undefined) flasha.push(n); // parça başarısız: yedek yol
+      else if (sonuc[j] === null) puan[n] = null; // cevapsız: puansız (null), yazılmaz
+      else yaz(n, sonuc[j], 'karar');
+    });
+  }
+  for (let i = 0; i < flasha.length; i += parca) {
+    const dilim = flasha.slice(i, i + parca);
     const sonuc = await onEle(dilim.map((n) => basliklar[n]), { kall });
     if (sonuc === null) return null;
     sonuc.forEach((p, j) => {
       if (p === null) return;
-      puan[dilim[j]] = p;
-      kayit[anahtarlar[dilim[j]]] = { puan: p, olcek: OLCEK, zaman };
+      yaz(dilim[j], p, 'flash');
     });
   }
   return puan;

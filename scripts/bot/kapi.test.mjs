@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { acilDurdurma, derlemeStandardi, haberStandardi, puanKapisi } from './kapi.mjs';
 import { havuzOlayi, havuzuIsle } from './havuz.mjs';
 import { kirmiziKayit, motorKaydet, motorKimlik, sariKayit } from './motor.mjs';
-import { onEle } from './yazar.mjs';
+import { onEle, esikBul, MIN_DEGER } from './yazar.mjs';
 
 const BU = path.dirname(fileURLToPath(import.meta.url));
 const temiz = (govde = 'The company released a new language model and published its benchmark results.') => ({
@@ -197,6 +197,18 @@ test('puanKapisi: puansız kalan olay bekler, eşik altı düşer, eşik üstü 
   assert.deepEqual(k.gecen, ['a', 'd']);
   assert.deepEqual(k.bekleyen, ['b']);
   assert.deepEqual(k.dusen, [{ g: 'c', puan: 20 }]);
+});
+
+test('puanKapisi: kaynağa göre eşik — Decisions 55 geçer, Flash 55 düşer; env {} eski davranış', async () => {
+  const kaynak = { a: 'karar', b: 'flash', c: undefined };
+  const k = await puanKapisi(['a', 'b', 'c'], async () => [55, 55, 55], (g) => esikBul(kaynak[g]));
+  assert.deepEqual(k.gecen, ['a']);
+  assert.deepEqual(k.dusen.map((d) => d.g), ['b', 'c']);
+  // Yedek yol: yalnız Flash kayıtları → eşik 70, bugünkü davranış
+  const e = await puanKapisi(['a', 'b'], async () => [69, 70], (g) => esikBul('flash'));
+  assert.deepEqual(e.gecen, ['b']);
+  assert.equal(esikBul('karar'), 50);
+  assert.equal(esikBul(undefined), MIN_DEGER);
 });
 
 test('onEle: modelin atladığı başlık eşik puanı almaz (null)', async () => {
