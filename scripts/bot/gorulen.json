@@ -1,38 +1,5 @@
 {
   "gorulen": {
-    "kd4ca61:30531cbd509c4330": "2026-11-05T21:50:50.749Z",
-    "k9f3ec7:85eb2c064481f2d2": "2026-11-05T21:50:50.749Z",
-    "k74f74a:366606bacf44ccbc": "2026-11-05T21:50:50.749Z",
-    "k59b8ca:c1bf400df02b7d23": "2026-11-05T21:50:50.749Z",
-    "aws-ml:376dbe736a2397bd4acc4f174380565d54b0823b": "2026-11-05T21:50:50.749Z",
-    "k74f74a:274dcdb196c4f701": "2026-11-05T21:50:50.749Z",
-    "k09feb3:cf4d91dec189296d": "2026-11-05T21:50:50.749Z",
-    "k12b4a6:59c1d16e6ed42f8a": "2026-11-05T21:50:50.749Z",
-    "k74f74a:d089c213d277114d": "2026-11-05T21:50:50.749Z",
-    "ke6dccd:1b49622b8f8c231a": "2026-11-05T21:50:50.749Z",
-    "k4f0fb7:8750d3d78a33be9c": "2026-11-05T21:50:50.749Z",
-    "k9f3ec7:4e658067f2bcb3cc": "2026-11-05T21:50:50.749Z",
-    "k3595c8:58aaf3facf208a27": "2026-11-05T21:50:50.749Z",
-    "k2d427e:bfd3f0b21b7d7330": "2026-11-05T21:50:50.749Z",
-    "k2d427e:1ba7ef584853f832": "2026-11-05T21:50:50.749Z",
-    "k2e841d:f2281e1d7c4e9e69": "2026-11-05T21:50:50.749Z",
-    "k74f74a:77d5f63ed546b267": "2026-11-05T21:50:50.749Z",
-    "kea595f:af671a8cd325f50f": "2026-11-05T21:50:50.749Z",
-    "k8601e1:799870d9041406bc": "2026-11-05T21:50:50.749Z",
-    "k2d427e:d3812708f952b979": "2026-11-05T21:50:50.749Z",
-    "k2e841d:90ac306244fd69c6": "2026-11-05T21:50:50.749Z",
-    "ke6dccd:38d9e47d816c8347": "2026-11-05T21:50:50.749Z",
-    "k2d427e:3b93488aa9ea4bb2": "2026-11-05T21:50:50.749Z",
-    "k2e841d:6c9e7d4dc9bdeb68": "2026-11-05T21:50:50.749Z",
-    "k2e841d:10b973da0bd0b732": "2026-11-05T21:50:50.749Z",
-    "k2d427e:514dfbd5b8141617": "2026-11-05T21:50:50.749Z",
-    "k2d427e:cfc5ebda57d89590": "2026-11-05T21:50:50.749Z",
-    "nvidia-blog:https://blogs.nvidia.com/?p=99689": "2026-11-05T21:50:50.749Z",
-    "kad5125:a762d97d376a185e": "2026-11-05T21:50:50.749Z",
-    "k78637d:ab1e31771b2b1ff3": "2026-11-05T21:50:50.749Z",
-    "k2d427e:f4eb39e4d6318441": "2026-11-05T21:50:50.749Z",
-    "k2d427e:caf1417d4f70eb5f": "2026-11-05T21:50:50.749Z",
-    "k78637d:0c57d804ed7f9475": "2026-11-05T21:50:50.749Z",
     "kea595f:c0773df46c474a15": "2026-11-06T03:50:49.594Z",
     "kaec085:376f9631babc7b13": "2026-11-06T03:50:49.594Z",
     "k59b8ca:3e40eda7c02753fc": "2026-11-06T03:50:49.594Z",
@@ -9966,7 +9933,22 @@
     "kea595f:3e21d9ada07ec632": "2026-12-05T19:50:54.067Z",
     "k8601e1:5442cd5ada4c0200": "2026-12-05T19:50:54.067Z",
     "kea595f:9fe32645f3d49e12": "2026-12-05T19:50:54.067Z",
-    "kea595f:7be025e1d5b99ad0": "2026-12-05T19:50:54.067Z"
+    "kea595f:7be025e1d5b99ad0": "2026-12-05T19:50:54.067Z",
+    "kd4ca61:2dfe5f57aad7d30f": "2026-12-05T21:50:54.495Z",
+    "k09feb3:92c272e68ce71ead": "2026-12-05T21:50:54.495Z",
+    "kb7f905:acc06c7d679638a2": "2026-12-05T21:50:54.495Z",
+    "k2e841d:4075ffd48f202ae5": "2026-12-05T21:50:54.495Z",
+    "k2e841d:5aabd0611a9c3729": "2026-12-05T21:50:54.495Z",
+    "k2e841d:66deff2e59b2ea85": "2026-12-05T21:50:54.495Z",
+    "k38ef42:4bb0ef9e91e3b609": "2026-12-05T21:50:54.495Z",
+    "k2e841d:6a35453101b54e77": "2026-12-05T21:50:54.495Z",
+    "k38ef42:f881c784ae91c629": "2026-12-05T21:50:54.495Z",
+    "k2e841d:9256eb9059166b5b": "2026-12-05T21:50:54.495Z",
+    "k2e841d:96eb686775f5df86": "2026-12-05T21:50:54.495Z",
+    "k38ef42:f447f628d6ed3410": "2026-12-05T21:50:54.495Z",
+    "k2e841d:5bf7aeb7bb164a2f": "2026-12-05T21:50:54.495Z",
+    "k09feb3:721d53aebf3a961b": "2026-12-05T21:50:54.495Z",
+    "kea595f:dea0caf24a8b5186": "2026-12-05T21:50:54.495Z"
   },
   "hatalar": {
     "kd9a613:6a07097c5decbbe9": {
@@ -10186,47 +10168,6 @@
     }
   },
   "ayrik": {
-    "haber:android-studio-rabbit-2-surumu-40-tan-fazla-kodlama-ajanina-destek-veriyor|k2e841d:f2281e1d7c4e9e69": "2026-11-05T21:50:50.749Z",
-    "haber:chatgpt-android-surumune-saglik-verisi-entegrasyonu-geliyor|k2d427e:3b93488aa9ea4bb2": "2026-11-05T21:50:50.749Z",
-    "haber:finans-liderleri-hong-kong-zirvesinde-yapay-zeka-risklerini-tartisti|k2d427e:514dfbd5b8141617": "2026-11-05T21:50:50.749Z",
-    "haber:anything-ve-lindy-gibi-girisimler-yapay-zeka-is-arkadaslari-donemini-baslatti|k2d427e:caf1417d4f70eb5f": "2026-11-05T21:50:50.749Z",
-    "haber:sirketler-yapay-zeka-harcamalarini-kisarken-donanim-piyasasinda-dengeler-degisiy|k2d427e:caf1417d4f70eb5f": "2026-11-05T21:50:50.749Z",
-    "haber:sirketler-yapay-zeka-yatirimlarindan-somut-finansal-getiri-elde-etmeye-basladi|k2d427e:caf1417d4f70eb5f": "2026-11-05T21:50:50.749Z",
-    "haber:chatgpt-android-surumune-saglik-verisi-entegrasyonu-geliyor|k9f3ec7:4e658067f2bcb3cc": "2026-11-05T21:50:50.749Z",
-    "haber:chatgpt-secim-dezenformasyonunu-onlemek-icin-karikaturlestirme-yontemini-devreye|k9f3ec7:4e658067f2bcb3cc": "2026-11-05T21:50:50.749Z",
-    "haber:chatgpt-teknik-destek-arayan-kullanicilari-gazetecilere-yonlendiriyor|k9f3ec7:4e658067f2bcb3cc": "2026-11-05T21:50:50.749Z",
-    "haber:secim-doneminde-yapay-zeka-sohbet-botlarina-guvenmek-risk-tasiyor|k3595c8:58aaf3facf208a27": "2026-11-05T21:50:50.749Z",
-    "haber:alphabet-amazon-meta-ve-microsoft-altyapi-harcamalarini-artiriyor|k2d427e:bfd3f0b21b7d7330": "2026-11-05T21:50:50.749Z",
-    "haber:avrupa-da-veri-merkezlerine-karsi-protestolar-duzenleniyor|k2d427e:bfd3f0b21b7d7330": "2026-11-05T21:50:50.749Z",
-    "haber:coreweave-ve-nebius-hisseleri-microsoft-harcamalarinin-gerisinde-kalmasiyla-dust|k2d427e:bfd3f0b21b7d7330": "2026-11-05T21:50:50.749Z",
-    "haber:tencent-konusmalari-aninda-ceviren-hy-simulmt-modelini-duyurdu|k78637d:0c57d804ed7f9475": "2026-11-05T21:50:50.749Z",
-    "haber:tencent-metin-komutlari-ve-kamera-hareketleriyle-calisan-hy-nomas-modelini-cikar|k78637d:0c57d804ed7f9475": "2026-11-05T21:50:50.749Z",
-    "haber:tencent-yeni-hy4-modelini-goruntu-isleme-ve-bilgisayar-kullanim-yetenekleriyle-t|k78637d:0c57d804ed7f9475": "2026-11-05T21:50:50.749Z",
-    "haber:agile-deliberation-oznel-gorsel-kavramlari-tanimlamayi-kolaylastiriyor|k2e841d:f2281e1d7c4e9e69": "2026-11-05T21:50:50.749Z",
-    "haber:alphabet-hisseleri-yapay-zeka-harcamalari-golgesinde-dustu|k2e841d:f2281e1d7c4e9e69": "2026-11-05T21:50:50.749Z",
-    "haber:box-icerik-arama-sistemini-nvidia-nin-nemotron-modeliyle-guclendiriyor|kad5125:a762d97d376a185e": "2026-11-05T21:50:50.749Z",
-    "haber:meta-ve-nvidia-hisseleri-yapay-zeka-finansman-endiseleriyle-geriledi|kad5125:a762d97d376a185e": "2026-11-05T21:50:50.749Z",
-    "haber:moonshot-ai-kimi-k3-1-pro-modeliyle-yapay-zeka-pazarinda-zirveyi-zorluyor|kad5125:a762d97d376a185e": "2026-11-05T21:50:50.749Z",
-    "haber:steam-platformuna-yuklenen-her-iki-oyundan-birinde-yapay-zeka-imzasi-var|kea595f:af671a8cd325f50f": "2026-11-05T21:50:50.749Z",
-    "haber:valve-yapay-zeka-oyunlari-taskini-sonrasi-steam-inceleme-kurallarini-guncelledi|kea595f:af671a8cd325f50f": "2026-11-05T21:50:50.749Z",
-    "haber:abd-secimlerinde-veri-merkezi-karsiti-tasarilar-secmenlerden-buyuk-destek-gordu|k8601e1:799870d9041406bc": "2026-11-05T21:50:50.749Z",
-    "haber:kevin-roose-yapay-zeka-yarisini-anlatan-the-agi-chronicles-kitabini-yayimladi|k8601e1:799870d9041406bc": "2026-11-05T21:50:50.749Z",
-    "haber:anglia-ruskin-universitesi-arastirmacilari-yapay-zeka-yonetisimi-icin-yeni-bir-c|k2d427e:d3812708f952b979": "2026-11-05T21:50:50.749Z",
-    "haber:remote-ust-yoneticisi-job-van-der-voort-yapay-zeka-sirketlerinin-veri-etiketleme|k2d427e:d3812708f952b979": "2026-11-05T21:50:50.749Z",
-    "haber:dream-insaat-sektorunu-otomatize-etmek-icin-17-milyon-dolar-yatirim-aldi|k78637d:ab1e31771b2b1ff3": "2026-11-05T21:50:50.749Z",
-    "haber:entire-yazilim-gelistirme-platformunu-yapay-zeka-ajanlari-icin-duyurdu|k78637d:ab1e31771b2b1ff3": "2026-11-05T21:50:50.749Z",
-    "haber:openai-ulusal-guvenlik-modernizasyonu-icin-dan-driscoll-u-kadrosuna-katti|k78637d:ab1e31771b2b1ff3": "2026-11-05T21:50:50.749Z",
-    "haber:nvidia-bellek-duvarini-asmak-icin-tam-yigin-tasarim-stratejisini-duyurdu|k2d427e:cfc5ebda57d89590": "2026-11-05T21:50:50.749Z",
-    "haber:nvidia-isletme-verilerini-guvenilir-kilan-acik-kaynakli-auto-ontology-aracini-du|k2d427e:cfc5ebda57d89590": "2026-11-05T21:50:50.749Z",
-    "haber:nvidia-omniverse-platformu-yapay-zeka-ajanlariyla-dijital-ikiz-uretimini-hizland|k2d427e:cfc5ebda57d89590": "2026-11-05T21:50:50.749Z",
-    "haber:midstream-health-saglik-finans-operasyonlarini-optimize-etmek-icin-20-milyon-dol|k2d427e:3b93488aa9ea4bb2": "2026-11-05T21:50:50.749Z",
-    "haber:vera-adli-yapay-zeka-sistemi-insani-yardim-calismalarini-hizlandiriyor|nvidia-blog:https://blogs.nvidia.com/?p=99689": "2026-11-05T21:50:50.749Z",
-    "haber:vera-platforms-bulut-altyapisi-yonetimi-icin-yapay-zeka-ajanlarini-guvenli-kiliy|nvidia-blog:https://blogs.nvidia.com/?p=99689": "2026-11-05T21:50:50.749Z",
-    "haber:apollo-global-management-analizi-buyuk-teknoloji-disindaki-sirketlerin-henuz-yap|k2e841d:6c9e7d4dc9bdeb68": "2026-11-05T21:50:50.749Z",
-    "haber:federal-is-garantisi-onerisi-yapay-zeka-issizligine-karsi-gundemde|k2d427e:514dfbd5b8141617": "2026-11-05T21:50:50.749Z",
-    "haber:nvidia-bellek-duvarini-asmak-icin-tam-yigin-tasarim-stratejisini-duyurdu|k2d427e:514dfbd5b8141617": "2026-11-05T21:50:50.749Z",
-    "k8601e1:799870d9041406bc|k9f3ec7:4e658067f2bcb3cc": "2026-11-05T21:50:50.749Z",
-    "k2d427e:514dfbd5b8141617|k2d427e:cfc5ebda57d89590": "2026-11-05T21:50:50.749Z",
     "haber:apple-creator-studio-yeni-yapay-zeka-asistanlariyla-genisliyor|k38ef42:e822ef9a4edbc7f9": "2026-11-06T03:50:49.594Z",
     "haber:apple-homeview-ultra-robotunun-cikisi-2028-yilina-ertelendi|k38ef42:e822ef9a4edbc7f9": "2026-11-06T03:50:49.594Z",
     "haber:apple-intelligence-cin-de-4-kasim-da-gelistirici-testine-aciliyor|k38ef42:e822ef9a4edbc7f9": "2026-11-06T03:50:49.594Z",
@@ -24459,10 +24400,22 @@
     "haber:cerebras-ve-nvidia-yapay-zeka-ajanlarini-hizlandirmak-icin-is-birligi-yapti|kea595f:3e21d9ada07ec632": "2026-12-05T19:50:54.067Z",
     "haber:cinli-teknoloji-devleri-abd-kisitlamalari-sonrasi-yerli-cip-ureticilerine-yoneli|kea595f:3e21d9ada07ec632": "2026-12-05T19:50:54.067Z",
     "k2e841d:059e87eab78d7c21|k8601e1:5442cd5ada4c0200": "2026-12-05T19:50:54.067Z",
-    "k2e841d:c7df5d0334d06bdb|kea595f:3e21d9ada07ec632": "2026-12-05T19:50:54.067Z"
+    "k2e841d:c7df5d0334d06bdb|kea595f:3e21d9ada07ec632": "2026-12-05T19:50:54.067Z",
+    "haber:anthropic-ve-openai-yoneticileri-super-zeka-kontrolu-konusunda-uyardi|kb7f905:acc06c7d679638a2": "2026-12-05T21:50:54.495Z",
+    "haber:matematik-dunyasi-yapay-zekanin-cozumleri-karsisinda-sarsildi|kb7f905:acc06c7d679638a2": "2026-12-05T21:50:54.495Z",
+    "haber:openai-android-uygulamasina-telefon-kontrolu-ve-asistan-ozellikleri-getiriyor|k2e841d:5aabd0611a9c3729": "2026-12-05T21:50:54.495Z",
+    "haber:alisveris-uygulamalari-yapay-zeka-entegrasyonuyla-guvenlik-risklerini-artiriyor|k2e841d:66deff2e59b2ea85": "2026-12-05T21:50:54.495Z",
+    "haber:apple-siri-yapay-zekasini-guncel-haberlerle-guclendirmek-icin-lisans-anlasmalari|k2e841d:66deff2e59b2ea85": "2026-12-05T21:50:54.495Z",
+    "haber:apple-watch-yeni-ozellikleri-ile-cevredeki-konusmalari-kaydediyor|k2e841d:66deff2e59b2ea85": "2026-12-05T21:50:54.495Z",
+    "haber:odyssey-robotik-dunyasinda-dunya-modelleri-ile-genel-zekayi-hedefliyor|k38ef42:4bb0ef9e91e3b609": "2026-12-05T21:50:54.495Z",
+    "haber:apple-intelligence-modellerinin-iphone-cihazlarindaki-depolama-alani-yuku-belli|k2e841d:9256eb9059166b5b": "2026-12-05T21:50:54.495Z",
+    "haber:deepseek-v4-pro-yapay-zeka-modeli-icin-dis-guvenlik-testi-yaptirdi|k2e841d:9256eb9059166b5b": "2026-12-05T21:50:54.495Z",
+    "haber:openai-ve-apple-arasinda-ticari-sir-davasi-buyuyor|k2e841d:9256eb9059166b5b": "2026-12-05T21:50:54.495Z",
+    "haber:amazon-1-1-trilyon-parametreli-acik-agirlikli-kodlama-modeli-ergo-yu-duyurdu|k2e841d:5bf7aeb7bb164a2f": "2026-12-05T21:50:54.495Z",
+    "haber:amazon-anthropic-claude-modellerini-sirketlerin-veri-merkezlerine-tasiyor|k2e841d:5bf7aeb7bb164a2f": "2026-12-05T21:50:54.495Z",
+    "haber:amazon-cto-su-werner-vogels-2027-ve-sonrasi-icin-yapay-zeka-ongorulerini-aciklad|k2e841d:5bf7aeb7bb164a2f": "2026-12-05T21:50:54.495Z"
   },
   "ayni": {
-    "k2d427e:cfc5ebda57d89590|nvidia-blog:https://blogs.nvidia.com/?p=99689": "2026-11-05T21:50:50.749Z",
     "k2d427e:3c26a06bff839aac|k59b8ca:01cab8a04f359447": "2026-11-06T03:50:49.594Z",
     "k59b8ca:01cab8a04f359447|kb7f905:d0acaafaea01a115": "2026-11-06T03:50:49.594Z",
     "k2d427e:ba1231f8fab90a23|kb7f905:6529f3420a8a7358": "2026-11-06T07:50:49.694Z",
@@ -25151,7 +25104,8 @@
     "haber:walmart-ve-abd-perakende-sektorunde-yapay-zeka-tabanli-gozetim-tartismalari-buyu|k2e841d:b3293ae34fa0f209": "2026-12-05T15:50:54.053Z",
     "k74f74a:06869ee95a1b409b|kb7f905:da585bbc6935d696": "2026-12-05T17:50:53.100Z",
     "haber:anthropic-ve-openai-sifrelemede-bulunan-zayifliklar-icin-ortak-aciklama-yapti|kd9a613:b7a71707af1fa09a": "2026-12-05T19:50:54.067Z",
-    "haber:youtube-tamamen-yapay-zeka-uretimi-muziklerin-abonelik-gelirlerini-kesti|kea595f:42a227391ae950ce": "2026-12-05T19:50:54.067Z"
+    "haber:youtube-tamamen-yapay-zeka-uretimi-muziklerin-abonelik-gelirlerini-kesti|kea595f:42a227391ae950ce": "2026-12-05T19:50:54.067Z",
+    "haber:anthropic-ve-openai-sifrelemede-bulunan-zayifliklar-icin-ortak-aciklama-yapti|kb7f905:acc06c7d679638a2": "2026-12-05T21:50:54.495Z"
   },
   "puan": {
     "k59b8ca:b7e1dfef48facb12": {
@@ -32993,57 +32947,93 @@
       "puan": 0,
       "olcek": 100,
       "zaman": "2026-12-05T19:50:54.067Z"
+    },
+    "k2e841d:4075ffd48f202ae5": {
+      "puan": 1,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k2e841d:5aabd0611a9c3729": {
+      "puan": 0,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k2e841d:66deff2e59b2ea85": {
+      "puan": 5,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k38ef42:4bb0ef9e91e3b609": {
+      "puan": 0,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k2e841d:6a35453101b54e77": {
+      "puan": 2,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k38ef42:f881c784ae91c629": {
+      "puan": 11,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k2e841d:9256eb9059166b5b": {
+      "puan": 1,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k2e841d:96eb686775f5df86": {
+      "puan": 2,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "kea595f:dea0caf24a8b5186": {
+      "puan": 53,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k38ef42:f447f628d6ed3410": {
+      "puan": 0,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k09feb3:721d53aebf3a961b": {
+      "puan": 58,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
+    },
+    "k2e841d:5bf7aeb7bb164a2f": {
+      "puan": 7,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-05T21:50:54.495Z"
     }
   },
   "yayinlanan": {
-    "google-yeni-ses-modelleri-gemini-4-live-ve-gemini-4-live-translate-i-duyurdu": {
-      "zaman": "2026-12-02T19:50:58.025Z",
-      "basliklarSifreli": "v1.4wg9+xB/tUrXojzP.IbktfSgnBsWa/f39GT6Iz8djd2r2TSDCYAGKSGIbc/c/KepkifgVDl0c8wAm4K9SiMyZdQBeS9by2QoaGJrl0xxq4l79FfrNhaUmY5LZPIcccYvhJynaMobhP/Wwk53C2MMLXhRjxpXx62mPAuYTQx8QhfeWzL0mqRykZWXEsdTzgJ327nTYvLAe+tAsokgTpZhze3sCnW1OAl2NSazse7C511QklQTz/JohLYaRVznEXu2XkTAnNg=="
-    },
-    "perplexity-otonom-yapay-zeka-siber-saldirisini-engelledi": {
-      "zaman": "2026-12-02T19:50:58.025Z",
-      "basliklarSifreli": "v1.0jjB88fPXB8nUBZI.cDQcFQ93S1PPPIgvUydIfpcGmGHtLKpuOPBA3UUVDfkmtyV8K5zMQkOHWPZFu5yhm4xb/kjpm+0UfLFSbJg+RXgplu3b45T9+iqo6Lh2xEX9SDSw"
-    },
-    "motional-surucusuz-robot-taksi-hizmetini-las-vegas-ta-baslatti": {
-      "zaman": "2026-12-02T19:50:58.025Z",
-      "basliklarSifreli": "v1.zNNWKGtgOcG0u3kv.MaX32cugoGN8r+VBcPaVQK65aSTcE9TXy4QPN7mx3FoHhgLehDzn2NYuLNfd/rexHmIj0+PWZynSYD6gFsc/gTgV1/sQT7sTcWrQAzpqtU0Fu5dr1+qqOw=="
-    },
-    "novarc-ve-valstad-gemi-insasi-icin-yapay-zekali-kaynak-robotlarinda-guc-birligi": {
-      "zaman": "2026-12-02T19:50:58.025Z",
-      "basliklarSifreli": "v1.8UkYLxq8rZ1lv3qw.1kKrobuQ5XgZCZLzLl05dJ0rjH8FsiNEvH8zx4beoWJ8Pv6h3fHBKvjZA4tVJmieAVxngAxWuiFMlG4s79WJVpBqtA9Znq0g3S4dpURYad3uXbr8lFS75/3iua2rt/DdVFl5B0HFDmfFXBqhcGg1Mo9MAH8Jsw3TNQzpUVecpYeTwXNhB/YaJyiPI34+8gMVQnDWuF0IIph90y1B6Llrnw7NBg=="
-    },
-    "playtika-yapay-zeka-ajanlari-ve-araclari-nedeniyle-is-gucunun-15-ini-azaltiyor": {
-      "zaman": "2026-12-02T19:50:58.025Z",
-      "basliklarSifreli": "v1.i2lTjkISuWFIWM7k.3U6n1sWtRpt8GJpknLITLUBwIPSfVQj5HmYTxv/zqTS50haAQ7oW0nggLiO8NtVtK7YvaxaOZ3LX6knwKHh3kEWBIk94d5UX/GQgdKOyuJAiZ6LM"
-    },
-    "ibm-arastirmasi-sirket-finans-yoneticilerinin-yapay-zeka-stratejilerindeki-lider": {
-      "zaman": "2026-12-02T19:50:58.025Z",
-      "basliklarSifreli": "v1.dkCjtc2NllXlIBj5.E0sCvQtO+tFZXT6KKr/RKL0mKTyS0Q7glkcVfYqjPDRF4lUBWbAbNKZ2nMXN9oh+hFtyQFe12O9dlJnzd9RXR29yZco0kixcBilbCQ225pFtiIg="
-    },
-    "anthropic-yapay-zeka-kullaniminin-insan-psikolojisine-etkisini-inceledi": {
-      "zaman": "2026-12-02T19:50:58.025Z",
-      "basliklarSifreli": "v1.RpDgVA8eLuiMhYVb.d4CNbiFrm9FZeHT1fEKsMQhNIoKrVMhtpx4W1AYRkI5zaWL8tyx8AI7QPFTscvhk/PiUEF0KPJv5D3JGq8pn5ddhq2YceHi1LMPBvyMpJD3pGqrkM9I6r1nuIR8nGC9EW5fGITm7IvSPZLUuwDuuDFOYZema4nShP1XkeDRP05RgnwPUmnQTqKMyC9IUlk4phbzFbb3QAcPbV9rRiWt+"
-    },
-    "openai-yeni-yatirim-turunda-hedefledigi-fonu-toplamakta-zorlaniyor": {
-      "zaman": "2026-12-02T21:50:54.189Z",
-      "basliklarSifreli": "v1.BHolqGXBdQKC+En/.ebEJ1B5hLF28fSlHbBHivrU60l8tOekIQo6wFVrJcSRAWYcT7/W+qSfJbzbjSlJf1K0kJ7xXggaQO1mxVl0h"
-    },
-    "nvidia-ceo-su-jensen-huang-abd-kongresi-nde-cin-e-cip-sevk-edildigini-kabul-etti": {
-      "zaman": "2026-12-02T21:50:54.189Z",
-      "basliklarSifreli": "v1.Vwho2J+Zxq5gVpuj.UtK/3W6ZOtlTp/cxEMWrd8mHBZ5Cx23RrE5Mo4A2Q6IUrbMU75sv4XiHLsHWMP6yDpuFXnKmLwXTOYFSgTbOYgRURQHTb4igo1Tid7y9t64aY+LyDXrF"
-    },
-    "anthropic-modeli-kuantum-sonrasi-sifreleme-matematigini-cozdu": {
-      "zaman": "2026-12-02T21:50:54.189Z",
-      "basliklarSifreli": "v1.QvftAW+AtbMRKVTr.CiUwgpT5x5UoZouZqbywY6IhXw7HqlE94ZHaQOxeH19FMUEUPSxb3Lg6YVhO5tK3UnjYEHOc9NB9shI+PA0fzgrhKhp8wup6hO9FpaBXvgZo15XRw6LCdMq8nVBAmQ=="
-    },
-    "lumina-foundation-ve-gallup-arastirmasi-yapay-zekanin-giris-seviyesi-istihdami-a": {
-      "zaman": "2026-12-02T21:50:54.189Z",
-      "basliklarSifreli": "v1.hHZfyKLbUCQ1vvm7./lndlO0VAw9wpZYVU6F3NFiqdSN9tRR3qXUIzPogTn1Fe+ioMDTLAukZQlvtajsKMyBAlA7nGoOEMASaW6gdmOQEZP6Z5ZpylK09xFIq2gU5f2C9QJm+jy8tlGay7JQ="
-    },
-    "calisanlarin-25-i-yapay-zekanin-trafik-etkisi-nedeniyle-isten-cikariliyor": {
-      "zaman": "2026-12-02T21:50:54.189Z",
-      "basliklarSifreli": "v1.JhSxBrRj+q6nrrtf.Y7cbEockjjJwCz4aX4zaH/ZEIVrFSrMUrrFbAXcmPU44jnQ3S78ZG2eBTagX/Pl1tqw38zFhPP2+d5CdWIMOBlUZDr5/pYF+EbhFZHLrygLhuILUrPSZyjFWElUr"
-    },
     "openai-ve-spacex-yeni-anlasmayla-cursor-erisim-kisitlamasini-kaldirdi": {
       "zaman": "2026-12-03T03:50:50.559Z",
       "basliklarSifreli": "v1.MCPaPI5VMLGBEg5g.BDc6/P1uXCv81QvAiKz0fY2qGptQ3J/vw0UXurRPyByIvKEdEOsc7dUppldQw4gP/YgwEOkzJKr9pwUn1wDD9kXglDe9a4HVyaH0Xg=="
@@ -33418,53 +33408,15 @@
     }
   ],
   "taranan": {
-    "k9f3ec7:85eb2c064481f2d2": "2026-11-05T21:40:36.000Z",
-    "k9f3ec7:4e658067f2bcb3cc": "2026-11-05T21:39:40.000Z",
-    "k3595c8:58aaf3facf208a27": "2026-11-05T21:37:18.000Z",
-    "k09feb3:cf4d91dec189296d": "2026-11-05T20:36:25.000Z",
-    "kea595f:af671a8cd325f50f": "2026-11-05T20:50:17.000Z",
-    "k78637d:0c57d804ed7f9475": "2026-11-05T21:17:00.000Z",
-    "k78637d:ab1e31771b2b1ff3": "2026-11-05T20:34:00.000Z",
-    "k12b4a6:59c1d16e6ed42f8a": "2026-11-05T20:10:00.000Z",
-    "kad5125:a762d97d376a185e": "2026-11-05T20:55:38.000Z",
-    "k2d427e:caf1417d4f70eb5f": "2026-11-05T21:42:05.000Z",
-    "k2d427e:bfd3f0b21b7d7330": "2026-11-05T21:27:03.000Z",
-    "k2d427e:1ba7ef584853f832": "2026-11-05T21:15:08.000Z",
-    "k2d427e:d3812708f952b979": "2026-11-05T20:44:44.000Z",
-    "k2d427e:f4eb39e4d6318441": "2026-11-05T20:42:06.000Z",
-    "k2d427e:cfc5ebda57d89590": "2026-11-05T20:24:03.000Z",
-    "k2d427e:3b93488aa9ea4bb2": "2026-11-05T20:14:02.000Z",
-    "k2d427e:514dfbd5b8141617": "2026-11-05T19:52:01.000Z",
-    "k74f74a:366606bacf44ccbc": "2026-11-05T21:12:34.000Z",
-    "k74f74a:77d5f63ed546b267": "2026-11-05T20:58:32.000Z",
-    "k74f74a:274dcdb196c4f701": "2026-11-05T20:39:47.000Z",
-    "k74f74a:d089c213d277114d": "2026-11-05T20:03:21.000Z",
-    "k2e841d:f2281e1d7c4e9e69": "2026-11-05T21:01:28.000Z",
-    "k2e841d:90ac306244fd69c6": "2026-11-05T20:33:13.000Z",
-    "k2e841d:6c9e7d4dc9bdeb68": "2026-11-05T19:58:23.000Z",
-    "k2e841d:10b973da0bd0b732": "2026-11-05T19:52:39.000Z",
-    "kd4ca61:30531cbd509c4330": "2026-11-05T21:43:33.000Z",
-    "ke6dccd:38d9e47d816c8347": "2026-11-05T20:31:50.000Z",
-    "ke6dccd:1b49622b8f8c231a": "2026-11-05T20:00:00.000Z",
-    "k8601e1:799870d9041406bc": "2026-11-05T20:49:04.000Z",
-    "nvidia-blog:https://blogs.nvidia.com/?p=99689": "2026-11-05T20:00:41.000Z",
-    "aws-ml:376dbe736a2397bd4acc4f174380565d54b0823b": "2026-11-05T21:04:24.000Z",
     "kb7f905:d0acaafaea01a115": "2026-11-05T22:40:55.000Z",
     "k59b8ca:7268d9baca0f9927": "2026-11-06T00:37:56.000Z",
     "k59b8ca:01cab8a04f359447": "2026-11-06T00:06:12.000Z",
     "k59b8ca:3e40eda7c02753fc": "2026-11-05T22:26:50.000Z",
     "kaec085:376f9631babc7b13": "2026-11-05T22:58:21.000Z",
-    "kaec085:65cae1c759d1660f": "2026-11-05T21:33:00.000Z",
     "kea595f:c0773df46c474a15": "2026-11-06T03:20:00.000Z",
     "kea595f:63c4f50f02aa328a": "2026-11-05T23:17:53.000Z",
     "kea595f:c806457a575b92d5": "2026-11-05T22:25:00.000Z",
     "k38ef42:e822ef9a4edbc7f9": "2026-11-06T03:50:00.000Z",
-    "k38ef42:52b347cd769d7624": "2026-11-05T20:55:00.000Z",
-    "k38ef42:e00869bf1f54ae85": "2026-11-05T20:43:00.000Z",
-    "k38ef42:b2f8a119c3640766": "2026-11-05T20:32:00.000Z",
-    "k38ef42:2d350f1fcdb2f2e9": "2026-11-05T20:20:00.000Z",
-    "k38ef42:6eccc24cb264fc63": "2026-11-05T20:11:00.000Z",
-    "k38ef42:a5900eceabb07008": "2026-11-05T19:59:00.000Z",
     "k39a0e6:d9b4560f6f3be4ac": "2026-11-06T02:40:02.000Z",
     "k2d427e:bd99eb62f6fe3c47": "2026-11-06T02:13:02.000Z",
     "k2d427e:20472509cd239632": "2026-11-06T01:40:03.000Z",
@@ -33476,13 +33428,11 @@
     "k2d427e:c703d4caa2365e6c": "2026-11-05T21:52:02.000Z",
     "k74f74a:311e144a0f7fb49d": "2026-11-05T21:56:04.000Z",
     "k2e841d:b68f33b1ec4a7fd2": "2026-11-05T22:10:09.000Z",
-    "k2e841d:1bcb6325194a5792": "2026-11-05T21:39:22.000Z",
     "kd4ca61:3155b9e53af24341": "2026-11-06T02:40:15.000Z",
     "kd4ca61:6d2ecf00918bbcd7": "2026-11-05T23:25:04.000Z",
     "kd4ca61:dd5a388b93de9674": "2026-11-05T23:17:51.000Z",
     "kd4ca61:54e5f7ee8e16d108": "2026-11-05T23:25:02.000Z",
     "kd4ca61:8a87f325ba8cf6c8": "2026-11-05T23:39:32.000Z",
-    "openai:https://openai.com/index/cultfit-builds-with-codex": "2026-11-05T20:00:00.000Z",
     "k4f0fb7:72b17c1b6c935f02": "2026-11-06T05:30:00.000Z",
     "k4f0fb7:f4b421210c53ab1a": "2026-11-06T05:26:55.000Z",
     "k4f0fb7:8bd4567f8412f03a": "2026-11-06T05:00:00.000Z",
@@ -43380,6 +43330,21 @@
     "k2e841d:c07a46c19ef24fdb": "2026-12-05T18:15:00.000Z",
     "k2e841d:4a9aafb5cd7e4eee": "2026-12-05T18:00:00.000Z",
     "k8601e1:5442cd5ada4c0200": "2026-12-05T19:49:00.000Z",
-    "k8601e1:caa27893dbc9b1d6": "2026-12-05T18:49:00.000Z"
+    "k8601e1:caa27893dbc9b1d6": "2026-12-05T18:49:00.000Z",
+    "kb7f905:acc06c7d679638a2": "2026-12-05T20:22:40.000Z",
+    "k09feb3:92c272e68ce71ead": "2026-12-05T20:04:56.000Z",
+    "k09feb3:721d53aebf3a961b": "2026-12-05T20:00:14.000Z",
+    "kea595f:dea0caf24a8b5186": "2026-12-05T20:06:36.000Z",
+    "k38ef42:4bb0ef9e91e3b609": "2026-12-05T20:55:00.000Z",
+    "k38ef42:f881c784ae91c629": "2026-12-05T20:31:00.000Z",
+    "k38ef42:f447f628d6ed3410": "2026-12-05T20:03:00.000Z",
+    "k2e841d:4075ffd48f202ae5": "2026-12-05T21:30:00.000Z",
+    "k2e841d:5aabd0611a9c3729": "2026-12-05T21:15:00.000Z",
+    "k2e841d:66deff2e59b2ea85": "2026-12-05T21:00:00.000Z",
+    "k2e841d:6a35453101b54e77": "2026-12-05T20:45:00.000Z",
+    "k2e841d:9256eb9059166b5b": "2026-12-05T20:30:00.000Z",
+    "k2e841d:96eb686775f5df86": "2026-12-05T20:15:00.000Z",
+    "k2e841d:5bf7aeb7bb164a2f": "2026-12-05T20:00:00.000Z",
+    "kd4ca61:2dfe5f57aad7d30f": "2026-12-05T21:18:36.000Z"
   }
 }
