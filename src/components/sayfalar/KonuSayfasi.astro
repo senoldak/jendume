@@ -79,7 +79,7 @@ const crumbs = topicCrumbs(lang, konu, n, canonicalPath);
   }
 
   <div class="story-grid">
-    {posts.map((post) => <StoryCard post={post} lang={lang} />)}
+    {posts.map((post) => <StoryCard post={post} lang={lang} baslikSeviyesi={2} />)}
   </div>
 
   <Sayfalama lang={lang} current={n} last={page.lastPage} pagePath={(i) => pagePath(lang, i)} />

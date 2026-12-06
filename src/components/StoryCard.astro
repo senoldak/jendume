@@ -6,15 +6,18 @@ import type { Locale } from '../lib/site';
 interface Props {
   post: NewsEntry;
   lang: Locale;
+  // Başlık seviyesi: liste doğrudan sayfanın H1'inin altındaysa 2, bir H2 bölümünün içindeyse 3 (varsayılan).
+  baslikSeviyesi?: 2 | 3;
 }
 
-const { post, lang } = Astro.props;
+const { post, lang, baslikSeviyesi = 3 } = Astro.props;
+const Baslik = baslikSeviyesi === 2 ? 'h2' : 'h3';
 ---
 
 <article class="story">
-  <h3 class="story-title">
+  <Baslik class="story-title">
     <a href={getPostUrl(lang, post.id)}>{post.data.title}</a>
-  </h3>
+  </Baslik>
   <SignLine post={post} lang={lang} />
   <p class="story-desc">{post.data.description}</p>
 </article>

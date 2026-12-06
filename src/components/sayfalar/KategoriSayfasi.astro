@@ -77,7 +77,7 @@ const crumbs = categoryCrumbs(lang, slug, n, canonicalPath);
     posts.length > 0 ? (
       <div class="story-grid">
         {posts.map((post) => (
-          <StoryCard post={post} lang={lang} />
+          <StoryCard post={post} lang={lang} baslikSeviyesi={2} />
         ))}
       </div>
     ) : (
