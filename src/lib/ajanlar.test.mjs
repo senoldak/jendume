@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { AJANLAR, adimlar, insanOkumadi, kartMetinleri, olguSatiri, uretimTuru } from './ajanlar.mjs';
+import { diziKartMetni } from './yapayzeka-notu.mjs';
 
 const medya = { category: 'bilim', kaynakIzi: 'v1.x', kaynaklar: [] };
 const resmi = { category: 'yapay-zeka', kaynakIzi: 'v1.x', kaynaklar: [{ ad: 'Avrupa Komisyonu', url: 'https://example.eu' }], haberDegeri: 82 };
@@ -57,4 +58,14 @@ test('uretimTuru: dizi zinciri (analiz olsa da) zincir; elle yazılmış dizi ya
   const D = { kimlik: 'a', ad: 'Abc', sira: 1 };
   assert.equal(uretimTuru({ category: 'bilim', yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: D, kaynaklar: [] }), 'zincir');
   assert.equal(uretimTuru({ category: 'bilim', yaziTuru: 'analiz', dizi: D, kaynaklar: [] }), 'sahip');
+});
+
+test('kartMetinleri: dizi zincirinde açıklama onaylı dizi metni, adımlar aynı; elle yazılmış dizi yazısında değişmez', () => {
+  const D = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  const dz = { category: 'bilim', yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: D, kaynaklar: [] };
+  assert.equal(kartMetinleri(dz, 'tr').aciklama, diziKartMetni('tr'));
+  assert.equal(kartMetinleri(dz, 'en').aciklama, diziKartMetni('en'));
+  assert.equal(adimlar(dz).length, 10);
+  const duz = { category: 'bilim', uretim: 'yazi-isleri', kaynaklar: [] };
+  assert.notEqual(kartMetinleri(duz, 'tr').aciklama, diziKartMetni('tr'));
 });

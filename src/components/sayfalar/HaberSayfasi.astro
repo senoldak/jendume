@@ -25,7 +25,7 @@ import { konuVerisi } from '../../lib/rotalar';
 import { analizYolu, konuYolu, terimYolu, yazarYolu } from '../../lib/yollar.mjs';
 import { dizinlenir } from '../../lib/kalite.mjs';
 import { medyaKaynakli } from '../../lib/kaynak-satiri.mjs';
-import { analizMi, kisiYazariMi } from '../../lib/yazi-turu.mjs';
+import { analizMi, kisiYazariMi, yazarTuru } from '../../lib/yazi-turu.mjs';
 import { adimlar } from '../../lib/ajanlar.mjs';
 import { TERIMLER, terimGecisleri } from '../../lib/sozluk.mjs';
 import { imzaSatiri, yapayZekaNotu } from '../../lib/yapayzeka-notu.mjs';
@@ -96,6 +96,7 @@ const adres = abs(getPostUrl(lang, id));
 const not = yapayZekaNotu({ veri: post.data, dil: lang, baslik: post.data.title, adres });
 // "Bu haber nasıl hazırlandı" kartı olan yazıda eski yapay zekâ notu gösterilmez (kart aynı şeyi söyler).
 const kartVar = Boolean(adimlar(post.data));
+const imza = imzaSatiri(post.data, lang);
 // Sözlük kartı: metinde bağlanan terimlerin kısa tanımı (betik: src/scripts/haber-araclari.ts).
 const terimIdleri = new Set(terimGecisleri(post.body ?? '', lang, { yalnizBaglanan: true }).map((g: { id: string }) => g.id));
 const sozlukVeri = Object.fromEntries(
@@ -125,7 +126,7 @@ const medyaKaynaklari = post.data.kaynakAdlari.filter((k) => !resmiAdresler.has(
   imageHeight={KAPAK_Y}
   noindex={!indexable}
   ekMeta={dikeyKapak ? [{ name: 'linkedin-gorsel', content: dikeyKapak }] : []}
-  author={kisiYazariMi(post.data) ? SITE.author.name : SITE.displayName}
+  author={yazarTuru(post.data) === 'kisi' ? SITE.author.name : SITE.displayName}
   published={post.data.date}
   modified={post.data.updated ?? post.data.date}
   section={catTitle}
@@ -144,8 +145,8 @@ const medyaKaynaklari = post.data.kaynakAdlari.filter((k) => !resmiAdresler.has(
       <p class="article-deck">{post.data.description}</p>
       <div class="hn-meta">
         <span>
-          {imzaSatiri(post.data, lang) ? (
-            <><a href={yazarYolu(lang)} rel="author">{imzaSatiri(post.data, lang)}</a></>
+          {imza ? (
+            <><a href={yazarYolu(lang)}>{imza}</a></>
           ) : (
             <>
               {ui.byline}{' '}

@@ -48,3 +48,13 @@ test('kisiYazariMi: analiz, açıklayıcı ve referans kişi imzalı; haber ve b
   assert.equal(kisiYazariMi(undefined), false);
   assert.equal(kisiYazariMi(null), false);
 });
+
+test('yazarTuru: dizi zincirinde dizi (yazar kuruluş, Şenol Dak editör); elle yazılmış analiz kisi; öteki kurulus', async () => {
+  const { yazarTuru } = await import('./yazi-turu.mjs');
+  const D = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  assert.equal(yazarTuru({ yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: D }), 'dizi');
+  assert.equal(yazarTuru({ yaziTuru: 'analiz', dizi: D }), 'kisi');
+  assert.equal(yazarTuru({ yaziTuru: 'analiz', uretim: 'yazi-isleri' }), 'kisi');
+  assert.equal(yazarTuru({ yaziTuru: 'haber', uretim: 'yazi-isleri', dizi: D }), 'dizi');
+  assert.equal(yazarTuru({}), 'kurulus');
+});

@@ -90,6 +90,11 @@ export function notTuru(veri) {
   return veri?.uretim === ZINCIR_URETIMI ? 'zincir' : 'bot';
 }
 
+/** Dizi şeffaflık kartının onaylı metni (sayfadaki yapay zekâ notu ve "Nasıl hazırlandı" kartı aynı metni kullanır). */
+export function diziKartMetni(dil) {
+  return (METINLER[dil] ?? METINLER.tr).dizi;
+}
+
 /** Dizi bölümünün yazar satırı ("Editör: Şenol Dak"); dizi zinciri değilse null (sayfa bugünkü satırını kullanır). */
 export function imzaSatiri(veri, dil) {
   return diziZinciriMi(veri) ? (METINLER[dil] ?? METINLER.tr).imza : null;

@@ -2,6 +2,7 @@
 // Adlar, roller ve görünüm yayın odası sayfasıyla (src/scripts/yayin-odasi.mjs) aynıdır. Ajan adları otomatik adımların
 // adıdır, insan değildir. tidsrost src/lib/redaksjon.mjs'in jendume eşi.
 import { diziZinciriMi, kisiYazariMi } from './yazi-turu.mjs';
+import { diziKartMetni } from './yapayzeka-notu.mjs';
 
 const G = '#00924a', KG = '#00783d', AG = '#d3ecdd', TAS = '#a9ada2', KTAS = '#8b8f86', GRI = '#5a5d63', MUR = '#2d3135', BEYAZ = '#fdfdfb';
 
@@ -150,9 +151,11 @@ export function kartMetinleri(veri, dil) {
     ? `The ${kac.toLowerCase()} names below are the automated steps of the JEN DUME newsroom, not people.`
     : `Aşağıdaki ${kac.toLocaleLowerCase('tr')} ad, JEN DUME yayın odasındaki otomatik adımların adıdır, insan değildir.`;
   if (tur === 'zincir') {
-    return dil === 'en'
+    const dizi = diziZinciriMi(veri) ? { aciklama: diziKartMetni(dil) } : {};
+    const temel = dil === 'en'
       ? { kisa: `${kac} AI agents prepared it.`, aciklama: 'The automated editorial chain prepared the piece from official sources.', not: ortakNot, sorumluluk: ', journalist, publisher and editor, approved it before publication.' }
       : { kisa: `${kac} yapay zekâ ajanı hazırladı.`, aciklama: 'Yazıyı otomatik yazı işleri zinciri resmî kaynaklara dayanarak hazırladı.', not: ortakNot, sorumluluk: ', gazeteci, yayıncı ve editör, yayından önce onayladı.' };
+    return { ...temel, ...dizi };
   }
   const resmi = tur === 'bot-resmi';
   return dil === 'en'

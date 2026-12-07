@@ -25,3 +25,10 @@ export function kisiYazariMi(veri) {
 export function diziZinciriMi(veri) {
   return !!veri?.dizi && veri?.uretim === 'yazi-isleri';
 }
+
+// Yazarlık: 'kisi' (Şenol Dak yazar), 'dizi' (zincirin dizi bölümü: yazar kuruluş, Şenol Dak yalnız editör), 'kurulus'.
+// JSON-LD author/editor ve <meta name="author"> buna bakar.
+export function yazarTuru(veri) {
+  if (diziZinciriMi(veri)) return 'dizi';
+  return kisiYazariMi(veri) ? 'kisi' : 'kurulus';
+}
