@@ -69,3 +69,13 @@ test('yazarTuru: Şenol Dak yazar listelerine (yazar sayfası, etkinlik, RSS, ll
   ];
   assert.deepEqual(yazilar.filter((v) => yazarTuru(v) === 'kisi'), [{ yaziTuru: 'aciklayici' }]);
 });
+
+test('Analiz listesi süzgeci: analizMi ve yazarTuru kisi; zincirin dizi bölümü (analiz olsa da) girmez', async () => {
+  const { yazarTuru } = await import('./yazi-turu.mjs');
+  const D = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  const dizi = { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: D };
+  const duz = { yaziTuru: 'analiz', uretim: 'yazi-isleri' };
+  const elle = { yaziTuru: 'analiz', dizi: D };
+  const liste = [dizi, duz, elle].filter((v) => analizMi(v) && yazarTuru(v) === 'kisi');
+  assert.deepEqual(liste, [duz, elle]);
+});

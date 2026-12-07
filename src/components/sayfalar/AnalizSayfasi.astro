@@ -5,7 +5,7 @@ import Breadcrumb from '../../components/Breadcrumb.astro';
 import { SITE, otherLocale, type Locale } from '../../lib/site';
 import { abs, type Crumb } from '../../lib/seo';
 import { getPostUrl, getPublishedPosts } from '../../lib/news';
-import { analizMi } from '../../lib/yazi-turu.mjs';
+import { analizMi, yazarTuru } from '../../lib/yazi-turu.mjs';
 import { analizYolu, yazarYolu } from '../../lib/yollar.mjs';
 
 // Analiz bölümü; yollar: src/pages/tr/analiz.astro, src/pages/en/analysis.astro.
@@ -35,7 +35,7 @@ const metin = {
   },
 }[lang];
 
-const posts = (await getPublishedPosts(lang)).filter((p) => analizMi(p.data));
+const posts = (await getPublishedPosts(lang)).filter((p) => analizMi(p.data) && yazarTuru(p.data) === 'kisi');
 const crumbs: Crumb[] = [
   { name: SITE.displayName, path: `/${lang}/` },
   { name: metin.baslik, path },

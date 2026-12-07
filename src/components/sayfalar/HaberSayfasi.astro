@@ -25,7 +25,7 @@ import { konuVerisi } from '../../lib/rotalar';
 import { analizYolu, konuYolu, terimYolu, yazarYolu } from '../../lib/yollar.mjs';
 import { dizinlenir } from '../../lib/kalite.mjs';
 import { medyaKaynakli } from '../../lib/kaynak-satiri.mjs';
-import { analizMi, kisiYazariMi, yazarTuru } from '../../lib/yazi-turu.mjs';
+import { analizMi, yazarTuru } from '../../lib/yazi-turu.mjs';
 import { adimlar } from '../../lib/ajanlar.mjs';
 import { TERIMLER, terimGecisleri } from '../../lib/sozluk.mjs';
 import { imzaSatiri, yapayZekaNotu } from '../../lib/yapayzeka-notu.mjs';
@@ -150,7 +150,7 @@ const medyaKaynaklari = post.data.kaynakAdlari.filter((k) => !resmiAdresler.has(
           ) : (
             <>
               {ui.byline}{' '}
-              {kisiYazariMi(post.data) ? (
+              {yazarTuru(post.data) === 'kisi' ? (
                 <><a href={yazarYolu(lang)} rel="author">{SITE.author.name}</a>, {SITE.author.title[lang]}</>
               ) : (
                 <><b>{SITE.displayName}</b> {kartVar && <span class="yz">{lang === 'en' ? 'AI' : 'YZ'}</span>}</>
