@@ -4,7 +4,7 @@ import Breadcrumb from '../../components/Breadcrumb.astro';
 import { SITE, otherLocale, formatDate, type Locale } from '../../lib/site';
 import { abs, authorId, authorNode, type Crumb } from '../../lib/seo';
 import { getPostUrl, getPublishedPosts } from '../../lib/news';
-import { analizMi, kisiYazariMi } from '../../lib/yazi-turu.mjs';
+import { analizMi, yazarTuru } from '../../lib/yazi-turu.mjs';
 import { yazarYolu } from '../../lib/yollar.mjs';
 import { kunyeParcalari } from '../../lib/kunye.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
@@ -37,8 +37,8 @@ const T = {
 };
 
 // Bu sitenin imzalı yazıları, sayfanın dilinde (dizin) ve İngilizce dosyalardan (ızgara; her yazı bir kez).
-const posts = (await getPublishedPosts(lang)).filter((p) => kisiYazariMi(p.data));
-const postsEn = (await getPublishedPosts('en')).filter((p) => kisiYazariMi(p.data));
+const posts = (await getPublishedPosts(lang)).filter((p) => yazarTuru(p.data) === 'kisi');
+const postsEn = (await getPublishedPosts('en')).filter((p) => yazarTuru(p.data) === 'kisi');
 const turAdi = (p: (typeof posts)[number]) => (analizMi(p.data) ? T.analysis : T.explainer);
 
 const tag = SITE.localeTag[lang];

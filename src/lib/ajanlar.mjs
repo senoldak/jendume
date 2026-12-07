@@ -1,7 +1,8 @@
 // Yayın odası: ajan kaydı, yazı türüne göre adımlar ve "Bu haber nasıl hazırlandı" kartının olgu satırı (iki dilli).
 // Adlar, roller ve görünüm yayın odası sayfasıyla (src/scripts/yayin-odasi.mjs) aynıdır. Ajan adları otomatik adımların
 // adıdır, insan değildir. tidsrost src/lib/redaksjon.mjs'in jendume eşi.
-import { kisiYazariMi } from './yazi-turu.mjs';
+import { diziAjanMi, diziZinciriMi, kisiYazariMi } from './yazi-turu.mjs';
+import { diziKartMetni } from './yapayzeka-notu.mjs';
 
 const G = '#00924a', KG = '#00783d', AG = '#d3ecdd', TAS = '#a9ada2', KTAS = '#8b8f86', GRI = '#5a5d63', MUR = '#2d3135', BEYAZ = '#fdfdfb';
 
@@ -32,9 +33,12 @@ export const AJANLAR = {
 
 const adim = (id, tr, en) => ({ id, metin: { tr, en } });
 
-/** Yazının üretim türü: 'sahip' | 'zincir' | 'bot-resmi' | 'bot-medya' | null (bülten ve bilinmeyen: kart yok). */
+/** Yazının üretim türü: 'sahip' | 'zincir' | 'dizi-ajan' (kart yok, düz not) | 'bot-resmi' | 'bot-medya' | null (bülten ve bilinmeyen: kart yok). */
 export function uretimTuru(veri) {
   if (veri?.category === 'gunluk-bulten') return null;
+  if (diziZinciriMi(veri)) return 'zincir';
+  // Ajan dizi bölümü: zincir çalışmadı, adım listesi yok; adimlar null döner ve sayfa düz yapay zekâ notunu gösterir.
+  if (diziAjanMi(veri)) return 'dizi-ajan';
   if (kisiYazariMi(veri)) return 'sahip';
   if (veri?.uretim === 'yazi-isleri') return 'zincir';
   if ((veri?.kaynaklar?.length ?? 0) > 0) return 'bot-resmi';
@@ -54,6 +58,23 @@ export function adimlar(veri) {
       adim('senol', 'Konuyu, veriyi ve bakış açısını seçti, yazıyı yazdı, bütün hesaplamaları yaptı.', 'Chose the topic, data and angle, wrote the piece and did all the calculations.'),
       adim('cem', 'Metni öteki dile çevirdi.', 'Translated the text into the other language.'),
       adim('mina', 'İmla ve dili düzeltti; içeriğe dokunmadı.', 'Corrected spelling and language without changing the content.'),
+    ];
+  }
+  if (diziZinciriMi(veri)) {
+    // Dizi hattının gerçek sırası: araştırma, yazım, doğrulama, grafik, redaksiyon, dil, son okuma, kör değerlendirme, son doğrulama, hukuk, müdür.
+    // Konu ajanı yok: bölüm sorusu Şenol Dak'ın onayladığı dizi planından gelir.
+    return [
+      adim('ece', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve ilgili cümleyi ya da tablo satırını gösterdi.', 'Gathered figures from the report’s pages and showed the page and the relevant sentence or table row for each one.'),
+      adim('can', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslakta yanıtladı. Plana Şenol Dak onay vermişti.', 'Answered the part’s question from the series plan in the draft, based on the evidence gathered. Şenol Dak had approved the plan.'),
+      adim('nil', 'Taslaktaki her rakamı ve alıntıyı raporun sayfalarına karşı denetledi.', 'Checked every figure and quote in the draft against the report’s pages.'),
+      adim('umut', 'Grafik tanımlarını kanıttaki rakamlardan hazırladı.', 'Prepared the chart definitions from the figures in the evidence.'),
+      adim('defne', 'Metni, başlığı ve özeti yayına hazır hâle getirdi; olgulara dokunmadı.', 'Got the text, headline and summary ready for publication without touching the facts.'),
+      adim('bora', 'Metni dil yönünden okudu; bulguları düzeltilmek üzere bildirdi.', 'Read the text for language and reported its findings to be corrected.'),
+      adim('elif', 'Metni baştan sona akıcı hâle getirdi; rakamlara, adlara ve alıntılara dokunmadı.', 'Smoothed the text from start to finish without touching figures, names or quotes.'),
+      adim('kaan', 'Metni ilk kez okuyan bir okur gibi, yazarı ve kaynağı bilmeden puanladı.', 'Scored the text like a first-time reader, without knowing the author or the sources.'),
+      adim('nil', 'Son hâlindeki rakamları ve alıntıları raporun sayfalarına karşı bir kez daha denetledi.', 'Checked the figures and quotes in the final text against the report’s pages once more.'),
+      adim('ipek', 'Metni ve grafikleri hukuki ve itibari risk için okudu.', 'Read the text and charts for legal and reputational risk.'),
+      adim('su', 'Bütün paketi gördü ve yazının Şenol Dak’a gidip gitmeyeceğine karar verdi. Şenol Dak yazıyı okuyup yayına onayladı.', 'Saw the whole package and decided whether the piece should go to Şenol Dak. Şenol Dak read the piece and approved it for publication.'),
     ];
   }
   if (tur === 'zincir') {
@@ -100,7 +121,7 @@ export function olguSatiri(veri, dil) {
   const tur = uretimTuru(veri);
   const t = (tr, en) => (dil === 'en' ? en : tr);
   if (tur === 'sahip') return [t('Yazan: Şenol Dak', 'By Şenol Dak'), t('Rakamlar resmî kaynaklardan', 'Figures from official sources')];
-  if (tur === 'zincir') return [t('Rakamlar resmî kaynaklardan', 'Figures from official sources')];
+  if (tur === 'zincir') return diziZinciriMi(veri) ? [t('Rakamlar raporun sayfalarından', 'Figures from the report’s pages')] : [t('Rakamlar resmî kaynaklardan', 'Figures from official sources')];
   if (tur === 'bot-resmi' || tur === 'bot-medya') {
     const n = medyaAdlari(veri).length;
     const ut = [
@@ -125,7 +146,9 @@ export function insanOkumadi(veri) {
 /** Kartın metinleri (kısa özet, açıklama, not, sorumluluk cümlesi). */
 export function kartMetinleri(veri, dil) {
   const tur = uretimTuru(veri);
-  const yz = (adimlar(veri) ?? []).filter((a) => AJANLAR[a.id]?.yz);
+  const yzTum = (adimlar(veri) ?? []).filter((a) => AJANLAR[a.id]?.yz);
+  // Aynı ajan iki adımda olabilir (dizi hattında doğrulama ve son doğrulama): ad ve sayı bir kez sayılır.
+  const yz = yzTum.filter((a, i) => yzTum.findIndex((b) => b.id === a.id) === i);
   const adlar = yz.map((a) => AJANLAR[a.id].ad);
   const liste = (dizi) => (dizi.length < 2 ? dizi.join('') : `${dizi.slice(0, -1).join(', ')} ${dil === 'en' ? 'and' : 've'} ${dizi.at(-1)}`);
   const SAYI = { tr: { 2: 'İki', 3: 'Üç', 7: 'Yedi', 10: 'On' }, en: { 2: 'Two', 3: 'Three', 7: 'Seven', 10: 'Ten' } };
@@ -149,9 +172,11 @@ export function kartMetinleri(veri, dil) {
     ? `The ${kac.toLowerCase()} names below are the automated steps of the JEN DUME newsroom, not people.`
     : `Aşağıdaki ${kac.toLocaleLowerCase('tr')} ad, JEN DUME yayın odasındaki otomatik adımların adıdır, insan değildir.`;
   if (tur === 'zincir') {
-    return dil === 'en'
+    const dizi = diziZinciriMi(veri) ? { aciklama: diziKartMetni(dil) } : {};
+    const temel = dil === 'en'
       ? { kisa: `${kac} AI agents prepared it.`, aciklama: 'The automated editorial chain prepared the piece from official sources.', not: ortakNot, sorumluluk: ', journalist, publisher and editor, approved it before publication.' }
       : { kisa: `${kac} yapay zekâ ajanı hazırladı.`, aciklama: 'Yazıyı otomatik yazı işleri zinciri resmî kaynaklara dayanarak hazırladı.', not: ortakNot, sorumluluk: ', gazeteci, yayıncı ve editör, yayından önce onayladı.' };
+    return { ...temel, ...dizi };
   }
   const resmi = tur === 'bot-resmi';
   return dil === 'en'

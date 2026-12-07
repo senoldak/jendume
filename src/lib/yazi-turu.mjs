@@ -19,3 +19,22 @@ export function analizMi(veri) {
 export function kisiYazariMi(veri) {
   return analizMi(veri) || aciklayiciMi(veri);
 }
+
+// Yazı işleri zincirinin yazdığı rapor dizisi bölümü: `dizi` alanı var ve uretim yazi-isleri. Elle yazılmış dizi
+// yazısı (uretim yok) bunun dışındadır ve bugünkü kartını korur. Sahip kartından (kisiYazariMi) önce bakılır.
+export function diziZinciriMi(veri) {
+  return !!veri?.dizi && veri?.uretim === 'yazi-isleri';
+}
+
+// Çalışma oturumundaki yapay zekâ ajanlarının yazdığı rapor dizisi bölümü: `dizi` var ve uretim ajan. Zincir çalışmadığı
+// için kendi kartını alır; yazarlıkta zincirin dizi bölümüyle aynıdır. `dizi`siz ajan yazısı bunun dışındadır.
+export function diziAjanMi(veri) {
+  return !!veri?.dizi && veri?.uretim === 'ajan';
+}
+
+// Yazarlık: 'kisi' (Şenol Dak yazar), 'dizi' (zincirin ya da ajanların dizi bölümü: yazar kuruluş, Şenol Dak yalnız editör), 'kurulus'.
+// JSON-LD author/editor ve <meta name="author"> buna bakar.
+export function yazarTuru(veri) {
+  if (diziZinciriMi(veri) || diziAjanMi(veri)) return 'dizi';
+  return kisiYazariMi(veri) ? 'kisi' : 'kurulus';
+}

@@ -1,0 +1,39 @@
+---
+// "Dizinin yazıları": yazı bir dizideyse (frontmatter `dizi`; src/lib/dizi.mjs diziYazilari) dizinin yayımlanmış
+// bölümleri sırayla. Sayfadaki yazı bağlantısız, "bu yazı" olarak işaretlenir. Dizi yoksa çıkmaz.
+import { getPostUrl, type NewsEntry } from '../../lib/news';
+import type { Locale } from '../../lib/site';
+
+interface Props {
+  lang: Locale;
+  post: NewsEntry;
+  yazilar: NewsEntry[];
+}
+const { lang, post, yazilar } = Astro.props;
+const dizi = post.data.dizi;
+const t = (tr: string, en: string) => (lang === 'en' ? en : tr);
+const toplam = Math.max(dizi?.toplam ?? 0, yazilar.length);
+---
+
+{
+  dizi && yazilar.length > 0 && (
+    <section class="hn-blok hn-once hn-dizi" aria-labelledby="dizi-baslik">
+      <h2 id="dizi-baslik">{t('Dizi', 'Series')}: {dizi.ad}</h2>
+      <p class="hn-dizi-durum">
+        {t(`Bu yazı dizinin ${dizi.sira}. bölümü (${toplam} bölüm).`, `This is part ${dizi.sira} of ${toplam}.`)}
+      </p>
+      <ol>
+        {yazilar.map((h) => (
+          <li>
+            <span class="hn-dizi-sira">{t(`${h.data.dizi!.sira}. bölüm`, `Part ${h.data.dizi!.sira}`)}</span>
+            {h.id === post.id ? (
+              <span aria-current="page">{h.data.title} <em>({t('bu yazı', 'this article')})</em></span>
+            ) : (
+              <a href={getPostUrl(lang, h.id)}>{h.data.title}</a>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}

@@ -1,6 +1,7 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { VARSAYILAN_YAZI_TURU, YAZI_TURLERI } from './lib/yazi-turu.mjs';
+import { diziSemasi } from './lib/dizi.mjs';
 
 // Düzeltme notları 1 Aralık 2026'dan önce gösterilmez (yapım aşaması, sitelerin resmî açılışı 1 Aralık; sahibinin kararı, 22 Ekim ve 1 Kasım 2026).
 // Zincir de bu tarihten önce not yazmaz (mecmua yazi-isleri/guncelleme/icerik.mjs DUZELTME_ACILIS).
@@ -31,7 +32,9 @@ const haberSchema = z.object({
   // Yazı türü (bkz. src/lib/yazi-turu): haber, açıklayıcı ya da referans; yoksa haber.
   yaziTuru: z.enum(YAZI_TURLERI).default(VARSAYILAN_YAZI_TURU),
   // 'yazi-isleri': yazı işleri zincirinin yazısı (yerleştirme yazar); sayfa sonunda zincir notunu alır (src/lib/yapayzeka-notu.mjs).
-  uretim: z.enum(['yazi-isleri']).optional(),
+  // 'ajan': çalışma oturumundaki yapay zekâ ajanlarının yazdığı, rakamları elle denetlenen yazı; yalnız `dizi` ile birlikte
+  // kendi kartını alır (zincir çalışmadı, adım listesi yok). `dizi`siz 'ajan' bugünkü sıradaki notu alır.
+  uretim: z.enum(['yazi-isleri', 'ajan']).optional(),
   cover: z.string().optional(),
   coverAlt: z.string().optional(),
   bolge: z.string().optional(),
@@ -55,6 +58,9 @@ const haberSchema = z.object({
   // Yazı işleri zincirinin kaydı (mecmua onay/yerlestir.mjs kjedeKaydi; tidsrost ile aynı biçim): geri gönderme turları,
   // kaynağa karşı denetlenen iddia ve yayından önce yeniden çekilen rakam sayısı. Yayın odası sayfası okur.
   kjede: z.object({ runder: z.record(z.string(), z.number().int().min(0)), kontrollert: z.number().int().min(0), hentet: z.number().int().min(0) }).optional(),
+  // Yazı dizisi (src/lib/dizi.mjs): aynı kimliği taşıyan yazılar sayfada "Dizinin yazıları" kutusunda bağlanır.
+  // `ad` sayfanın dilinde; `toplam` planlanan bölüm sayısı (yoksa yayımlananlar sayılır).
+  dizi: diziSemasi.optional(),
   featured: z.boolean().default(false),
   breaking: z.boolean().default(false),
   draft: z.boolean().default(false),
