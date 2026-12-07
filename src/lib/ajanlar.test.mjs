@@ -127,3 +127,19 @@ test('olguSatiri: dizi zincirinde rapora dayanır, dizi olmayan zincirde değiş
   const hepsi = [...olguSatiri(dz, 'tr'), ...olguSatiri(dz, 'en'), ...['tr', 'en'].map((d) => kartMetinleri(dz, d).kisa + kartMetinleri(dz, d).aciklama + kartMetinleri(dz, d).not)].join(' ');
   assert.doesNotMatch(hepsi, /resmî kaynak|resmî veri|official source|official data|konu|topic/i);
 });
+
+test('dizi + ajan: kart yok (adım listesi yok), yani sayfada tek düz not; zincir ve öteki türler değişmez', () => {
+  const D = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  for (const yaziTuru of ['analiz', 'haber']) {
+    const aj = { category: 'ekonomi', yaziTuru, uretim: 'ajan', dizi: D, kaynaklar: [] };
+    assert.equal(uretimTuru(aj), 'dizi-ajan');
+    assert.equal(adimlar(aj), null);
+    assert.deepEqual(olguSatiri(aj, 'tr'), []);
+    assert.equal(insanOkumadi(aj), false);
+  }
+  assert.equal(uretimTuru({ category: 'bilim', uretim: 'yazi-isleri', dizi: D, kaynaklar: [] }), 'zincir');
+  assert.equal(adimlar({ category: 'bilim', uretim: 'yazi-isleri', dizi: D, kaynaklar: [] }).length, 11);
+  // dizisiz ajan yazısı bugünkü yolda kalır
+  assert.equal(uretimTuru({ category: 'bilim', yaziTuru: 'analiz', uretim: 'ajan', kaynaklar: [] }), 'sahip');
+  assert.equal(uretimTuru({ category: 'bilim', uretim: 'ajan', kaynaklar: [] }), null);
+});
