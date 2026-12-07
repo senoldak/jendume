@@ -211,6 +211,22 @@
 .hn-once a:hover {
   text-decoration: underline;
 }
+.hn-dizi-durum,
+.hn-dizi-sira {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.hn-dizi-durum {
+  margin: 0 0 0.6rem;
+}
+.hn-dizi [aria-current='page'] {
+  font-weight: 600;
+}
+.hn-dizi em {
+  font-style: normal;
+  font-weight: 400;
+  color: var(--muted);
+}
 .hn-kayit li {
   padding: 0.25rem 0;
 }

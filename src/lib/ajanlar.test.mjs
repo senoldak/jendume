@@ -52,3 +52,9 @@ test('kaynak adı olan haberde kart kaynağı adıyla ve sayısıyla söyler', (
   assert.match(adimlar(iki)[0].metin.en, /reports by 2 outlets/);
   assert.deepEqual(olguSatiri(iki, 'en'), ['2 sources']);
 });
+
+test('uretimTuru: dizi zinciri (analiz olsa da) zincir; elle yazılmış dizi yazısı sahip kalır', () => {
+  const D = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  assert.equal(uretimTuru({ category: 'bilim', yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: D, kaynaklar: [] }), 'zincir');
+  assert.equal(uretimTuru({ category: 'bilim', yaziTuru: 'analiz', dizi: D, kaynaklar: [] }), 'sahip');
+});

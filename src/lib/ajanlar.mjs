@@ -1,7 +1,7 @@
 // Yayın odası: ajan kaydı, yazı türüne göre adımlar ve "Bu haber nasıl hazırlandı" kartının olgu satırı (iki dilli).
 // Adlar, roller ve görünüm yayın odası sayfasıyla (src/scripts/yayin-odasi.mjs) aynıdır. Ajan adları otomatik adımların
 // adıdır, insan değildir. tidsrost src/lib/redaksjon.mjs'in jendume eşi.
-import { kisiYazariMi } from './yazi-turu.mjs';
+import { diziZinciriMi, kisiYazariMi } from './yazi-turu.mjs';
 
 const G = '#00924a', KG = '#00783d', AG = '#d3ecdd', TAS = '#a9ada2', KTAS = '#8b8f86', GRI = '#5a5d63', MUR = '#2d3135', BEYAZ = '#fdfdfb';
 
@@ -35,6 +35,7 @@ const adim = (id, tr, en) => ({ id, metin: { tr, en } });
 /** Yazının üretim türü: 'sahip' | 'zincir' | 'bot-resmi' | 'bot-medya' | null (bülten ve bilinmeyen: kart yok). */
 export function uretimTuru(veri) {
   if (veri?.category === 'gunluk-bulten') return null;
+  if (diziZinciriMi(veri)) return 'zincir';
   if (kisiYazariMi(veri)) return 'sahip';
   if (veri?.uretim === 'yazi-isleri') return 'zincir';
   if ((veri?.kaynaklar?.length ?? 0) > 0) return 'bot-resmi';

@@ -9,6 +9,7 @@ import AracSatiri from '../../components/haber/AracSatiri.astro';
 import KisaOzet from '../../components/haber/KisaOzet.astro';
 import NasilHazirlandi from '../../components/haber/NasilHazirlandi.astro';
 import DahaOnce from '../../components/haber/DahaOnce.astro';
+import DiziKutusu from '../../components/haber/DiziKutusu.astro';
 import DegisiklikKaydi from '../../components/haber/DegisiklikKaydi.astro';
 import Yarar from '../../components/haber/Yarar.astro';
 import KaynakListesi from '../../components/haber/KaynakListesi.astro';
@@ -18,6 +19,7 @@ import { kapakAlt, KAPAK_G, KAPAK_Y } from '../../kapak/ciz';
 import { SITE, formatDate, getCategory, otherLocale, readingMinutes, type Locale } from '../../lib/site';
 import { abs, articleCrumbs, articleGraph } from '../../lib/seo';
 import { dahaOnceHaberler, ilgiliHaberler } from '../../lib/ilgili';
+import { diziYazilari } from '../../lib/dizi.mjs';
 import { haberKonulari, konuBul } from '../../lib/konular';
 import { konuVerisi } from '../../lib/rotalar';
 import { analizYolu, konuYolu, terimYolu, yazarYolu } from '../../lib/yollar.mjs';
@@ -26,7 +28,7 @@ import { medyaKaynakli } from '../../lib/kaynak-satiri.mjs';
 import { analizMi, kisiYazariMi } from '../../lib/yazi-turu.mjs';
 import { adimlar } from '../../lib/ajanlar.mjs';
 import { TERIMLER, terimGecisleri } from '../../lib/sozluk.mjs';
-import { yapayZekaNotu } from '../../lib/yapayzeka-notu.mjs';
+import { imzaSatiri, yapayZekaNotu } from '../../lib/yapayzeka-notu.mjs';
 import { duzeltmeNotu } from '../../lib/duzeltme.mjs';
 import {
   getPublishedPosts,
@@ -78,8 +80,11 @@ const catTitle = getCategory(post.data.category, lang).title;
 // Daha önce bu konuda: önceki ve gerçekten ilişkili haberler. İlgili haberler: ortak varlık > aynı bölüm > en yeni;
 // bülten, kısa (noindex) haber, kendisi ve "daha önce" listesindekiler hariç.
 const hepsi = await getPublishedPosts(lang);
-const onceki = dahaOnceHaberler(post, hepsi);
-const related = ilgiliHaberler(post, hepsi.filter((p) => !onceki.includes(p)));
+// Dizinin yazıları kendi kutusunda çıkar; "daha önce" ve "ilgili" listelerine girmez.
+const dizidekiler = diziYazilari(post, hepsi);
+const disi = hepsi.filter((p) => !dizidekiler.includes(p));
+const onceki = dahaOnceHaberler(post, disi);
+const related = ilgiliHaberler(post, disi.filter((p) => !onceki.includes(p)));
 const crumbs = articleCrumbs(post, lang);
 
 // Haberin konuları: yalnız bu dilde sayfası olan (en az 3 haberli) konular bağlanır.
@@ -139,11 +144,17 @@ const medyaKaynaklari = post.data.kaynakAdlari.filter((k) => !resmiAdresler.has(
       <p class="article-deck">{post.data.description}</p>
       <div class="hn-meta">
         <span>
-          {ui.byline}{' '}
-          {kisiYazariMi(post.data) ? (
-            <><a href={yazarYolu(lang)} rel="author">{SITE.author.name}</a>, {SITE.author.title[lang]}</>
+          {imzaSatiri(post.data, lang) ? (
+            <><a href={yazarYolu(lang)} rel="author">{imzaSatiri(post.data, lang)}</a></>
           ) : (
-            <><b>{SITE.displayName}</b> {kartVar && <span class="yz">{lang === 'en' ? 'AI' : 'YZ'}</span>}</>
+            <>
+              {ui.byline}{' '}
+              {kisiYazariMi(post.data) ? (
+                <><a href={yazarYolu(lang)} rel="author">{SITE.author.name}</a>, {SITE.author.title[lang]}</>
+              ) : (
+                <><b>{SITE.displayName}</b> {kartVar && <span class="yz">{lang === 'en' ? 'AI' : 'YZ'}</span>}</>
+              )}
+            </>
           )}
         </span>
         <span><time datetime={post.data.date.toISOString()}>{formatDate(post.data.date, lang)}</time></span>
@@ -211,6 +222,8 @@ const medyaKaynaklari = post.data.kaynakAdlari.filter((k) => !resmiAdresler.has(
     ) : (
       <YapayZekaNotu lang={lang} veri={post.data} baslik={post.data.title} adres={adres} />
     )}
+
+    <DiziKutusu lang={lang} post={post} yazilar={dizidekiler} />
 
     <DahaOnce lang={lang} haberler={onceki} />
 

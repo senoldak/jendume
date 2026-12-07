@@ -3,7 +3,7 @@
 // açıklayıcı, referans) "Bu yazı nasıl hazırlandı" / "How this article was made" satırlarını alır; uretim yazi-isleri
 // olsa da. TR sayfada çeviri satırı yok; EN sayfa Türkçeden çeviri olduğunu söyler. Zincir notu yalnız sahibin
 // olmayan yazi-isleri yazıları için kalır. Not yalnız görünür metindir; yapısal veriye (JSON-LD) girmez.
-import { analizMi, kisiYazariMi } from './yazi-turu.mjs';
+import { analizMi, diziZinciriMi, kisiYazariMi } from './yazi-turu.mjs';
 
 export const HATA_ADRESI = 'contact@jendume.com';
 export const ZINCIR_URETIMI = 'yazi-isleri';
@@ -40,6 +40,8 @@ const METINLER = {
     yzSayfasi: 'Yapay zekâyı nasıl kullanıyoruz →',
     zincir:
       'Bu yazı yapay zekâ araçlarıyla yazıldı. Rakamlar ve alıntılar resmî kaynaklarla karşılaştırıldı; yazı yayından önce editör tarafından okunup onaylandı.',
+    dizi: 'Yazıyı yazı işleri zincirinin yapay zekâ ajanları hazırladı; rakamlar rapordaki sayfalarına karşı denetlendi; Şenol Dak okuyup yayına onayladı.',
+    imza: 'Editör: Şenol Dak',
     baglanti: 'Hata bildir →',
     konu: 'Hata bildirimi',
   },
@@ -74,15 +76,23 @@ const METINLER = {
     yzSayfasi: 'How we use AI →',
     zincir:
       'This article was written with AI tools. Figures and quotes were checked against official sources, and an editor read and approved it before publication.',
+    dizi: 'This article was prepared by the AI agents of our editorial chain; its figures were checked against the pages of the report; Şenol Dak read it and approved it for publication.',
+    imza: 'Editor: Şenol Dak',
     baglanti: 'Report an error →',
     konu: 'Error report',
   },
 };
 
-/** 'sahip' (imzalı yazı, zincirden gelse de) | 'zincir' (sahibin olmayan yazi-isleri yazısı) | 'bot'. */
+/** 'dizi' (zincirin rapor dizisi bölümü) | 'sahip' (imzalı yazı, zincirden gelse de) | 'zincir' (sahibin olmayan yazi-isleri yazısı) | 'bot'. */
 export function notTuru(veri) {
+  if (diziZinciriMi(veri)) return 'dizi';
   if (kisiYazariMi(veri)) return 'sahip';
   return veri?.uretim === ZINCIR_URETIMI ? 'zincir' : 'bot';
+}
+
+/** Dizi bölümünün yazar satırı ("Editör: Şenol Dak"); dizi zinciri değilse null (sayfa bugünkü satırını kullanır). */
+export function imzaSatiri(veri, dil) {
+  return diziZinciriMi(veri) ? (METINLER[dil] ?? METINLER.tr).imza : null;
 }
 
 /**
