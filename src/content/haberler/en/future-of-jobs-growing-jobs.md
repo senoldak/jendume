@@ -1,6 +1,5 @@
 ---
 date: 2026-12-23T09:00:00+03:00
-draft: true
 uretim: ajan
 yaziTuru: analiz
 lang: en
