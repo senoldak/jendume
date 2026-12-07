@@ -123,6 +123,7 @@ export function articleGraph(post: NewsEntry, lang: Locale, image: string) {
   const headline =
     post.data.title.length > 110 ? `${post.data.title.slice(0, 109).trimEnd()}…` : post.data.title;
   const imageUrl = abs(image);
+  const yazar = yazarTuru(post.data);
   const matched = matchEntities(`${post.data.title} ${post.data.description}`, lang);
 
   const articleNode: Record<string, unknown> = {
@@ -134,8 +135,8 @@ export function articleGraph(post: NewsEntry, lang: Locale, image: string) {
     datePublished: post.data.date.toISOString(),
     dateModified: (post.data.updated ?? post.data.date).toISOString(),
     // Zincirin dizi bölümünde yazar kuruluştur; Şenol Dak yalnız editör (yazar diye gösterilmez).
-    author: yazarTuru(post.data) === 'kisi' ? authorNode(lang) : { '@id': ORG_ID },
-    ...(yazarTuru(post.data) === 'dizi' ? { editor: authorNode(lang) } : {}),
+    author: yazar === 'kisi' ? authorNode(lang) : { '@id': ORG_ID },
+    ...(yazar === 'dizi' ? { editor: authorNode(lang) } : {}),
     publisher: { '@id': ORG_ID },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     articleSection: cat.title,

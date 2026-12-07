@@ -58,3 +58,14 @@ test('yazarTuru: dizi zincirinde dizi (yazar kuruluş, Şenol Dak editör); elle
   assert.equal(yazarTuru({ yaziTuru: 'haber', uretim: 'yazi-isleri', dizi: D }), 'dizi');
   assert.equal(yazarTuru({}), 'kurulus');
 });
+
+test('yazarTuru: Şenol Dak yazar listelerine (yazar sayfası, etkinlik, RSS, llms) yalnız kisi girer; dizi bölümü girmez', async () => {
+  const { yazarTuru } = await import('./yazi-turu.mjs');
+  const D = { kimlik: 'a', ad: 'Abc', sira: 1 };
+  const yazilar = [
+    { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: D },
+    { yaziTuru: 'aciklayici' },
+    { yaziTuru: 'haber' },
+  ];
+  assert.deepEqual(yazilar.filter((v) => yazarTuru(v) === 'kisi'), [{ yaziTuru: 'aciklayici' }]);
+});
