@@ -62,8 +62,8 @@ export function adimlar(veri) {
     // Dizi hattının gerçek sırası: araştırma, yazım, doğrulama, grafik, redaksiyon, dil, son okuma, kör değerlendirme, son doğrulama, hukuk, müdür.
     // Konu ajanı yok: bölüm sorusu Şenol Dak'ın onayladığı dizi planından gelir.
     return [
-      adim('ece', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve cümleyi gösterdi.', 'Gathered figures from the report’s pages and showed the page and sentence for each one.'),
-      adim('can', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslağa yazdı. Plana Şenol Dak onay vermişti.', 'Wrote the part’s question from the series plan into the draft, based on the evidence gathered. Şenol Dak had approved the plan.'),
+      adim('ece', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve ilgili cümleyi ya da tablo satırını gösterdi.', 'Gathered figures from the report’s pages and showed the page and the relevant sentence or table row for each one.'),
+      adim('can', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslakta yanıtladı. Plana Şenol Dak onay vermişti.', 'Answered the part’s question from the series plan in the draft, based on the evidence gathered. Şenol Dak had approved the plan.'),
       adim('nil', 'Taslaktaki her rakamı ve alıntıyı raporun sayfalarına karşı denetledi.', 'Checked every figure and quote in the draft against the report’s pages.'),
       adim('umut', 'Grafik tanımlarını kanıttaki rakamlardan hazırladı.', 'Prepared the chart definitions from the figures in the evidence.'),
       adim('defne', 'Metni, başlığı ve özeti yayına hazır hâle getirdi; olgulara dokunmadı.', 'Got the text, headline and summary ready for publication without touching the facts.'),
