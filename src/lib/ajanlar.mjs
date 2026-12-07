@@ -58,6 +58,23 @@ export function adimlar(veri) {
       adim('mina', 'İmla ve dili düzeltti; içeriğe dokunmadı.', 'Corrected spelling and language without changing the content.'),
     ];
   }
+  if (diziZinciriMi(veri)) {
+    // Dizi hattının gerçek sırası: araştırma, yazım, doğrulama, grafik, redaksiyon, dil, son okuma, kör değerlendirme, son doğrulama, hukuk, müdür.
+    // Konu ajanı yok: bölüm sorusu Şenol Dak'ın onayladığı dizi planından gelir.
+    return [
+      adim('ece', 'Raporun sayfalarından rakamları topladı; her rakam için sayfayı ve cümleyi gösterdi.', 'Gathered figures from the report’s pages and showed the page and sentence for each one.'),
+      adim('can', 'Dizi planındaki bölüm sorusunu, topladığı kanıta dayanarak taslağa yazdı. Plana Şenol Dak onay vermişti.', 'Wrote the part’s question from the series plan into the draft, based on the evidence gathered. Şenol Dak had approved the plan.'),
+      adim('nil', 'Taslaktaki her rakamı ve alıntıyı raporun sayfalarına karşı denetledi.', 'Checked every figure and quote in the draft against the report’s pages.'),
+      adim('umut', 'Grafik tanımlarını kanıttaki rakamlardan hazırladı.', 'Prepared the chart definitions from the figures in the evidence.'),
+      adim('defne', 'Metni, başlığı ve özeti yayına hazır hâle getirdi; olgulara dokunmadı.', 'Got the text, headline and summary ready for publication without touching the facts.'),
+      adim('bora', 'Metni dil yönünden okudu; bulguları düzeltilmek üzere bildirdi.', 'Read the text for language and reported its findings to be corrected.'),
+      adim('elif', 'Metni baştan sona akıcı hâle getirdi; rakamlara, adlara ve alıntılara dokunmadı.', 'Smoothed the text from start to finish without touching figures, names or quotes.'),
+      adim('kaan', 'Metni ilk kez okuyan bir okur gibi, yazarı ve kaynağı bilmeden puanladı.', 'Scored the text like a first-time reader, without knowing the author or the sources.'),
+      adim('nil', 'Son hâlindeki rakamları ve alıntıları raporun sayfalarına karşı bir kez daha denetledi.', 'Checked the figures and quotes in the final text against the report’s pages once more.'),
+      adim('ipek', 'Metni ve grafikleri hukuki ve itibari risk için okudu.', 'Read the text and charts for legal and reputational risk.'),
+      adim('su', 'Bütün paketi gördü ve yazının Şenol Dak’a gidip gitmeyeceğine karar verdi. Şenol Dak yazıyı okuyup yayına onayladı.', 'Saw the whole package and decided whether the piece should go to Şenol Dak. Şenol Dak read the piece and approved it for publication.'),
+    ];
+  }
   if (tur === 'zincir') {
     return [
       adim('deniz', 'Konuyu ve bakış açısını seçti.', 'Chose the topic and angle.'),
@@ -127,7 +144,9 @@ export function insanOkumadi(veri) {
 /** Kartın metinleri (kısa özet, açıklama, not, sorumluluk cümlesi). */
 export function kartMetinleri(veri, dil) {
   const tur = uretimTuru(veri);
-  const yz = (adimlar(veri) ?? []).filter((a) => AJANLAR[a.id]?.yz);
+  const yzTum = (adimlar(veri) ?? []).filter((a) => AJANLAR[a.id]?.yz);
+  // Aynı ajan iki adımda olabilir (dizi hattında doğrulama ve son doğrulama): ad ve sayı bir kez sayılır.
+  const yz = yzTum.filter((a, i) => yzTum.findIndex((b) => b.id === a.id) === i);
   const adlar = yz.map((a) => AJANLAR[a.id].ad);
   const liste = (dizi) => (dizi.length < 2 ? dizi.join('') : `${dizi.slice(0, -1).join(', ')} ${dil === 'en' ? 'and' : 've'} ${dizi.at(-1)}`);
   const SAYI = { tr: { 2: 'İki', 3: 'Üç', 7: 'Yedi', 10: 'On' }, en: { 2: 'Two', 3: 'Three', 7: 'Seven', 10: 'Ten' } };
