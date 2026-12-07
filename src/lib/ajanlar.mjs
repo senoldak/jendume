@@ -119,7 +119,7 @@ export function olguSatiri(veri, dil) {
   const tur = uretimTuru(veri);
   const t = (tr, en) => (dil === 'en' ? en : tr);
   if (tur === 'sahip') return [t('Yazan: Şenol Dak', 'By Şenol Dak'), t('Rakamlar resmî kaynaklardan', 'Figures from official sources')];
-  if (tur === 'zincir') return [t('Rakamlar resmî kaynaklardan', 'Figures from official sources')];
+  if (tur === 'zincir') return diziZinciriMi(veri) ? [t('Rakamlar raporun sayfalarından', 'Figures from the report’s pages')] : [t('Rakamlar resmî kaynaklardan', 'Figures from official sources')];
   if (tur === 'bot-resmi' || tur === 'bot-medya') {
     const n = medyaAdlari(veri).length;
     const ut = [

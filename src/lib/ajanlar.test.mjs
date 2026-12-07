@@ -116,3 +116,14 @@ test('dizi olmayan zincir yazısının adımları değişmez', () => {
   // Elle yazılmış dizi yazısı (uretim yazi-isleri değil) sahip kartında kalır.
   assert.deepEqual(adimlar({ category: 'bilim', yaziTuru: 'analiz', dizi: { kimlik: 'a', ad: 'Abc', sira: 1 }, kaynaklar: [] }).map((x) => x.id), ['senol', 'cem', 'mina']);
 });
+
+test('olguSatiri: dizi zincirinde rapora dayanır, dizi olmayan zincirde değişmez', () => {
+  const dz = { category: 'bilim', uretim: 'yazi-isleri', dizi: { kimlik: 'a', ad: 'Abc', sira: 1 }, kaynaklar: [] };
+  assert.deepEqual(olguSatiri(dz, 'tr'), ['Rakamlar raporun sayfalarından']);
+  assert.deepEqual(olguSatiri(dz, 'en'), ['Figures from the report’s pages']);
+  const duz = { category: 'bilim', uretim: 'yazi-isleri', kaynaklar: [] };
+  assert.deepEqual(olguSatiri(duz, 'tr'), ['Rakamlar resmî kaynaklardan']);
+  assert.deepEqual(olguSatiri(duz, 'en'), ['Figures from official sources']);
+  const hepsi = [...olguSatiri(dz, 'tr'), ...olguSatiri(dz, 'en'), ...['tr', 'en'].map((d) => kartMetinleri(dz, d).kisa + kartMetinleri(dz, d).aciklama + kartMetinleri(dz, d).not)].join(' ');
+  assert.doesNotMatch(hepsi, /resmî kaynak|resmî veri|official source|official data|konu|topic/i);
+});
