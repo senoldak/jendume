@@ -1,0 +1,34 @@
+{
+ "tittel": "Bitmiş makaledeki büyük fark yalnız rastgele seçilmemiş erken benimseyenlerde görülüyor",
+ "under": "Altıncı ayda kontrol grubuna göre fark, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Anthropic Institute"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Hesap önerilenler",
+   "Erken benimseyenler"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Bitmiş makaledeki büyük fark yalnız rastgele seçilmemiş erken benimseyenlerde görülüyor",
+   "punkter": [
+    {
+     "x": "Başlatılan proje",
+     "y": 14,
+     "y2": 24
+    },
+    {
+     "x": "Bitmiş makale",
+     "y": 3.5,
+     "y2": 27
+    }
+   ]
+  }
+ ]
+}

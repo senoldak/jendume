@@ -1,0 +1,34 @@
+{
+ "tittel": "The large gap in finished papers appears only among early adopters, who were not randomly selected",
+ "under": "Difference from the control group at six months, per cent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "Anthropic Institute"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Offered an account",
+   "Early adopters"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "The large gap in finished papers appears only among early adopters, who were not randomly selected",
+   "punkter": [
+    {
+     "x": "Projects started",
+     "y": 14,
+     "y2": 24
+    },
+    {
+     "x": "Finished papers",
+     "y": 3.5,
+     "y2": 27
+    }
+   ]
+  }
+ ]
+}

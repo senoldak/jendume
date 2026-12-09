@@ -1,0 +1,35 @@
+{
+ "tittel": "Hesap önerilenlerde düzenli kullanım kontrol grubunu geçti, erken benimseyenlerin gerisinde kaldı",
+ "under": "Altıncı ayda düzenli olarak kodlama ajanı kullanan araştırmacılar, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Anthropic Institute"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Düzenli kullanım",
+   "punkter": [
+    {
+     "x": "Erken benimseyenler",
+     "y": 92
+    },
+    {
+     "x": "Hesap önerilenler",
+     "y": 46
+    },
+    {
+     "x": "Kontrol grubu",
+     "y": 27
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Hesap önerilenler"
+  ]
+ }
+}

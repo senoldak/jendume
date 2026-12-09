@@ -1,0 +1,30 @@
+{
+ "tittel": "Most researchers mentioned speed, few mentioned more time to think or write",
+ "under": "Researchers naming this as a change the tool brought, per cent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Anthropic Institute"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Mentioned",
+   "punkter": [
+    {
+     "x": "Working faster or coding more easily",
+     "y": 55
+    },
+    {
+     "x": "More time to think or write",
+     "y": 6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "More time to think or write"
+  ]
+ }
+}

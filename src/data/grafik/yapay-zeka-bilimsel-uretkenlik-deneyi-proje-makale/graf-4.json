@@ -1,0 +1,35 @@
+{
+ "tittel": "Regular use among researchers offered an account rose above the control group but stayed below early adopters",
+ "under": "Researchers regularly using a coding agent at six months, per cent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Anthropic Institute"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Regular use",
+   "punkter": [
+    {
+     "x": "Early adopters",
+     "y": 92
+    },
+    {
+     "x": "Offered an account",
+     "y": 46
+    },
+    {
+     "x": "Control group",
+     "y": 27
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Offered an account"
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "tittel": "Araştırmacılar çoğunlukla hızdan söz etti, düşünme ya da yazma zamanından söz eden azdı",
+ "under": "Aracın getirdiği değişiklik olarak bundan söz eden araştırmacılar, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Anthropic Institute"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "Söz edenler",
+   "punkter": [
+    {
+     "x": "Daha hızlı çalışma ya da daha kolay kod",
+     "y": 55
+    },
+    {
+     "x": "Daha çok düşünme ya da yazma zamanı",
+     "y": 6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Daha çok düşünme ya da yazma zamanı"
+  ]
+ }
+}
