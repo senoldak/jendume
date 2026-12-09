@@ -17,6 +17,7 @@ import '../../styles/haber.css';
 import '../../styles/piksel-font.css';
 import { kapakAlt, KAPAK_G, KAPAK_Y } from '../../kapak/ciz';
 import { SITE, formatDate, getCategory, otherLocale, readingMinutes, type Locale } from '../../lib/site';
+import { lisansNotu } from '../../lib/lisans-notu.mjs';
 import { abs, articleCrumbs, articleGraph } from '../../lib/seo';
 import { dahaOnceHaberler, ilgiliHaberler } from '../../lib/ilgili';
 import { diziYazilari } from '../../lib/dizi.mjs';
@@ -54,6 +55,8 @@ const { Content } = await render(post);
 const other = otherLocale(lang);
 const ui = SITE.ui[lang];
 const duzeltme = duzeltmeNotu(post.data, lang);
+// Açık lisanslı veri (CC BY): kaynak, lisans ve "işlendi" satırı (src/lib/lisans-notu.mjs).
+const lisans = lisansNotu({ govde: post.body, adresler: post.data.kaynaklar.map((k) => k.url), dil: lang, site: SITE.displayName });
 const { available: translations, ids: esIds } = await getAvailableTranslations(lang, id);
 
 const langUrls: Partial<Record<Locale, string>> = {
@@ -217,6 +220,8 @@ const medyaKaynaklari = post.data.kaynakAdlari.filter((k) => !resmiAdresler.has(
         <p class="ai-note">{lang === 'tr' ? 'Bu analiz yatırım tavsiyesi değildir.' : 'This analysis is not investment advice.'}</p>
       )
     }
+
+    {lisans.map((s) => <p class="ai-note">{s.onEk}<a href={s.lisans.url} rel="license noopener">{s.lisans.ad}</a>{s.sonEk}</p>)}
 
     {kartVar ? (
       <NasilHazirlandi lang={lang} veri={post.data} yayin={post.data.date} guncelleme={post.data.updated} mailto={not.mailto} />
