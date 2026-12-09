@@ -3,14 +3,16 @@
 // (cmr:creationDate) göre yapılır, çünkü belge tarihi girişten günler, Parlamento kararlarında aylar önce olabilir.
 // Lisans: data.europa.eu'da EUR-Lex veri setleri COM_REUSE (2011/833/AB yeniden kullanım kararı).
 
-import { hentTekst, htmlMetin, USER_AGENT } from './lib.mjs';
+import { htmlMetin, USER_AGENT } from './lib.mjs';
 
 export const SPARQL_URL = 'https://publications.europa.eu/webapi/rdf/sparql';
 export const PENCERE_GUN = 7;
 // Her koşuda en çok bu kadar belge metni çekilir (EUR-Lex'e kibarlık; ayda birkaç belge çıkar).
 export const EN_COK_BELGE = 8;
 const ICERIK_ENCOK = 7000;
+// Haber yazılabilmesi için gereken düz yazı (60 karakterden uzun satırlar); numara, başlık ve içindekiler sayılmaz.
 const EN_AZ_METIN = 800;
+const DUZ_YAZI_SATIRI = 60;
 
 // Haber değeri olan türler. Dışarıda: personel ilanı, çalışma belgesi, değerlendirme, konsolide metin, görüş, dava
 // kaydı, düzeltme ve Parlamento kararları (EUR-Lex'e yaklaşık 5 ay geç girer).
@@ -24,10 +26,11 @@ export function sorgu(fra) {
   return `PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
 PREFIX cmr: <http://publications.europa.eu/ontology/cdm/cmr#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-SELECT DISTINCT ?celex ?tur ?baslik ?girdi WHERE {
+SELECT DISTINCT ?celex ?tur ?baslik ?girdi ?belgeTarihi WHERE {
   ?work cdm:resource_legal_id_celex ?celex ;
         cdm:work_has_resource-type ?tur ;
         cmr:creationDate ?girdi .
+  OPTIONAL { ?work cdm:work_date_document ?belgeTarihi }
   FILTER(?girdi >= "${fra}T00:00:00"^^xsd:dateTime)
   ?expr cdm:expression_belongs_to_work ?work ;
         cdm:expression_title ?baslik ;
@@ -45,9 +48,28 @@ export function lesSonuclar(json) {
     const celex = s.celex?.value;
     const tur = String(s.tur?.value ?? '').split('/').pop();
     if (!celex || !TURLER.has(tur) || ELENEN_CELEX.test(celex) || tekil.has(celex)) continue;
-    tekil.set(celex, { celex, tur, baslik: String(s.baslik?.value ?? '').trim(), girdi: s.girdi?.value });
+    tekil.set(celex, { celex, tur, baslik: String(s.baslik?.value ?? '').trim(), girdi: s.girdi?.value, belgeTarihi: s.belgeTarihi?.value });
   }
   return [...tekil.values()].sort((a, b) => new Date(b.girdi) - new Date(a.girdi));
+}
+
+// ── Başlık ─────────────────────────────────────────────────────────────
+
+// Resmî başlık kalıbı (tür, numara, tarih, "Avrupa Parlamentosu ve Konseyinin", muhatap listesi) yayımlanmış haberlerle
+// kelime benzerliği kurar ve belge "zaten yazıldı" diye kalıcı elenir; gruplama için yalnız konu kalır.
+const AI_ACT = /Regulation \(EU\) 2024\/1689(?: \(the AI Act\))?/g;
+export function kisaBaslik(baslik) {
+  return String(baslik)
+    .replace(/\s+/g, ' ')
+    .replace(AI_ACT, 'the AI Act')
+    .replace(/ of the European Parliament and of the Council/gi, '')
+    .replace(/^(?:COMMUNICATION|REPORT) FROM THE COMMISSION(?: TO THE [A-Z ,]+(?:REGIONS|COMMITTEE|COUNCIL))?\s*/, '')
+    .replace(/^(?:Communication from the Commission|Commission Notice)\s*[–-]\s*/i, '')
+    .replace(/^(?:Commission |Council )?(?:Implementing |Delegated )?(?:Regulation|Decision|Directive|Recommendation)(?: \(EU\) \d{4}\/\d+)? of \d{1,2} \w+ \d{4}\s*/, '')
+    .replace(/^Proposal for an? (?:REGULATION|DIRECTIVE|DECISION|COUNCIL [A-Z]+)\s*/, '')
+    .replace(/^laying down rules for the application of (?:the )?(.+?) as regards /, '$1: ')
+    .replace(/^on /, '')
+    .trim();
 }
 
 // ── Belge metni ve öğeler ──────────────────────────────────────────────
@@ -57,14 +79,27 @@ export function lesSonuclar(json) {
 const ATLA = /\b(oj-hd-[a-z]+|oj-note|footnote|Logo|Emission|Rfrenceinstitutionnelle)\b/i;
 
 export function belgeMetni(html) {
-  const satirlar = [];
-  for (const [, nitelik, ic] of String(html ?? '').matchAll(/<p\b([^>]*)>([\s\S]*?)<\/p>/gi)) {
-    const sinif = nitelik.match(/class="([^"]*)"/i)?.[1] ?? '';
-    if (ATLA.test(sinif)) continue;
-    const metin = htmlMetin(ic).replace(/\s+/g, ' ').trim();
-    if (metin.length >= 3) satirlar.push(metin);
-  }
+  let govde = String(html ?? '');
+  govde = govde.slice(Math.max(0, govde.search(/<body\b/i)));
+  govde = govde.replace(/<p\b([^>]*)>[\s\S]*?<\/p>/gi, (p, nitelik) => (ATLA.test(nitelik.match(/class="([^"]*)"/i)?.[1] ?? '') ? '' : p));
+  // C serisi (rehber, bildirim, sonuç): numaralı paragraf bir tablo satırıdır, "(1)" bir hücrede, metin ötekinde.
+  govde = govde.replace(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi, (_, satir) =>
+    `<p>${[...satir.matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((h) => htmlMetin(h[1]).replace(/\s+/g, ' ').trim()).filter(Boolean).join(' ')}</p>`);
+  // İçindekiler: başlık satırı ve sayfa numarasıyla biten numaralı başlıklar (C serisi rehberlerde 7000 karakteri doldurur).
+  const satirlar = htmlMetin(govde).split('\n').map((l) => l.replace(/\s+/g, ' ').trim())
+    .filter((l) => l.length >= 3 && !/^(?:Table of )?Contents$/i.test(l) && !/^\d+(?:\.\d+)*\.? .+ \d{1,3}$/.test(l));
   return satirlar.join('\n').slice(0, ICERIK_ENCOK);
+}
+
+// EUR-Lex önünde AWS WAF var: sınama yanıtı HTTP 202 ve boş gövdedir; bu bir hata olarak görünmeli, sessiz bir hafta gibi değil.
+export async function belgeAl(url, { hent = fetch } = {}) {
+  const r = await hent(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'text/html' }, signal: AbortSignal.timeout(30_000) });
+  const waf = r.headers?.get?.('x-amzn-waf-action');
+  if (waf) throw new Error(`EUR-Lex WAF ${waf} (HTTP ${r.status})`);
+  if (r.status !== 200) throw new Error(`EUR-Lex HTTP ${r.status}`);
+  const metin = await r.text();
+  if (!metin.trim()) throw new Error('EUR-Lex boş gövde (HTTP 200)');
+  return metin;
 }
 
 const TUR_ADI = {
@@ -78,33 +113,51 @@ const TUR_ADI = {
 
 const gunOnce = (simdi, n) => new Date(simdi.getTime() - n * 864e5).toISOString().slice(0, 10);
 
-export async function eurlexOgeleri({ simdi = new Date(), hent = fetch, metinAl = hentTekst } = {}) {
+const duzYazi = (metin) => metin.split('\n').filter((l) => l.length >= DUZ_YAZI_SATIRI).join('').length;
+
+/**
+ * @param {{ simdi?: Date, hent?: typeof fetch, metinAl?: (url: string) => Promise<string>, goruldu?: (guid: string) => boolean }} p
+ *   goruldu: karara bağlanmış belge metni yeniden çekilmez; öğesi metinsiz döner (kayıt tutarlılığı için).
+ */
+export async function eurlexOgeleri({ simdi = new Date(), hent = fetch, metinAl = belgeAl, goruldu = () => false } = {}) {
   const url = new URL(SPARQL_URL);
   url.searchParams.set('query', sorgu(gunOnce(simdi, PENCERE_GUN)));
   url.searchParams.set('format', 'application/sparql-results+json');
   const yanit = await hent(url.toString(), { headers: { Accept: 'application/sparql-results+json', 'User-Agent': USER_AGENT } });
   if (!yanit.ok) throw new Error(`EUR-Lex SPARQL ${yanit.status}`);
-  const kayitlar = lesSonuclar(await yanit.json()).slice(0, EN_COK_BELGE);
+  const kayitlar = lesSonuclar(await yanit.json());
 
   const ogeler = [];
+  let cekilen = 0;
   for (const k of kayitlar) {
+    const guid = `CELEX:${k.celex}`;
+    const tarih = k.belgeTarihi || k.girdi;
+    const oge = {
+      guid,
+      title: kisaBaslik(k.baslik),
+      link: `https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:${encodeURIComponent(k.celex)}`,
+      description: `${TUR_ADI[k.tur] ?? k.tur} · EUR-Lex, ${String(tarih).slice(0, 10)} · ${k.baslik}`,
+      pubDate: tarih,
+    };
+    if (goruldu(guid)) {
+      ogeler.push(oge);
+      continue;
+    }
+    if (cekilen >= EN_COK_BELGE) continue;
+    cekilen++;
     let icerik = '';
     try {
-      icerik = belgeMetni(await metinAl(`https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:${k.celex}`));
+      icerik = belgeMetni(await metinAl(`https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:${encodeURIComponent(k.celex)}`));
     } catch (e) {
       console.warn(`  EUR-Lex ${k.celex}: metin alınamadı (${e.message}); sonraki koşuda yeniden denenecek`);
       continue;
     }
     // Başlıktan haber yazılmaz: metin yoksa öğe üretilmez, görülmüş sayılmaz ve sonraki koşuda yeniden denenir.
-    if (icerik.length < EN_AZ_METIN) continue;
-    ogeler.push({
-      guid: `CELEX:${k.celex}`,
-      title: k.baslik,
-      link: `https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:${k.celex}`,
-      description: `${TUR_ADI[k.tur] ?? k.tur} · EUR-Lex, ${String(k.girdi).slice(0, 10)}`,
-      icerik,
-      pubDate: k.girdi,
-    });
+    if (duzYazi(icerik) < EN_AZ_METIN) {
+      console.warn(`  EUR-Lex ${k.celex}: metin çok kısa (${duzYazi(icerik)} karakter düz yazı); sonraki koşuda yeniden denenecek`);
+      continue;
+    }
+    ogeler.push({ ...oge, icerik });
   }
   return ogeler;
 }

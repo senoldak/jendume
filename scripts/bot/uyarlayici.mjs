@@ -174,7 +174,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
       let ogeler = [];
       try {
         // RSS dışı kaynak (EUR-Lex SPARQL) öğeleri kendi okur; biçim RSS öğesiyle aynıdır.
-        ogeler = k.oku ? await k.oku({ simdi: s }) : B.rssOku(await B.hentTekst(k.akis));
+        ogeler = k.oku ? await k.oku({ simdi: s, goruldu: (guid) => Boolean(durum.gorulen[haberKimligi(k, guid)]) }) : B.rssOku(await B.hentTekst(k.akis));
       } catch (e) {
         console.warn(`${k.etiket}: akış okunamadı (${adresiSil(e.message)})`);
         continue;

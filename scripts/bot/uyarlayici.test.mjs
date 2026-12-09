@@ -525,3 +525,14 @@ test('oku olan kaynak RSS çekmeden aday verir (EUR-Lex)', async () => {
   assert.equal(adaylar[0].yuk.kaynak, 'EUR-Lex');
   assert.equal(simdiGeldi.getTime(), SIMDI.getTime());
 });
+
+test('oku kaynağı görülmüş öğeyi sorabilir (metin yeniden çekilmesin)', async () => {
+  let sor;
+  const eurlex = { ad: 'EUR-Lex', kisa: 'eurlex', etiket: 'EUR-Lex', resmi: true, oku: async ({ goruldu }) => ((sor = goruldu), []) };
+  const durum = bosDurum();
+  durum.gorulen['eurlex:CELEX:32026R2487'] = SIMDI.toISOString();
+  const { u } = kur({ durum, bag: { KAYNAKLAR: [eurlex] } });
+  await u.adaylar({ log: () => {} });
+  assert.equal(sor('CELEX:32026R2487'), true);
+  assert.equal(sor('CELEX:52026XC06005'), false);
+});

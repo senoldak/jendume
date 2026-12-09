@@ -18,7 +18,7 @@ const XC = satir('52026XC06005', 'NOTICE', 'Communication from the Commission �
 test('sonuçlar okunur, yeniden eskiye', () => {
   const k = lesSonuclar(yanit(R2487, XC));
   assert.deepEqual(k.map((x) => x.celex), ['52026XC06005', '32026R2487']);
-  assert.deepEqual(k[1], { celex: '32026R2487', tur: 'REG_IMPL', baslik: R2487.baslik.value, girdi: '2026-11-11T02:40:17.746+01:00' });
+  assert.deepEqual(k[1], { celex: '32026R2487', tur: 'REG_IMPL', baslik: R2487.baslik.value, girdi: '2026-11-11T02:40:17.746+01:00', belgeTarihi: undefined });
 });
 
 test('tür süzgeci', () => {
@@ -88,7 +88,7 @@ test('öğe RSS biçiminde', async () => {
   assert.equal(metinler[0], 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R2487');
   assert.equal(o.guid, 'CELEX:32026R2487');
   assert.equal(o.link, 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2487');
-  assert.equal(o.title, R2487.baslik.value);
+  assert.equal(o.title, kisaBaslik(R2487.baslik.value));
   assert.equal(o.pubDate, '2026-11-11T02:40:17.746+01:00');
   assert.match(o.description, /Commission implementing regulation/);
   assert.ok(o.icerik.length > 800 && o.icerik.length <= 7000);
@@ -116,4 +116,82 @@ test('sorgu penceresi simdi − 7 gün', async () => {
   let q;
   await eurlexOgeleri({ simdi: SIMDI, hent: async (u) => ((q = new URL(u).searchParams.get('query')), { ok: true, status: 200, json: async () => yanit() }), metinAl: async () => uzun });
   assert.match(q, /"2026-11-07T00:00:00"/);
+});
+
+// ── Son inceleme düzeltmeleri ───────────────────────────────────────────
+import { kisaBaslik, belgeAl } from './eurlex.mjs';
+import { anahtarlar, benzer } from './kaynaklar.mjs';
+
+const RESMI = {
+  '32026R2487': 'Commission Implementing Regulation (EU) 2026/2487 of 10 November 2026 laying down rules for the application of Regulation (EU) 2024/1689 of the European Parliament and of the Council as regards the establishment, development, implementation, operation and supervision of AI regulatory sandboxes',
+  '32026D2274': 'Commission Implementing Decision (EU) 2026/2274 of 12 October 2026 on the harmonised standards for high-risk AI systems drafted in support of Regulation (EU) 2024/1689 of the European Parliament and of the Council',
+  '32026R1755': 'Commission Implementing Regulation (EU) 2026/1755 of 20 July 2026 on detailed arrangements for the conduct of certain proceedings by the Commission pursuant to Regulation (EU) 2024/1689 of the European Parliament and of the Council',
+  '52026PC0681': "Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL EU KIDS ACT - 'EU Keeping Internet Digital Spaces Accountable and Trustworthy'",
+  '52026DC0770': 'COMMUNICATION FROM THE COMMISSION TO THE EUROPEAN PARLIAMENT, THE COUNCIL, THE EUROPEAN ECONOMIC AND SOCIAL COMMITTEE AND THE COMMITTEE OF THE REGIONS Stronger education foundations for all in the age of AI',
+  '52026XC06005': 'Communication from the Commission – Guidelines on the implementation of the transparency obligations for certain AI systems under Article 50 of Regulation (EU) 2024/1689 (the AI Act)',
+};
+
+test('kısa başlık resmî kalıbı atar, konuyu bırakır', () => {
+  assert.equal(kisaBaslik(RESMI['32026R2487']), 'AI Act: the establishment, development, implementation, operation and supervision of AI regulatory sandboxes');
+  assert.equal(kisaBaslik(RESMI['32026D2274']), 'the harmonised standards for high-risk AI systems drafted in support of the AI Act');
+  assert.equal(kisaBaslik(RESMI['52026DC0770']), 'Stronger education foundations for all in the age of AI');
+  assert.equal(kisaBaslik('Council conclusions on teachers in the era of artificial intelligence (AI)'), 'Council conclusions on teachers in the era of artificial intelligence (AI)');
+});
+
+// 2026-11-18'de yayımlanan iki haber, inceleme sırasında 12 EUR-Lex belgesini "zaten yazıldı" diye eliyordu.
+test('kısa başlık ilgisiz yayımlanmış haberlerle çakışmaz', () => {
+  const yayimlanan = ['UK Parliament committee proposes legislation to regulate dangerous AI models', 'Meta fined $887 million by Italian data watchdog over photo access'].map(anahtarlar);
+  for (const [celex, baslik] of Object.entries(RESMI)) {
+    assert.ok(!yayimlanan.some((y) => benzer(y, anahtarlar(kisaBaslik(baslik)))), celex);
+  }
+});
+
+const C_HTML = `<p class="oj-doc-ti">Guidelines on Article 50</p><table class="oj-table"><tr>
+<td><p class="oj-normal">(1)</p></td><td><span>Article 50 of the AI Act sets out transparency obligations for providers and deployers.</span></td></tr></table>`;
+
+test('belgeMetni C serisi tablodaki numaralı paragrafları alır', () => {
+  assert.deepEqual(belgeMetni(C_HTML).split('\n'), ['Guidelines on Article 50', '(1) Article 50 of the AI Act sets out transparency obligations for providers and deployers.']);
+});
+
+test('yalnız numara ve başlıktan oluşan metin yetmez', async () => {
+  const numaralar = Array.from({ length: 400 }, (_, i) => `<p class="oj-normal">(${i + 1})</p>`).join('');
+  assert.deepEqual(await eurlexOgeleri({ simdi: SIMDI, hent: sparqlHent([R2487]), metinAl: async () => numaralar }), []);
+});
+
+const yanitBelge = (status, govde, basliklar = {}) => async () => ({ ok: status >= 200 && status < 300, status, headers: new Headers(basliklar), text: async () => govde });
+
+test('belgeAl WAF sınamasını ve boş gövdeyi hata sayar', async () => {
+  await assert.rejects(belgeAl('https://eur-lex.europa.eu/x', { hent: yanitBelge(202, '', { 'x-amzn-waf-action': 'challenge' }) }), /WAF/);
+  await assert.rejects(belgeAl('https://eur-lex.europa.eu/x', { hent: yanitBelge(200, '') }), /boş/);
+  await assert.rejects(belgeAl('https://eur-lex.europa.eu/x', { hent: yanitBelge(403, 'x') }), /403/);
+  assert.equal(await belgeAl('https://eur-lex.europa.eu/x', { hent: yanitBelge(200, uzun) }), uzun);
+});
+
+test('kısa metin uyarı yazar', async (t) => {
+  const uyari = t.mock.method(console, 'warn', () => {});
+  await eurlexOgeleri({ simdi: SIMDI, hent: sparqlHent([R2487]), metinAl: async () => '<p class="oj-normal">kısa</p>' });
+  assert.match(String(uyari.mock.calls[0]?.arguments[0]), /32026R2487/);
+});
+
+test('görülmüş belgenin metni yeniden çekilmez', async () => {
+  let n = 0;
+  const ogeler = await eurlexOgeleri({ simdi: SIMDI, hent: sparqlHent([R2487, XC]), metinAl: async () => (n++, uzun), goruldu: (guid) => guid === 'CELEX:32026R2487' });
+  assert.equal(n, 1);
+  assert.deepEqual(ogeler.map((o) => [o.guid, Boolean(o.icerik)]), [['CELEX:52026XC06005', true], ['CELEX:32026R2487', false]]);
+});
+
+test('tarih belgenin kendi tarihidir, yoksa giriş tarihi', async () => {
+  const tarihli = { ...R2487, belgeTarihi: { type: 'typed-literal', value: '2026-11-10' } };
+  assert.match(sorgu('2026-11-01'), /work_date_document/);
+  const [a, b] = await eurlexOgeleri({ simdi: SIMDI, hent: sparqlHent([tarihli, XC]), metinAl: async () => uzun });
+  assert.equal(b.pubDate, '2026-11-10');
+  assert.match(b.description, /2026-11-10/);
+  assert.equal(a.pubDate, '2026-11-12T02:38:24.935+01:00');
+  assert.match(b.description, /Regulation \(EU\) 2026\/2487 of 10 November 2026/); // resmî başlık açıklamada kalır
+});
+
+test('belgeMetni içindekiler tablosunu atar', () => {
+  const html = `<body><p>Table of Contents</p><table><tr><td>2.1. Overview of the transparency obligations in Article 50 AI Act</td><td>3</td></tr>
+<tr><td>1. BACKGROUND AND OBJECTIVES 3</td></tr></table><p class="oj-ti-grseq-1">1. BACKGROUND AND OBJECTIVES</p><p>Article 50 sets out obligations.</p></body>`;
+  assert.deepEqual(belgeMetni(html).split('\n'), ['1. BACKGROUND AND OBJECTIVES', 'Article 50 sets out obligations.']);
 });
