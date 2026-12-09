@@ -3,6 +3,7 @@ import { SITE, getCategory, type Locale } from './site';
 import { getCategoryUrl, getPostUrl, type NewsEntry } from './news';
 import { matchEntities } from './entities';
 import { analizMi, yazarTuru } from './yazi-turu.mjs';
+import { govdeKaynaklari } from './govde-kaynaklari.mjs';
 import { KAPAK_G, KAPAK_Y, LOGO_G, LOGO_Y } from '../kapak/ciz';
 import { konuDiziniYolu, konuYolu, sozlukYolu, terimYolu, yazarYolu } from './yollar.mjs';
 import type { Terim } from '../data/sozluk/tip';
@@ -153,6 +154,10 @@ export function articleGraph(post: NewsEntry, lang: Locale, image: string) {
   const dayanak = [...post.data.kaynaklar, ...post.data.kaynakAdlari];
   if (dayanak.length > 0) {
     articleNode.isBasedOn = dayanak.map((k) => ({ '@type': 'CreativeWork', name: k.ad, url: k.url }));
+  } else {
+    // Analiz kaynaklarını gövdedeki "## Sources" / "## Kaynaklar" listesinde taşır.
+    const govde = govdeKaynaklari(post.body);
+    if (govde.length > 0) articleNode.isBasedOn = govde.map((k) => ({ '@type': 'CreativeWork', name: k.metin, url: k.url }));
   }
 
   return [articleNode, crumbs(articleCrumbs(post, lang))];
