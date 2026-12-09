@@ -79,7 +79,8 @@ test('benzer: alanın genel kelimeleri ve şirket-ürün çifti tek başına ayn
 test('KAYNAKLAR: resmi akışlar açık, gizli akışlar kod ve anahtarlı özetle kimliklenir', () => {
   assert.ok(RESMI_KAYNAKLAR.length >= 1 && RESMI_KAYNAKLAR.every((k) => k.resmi && k.etiket === k.ad));
   assert.ok(RESMI_KAYNAKLAR.every((k) => KAYNAKLAR.includes(k)));
-  assert.ok(KAYNAKLAR.every((k) => k.akis.startsWith('https://')));
+  // Her kaynak ya https akışı ya da kendi okuyucusunu (oku: EUR-Lex SPARQL) taşır; ikisi birden ya da hiçbiri olmaz.
+  assert.ok(KAYNAKLAR.every((k) => (typeof k.oku === 'function') !== String(k.akis ?? '').startsWith('https://')));
   const g = gizliKaynak({ ad: 'Örnek Haber', kisa: 'ornek', akis: 'https://haber.example.com/feed', yerli: true, filtre: true });
   assert.match(g.etiket, /^k[0-9a-f]{6}$/);
   assert.ok(g.filtre instanceof RegExp && g.gizli);

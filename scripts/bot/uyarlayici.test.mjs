@@ -507,3 +507,21 @@ test('dil: EN alanlarındaki yazıyla sayı dil-tr kapısına takılmaz', async 
   assert.equal(sonucu(sonuclar, a).durum, 'yazildi');
   assert.equal(yazilan[0].en.body, t0.en.body);
 });
+
+test('oku olan kaynak RSS çekmeden aday verir (EUR-Lex)', async () => {
+  let simdiGeldi;
+  const eurlex = {
+    ad: 'EUR-Lex', kisa: 'eurlex', etiket: 'EUR-Lex', resmi: true,
+    oku: async ({ simdi }) => {
+      simdiGeldi = simdi;
+      return [{ guid: 'CELEX:32026R2487', title: 'Commission Implementing Regulation (EU) 2026/2487', link: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2487',
+        description: 'Commission implementing regulation · EUR-Lex', icerik: 'x'.repeat(900), pubDate: new Date(SIMDI.getTime() - 864e5).toISOString() }];
+    },
+  };
+  const { u } = kur({ bag: { KAYNAKLAR: [eurlex], hentTekst: async () => { throw new Error('RSS çekilmemeli'); } } });
+  const adaylar = await u.adaylar({ log: () => {} });
+  assert.equal(adaylar.length, 1);
+  assert.equal(adaylar[0].kimlik, motorKimlik('eurlex:CELEX:32026R2487'));
+  assert.equal(adaylar[0].yuk.kaynak, 'EUR-Lex');
+  assert.equal(simdiGeldi.getTime(), SIMDI.getTime());
+});

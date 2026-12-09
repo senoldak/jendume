@@ -3,6 +3,7 @@
 // politikalarını ve toplumsal etkilerini takip eden güvenilir yayın ve araştırma akışları.
 import { hentTekst, htmlMetin, varlikCoz } from './lib.mjs';
 import { adresiSil, gizliKaynaklar, kaynakKodu, ozet } from './gizli.mjs';
+import { eurlexOgeleri } from './eurlex.mjs';
 
 const YZ_FILTRE =
   /(yapay zek[aâ]|\bai\b|\bllm\b|openai|chatgpt|claude|anthropic|gemini|deepmind|nvidia|synthid|algoritma|otonom|robot|dil model|makine öğren|bilişsel|sinir ağı)/i;
@@ -24,6 +25,8 @@ export const RESMI_KAYNAKLAR = [
   // Bağımsız araştırma kurumları: model yetenekleri, hesaplama ve değerlendirme raporları.
   { ad: 'Epoch AI', kisa: 'epoch-ai', akis: 'https://epoch.ai/atom.xml' },
   { ad: 'METR', kisa: 'metr', akis: 'https://metr.org/feed.xml' },
+  // AB yapay zekâ mevzuatı: RSS değil, SPARQL (bkz. eurlex.mjs); öğeleri `oku` döner.
+  { ad: 'EUR-Lex', kisa: 'eurlex', oku: eurlexOgeleri },
 ].map((k) => ({ ...k, resmi: true, etiket: k.ad }));
 
 // gizli: true olan kaynağın haber kimliği "<kod>:<adresin anahtarlı özeti>" olur; ad ve adres yalnızca

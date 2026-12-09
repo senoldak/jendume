@@ -173,7 +173,8 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
     for (const k of B.KAYNAKLAR) {
       let ogeler = [];
       try {
-        ogeler = B.rssOku(await B.hentTekst(k.akis));
+        // RSS dışı kaynak (EUR-Lex SPARQL) öğeleri kendi okur; biçim RSS öğesiyle aynıdır.
+        ogeler = k.oku ? await k.oku({ simdi: s }) : B.rssOku(await B.hentTekst(k.akis));
       } catch (e) {
         console.warn(`${k.etiket}: akış okunamadı (${adresiSil(e.message)})`);
         continue;
