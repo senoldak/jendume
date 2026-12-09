@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-08T21:50:53.808Z",
+ "guncellendi": "2026-12-09T03:50:55.608Z",
  "gunler": {
   "2026-11-02": {
    "tur": 6,
@@ -689,17 +689,20 @@
    "havuza": 4
   },
   "2026-12-09": {
-   "tur": 1,
-   "bulunan": 491,
-   "degerlendirilen": 39,
+   "tur": 2,
+   "bulunan": 976,
+   "degerlendirilen": 80,
    "elenen": {
-    "daha-once-yazildi": 7,
-    "dusuk-haber-degeri": 16,
-    "kapsam-disi": 7,
-    "kaynak-yetersiz": 2,
-    "denetimde-durdu": 1
+    "daha-once-yazildi": 17,
+    "dusuk-haber-degeri": 25,
+    "kapsam-disi": 13,
+    "kaynak-yetersiz": 5,
+    "denetimde-durdu": 3,
+    "standart:suc": 2,
+    "standart:kaynak-benzerligi": 3,
+    "kisa-es-yok": 1
    },
-   "yazilan": 6,
+   "yazilan": 10,
    "havuza": 0
   }
  }
