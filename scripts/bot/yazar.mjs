@@ -8,7 +8,7 @@ import { puanla, kararAcik, soruMetni } from './karar.mjs';
 export const DIL_BLOK_SEMASI = {
   type: 'object',
   properties: {
-    title: { type: 'string', description: 'En fazla 90 karakter, sade ve anlaşılır başlık. Okurun arayacağı anahtar sözcükle (şirket, model, ürün, kurum, kişi ya da konu adı) başlar ve olayı açıkça söyler. "Kurum: …" gibi iki noktalı etiketle açılmaz; "Bu…", "İşte…", "This…", "Here’s…" gibi belirsiz başlık olmaz; "Yapay zekâ" / "AI" ifadesiyle BAŞLAMAZ' },
+    title: { type: 'string', description: 'Tek olguyu söyleyen, en çok 80 karakter (hedef 50-70), sade ve anlaşılır başlık. Okurun arayacağı anahtar sözcükle (şirket, model, ürün, kurum, kişi ya da konu adı) başlar ve olayı açıkça söyler. "Kurum: …" gibi iki noktalı etiketle açılmaz; "Bu…", "İşte…", "This…", "Here’s…" gibi belirsiz başlık olmaz; "Yapay zekâ" / "AI" ifadesiyle BAŞLAMAZ' },
     description: { type: 'string', description: '1-2 cümlelik akıcı ve anlaşılır özet / spot' },
     bolge: { type: 'string', description: 'Olayın geçtiği coğrafya veya odak (örn. Avrupa, ABD, Asya, Küresel, Türkiye)' },
     perspektif: { type: 'string', description: '1-2 cümleyle: Bu yapay zekâ gelişmesi neden önemli? İnsanların hayatını veya dünyayı nasıl etkiliyor?' },
@@ -76,7 +76,9 @@ export const YAZIM_KURALLARI = `Yazım İlkeleri:
    - İki noktalı etiketle AÇILMAZ ve ilk beş sözcükte iki nokta üst üste (:) kullanılmaz: "OpenAI: Yeni model tanıtıldı", "Analiz: …", "Son dakika: …", "Open-Source AI Models: Freedom and Safety" yerine "OpenAI yeni modeli … tanıttı", "Open-source AI models pit openness against safety".
    - Belirsiz ya da merak tuzağı kuran başlık yazılmaz: "Bu…", "Şu…", "İşte…", "Şok…", "Neler oluyor?", "This…", "Here’s…", "You won’t believe…", "Everything you need to know…" gibi açılışlar ve dört sözcükten kısa başlıklar yasaktır.
    - "Yapay zekâ", "Yapay zeka", "AI" veya "Artificial intelligence" ile başlamaz; okur zaten bunun bir yapay zekâ yayını olduğunu biliyor. Örn. "Yapay zekâ mimarlık projelerini dakikalar içinde üretiyor" yerine "Mimarlık projeleri artık dakikalar içinde çiziliyor".
-   - İngilizce başlık da aynı kurallara uyar ve aynı anahtar sözcükle başlar (örn. TR "Anthropic, Claude için …", EN "Anthropic gives Claude …").
+   - Tek olgu, tek cümle, en çok 80 karakter (hedef 50-70). İkinci olguyu "-arak/-erek", "ve" ya da noktalı virgülle eklemez, spota bırakır. Okurun tanımadığı girişim ya da kurumu ne iş yaptığıyla tanıtır ("Robot girişimi World Mechanics 30 milyon dolar topladı"). Her başlığı "yatırım aldı" ya da "kullanıma sundu" kalıbıyla bitirmez; fiil olayı söyler.
+   - Noktalı virgül, uzun tire (—), soru ve ünlem kullanılmaz; sonda nokta yok. "Tarafından … edildi", "önemli ölçüde", "düşüş yaşadı" gibi çeviri kalıpları yok.
+   - İngilizce başlık da aynı kurallara uyar ve aynı anahtar sözcükle başlar (örn. TR "Anthropic, Claude için …", EN "Anthropic gives Claude …"). İngilizce başlık cümle düzeninde yazılır (yalnız ilk sözcük ve özel adlar büyük) ve basın bülteni fiili kullanmaz: "secures", "unveils", "streamlines", "significantly", "revolutionizes" yerine "raises", "launches", "cuts", "buys" gibi düz fiil.
 7. Uzunluk ve yapı: her dilde gövde (body) 250-400 kelime olmalı; 200 kelimenin altındaki metin yayımlanmaz. Gövde şu sırayla ilerler:
    (a) ne oldu: kim, ne yaptı, ne zaman, nerede; (b) neden önemli: okur, sektör veya toplum için sonucu;
    (c) temel rakamlar: kaynaktaki tutar, oran, tarih ve ölçümler; (d) bağlam: önceki gelişmeler, rakipler, düzenleme veya araştırma geçmişi.

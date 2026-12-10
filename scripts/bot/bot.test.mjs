@@ -196,7 +196,7 @@ test('baslikKontrol: anahtar sözcükle başlayan başlık geçer; iki noktalı 
   const { baslikKontrol, ikiNoktaliAcilis } = await import('./denetci.mjs');
   const paket = (tr, en) => ({ tr: { title: tr }, en: { title: en } });
   assert.deepEqual(
-    baslikKontrol(paket('OpenAI yeni akıl yürütme modelini tanıttı', 'OpenAI unveils a new reasoning model')),
+    baslikKontrol(paket('OpenAI yeni akıl yürütme modelini tanıttı', 'OpenAI launches a new reasoning model')),
     [],
   );
   assert.deepEqual(baslikKontrol(paket('AB Yapay Zekâ Yasası yeni kuralları devreye aldı', 'AI Act rules take effect across the EU')), []);

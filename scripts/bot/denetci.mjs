@@ -1,6 +1,7 @@
 // jendume iki dilli teknik doğrulama ve kalite denetçisi.
 import { adresiSil, gizliMedyaAdlari } from './gizli.mjs';
 import { olcekKontrol } from './olcek.mjs';
+import { baslikKurallari } from './baslik-kural.mjs';
 
 const RAKAM = /\d+(?:[.,]\d+)*/g;
 
@@ -331,6 +332,9 @@ export function baslikKontrol(paket) {
     if (BELIRSIZ_ACILIS[dil].test(baslik) || baslik.split(/\s+/).length < 4) {
       sorunlar.push(`${D} Başlık belirsiz; ne olduğunu söyleyen, anahtar sözcükle başlayan bir başlık yaz`);
     }
+    // Ortak kurallar (standartlar/BASLIK-VE-ADRES.md): en çok 80 karakter, noktalı virgül, uzun tire, sondaki nokta,
+    // çeviri ve basın bülteni kalıpları. Mesaj başlığın dilinde.
+    for (const s of baslikKurallari(baslik, { dil })) sorunlar.push(`${D} ${s}`);
   }
   return sorunlar;
 }

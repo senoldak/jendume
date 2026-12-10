@@ -16,7 +16,7 @@ const uydur = (n, tohum) =>
 const KAYNAK = `${uydur(120, 5)} 34 milyon dolar ${uydur(60, 6)}`;
 const kotuGovde = `${uydur(120, 1)} otuz dört milyon dolar ${uydur(60, 2)}.`;
 const iyiGovde = `${uydur(120, 1)} 34 milyon dolar ${uydur(60, 2)}.`;
-const en = { title: 'Orionlab unveils new chip', description: 'The firm said otuz dört cümle.', body: `${uydur(250, 4)}.`, perspektif: 'Keep EN.', why_matters: 'Keep EN too.' };
+const en = { title: 'Orionlab launches new chip', description: 'The firm said otuz dört cümle.', body: `${uydur(250, 4)}.`, perspektif: 'Keep EN.', why_matters: 'Keep EN too.' };
 const taslak = (govde = kotuGovde, ek = {}) => ({
   tr: { title: 'Orionlab yeni çipini tanıttı', description: `${uydur(12, 7)}.`, bolge: 'Küresel', perspektif: `${uydur(10, 8)}.`, why_matters: `${uydur(9, 9)}.`, body: govde, key_points: [], rakamlar: [], ...ek },
   en,
@@ -109,7 +109,7 @@ const ENG = ['the', 'company', 'said', 'its', 'new', 'chip', 'uses', 'less', 'po
 const ingilizce = (n, k = 0) => Array.from({ length: n }, (_, i) => ENG[(i + k) % ENG.length]).join(' ');
 const enTaslak = (body) => ({
   tr: { title: 'Orionlab yeni çipini tanıttı', description: 'x.', body: iyiGovde },
-  en: { title: 'Orionlab unveils its new chip design', description: 'The firm said the chip uses less power.', body },
+  en: { title: 'Orionlab launches its new chip design', description: 'The firm said the chip uses less power.', body },
 });
 const EN_KAYNAK = `${KAYNAK} Orionlab signed an agreement of 34 million dollars.`;
 

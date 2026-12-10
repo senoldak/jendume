@@ -1,6 +1,7 @@
 // JEN DUME — kelimelerin ötesinde
 // İki dilli (TR, EN) haber botu ortak yardımcıları.
 import { araBasliklariDuzenle, cumleDuzeni } from './baslik-duzeni.mjs';
+import { haberAdresi } from './haber-adresi.mjs';
 import { mkdir, readFile, readdir, writeFile, access } from 'node:fs/promises';
 import path from 'node:path';
 import { geminiCagir } from './istemci.mjs';
@@ -269,7 +270,7 @@ export async function sonHaberler(rot, gun = 10) {
  * @param {string} trSlug @param {string | undefined} enBaslik @param {(ad: string) => Promise<boolean>} enVarMi
  */
 export async function enSlugUret(trSlug, enBaslik, enVarMi) {
-  const taban = enBaslik ? slugify(tipografi(guvenli(enBaslik), { baslik: true })) : '';
+  const taban = enBaslik ? haberAdresi(tipografi(guvenli(enBaslik), { baslik: true }), { dil: 'en' }) : '';
   if (!taban || taban === trSlug) return trSlug;
   let ad = taban;
   for (let i = 2; await enVarMi(ad); i++) ad = `${taban}-${i}`;
@@ -284,7 +285,9 @@ export async function enSlugUret(trSlug, enBaslik, enVarMi) {
 export async function ucDilliHaberYaz(rot, paket) {
   const category = KATEGORILER.includes(paket.category) ? paket.category : 'yapay-zeka';
   const dateIso = paket.date || new Date().toISOString();
-  const baseSlug = slugify(paket.tr?.title || paket.en?.title || 'haber') || 'haber';
+  // Yeni adres kelime sınırında en çok 60 karakter, kesilirse sonda bağlaç yok (standartlar/BASLIK-VE-ADRES.md);
+  // yayımlanmış adresler değişmez. slugify başka eşleştirmeler için kalır.
+  const baseSlug = haberAdresi(paket.tr?.title || paket.en?.title || '', { dil: paket.tr?.title ? 'tr' : 'en' }) || 'haber';
 
   const trDir = path.join(rot, 'src/content/haberler/tr');
   let slug = baseSlug;
