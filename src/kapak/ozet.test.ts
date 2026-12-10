@@ -15,7 +15,8 @@ const basliklar = (s: string): string[] => JSON.parse(oz(s, 'basliklar').replace
 test('ozetKapakSvg: 1200×675, kimlik, en çok 4 başlık, kalan, kesme yok, liste logoya değmez', () => {
   const s = ozetKapakSvg({ tarih: '13 Kasım 2026', basliklar: GUN, toplam: 32 });
   assert.match(s, /width="1200" height="675"/);
-  assert.ok(s.includes('#f4f5f2') && s.includes('<circle cx="1130" cy="40" r="230" fill="#00924a"/>'));
+  assert.ok(s.includes('#f4f5f2') && s.includes('<g fill="#00924a" fill-opacity="0.500">'));
+  assert.ok(!s.includes('r="230"'), 'dolu daire kalktı');
   assert.ok(!/<text/.test(s));
   const b = basliklar(s);
   assert.ok(b.length >= 2 && b.length <= 4, String(b.length));

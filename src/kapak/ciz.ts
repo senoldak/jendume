@@ -18,21 +18,22 @@ const DAIRE = { cx: 1130, cy: 40 };
 
 // Noktalı halkalar: merkezden dışa her 50 px'te bir halka, halkada ~19 px arayla noktalar. İç halkalar belirgin,
 // dıştakiler kâğıda karışır; başlığın arkasına düşen halkalar okumayı bozmaz. Kâğıdın dışına düşen nokta çizilmez.
-export function noktaliHalkalar({ ilk = 40, adim = 50, son = 790, aralik = 19, nokta = 5.5, ust = 0.5, alt = 0.1 } = {}) {
+// Özet ve bülten kartları da kullanır (ozet.ts): merkez ve tuval ölçüsü biçime göre verilir.
+export function noktaliHalkalar({ cx = DAIRE.cx, cy = DAIRE.cy, g = G, y: yuk = Y, ilk = 40, adim = 50, son = 790, aralik = 19, nokta = 5.5, ust = 0.5, alt = 0.1 } = {}) {
   let svg = '';
   for (let r = ilk; r <= son; r += adim) {
     const t = (r - ilk) / (son - ilk);
     const nr = nokta * (1 - 0.35 * t);
     const n = Math.max(6, Math.round((2 * Math.PI * r) / aralik));
-    let g = '';
+    let grup = '';
     for (let i = 0; i < n; i++) {
       const a = (2 * Math.PI * i) / n + (r / adim) * 0.35;
-      const x = DAIRE.cx + r * Math.cos(a);
-      const y = DAIRE.cy + r * Math.sin(a);
-      if (x < -nr || x > G + nr || y < -nr || y > Y + nr) continue;
-      g += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${nr.toFixed(1)}"/>`;
+      const x = cx + r * Math.cos(a);
+      const y = cy + r * Math.sin(a);
+      if (x < -nr || x > g + nr || y < -nr || y > yuk + nr) continue;
+      grup += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${nr.toFixed(1)}"/>`;
     }
-    if (g) svg += `<g fill="${KIMLIK.yesil}" fill-opacity="${(ust + (alt - ust) * t).toFixed(3)}">${g}</g>`;
+    if (grup) svg += `<g fill="${KIMLIK.yesil}" fill-opacity="${(ust + (alt - ust) * t).toFixed(3)}">${grup}</g>`;
   }
   return svg;
 }

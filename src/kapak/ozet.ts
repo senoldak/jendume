@@ -1,17 +1,19 @@
 // Telegram Günün Özeti kapağı (1200×675 SVG), /tr/gunun-ozeti/<gün>/ sayfasının paylaşım görseli. Haber kapağının
-// dili (ciz.ts): kâğıt zemin, sağ üstte yeşil daire, sol altta levha + "jen dume". kifobu kartı örnek alındı (sahibi):
+// dili (ciz.ts): kâğıt zemin, sağ üstten yayılan noktalı yeşil halkalar, sol altta levha + "jen dume". kifobu kartı örnek alındı (sahibi):
 // tek başlık "Günün Özeti", altında en çok dört haber başlığı (yeşil nokta imleç), sağ altta tarih ve yeşil çizgi.
 // Başlık en çok iki satır olur; sığmayan başlık kesilmez ("…" yok), kapağa girmez, "+N haber daha"ya eklenir.
 import { KIMLIK, genislik, logo, metin, type MetinAyar } from '../lib/kimlik.ts';
 import { listeSigdir } from '../../scripts/bot/gunun-ozeti.mjs';
-import { KAPAK_G, KAPAK_Y } from './ciz.ts';
+import { KAPAK_G, KAPAK_Y, noktaliHalkalar } from './ciz.ts';
 
 const KENAR = 80;
 const IMLEC = 26;
 // kapak 1200×675 (site, Telegram); dikey 1080×1350 (LinkedIn akışı): liste tam genişlik, daha büyük yazı, daha çok başlık.
+// Halkalar kapakta sağ üstten (haber kapağı gibi), dikeyde listenin altındaki boş sağ alttan yayılır; dikeyde tarih
+// okunsun diye ilk halka köşeden 290 px uzakta başlar.
 const BICIMLER = {
-  kapak: { G: KAPAK_G, Y: KAPAK_Y, daire: { cx: 1130, cy: 40, r: 230 }, listeG: 760, bb: 80, mb: 29, azamiOge: 4, ust: 88, ara: 26, azamiSatir: 2, kucuk: 24, tarihB: 22 },
-  dikey: { G: 1080, Y: 1350, daire: { cx: 1060, cy: -30, r: 200 }, listeG: 1080 - 2 * KENAR, bb: 100, mb: 40, azamiOge: 7, ust: 150, ara: 40, azamiSatir: 3, kucuk: 30, tarihB: 28 },
+  kapak: { G: KAPAK_G, Y: KAPAK_Y, daire: { cx: 1130, cy: 40, ilk: 40, son: 790 }, listeG: 760, bb: 80, mb: 29, azamiOge: 4, ust: 88, ara: 26, azamiSatir: 2, kucuk: 24, tarihB: 22 },
+  dikey: { G: 1080, Y: 1350, daire: { cx: 1080, cy: 1350, ilk: 290, son: 940 }, listeG: 1080 - 2 * KENAR, bb: 100, mb: 40, azamiOge: 7, ust: 150, ara: 40, azamiSatir: 3, kucuk: 30, tarihB: 28 },
 };
 
 /** Sözcük sınırında satırlara böler; hiçbir zaman kısaltmaz. */
@@ -86,7 +88,7 @@ export function ozetKapakSvg({ tarih, basliklar, toplam, bicim = 'kapak', baslik
   const veri = `data-basliklar="${ozAttr(JSON.stringify(ogeler.map((o: { baslik: string }) => o.baslik)))}" data-kalan="${kalan}" data-madde-alt="${maddeAlt.toFixed(1)}" data-alt-ust="${altUst}"`;
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${G}" height="${Y}" viewBox="0 0 ${G} ${Y}" ${veri}>` +
-    `<rect width="${G}" height="${Y}" fill="${KIMLIK.kagit}"/><circle cx="${DAIRE.cx}" cy="${DAIRE.cy}" r="${DAIRE.r}" fill="${KIMLIK.yesil}"/>` +
+    `<rect width="${G}" height="${Y}" fill="${KIMLIK.kagit}"/>${noktaliHalkalar({ cx: DAIRE.cx, cy: DAIRE.cy, g: G, y: Y, ilk: DAIRE.ilk, son: DAIRE.son })}` +
     `${svg}${logo(KENAR, Y - 62, 56).svg}</svg>`
   );
 }
