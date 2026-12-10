@@ -4,10 +4,11 @@ import { bolumKapakSvg, kapakSvg, logoSvg } from './ciz.ts';
 
 const yazi = { data: { title: 'Kyutai REKI robot kontrolü için hafıza özellikli modeli tanıttı', category: 'yapay-zeka', breaking: false } } as never;
 
-test('kapakSvg 1200×675, kâğıt zemin, büyük yeşil daire, yazı yol olarak çizilir, slogan yok', () => {
+test('kapakSvg 1200×675, kâğıt zemin, noktalı yeşil halkalar, yazı yol olarak çizilir, slogan yok', () => {
   const svg = kapakSvg(yazi, 'tr');
   assert.match(svg, /width="1200" height="675"/);
-  assert.ok(svg.includes('#f4f5f2') && svg.includes('<circle cx="1130" cy="40" r="230" fill="#00924a"/>'));
+  assert.ok(svg.includes('#f4f5f2') && svg.includes('<g fill="#00924a" fill-opacity="0.500">'));
+  assert.ok(!svg.includes('r="230"'), 'dolu daire kalktı');
   assert.ok((svg.match(/<path /g) ?? []).length > 60);
   assert.ok(!/<text|jendume\.com|Beyond Words/i.test(svg));
   assert.ok(!/#ffc72c|#c8102e/.test(svg), 'eski sarı ve kırmızı yok');

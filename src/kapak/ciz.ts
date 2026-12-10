@@ -1,5 +1,6 @@
 // Haber kapakları: görsel, haberin kendi künyesinden çizilir (dışarıdan fotoğraf alınmaz).
-// Kimlik v2 (BRAND.md §10): kâğıt zemin, sağ üst köşeden taşan büyük yeşil daire (j noktasının büyümüşü), sol üstte
+// Kimlik v2 (BRAND.md §10): kâğıt zemin, sağ üst köşeden yayılan noktalı silik yeşil halkalar (j noktasının büyümüşü;
+// dolu daire 10 Aralık 2026'da halkalara döndü, sahibinin kararı), sol üstte
 // kategori (yeşil, büyük harf), başlık 700, sol altta levha + "jen dume". Kapak tek dillidir: yalnız sayfanın dili
 // (sahibin kararı: iki dilli kapak kalabalıktı).
 // 1200×675 (16:9) SVG döner; /kapak/[lang]/[id].png uç noktası bunu sharp ile PNG'ye çevirir.
@@ -13,7 +14,28 @@ export const KAPAK_Y = 675;
 const G = KAPAK_G;
 const Y = KAPAK_Y;
 const KENAR = 80;
-const DAIRE = { cx: 1130, cy: 40, r: 230 };
+const DAIRE = { cx: 1130, cy: 40 };
+
+// Noktalı halkalar: merkezden dışa her 50 px'te bir halka, halkada ~19 px arayla noktalar. İç halkalar belirgin,
+// dıştakiler kâğıda karışır; başlığın arkasına düşen halkalar okumayı bozmaz. Kâğıdın dışına düşen nokta çizilmez.
+export function noktaliHalkalar({ ilk = 40, adim = 50, son = 790, aralik = 19, nokta = 5.5, ust = 0.5, alt = 0.1 } = {}) {
+  let svg = '';
+  for (let r = ilk; r <= son; r += adim) {
+    const t = (r - ilk) / (son - ilk);
+    const nr = nokta * (1 - 0.35 * t);
+    const n = Math.max(6, Math.round((2 * Math.PI * r) / aralik));
+    let g = '';
+    for (let i = 0; i < n; i++) {
+      const a = (2 * Math.PI * i) / n + (r / adim) * 0.35;
+      const x = DAIRE.cx + r * Math.cos(a);
+      const y = DAIRE.cy + r * Math.sin(a);
+      if (x < -nr || x > G + nr || y < -nr || y > Y + nr) continue;
+      g += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${nr.toFixed(1)}"/>`;
+    }
+    if (g) svg += `<g fill="${KIMLIK.yesil}" fill-opacity="${(ust + (alt - ust) * t).toFixed(3)}">${g}</g>`;
+  }
+  return svg;
+}
 const YAZI_G = 880; // başlık alanı: daireden uzak
 const UST = 170; // kategori satırının altı
 const ALT = 510; // başlığın inebileceği en alt (logo satırının üstünde pay)
@@ -94,7 +116,7 @@ function kapak(d: Kapak, lang: Locale) {
   const marka = logo(KENAR, Y - 62, 56).svg;
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${G}" height="${Y}" viewBox="0 0 ${G} ${Y}">` +
-    `<rect width="${G}" height="${Y}" fill="${KIMLIK.kagit}"/><circle cx="${DAIRE.cx}" cy="${DAIRE.cy}" r="${DAIRE.r}" fill="${KIMLIK.yesil}"/>` +
+    `<rect width="${G}" height="${Y}" fill="${KIMLIK.kagit}"/>${noktaliHalkalar()}` +
     `${ust}${baslik}${marka}</svg>`
   );
 }
