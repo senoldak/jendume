@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-11T19:50:55.961Z",
+ "guncellendi": "2026-12-11T21:50:52.612Z",
  "gunler": {
   "2026-11-02": {
    "tur": 6,
@@ -742,6 +742,20 @@
    },
    "yazilan": 35,
    "havuza": 6
+  },
+  "2026-12-12": {
+   "tur": 1,
+   "bulunan": 556,
+   "degerlendirilen": 18,
+   "elenen": {
+    "daha-once-yazildi": 6,
+    "kapsam-disi": 2,
+    "dusuk-haber-degeri": 5,
+    "kaynak-yetersiz": 2,
+    "standart:kaynak-benzerligi": 1
+   },
+   "yazilan": 2,
+   "havuza": 1
   }
  }
 }
