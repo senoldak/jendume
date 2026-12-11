@@ -85,7 +85,7 @@ const SIMDI = new Date('2026-11-14T08:00:00Z');
 test('öğe RSS biçiminde', async () => {
   const metinler = [];
   const [o] = await eurlexOgeleri({ simdi: SIMDI, hent: sparqlHent([R2487]), metinAl: async (u) => (metinler.push(u), uzun) });
-  assert.equal(metinler[0], 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32026R2487');
+  assert.equal(metinler[0], '32026R2487');
   assert.equal(o.guid, 'CELEX:32026R2487');
   assert.equal(o.link, 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2487');
   assert.equal(o.title, kisaBaslik(R2487.baslik.value));
@@ -160,11 +160,35 @@ test('yalnız numara ve başlıktan oluşan metin yetmez', async () => {
 
 const yanitBelge = (status, govde, basliklar = {}) => async () => ({ ok: status >= 200 && status < 300, status, headers: new Headers(basliklar), text: async () => govde });
 
-test('belgeAl WAF sınamasını ve boş gövdeyi hata sayar', async () => {
-  await assert.rejects(belgeAl('https://eur-lex.europa.eu/x', { hent: yanitBelge(202, '', { 'x-amzn-waf-action': 'challenge' }) }), /WAF/);
-  await assert.rejects(belgeAl('https://eur-lex.europa.eu/x', { hent: yanitBelge(200, '') }), /boş/);
-  await assert.rejects(belgeAl('https://eur-lex.europa.eu/x', { hent: yanitBelge(403, 'x') }), /403/);
-  assert.equal(await belgeAl('https://eur-lex.europa.eu/x', { hent: yanitBelge(200, uzun) }), uzun);
+test('belgeAl metni Cellar içerik anlaşmasıyla ister (eur-lex.europa.eu otomatik isteğe WAF sınaması döndürür)', async () => {
+  const istekler = [];
+  const hent = async (url, init) => (istekler.push({ url, init }), new Response(uzun, { headers: { 'content-type': 'application/xhtml+xml;charset=UTF-8' } }));
+  assert.equal(await belgeAl('32026R2487', { hent }), uzun);
+  assert.equal(istekler[0].url, 'http://publications.europa.eu/resource/celex/32026R2487');
+  assert.equal(istekler[0].init.headers['Accept-Language'], 'eng');
+  assert.match(istekler[0].init.headers.Accept, /xhtml/);
+  assert.equal(istekler[0].init.redirect, 'follow');
+});
+
+test('belgeAl hata, HTML olmayan ve boş yanıtı hata sayar', async () => {
+  await assert.rejects(belgeAl('32026R2487', { hent: yanitBelge(404, 'x', { 'content-type': 'text/html' }) }), /32026R2487.*404/);
+  await assert.rejects(belgeAl('32026R2487', { hent: yanitBelge(200, '%PDF', { 'content-type': 'application/pdf' }) }), /pdf/);
+  await assert.rejects(belgeAl('32026R2487', { hent: yanitBelge(200, '', { 'content-type': 'text/html' }) }), /boş/);
+});
+
+test('belgeAl 300 Multiple Choices yanıtında ilk DOC bağlantısını izler', async () => {
+  const DOC1 = 'http://publications.europa.eu/resource/cellar/0b1c2d3e-0000-11f0-9a1b-01aa75ed71a1.0006.03/DOC_1';
+  const secenek = `<html><body><a href="${DOC1}">DOC_1</a> <a href="${DOC1.replace('DOC_1', 'DOC_2')}">DOC_2</a></body></html>`;
+  const istenen = [];
+  const hent = async (url) => {
+    istenen.push(String(url));
+    return istenen.length === 1
+      ? new Response(secenek, { status: 300, headers: { 'content-type': 'text/html' } })
+      : new Response(uzun, { headers: { 'content-type': 'text/html' } });
+  };
+  assert.equal(await belgeAl('22026A02323', { hent }), uzun);
+  assert.deepEqual(istenen, ['http://publications.europa.eu/resource/celex/22026A02323', DOC1]);
+  await assert.rejects(belgeAl('22026A02323', { hent: yanitBelge(300, '<html></html>', { 'content-type': 'text/html' }) }), /22026A02323.*300/);
 });
 
 test('kısa metin uyarı yazar', async (t) => {

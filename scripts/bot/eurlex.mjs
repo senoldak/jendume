@@ -91,14 +91,35 @@ export function belgeMetni(html) {
   return satirlar.join('\n').slice(0, ICERIK_ENCOK);
 }
 
-// EUR-Lex önünde AWS WAF var: sınama yanıtı HTTP 202 ve boş gövdedir; bu bir hata olarak görünmeli, sessiz bir hafta gibi değil.
-export async function belgeAl(url, { hent = fetch } = {}) {
-  const r = await hent(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'text/html' }, signal: AbortSignal.timeout(30_000) });
-  const waf = r.headers?.get?.('x-amzn-waf-action');
-  if (waf) throw new Error(`EUR-Lex WAF ${waf} (HTTP ${r.status})`);
-  if (r.status !== 200) throw new Error(`EUR-Lex HTTP ${r.status}`);
+// Metin Yayın Ofisi'nin Cellar'ından içerik anlaşmasıyla alınır: eur-lex.europa.eu otomatik isteklere AWS WAF sınaması
+// (HTTP 202, boş gövde) döndürür; Cellar aynı belgeyi 303 ile XHTML'e yönlendirir. Birden çok dosyalı işlemlerde Cellar
+// 300 Multiple Choices ile DOC_n listesi verebilir; fetch 300'ü izlemediği için ilk DOC bağlantısı izlenir.
+const DOC_BAGLANTISI = /https?:\/\/publications\.europa\.eu\/resource\/cellar\/[^"'<>\s]+\/DOC_\d+/;
+
+export async function belgeAl(celex, { hent = fetch } = {}) {
+  const al = (url) => hent(url, {
+    headers: { 'User-Agent': USER_AGENT, Accept: 'application/xhtml+xml, text/html;q=0.9', 'Accept-Language': 'eng' },
+    redirect: 'follow',
+    signal: AbortSignal.timeout(30_000),
+  });
+  let r = await al(`http://publications.europa.eu/resource/celex/${encodeURIComponent(celex)}`);
+  if (r.status === 300) {
+    const doc = (await r.text()).match(DOC_BAGLANTISI)?.[0];
+    if (!doc) throw new Error(`EUR-Lex ${celex}: Cellar 300, DOC bağlantısı yok`);
+    r = await al(doc);
+  }
+  // Hata yanıtının gövdesi okunmadan bırakılmaz (bağlantı açık kalmasın).
+  if (!r.ok) {
+    await r.body?.cancel?.();
+    throw new Error(`EUR-Lex ${celex}: Cellar HTTP ${r.status}`);
+  }
+  const tur = r.headers?.get?.('content-type') ?? '';
+  if (!/html/i.test(tur)) {
+    await r.body?.cancel?.();
+    throw new Error(`EUR-Lex ${celex}: beklenmeyen içerik türü ${tur || '(yok)'}`);
+  }
   const metin = await r.text();
-  if (!metin.trim()) throw new Error('EUR-Lex boş gövde (HTTP 200)');
+  if (!metin.trim()) throw new Error(`EUR-Lex ${celex}: boş gövde`);
   return metin;
 }
 
@@ -116,7 +137,7 @@ const gunOnce = (simdi, n) => new Date(simdi.getTime() - n * 864e5).toISOString(
 const duzYazi = (metin) => metin.split('\n').filter((l) => l.length >= DUZ_YAZI_SATIRI).join('').length;
 
 /**
- * @param {{ simdi?: Date, hent?: typeof fetch, metinAl?: (url: string) => Promise<string>, goruldu?: (guid: string) => boolean }} p
+ * @param {{ simdi?: Date, hent?: typeof fetch, metinAl?: (celex: string) => Promise<string>, goruldu?: (guid: string) => boolean }} p
  *   goruldu: karara bağlanmış belge metni yeniden çekilmez; öğesi metinsiz döner (kayıt tutarlılığı için).
  */
 export async function eurlexOgeleri({ simdi = new Date(), hent = fetch, metinAl = belgeAl, goruldu = () => false } = {}) {
@@ -147,7 +168,7 @@ export async function eurlexOgeleri({ simdi = new Date(), hent = fetch, metinAl 
     cekilen++;
     let icerik = '';
     try {
-      icerik = belgeMetni(await metinAl(`https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:${encodeURIComponent(k.celex)}`));
+      icerik = belgeMetni(await metinAl(k.celex));
     } catch (e) {
       console.warn(`  EUR-Lex ${k.celex}: metin alınamadı (${e.message}); sonraki koşuda yeniden denenecek`);
       continue;
