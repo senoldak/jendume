@@ -1,7 +1,7 @@
 ---
 lang: tr
 title: "Anthropic yaşam bilimleri alanındaki açık pozisyonlarını artırdı · 11 Aralık, kapanış"
-description: "Anthropic yaşam bilimleri, sağlık ve biyoseksüel alanındaki açık pozisyon sayısını mart ayından aralık ayına kadar altı kat artırdı."
+description: "Anthropic yaşam bilimleri, sağlık ve biyogüvenlik alanındaki açık pozisyon sayısını mart ayından aralık ayına kadar altı kat artırdı."
 category: ekonomi
 date: 2026-12-12T03:50:49.706Z
 esId: "anthropic-life-sciences-job-postings-grow-11-december-closing"
@@ -25,6 +25,6 @@ breaking: false
 draft: false
 ---
 
-Anthropic, yaşam bilimleri, sağlık ve biyoseksüel alanındaki açık pozisyon sayısında mart ayından aralık ayına kadar dikkat çekici bir artış kaydetti. Şirketin bu alanlardaki açık rolleri mart ayındaki seviyesinden aralık ayına kadar yükselerek önemli bir büyüme gösterdi. Açıklanan verilere göre yaşam bilimleri, bu artıştaki en büyük payın sahibi oldu ve toplam pozisyonların büyük kısmını oluşturdu. Laboratuvar, sektördeki insan kaynağını genişletmek ve araştırma kapasitesini artırmak amacıyla bu alanlarda yeni kadrolar açmaya devam ediyor.
+Anthropic, yaşam bilimleri, sağlık ve biyogüvenlik alanındaki açık pozisyon sayısında mart ayından aralık ayına kadar dikkat çekici bir artış kaydetti. Şirketin bu alanlardaki açık rolleri mart ayındaki seviyesinden aralık ayına kadar yükselerek önemli bir büyüme gösterdi. Açıklanan verilere göre yaşam bilimleri, bu artıştaki en büyük payın sahibi oldu ve toplam pozisyonların büyük kısmını oluşturdu. Laboratuvar, sektördeki insan kaynağını genişletmek ve araştırma kapasitesini artırmak amacıyla bu alanlarda yeni kadrolar açmaya devam ediyor.
 
-Bu kadro genişletme hamlesi, yapay zekâ şirketlerinin sağlık ve biyoseksüel gibi kritik ve hassas alanlardaki çalışmalarını hızlandırdığını, nitelikli araştırmacılara olan talebin ise katlanarak arttığını gözler önüne seriyor. Şirketin açık pozisyon verileri, sektördeki büyüme dinamiklerini ve laboratuvarların öncelik verdiği stratejik alanları açıkça ortaya koyuyor. Yapılan analizler, bu tür işe alım trendlerinin önümüzdeki dönemde yapay zekâ uygulamalarının ve bilimsel araştırmaların yönünü belirleyeceğini işaret ediyor. Sektördeki bu yoğunlaşma, şirketlerin toplumsal etki ve güvenlik konularına daha fazla kaynak ayırdığının somut bir göstergesi olarak değerlendiriliyor.
+Bu kadro genişletme hamlesi, yapay zekâ şirketlerinin sağlık ve biyogüvenlik gibi kritik ve hassas alanlardaki çalışmalarını hızlandırdığını, nitelikli araştırmacılara olan talebin ise katlanarak arttığını gözler önüne seriyor. Şirketin açık pozisyon verileri, sektördeki büyüme dinamiklerini ve laboratuvarların öncelik verdiği stratejik alanları açıkça ortaya koyuyor. Yapılan analizler, bu tür işe alım trendlerinin önümüzdeki dönemde yapay zekâ uygulamalarının ve bilimsel araştırmaların yönünü belirleyeceğini işaret ediyor. Sektördeki bu yoğunlaşma, şirketlerin toplumsal etki ve güvenlik konularına daha fazla kaynak ayırdığının somut bir göstergesi olarak değerlendiriliyor.
