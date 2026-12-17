@@ -8,6 +8,7 @@ import { haberYolu, karsiYol } from './src/lib/yollar.mjs';
 import { esKimligi } from './src/lib/es-kimlik.mjs';
 import { sozlukEklentisi } from './src/lib/sozluk.mjs';
 import { onyuzMaddesiYayinda } from './src/lib/yayinda.mjs';
+import { haritadanCikanListe } from './src/lib/harita-liste.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { fileURLToPath } from 'node:url';
 import { satteriGraf } from './src/lib/graf/kart.mjs';
@@ -129,7 +130,8 @@ export default defineConfig({
   integrations: [
     grafDenetimi(),
     sitemap({
-      filter: (page) => !haritaDisi(page),
+      // Kategori ve konu sayfalaması haritaya girmez (src/lib/harita-liste.mjs).
+      filter: (page) => !haritaDisi(page) && !haritadanCikanListe(new URL(page).pathname),
       serialize(item) {
         // Kök (/) dil seçim sayfasıdır: /en/ ile /tr/'nin x-default'u.
         if (item.url === ROOT || item.url === `${SITE}/en/` || item.url === `${SITE}/tr/`) {
