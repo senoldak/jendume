@@ -1,30 +1,5 @@
 {
   "gorulen": {
-    "k2d427e:59776407e7cb8b47": "2026-11-21T15:50:54.464Z",
-    "k2e841d:e9297e2494f6eb1a": "2026-11-21T15:50:54.464Z",
-    "k74f74a:c7a7810c2d1fad12": "2026-11-21T15:50:54.464Z",
-    "k2e841d:2b9df41f448af3cb": "2026-11-21T15:50:54.464Z",
-    "k74f74a:6a1115c2f475591e": "2026-11-21T15:50:54.464Z",
-    "k2e841d:009355b4a50f4a15": "2026-11-21T15:50:54.464Z",
-    "k74f74a:77d5cf2694f09be5": "2026-11-21T15:50:54.464Z",
-    "k38ef42:515352eb270f6bc9": "2026-11-21T15:50:54.464Z",
-    "k8601e1:dd0bf1eb9c7ace25": "2026-11-21T15:50:54.464Z",
-    "k2e841d:0702a1ca3f3dd6b7": "2026-11-21T15:50:54.464Z",
-    "k78637d:56f844a141422536": "2026-11-21T15:50:54.464Z",
-    "k2e841d:84538afcbaf8107e": "2026-11-21T15:50:54.464Z",
-    "k74f74a:3ae8b91b117443ee": "2026-11-21T15:50:54.464Z",
-    "k2e841d:3549c4a418c7b36c": "2026-11-21T15:50:54.464Z",
-    "k74f74a:7841ae012522d169": "2026-11-21T15:50:54.464Z",
-    "k59b8ca:4a77de55f8a15be6": "2026-11-21T15:50:54.464Z",
-    "k2e841d:a4a8fdfd92441b96": "2026-11-21T15:50:54.464Z",
-    "k2e841d:18d55a8d48d67382": "2026-11-21T15:50:54.464Z",
-    "k74f74a:4201da560e219022": "2026-11-21T15:50:54.464Z",
-    "k74f74a:39bd02595fc92d66": "2026-11-21T15:50:54.464Z",
-    "k74f74a:c4c993ad86acd5d1": "2026-11-21T15:50:54.464Z",
-    "k1efb7c:d8f2f1a6aefc5aaa": "2026-11-21T15:50:54.464Z",
-    "k2d427e:b3854eb66bd6d55b": "2026-11-21T15:50:54.464Z",
-    "k59b8ca:31a5bbe3586cb748": "2026-11-21T15:50:54.464Z",
-    "kd9a613:dfe57c9e945bab55": "2026-11-21T15:50:54.464Z",
     "kea595f:fdd18579bbac7e9b": "2026-11-21T17:50:54.453Z",
     "k74f74a:36b835682e72d3e0": "2026-11-21T17:50:54.453Z",
     "kd9a613:b4d3df926460c0a0": "2026-11-21T17:50:54.453Z",
@@ -9229,7 +9204,53 @@
     "k38ef42:6d5f7ab5a29d2740": "2026-12-21T13:50:56.192Z",
     "k09feb3:4478f2edb032bb0f": "2026-12-21T13:50:56.192Z",
     "kd9a613:6730ca0d1066900f": "2026-12-21T13:50:56.192Z",
-    "k74f74a:036a27a4894f1e57": "2026-12-21T13:50:56.192Z"
+    "k74f74a:036a27a4894f1e57": "2026-12-21T13:50:56.192Z",
+    "k8601e1:d613b1f1e10b86d5": "2026-12-21T15:51:01.417Z",
+    "kd4ca61:deae1867fc03430f": "2026-12-21T15:51:01.417Z",
+    "k2d427e:4ae26bde9eda660e": "2026-12-21T15:51:01.417Z",
+    "openai:https://openai.com/index/voyager": "2026-12-21T15:51:01.417Z",
+    "openai:https://openai.com/index/next-generation-game-development": "2026-12-21T15:51:01.417Z",
+    "k2d427e:f164488604cff701": "2026-12-21T15:51:01.417Z",
+    "kad5125:13242f5ad99c162e": "2026-12-21T15:51:01.417Z",
+    "k74f74a:ff6c57d6c4982f42": "2026-12-21T15:51:01.417Z",
+    "k38ef42:4a4384bf6ce8dfe1": "2026-12-21T15:51:01.417Z",
+    "k2d427e:fccd8ca21bacc398": "2026-12-21T15:51:01.417Z",
+    "k2d427e:44dc471fe5238f86": "2026-12-21T15:51:01.417Z",
+    "ke82007:0a5cb8979108568c": "2026-12-21T15:51:01.417Z",
+    "kad5125:9dfdddb614cc568c": "2026-12-21T15:51:01.417Z",
+    "k59b8ca:ba618ed4d443613a": "2026-12-21T15:51:01.417Z",
+    "kb6d2b7:338934a97deff538": "2026-12-21T15:51:01.417Z",
+    "k74f74a:a6fc3f2e073442c5": "2026-12-21T15:51:01.417Z",
+    "k2e841d:0d3029dc9b0d2ee3": "2026-12-21T15:51:01.417Z",
+    "k4f0fb7:423dc87905e88747": "2026-12-21T15:51:01.417Z",
+    "k2d427e:52d213d9c218b4da": "2026-12-21T15:51:01.417Z",
+    "k2e841d:8e94e31e81c8da8c": "2026-12-21T15:51:01.417Z",
+    "k2d427e:92cd6065ea05dcb6": "2026-12-21T15:51:01.417Z",
+    "kd9a613:81072d9c7f6287de": "2026-12-21T15:51:01.417Z",
+    "kad5125:11c65d7e1f8e1718": "2026-12-21T15:51:01.417Z",
+    "k2d427e:33d7e844cfa5bfe9": "2026-12-21T15:51:01.417Z",
+    "k2d427e:d3f3c08cab0dfa59": "2026-12-21T15:51:01.417Z",
+    "k74f74a:07ea8519e685536c": "2026-12-21T15:51:01.417Z",
+    "k2d427e:ef8eff300ac07619": "2026-12-21T15:51:01.417Z",
+    "k2d427e:2a35fdce71d0b153": "2026-12-21T15:51:01.417Z",
+    "k2e841d:c1eb36b03e06e173": "2026-12-21T15:51:01.417Z",
+    "ka5e8e4:2a7ab75f5276995d": "2026-12-21T15:51:01.417Z",
+    "k78637d:10066c59e3744047": "2026-12-21T15:51:01.417Z",
+    "k8601e1:3a5e608e53ec1347": "2026-12-21T15:51:01.417Z",
+    "kd4ca61:53ad91a542fd25b7": "2026-12-21T15:51:01.417Z",
+    "k2d427e:19a85bd79b3a4bad": "2026-12-21T15:51:01.417Z",
+    "kb7f905:fc7aa5db19e62311": "2026-12-21T15:51:01.417Z",
+    "k74f74a:db391367e9e08341": "2026-12-21T15:51:01.417Z",
+    "k59b8ca:59b420edb1ea72b5": "2026-12-21T15:51:01.417Z",
+    "openai:https://openai.com/index/gpt-ada-physics": "2026-12-21T15:51:01.417Z",
+    "k2d427e:3e3f1bc424788bdf": "2026-12-21T15:51:01.417Z",
+    "k39a0e6:b6836c9ef83dfe18": "2026-12-21T15:51:01.417Z",
+    "k2d427e:755f5a86cc4a43d6": "2026-12-21T15:51:01.417Z",
+    "k2d427e:7472329e621e3927": "2026-12-21T15:51:01.417Z",
+    "k621881:01f07f57b3b94f8f": "2026-12-21T15:51:01.417Z",
+    "k2d427e:370ba05838a00a72": "2026-12-21T15:51:01.417Z",
+    "k2d427e:af9e2db0332f92dd": "2026-12-21T15:51:01.417Z",
+    "k9f3ec7:6be083d0a4a3a5ef": "2026-12-21T15:51:01.417Z"
   },
   "hatalar": {
     "kd9a613:6a07097c5decbbe9": {
@@ -9621,38 +9642,34 @@
       "sayi": 1,
       "mesaj": "Gemini bozuk yanıt (gemini-3.1-flash-lite, çıkış tavanına çarptı): Unterminated string in JSON at position 2430 (line 12 column 1805)",
       "zaman": "2026-12-16T15:50:55.660Z"
+    },
+    "kb7f905:bee5a3d48553bc0f": {
+      "sayi": 1,
+      "mesaj": "Gemini: çok fazla deneme",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:051d8e7e61dbab4d": {
+      "sayi": 1,
+      "mesaj": "Gemini: çok fazla deneme",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:862bf68f023fb732": {
+      "sayi": 1,
+      "mesaj": "Gemini: çok fazla deneme",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:ee50d8816697ab15": {
+      "sayi": 1,
+      "mesaj": "Gemini: çok fazla deneme",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:7b0c1fd9c3aacb53": {
+      "sayi": 1,
+      "mesaj": "Gemini: çok fazla deneme",
+      "zaman": "2026-12-21T15:51:01.417Z"
     }
   },
   "ayrik": {
-    "haber:apple-akilli-gozluk-ve-kamerali-airpods-modellerini-2027-de-piyasaya-surmeye-haz|k2e841d:a4a8fdfd92441b96": "2026-11-21T15:50:54.464Z",
-    "haber:alliance-for-secure-ai-ve-sivil-toplum-kuruluslari-bes-teknoloji-devine-dava-act|k74f74a:4201da560e219022": "2026-11-21T15:50:54.464Z",
-    "haber:anthropic-83-dolar-hisse-fiyatiyla-halka-arz-surecini-baslatiyor|k74f74a:4201da560e219022": "2026-11-21T15:50:54.464Z",
-    "haber:anthropic-arastirmacisi-yapay-zekanin-insanlari-issiz-birakacagini-ongoruyor|k74f74a:4201da560e219022": "2026-11-21T15:50:54.464Z",
-    "haber:alliance-for-secure-ai-ve-sivil-toplum-kuruluslari-bes-teknoloji-devine-dava-act|k59b8ca:31a5bbe3586cb748": "2026-11-21T15:50:54.464Z",
-    "haber:anthropic-83-dolar-hisse-fiyatiyla-halka-arz-surecini-baslatiyor|k59b8ca:31a5bbe3586cb748": "2026-11-21T15:50:54.464Z",
-    "haber:anthropic-arastirmacisi-yapay-zekanin-insanlari-issiz-birakacagini-ongoruyor|k59b8ca:31a5bbe3586cb748": "2026-11-21T15:50:54.464Z",
-    "haber:foundation-future-industries-yeni-insansi-robotu-phantom-mkii-modelini-tanitti|k74f74a:77d5cf2694f09be5": "2026-11-21T15:50:54.464Z",
-    "haber:trump-yonetimi-yapay-zeka-destekli-siber-saldirilari-raporlama-standartlarini-ta|k74f74a:77d5cf2694f09be5": "2026-11-21T15:50:54.464Z",
-    "haber:foundation-future-industries-yeni-insansi-robotu-phantom-mkii-modelini-tanitti|k8601e1:dd0bf1eb9c7ace25": "2026-11-21T15:50:54.464Z",
-    "haber:spacex-yapay-zeka-super-bilgisayari-icin-24-milyar-dolarlik-tesis-kuruyor|k8601e1:dd0bf1eb9c7ace25": "2026-11-21T15:50:54.464Z",
-    "haber:trump-yonetimi-yapay-zeka-destekli-siber-saldirilari-raporlama-standartlarini-ta|k8601e1:dd0bf1eb9c7ace25": "2026-11-21T15:50:54.464Z",
-    "haber:alliance-for-secure-ai-ve-sivil-toplum-kuruluslari-bes-teknoloji-devine-dava-act|k74f74a:0392340b5cbc4317": "2026-11-21T15:50:54.464Z",
-    "haber:anthropic-islem-gucu-harcamalarini-yillik-dort-katina-cikariyor|k74f74a:0392340b5cbc4317": "2026-11-21T15:50:54.464Z",
-    "haber:anthropic-ve-openai-halka-arz-yarisinda-karsi-karsiya|k74f74a:0392340b5cbc4317": "2026-11-21T15:50:54.464Z",
-    "haber:abd-cin-in-bulut-uzerinden-yapay-zeka-cipi-kiralamasini-engelliyor|k78637d:56f844a141422536": "2026-11-21T15:50:54.464Z",
-    "haber:cin-in-3-2-milyar-dolarlik-yapay-zeka-projeleri-abd-ihracat-denetimleriyle-risk|k78637d:56f844a141422536": "2026-11-21T15:50:54.464Z",
-    "haber:elevenlabs-ses-teknolojisinin-otesine-gecerek-kurumsal-is-cozumlerine-odaklaniyo|k78637d:56f844a141422536": "2026-11-21T15:50:54.464Z",
-    "haber:agile-robots-softbank-liderligindeki-yatirimla-8-5-milyar-dolar-degerlemeye-ulas|k74f74a:39bd02595fc92d66": "2026-11-21T15:50:54.464Z",
-    "haber:softbank-yapay-zeka-veri-merkezleri-icin-yaptigi-enerji-yatiriminda-milyarlarca|k74f74a:39bd02595fc92d66": "2026-11-21T15:50:54.464Z",
-    "haber:softbank-yapay-zeka-yatirimlari-nedeniyle-7-milyar-dolar-zarar-acikladi|k74f74a:39bd02595fc92d66": "2026-11-21T15:50:54.464Z",
-    "haber:abd-cin-in-bulut-uzerinden-yapay-zeka-cipi-kiralamasini-engelliyor|k74f74a:7841ae012522d169": "2026-11-21T15:50:54.464Z",
-    "haber:cin-in-3-2-milyar-dolarlik-yapay-zeka-projeleri-abd-ihracat-denetimleriyle-risk|k74f74a:7841ae012522d169": "2026-11-21T15:50:54.464Z",
-    "haber:elevenlabs-ses-teknolojisinin-otesine-gecerek-kurumsal-is-cozumlerine-odaklaniyo|k74f74a:7841ae012522d169": "2026-11-21T15:50:54.464Z",
-    "haber:apple-ceo-su-john-ternus-yapay-zeka-gelistirme-sureclerinin-hizlandirilmasini-ta|k2e841d:a4a8fdfd92441b96": "2026-11-21T15:50:54.464Z",
-    "haber:apple-cihazlari-otonom-yoneten-yeni-bir-yapay-zeka-ajani-gelistiriyor|k2e841d:a4a8fdfd92441b96": "2026-11-21T15:50:54.464Z",
-    "k59b8ca:31a5bbe3586cb748|k74f74a:4201da560e219022": "2026-11-21T15:50:54.464Z",
-    "k74f74a:77d5cf2694f09be5|k8601e1:dd0bf1eb9c7ace25": "2026-11-21T15:50:54.464Z",
-    "k74f74a:7841ae012522d169|k78637d:56f844a141422536": "2026-11-21T15:50:54.464Z",
     "haber:spacex-yapay-zeka-super-bilgisayari-icin-24-milyar-dolarlik-tesis-kuruyor|k8601e1:4a8c7cd51032d6e6": "2026-11-21T17:50:54.453Z",
     "haber:california-yonetimi-openai-ye-karsi-dava-acti-sorumluluk-tartismasi-buyuyor|k2e841d:737082197a8f4b88": "2026-11-21T17:50:54.453Z",
     "haber:google-buyuk-dil-modellerinde-veri-transferini-hizlandiran-tpu-sync-kutuphanesin|k2e841d:737082197a8f4b88": "2026-11-21T17:50:54.453Z",
@@ -22558,7 +22575,85 @@
     "k74f74a:e5538ab0d40d50b0|k78637d:c1197a0c9992fbc8": "2026-12-21T13:50:56.192Z",
     "k2e841d:39d20f7bc8d3e30c|k2e841d:d21f6c0997e06e02": "2026-12-21T13:50:56.192Z",
     "k2e841d:d21f6c0997e06e02|k38ef42:b7f6fd230d93698e": "2026-12-21T13:50:56.192Z",
-    "k2e841d:39d20f7bc8d3e30c|k38ef42:b7f6fd230d93698e": "2026-12-21T13:50:56.192Z"
+    "k2e841d:39d20f7bc8d3e30c|k38ef42:b7f6fd230d93698e": "2026-12-21T13:50:56.192Z",
+    "haber:amazon-bedrock-alisveris-asistanlarinin-sohbet-icinde-odeme-almasini-sagliyor|kd4ca61:53ad91a542fd25b7": "2026-12-21T15:51:01.417Z",
+    "haber:bill-gates-yapay-zeka-destekli-siber-saldirilarin-artacagi-konusunda|k59b8ca:ba618ed4d443613a": "2026-12-21T15:51:01.417Z",
+    "haber:spacexsi-sirketine-izinsiz-icerik-kullanimi-nedeniyle-telif-davasi-acildi|k59b8ca:ba618ed4d443613a": "2026-12-21T15:51:01.417Z",
+    "haber:chatgpt-artik-work-ve-chat-sekmelerini-birlestirerek-tek-arayuz|k621881:01f07f57b3b94f8f": "2026-12-21T15:51:01.417Z",
+    "haber:chatgpt-pazarlama-eklentisi-canva-ve-hubspot-ile-entegre-calisiyor|k621881:01f07f57b3b94f8f": "2026-12-21T15:51:01.417Z",
+    "haber:chatgpt-reklam-sistemiyle-yillik-1-milyar-dolar-gelir-barajini-asti|k621881:01f07f57b3b94f8f": "2026-12-21T15:51:01.417Z",
+    "haber:anthropic-nscale-ve-openai-sirketlerinde-finansal-ve-hukuki-surecler|k8601e1:3a5e608e53ec1347": "2026-12-21T15:51:01.417Z",
+    "haber:anthropic-openai-ve-meta-rusya-baglantili-askeri-ise-alim-agini|k8601e1:3a5e608e53ec1347": "2026-12-21T15:51:01.417Z",
+    "haber:anthropic-ve-openai-calisanlari-pazar-yarisinda-guvenlik|k8601e1:3a5e608e53ec1347": "2026-12-21T15:51:01.417Z",
+    "haber:apple-iphone-fotograflarinda-yapay-zeka-filigrani-kullanmaya-basladi|kad5125:13242f5ad99c162e": "2026-12-21T15:51:01.417Z",
+    "haber:oracle-yapay-zeka-yatirimlari-icin-2030-a-kadar-finansman-sagladi|k2d427e:755f5a86cc4a43d6": "2026-12-21T15:51:01.417Z",
+    "haber:yazilim-dunyasi-kod-guvenligini-matematiksel-kanitlarla-garanti-altina|k2d427e:755f5a86cc4a43d6": "2026-12-21T15:51:01.417Z",
+    "haber:yazilimci-yapay-zeka-ajaniyla-universite-diplomasi-aldi|k2d427e:755f5a86cc4a43d6": "2026-12-21T15:51:01.417Z",
+    "haber:google-ve-samsung-akilli-gozlukleriyle-canli-ceviri-yapti|k38ef42:4a4384bf6ce8dfe1": "2026-12-21T15:51:01.417Z",
+    "haber:samsung-ve-verizon-abd-yapay-zeka-destekli-5g-sebekesini-kurdu|k38ef42:4a4384bf6ce8dfe1": "2026-12-21T15:51:01.417Z",
+    "haber:samsung-yapay-zeka-veri-merkezi-sogutmasi-icin-modexus-u-satin-aliyor|k38ef42:4a4384bf6ce8dfe1": "2026-12-21T15:51:01.417Z",
+    "haber:avrupa-birligi-yapay-zekanin-isten-cikarma-karari-almasini-yasakliyor|k2d427e:fccd8ca21bacc398": "2026-12-21T15:51:01.417Z",
+    "haber:federal-havacilik-idaresi-calisani-smart-sisteminin-karmasa|k2d427e:fccd8ca21bacc398": "2026-12-21T15:51:01.417Z",
+    "haber:federal-yapay-zeka-duzenleyicisi-tasarisi-modeller-icin-lisans-sarti|k2d427e:fccd8ca21bacc398": "2026-12-21T15:51:01.417Z",
+    "haber:nvidia-ve-run-ai-satin-almasi-icin-avrupa-mahkemesinden-iptal-karari|k2d427e:7472329e621e3927": "2026-12-21T15:51:01.417Z",
+    "haber:oracle-yapay-zeka-yatirimlari-icin-2030-a-kadar-finansman-sagladi|k2d427e:7472329e621e3927": "2026-12-21T15:51:01.417Z",
+    "haber:yazilim-dunyasi-kod-guvenligini-matematiksel-kanitlarla-garanti-altina|k2d427e:7472329e621e3927": "2026-12-21T15:51:01.417Z",
+    "haber:weight-space-labs-50-bin-modelden-egittigi-theta-modelini-tanitti|k2d427e:44dc471fe5238f86": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-teksas-eyaletinin-austin-sehrinde-dort-ayakli-robotlari-test|kd4ca61:53ad91a542fd25b7": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-ve-microsoft-beyaz-saray-yapay-zeka-mutabakatina-katiliyor|kd4ca61:53ad91a542fd25b7": "2026-12-21T15:51:01.417Z",
+    "haber:max-planck-akilli-sistemler-enstitusu-hizli-robot-bacak-gelistirdi|kad5125:9dfdddb614cc568c": "2026-12-21T15:51:01.417Z",
+    "haber:moonshot-un-kimi-modeli-siber-saldiri-yeteneklerinde-abd-li-rakiplerini-yakaladi|kad5125:9dfdddb614cc568c": "2026-12-21T15:51:01.417Z",
+    "haber:spongeworthy-yapimi-uc-film-hbo-max-kataloguna-ekleniyor|kad5125:9dfdddb614cc568c": "2026-12-21T15:51:01.417Z",
+    "haber:qt-sense-ve-deepcyte-ilac-guvenligi-tahminlerini-gelistirmek-icin-is-birligi-yap|kb6d2b7:338934a97deff538": "2026-12-21T15:51:01.417Z",
+    "haber:rivian-yeni-surucusuz-d2-robotaksi-modelini-ve-asistanini-tanitti|k74f74a:a6fc3f2e073442c5": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-bedrock-alisveris-asistanlarinin-sohbet-icinde-odeme-almasini-sagliyor|kb7f905:fc7aa5db19e62311": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-teksas-eyaletinin-austin-sehrinde-dort-ayakli-robotlari-test|kb7f905:fc7aa5db19e62311": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-ve-microsoft-beyaz-saray-yapay-zeka-mutabakatina-katiliyor|kb7f905:fc7aa5db19e62311": "2026-12-21T15:51:01.417Z",
+    "haber:arastirma-sirketlerin-yapay-zeka-ajanlarini-kontrol-etmekte-zorlandigini-gosteri|k74f74a:7b0c1fd9c3aacb53": "2026-12-21T15:51:01.417Z",
+    "haber:cisa-eski-direktoru-easterly-yapay-zeka-guvenlik-risklerine-karsi|k74f74a:7b0c1fd9c3aacb53": "2026-12-21T15:51:01.417Z",
+    "haber:daytona-sunucularindaki-acik-yapay-zeka-ajanlarini-savunmasiz-birakti|k74f74a:7b0c1fd9c3aacb53": "2026-12-21T15:51:01.417Z",
+    "haber:amd-300-gb-buyuklugundeki-deepseek-modelini-192-gb-bellekli-sistemde|k74f74a:ee50d8816697ab15": "2026-12-21T15:51:01.417Z",
+    "haber:deepseek-v4-1-flash-1214-masaustu-bilgisayar-kullanim-yetenegi-kazandi|k74f74a:ee50d8816697ab15": "2026-12-21T15:51:01.417Z",
+    "haber:akvan-yapay-zeka-solucani-cihazlar-arasinda-otonom-yayiliyor|kb7f905:bee5a3d48553bc0f": "2026-12-21T15:51:01.417Z",
+    "haber:algopilot-buyuk-dil-modellerinin-karmasik-problemleri-cozme-basarisini-artiriyor|kb7f905:bee5a3d48553bc0f": "2026-12-21T15:51:01.417Z",
+    "haber:anthropic-nscale-ve-openai-sirketlerinde-finansal-ve-hukuki-surecler|kb7f905:bee5a3d48553bc0f": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-bedrock-alisveris-asistanlarinin-sohbet-icinde-odeme-almasini-sagliyor|k74f74a:db391367e9e08341": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-teksas-eyaletinin-austin-sehrinde-dort-ayakli-robotlari-test|k74f74a:db391367e9e08341": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-ve-microsoft-beyaz-saray-yapay-zeka-mutabakatina-katiliyor|k74f74a:db391367e9e08341": "2026-12-21T15:51:01.417Z",
+    "haber:anthropic-nscale-ve-openai-sirketlerinde-finansal-ve-hukuki-surecler|k74f74a:051d8e7e61dbab4d": "2026-12-21T15:51:01.417Z",
+    "haber:anthropic-openai-ve-meta-rusya-baglantili-askeri-ise-alim-agini|k74f74a:051d8e7e61dbab4d": "2026-12-21T15:51:01.417Z",
+    "haber:anthropic-ve-openai-calisanlari-pazar-yarisinda-guvenlik|k74f74a:051d8e7e61dbab4d": "2026-12-21T15:51:01.417Z",
+    "haber:google-ve-samsung-akilli-gozlukleriyle-canli-ceviri-yapti|kad5125:11c65d7e1f8e1718": "2026-12-21T15:51:01.417Z",
+    "haber:ibm-nvidia-kumo-modelindeki-eksik-veri-isleme-sorununu-giderdi|kad5125:11c65d7e1f8e1718": "2026-12-21T15:51:01.417Z",
+    "haber:nhn-cloud-ulusal-yapay-zeka-veri-merkezinde-nvidia-surucu-acigiyla|kad5125:11c65d7e1f8e1718": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-bedrock-alisveris-asistanlarinin-sohbet-icinde-odeme-almasini-sagliyor|k59b8ca:59b420edb1ea72b5": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-teksas-eyaletinin-austin-sehrinde-dort-ayakli-robotlari-test|k59b8ca:59b420edb1ea72b5": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-ve-microsoft-beyaz-saray-yapay-zeka-mutabakatina-katiliyor|k59b8ca:59b420edb1ea72b5": "2026-12-21T15:51:01.417Z",
+    "haber:anthropic-kurucusu-dario-amodei-2026-yilin-kisisi-secildi|k2d427e:33d7e844cfa5bfe9": "2026-12-21T15:51:01.417Z",
+    "haber:video-oyunu-pazari-yapay-zekayla-uretilen-kopyalarla-dolup-tasiyor|k2d427e:33d7e844cfa5bfe9": "2026-12-21T15:51:01.417Z",
+    "haber:oracle-ve-openai-new-mexico-veri-merkezi-icin-boru-hatti-onayi-aldi|k74f74a:07ea8519e685536c": "2026-12-21T15:51:01.417Z",
+    "haber:oracle-yapay-zeka-yatirimlari-icin-2030-a-kadar-finansman-sagladi|k74f74a:07ea8519e685536c": "2026-12-21T15:51:01.417Z",
+    "haber:google-gemini-masaustu-otomasyon-ozelligini-ucretsiz-kullanima-sundu|k2d427e:ef8eff300ac07619": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-web-services-ajan-maliyetlerini-kontrol-eden-cerceve-yayinladi|k2d427e:2a35fdce71d0b153": "2026-12-21T15:51:01.417Z",
+    "haber:amazon-web-services-modelleri-sirket-verileriyle-bulusturuyor|k2d427e:2a35fdce71d0b153": "2026-12-21T15:51:01.417Z",
+    "haber:cisa-eski-direktoru-easterly-yapay-zeka-guvenlik-risklerine-karsi|k2d427e:2a35fdce71d0b153": "2026-12-21T15:51:01.417Z",
+    "haber:herizon-linux-yerel-yapay-zeka-asistaniyla-kullanici-deneyimini|ka5e8e4:2a7ab75f5276995d": "2026-12-21T15:51:01.417Z",
+    "haber:linux-cekirdek-gelistiricileri-yapay-zeka-onerilerini-tatilde|ka5e8e4:2a7ab75f5276995d": "2026-12-21T15:51:01.417Z",
+    "k78637d:10066c59e3744047|kad5125:9dfdddb614cc568c": "2026-12-21T15:51:01.417Z",
+    "k2d427e:3e3f1bc424788bdf|openai:https://openai.com/index/gpt-ada-physics": "2026-12-21T15:51:01.417Z",
+    "k8601e1:3a5e608e53ec1347|kb6d2b7:338934a97deff538": "2026-12-21T15:51:01.417Z",
+    "k8601e1:3a5e608e53ec1347|kb7f905:bee5a3d48553bc0f": "2026-12-21T15:51:01.417Z",
+    "k621881:01f07f57b3b94f8f|k8601e1:3a5e608e53ec1347": "2026-12-21T15:51:01.417Z",
+    "k74f74a:051d8e7e61dbab4d|k8601e1:3a5e608e53ec1347": "2026-12-21T15:51:01.417Z",
+    "k2d427e:ef8eff300ac07619|k2d427e:f164488604cff701": "2026-12-21T15:51:01.417Z",
+    "k2d427e:7472329e621e3927|k2d427e:755f5a86cc4a43d6": "2026-12-21T15:51:01.417Z",
+    "k38ef42:4a4384bf6ce8dfe1|k621881:01f07f57b3b94f8f": "2026-12-21T15:51:01.417Z",
+    "k38ef42:4a4384bf6ce8dfe1|kad5125:11c65d7e1f8e1718": "2026-12-21T15:51:01.417Z",
+    "k621881:01f07f57b3b94f8f|kb7f905:bee5a3d48553bc0f": "2026-12-21T15:51:01.417Z",
+    "k74f74a:051d8e7e61dbab4d|kb7f905:bee5a3d48553bc0f": "2026-12-21T15:51:01.417Z",
+    "k621881:01f07f57b3b94f8f|k74f74a:051d8e7e61dbab4d": "2026-12-21T15:51:01.417Z",
+    "k621881:01f07f57b3b94f8f|kad5125:11c65d7e1f8e1718": "2026-12-21T15:51:01.417Z",
+    "k2d427e:3e3f1bc424788bdf|k74f74a:051d8e7e61dbab4d": "2026-12-21T15:51:01.417Z"
   },
   "ayni": {
     "haber:mansa-yapay-zeka-destekli-mikro-dizi-projesiyle-elestirilerin-hedefi-oldu|kb7f905:447b9f37f95499a6": "2026-11-21T17:50:54.453Z",
@@ -22985,716 +23080,18 @@
     "k2d427e:4c4893fa9a4e5612|k74f74a:2b02c67dc88127a9": "2026-12-21T09:51:00.381Z",
     "k38ef42:68e2e607c8b991b6|kea595f:c9dbc1110867bb0f": "2026-12-21T09:51:00.381Z",
     "k031f42:2dbd057ab8db1ed3|k621881:a7cc03482b4e5c02": "2026-12-21T11:50:56.615Z",
-    "k09feb3:4478f2edb032bb0f|kd9a613:6730ca0d1066900f": "2026-12-21T13:50:56.192Z"
+    "k09feb3:4478f2edb032bb0f|kd9a613:6730ca0d1066900f": "2026-12-21T13:50:56.192Z",
+    "k2d427e:44dc471fe5238f86|ke82007:0a5cb8979108568c": "2026-12-21T15:51:01.417Z",
+    "k2d427e:19a85bd79b3a4bad|kd4ca61:53ad91a542fd25b7": "2026-12-21T15:51:01.417Z",
+    "k2d427e:f6e4f4d5870c8115|k74f74a:7b0c1fd9c3aacb53": "2026-12-21T15:51:01.417Z",
+    "kb7f905:fc7aa5db19e62311|kd4ca61:53ad91a542fd25b7": "2026-12-21T15:51:01.417Z",
+    "k74f74a:db391367e9e08341|kd4ca61:53ad91a542fd25b7": "2026-12-21T15:51:01.417Z",
+    "k59b8ca:59b420edb1ea72b5|kd4ca61:53ad91a542fd25b7": "2026-12-21T15:51:01.417Z",
+    "k74f74a:db391367e9e08341|kb7f905:fc7aa5db19e62311": "2026-12-21T15:51:01.417Z",
+    "k59b8ca:59b420edb1ea72b5|kb7f905:fc7aa5db19e62311": "2026-12-21T15:51:01.417Z",
+    "k59b8ca:59b420edb1ea72b5|k74f74a:db391367e9e08341": "2026-12-21T15:51:01.417Z"
   },
   "puan": {
-    "k38ef42:498f0adc5bbcbe05": {
-      "puan": 0,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2e841d:e6de183655566ef1": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kd9a613:f4aafaea563ff725": {
-      "puan": 0,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2d427e:49cb3945ea9efd50": {
-      "puan": 36,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k8601e1:d6f242f779af9a16": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kd4ca61:04db7139db83dcdd": {
-      "puan": 72,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k38ef42:bbd2d0a2032e3477": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2d427e:058da3a5a0d0c3b6": {
-      "puan": 59,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k74f74a:a1bb863d3258b08c": {
-      "puan": 48,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k1efb7c:ccd2441cfd7536f9": {
-      "puan": 72,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k74f74a:c29ae6132a2c06f4": {
-      "puan": 2,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k39a0e6:754979cc2003f4d8": {
-      "puan": 41,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k74f74a:ad127310adbc7bbd": {
-      "puan": 70,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2d427e:f96447772ce20aeb": {
-      "puan": 48,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2e841d:e1e8faeaad409e04": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k74f74a:0b1c59b07b02a747": {
-      "puan": 64,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kfdedb4:194926c5bb9db1ed": {
-      "puan": 38,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kad5125:cd77936a21597fe9": {
-      "puan": 4,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kd9a613:7329b09d0488ea33": {
-      "puan": 2,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kf581c4:1c6efe9c9e3a5f2c": {
-      "puan": 64,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kb6d2b7:f3f41dd1c2726873": {
-      "puan": 51,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k38ef42:fc594fa9a815797a": {
-      "puan": 59,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k36ff38:5a744ce709c3a9e9": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k78637d:2b16648ed3f1e6e3": {
-      "puan": 60,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2d427e:3a5216a39afee728": {
-      "puan": 51,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kd9a613:a3bf380c67dc8275": {
-      "puan": 4,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2d427e:29dcbbf1362c3af3": {
-      "puan": 60,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k38ef42:da0f14b1562ae9c4": {
-      "puan": 0,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kb7f905:6910b5ec63c143c1": {
-      "puan": 74,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2d427e:38c79b3c22f5f826": {
-      "puan": 44,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kaec085:f12accdabb548e8d": {
-      "puan": 76,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2d427e:48d938ef610e454c": {
-      "puan": 45,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2d427e:ded4a8ebe9dffda3": {
-      "puan": 34,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kad5125:73bacd859daa08a7": {
-      "puan": 51,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k1efb7c:9794f555729c818f": {
-      "puan": 48,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k09feb3:8fac077384f8bdf0": {
-      "puan": 59,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k09feb3:cef36e940265ac31": {
-      "puan": 77,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kd4ca61:ad4b8c3c3ceb2a41": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k74f74a:a26e64dc680b53d2": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kad5125:15c14beb94617baf": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kb7f905:0c7989422cb61a19": {
-      "puan": 61,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k59b8ca:60b99885e14efc14": {
-      "puan": 34,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k38ef42:687622cd978f1aa3": {
-      "puan": 34,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k09feb3:0a8123c49bd5112f": {
-      "puan": 63,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k38ef42:7fc119d3bc2f3a2b": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k2e841d:2b99052be38aca44": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "k59b8ca:2ad6916490d1abdb": {
-      "puan": 40,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T13:51:00.045Z"
-    },
-    "kd9a613:6772743285bb792c": {
-      "puan": 22,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k78637d:004ff97db4db9e22": {
-      "puan": 21,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2e841d:e2a33f09bdb5cc00": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:4ae42ea2f9c73e67": {
-      "puan": 51,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:41ab948e53aa4aa1": {
-      "puan": 50,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:2722f7d4d4713d78": {
-      "puan": 45,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k38ef42:ac669326b0a78df1": {
-      "puan": 0,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:95f30e9177165d60": {
-      "puan": 63,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kfdedb4:74d34a4f1fbf792e": {
-      "puan": 37,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k39a0e6:a53e736502a3e491": {
-      "puan": 62,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k74f74a:921162c033b6e93c": {
-      "puan": 53,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kad5125:286e9362a66c761b": {
-      "puan": 55,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "hf-blog:https://huggingface.co/blog/ibm-research/rad-tfm": {
-      "puan": 46,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kb7f905:c382fc2627935fd3": {
-      "puan": 72,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:cc6a5e09fb59e1d2": {
-      "puan": 61,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:de98e163d8695934": {
-      "puan": 13,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kad5125:8ac16aa982e395dd": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k39a0e6:dc621cbbe68613de": {
-      "puan": 57,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "ke82007:73113703fba1aeea": {
-      "puan": 52,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kd4ca61:f987c464e5d3e7ea": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kb6d2b7:57367b482f659767": {
-      "puan": 4,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:f7dcd0ba80254185": {
-      "puan": 42,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "google-ai:https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": {
-      "puan": 58,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k8601e1:50038021db959076": {
-      "puan": 59,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:0622e4a8b2e1fdb5+ke82007:63aa9753014f5a13": {
-      "puan": 7,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:183f446a0ac871f1": {
-      "puan": 5,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2e841d:3f32c96a229e50d5": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kd4ca61:df6b0cbbc4029071": {
-      "puan": 65,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:e38b590cf694c6d1": {
-      "puan": 35,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k74f74a:81688a4d99b46cf4": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k38ef42:9cfc96fb85c59f94": {
-      "puan": 0,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:3efed7721ca02cf8": {
-      "puan": 50,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k8601e1:c9a01778eeb9217b": {
-      "puan": 61,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:ad1d0240123d9f71": {
-      "puan": 46,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k74f74a:5c075b1000b7544a": {
-      "puan": 12,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2e841d:00fc41f5e8ab7258": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "ke82007:3eafab31f5ebb27d": {
-      "puan": 51,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:6700caa1ed07f650": {
-      "puan": 55,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k74f74a:b45d072e15abc447": {
-      "puan": 11,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kad5125:265c7c6a7504d458": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kd9a613:cebfb88ea1039160": {
-      "puan": 0,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kd9a613:703aed3ff3f1e16b": {
-      "puan": 22,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "kb7f905:d2aac3c952a2256b": {
-      "puan": 46,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:addf631b3d1952ef": {
-      "puan": 55,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:0457e66dd51df8b1": {
-      "puan": 3,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:0ea40aac96fe2b41": {
-      "puan": 39,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:c2bc633c5fb2079a": {
-      "puan": 60,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:9b899aa1a8cad683": {
-      "puan": 46,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:c0a2d79019f4c030": {
-      "puan": 43,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2e841d:954df55cf0247e2b": {
-      "puan": 1,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k74f74a:95c38905f7ae672f": {
-      "puan": 74,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:3ce79c772806c97d": {
-      "puan": 50,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "k2d427e:d7679cef24fcf13d": {
-      "puan": 7,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
-    "ke6dccd:6f5faee28048d542": {
-      "puan": 60,
-      "olcek": 100,
-      "surum": 2,
-      "kaynak": "karar",
-      "zaman": "2026-12-15T15:50:53.045Z"
-    },
     "k8601e1:32e0708e0f91d7f2": {
       "puan": 0,
       "olcek": 100,
@@ -33711,45 +33108,282 @@
       "surum": 2,
       "kaynak": "karar",
       "zaman": "2026-12-21T13:50:56.192Z"
+    },
+    "k8601e1:3a5e608e53ec1347": {
+      "puan": 73,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:f164488604cff701": {
+      "puan": 41,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "kad5125:13242f5ad99c162e": {
+      "puan": 2,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k39a0e6:b6836c9ef83dfe18": {
+      "puan": 65,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:ff6c57d6c4982f42": {
+      "puan": 1,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:755f5a86cc4a43d6": {
+      "puan": 62,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k38ef42:4a4384bf6ce8dfe1": {
+      "puan": 1,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:fccd8ca21bacc398": {
+      "puan": 43,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:7472329e621e3927": {
+      "puan": 60,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:44dc471fe5238f86+ke82007:0a5cb8979108568c": {
+      "puan": 47,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:19a85bd79b3a4bad+k59b8ca:59b420edb1ea72b5+k74f74a:db391367e9e08341+kb7f905:fc7aa5db19e62311+kd4ca61:53ad91a542fd25b7": {
+      "puan": 69,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "kad5125:9dfdddb614cc568c": {
+      "puan": 0,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k59b8ca:ba618ed4d443613a": {
+      "puan": 20,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "kb6d2b7:338934a97deff538": {
+      "puan": 42,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:a6fc3f2e073442c5": {
+      "puan": 2,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:f6e4f4d5870c8115+k74f74a:7b0c1fd9c3aacb53": {
+      "puan": 54,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:370ba05838a00a72": {
+      "puan": 56,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2e841d:0d3029dc9b0d2ee3": {
+      "puan": 0,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:ee50d8816697ab15": {
+      "puan": 56,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "kb7f905:bee5a3d48553bc0f": {
+      "puan": 67,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k4f0fb7:423dc87905e88747": {
+      "puan": 49,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:52d213d9c218b4da": {
+      "puan": 42,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k621881:01f07f57b3b94f8f": {
+      "puan": 57,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:3e3f1bc424788bdf": {
+      "puan": 68,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2e841d:8e94e31e81c8da8c": {
+      "puan": 0,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:051d8e7e61dbab4d": {
+      "puan": 66,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:92cd6065ea05dcb6": {
+      "puan": 23,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "kd9a613:81072d9c7f6287de": {
+      "puan": 2,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "kad5125:11c65d7e1f8e1718": {
+      "puan": 4,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:33d7e844cfa5bfe9": {
+      "puan": 46,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:d3f3c08cab0dfa59": {
+      "puan": 43,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:07ea8519e685536c": {
+      "puan": 28,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:ef8eff300ac07619": {
+      "puan": 43,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k74f74a:862bf68f023fb732": {
+      "puan": 61,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2d427e:2a35fdce71d0b153": {
+      "puan": 42,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k2e841d:c1eb36b03e06e173": {
+      "puan": 1,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "ka5e8e4:2a7ab75f5276995d": {
+      "puan": 3,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "k78637d:10066c59e3744047": {
+      "puan": 26,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
+    },
+    "openai:https://openai.com/index/gpt-ada-physics": {
+      "puan": 69,
+      "olcek": 100,
+      "surum": 2,
+      "kaynak": "karar",
+      "zaman": "2026-12-21T15:51:01.417Z"
     }
   },
   "yayinlanan": {
-    "pjm-elektrik-sebekesi-yapay-zeka-veri-merkezleri-nedeniyle-kesinti": {
-      "zaman": "2026-12-18T13:50:58.078Z",
-      "basliklarSifreli": "v1.mMzUocTTCDYX3jo3.A7RcBOZUqwrQ6v4pdtK/IZe3LhxVN8l8Lm3703rt5bjw78DOnTw7XGxKzeJW2mov33i/1ssCORVlWGmfZdPoakAB76klZldhMp4IA2h1YjprOQHPwuW1GArr8ghSLcg="
-    },
-    "duolingo-yapay-zeka-odakli-stratejisiyle-kullanici-ve-yatirimci": {
-      "zaman": "2026-12-18T13:50:58.078Z",
-      "basliklarSifreli": "v1.1pyQByOnLMyPmeKu.ro2tp6vcJIhpgMF6s8Lj83I5L/j3wnJKm2NQv/bcRzQqiyqNOGWP/uLit1deSdqfkDIMrk7m+0eNqG5s08wwIjTHQnYnhX5SkBhhiEFKbuGGkdN9"
-    },
-    "egitim-odakli-sohbet-robotlari-kullanan-genclerin-bilissel-becerileri": {
-      "zaman": "2026-12-18T15:50:54.679Z",
-      "basliklarSifreli": "v1.tLIRdGbNR6RPkJKo.zR5y35YjbkNHwT9aQ3EMF6IygzKcxxw4LEB/+L60Cdg4eNQAy6TuTg2ReN+oFUwPxh1xxjQUqhtie7yLswiW2YCZAjOaJY98MawI7t0NU17SttE9H0noeKZ/t0euUjv0/eKGF5q8RDrwyW+DvG/t8lyCow=="
-    },
-    "tsinghua-universitesi-arastirmacisi-sifreleme-yontemini-yapay-zeka": {
-      "zaman": "2026-12-18T15:50:54.679Z",
-      "basliklarSifreli": "v1.EP9hhPigrcbyaTnV.SeKa2g2AIEZW+ma14UyLeO6yt2w5aHmnjjZ8miNVvCwrpO2ernawFJ2XLJAHbD41u10oldOEMtlK7Y9BKR5p1L96Sv4aCylNIv7a"
-    },
-    "anthropic-birlesik-krallik-parlamentosu-sansursuz-rapor-talebini": {
-      "zaman": "2026-12-18T15:50:54.679Z",
-      "basliklarSifreli": "v1.MAjNd+hIC3VHVwZV.FEPAOGbJui9lQq+qCJZu+3j3xpGN6YKjKf2tTbisR86sGmaj2MNXA0353IuR81QsCWLBJ2xI1eQQ4dCpdYdNaGFfl0jK/arb28SIHXj2jk3FqZC2mR5dC99Gjg0a5KUgxiNYDVw="
-    },
-    "usc-arastirmacilari-ogrenmeyi-hizlandiran-soru-sorma-algoritmasi": {
-      "zaman": "2026-12-18T15:50:54.679Z",
-      "basliklarSifreli": "v1.P8tIadBgU0epPbSZ.V6ploFbd6Jkz5IvUldWD++rlv/6biYiLwXpD+hXzExTTVXVb5Iw4GAvNbUmoP+tNAwedXuU19cStokXj/SdSrd3G24TJ0lQPJxgR0rAp8nx2qf7CX7A/4QLhZHG7tHIpZ8/V0F6x2FvATh0b6/nH"
-    },
-    "mercor-veri-ihlali-sonrasi-anthropic-ve-google-ile-is-birligini-askiya": {
-      "zaman": "2026-12-18T15:50:54.679Z",
-      "basliklarSifreli": "v1.VTU3erbBskpOYqXo./xag50yJxcjL16At0oiaXsrmVoW9f1FHus8WozwHKeUQEDmNGcsJL0Gwo/hUBC131VV1Z7kd+LufJ6cISBvEOoCLH5dY7CtYIPXP1DWVoQErSpN0LKfB6Eo="
-    },
-    "savitar-enterprises-enerji-altyapisi-icin-45-milyon-dolar-yatirim": {
-      "zaman": "2026-12-18T15:50:54.679Z",
-      "basliklarSifreli": "v1.Lz5ou4yam+Zp4KaE.4BY6t0OxoJywkXiVbvnQc0SMkWTGFMxlDsydzhhlU4Uoe/juQipGQYGmEyGvzN7quss4ZbxrLIfAeqVj97hjuoIXm1HHOXhZWKLeCYfAVZvyMbJeRd/vIJuX/Acu5NwJO2yBsvFf3ewbUr79t5i9rFIP0hWI2OUFJz5WYQmgMunn/zgMCqYCWdlgQcvX7NEbDIeMqjgZ36RXA5Vn8v8jz4UWCep3kLscZKuw1pw5gbB8xVQ/KQ=="
-    },
-    "sohbet-ajanlari-iletisimde-insanlar-gibi-ortak-kisaltmalar": {
-      "zaman": "2026-12-18T15:50:54.679Z",
-      "basliklarSifreli": "v1.MX7whVtqtzEyUO5j.U2X0NlT+oMpAE1Q577V1/CwlfZ1AsjOkNi3zryOrXFO1lB5x63Nckq2xCAsRTL7Phzo8TUJ2RfqfFfxeTfmCQqWLQCaREKHZn5D4Aycl4yCTHl1hroB4lUezCWyxe6QG"
-    },
     "openai-canli-video-isleyebilen-yeni-ses-modeli-gpt-live-1-2-yi": {
       "zaman": "2026-12-18T17:51:00.881Z",
       "basliklarSifreli": "v1.Zd0WLm5DTxzBQc2b.r83+n/62eSvdbJ1PCr8bUG+GGRoZBrasT7oTQR7jOjElcMvWHcxO2ytnYMNoneZfni1Crdlyvvd1CXw/KqvN3mQWD6psiVBfU+kdDUrxNtx5EE1Vav8nlqqMK/WwQAagCNHEAKt1wn5nMyp/beIt7KWdzpEWaHKrW8iRY0mO3kyFrwBdLA6xtXjlPyEajnYZRWvory0w1Y/qM8YaEO6l57TBomChoLuQJ3dUPIjIuSSE2lWeOh8ydzm58nYCnfhyxd73wecGhEdaZcRuDDOegRscdtghaxNxJafz0fvDoI/K6xlGur2FPxFTbgLEs9WcoHrBv2jfV4OQmNKTQ8uZMAHFTDzzIYVGHhIuotaik5YA0DrTVg=="
@@ -33949,35 +33583,26 @@
     "daytona-sunucularindaki-acik-yapay-zeka-ajanlarini-savunmasiz-birakti": {
       "zaman": "2026-12-21T13:50:56.192Z",
       "basliklarSifreli": "v1.3Kxsl4fTGg6CqLtw.VQrIpx5Ay+yJ91K09F3TCgOoPxfbXebu7Twx7sG9wI8/H6XxIK9U0dVUQZIy3QpKjoXTUQLGeEOMXBjZ2Y9ZLXA/mJNtzt+Ie7cUjalC/fsgvNRYVXQnAt2A"
+    },
+    "openai-finansal-hedeflerini-tutturmakta-zorlaniyor": {
+      "zaman": "2026-12-21T15:51:01.417Z",
+      "basliklarSifreli": "v1.JHQuUnQK9EaIeioq.XrUeBExCYG61drrQAe3ZCtTdAj1BzKe7/SfyxN01VMaG5C+3arK0IcElZKIa9HtIpojk5jGkARG+gcuvzFlS5B20xgtNgOeDEgQyKwW9NU0ygxsG6jNWKq6kUVGq5BM0/MoKZnIiAL1J"
+    },
+    "amazon-yapay-zeka-girisimi-instinct-ile-alisveris-ortakligi-kurdu": {
+      "zaman": "2026-12-21T15:51:01.417Z",
+      "basliklarSifreli": "v1.3Kd7rMQy2zhfxyE3.NWH6wLYVdud0LfrW/0fCP63jcQ2VwjbK09BEstZe6M7gOQe1i7TWtTC/1i9zLDHxxXozo1TMYL/1YParZA8iTABsrjlTyBlw6WdVrQ/zWR8MPsOGgpXzh1rfPMJSFJ+dx53qd3dQzwtpW4ZGS3KLh+SMaqRsPf3JSOg38yz6FYOpGvC/WYhwUPQbERqWWC8u1Ch/1N+lf503VhQLNup5DyetGhzrwcU9eW3iGy0cdQBrIGS/7qZgM2TGgLO8gCmWbzfjWy3t5O9hwRm6ZtLNJ/skRSEUjjRoTc1ZPXMgLhT3KTZ3UW94MW9xtGjJDAyWzzQct54vvWdHJzqoX65cgpBLmcPVf/7nbN6KeyAmqfLSrwsDPvCBBPbuLCQ4m9yeg3THh4EavITS1fNjF48rpsCm6Re6PDWWgZXOsso8S6K+248DCB7VHOGMxsc4FSPmS8ecgUEIqQzx2hXU0Qyl2Wo+PxNH0Q1GtWRIqsVDpoCtCRDZfqdqgnSpu/HR/D6juTCOsBt9ksMeMUA="
+    },
+    "gpt-ada-fizikcilerin-karmasik-teorik-problemleri-cozmesine-destek": {
+      "zaman": "2026-12-21T15:51:01.417Z",
+      "basliklarSifreli": "v1.9ysEU0PRZYzhfcoX.lJlG5VXjLJVHUzF5Lp8Mo04RfwW5PGFCtQr883cO2X6qnyd5Oj0Erxg858ypvRNUQtzgUQm6kM+tT8tYatKJClQ5T7mzkIHl+GNbQ7EMruc4Xg=="
+    },
+    "samsung-galaxy-telefonlar-sesli-komutla-chatgpt-dogrudan-calistiracak": {
+      "zaman": "2026-12-21T15:51:01.417Z",
+      "basliklarSifreli": "v1.ipTl8zQ+uqEA32i4.IxEcy5YjH2fH+JjxJoGRJS9eMebK33ACgqZO3MCF7s1kaJFRrkDLCT1fk4jg0gOEzBJUJ2PeUcRLZs4KRP6/KtNJBbEozR3U078Cz81FV6Xsgalr3L+ChOB61UQi9pFLOmo="
     }
   },
   "havuz": [],
   "taranan": {
-    "k1efb7c:d8f2f1a6aefc5aaa": "2026-11-21T15:24:58.000Z",
-    "k59b8ca:31a5bbe3586cb748": "2026-11-21T15:00:00.000Z",
-    "k59b8ca:4a77de55f8a15be6": "2026-11-21T14:00:00.000Z",
-    "kd9a613:dfe57c9e945bab55": "2026-11-21T14:00:01.000Z",
-    "k78637d:56f844a141422536": "2026-11-21T14:30:00.000Z",
-    "k38ef42:515352eb270f6bc9": "2026-11-21T14:50:00.000Z",
-    "k2d427e:b3854eb66bd6d55b": "2026-11-21T14:00:00.000Z",
-    "k2d427e:59776407e7cb8b47": "2026-11-21T13:52:03.000Z",
-    "k74f74a:4201da560e219022": "2026-11-21T15:20:07.000Z",
-    "k74f74a:c7a7810c2d1fad12": "2026-11-21T15:19:27.000Z",
-    "k74f74a:6a1115c2f475591e": "2026-11-21T15:06:30.000Z",
-    "k74f74a:c4c993ad86acd5d1": "2026-11-21T14:59:22.000Z",
-    "k74f74a:77d5cf2694f09be5": "2026-11-21T14:57:33.000Z",
-    "k74f74a:0392340b5cbc4317": "2026-11-21T14:33:17.000Z",
-    "k74f74a:3ae8b91b117443ee": "2026-11-21T14:23:06.000Z",
-    "k74f74a:39bd02595fc92d66": "2026-11-21T14:11:49.000Z",
-    "k74f74a:7841ae012522d169": "2026-11-21T14:00:28.000Z",
-    "k2e841d:2b9df41f448af3cb": "2026-11-21T15:15:00.000Z",
-    "k2e841d:009355b4a50f4a15": "2026-11-21T15:00:00.000Z",
-    "k2e841d:0702a1ca3f3dd6b7": "2026-11-21T14:45:00.000Z",
-    "k2e841d:84538afcbaf8107e": "2026-11-21T14:30:00.000Z",
-    "k2e841d:62de7cd18940178e": "2026-11-21T14:25:25.000Z",
-    "k2e841d:3549c4a418c7b36c": "2026-11-21T14:15:00.000Z",
-    "k2e841d:a4a8fdfd92441b96": "2026-11-21T14:00:00.000Z",
-    "k8601e1:dd0bf1eb9c7ace25": "2026-11-21T14:48:00.000Z",
     "k4f0fb7:3895cfd642014d4e": "2026-11-21T16:33:16.000Z",
     "kb7f905:ae10a6b2ac8e9b47": "2026-11-21T17:00:00.000Z",
     "kb7f905:447b9f37f95499a6": "2026-11-21T16:00:00.000Z",
@@ -33999,7 +33624,6 @@
     "k74f74a:29ddc00d1394b96f": "2026-11-21T16:31:45.000Z",
     "k74f74a:71ccffab2d2ed1f2": "2026-11-21T16:21:28.000Z",
     "k74f74a:5739dc083dc5c713": "2026-11-21T16:05:45.000Z",
-    "k74f74a:36b835682e72d3e0": "2026-11-21T15:49:30.000Z",
     "k2e841d:737082197a8f4b88": "2026-11-21T17:30:00.000Z",
     "k2e841d:b42a370ae32a2733": "2026-11-21T17:15:00.000Z",
     "k2e841d:372aa769af3a38ef": "2026-11-21T17:00:00.000Z",
@@ -34008,11 +33632,8 @@
     "k2e841d:a39df2e844077dfb": "2026-11-21T16:15:00.000Z",
     "k2e841d:94e6416dd3ad0ba8": "2026-11-21T16:01:32.000Z",
     "k2e841d:943f158a5dd13e63": "2026-11-21T16:00:00.000Z",
-    "k2e841d:e2a75536f88395d7": "2026-11-21T15:45:00.000Z",
-    "k2e841d:2e6f50033d235231": "2026-11-21T15:30:00.000Z",
     "kd4ca61:b35899572339f155": "2026-11-21T16:57:34.000Z",
     "k8601e1:6b00116daa315b72": "2026-11-21T16:49:00.000Z",
-    "k8601e1:4a8c7cd51032d6e6": "2026-11-21T15:51:00.000Z",
     "kd9a613:8b0a727ef276cdaa": "2026-11-21T19:00:06.000Z",
     "ke82007:8740a66758df3114": "2026-11-21T18:28:26.000Z",
     "k78637d:70c1ecc25c3159ed": "2026-11-21T18:00:00.000Z",
@@ -43185,6 +42806,56 @@
     "k2e841d:56e8e21674601fd0": "2026-12-21T12:34:08.000Z",
     "k2e841d:39d20f7bc8d3e30c": "2026-12-21T12:31:22.000Z",
     "kd4ca61:e35f3779c64e9fe7": "2026-12-21T13:15:01.000Z",
-    "ke6dccd:ad257d941b2ff6cf": "2026-12-21T12:00:00.000Z"
+    "ke6dccd:ad257d941b2ff6cf": "2026-12-21T12:00:00.000Z",
+    "k621881:01f07f57b3b94f8f": "2026-12-21T14:30:00.000Z",
+    "k4f0fb7:423dc87905e88747": "2026-12-21T14:33:49.000Z",
+    "kb7f905:fc7aa5db19e62311": "2026-12-21T14:52:36.000Z",
+    "kb7f905:bee5a3d48553bc0f": "2026-12-21T14:34:10.000Z",
+    "k59b8ca:ba618ed4d443613a": "2026-12-21T15:00:00.000Z",
+    "k59b8ca:59b420edb1ea72b5": "2026-12-21T14:00:00.000Z",
+    "kd9a613:81072d9c7f6287de": "2026-12-21T14:00:38.000Z",
+    "ke82007:0a5cb8979108568c": "2026-12-21T14:00:32.000Z",
+    "ka5e8e4:2a7ab75f5276995d": "2026-12-21T13:35:56.000Z",
+    "kb6d2b7:338934a97deff538": "2026-12-21T15:00:00.000Z",
+    "k78637d:10066c59e3744047": "2026-12-21T14:00:00.000Z",
+    "k38ef42:4a4384bf6ce8dfe1": "2026-12-21T15:37:00.000Z",
+    "kad5125:13242f5ad99c162e": "2026-12-21T15:42:16.000Z",
+    "kad5125:9dfdddb614cc568c": "2026-12-21T15:00:17.000Z",
+    "kad5125:11c65d7e1f8e1718": "2026-12-21T14:00:38.000Z",
+    "k39a0e6:b6836c9ef83dfe18": "2026-12-21T15:40:08.000Z",
+    "k2d427e:f164488604cff701": "2026-12-21T15:45:02.000Z",
+    "k2d427e:755f5a86cc4a43d6": "2026-12-21T15:37:49.000Z",
+    "k2d427e:fccd8ca21bacc398": "2026-12-21T15:28:02.000Z",
+    "k2d427e:7472329e621e3927": "2026-12-21T15:23:02.000Z",
+    "k2d427e:44dc471fe5238f86": "2026-12-21T15:17:02.000Z",
+    "k2d427e:370ba05838a00a72": "2026-12-21T14:46:05.000Z",
+    "k2d427e:f6e4f4d5870c8115": "2026-12-21T14:43:05.000Z",
+    "k2d427e:52d213d9c218b4da": "2026-12-21T14:33:03.000Z",
+    "k2d427e:19a85bd79b3a4bad": "2026-12-21T14:30:06.000Z",
+    "k2d427e:3e3f1bc424788bdf": "2026-12-21T14:21:06.000Z",
+    "k2d427e:4ae26bde9eda660e": "2026-12-21T14:18:04.000Z",
+    "k2d427e:92cd6065ea05dcb6": "2026-12-21T14:01:00.000Z",
+    "k2d427e:33d7e844cfa5bfe9": "2026-12-21T14:00:00.000Z",
+    "k2d427e:d3f3c08cab0dfa59": "2026-12-21T14:00:00.000Z",
+    "k2d427e:ef8eff300ac07619": "2026-12-21T13:58:05.000Z",
+    "k2d427e:2a35fdce71d0b153": "2026-12-21T13:52:06.000Z",
+    "k74f74a:ff6c57d6c4982f42": "2026-12-21T15:37:51.000Z",
+    "k74f74a:a6fc3f2e073442c5": "2026-12-21T14:57:50.000Z",
+    "k74f74a:7b0c1fd9c3aacb53": "2026-12-21T14:48:28.000Z",
+    "k74f74a:ee50d8816697ab15": "2026-12-21T14:35:50.000Z",
+    "k74f74a:db391367e9e08341": "2026-12-21T14:18:16.000Z",
+    "k74f74a:051d8e7e61dbab4d": "2026-12-21T14:03:39.000Z",
+    "k74f74a:07ea8519e685536c": "2026-12-21T13:59:38.000Z",
+    "k74f74a:862bf68f023fb732": "2026-12-21T13:54:36.000Z",
+    "k2e841d:0d3029dc9b0d2ee3": "2026-12-21T14:45:00.000Z",
+    "k2e841d:8e94e31e81c8da8c": "2026-12-21T14:15:00.000Z",
+    "k2e841d:c1eb36b03e06e173": "2026-12-21T13:45:00.000Z",
+    "kd4ca61:53ad91a542fd25b7": "2026-12-21T15:05:13.000Z",
+    "kd4ca61:deae1867fc03430f": "2026-12-21T14:37:49.000Z",
+    "k8601e1:3a5e608e53ec1347": "2026-12-21T15:46:31.000Z",
+    "k8601e1:d613b1f1e10b86d5": "2026-12-21T15:00:47.000Z",
+    "openai:https://openai.com/index/voyager": "2026-12-21T14:00:00.000Z",
+    "openai:https://openai.com/index/gpt-ada-physics": "2026-12-21T06:00:00.000Z",
+    "openai:https://openai.com/index/next-generation-game-development": "2026-12-21T05:44:00.000Z"
   }
 }
