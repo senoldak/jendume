@@ -199,15 +199,15 @@ test('puanKapisi: puansız kalan olay bekler, eşik altı düşer, eşik üstü 
   assert.deepEqual(k.dusen, [{ g: 'c', puan: 20 }]);
 });
 
-test('puanKapisi: kaynağa göre eşik — Decisions 55 geçer, Flash 55 düşer; env {} eski davranış', async () => {
+test('puanKapisi: kaynağa göre eşik — Decisions 60 geçer, Flash 60 düşer; env {} eski davranış', async () => {
   const kaynak = { a: 'karar', b: 'flash', c: undefined };
-  const k = await puanKapisi(['a', 'b', 'c'], async () => [55, 55, 55], (g) => esikBul(kaynak[g]));
+  const k = await puanKapisi(['a', 'b', 'c'], async () => [60, 60, 60], (g) => esikBul(kaynak[g]));
   assert.deepEqual(k.gecen, ['a']);
   assert.deepEqual(k.dusen.map((d) => d.g), ['b', 'c']);
   // Yedek yol: yalnız Flash kayıtları → eşik 70, bugünkü davranış
   const e = await puanKapisi(['a', 'b'], async () => [69, 70], (g) => esikBul('flash'));
   assert.deepEqual(e.gecen, ['b']);
-  assert.equal(esikBul('karar'), 50);
+  assert.equal(esikBul('karar'), 56);
   assert.equal(esikBul(undefined), MIN_DEGER);
 });
 

@@ -95,8 +95,8 @@ export function adimlar(veri) {
     const resmi = tur === 'bot-resmi';
     const ilk = veri.kaynaklar?.[0]?.ad;
     const deger = degerVar(veri)
-      ? adim('kaan', `Haber değerine 100 üzerinden ${veri.haberDegeri} puan verdi. 70'in altındaki haberler yazılmaz.`, `Gave it a news value of ${veri.haberDegeri} out of 100. Stories below 70 are not written.`)
-      : adim('kaan', 'Haberin yazılacak kadar önemli olup olmadığına baktı. 70/100\'ün altındaki haberler yazılmaz.', 'Checked whether the story mattered enough to write. Stories below 70/100 are not written.');
+      ? adim('kaan', `Haber değerine 100 üzerinden ${veri.haberDegeri} puan verdi. Düşük puanlı haberler yazılmaz.`, `Gave it a news value of ${veri.haberDegeri} out of 100. Low-scoring stories are not written.`)
+      : adim('kaan', 'Haberin yazılacak kadar önemli olup olmadığına baktı. Düşük puanlı haberler yazılmaz.', 'Checked whether the story mattered enough to write. Low-scoring stories are not written.');
     return [
       resmi
         ? adim('ada', ilk ? `Duyuruyu ${ilk} sitesinde buldu.` : 'Duyuruyu resmî bir kaynakta buldu.', ilk ? `Found the announcement on the ${ilk} website.` : 'Found the announcement at an official source.')

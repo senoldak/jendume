@@ -181,7 +181,7 @@ const DORF = 19.0; // yazar odası kapısı
 const forf = (x, y) => ({ x, y, ut: [[x + 0.75, y + 1.35], [DORF, y + 1.35], [DORF, 14.4], [DORF, HALL]] });
 const JOB = {
   ada: ["Haber akışlarını tarar ve yeni haberleri bulur.", "Scans news feeds and finds new stories."],
-  kaan: ["Her haberin değerini 100 üzerinden puanlar. 70 altındaki haber yazılmaz.", "Scores each story out of 100. Stories below 70 are not written."],
+  kaan: ["Her haberin değerini 100 üzerinden puanlar. Düşük puanlı haber yazılmaz.", "Scores each story out of 100. Low-scoring stories are not written."],
   elif: ["Haberi kaynaklardan Türkçe ve İngilizce yazar.", "Writes the story in Turkish and English from the sources."],
   selin: ["Rakamları, ölçekleri, tarihleri ve adları kaynakla karşılaştırır. Yayın kurallarını uygular.", "Checks figures, scales, dates and names against the sources. Applies the publishing rules."],
   mert: ["Düzeltme turlarını yürütür.", "Runs the correction rounds."],

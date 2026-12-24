@@ -235,7 +235,8 @@ ${JSON.stringify({ tr: { title: taslak.tr?.title, description: taslak.tr?.descri
 export const MIN_DEGER = 70;
 // Decisions API puanları Flash'tan yaklaşık 21 puan düşük çıkıyor (canlı ölçüm: docs/olcum-decisions-puan-2026-12-05.md).
 // 5 Aralık 2026, sahibinin kararıyla Decisions puanı için eşik 50; Flash puanı (GEMINI_KARAR=0 ya da yedek yol) için 70 kalır.
-export const MIN_DEGER_KARAR = 50;
+// 24 Aralık 2026: gemini-decision-2 ile 56. Aynı 2.106 soruda Decision 1'in 50'de geçirdiği haber sayısını korur.
+export const MIN_DEGER_KARAR = 56;
 // kaynak: önbellek kaydındaki 'karar' | 'flash'; kaynağı olmayan aday eski eşiği (MIN_DEGER) kullanır.
 export const esikBul = (kaynak) => (kaynak === 'karar' ? MIN_DEGER_KARAR : MIN_DEGER);
 export const OLCEK = 100;
@@ -285,7 +286,7 @@ ${basliklar.map((b, i) => `${i}. ${b}`).join('\n')}`,
 
 // Decisions API ile puanlama (Gemini 'score' sorusu): model sayı üretmez, bantlara olasılık verir; puan = round(Σ p × temsil).
 // Etiketler onEle isteminin bant tanımlarının kısa hâli; temsil değerleri bant ortasına yakın seçildi.
-// Flash puanlarında eşik (MIN_DEGER = 70) değişmez, Decisions puanlarında MIN_DEGER_KARAR = 50 geçerlidir; 70–89 bandının temsili 80 olduğundan eşik bantlar arasında bir sınırdır.
+// Flash puanlarında eşik (MIN_DEGER = 70) değişmez, Decisions puanlarında MIN_DEGER_KARAR geçerlidir; 70–89 bandının temsili 80 olduğundan eşik bantlar arasında bir sınırdır.
 export const BANTLAR = [
   { etiket: 'Kapsam dışı', temsil: 0 },
   { etiket: 'Okura neredeyse hiçbir şey söylemiyor', temsil: 15 },
@@ -310,12 +311,12 @@ Zayıf = küçük özellik güncellemesi, tanıtım kokan duyuru, etkinlik.
 Okura neredeyse hiçbir şey söylemiyor = liste, rehber, yorum.
 Yüksek düzeyler yalnız okurun gerçekten bilmesi gereken haberlere verilir. Emin değilsen düşük düzeyi seç.`;
 
-export const PUAN_SURUMU = 2;
+export const PUAN_SURUMU = 3; // 3: gemini-decision-2 puanları (24 Aralık 2026)
 export const PUAN_SORUSU = (baslik) => `Haber başlığı: ${soruMetni(baslik)}
 Bu haberin JEN DUME okuru için haber değeri hangi düzeyde?`;
 
 /**
- * Önbellekli puanlama: önceki turlarda puanlanmış olay (kayit[anahtar] = { puan, olcek: 100, surum: 2, kaynak, zaman }) yeniden sorulmaz.
+ * Önbellekli puanlama: önceki turlarda puanlanmış olay (kayit[anahtar] = { puan, olcek: 100, surum: PUAN_SURUMU, kaynak, zaman }) yeniden sorulmaz.
  * Eski 0–5 ölçekli (olcek yok) ve eski sürümlü (surum yok ya da farklı) kayıtlar yok sayılır, yeniden puanlanır.
  * Önce Decisions API (karar; GEMINI_API_KEY varsa ve GEMINI_KARAR=0 değilse), cevap alınamayan (undefined) başlıklar Flash-Lite'a (kall) gider;
  * karar'ın "cevapsız" (null) dediği başlık null kalır ve kayda yazılmaz, Flash'a sorulmaz.

@@ -289,7 +289,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
       }
     }
 
-    // c) Kapsam ve haber değeri: 0–100 puan; Eşik puanın kaynağına göre (esikBul: Decisions 50, Flash 70) altı yazılmaz. Sıra: puan, yerli kaynak, yeniden eskiye.
+    // c) Kapsam ve haber değeri: 0–100 puan; Eşik puanın kaynağına göre (esikBul: Decisions 56, Flash 70) altı yazılmaz. Sıra: puan, yerli kaynak, yeniden eskiye.
     //    Emin değilsek yayımlamayız (standartlar Faz 0): puanlama hata verir, cevapsız kalır ya da bir başlığı puansız bırakırsa
     //    o olaylar bu tur yazılmaz; görüldü işaretlenmez, sonraki turda yeniden puanlanır.
     let puan = new Map();
