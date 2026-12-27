@@ -1,29 +1,29 @@
 {
-  // Cloudflare ayarı: statik site (dist/) + küçük Worker (yalnız POST /api/yarar, "Bu haber işine yaradı mı?" sayacı).
+  // Cloudflare ayarÄ±: statik site (dist/) + kÃ¼Ã§Ã¼k Worker (yalnÄ±z POST /api/yarar, "Bu haber iÅŸine yaradÄ± mÄ±?" sayacÄ±).
   "name": "jendume",
   "main": "worker/index.js",
   "compatibility_date": "2026-10-01",
-  // Workers Logs (ücretsiz: günde 200.000 olay, 3 gün saklama). Yalnız /api/* Worker'dan geçtiği için olay sayısı küçük.
+  // Workers Logs (Ã¼cretsiz: gÃ¼nde 200.000 olay, 3 gÃ¼n saklama). YalnÄ±z /api/* Worker'dan geÃ§tiÄŸi iÃ§in olay sayÄ±sÄ± kÃ¼Ã§Ã¼k.
   "observability": { "enabled": true },
-  // workers.dev adresi kapalı: site yalnız jendume.com'dan sunulur (ikinci adres gereksizdi).
+  // workers.dev adresi kapalÄ±: site yalnÄ±z jendume.com'dan sunulur (ikinci adres gereksizdi).
   "workers_dev": false,
   "routes": [
     { "pattern": "jendume.com", "custom_domain": true },
     { "pattern": "www.jendume.com", "custom_domain": true }
   ],
-  // Panelde build komutu boş olsa da deploy önce siteyi derlesin.
+  // Panelde build komutu boÅŸ olsa da deploy Ã¶nce siteyi derlesin.
   "build": {
     "command": "npm run build"
   },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    // Yalnız /api/* Worker'dan geçer; sayfalar eskisi gibi doğrudan statik sunulur.
+    // YalnÄ±z /api/* Worker'dan geÃ§er; sayfalar eskisi gibi doÄŸrudan statik sunulur.
     "run_worker_first": ["/api/*"],
     "not_found_handling": "404-page"
   },
-  // Anonim günlük sayaç: gün + haber + evet/hayır (worker/sema.sql). IP ya da okur bilgisi saklanmaz.
+  // Anonim gÃ¼nlÃ¼k sayaÃ§: gÃ¼n + haber + evet/hayÄ±r (worker/sema.sql). IP ya da okur bilgisi saklanmaz.
   "d1_databases": [
-    { "binding": "DB", "database_name": "jendume-yarar", "database_id": "6a0d52f8-2e56-453e-b661-304365ef611d" }
+    { "binding": "DB", "database_name": "tidsrost-nyttig", "database_id": "74ef0555-fff4-46a3-8443-159661df2a58" }
   ]
 }
