@@ -11,7 +11,7 @@ why_matters: "Yapay zekâ kaynaklı sahte atıflar bilimsel araştırmaların g�
 key_points:
   - "Yapay zekâ 2025'te 100 binden fazla sahte atıf üretti"
   - "Hakem denetimleri sahte kaynakların %46'sını kaçırıyor"
-  - "Biomedikal makalelerde sahte referans oranı 12 kat arttı"
+  - "Biyomedikal makalelerde sahte referans oranı 12 kat arttı"
 rakamlar:
   - etiket: "Sahte atıf sayısı"
     deger: "100.000+"
@@ -35,6 +35,6 @@ Elde edilen sonuçlara göre, yapay zekâ destekli yazım izleri taşıyan ve da
 
 Dil modelleri; makale başlıklarını, yazar isimlerini ve konferans adlarını bir araya getirerek son derece ikna edici sahte kaynaklar oluşturabiliyor. Artan başvuru yoğunluğu ve uzayan referans listeleri, bu durumun insan gücüyle denetlenmesini zorlaştırıyor. Ayrıca sahte atıflarda adı geçen gerçek bilim insanlarının genellikle tanınan ve çok alıntı yapılan erkek araştırmacılar olması, bilim dünyasındaki mevcut görünürlük ve prestij farklarını daha da derinleştiriyor.
 
-Bu sorun yapay zekâ alanının yanı sıra biomedikal araştırmaları da tehdit ediyor. 2,47 milyon biomedikal makale üzerinde yapılan başka bir inceleme, sahte referans oranının 2023 yılından bu yana 12 katından fazla arttığını gösteriyor. Klinik rehberlere temel oluşturan derleme makalelerinde bu tür sahte atıfların yoğun olarak görülmesi, sağlık alanındaki güvenilirlik endişelerini artırıyor.
+Bu sorun yapay zekâ alanının yanı sıra biyomedikal araştırmaları da tehdit ediyor. 2,47 milyon biyomedikal makale üzerinde yapılan başka bir inceleme, sahte referans oranının 2023 yılından bu yana 12 katından fazla arttığını gösteriyor. Klinik rehberlere temel oluşturan derleme makalelerinde bu tür sahte atıfların yoğun olarak görülmesi, sağlık alanındaki güvenilirlik endişelerini artırıyor.
 
 Geçmişte Meta, Galactica modelini, bilimsel verilerle eğitilmesine rağmen gerçek dışı bilgiler ürettiği ve var olmayan makalelere atıfta bulunduğu için geri çekmişti. O dönemde uzmanlar, bilimsel verilerle eğitilen dil modellerinin ikna edici yanlış bilgiler üretebileceği konusunda uyarıda bulunmuştu. Diğer yandan Blacklight Science gibi girişimler, benzer yapay zekâ teknolojilerini kullanarak gerçek dışı verileri ve sahte ölçümleri tespit etmek için yeni araçlar geliştirerek bu soruna karşı mücadele etmeye çalışıyor.
