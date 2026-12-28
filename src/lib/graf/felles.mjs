@@ -136,3 +136,21 @@ export function yAkse(tikker, y, V, sag) {
 export function svgKabuk(bredde, H, beskrivelse, innhold) {
   return `<svg viewBox="0 0 ${bredde} ${H}" class="g-svg" role="img" aria-label="${esc(beskrivelse)}">${innhold}</svg>`;
 }
+
+/** Birimli değer, sitenin yazımıyla (ipucu ve açıklama metni). */
+export const verdiTekst = (v, desimaler, enh) => bi(v, desimaler, enh);
+
+/** Birimli değer; arti=true pozitif değere + koyar. */
+export const deger = (v, desimaler, enh = '', arti = false) => {
+  const t = bi(v, desimaler, enh);
+  return arti && v > 0 ? (enh === '%' && DIL === 'tr' ? `%+${t.slice(1)}` : `+${t}`) : t;
+};
+
+/** Aralık: yüzdede iki uca da işaret, öteki birimde birim sona. */
+export const aralik = (a, b, desimaler, enh = '') => (enh === '%' ? `${bi(a, desimaler, enh)}–${bi(b, desimaler, enh)}` : `${tall(a, desimaler)}–${bi(b, desimaler, enh)}`);
+
+/** Alt x etiketleri: en çok `antall` tane, kısaltılmış. */
+export function xEtiketter(etiketter, xAv, H, antall = 4) {
+  const n = etiketter.length;
+  return etikettIndekser(n, antall).map((i) => tekst(xAv(i), H - 7, kortNavn(String(etiketter[i]), 12), `text-anchor="${n === 1 ? 'middle' : i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'}"`)).join('');
+}

@@ -9,6 +9,8 @@ import { duzeltmePolitikasiYolu, duzeltmelerYolu, sikayetYolu, standartlarRaporu
 import '../styles/global.css';
 import '../styles/altbilgi.css';
 import '../styles/baslik.css';
+import '../styles/ipucu.css';
+import '../styles/tablo-sirala.css';
 
 type Hreflang = Locale | 'x-default';
 
@@ -368,5 +370,9 @@ const hreflangs = (Object.entries(hreflangMap) as [Hreflang, string][]).map(([ke
       <div class="fot-landskap" aria-hidden="true"></div>
       <p class="container fot-kaynak">{fotMetin[lang].kaynak}</p>
     </footer>
+    <script>
+      import '../lib/ipucu.mjs';
+      import '../lib/tablo-sirala.mjs';
+    </script>
   </body>
 </html>

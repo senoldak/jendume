@@ -16,5 +16,8 @@ export function hizala(serier) {
   return { etiketter, verdier };
 }
 
+/** Her x'te bütün serilerin değeri var mı? (yığılmış biçimlerde eksik sütun toplanmaz) */
+export const komplett = (verdier) => verdier[0].map((_, i) => verdier.every((s) => s[i] !== null));
+
 export const nokkelFor = (serier) => serier.map((s, i) => ({ navn: s.navn, klasse: NOKKEL[Math.min(i, NOKKEL.length - 1)] }));
 export const farge = (i) => FARGER[Math.min(i, FARGER.length - 1)];

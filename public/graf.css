@@ -374,3 +374,152 @@ circle.g-pa,
     padding: 0.85rem 0.8rem;
   }
 }
+
+/* Boncuk, eğim, sıralama, yıllar üst üste, olay notu, kareli nokta, koyu pano */
+.g-kuletraad { stroke: var(--g-cizgi); stroke-width: 2; }
+.g-stigning path, .g-stigning line { fill: none; stroke: var(--g-bar); stroke-width: 2; stroke-linejoin: round; }
+.g-stigning circle { fill: var(--g-bar); }
+.g-stigning.g-ut path, .g-stigning.g-ut line { stroke: var(--g-yesil); stroke-width: 3; }
+.g-stigning.g-ut circle { fill: var(--g-yesil); }
+.g-svg .g-stigning.g-ut text { fill: var(--g-ink); font-weight: 700; }
+.g-stigning.g-pa path, .g-stigning.g-pa line { stroke: var(--g-ink); }
+.g-stigning.g-pa circle { fill: var(--g-ink); stroke: none; }
+.g-stigning .g-treff { stroke: transparent !important; stroke-width: 14 !important; pointer-events: stroke; }
+.g-hendelse { stroke: var(--g-gri); stroke-width: 1; stroke-dasharray: 3 3; }
+.g-svg .g-hendelse-t { fill: var(--g-ink); font-weight: 600; font-size: 11px; }
+.g-s0 .g-merke { fill: var(--g-yesil); }
+.g-s1 .g-merke { fill: var(--g-ink); }
+.g-s2 .g-merke { fill: var(--g-gri); }
+.g-kort.g-mork { --g-ink: #f4f6f2; --g-gri: #b4bab0; --g-cizgi: #3d434c; --g-yesil: #35c67e; --g-yesil-yazi: #35c67e; --g-acik: #24303a; background: #16181d; color: var(--g-ink); }
+
+/* Öteki üç sitedeki biçimlerin renkleri, jen dume paletiyle */
+.g-stopp-topp {
+  stop-color: var(--g-yesil);
+  stop-opacity: 0.28;
+}
+.g-stopp-bunn {
+  stop-color: var(--g-yesil);
+  stop-opacity: 0;
+}
+.g-stopp-topp2 {
+  stop-color: var(--g-ink);
+  stop-opacity: 0.24;
+}
+.g-stopp-bunn2 {
+  stop-color: var(--g-ink);
+  stop-opacity: 0;
+}
+.g-prikk-bak {
+  fill: var(--g-bar);
+  opacity: 0.5;
+}
+.g-lag-kant {
+  stroke: #fff;
+  stroke-width: 1;
+}
+.g-lag {
+  opacity: 0.85;
+  stroke: #fff;
+  stroke-width: 1;
+}
+.g-v0 { fill: var(--g-cizgi); opacity: 0.5; }
+.g-v1 { fill: color-mix(in srgb, var(--g-yesil) 14%, #fff); }
+.g-v2 { fill: color-mix(in srgb, var(--g-yesil) 32%, #fff); }
+.g-v3 { fill: color-mix(in srgb, var(--g-yesil) 52%, #fff); }
+.g-v4 { fill: color-mix(in srgb, var(--g-yesil) 74%, #fff); }
+.g-v5 { fill: var(--g-yesil); }
+.g-d-3 { fill: var(--g-ink); }
+.g-d-2 { fill: color-mix(in srgb, var(--g-ink) 66%, #fff); }
+.g-d-1 { fill: color-mix(in srgb, var(--g-ink) 33%, #fff); }
+.g-d0 { fill: color-mix(in srgb, var(--g-gri) 12%, #fff); }
+.g-d1 { fill: color-mix(in srgb, var(--g-yesil) 33%, #fff); }
+.g-d2 { fill: color-mix(in srgb, var(--g-yesil) 66%, #fff); }
+.g-d3 { fill: var(--g-yesil); }
+.g-flyt {
+  opacity: 0.45;
+}
+.g-flyt.g-pa {
+  opacity: 0.8;
+  stroke: none;
+}
+.g-boks {
+  stroke: #fff;
+  stroke-width: 2;
+}
+.g-koble {
+  fill: none;
+  stroke: var(--g-bar);
+  stroke-width: 1.5;
+}
+.g-trend {
+  stroke: var(--g-ink);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 3;
+}
+.g-prikk {
+  opacity: 0.8;
+}
+.g-radial-spor {
+  fill: none;
+  stroke: var(--g-cizgi);
+  stroke-dasharray: 2 3;
+}
+.g-baand {
+  fill: var(--g-su2);
+  opacity: 0.55;
+}
+.g-spenn {
+  stroke: var(--g-gri);
+  stroke-width: 1.5;
+}
+.g-periode {
+  fill: var(--g-yesil);
+  opacity: 0.12;
+}
+.g-mal-hel {
+  stroke: var(--g-ink);
+  stroke-width: 3;
+}
+.g-node-v,
+.g-node-h {
+  fill: var(--g-ink);
+}
+.g-svg .g-boks-t {
+  fill: #fff;
+  font-weight: 600;
+}
+.g-svg .g-akse-h-t {
+  fill: var(--g-ink);
+}
+.g-svg .g-midt-liten {
+  fill: var(--g-ink);
+  font-size: 18px;
+  font-weight: 800;
+}
+.g-svg .g-periode-t {
+  fill: var(--g-yesil-yazi);
+  font-weight: 700;
+}
+.g-nokkel .g-n-baand::before { height: 10px; background: var(--g-su2); }
+.g-spor { fill: var(--g-acik); }
+
+/* Yeni biçimler: prizma ve silindir gölgesi, bağ bandı, mum, nokta dokusu, etiketli sütun */
+.g-skygge { fill: var(--g-ink); opacity: 0.24; pointer-events: none; }
+.g-lys { fill: #fff; opacity: 0.38; pointer-events: none; }
+.g-pa > .g-skygge, .g-pa > .g-lys, .g-pa > .g-spor { stroke: none; }
+.g-bro { opacity: 0.2; }
+.g-stasjon { stroke: var(--g-ink); stroke-width: 1.5; }
+.g-pa > .g-stasjon { stroke-width: 3; }
+.g-lysstake line { stroke: var(--g-yesil); stroke-width: 1.5; }
+.g-lysstake rect:not(.g-luft) { fill: var(--g-yesil); stroke: var(--g-yesil); stroke-width: 1.5; }
+.g-lysstake.g-ned line { stroke: var(--g-ink); }
+.g-lysstake.g-ned rect:not(.g-luft) { fill: #fff; stroke: var(--g-ink); }
+.g-nokkel .g-n-hul::before { height: 10px; box-sizing: border-box; background: #fff; border: 1.5px solid var(--g-ink); }
+.g-raster { fill: none; stroke: var(--g-yesil); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 0.01 6; opacity: 0.55; }
+.g-etikettlinje { stroke: var(--g-ink); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.g-merkelapp { fill: #fff; pointer-events: none; }
+.g-merkelapp-t { pointer-events: none; }
+.g-gren:not(.g-ut) path { stroke: var(--g-gri); }
+.g-gren:not(.g-ut) circle { fill: var(--g-gri); }
+.g-f-rk4 { fill: color-mix(in srgb, var(--g-ink) 38%, #fff); }
+.g-nokkel .g-n-rk4::before { height: 10px; background: color-mix(in srgb, var(--g-ink) 38%, #fff); }

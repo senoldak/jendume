@@ -13,9 +13,32 @@ import * as rutenett from './former/rutenett.mjs';
 import * as smaa from './former/smaa.mjs';
 import * as smultring from './former/smultring.mjs';
 import * as soyle from './former/soyle.mjs';
+import * as kuler from './former/kuler.mjs';
+import * as malsoyle from './former/malsoyle.mjs';
+import * as andelsstripe from './former/andelsstripe.mjs';
+import * as stigning from './former/stigning.mjs';
+import * as plassering from './former/plassering.mjs';
+import * as sesong from './former/sesong.mjs';
+import { NYE } from './former/nye.mjs';
+import * as flate from './former/flate.mjs';
+import * as avvik from './former/avvik.mjs';
+import * as baand from './former/baand.mjs';
+import * as flyt from './former/flyt.mjs';
+import * as fremdrift from './former/fremdrift.mjs';
+import * as kombi from './former/kombi.mjs';
+import * as maler from './former/maler.mjs';
+import * as prikksoyle from './former/prikksoyle.mjs';
+import * as radial from './former/radial.mjs';
+import * as spenn from './former/spenn.mjs';
+import * as spredning from './former/spredning.mjs';
+import * as stablet from './former/stablet.mjs';
+import * as stabletflate from './former/stabletflate.mjs';
+import * as stripe from './former/stripe.mjs';
+import * as tre from './former/tre.mjs';
+import * as varmekart from './former/varmekart.mjs';
 
 /** @type {Record<string, { tegn: (d: import('./sema.mjs').GrafData, o?: { id?: string, bred?: boolean }) => import('./sema.mjs').Tegning }>} */
-export const FORMER = { linje, soyle, rangering, smultring, helning, manual, smaa, nokkeltall, minitabell, rutenett, fossefall, bidrag, gruppert };
+export const FORMER = { linje, soyle, rangering, smultring, helning, manual, smaa, nokkeltall, minitabell, rutenett, fossefall, bidrag, gruppert, kuler, malsoyle, andelsstripe, stigning, plassering, sesong, flate, avvik, baand, flyt, fremdrift, kombi, maler, prikksoyle, radial, spenn, spredning, stablet, stabletflate, stripe, tre, varmekart, ...NYE };
 
 /**
  * Zincir birimsiz grafikte enhet alanına alt başlığı yazıyor (mecmua grafik/sete.mjs); alt başlık zaten kartta

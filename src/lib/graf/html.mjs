@@ -17,6 +17,11 @@ export function csvAv(d) {
     const mal = d.serier[0].punkter.some((p) => Number.isFinite(p.mal));
     baslik = [T('etiket', 'label'), gA, gB, ...(mal ? [d.valg.malnavn ?? T('Hedef', 'Target')] : [])];
     satirlar = d.serier[0].punkter.map((p) => [String(p.x), p.y, p.y2, ...(mal ? [Number.isFinite(p.mal) ? p.mal : null] : [])]);
+  } else if (['baand', 'spenn', 'fremdrift', 'flyt', 'spredning'].includes(d.form)) {
+    // Bir satırda birden çok ölçü ya da yinelenen x: her nokta kendi satırı.
+    const alan = ['til', 'y', 'y2', 'start', 'slutt'].filter((k) => d.serier.some((s) => s.punkter.some((p) => p[k] !== undefined)));
+    baslik = [T('seri', 'series'), d.form === 'spredning' ? 'x' : T('etiket', 'label'), ...alan];
+    satirlar = d.serier.flatMap((s) => s.punkter.map((p) => [s.navn, p.x, ...alan.map((k) => p[k] ?? null)]));
   } else {
     const etiketler = [...new Set(d.serier.flatMap((s) => s.punkter.map((p) => String(p.x))))];
     baslik = [T('etiket', 'label'), ...d.serier.map((s) => s.navn)];
@@ -47,7 +52,7 @@ export function grafHtml(d, o = {}) {
     : `<p class="g-kilde">${T('Kaynak', 'Source')}: ${d.kilde.url ? `<a href="${esc(d.kilde.url)}">${esc(d.kilde.navn)}</a>` : kaynakHtml(d.kilde.navn, esc)}</p>`;
   return [
     varliklar,
-    `<figure class="g-kort${bred ? ' g-bred' : ''}" data-graf tabindex="0">`,
+    `<figure class="g-kort${bred ? ' g-bred' : ''}${d.valg?.mork ? ' g-mork' : ''}" data-graf tabindex="0">`,
     `<figcaption><${h} class="g-tittel">${esc(d.tittel)}</${h}>${d.under ? `<p class="g-under">${esc(d.under)}</p>` : ''}${d.tall ? `<p class="g-tall">${esc(d.tall.verdi)}${d.tall.etikett ? `<small>${esc(d.tall.etikett)}</small>` : ''}</p>` : ''}</figcaption>`,
     `<div class="g-sekme" role="group" aria-label="${T('Görünüm', 'View')}" hidden><button type="button" aria-pressed="true" data-g="grafik">${grafikAd}</button><button type="button" aria-pressed="false" data-g="tablo">${tabloAd}</button></div>`,
     `<div class="g-gorunum" data-v="grafik"><div class="g-flate">${t.svg}<div class="g-tips" hidden></div></div>`,
