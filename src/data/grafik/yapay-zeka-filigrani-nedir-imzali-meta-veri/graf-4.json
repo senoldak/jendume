@@ -1,0 +1,34 @@
+{
+ "tittel": "Watermark detection weakens as more tokens are changed",
+ "under": "Detection success by share of tokens changed, AUC",
+ "enhet": "Detection success by share of tokens changed, AUC",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "AUC",
+   "punkter": [
+    {
+     "x": "Unattacked",
+     "y": 0.998
+    },
+    {
+     "x": "30% changed",
+     "y": 0.954
+    },
+    {
+     "x": "50% changed",
+     "y": 0.838
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "50% changed"
+  ]
+ }
+}

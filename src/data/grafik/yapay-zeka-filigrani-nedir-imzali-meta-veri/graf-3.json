@@ -1,0 +1,34 @@
+{
+ "tittel": "The code's text threshold and two token lengths from the paper",
+ "under": "Number of tokens, threshold or shortest detectable span",
+ "enhet": "Number of tokens, threshold or shortest detectable span",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission (AI Office), Code of Practice on Transparency of AI-Generated Content, Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Tokens",
+   "punkter": [
+    {
+     "x": "EU code: watermark required",
+     "y": 200
+    },
+    {
+     "x": "Paper: shortest detection",
+     "y": 25
+    },
+    {
+     "x": "Paper: strict watermark",
+     "y": 16
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "EU code: watermark required"
+  ]
+ }
+}

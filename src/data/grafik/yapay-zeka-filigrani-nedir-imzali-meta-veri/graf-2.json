@@ -1,0 +1,34 @@
+{
+ "tittel": "Token değişikliği arttıkça filigran tespiti zayıflıyor",
+ "under": "Değiştirilen token payına göre tespit başarısı, AUC",
+ "enhet": "Değiştirilen token payına göre tespit başarısı, AUC",
+ "desimaler": 3,
+ "kilde": {
+  "navn": "Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202"
+ },
+ "form": "soyle",
+ "serier": [
+  {
+   "navn": "AUC",
+   "punkter": [
+    {
+     "x": "Saldırısız",
+     "y": 0.998
+    },
+    {
+     "x": "%30 değişiklik",
+     "y": 0.954
+    },
+    {
+     "x": "%50 değişiklik",
+     "y": 0.838
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "%50 değişiklik"
+  ]
+ }
+}

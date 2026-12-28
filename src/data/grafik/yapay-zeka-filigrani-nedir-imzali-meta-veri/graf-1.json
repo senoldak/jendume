@@ -1,0 +1,34 @@
+{
+ "tittel": "Kuralların metin eşiği ve bildirideki iki token uzunluğu",
+ "under": "Token sayısı, eşik ya da en kısa tespit edilebilen dizi",
+ "enhet": "Token sayısı, eşik ya da en kısa tespit edilebilen dizi",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission (AI Office), Code of Practice on Transparency of AI-Generated Content, Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Token",
+   "punkter": [
+    {
+     "x": "AB kuralları: filigran zorunlu",
+     "y": 200
+    },
+    {
+     "x": "Bildiri: en kısa tespit",
+     "y": 25
+    },
+    {
+     "x": "Bildiri: katı filigran",
+     "y": 16
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "AB kuralları: filigran zorunlu"
+  ]
+ }
+}
