@@ -50,7 +50,7 @@ Dilin belirtilmesi de en çok film adlarında işe yarıyor: karışma %14,7'ye 
 | Hayvan sesleri | 6 | %59,9 | %70,2 | 38,9 puan | 29,0 puan |
 | Yanıltıcı benzer sözcükler | 2 | %38,1 | %35,7 | 33,3 puan | 29,8 puan |
 
-*Türkçe sorular, 14 modelin ortalaması. Öteki hata, %100'den doğru yanıt ve dil karışması çıkarılınca kalan puan. Hem dile hem ülkeye göre değişen olgular arasında sayılan tıp terimleri tabloda yok. Kaynak: arXiv ön baskısı.*
+*Türkçe sorular, 14 modelin ortalaması. Öteki hata, %100'den doğru yanıt ve dil karışması çıkarılınca kalan puan. Bir bölümü dile, bir bölümü ülkeye göre değişen olgular arasında sayılan tıp terimleri tabloda yok. Kaynak: arXiv ön baskısı.*
 
 Yanıltıcı benzer sözcüklerde dil belirtilince karışma %28,6'dan %34,5'e yükseliyor, ama bu satır yalnız 2 olguya dayanıyor.
 
