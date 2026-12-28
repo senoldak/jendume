@@ -67,9 +67,6 @@ Komisyona göre yasanın yürürlüğe girdiği ilk 3 yıl bir geçiş dönemi. 
 
 Sürecin takvimi de yasada sınırlanmış: değiştirmeyi başlatmak için bildirim süresi en çok 2 ay, geçiş süresi en çok 30 takvim günü. Geçiş süresi bittikten sonra müşterinin verisini geri alması için de en az 30 takvim günü tanınması gerekiyor.
 
-![Tablo: Bulut sağlayıcı değiştirmede geçiş süresine üst sınır konmuş: Süre: Azami bildirim süresi: 2, Azami geçiş süresi: 30, Asgari veri geri alma süresi: 30.](/grafik/ab-veri-yasasi-nedir-bagli-cihaz-verisi/graf-1.svg)
-*Yasadaki bildirim, geçiş ve veri geri alma süreleri. Kaynak: European Parliament and Council of the European Union.*
-
 Yasanın sözleşmelere uygulanan dördüncü bölümünün de kendi takvimi var: bu bölüm 12 Eylül 2025'ten sonra yapılan sözleşmelere uygulanıyor. O tarihte ya da daha önce yapılmış sözleşmelere ise 12 Eylül 2027'den itibaren uygulanacak; sözleşmenin süresiz olması ya da 11 Ocak 2024'ten itibaren en az 10 yıl sürecek olması koşuluyla.
 
 ## Neden bu sınırlar konmuş?

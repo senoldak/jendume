@@ -67,9 +67,6 @@ According to the Commission, the first 3 years after the Act's entry into force 
 
 Timing is limited by the Act as well: it sets a maximum notice period of 2 months for starting a switch and a maximum transition period of 30 calendar days. Once the transition period ends, customers must also have at least 30 calendar days to retrieve their data.
 
-![Table: The Data Act caps how long a cloud provider switch can take: Period: Maximum notice period: 2, Maximum switching period: 30, Minimum data retrieval period: 30.](/grafik/ab-veri-yasasi-nedir-bagli-cihaz-verisi/graf-2.svg)
-*Notice, switching and data retrieval periods set in the Act. Source: European Parliament and Council of the European Union.*
-
 Contracts have their own timetable under the Act's fourth chapter, which covers contracts concluded after 12 September 2025. For contracts concluded on or before that date, it will apply from 12 September 2027, provided that they are of indefinite duration or due to run for at least 10 years from 11 January 2024.
 
 ## Why were these limits set?
