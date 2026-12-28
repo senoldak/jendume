@@ -92,7 +92,8 @@ test('her biçim çizim sonucunda ipucu noktası ve tablo verir', () => {
     assert.ok(t.svg.startsWith('<svg'), ad);
     gorulen.add(d.form);
   }
-  assert.equal(gorulen.size, 11);
+  // Alt sınır: yeni bir yazı ilk kez başka bir biçim kullanınca test düşmesin.
+  assert.ok(gorulen.size >= 11, `yalnız ${gorulen.size} biçim çizildi`);
 });
 
 // ---- Markdown eklentisi ----------------------------------------------------------------------------------------

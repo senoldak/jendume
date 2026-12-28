@@ -6,7 +6,7 @@
  "kilde": {
   "navn": "European Parliament and Council of the European Union"
  },
- "form": "minitabell",
+ "form": "rangering",
  "serier": [
   {
    "navn": "Period",
@@ -27,6 +27,7 @@
   }
  ],
  "valg": {
+  "sorter": false,
   "fremhev": [
    "Maximum switching period"
   ]

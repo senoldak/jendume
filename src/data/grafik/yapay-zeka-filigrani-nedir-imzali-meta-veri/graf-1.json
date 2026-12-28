@@ -6,7 +6,7 @@
  "kilde": {
   "navn": "European Commission (AI Office), Code of Practice on Transparency of AI-Generated Content, Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202"
  },
- "form": "minitabell",
+ "form": "rangering",
  "serier": [
   {
    "navn": "Token",
@@ -27,6 +27,7 @@
   }
  ],
  "valg": {
+  "sorter": false,
   "fremhev": [
    "AB kuralları: filigran zorunlu"
   ]

@@ -6,7 +6,7 @@
  "kilde": {
   "navn": "European Parliament and Council of the European Union"
  },
- "form": "minitabell",
+ "form": "rangering",
  "serier": [
   {
    "navn": "Süre",
@@ -27,6 +27,7 @@
   }
  ],
  "valg": {
+  "sorter": false,
   "fremhev": [
    "Azami geçiş süresi"
   ]
