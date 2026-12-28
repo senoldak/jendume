@@ -1,0 +1,49 @@
+{
+ "tittel": "Türkçe sorularda İngilizcenin yanıtı en çok film adlarında veriliyor",
+ "under": "İngilizcenin yanıtını verme payı, soru türüne göre, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv ön baskısı, Technical University of Munich"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "Dil belirtilmeden",
+   "Dil belirtilerek"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Türkçe sorularda İngilizcenin yanıtı en çok film adlarında veriliyor",
+   "punkter": [
+    {
+     "x": "Film adları",
+     "y": 71.2,
+     "y2": 14.7
+    },
+    {
+     "x": "Yanıltıcı benzer sözcükler",
+     "y": 28.6,
+     "y2": 34.5
+    },
+    {
+     "x": "Atasözleri",
+     "y": 15.2,
+     "y2": 14.4
+    },
+    {
+     "x": "Yerelleştirilmiş adlar",
+     "y": 6.6,
+     "y2": 1.3
+    },
+    {
+     "x": "Hayvan sesleri",
+     "y": 1.2,
+     "y2": 0.8
+    }
+   ]
+  }
+ ]
+}

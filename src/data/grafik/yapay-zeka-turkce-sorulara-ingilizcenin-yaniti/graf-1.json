@@ -1,0 +1,53 @@
+{
+ "tittel": "Dil belirtildiğinde Türkçe sorularda İngilizcenin yanıtı daha az veriliyor",
+ "under": "Soru diline göre yanıt payı, yüzde; açık: dil soruda belirtilmiş. On dört modelin ortalaması",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv ön baskısı, Technical University of Munich"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Doğru",
+   "punkter": [
+    {
+     "x": "Türkçe",
+     "y": 53.3
+    },
+    {
+     "x": "Türkçe, açık",
+     "y": 63.6
+    },
+    {
+     "x": "İngilizce",
+     "y": 90.5
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Öteki dil",
+   "punkter": [
+    {
+     "x": "Türkçe",
+     "y": 24.3
+    },
+    {
+     "x": "Türkçe, açık",
+     "y": 9.9
+    },
+    {
+     "x": "İngilizce",
+     "y": 2.2
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Türkçe"
+  ]
+ }
+}

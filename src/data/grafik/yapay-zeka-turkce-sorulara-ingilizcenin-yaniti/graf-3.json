@@ -1,0 +1,53 @@
+{
+ "tittel": "Turkish questions get the English answer less often when the language is named",
+ "under": "By question language, per cent; named: Turkish question stating the answer language; other: the other language’s answer. Fourteen-model average",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv ön baskısı, Technical University of Munich"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Correct",
+   "punkter": [
+    {
+     "x": "Turkish",
+     "y": 53.3
+    },
+    {
+     "x": "Named",
+     "y": 63.6
+    },
+    {
+     "x": "English",
+     "y": 90.5
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Other",
+   "punkter": [
+    {
+     "x": "Turkish",
+     "y": 24.3
+    },
+    {
+     "x": "Named",
+     "y": 9.9
+    },
+    {
+     "x": "English",
+     "y": 2.2
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Turkish"
+  ]
+ }
+}
