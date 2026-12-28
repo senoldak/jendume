@@ -1,0 +1,67 @@
+{
+ "tittel": "The Turkish token premium varies widely between tokenizers",
+ "under": "Turkish token count relative to English for the same text, ratio",
+ "enhet": "Turkish token count relative to English for the same text, ratio",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "University of Oxford (NeurIPS 2023)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Token premium",
+   "punkter": [
+    {
+     "x": "FlanT5",
+     "y": 2.67
+    },
+    {
+     "x": "GPT-2",
+     "y": 2.43
+    },
+    {
+     "x": "LLaMA",
+     "y": 2.09
+    },
+    {
+     "x": "BLOOM",
+     "y": 1.96
+    },
+    {
+     "x": "cl100k_base",
+     "y": 1.91
+    },
+    {
+     "x": "Qwen",
+     "y": 1.61
+    },
+    {
+     "x": "M2M100",
+     "y": 1.15
+    },
+    {
+     "x": "NLLB",
+     "y": 1.14
+    },
+    {
+     "x": "mT5",
+     "y": 1.12
+    },
+    {
+     "x": "XLM-RoBERTa",
+     "y": 1.04
+    },
+    {
+     "x": "CANINE",
+     "y": 1.03
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "cl100k_base"
+  ]
+ }
+}

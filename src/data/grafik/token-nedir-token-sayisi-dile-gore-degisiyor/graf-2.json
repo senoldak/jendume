@@ -1,0 +1,84 @@
+{
+ "tittel": "Bu dillerin hepsinde token primi XLM-RoBERTa'da daha düşük",
+ "under": "Aynı metnin token sayısının İngilizcedekine oranı, kat",
+ "enhet": "Aynı metnin token sayısının İngilizcedekine oranı, kat",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "University of Oxford (NeurIPS 2023)"
+ },
+ "form": "manual",
+ "valg": {
+  "gruppenavn": [
+   "cl100k_base",
+   "XLM-RoBERTa"
+  ],
+  "sorter": false
+ },
+ "serier": [
+  {
+   "navn": "Bu dillerin hepsinde token primi XLM-RoBERTa'da daha düşük",
+   "punkter": [
+    {
+     "x": "Portekizce",
+     "y": 1.48,
+     "y2": 1.11
+    },
+    {
+     "x": "İspanyolca",
+     "y": 1.55,
+     "y2": 1.2
+    },
+    {
+     "x": "Almanca",
+     "y": 1.58,
+     "y2": 1.17
+    },
+    {
+     "x": "Fransızca",
+     "y": 1.6,
+     "y2": 1.3
+    },
+    {
+     "x": "İtalyanca",
+     "y": 1.64,
+     "y2": 1.19
+    },
+    {
+     "x": "Türkçe",
+     "y": 1.91,
+     "y2": 1.04
+    },
+    {
+     "x": "Fince",
+     "y": 1.99,
+     "y2": 1.14
+    },
+    {
+     "x": "Macarca",
+     "y": 2.15,
+     "y2": 1.18
+    },
+    {
+     "x": "Japonca",
+     "y": 2.3,
+     "y2": 1.11
+    },
+    {
+     "x": "Kuzey Azerbaycanca",
+     "y": 2.64,
+     "y2": 1.15
+    },
+    {
+     "x": "Arapça",
+     "y": 3.04,
+     "y2": 1.18
+    },
+    {
+     "x": "Hintçe",
+     "y": 4.79,
+     "y2": 1.25
+    }
+   ]
+  }
+ ]
+}
