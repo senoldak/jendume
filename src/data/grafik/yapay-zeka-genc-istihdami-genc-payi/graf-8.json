@@ -1,0 +1,39 @@
+{
+ "tittel": "In highly exposed US jobs, the youth index is below the older group's",
+ "under": "Employment level index; the quarter at the start of the comparison equals one hundred",
+ "enhet": "Employment level index; the quarter at the start of the comparison equals one hundred",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv (ön baskı 2612.08082v1)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Quarter ending August 2026",
+   "punkter": [
+    {
+     "x": "22–25-year-olds, most exposed",
+     "y": 95.8
+    },
+    {
+     "x": "22–25-year-olds, less exposed",
+     "y": 110.6
+    },
+    {
+     "x": "35–49-year-olds, most exposed",
+     "y": 109.6
+    },
+    {
+     "x": "35–49-year-olds, less exposed",
+     "y": 102.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "22–25-year-olds, most exposed"
+  ]
+ }
+}

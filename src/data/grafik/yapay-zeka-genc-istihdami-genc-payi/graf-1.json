@@ -1,0 +1,34 @@
+{
+ "tittel": "Güney Kore'de genç payındaki gerileme ileri yaş grubunun katkısından geliyor",
+ "under": "Genç payı değişimine katkılar, yüzde puanı; maruziyette bir standart sapma başına",
+ "enhet": "Genç payı değişimine katkılar, yüzde puanı; maruziyette bir standart sapma başına",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "arXiv (ön baskı 2612.40114v1)"
+ },
+ "form": "bidrag",
+ "serier": [
+  {
+   "navn": "Katkılar",
+   "punkter": [
+    {
+     "x": "Gençler",
+     "y": 0.11
+    },
+    {
+     "x": "35–54 yaş",
+     "y": -1.19
+    }
+   ]
+  },
+  {
+   "navn": "Toplam",
+   "punkter": [
+    {
+     "x": "Toplam",
+     "y": -1.08
+    }
+   ]
+  }
+ ]
+}

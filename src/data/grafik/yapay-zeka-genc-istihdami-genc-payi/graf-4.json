@@ -1,0 +1,39 @@
+{
+ "tittel": "ABD'de en çok maruz mesleklerde genç istihdam endeksi ileri yaş grubunun altında",
+ "under": "İstihdam düzeyi endeksi; karşılaştırmanın başındaki çeyrek yüz kabul ediliyor",
+ "enhet": "İstihdam düzeyi endeksi; karşılaştırmanın başındaki çeyrek yüz kabul ediliyor",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv (ön baskı 2612.08082v1)"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Ağustos 2026'da biten çeyrek",
+   "punkter": [
+    {
+     "x": "22–25 yaş, en çok maruz",
+     "y": 95.8
+    },
+    {
+     "x": "22–25 yaş, daha az maruz",
+     "y": 110.6
+    },
+    {
+     "x": "35–49 yaş, en çok maruz",
+     "y": 109.6
+    },
+    {
+     "x": "35–49 yaş, daha az maruz",
+     "y": 102.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "22–25 yaş, en çok maruz"
+  ]
+ }
+}

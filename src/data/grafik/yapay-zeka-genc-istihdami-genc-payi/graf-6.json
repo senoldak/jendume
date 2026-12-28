@@ -1,0 +1,45 @@
+{
+ "tittel": "Young headcount rose in software and fell in accounting",
+ "under": "Percentage change in wage workers between period averages, South Korea",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv (ön baskı 2612.40114v1)"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Software",
+   "punkter": [
+    {
+     "x": "Young",
+     "y": 7.8
+    },
+    {
+     "x": "Older",
+     "y": 28.5
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Accounting",
+   "punkter": [
+    {
+     "x": "Young",
+     "y": -22.8
+    },
+    {
+     "x": "Older",
+     "y": 3
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Young"
+  ]
+ }
+}

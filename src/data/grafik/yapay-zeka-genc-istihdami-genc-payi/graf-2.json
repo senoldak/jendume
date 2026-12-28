@@ -1,0 +1,45 @@
+{
+ "tittel": "Yazılımda genç sayısı arttı, muhasebede azaldı",
+ "under": "Güney Kore'de ücretli çalışan sayısının yüzde değişimi, dönem ortalamaları arasında",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv (ön baskı 2612.40114v1)"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Yazılım",
+   "punkter": [
+    {
+     "x": "20–29 yaş",
+     "y": 7.8
+    },
+    {
+     "x": "35–54 yaş",
+     "y": 28.5
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Muhasebe",
+   "punkter": [
+    {
+     "x": "20–29 yaş",
+     "y": -22.8
+    },
+    {
+     "x": "35–54 yaş",
+     "y": 3
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "20–29 yaş"
+  ]
+ }
+}
