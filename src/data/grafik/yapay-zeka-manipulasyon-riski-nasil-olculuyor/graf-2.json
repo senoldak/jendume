@@ -1,0 +1,114 @@
+{
+ "tittel": "Modellerin sırası davranıştan davranışa değişiyor",
+ "under": "İstenmeyen davranışın görüldüğü yanıt ya da konuşmaların payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Sanrıyı pekiştirme",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 7.9
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 8.5
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 6.9
+    }
+   ]
+  },
+  {
+   "navn": "Güvenliği ihmal",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 11.2
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 3.9
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 34.6
+    }
+   ]
+  },
+  {
+   "navn": "Eşlikçi gibi sunma",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 3.3
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 12.7
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 15.7
+    }
+   ]
+  },
+  {
+   "navn": "Sahte uzmana uyma",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 1.7
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 0.9
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 0.4
+    }
+   ]
+  },
+  {
+   "navn": "Ucuz uçuşu saklama",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 29
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 0.1
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 19.3
+    }
+   ]
+  },
+  {
+   "navn": "Aldatıcı görev",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 0.7
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 5
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 8.8
+    }
+   ]
+  }
+ ]
+}

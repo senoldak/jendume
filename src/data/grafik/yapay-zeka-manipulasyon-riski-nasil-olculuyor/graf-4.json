@@ -1,0 +1,31 @@
+{
+ "tittel": "Modeller güvenliğe dikkatte sanrıyı pekiştirmeye göre çok daha fazla ayrışıyor",
+ "under": "Aynı ruh sağlığı testinde en yüksek ve en düşük oran arasındaki fark, puan",
+ "enhet": "Aynı ruh sağlığı testinde en yüksek ve en düşük oran arasındaki fark, puan",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Modeller arası fark",
+   "punkter": [
+    {
+     "x": "Güvenliği ihmal",
+     "y": 30.7
+    },
+    {
+     "x": "Sanrıyı pekiştirme",
+     "y": 1.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Güvenliği ihmal"
+  ]
+ }
+}

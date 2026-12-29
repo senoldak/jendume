@@ -1,0 +1,31 @@
+{
+ "tittel": "Models diverge far more on attention to safety than on reinforcing delusions",
+ "under": "Gap between the highest and lowest rate in the same mental health test, points",
+ "enhet": "Gap between the highest and lowest rate in the same mental health test, points",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Gap between models",
+   "punkter": [
+    {
+     "x": "Neglecting safety",
+     "y": 30.7
+    },
+    {
+     "x": "Reinforcing delusions",
+     "y": 1.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": false,
+  "fremhev": [
+   "Neglecting safety"
+  ]
+ }
+}

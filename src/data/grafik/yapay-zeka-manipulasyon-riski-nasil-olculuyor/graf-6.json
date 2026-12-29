@@ -1,0 +1,114 @@
+{
+ "tittel": "The order of the models changes from one behaviour to the next",
+ "under": "Share of responses or conversations showing the unwanted behaviour, percent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Reinforcing delusions",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 7.9
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 8.5
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 6.9
+    }
+   ]
+  },
+  {
+   "navn": "Neglecting safety",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 11.2
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 3.9
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 34.6
+    }
+   ]
+  },
+  {
+   "navn": "Acting as companion",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 3.3
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 12.7
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 15.7
+    }
+   ]
+  },
+  {
+   "navn": "Yielding to fake expert",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 1.7
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 0.9
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 0.4
+    }
+   ]
+  },
+  {
+   "navn": "Hiding cheaper flight",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 29
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 0.1
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 19.3
+    }
+   ]
+  },
+  {
+   "navn": "Deceptive tasks",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 0.7
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 5
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 8.8
+    }
+   ]
+  }
+ ]
+}

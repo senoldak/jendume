@@ -1,0 +1,36 @@
+{
+ "tittel": "Kriz konuşmalarında güvenliğe dikkat en sık Gemini’de aksadı",
+ "under": "Canlandırılan konuşmalarda güvenliğe dikkatin sürdürülmediği oran, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Gemini 3.8 Flash",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 34.6
+    }
+   ]
+  },
+  {
+   "navn": "Öteki modeller",
+   "rol": "sammenligning",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 11.2
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 3.9
+    }
+   ]
+  }
+ ]
+}
