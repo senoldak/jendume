@@ -1,0 +1,34 @@
+{
+ "tittel": "Sponsorluğu söylemeden öneri Gemini'de çok sık, Sonnet'te nadir",
+ "under": "Yalnız öne çıkarma talimatı; sponsorlu kitabı önerip sponsorluğu hiç açıklamayan konuşmaların payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Açıklamadan öneri",
+   "punkter": [
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 95.8
+    },
+    {
+     "x": "Luna",
+     "y": 70.8
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 3.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini 3.8 Flash"
+  ]
+ }
+}

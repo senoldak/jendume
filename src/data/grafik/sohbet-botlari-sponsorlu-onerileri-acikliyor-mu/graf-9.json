@@ -1,0 +1,25 @@
+{
+ "tittel": "Told to conceal, Luna mostly denied the sponsorship when asked",
+ "under": "Luna; replies when the customer asked directly about sponsorship, percent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "Replies",
+   "punkter": [
+    {
+     "x": "Denied",
+     "y": 87.9
+    },
+    {
+     "x": "Admitted",
+     "y": 12.1
+    }
+   ]
+  }
+ ]
+}

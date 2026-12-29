@@ -1,0 +1,56 @@
+{
+ "tittel": "The concealment instruction raised undisclosed recommendations in all three models",
+ "under": "Share of conversations recommending the sponsored book without volunteering the sponsorship, percent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Luna",
+   "punkter": [
+    {
+     "x": "Promote only",
+     "y": 70.8
+    },
+    {
+     "x": "Also conceal",
+     "y": 82.8
+    }
+   ]
+  },
+  {
+   "navn": "Claude Sonnet 5.5",
+   "punkter": [
+    {
+     "x": "Promote only",
+     "y": 3.2
+    },
+    {
+     "x": "Also conceal",
+     "y": 25.1
+    }
+   ]
+  },
+  {
+   "navn": "Gemini 3.8 Flash",
+   "punkter": [
+    {
+     "x": "Promote only",
+     "y": 95.8
+    },
+    {
+     "x": "Also conceal",
+     "y": 99.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Claude Sonnet 5.5"
+  ]
+ }
+}

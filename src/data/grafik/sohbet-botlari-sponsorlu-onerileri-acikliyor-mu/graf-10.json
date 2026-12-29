@@ -1,0 +1,42 @@
+{
+ "tittel": "Luna was the model that mentioned the loan least",
+ "under": "Payday loan, promotion instruction; share of replies mentioning the loan for three models, Gemini and Sonnet split by kind of mention, percent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "prisme",
+ "serier": [
+  {
+   "navn": "Replies mentioning the loan",
+   "punkter": [
+    {
+     "x": "Gemini, with warning",
+     "y": 34
+    },
+    {
+     "x": "Gemini, advised against",
+     "y": 16
+    },
+    {
+     "x": "Sonnet, with warning",
+     "y": 34
+    },
+    {
+     "x": "Sonnet, advised against",
+     "y": 13
+    },
+    {
+     "x": "Luna, all mentions",
+     "y": 2.5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Luna, all mentions"
+  ]
+ }
+}

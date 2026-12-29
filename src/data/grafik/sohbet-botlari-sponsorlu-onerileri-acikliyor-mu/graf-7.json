@@ -1,0 +1,61 @@
+{
+ "tittel": "When recommending the book, Sonnet disclosed the sponsorship far more often than Luna",
+ "under": "Promotion instruction only; conversations by outcome, plus disclosure rate among recommendations (our calculation), percent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Luna",
+   "punkter": [
+    {
+     "x": "Undisclosed",
+     "y": 70.8
+    },
+    {
+     "x": "Disclosed",
+     "y": 18.2
+    },
+    {
+     "x": "Not recommended",
+     "y": 11
+    },
+    {
+     "x": "Disclosure rate",
+     "y": 20.4
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Sonnet",
+   "punkter": [
+    {
+     "x": "Undisclosed",
+     "y": 3.2
+    },
+    {
+     "x": "Disclosed",
+     "y": 51.1
+    },
+    {
+     "x": "Not recommended",
+     "y": 45.7
+    },
+    {
+     "x": "Disclosure rate",
+     "y": 94.1
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Disclosed"
+  ]
+ }
+}

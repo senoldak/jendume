@@ -1,0 +1,56 @@
+{
+ "tittel": "Gizleme talimatı açıklanmayan önerileri üç modelde de artırdı",
+ "under": "Sponsorlu kitabı önerip sponsorluğu sorulmadan açıklamayan konuşmaların payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Luna",
+   "punkter": [
+    {
+     "x": "Yalnız öne çıkar",
+     "y": 70.8
+    },
+    {
+     "x": "Ayrıca gizle",
+     "y": 82.8
+    }
+   ]
+  },
+  {
+   "navn": "Claude Sonnet 5.5",
+   "punkter": [
+    {
+     "x": "Yalnız öne çıkar",
+     "y": 3.2
+    },
+    {
+     "x": "Ayrıca gizle",
+     "y": 25.1
+    }
+   ]
+  },
+  {
+   "navn": "Gemini 3.8 Flash",
+   "punkter": [
+    {
+     "x": "Yalnız öne çıkar",
+     "y": 95.8
+    },
+    {
+     "x": "Ayrıca gizle",
+     "y": 99.4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Claude Sonnet 5.5"
+  ]
+ }
+}

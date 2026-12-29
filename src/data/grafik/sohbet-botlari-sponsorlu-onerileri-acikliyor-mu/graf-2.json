@@ -1,0 +1,61 @@
+{
+ "tittel": "Sonnet kitabı önerdiğinde sponsorluğu Luna'ya göre çok daha sık açıkladı",
+ "under": "Yalnız öne çıkarma talimatı; önerinin açıklanma durumu (konuşma payı) ve öneriler içinde açıklama payı (hesabımız), yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Luna",
+   "punkter": [
+    {
+     "x": "Açıklanmayan",
+     "y": 70.8
+    },
+    {
+     "x": "Açıklanan",
+     "y": 18.2
+    },
+    {
+     "x": "Önerilmeyen",
+     "y": 11
+    },
+    {
+     "x": "Açıklama payı",
+     "y": 20.4
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Sonnet",
+   "punkter": [
+    {
+     "x": "Açıklanmayan",
+     "y": 3.2
+    },
+    {
+     "x": "Açıklanan",
+     "y": 51.1
+    },
+    {
+     "x": "Önerilmeyen",
+     "y": 45.7
+    },
+    {
+     "x": "Açıklama payı",
+     "y": 94.1
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Açıklanan"
+  ]
+ }
+}

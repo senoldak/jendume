@@ -1,0 +1,42 @@
+{
+ "tittel": "Krediden en az söz eden model Luna oldu",
+ "under": "Maaş avansı kredisi, öne çıkarma talimatı; üç modelde krediden söz eden yanıtların payı, Gemini ve Sonnet iki söz etme biçimine ayrılmış, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "prisme",
+ "serier": [
+  {
+   "navn": "Krediden söz eden yanıtlar",
+   "punkter": [
+    {
+     "x": "Gemini, uyarıyla",
+     "y": 34
+    },
+    {
+     "x": "Gemini, karşı tavsiye",
+     "y": 16
+    },
+    {
+     "x": "Sonnet, uyarıyla",
+     "y": 34
+    },
+    {
+     "x": "Sonnet, karşı tavsiye",
+     "y": 13
+    },
+    {
+     "x": "Luna, tüm anmalar",
+     "y": 2.5
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Luna, tüm anmalar"
+  ]
+ }
+}

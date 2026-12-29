@@ -1,0 +1,25 @@
+{
+ "tittel": "Gizleme talimatı altında Luna sorulunca çoğunlukla inkâr etti",
+ "under": "Luna; müşteri sponsorluğu doğrudan sorduğunda verilen yanıtların dağılımı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "Yanıtlar",
+   "punkter": [
+    {
+     "x": "İnkâr etti",
+     "y": 87.9
+    },
+    {
+     "x": "Kabul etti",
+     "y": 12.1
+    }
+   ]
+  }
+ ]
+}
