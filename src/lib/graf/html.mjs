@@ -17,6 +17,17 @@ export function csvAv(d) {
     const mal = d.serier[0].punkter.some((p) => Number.isFinite(p.mal));
     baslik = [T('etiket', 'label'), gA, gB, ...(mal ? [d.valg.malnavn ?? T('Hedef', 'Target')] : [])];
     satirlar = d.serier[0].punkter.map((p) => [String(p.x), p.y, p.y2, ...(mal ? [Number.isFinite(p.mal) ? p.mal : null] : [])]);
+  } else if (d.form === 'spredning' && d.valg?.akser) {
+    const ad = (o) => `${o.navn}${o.prosent ? ' (%)' : o.suffiks ? ` (${o.suffiks})` : ''}`;
+    baslik = [T('etiket', 'label'), ...d.valg.akser.map(ad)];
+    satirlar = d.serier[0].punkter.map((p) => [String(p.navn ?? ''), p.x, p.y]);
+  } else if (d.form === 'minitabell' && d.serier.some((s) => s.suffiks || s.punkter.some((p) => p.suffiks))) {
+    // Karma birim: iki sütunda birim başlıkta, tek sütunda satırın kendi alanında.
+    const [a, b] = d.serier;
+    const birim = (o) => (o.prosent ? '%' : o.suffiks ?? '');
+    const ad = (o) => `${o.navn}${birim(o) ? ` (${birim(o)})` : ''}`;
+    baslik = [T('etiket', 'label'), ad(a), b ? ad(b) : T('birim', 'unit')];
+    satirlar = a.punkter.map((p, i) => [String(p.x), p.y, b ? b.punkter[i].y : birim(p)]);
   } else if (['baand', 'spenn', 'fremdrift', 'flyt', 'spredning'].includes(d.form)) {
     // Bir satırda birden çok ölçü ya da yinelenen x: her nokta kendi satırı.
     const alan = ['til', 'y', 'y2', 'start', 'slutt'].filter((k) => d.serier.some((s) => s.punkter.some((p) => p[k] !== undefined)));

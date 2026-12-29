@@ -140,6 +140,9 @@ export function svgKabuk(bredde, H, beskrivelse, innhold) {
 /** Birimli değer, sitenin yazımıyla (ipucu ve açıklama metni). */
 export const verdiTekst = (v, desimaler, enh) => bi(v, desimaler, enh);
 
+/** Ölçünün birimi: kendi yüzdesi (prosent) ya da birimi (suffiks, zincir aynen yazılacak hâliyle verir), yoksa grafiğin birimi. */
+export const olcuEnhet = (o, genel = '') => (o?.prosent ? '%' : o?.suffiks ? o.suffiks : genel);
+
 /** Birimli değer; arti=true pozitif değere + koyar. */
 export const deger = (v, desimaler, enh = '', arti = false) => {
   const t = bi(v, desimaler, enh);

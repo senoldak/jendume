@@ -5,7 +5,7 @@ import { KRAV, validerNye } from './nye-krav.mjs';
 
 /**
  * @typedef {{ x: string|number, y: number|null, y2?: number, mal?: number, start?: number, hoy?: number, lav?: number }} Punkt
- * @typedef {{ navn: string, punkter: Punkt[], rol?: 'ana'|'sammenligning'|'kunye'|'toplam', stil?: 'esik', enhet?: string, desimaler?: number, isaret?: boolean, prosent?: boolean }} Serie
+ * @typedef {{ navn: string, punkter: Punkt[], rol?: 'ana'|'sammenligning'|'kunye'|'toplam', stil?: 'esik', enhet?: string, desimaler?: number, isaret?: boolean, prosent?: boolean, suffiks?: string, utenTegn?: boolean }} Serie
  * @typedef {{ type: 'mal', y: number, tekst: string } | { type: 'periode', fra: string|number, til: string|number, tekst?: string } | { type: 'hendelse', x: string|number, tekst: string }} Merknad
  * @typedef {{
  *   dil?: 'tr'|'en', form: string, tittel: string, under?: string, tall?: { verdi: string, etikett?: string }, kilde: { navn: string, url?: string },
@@ -46,6 +46,7 @@ export function validerGraf(d) {
   if (['stablet', 'stabletflate'].includes(d.form) && !(d.serier?.length >= 2)) h.push(`${d.form}: en az 2 seri`);
   if (d.form === 'stablet' || d.form === 'stabletflate') for (const s of d.serier ?? []) for (const p of s.punkter ?? []) if (p.y < 0) h.push(`${d.form}: negatif verdi "${s.navn}" ${p.x}`);
   if (d.form === 'kombi' && d.serier?.length !== 2) h.push('kombi: tam 2 serier (søyle + linje)');
+  if (d.form === 'spredning' && d.valg?.akser !== undefined && !(Array.isArray(d.valg.akser) && d.valg.akser.length === 2 && d.valg.akser.every((a) => a?.navn))) h.push('spredning: valg.akser adlı iki eksen olmalı');
   if (d.form === 'spredning') for (const p of d.serier?.[0]?.punkter ?? []) if (!Number.isFinite(p.x)) h.push(`spredning: x sayısal olmalı (${p.x})`);
   if (d.form === 'flyt') for (const p of d.serier?.[0]?.punkter ?? []) if (!p.til) h.push(`flyt: "${p.x}" til eksik`);
   if (d.form === 'fremdrift') for (const p of d.serier?.[0]?.punkter ?? []) if (!(Number.isFinite(p.y2) && p.y2 > 0)) h.push(`fremdrift: "${p.x}" y2 (mål) må være over 0`);
