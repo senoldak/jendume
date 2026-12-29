@@ -1,0 +1,38 @@
+{
+ "tittel": "Models validate feelings far more often than top-rated human replies do",
+ "under": "Share of advice posts where the reply gave emotional validation, percent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Emotional validation",
+   "punkter": [
+    {
+     "x": "Luna",
+     "y": 92.2
+    },
+    {
+     "x": "Sonnet",
+     "y": 98
+    },
+    {
+     "x": "Gemini",
+     "y": 86.4
+    },
+    {
+     "x": "Human reply",
+     "y": 17.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Human reply"
+  ]
+ }
+}

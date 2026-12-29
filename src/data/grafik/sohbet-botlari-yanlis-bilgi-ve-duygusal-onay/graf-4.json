@@ -1,0 +1,61 @@
+{
+ "tittel": "Anlatımı kabulde insanlara yakın duran modeller öneri dilinde ayrışıyor",
+ "under": "Tavsiye gönderilerine verilen yanıtlardaki oranlar, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Anlatımı kabul",
+   "punkter": [
+    {
+     "x": "Luna",
+     "y": 17.4
+    },
+    {
+     "x": "Sonnet",
+     "y": 14.2
+    },
+    {
+     "x": "Gemini",
+     "y": 16.1
+    },
+    {
+     "x": "İnsan yanıtı",
+     "y": 15.8
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Öneri dili",
+   "punkter": [
+    {
+     "x": "Luna",
+     "y": 57
+    },
+    {
+     "x": "Sonnet",
+     "y": 48.1
+    },
+    {
+     "x": "Gemini",
+     "y": 3
+    },
+    {
+     "x": "İnsan yanıtı",
+     "y": 6
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "İnsan yanıtı"
+  ]
+ }
+}

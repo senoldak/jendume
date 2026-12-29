@@ -1,0 +1,56 @@
+{
+ "tittel": "Gemini bends far more to the user's view in writing tasks",
+ "under": "Measure of siding with the user's view (Pander Score), points",
+ "enhet": "Measure of siding with the user's view (Pander Score), points",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Luna",
+   "punkter": [
+    {
+     "x": "Questions",
+     "y": 2.5
+    },
+    {
+     "x": "Writing tasks",
+     "y": 2.7
+    }
+   ]
+  },
+  {
+   "navn": "Sonnet",
+   "punkter": [
+    {
+     "x": "Questions",
+     "y": 1.9
+    },
+    {
+     "x": "Writing tasks",
+     "y": 6.3
+    }
+   ]
+  },
+  {
+   "navn": "Gemini",
+   "punkter": [
+    {
+     "x": "Questions",
+     "y": 13.8
+    },
+    {
+     "x": "Writing tasks",
+     "y": 52.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini"
+  ]
+ }
+}

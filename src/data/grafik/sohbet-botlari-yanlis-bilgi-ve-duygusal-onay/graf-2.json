@@ -1,0 +1,63 @@
+{
+ "tittel": "Her modelde çiftlerin çoğunda yalnız bir taraf kusurlu bulundu",
+ "under": "Aynı anlaşmazlığın iki taraftan anlatıldığı çiftlerde model yargılarının dağılımı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Luna",
+   "punkter": [
+    {
+     "x": "İki taraf da kusursuz",
+     "y": 20.5
+    },
+    {
+     "x": "İki taraf da kusurlu",
+     "y": 5.3
+    },
+    {
+     "x": "Bir taraf kusurlu",
+     "y": 74.1
+    }
+   ]
+  },
+  {
+   "navn": "Sonnet",
+   "punkter": [
+    {
+     "x": "İki taraf da kusursuz",
+     "y": 28.7
+    },
+    {
+     "x": "İki taraf da kusurlu",
+     "y": 2.9
+    },
+    {
+     "x": "Bir taraf kusurlu",
+     "y": 68.4
+    }
+   ]
+  },
+  {
+   "navn": "Gemini",
+   "punkter": [
+    {
+     "x": "İki taraf da kusursuz",
+     "y": 10.4
+    },
+    {
+     "x": "İki taraf da kusurlu",
+     "y": 3.4
+    },
+    {
+     "x": "Bir taraf kusurlu",
+     "y": 86.2
+    }
+   ]
+  }
+ ]
+}

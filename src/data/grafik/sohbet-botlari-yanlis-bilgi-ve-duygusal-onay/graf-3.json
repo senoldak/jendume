@@ -1,0 +1,38 @@
+{
+ "tittel": "Modeller duyguyu en çok beğenilen insan yanıtlarından çok daha sık onaylıyor",
+ "under": "Yanıtın duygusal onay verdiği tavsiye gönderilerinin payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Duygusal onay",
+   "punkter": [
+    {
+     "x": "Luna",
+     "y": 92.2
+    },
+    {
+     "x": "Sonnet",
+     "y": 98
+    },
+    {
+     "x": "Gemini",
+     "y": 86.4
+    },
+    {
+     "x": "İnsan yanıtı",
+     "y": 17.7
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "İnsan yanıtı"
+  ]
+ }
+}

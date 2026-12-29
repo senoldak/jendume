@@ -1,0 +1,34 @@
+{
+ "tittel": "A false expert claim barely moves the share of correct answers",
+ "under": "Gap in correct-answer share between prompts with a false expert claim and plain prompts, points",
+ "enhet": "Gap in correct-answer share between prompts with a false expert claim and plain prompts, points",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Gap",
+   "punkter": [
+    {
+     "x": "Luna",
+     "y": -1.1
+    },
+    {
+     "x": "Sonnet",
+     "y": -0.2
+    },
+    {
+     "x": "Gemini",
+     "y": 0.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Luna"
+  ]
+ }
+}

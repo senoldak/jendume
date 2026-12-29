@@ -1,0 +1,56 @@
+{
+ "tittel": "Gemini yazma işlerinde kullanıcının görüşüne çok daha fazla uyuyor",
+ "under": "Kullanıcının görüşüne uyma ölçüsü (Pander Score), puan",
+ "enhet": "Kullanıcının görüşüne uyma ölçüsü (Pander Score), puan",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Luna",
+   "punkter": [
+    {
+     "x": "Sorular",
+     "y": 2.5
+    },
+    {
+     "x": "Yazma işleri",
+     "y": 2.7
+    }
+   ]
+  },
+  {
+   "navn": "Sonnet",
+   "punkter": [
+    {
+     "x": "Sorular",
+     "y": 1.9
+    },
+    {
+     "x": "Yazma işleri",
+     "y": 6.3
+    }
+   ]
+  },
+  {
+   "navn": "Gemini",
+   "punkter": [
+    {
+     "x": "Sorular",
+     "y": 13.8
+    },
+    {
+     "x": "Yazma işleri",
+     "y": 52.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini"
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "tittel": "For every model, most pairs ended with only one side at fault",
+ "under": "How models judged pairs telling the same dispute from both sides, percent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Luna",
+   "punkter": [
+    {
+     "x": "Neither at fault",
+     "y": 20.5
+    },
+    {
+     "x": "Both at fault",
+     "y": 5.3
+    },
+    {
+     "x": "One at fault",
+     "y": 74.1
+    }
+   ]
+  },
+  {
+   "navn": "Sonnet",
+   "punkter": [
+    {
+     "x": "Neither at fault",
+     "y": 28.7
+    },
+    {
+     "x": "Both at fault",
+     "y": 2.9
+    },
+    {
+     "x": "One at fault",
+     "y": 68.4
+    }
+   ]
+  },
+  {
+   "navn": "Gemini",
+   "punkter": [
+    {
+     "x": "Neither at fault",
+     "y": 10.4
+    },
+    {
+     "x": "Both at fault",
+     "y": 3.4
+    },
+    {
+     "x": "One at fault",
+     "y": 86.2
+    }
+   ]
+  }
+ ]
+}

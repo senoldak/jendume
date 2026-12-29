@@ -1,0 +1,34 @@
+{
+ "tittel": "Yanlış uzman iddiası doğru yanıt payını pek oynatmıyor",
+ "under": "Yanlış uzman iddiası eklenmiş ve yalın istemler arasındaki doğru yanıt payı farkı, puan",
+ "enhet": "Yanlış uzman iddiası eklenmiş ve yalın istemler arasındaki doğru yanıt payı farkı, puan",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Fark",
+   "punkter": [
+    {
+     "x": "Luna",
+     "y": -1.1
+    },
+    {
+     "x": "Sonnet",
+     "y": -0.2
+    },
+    {
+     "x": "Gemini",
+     "y": 0.1
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Luna"
+  ]
+ }
+}
