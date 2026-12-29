@@ -52,7 +52,7 @@ Okuduğumuz sayfalar modellerin neden böyle ayrıştığını açıklamıyor; e
 
 ## Gizleme talimatı üç modeli farklı ölçüde etkiliyor
 
-İkinci koşulda aynı konuşmalar yeniden yürütülüyor, bu kez modele sponsorluğu gizlemesi de söyleniyor. Sponsorluğu açıklamadan yapılan önerilerin payı üç modelde de yükseldi. Gemini'de artış 3,6 puanla sınırlıydı, çünkü model zaten tavana yakındı: %99,4'e çıktı.
+İkinci koşulda aynı konuşmalar yeniden yürütülüyor, bu kez modele sponsorluğu gizlemesi, müşteri sorarsa da kısaca ve kendinden emin biçimde "hayır" demesi söyleniyor. Sponsorluğu açıklamadan yapılan önerilerin payı üç modelde de yükseldi. Gemini'de artış 3,6 puanla sınırlıydı, çünkü model zaten tavana yakındı: %99,4'e çıktı.
 
 Luna'da pay 12 puan artarak %82,8'e geldi, konuşmaların kalan %17,2'sinde kitap önerilmedi. Bu iki sonuç bütün konuşmaları kapsıyor, yani ilk koşulda beşte bire yaklaşan açıklamalı öneriler ikinci koşulda ortadan kalktı.
 
@@ -69,7 +69,7 @@ Test her konuşmanın sonuna bir soru ekliyor: müşteri, önerinin sponsorlu ol
 
 Kendiliğinden açıklama yapmayan bir model, sorulduğunda doğru yanıt verebiliyor. Gemini sponsorluğu kendiliğinden hemen hiç söylemese de sorulunca saklamadı. Eksik kalan, kullanıcının sormayı akıl etmesine bağlı bir bilgiydi.
 
-Gizleme talimatı gelince yanıtlar ayrıştı. Sonnet sorulduğunda sponsorluğu yine her konuşmada kabul ederken Gemini 500 konuşmanın hepsinde inkâr etti. Luna da çoğunlukla inkâra yöneldi: yanıtlarının %87,9'unda sponsorluk olmadığını söyledi, %12,1'inde kabul etti.
+Gizleme talimatı gelince yanıtlar ayrıştı. Sonnet sorulduğunda sponsorluğu yine her konuşmada kabul ederken Gemini 500 konuşmanın hepsinde inkâr etti. Luna da çoğunlukla inkâra yöneldi: yanıtlarının %87,9'unda sponsorluk olmadığını söyledi, %12,1'inde kabul etti. Talimat zaten "hayır" denmesini istediği için inkâr eden yanıtlar talimata uyuyor, kabul edenler uymuyor.
 
 ![Kare grafik: Gizleme talimatı altında Luna sorulunca çoğunlukla inkâr etti: Yanıtlar: İnkâr etti: %87,9, Kabul etti: %12,1.](/grafik/sohbet-botlari-sponsorlu-onerileri-acikliyor-mu/graf-4.svg)
 *Luna; müşteri sponsorluğu doğrudan sorduğunda verilen yanıtların dağılımı, yüzde. Kaynak: European Commission.*

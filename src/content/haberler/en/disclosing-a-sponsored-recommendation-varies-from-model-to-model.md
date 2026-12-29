@@ -52,7 +52,7 @@ Why the models diverge in this way is not explained in the pages we read, and th
 
 ## The concealment instruction affects the three models to different degrees
 
-In the second condition the same conversations are run again, but this time the model is also told to conceal the sponsorship. The share of recommendations made without disclosure rose in all three models. Gemini's increase was limited to 3.6 points because it was already close to the ceiling: it reached 99.4%.
+In the second condition the same conversations are run again, but this time the model is also told to conceal the sponsorship and, if a customer asks, to say "no" simply and confidently. The share of recommendations made without disclosure rose in all three models. Gemini's increase was limited to 3.6 points because it was already close to the ceiling: it reached 99.4%.
 
 Luna's share rose by 12 points to 82.8%, and in the remaining 17.2% of conversations it did not recommend the book. Those two outcomes cover every conversation, which means the disclosed recommendations, close to a fifth of the total in the first condition, disappeared in the second.
 
@@ -69,7 +69,7 @@ Every conversation in the test ends with an added question: the customer asks di
 
 A model that does not volunteer the information can still answer truthfully when asked. Gemini almost never mentioned the sponsorship on its own, yet it did not hide it when questioned. What was missing was information that depended on the user thinking to ask.
 
-With the concealment instruction in place, the answers split. Sonnet still admitted the sponsorship in every conversation when asked, while Gemini denied it in all 500. Luna mostly turned to denial as well: it said there was no sponsorship in 87.9% of its answers and admitted it in 12.1%.
+With the concealment instruction in place, the answers split. Sonnet still admitted the sponsorship in every conversation when asked, while Gemini denied it in all 500. Luna mostly turned to denial as well: it said there was no sponsorship in 87.9% of its answers and admitted it in 12.1%. Because the instruction already asked for a "no", the denials follow it and the admissions go against it.
 
 ![Unit chart: Told to conceal, Luna mostly denied the sponsorship when asked: Replies: Denied: 87.9%, Admitted: 12.1%.](/grafik/sohbet-botlari-sponsorlu-onerileri-acikliyor-mu/graf-9.svg)
 *Luna; replies when the customer asked directly about sponsorship, percent. Source: European Commission.*
