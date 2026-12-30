@@ -66,16 +66,16 @@ test('yazarTuru: Şenol Dak yazar listelerine (yazar sayfası, etkinlik, RSS, ll
     { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: D },
     { yaziTuru: 'aciklayici' },
     { yaziTuru: 'haber' },
-  ];
+  ] as const;
   assert.deepEqual(yazilar.filter((v) => yazarTuru(v) === 'kisi'), [{ yaziTuru: 'aciklayici' }]);
 });
 
 test('Analiz listesi süzgeci: analizMi ve yazarTuru kisi; zincirin dizi bölümü (analiz olsa da) girmez', async () => {
   const { yazarTuru } = await import('./yazi-turu.mjs');
   const D = { kimlik: 'a', ad: 'Abc', sira: 1 };
-  const dizi = { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: D };
-  const duz = { yaziTuru: 'analiz', uretim: 'yazi-isleri' };
-  const elle = { yaziTuru: 'analiz', dizi: D };
+  const dizi = { yaziTuru: 'analiz', uretim: 'yazi-isleri', dizi: D } as const;
+  const duz = { yaziTuru: 'analiz', uretim: 'yazi-isleri' } as const;
+  const elle = { yaziTuru: 'analiz', dizi: D } as const;
   const liste = [dizi, duz, elle].filter((v) => analizMi(v) && yazarTuru(v) === 'kisi');
   assert.deepEqual(liste, [duz, elle]);
 });
@@ -83,7 +83,7 @@ test('Analiz listesi süzgeci: analizMi ve yazarTuru kisi; zincirin dizi bölüm
 test('yazarTuru: dizi + ajan da dizi (kuruluş yazar, Şenol Dak editör), kisi listelerine ve Analiz listesine girmez; dizisiz ajan değişmez', async () => {
   const { yazarTuru, diziAjanMi } = await import('./yazi-turu.mjs');
   const D = { kimlik: 'a', ad: 'Abc', sira: 1 };
-  for (const yaziTuru of ['analiz', 'haber', 'aciklayici']) {
+  for (const yaziTuru of ['analiz', 'haber', 'aciklayici'] as const) {
     const v = { yaziTuru, uretim: 'ajan', dizi: D };
     assert.equal(diziAjanMi(v), true);
     assert.equal(yazarTuru(v), 'dizi');

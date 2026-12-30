@@ -26,22 +26,22 @@ test('sahibin yazısı (açıklayıcı ya da referans): TR "Bu yazı nasıl haz�
   for (const yaziTuru of ['aciklayici', 'referans']) {
     const tr = yapayZekaNotu({ veri: { yaziTuru }, dil: 'tr', baslik: 'x', adres });
     assert.equal(tr.baslik, 'Bu yazı nasıl hazırlandı');
-    assert.deepEqual(tr.satirlar.map((s) => s.etiket), ['Yazar', 'Dil ve yapay zekâ', 'Rakamlar ve kaynaklar', 'İlkeler']);
-    assert.doesNotMatch(tr.satirlar.map((s) => s.metin).join(' '), /çevir/i);
+    assert.deepEqual(tr.satirlar!.map((s) => s.etiket), ['Yazar', 'Dil ve yapay zekâ', 'Rakamlar ve kaynaklar', 'İlkeler']);
+    assert.doesNotMatch(tr.satirlar!.map((s) => s.metin).join(' '), /çevir/i);
     const en = yapayZekaNotu({ veri: { yaziTuru }, dil: 'en', baslik: 'x', adres: 'https://jendume.com/en/news/x/' });
     assert.equal(en.baslik, 'How this article was made');
-    assert.deepEqual(en.satirlar.map((s) => s.etiket), ['Author', 'Language and AI', 'Figures and sources', 'Principles']);
-    assert.match(en.satirlar[1].metin, /written in Turkish and translated into English/);
-    assert.match(en.satirlar[1].metin, /not used for content, angle or figures/);
+    assert.deepEqual(en.satirlar!.map((s) => s.etiket), ['Author', 'Language and AI', 'Figures and sources', 'Principles']);
+    assert.match(en.satirlar![1].metin, /written in Turkish and translated into English/);
+    assert.match(en.satirlar![1].metin, /not used for content, angle or figures/);
   }
   assert.equal(yapayZekaNotu({ veri: {}, dil: 'tr', baslik: 'x', adres }).satirlar, null);
 });
 
 test('analiz: yöntem satırı İlkeler satırından önce (TR ve EN)', () => {
   const tr = yapayZekaNotu({ veri: { yaziTuru: 'analiz', uretim: 'yazi-isleri' }, dil: 'tr', baslik: 'x', adres });
-  assert.deepEqual(tr.satirlar.map((s) => s.etiket), ['Yazar', 'Dil ve yapay zekâ', 'Rakamlar ve kaynaklar', 'Yöntem', 'İlkeler']);
+  assert.deepEqual(tr.satirlar!.map((s) => s.etiket), ['Yazar', 'Dil ve yapay zekâ', 'Rakamlar ve kaynaklar', 'Yöntem', 'İlkeler']);
   const en = yapayZekaNotu({ veri: { yaziTuru: 'analiz' }, dil: 'en', baslik: 'x', adres });
-  assert.equal(en.satirlar[3].etiket, 'Method');
+  assert.equal(en.satirlar![3].etiket, 'Method');
 });
 
 test('notlarda "Sorumlu" kelimesi geçmez', () => {

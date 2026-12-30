@@ -4,3 +4,7 @@ export const VARSAYILAN_YAZI_TURU: 'haber';
 export function aciklayiciMi(veri: { yaziTuru?: YaziTuru } | null | undefined): boolean;
 export function kisiYazariMi(veri: { yaziTuru?: YaziTuru } | null | undefined): boolean;
 export function analizMi(veri: { yaziTuru?: YaziTuru } | null | undefined): boolean;
+type YazarlikVerisi = { yaziTuru?: YaziTuru; uretim?: string; dizi?: unknown } | null | undefined;
+export function diziZinciriMi(veri: YazarlikVerisi): boolean;
+export function diziAjanMi(veri: YazarlikVerisi): boolean;
+export function yazarTuru(veri: YazarlikVerisi): 'kisi' | 'dizi' | 'kurulus';
