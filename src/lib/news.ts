@@ -16,7 +16,16 @@ const COLLECTION_MAP = {
 
 // Taslaklar ve tarihi gelmemiş (planlanmış) yazılar canlı sitede görünmez, yerel geliştirmede görünür
 // (src/lib/yayinda.mjs). Her dil kendi dosyasının tarihiyle süzülür.
+// Her sayfa bu listeyi ister; derlemede dil başına bir kez hesaplanır. Çağıran kendi kopyasını alır.
+const listeler = new Map<Locale, Promise<NewsEntry[]>>();
 export async function getPublishedPosts(lang: Locale): Promise<NewsEntry[]> {
+  if (import.meta.env.DEV) return haberleriOku(lang);
+  let liste = listeler.get(lang);
+  if (!liste) listeler.set(lang, (liste = haberleriOku(lang)));
+  return [...(await liste)];
+}
+
+async function haberleriOku(lang: Locale): Promise<NewsEntry[]> {
   const collectionName = COLLECTION_MAP[lang];
   const entries = (await getCollection(collectionName)) as NewsEntry[];
   return entries

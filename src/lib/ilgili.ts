@@ -48,7 +48,13 @@ function olc(post: IlgiliAday): Set<string> {
   return new Set(KALIPLAR.filter((v) => v.kaliplar.some((r) => r.test(metin))).map((v) => v.kimlik));
 }
 
-const uygun = (p: IlgiliAday) => p.data.category !== BULLETIN_CATEGORY && dizinlenir(p.body);
+// Her sayfa bütün adayları iki kez süzer; gövde kelimeleri haber başına bir kez sayılır.
+const uygunluk = new WeakMap<IlgiliAday, boolean>();
+function uygun(p: IlgiliAday): boolean {
+  let sonuc = uygunluk.get(p);
+  if (sonuc === undefined) uygunluk.set(p, (sonuc = p.data.category !== BULLETIN_CATEGORY && dizinlenir(p.body)));
+  return sonuc;
+}
 
 /**
  * @param post  sayfadaki haber
