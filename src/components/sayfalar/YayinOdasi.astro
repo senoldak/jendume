@@ -236,7 +236,7 @@ const veri = {
             R.hafta.map((g, i) => (
               <li class="cubuklu">
                 <span>{gunTekst(g.gun)}{i === R.hafta.length - 1 ? METIN.bugunEk : ''}</span>
-                <i style={`width:${(g.yayimlanan / enCok) * 100}%`} />
+                <svg class="cubuk" width="100%" height="10" aria-hidden="true"><rect width={`${(g.yayimlanan / enCok) * 100}%`} height="10" /></svg>
                 <b>{tall(g.yayimlanan)}</b>
               </li>
             ))
