@@ -164,8 +164,8 @@ export const SITE = {
     email: 'contact@jendume.com',
     // Rol satırı (yazar sayfası, portre bandı).
     role: {
-      tr: 'Gazeteci · öğretmen · üretken yapay zekâ sistemleri · veri analizi ve araştırma',
-      en: 'Journalist · teacher · generative AI systems · data analysis and research',
+      tr: 'Gazeteci · Öğretmen · Üretken Yapay Zekâ Sistemleri · Veri Analizi ve Araştırma',
+      en: 'Journalist · Teacher · Generative AI Systems · Data Analysis and Research',
     } satisfies Record<Locale, string>,
     // Kısa tanıtım (sahibinin onayladığı metin): yazar sayfasının meta açıklaması ve JSON-LD. Sayfadaki uzun metin hakkinda.mjs'de.
     bio: {
