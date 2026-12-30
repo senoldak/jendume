@@ -70,3 +70,9 @@ test('gunlukYaz: dosyayı kurar ve ekler; dosyada serbest metin yok', async () =
   writeFileSync(dosya, '{bozuk');
   await assert.rejects(gunlukYaz(dosya, sayilar), SyntaxError);
 });
+
+test('sayan: uyarlayıcı ilk kez görülenleri veriyorsa tekrar gelen adaylar sayılmaz', async () => {
+  const s = sayan({ adaylar: async () => [1, 2, 3], isle: async () => [], yeniAday: () => 1 });
+  await s.uyarlayici.adaylar();
+  assert.equal(s.sayilar().bulunan, 1);
+});

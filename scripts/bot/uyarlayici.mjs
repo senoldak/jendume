@@ -168,6 +168,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
     return { os, gruplar, teyitli };
   }
 
+  let yeniAday = 0; // bu turda ilk kez görülen aday (yayın odası sayacı)
   async function adaylar({ simdi: s = simdi, log = console.log } = {}) {
     const cikti = [];
     for (const k of B.KAYNAKLAR) {
@@ -191,6 +192,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
         .filter((o) => s - o.tarih <= A.yasGun * GUN_MS)
         .filter((o) => !k.filtre || k.filtre.test(`${o.baslik} ${o.description || ''}`));
       // Zaman olarak yayın tarihi (gelecekteyse şimdi): ilk turda akışta günlerdir duran adaylar bugüne yığılmasın.
+      yeniAday += taze.filter((o) => !durum.taranan[o.id]).length;
       for (const o of taze) durum.taranan[o.id] ??= new Date(Math.min(o.tarih, s)).toISOString();
       for (const o of taze) if (o.icerik) icerikler.set(o.id, o.icerik);
       // Günlükteki sayı karar bekleyen (gorulen'de olmayan) adaylardır; dönen liste hepsini içerir.
@@ -653,7 +655,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
     return sonuclar;
   }
 
-  return { adaylar, isle, kuru, ozet, simdi };
+  return { adaylar, isle, kuru, ozet, simdi, yeniAday: () => yeniAday };
 }
 
 /**

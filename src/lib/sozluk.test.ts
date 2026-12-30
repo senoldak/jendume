@@ -36,6 +36,11 @@ test('terim eşleme: Türkçe ekler ve şapkasız yazım eşleşir; başka sözc
   // Kısaltmalar büyük/küçük harf duyarlıdır ve sözcük içinde eşleşmez.
   assert.ok(!ids('The drag force and the rage.', 'en').includes('rag'));
   assert.ok(!ids('Haber ajansları ve ajanda.', 'tr').includes('ai-agent'));
+  // Aynı harflerle başlayan başka sözcükler.
+  for (const m of ['Kart ödemelerinde tokenizasyon.', 'TokenFlow ve TokenGate duyuruldu.', 'Bir yapay zekâ ajansı kuruldu.', 'Şirket eğitim veriyor.', 'Bilgisayarlı görüntüleme cihazı.', 'Sinir ağrısı ilacı.', 'Veri merkezli yaklaşım.']) assert.deepEqual(ids(m, 'tr'), [], m);
+  for (const m of ['Payment tokenization for cards.', 'The AI chipmaker rose.']) assert.deepEqual(ids(m, 'en'), [], m);
+  assert.ok(ids('Yapay zekâ ajanları ve eğitim verileri.', 'tr').includes('training-data'));
+  assert.ok(ids('Milyon token başına ücret, tokenlar.', 'tr').includes('token'));
 });
 
 function paragraf(metin: string) {

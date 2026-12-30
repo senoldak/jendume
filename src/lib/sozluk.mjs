@@ -23,6 +23,12 @@ function normal(metin, dil) {
 const kacis = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const SOL = '(?<![\\p{L}\\p{N}\\-])';
 
+// Eşleme kökün başına bakar (ekler serbest); aynı harflerle başlayan başka sözcükler terim sayılmaz.
+const BASKA_SOZCUK = {
+  tr: /^(?:token(?:iz|flow|gate|omic)|yapay zeka ajans|eğitim ver(?:iy|ir|ip|ec|en|di|me)|bilgisayarlı görüntü|sinir ağrı|veri merkezli)/u,
+  en: /^(?:token(?:iz|flow|gate|omic)|ai chipmak)/u,
+};
+
 /** Dil başına terim kalıpları (önbellekli). */
 const kaliplar = { tr: null, en: null };
 function kaliplariAl(dil) {
@@ -30,7 +36,7 @@ function kaliplariAl(dil) {
     kaliplar[dil] = TERIMLER.map((t) => ({
       id: t.id,
       bagla: t.bagla,
-      onekler: t[dil].esles.filter(Boolean).map((e) => new RegExp(SOL + kacis(normal(e, dil)), 'gu')),
+      onekler: t[dil].esles.filter(Boolean).map((e) => new RegExp(`${SOL}(?!${BASKA_SOZCUK[dil].source.slice(1)})${kacis(normal(e, dil))}`, 'gu')),
       kisaltmalar: t[dil].kisaltmaEsles.filter(Boolean).map((k) => new RegExp(`${SOL}${kacis(k)}(?![\\p{L}\\p{N}])`, 'gu')),
     }));
   }
