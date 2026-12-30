@@ -12,7 +12,7 @@ const S = 34, O = { x: 760, y: 160 };
 const iso = (x, y, z = 0) => [O.x + (x - y) * S * 0.866, O.y + (x + y) * S * 0.5 - z * S];
 const pts = (a) => a.map((p) => p.join(',')).join(' ');
 const svg = document.getElementById('rom'), NS = 'http://www.w3.org/2000/svg';
-const el = (tag, at = {}, parent = svg) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(at)) e.setAttribute(k, v); parent.appendChild(e); return e; };
+const el = (tag, at = {}, parent = svg) => { const e = document.createElementNS(NS, tag); for (const [k, v] of Object.entries(at)) k === 'style' ? (e.style.cssText = v) : e.setAttribute(k, v); /* CSP style özniteliğini engeller, CSSOM'u engellemez */ parent.appendChild(e); return e; };
 const INK = '#16191c', PAPER = '#f4f5f2', GREEN = '#00924a', GREENT = '#00783d', GREY = '#5a5d63', LINE = '#c9ccc4', LG = '#d3ecdd';
 const SANS = '"Instrument Sans", system-ui, sans-serif';
 const TAHTA = ['#dfe1da', '#c4c7be', '#adb1a6'];

@@ -26,6 +26,7 @@ export function validerGraf(d) {
   if (!d.tittel) h.push('tittel eksik');
   if (!d.kilde?.navn) h.push('kilde.navn eksik');
   if (typeof d.enhet !== 'string') h.push('enhet eksik');
+  if (d.valg && 'prikk' in d.valg && !(d.valg.prikk > 0)) h.push('valg.prikk pozitif olmalı');
   if (d.form === 'manual') {
     if (!(Array.isArray(d.valg?.gruppenavn) && d.valg.gruppenavn.length === 2)) h.push('manual: valg.gruppenavn [a, b] eksik');
     for (const s of d.serier ?? []) for (const p of s.punkter ?? []) if (p.y !== null && !Number.isFinite(p.y2)) h.push(`manual: "${p.x}" y2 eksik`);

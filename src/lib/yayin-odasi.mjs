@@ -1,6 +1,6 @@
 // Yayın odası sayfasının verisi: yalnız gerçek kayıtlardan. gunluk: botun günlük sayıları (src/data/yayin-odasi/gunluk.json,
 // scripts/bot/gunluk-sayilar.mjs yazar; gün İstanbul'a göre). haberler: o dilin yayımlanmış haberleri. Sayfa hiçbir sayıyı
-// tahmin etmez: kayıt yoksa alan boş kalır. Zincirin tur kaydı jendume'de tutulmaz; o yüzden zincir kartında sayı yoktur.
+// tahmin etmez: kayıt yoksa alan boş kalır. Zincir kartı yazının `kjede` kaydını (düzeltme turu, denetlenen iddia) gösterir; kaydı olmayan yazıda sayı yoktur.
 
 // Ret kodu → okura giden metin. 'standart:<kural>' kodları tek başlıkta toplanır.
 export const ELENME_METNI = {
@@ -77,6 +77,6 @@ export function yayinOdasiVerisi({ haberler, gunluk, dil, simdi = new Date() }) 
     haftaToplam: hafta.reduce((a, g) => a + g.yayimlanan, 0),
     gun: gunTop ? { gun: sonGun, bugun: sonGun === bugun, ...gunTop, elenenListe: liste(gunTop) } : null,
     kayitHafta: haftaTop ? { dahil: son7.length, ...haftaTop, elenenListe: liste(haftaTop) } : null,
-    sonZincir: zincir ? { baslik: zincir.baslik, url: zincir.url, tarih: zincir.tarih.toISOString() } : null,
+    sonZincir: zincir ? { baslik: zincir.baslik, url: zincir.url, tarih: zincir.tarih.toISOString(), kayit: zincir.kjede ? { tur: Object.values(zincir.kjede.runder).reduce((a, n) => a + n, 0), denetlenen: zincir.kjede.kontrollert } : null } : null,
   };
 }

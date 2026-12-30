@@ -144,7 +144,10 @@ export async function eurlexOgeleri({ simdi = new Date(), hent = fetch, metinAl 
   const url = new URL(SPARQL_URL);
   url.searchParams.set('query', sorgu(gunOnce(simdi, PENCERE_GUN)));
   url.searchParams.set('format', 'application/sparql-results+json');
-  const yanit = await hent(url.toString(), { headers: { Accept: 'application/sparql-results+json', 'User-Agent': USER_AGENT } });
+  const yanit = await hent(url.toString(), {
+    headers: { Accept: 'application/sparql-results+json', 'User-Agent': USER_AGENT },
+    signal: AbortSignal.timeout(30_000),
+  });
   if (!yanit.ok) throw new Error(`EUR-Lex SPARQL ${yanit.status}`);
   const kayitlar = lesSonuclar(await yanit.json());
 

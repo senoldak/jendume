@@ -46,6 +46,9 @@ test('son 8 haber, İstanbul günü sayımı, son zincir yazısı', () => {
   assert.equal(g['2026-11-04'], 2); // a + b (22:30Z = 01:30 İstanbul)
   assert.equal(g['2026-11-03'], 1);
   assert.equal(v.sonZincir.baslik, 'c');
+  assert.equal(v.sonZincir.kayit, null);
+  haberler[2].kjede = { runder: { redaksiyon: 1, ceviri: 2 }, kontrollert: 160, hentet: 0 };
+  assert.deepEqual(yayinOdasiVerisi({ haberler, dil: 'tr', simdi }).sonZincir.kayit, { tur: 3, denetlenen: 160 });
 });
 
 test('günlük kayıt: son kayıtlı gün, bugünden ilerisi atlanır, 7 günlük toplam', () => {

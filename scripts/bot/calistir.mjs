@@ -37,7 +37,7 @@ for (const tur of ['log', 'warn', 'error']) {
 }
 
 // Standartlar Faz 0, acil durdurma: bayrak açıksa tur hiçbir şey yazmadan ve commit etmeden biter (Gemini'ye ilk çağrıdan önce).
-if (!KURU && (await acilDurdurma())) process.exit(0);
+if (!KURU && (await acilDurdurma())) process.exit();
 // Medya adı denetimi şifreli listeye bağlı: anahtar yoksa o denetim yapılamaz, emin olamadığımız için hiçbir şey yayımlanmaz.
 if (!KURU && !anahtarVar()) {
   console.warn('KAYNAK_ANAHTARI yok; medya adı denetimi yapılamaz, bu tur yayımlanmıyor.');

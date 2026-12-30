@@ -29,6 +29,7 @@ const haberler = (await getPublishedPosts(lang)).map((p) => ({
   url: getPostUrl(lang, p.id),
   tarih: p.data.date,
   uretim: p.data.uretim,
+  kjede: p.data.kjede,
 }));
 const R = yayinOdasiVerisi({ haberler, gunluk, dil: lang });
 
@@ -68,7 +69,8 @@ const METIN = {
     zincirBaslik: 'Son uzun yazı',
     zincirAlt: 'Latest long read',
     zincirYok: 'Henüz uzun yazı yok.',
-    zincirNot: 'Zincirin tur kaydı henüz tutulmuyor.',
+    zincirKayit: (tur: number, denetlenen: number) => `Düzeltmeye geri gönderme: ${tur}. Kaynağa karşı denetlenen iddia: ${denetlenen}.`,
+    zincirNot: 'Bu yazının tur kaydı yok.',
     yayim: 'Yayımlanma',
     dil: 'tr-TR',
   },
@@ -107,7 +109,8 @@ const METIN = {
     zincirBaslik: 'Latest long read',
     zincirAlt: 'Son uzun yazı',
     zincirYok: 'No long read yet.',
-    zincirNot: 'The chain does not keep a record of its correction rounds yet.',
+    zincirKayit: (tur: number, denetlenen: number) => `Sent back for correction: ${tur}. Claims checked against sources: ${denetlenen}.`,
+    zincirNot: 'This story has no record of its correction rounds.',
     yayim: 'Published',
     dil: 'en-GB',
   },
@@ -263,7 +266,7 @@ const veri = {
             <>
               <p><a href={R.sonZincir.url}>{R.sonZincir.baslik}</a></p>
               <p class="dato">{METIN.yayim}: {tarihTekst(R.sonZincir.tarih)}</p>
-              <p class="liten">{METIN.zincirNot}</p>
+              <p class="liten">{R.sonZincir.kayit ? METIN.zincirKayit(R.sonZincir.kayit.tur, R.sonZincir.kayit.denetlenen) : METIN.zincirNot}</p>
             </>
           ) : (
             <p>{METIN.zincirYok}</p>

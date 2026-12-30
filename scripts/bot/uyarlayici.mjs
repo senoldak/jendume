@@ -337,6 +337,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
       // Başlık yalnız bütün üyeler resmi kaynaksa yazılır; değilse anahtarlı aday kimliği.
       const ad = g.uyeler.every((u) => u.kaynak?.resmi === true) ? g.uyeler[0].baslik : g.uyeler[0].id;
       log(`\n[${[...g.siteler].join(', ')}] ${ad}`);
+      let yayinSlug = null; // dosya yazıldıysa sonraki bir hata haberi yeniden denetmez (çift yayın olmasın)
       try {
         const secilen = [];
         for (const etiket of g.siteler) secilen.push(g.uyeler.find((u) => u.kaynak.etiket === etiket));
@@ -493,6 +494,7 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
           featured: false,
           draft: false,
         });
+        yayinSlug = slug;
         yazilmisAnahtar.push(
           anahtarlar(t.tr.title),
           anahtarlar(`${t.tr.title} ${t.tr.description}`),
@@ -522,6 +524,17 @@ export function uyarlayiciKur({ rot, durum, simdi, ayar = {}, bag = {} }) {
         if (e.ayar) {
           ayarHatasi = e;
           break;
+        }
+        if (yayinSlug) {
+          yazildi(g, yayinSlug);
+          continue;
+        }
+        g.uyeler.forEach((u) => delete durum.gorulen[u.id]); // grupBitti işaretini geri al: haber yazılamadı
+        // Kota ve geçici Gemini kesintisi haberin suçu değil: deneme sayılmaz (motorda tur.mjs aynı kuralı uygular).
+        if (e.kota || e.gecici) {
+          g.uyeler.forEach((u) => koy({ kimlik: kim(u), durum: 'bekliyor', hata: new Error(temiz(e.message)), sayilmaz: true }));
+          if (e.kota) break;
+          continue;
         }
         // Habere özgü hata: 3 denemeden sonra görüldü sayılır (her turda Gemini harcamasın).
         const hh = (durum.hatalar[g.uyeler[0].id] ??= { sayi: 0 });

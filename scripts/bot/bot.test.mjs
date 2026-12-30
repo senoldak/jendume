@@ -1,9 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, readFile, rm } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { slugify, rssOku, guvenli, varlikCoz, ucDilliHaberYaz, yaziKaydet } from './lib.mjs';
+import { slugify, rssOku, guvenli, varlikCoz, ucDilliHaberYaz, yaziKaydet, enSlugUret, jsonOku } from './lib.mjs';
 import { KAYNAKLAR, RESMI_KAYNAKLAR, anahtarlar, benzer, gizliKaynak, haberKimligi } from './kaynaklar.mjs';
 import { rakamKontrol, medyaKontrol, medyaAdlariniKur, zamanKontrol, kesinKontroller, duzeltmeAyrintisi, yerelDuzelt } from './denetci.mjs';
 import { DIL_BLOK_SEMASI } from './yazar.mjs';
@@ -410,4 +410,23 @@ test('guvenli: iç içe etiket silinince yeniden oluşan etiket kalmaz', () => {
   }
   assert.equal(guvenli('3 < 5'), '3 < 5');
   assert.equal(guvenli('[a [b](javascript:x)](javascript:y)'), 'a b');
+});
+
+test('enSlugUret: EN adı doluysa TR adına düşen haber de var olan dosyanın üstüne yazmaz', async () => {
+  const dolu = new Set(['openai-gpt', 'ayni-ad']);
+  const varMi = async (ad) => dolu.has(ad);
+  assert.equal(await enSlugUret('ayni-ad', undefined, varMi), 'ayni-ad-2');
+  assert.equal(await enSlugUret('openai-gpt', 'OpenAI GPT', varMi), 'openai-gpt-2');
+  assert.equal(await enSlugUret('bos-ad', '', varMi), 'bos-ad');
+});
+
+test('jsonOku: dosya yoksa yedek, bozuksa hata (sağlam kaydın üstüne boş durum yazılmasın)', async () => {
+  const dir = await mkdtemp(path.join(os.tmpdir(), 'json-oku-'));
+  try {
+    assert.deepEqual(await jsonOku(path.join(dir, 'yok.json'), { a: 1 }), { a: 1 });
+    await writeFile(path.join(dir, 'bozuk.json'), '{"gorulen":');
+    await assert.rejects(jsonOku(path.join(dir, 'bozuk.json'), {}), SyntaxError);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
 });

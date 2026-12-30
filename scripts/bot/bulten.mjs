@@ -216,7 +216,7 @@ export async function calistir({ simdi = new Date(), donem = donemSec(simdi), ko
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   // Acil durdurma açıksa bülten de yazılmaz.
-  if (await acilDurdurma()) process.exit(0);
+  if (await acilDurdurma()) process.exit();
   const slug = await calistir({ donem: process.argv[2] || undefined });
   if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `yazildi=${slug ? 1 : 0}\n`, { flag: 'a' });
 }

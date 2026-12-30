@@ -265,16 +265,15 @@ export async function sonHaberler(rot, gun = 10) {
 }
 
 /**
- * İngilizce dosya adı: İngilizce başlıktan (slugify); başlık yoksa, TR slug ile aynıysa ya da boşsa TR slug'a düşer
- * (esId yazılmaz, eski davranış). EN klasöründe aynı ad varsa -2, -3… ile ayrılır.
+ * İngilizce dosya adı: İngilizce başlıktan (slugify); başlık yoksa ya da boşsa TR slug'a düşer (ad TR slug ile aynıysa
+ * esId yazılmaz). EN klasöründe aynı ad varsa -2, -3… ile ayrılır; var olan haberin üstüne yazılmaz.
  * @param {string} trSlug @param {string | undefined} enBaslik @param {(ad: string) => Promise<boolean>} enVarMi
  */
 export async function enSlugUret(trSlug, enBaslik, enVarMi) {
-  const taban = enBaslik ? haberAdresi(tipografi(guvenli(enBaslik), { baslik: true }), { dil: 'en' }) : '';
-  if (!taban || taban === trSlug) return trSlug;
+  const taban = (enBaslik && haberAdresi(tipografi(guvenli(enBaslik), { baslik: true }), { dil: 'en' })) || trSlug;
   let ad = taban;
   for (let i = 2; await enVarMi(ad); i++) ad = `${taban}-${i}`;
-  return ad === trSlug ? trSlug : ad;
+  return ad;
 }
 
 /**
@@ -389,10 +388,14 @@ ${body}`) : hamBaslik;
 
 export const yaziKaydet = ucDilliHaberYaz;
 
+// Yalnız dosya yoksa yedek döner. Bozuk dosyada hata verir: boş durumla başlayıp sağlam kaydın üstüne yazılmasın.
 export async function jsonOku(dosya, yedek) {
+  let metin;
   try {
-    return JSON.parse(await readFile(dosya, 'utf8'));
-  } catch {
-    return yedek;
+    metin = await readFile(dosya, 'utf8');
+  } catch (e) {
+    if (e.code === 'ENOENT') return yedek;
+    throw e;
   }
+  return JSON.parse(metin);
 }

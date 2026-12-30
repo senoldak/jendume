@@ -100,11 +100,12 @@ export function derlemeStandardi(t, grup) {
   return { yayin: true, t: yeni, grup: kalan, s: son, atlanan };
 }
 
-/** Acil durdurma: true ise tur hiçbir şey yapmadan biter. Saate ulaşılamazsa tur sürer (standart.mjs). */
+/** Acil durdurma: true ise tur hiçbir şey yapmadan biter. Saate ulaşılamazsa da biter ve iş kırmızı olur. */
 export async function acilDurdurma({ site = 'jendume', env = process.env, durduMu = yayinDurduMu, log = console.log } = {}) {
   const d = await durduMu({ url: env.MOTOR_URL, anahtar: env.MOTOR_ANAHTARI, site });
   if (d.durdu) {
     log(`Acil durdurma açık: ${d.neden}`);
+    if (d.ulasilamadi) process.exitCode = 1; // çağıran process.exit() ile çıkar
     return true;
   }
   log(`Acil durdurma kapalı: ${d.neden}`);

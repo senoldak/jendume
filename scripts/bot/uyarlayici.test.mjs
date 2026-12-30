@@ -258,6 +258,36 @@ test("isle: 3. hatada elendi, öncekilerde bekliyor + hata", async () => {
   }
 });
 
+test('isle: kota ve geçici Gemini kesintisi deneme sayılmaz; haber bekler', async () => {
+  const a = oge(K1, 'a1', 'Orionlab yeni kuantum cipini tanitti');
+  for (const alan of ['kota', 'gecici']) {
+    const durum = bosDurum();
+    durum.hatalar[a.id] = { sayi: 2 };
+    const { u } = kur({ durum, bag: { taslakYaz: async () => { throw Object.assign(new Error('Gemini: x'), { [alan]: true }); } } });
+    const s = sonucu(await u.isle([aday(a)]), a);
+    assert.equal(s.durum, 'bekliyor', alan);
+    assert.equal(s.sayilmaz, true, alan);
+    assert.equal(durum.hatalar[a.id].sayi, 2, alan);
+    assert.equal(durum.gorulen[a.id], undefined, alan);
+  }
+});
+
+test('isle: dosya yazılırken hata olursa görüldü işareti kalmaz; yazıldıktan sonraki hata haberi yeniden denetmez', async () => {
+  const a = oge(K1, 'a1', 'Orionlab yeni kuantum cipini tanitti');
+  let durum = bosDurum();
+  let k = kur({ durum, bag: { ucDilliHaberYaz: async () => { throw new Error('disk dolu'); } } });
+  let s = sonucu(await k.u.isle([aday(a)]), a);
+  assert.equal(s.durum, 'bekliyor');
+  assert.equal(durum.gorulen[a.id], undefined);
+  durum = bosDurum();
+  k = kur({ durum, bag: { ucDilliHaberYaz: async () => 'yazilan-haber' } });
+  Object.defineProperty(durum.yayinlanan, 'yazilan-haber', { set() { throw new Error('kayıt hatası'); } });
+  s = sonucu(await k.u.isle([aday(a)]), a);
+  assert.equal(s.durum, 'yazildi');
+  assert.equal(s.slug, 'yazilan-haber');
+  assert.ok(durum.gorulen[a.id]);
+});
+
 test("yerelTur: bugünkü gibi yalnız karar verilen üyeler gorulen'e işaretlenir; puanlanamayan işaretlenmez", async () => {
   const beslemeler = {
     [K1.akis]: [oge(K1, 'a1', 'Orionlab yeni kuantum cipini tanitti', 0.1), oge(K1, 'b1', 'Zefirnet baska bir modelini acikladi', 0.3)],
