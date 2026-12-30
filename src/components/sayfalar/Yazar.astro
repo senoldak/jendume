@@ -9,7 +9,7 @@ import { yazarYolu } from '../../lib/yollar.mjs';
 import { kunyeParcalari } from '../../lib/kunye.mjs';
 import { HAKKINDA } from '../../lib/hakkinda.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
-import yazarAktivite from '../../data/yazar-aktivite.json';
+import yazarAktivite from '../../lib/yazar-aktivite';
 
 // Yazar sayfası (17.11.2026, "portre bandı"; tidsrøst'teki sayfayla aynı yapı): fotoğraflı künye bandı, yıl düğmeli
 // dört siteli gün ızgarası, ay ay iki sütunlu yazı dizini. Yollar: src/pages/tr/yazar/senol-dak.astro, src/pages/en/author/senol-dak.astro.
@@ -66,7 +66,7 @@ const SIDER = [
 ];
 // Bu sitenin yazıları içerikten; diğer üç site derlemede çekilen listeden (scripts/yazar-aktivite.mjs, prebuild).
 const egne = postsEn.map((p) => ({ site: 'jendume', date: p.data.date.toISOString() }));
-const andre = Object.entries((yazarAktivite as { sider: Record<string, string[]> }).sider ?? {})
+const andre = Object.entries(yazarAktivite.sider ?? {})
   .filter(([site]) => site !== 'jendume')
   .flatMap(([site, datoer]) => datoer.map((date) => ({ site, date })))
   .filter((x) => new Date(x.date) <= new Date());
