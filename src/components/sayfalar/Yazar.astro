@@ -153,12 +153,13 @@ const schema = [
       <div class="fp-tekst">
         <h1 class="fp-navn" id="fp-navn" itemprop="name">{a.name}</h1>
         <p class="fp-rolle">{a.role[lang]}<meta itemprop="jobTitle" content={a.title[lang]} /></p>
+        <p class="fp-kisisel">{HAKKINDA[lang].kisisel.etiket}: <a href={HAKKINDA[lang].kisisel.adres} rel="me">ferden.dev</a></p>
         <div class="fp-bio" itemprop="description">
           {HAKKINDA[lang].bolumler.map((b, i) => (
             <>
               <h2>{b.baslik}</h2>
               {b.paragraflar.map((p, j) => (
-                <p class={i === 0 && j === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+                <p class={i === 0 && j === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(p, HAKKINDA[lang].kisisel.adres).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
               ))}
             </>
           ))}
@@ -309,6 +310,11 @@ const schema = [
     color: var(--yesil-yazi);
     margin: 0 0 24px;
   }
+  .fp-kisisel {
+    margin: -10px 0 26px;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
   .fp-bio h2 {
     margin: 36px 0 14px;
     font-weight: 700;
@@ -330,7 +336,8 @@ const schema = [
     line-height: 1.5;
     color: var(--ink);
   }
-  .fp-bio a {
+  .fp-bio a,
+  .fp-kisisel a {
     color: var(--yesil-yazi);
     text-decoration: underline;
     text-decoration-thickness: 1px;

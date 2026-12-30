@@ -1,4 +1,5 @@
 // Yapılandırılmış veri (JSON-LD) yardımcıları. Kurum ve site düğümleri her sayfada; sayfalar kendi düğümlerini ekler.
+import { KISISEL_SAYFA } from './kunye.mjs';
 import { SITE, getCategory, type Locale } from './site';
 import { getCategoryUrl, getPostUrl, type NewsEntry } from './news';
 import { matchEntities } from './entities';
@@ -25,6 +26,7 @@ export function authorNode(lang: Locale) {
     name: SITE.author.name,
     jobTitle: SITE.author.title[lang],
     url: abs(yazarYolu(lang)),
+    sameAs: [KISISEL_SAYFA],
     worksFor: { '@id': ORG_ID },
   };
 }

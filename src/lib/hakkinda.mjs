@@ -1,7 +1,8 @@
 // Yazar sayfasının "Hakkımda" metni: sahibinin kendi metni, ferden.dev'deki onaylı sürümle birebir aynı. Değiştirilmez;
-// sahibi değiştirirse dört site ve ferden.dev birlikte güncellenir.
+// sahibi değiştirirse dört site ve ferden.dev birlikte güncellenir. kisisel: ferden.dev'in bu dildeki sayfası.
 export const HAKKINDA = {
   tr: {
+    kisisel: { etiket: 'Kişisel sayfam', adres: 'https://ferden.dev/tr/' },
     bolumler: [
       {
         baslik: 'Bir yolculuğun hikâyesi',
@@ -31,6 +32,7 @@ export const HAKKINDA = {
     imza: '— Şenol Dak',
   },
   en: {
+    kisisel: { etiket: 'My personal page', adres: 'https://ferden.dev/en/' },
     bolumler: [
       {
         baslik: 'The story of a journey',
