@@ -7,12 +7,13 @@ import { getPostUrl, getPublishedPosts } from '../../lib/news';
 import { analizMi, yazarTuru } from '../../lib/yazi-turu.mjs';
 import { yazarYolu } from '../../lib/yollar.mjs';
 import { kunyeParcalari } from '../../lib/kunye.mjs';
+import { HAKKINDA } from '../../lib/hakkinda.mjs';
 import { aarsRutenett } from '../../lib/aktivitet.mjs';
 import yazarAktivite from '../../data/yazar-aktivite.json';
 
 // Yazar sayfası (17.11.2026, "portre bandı"; tidsrøst'teki sayfayla aynı yapı): fotoğraflı künye bandı, yıl düğmeli
 // dört siteli gün ızgarası, ay ay iki sütunlu yazı dizini. Yollar: src/pages/tr/yazar/senol-dak.astro, src/pages/en/author/senol-dak.astro.
-// Analiz ve açıklayıcı yazıların görünen yazarı tek sabittir (SITE.author); künye sahibinin onayladığı metindir (SITE.author.bio).
+// Analiz ve açıklayıcı yazıların görünen yazarı tek sabittir (SITE.author); künye sahibinin onayladığı metindir (HAKKINDA).
 interface Props {
   lang: Locale;
 }
@@ -24,7 +25,7 @@ const a = SITE.author;
 const path = yazarYolu(lang);
 const url = abs(path);
 const title = `${a.name} — ${a.title[lang]}`;
-const description = a.bio[lang][0];
+const description = a.bio[lang];
 const foto = '/yazar-foto/senol-dak.jpg';
 const T = {
   gridTitle: tr ? 'Dört sitede yayımlanan yazılar' : 'Published on four sites',
@@ -153,9 +154,16 @@ const schema = [
         <h1 class="fp-navn" id="fp-navn" itemprop="name">{a.name}</h1>
         <p class="fp-rolle">{a.role[lang]}<meta itemprop="jobTitle" content={a.title[lang]} /></p>
         <div class="fp-bio" itemprop="description">
-          {a.bio[lang].map((p, i) => (
-            <p class={i === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+          {HAKKINDA[lang].bolumler.map((b, i) => (
+            <>
+              <h2>{b.baslik}</h2>
+              {b.paragraflar.map((p, j) => (
+                <p class={i === 0 && j === 0 ? 'fp-ingress' : undefined}>{kunyeParcalari(p).map((x) => (x.adres ? <a href={x.adres}>{x.metin}</a> : x.metin))}</p>
+              ))}
+            </>
           ))}
+          <p><strong>{HAKKINDA[lang].kapanis}</strong></p>
+          <p>{HAKKINDA[lang].imza}</p>
         </div>
         <a class="fp-epost" href={`mailto:${a.email}`} itemprop="email">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -300,6 +308,15 @@ const schema = [
     line-height: 1.4;
     color: var(--yesil-yazi);
     margin: 0 0 24px;
+  }
+  .fp-bio h2 {
+    margin: 36px 0 14px;
+    font-weight: 700;
+    font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+    line-height: 1.2;
+  }
+  .fp-bio h2:first-child {
+    margin-top: 0;
   }
   .fp-bio p {
     font-size: 1.0625rem;
