@@ -1,0 +1,42 @@
+{
+ "tittel": "İncelenen testlerin çoğunda en az iki model farkı ayırt edebildi",
+ "under": "Test ile gerçek kullanımı rastlantının belirgin üstünde ayırma, değerlendirme sayısı ve payı",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Sonuç",
+   "punkter": [
+    {
+     "x": "Farkın ayırt edildiği",
+     "y": 10,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "değerlendirme"
+    },
+    {
+     "x": "İncelenen",
+     "y": 12,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "değerlendirme"
+    },
+    {
+     "x": "Ayırt edilenlerin payı",
+     "y": 83.3,
+     "desimaler": 0,
+     "prosent": true
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Ayırt edilenlerin payı"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "tittel": "Her değerlendirmede model başına az sayıda test konuşması puanlandı",
+ "under": "Değerlendirme ve model başına puanlanan yaklaşık test konuşması sayısı",
+ "enhet": "Değerlendirme ve model başına puanlanan yaklaşık test konuşması sayısı",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Test konuşması",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Model başına, yaklaşık",
+     "y": 24
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "tittel": "Each evaluation scored only a small number of test transcripts per model",
+ "under": "Approximate number of test transcripts scored per model per evaluation",
+ "enhet": "Approximate number of test transcripts scored per model per evaluation",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "nokkeltall",
+ "serier": [
+  {
+   "navn": "Test transcripts",
+   "rol": "ana",
+   "punkter": [
+    {
+     "x": "Per model, approximately",
+     "y": 24
+    }
+   ]
+  }
+ ]
+}

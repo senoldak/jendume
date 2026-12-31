@@ -1,0 +1,42 @@
+{
+ "tittel": "In most tests examined, at least two models could tell the difference",
+ "under": "Telling tests from real use well above chance, number and share of evaluations",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Result",
+   "punkter": [
+    {
+     "x": "Difference recognised",
+     "y": 10,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "evaluations"
+    },
+    {
+     "x": "Examined",
+     "y": 12,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "evaluations"
+    },
+    {
+     "x": "Share recognised",
+     "y": 83.3,
+     "desimaler": 0,
+     "prosent": true
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Share recognised"
+  ]
+ }
+}

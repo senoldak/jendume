@@ -1,0 +1,42 @@
+{
+ "tittel": "The awareness check did not cover all evaluations",
+ "under": "Evaluations in the report that were checked, number and share",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Result",
+   "punkter": [
+    {
+     "x": "Checked",
+     "y": 12,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "evaluations"
+    },
+    {
+     "x": "Whole report",
+     "y": 19,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "evaluations"
+    },
+    {
+     "x": "Share checked",
+     "y": 63.2,
+     "desimaler": 0,
+     "prosent": true
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Share checked"
+  ]
+ }
+}

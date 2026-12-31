@@ -1,0 +1,42 @@
+{
+ "tittel": "Farkındalık sınaması değerlendirmelerin tamamını kapsamadı",
+ "under": "Rapordaki değerlendirmelerden sınananlar, sayı ve pay",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Sonuç",
+   "punkter": [
+    {
+     "x": "Sınanan",
+     "y": 12,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "değerlendirme"
+    },
+    {
+     "x": "Raporun tümü",
+     "y": 19,
+     "desimaler": 0,
+     "prosent": false,
+     "suffiks": "değerlendirme"
+    },
+    {
+     "x": "Sınananların payı",
+     "y": 63.2,
+     "desimaler": 0,
+     "prosent": true
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Sınananların payı"
+  ]
+ }
+}
