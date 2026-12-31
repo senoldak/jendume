@@ -36,7 +36,8 @@
     {"x": "US", "y": -0.7}
    ],
    "enhet": "",
-   "desimaler": 1
+   "desimaler": 1,
+   "utenTegn": true
   }
  ],
  "valg": {

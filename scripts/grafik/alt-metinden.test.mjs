@@ -48,6 +48,12 @@ test('grafVerisi: eşik satırı merknad olur, yüzde yazımı dile göre', () =
   assert.equal(bi(tr.serier[0].punkter[0].y, tr.desimaler, tr.enhet), '%49,3');
 });
 
+test('grafVerisi: tabloda + yalnız değişim sütununda', () => {
+  const sutun = (ad) => grafVerisi({ alt: `Tablo: ${BASLIK}: Pay: A: %1,5, B: %2,5; ${ad}: A: %3,5, B: %4,5.`, baslik: BASLIK, dil: 'tr', kaynak: 'X' }).serier[1].utenTegn;
+  assert.equal(sutun('Değişim'), undefined);
+  assert.equal(sutun('Hacim'), true);
+});
+
 test('grafVerisi: değer yazımı alt metinle uyuşmuyorsa üretim durur', () => {
   // İkinci değer iki ondalıklı, ilki bir: ortak ondalıkla yeniden biçimlenince "%1,50" alt metinde yok.
   assert.throws(() => grafVerisi({ alt: `Çubuk grafik: ${BASLIK}: Pay: A: %1,5, B: %2,25.`, baslik: BASLIK, dil: 'tr', kaynak: 'X' }), /yazım uyuşmuyor/);

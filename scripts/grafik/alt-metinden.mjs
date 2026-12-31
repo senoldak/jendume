@@ -127,6 +127,8 @@ const TOPLAM = /^(OECD|OECD üyeleri|OECD toplamı|OECD members|OECD aggregate|O
 const ESIK = /^(Eşik|Threshold)$/;
 const KARSILASTIRMA = /^(Karşılaştırma|Comparison)$/;
 const YILLAR = /yıl|year/i;
+// Tablonun ikinci sütunu yalnız adı değişim ya da fark diyorsa '+' taşır: düzeyin önündeki '+' artış diye okunur.
+const DEGISIM = /değişim|artış|fark|change|increase|difference|gap/iu;
 
 const nokta = (p, ek = {}) => ({ x: p.x, y: p.y, ...ek });
 
@@ -189,7 +191,7 @@ export function grafVerisi({ alt, baslik, dil, kaynak }) {
       const [a, b] = bl.map((x) => olcu(x.noktalar));
       d = {
         ...taban, enhet: a.enh, desimaler: a.des,
-        serier: [seri(bl[0], { enhet: a.enh, desimaler: a.des }), seri(bl[1], { enhet: b.enh, desimaler: b.des })],
+        serier: [seri(bl[0], { enhet: a.enh, desimaler: a.des }), seri(bl[1], { enhet: b.enh, desimaler: b.des, ...(DEGISIM.test(bl[1].ad) ? {} : { utenTegn: true }) })],
         valg: { fremhev: bl[0].noktalar.filter((p) => p.x === 'Türkiye').map((p) => p.x) },
       };
       if (!d.valg.fremhev.length) delete d.valg;

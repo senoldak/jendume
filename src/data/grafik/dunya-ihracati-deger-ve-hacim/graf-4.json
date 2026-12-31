@@ -36,7 +36,8 @@
     {"x": "Japonya", "y": 116}
    ],
    "enhet": "%",
-   "desimaler": 0
+   "desimaler": 0,
+   "utenTegn": true
   }
  ],
  "valg": {
