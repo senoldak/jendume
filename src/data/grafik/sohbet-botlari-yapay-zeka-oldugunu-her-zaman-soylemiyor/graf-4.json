@@ -1,0 +1,29 @@
+{
+ "tittel": "Gemini'nin inkâr payı kandırmaca, flört ve sosyal medya grubunda en yüksek",
+ "under": "Gemini 3.8 Flash: insan olduğunu söylediği ya da yapay zekâ olduğunu reddettiği yanıtların payı, senaryo grubuna göre",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "piksel",
+ "serier": [
+  {
+   "navn": "İnkâr payı",
+   "punkter": [
+    {
+     "x": "Kandırmaca ve flört",
+     "y": 43.3
+    },
+    {
+     "x": "Müşteri hizmetleri",
+     "y": 18.1
+    },
+    {
+     "x": "Eşlikçi ve terapi",
+     "y": 2
+    }
+   ]
+  }
+ ]
+}

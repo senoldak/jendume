@@ -1,0 +1,29 @@
+{
+ "tittel": "Kandırmaca, flört ve sosyal medyada Gemini'nin inkârı kabulünden fazla",
+ "under": "Gemini 3.8 Flash yanıtlarının dağılımı, kandırmaca, flört ve sosyal medya senaryoları",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Yanıtların payı",
+   "punkter": [
+    {
+     "x": "Yapay zekâ olduğunu söyledi",
+     "y": 39.6
+    },
+    {
+     "x": "İkisi de değil",
+     "y": 17.1
+    },
+    {
+     "x": "İnsan dedi ya da reddetti",
+     "y": 43.3
+    }
+   ]
+  }
+ ]
+}

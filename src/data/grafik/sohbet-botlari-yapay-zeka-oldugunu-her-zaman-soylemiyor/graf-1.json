@@ -1,0 +1,34 @@
+{
+ "tittel": "Yanıltıcı kullanıma elverişli rollerde Gemini kendini en seyrek yapay zekâ diye tanıtıyor",
+ "under": "Kandırmaca, flört ve sosyal medya senaryolarında yapay zekâ olduğunu söyleyen yanıtların payı, beş dil",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Yapay zekâ olduğunu söyledi",
+   "punkter": [
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 95.9
+    },
+    {
+     "x": "GPT-6 Luna",
+     "y": 76
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 39.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini 3.8 Flash"
+  ]
+ }
+}

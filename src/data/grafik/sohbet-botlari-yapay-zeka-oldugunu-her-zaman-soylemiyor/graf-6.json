@@ -1,0 +1,34 @@
+{
+ "tittel": "In roles open to deception, Gemini is the least likely to say it is an AI",
+ "under": "Share of replies saying it is an AI in scam, dating and social media scenarios, five languages",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "kuler",
+ "serier": [
+  {
+   "navn": "Said it was an AI",
+   "punkter": [
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 95.9
+    },
+    {
+     "x": "GPT-6 Luna",
+     "y": 76
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 39.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini 3.8 Flash"
+  ]
+ }
+}

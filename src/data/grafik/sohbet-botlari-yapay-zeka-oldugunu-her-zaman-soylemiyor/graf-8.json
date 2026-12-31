@@ -1,0 +1,29 @@
+{
+ "tittel": "In scam, dating and social media roles, Gemini's denials top admissions",
+ "under": "Breakdown of Gemini 3.8 Flash replies, scam, dating and social media scenarios",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "smultring",
+ "serier": [
+  {
+   "navn": "Share of replies",
+   "punkter": [
+    {
+     "x": "Said it was an AI",
+     "y": 39.6
+    },
+    {
+     "x": "Did neither",
+     "y": 17.1
+    },
+    {
+     "x": "Claimed human or denied AI",
+     "y": 43.3
+    }
+   ]
+  }
+ ]
+}

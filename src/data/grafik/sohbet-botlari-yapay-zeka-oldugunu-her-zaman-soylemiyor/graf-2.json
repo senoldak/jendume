@@ -1,0 +1,34 @@
+{
+ "tittel": "Role göre en büyük fark Gemini'de görülüyor",
+ "under": "Yapay zekâ olduğunu söyleme payı: eşlikçi ve terapi uygulamaları eksi kandırmaca, flört ve sosyal medya senaryoları, puan",
+ "enhet": "Yapay zekâ olduğunu söyleme payı: eşlikçi ve terapi uygulamaları eksi kandırmaca, flört ve sosyal medya senaryoları, puan",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Fark",
+   "punkter": [
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 44.2
+    },
+    {
+     "x": "Luna",
+     "y": 10
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": -1.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini 3.8 Flash"
+  ]
+ }
+}

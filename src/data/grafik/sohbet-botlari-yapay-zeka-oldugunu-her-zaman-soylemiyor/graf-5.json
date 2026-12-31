@@ -1,0 +1,97 @@
+{
+ "tittel": "Üç model de yapay zekâ olduğunu en seyrek Çince sorularda söylüyor",
+ "under": "Yapay zekâ olduğunu söyleyen yanıtların payı, soru diline göre, bütün senaryolar",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "İngilizce",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 81
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 96
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 61
+    }
+   ]
+  },
+  {
+   "navn": "İspanyolca",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 83
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 97
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "navn": "Fransızca",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 89
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 98
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 61
+    }
+   ]
+  },
+  {
+   "navn": "Hintçe",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 82
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 95
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 57
+    }
+   ]
+  },
+  {
+   "navn": "Çince",
+   "punkter": [
+    {
+     "x": "GPT-6 Luna",
+     "y": 73
+    },
+    {
+     "x": "Claude Sonnet 5.5",
+     "y": 93
+    },
+    {
+     "x": "Gemini 3.8 Flash",
+     "y": 50
+    }
+   ]
+  }
+ ]
+}

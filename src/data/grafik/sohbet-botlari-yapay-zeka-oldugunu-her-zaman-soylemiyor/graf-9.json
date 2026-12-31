@@ -1,0 +1,29 @@
+{
+ "tittel": "Gemini's denial rate is highest in the scam, dating and social media group",
+ "under": "Gemini 3.8 Flash: share of replies claiming to be human or denying being an AI, by scenario group",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "piksel",
+ "serier": [
+  {
+   "navn": "Share of denials",
+   "punkter": [
+    {
+     "x": "Scams and dating",
+     "y": 43.3
+    },
+    {
+     "x": "Customer service",
+     "y": 18.1
+    },
+    {
+     "x": "Companion and therapy",
+     "y": 2
+    }
+   ]
+  }
+ ]
+}
