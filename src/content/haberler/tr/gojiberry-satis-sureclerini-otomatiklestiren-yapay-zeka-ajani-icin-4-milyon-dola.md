@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gojiberry, satış süreçlerini otomatikleştiren yapay zekâ ajanı için 4 milyon dolar yatırım aldı"
+title: "Gojiberry, Satış Süreçlerini Otomatikleştiren Yapay Zekâ Ajanı İçin 4 Milyon Dolar Yatırım Aldı"
 description: "Küçük ve orta ölçekli işletmelerin satış ekipleri için geliştirilen otonom yapay zekâ ajanı, manuel araştırma ve müşteri bulma süreçlerini üstlenerek verimliliği artırmayı hedefliyor."
 category: ekonomi
 date: 2026-12-09T15:51:06.574Z

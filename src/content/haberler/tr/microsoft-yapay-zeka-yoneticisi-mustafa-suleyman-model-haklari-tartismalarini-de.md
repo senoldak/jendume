@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yapay zekâ yöneticisi Mustafa Suleyman model hakları tartışmalarını değerlendirdi"
+title: "Microsoft Yapay Zekâ Yöneticisi Mustafa Suleyman Model Hakları Tartışmalarını Değerlendirdi"
 description: "Microsoft yapay zekâ yöneticisi Mustafa Suleyman, somut kanıtlar görülmesi halinde yapay zekâ modellerine haklar tanınmasına açık olabileceğini, ancak bilinçli yapay zekâ geliştirmenin pervasızca olacağını belirtti."
 category: perspektif
 date: 2026-11-08T19:50:53.736Z

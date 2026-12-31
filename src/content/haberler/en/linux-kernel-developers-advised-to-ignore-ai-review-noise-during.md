@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Linux kernel developers advised to ignore AI review noise during holidays"
+title: "Linux Kernel Developers Advised to Ignore AI Review Noise During Holidays"
 description: "Linux kernel maintainer Linus Torvalds has advised developers to ignore automated AI-generated code review notifications during the upcoming holiday break."
 category: teknoloji
 date: 2026-12-14T19:50:54.959Z

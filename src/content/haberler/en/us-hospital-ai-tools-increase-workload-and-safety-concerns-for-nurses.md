@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US hospital AI tools increase workload and safety concerns for nurses"
+title: "US Hospital AI Tools Increase Workload and Safety Concerns for Nurses"
 description: "AI tools introduced in US hospitals for scheduling and charting are drawing criticism from nurses over increased workloads and patient safety risks."
 category: teknoloji
 date: 2026-12-22T11:51:06.747Z

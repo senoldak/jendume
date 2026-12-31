@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ford and Robert Half data show artificial intelligence still requires human oversight"
+title: "Ford and Robert Half Data Show Artificial Intelligence Still Requires Human Oversight"
 description: "As artificial intelligence tools fall short in certain tasks, companies are rehiring experienced personnel, though this trend is not matching with significant wage increases."
 category: ekonomi
 date: 2026-11-08T21:50:49.935Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Coursemojo okuma asistanı öğrencilerin başarı oranlarını artırıyor"
+title: "Coursemojo Okuma Asistanı Öğrencilerin Başarı Oranlarını Artırıyor"
 description: "Jackson'daki okullarda yapılan bir araştırma, yapay zekâ destekli okuma aracının öğrencilerin sınav başarılarını ve öğrenme çıktılarını olumlu etkilediğini ortaya koydu."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

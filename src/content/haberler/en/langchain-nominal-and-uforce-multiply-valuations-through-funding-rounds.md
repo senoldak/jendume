@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LangChain, Nominal and UFORCE multiply valuations through funding rounds"
+title: "LangChain, Nominal and UFORCE Multiply Valuations Through Funding Rounds"
 description: "Five artificial intelligence startups raised a total of 1.44 billion dollars in funding rounds, experiencing rapid valuation growth."
 category: ekonomi
 date: 2026-11-16T09:50:55.722Z

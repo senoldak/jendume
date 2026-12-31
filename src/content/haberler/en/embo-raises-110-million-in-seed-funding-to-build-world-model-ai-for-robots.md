@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Embo raises $110 million in seed funding to build world-model AI for robots"
+title: "Embo Raises $110 Million in Seed Funding to Build World-Model AI for Robots"
 description: "Robotics AI startup Embo has secured $110 million in seed funding to develop world-model artificial intelligence for smarter everyday robots."
 category: teknoloji
 date: 2026-11-28T11:50:51.250Z

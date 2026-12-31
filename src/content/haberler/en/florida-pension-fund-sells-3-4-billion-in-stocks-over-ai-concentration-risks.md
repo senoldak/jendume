@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Florida pension fund sells $3.4 billion in stocks over AI concentration risks"
+title: "Florida Pension Fund Sells $3.4 Billion in Stocks over AI Concentration Risks"
 description: "One of the largest US public pension funds has offloaded billions in assets to reduce its heavy exposure to a handful of technology companies."
 category: ekonomi
 date: 2026-12-07T21:50:59.741Z

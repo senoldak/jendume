@@ -10,7 +10,7 @@ dizi:
   sira: 4
   toplam: 4
 uretim: yazi-isleri
-title: "Most Americans say AI is moving too fast and want more control"
+title: "Most Americans Say AI Is Moving Too Fast and Want More Control"
 description: "According to Pew Research Center, 72% of US adults thought AI was advancing too quickly in October 2026, and 60% wanted more control over its use in their lives."
 category: "yapay-zeka"
 why_matters: "Questions on pace and control show two separate sides of attitudes toward AI: how Americans see its direction and how much say they feel they have in their own lives."
@@ -27,7 +27,7 @@ These two questions look in different directions. One, on pace, measures views o
 ![Unit chart: Most Americans think AI is advancing too quickly: October 2026: Too quickly: 72%, Right pace: 15%, Too slowly: 2%, Not sure: 11%.](/grafik/amerikalilar-yapay-zekayi-fazla-hizli-buluyor/graf-6.svg)
 *Views on the pace of AI, percent of US adults, October 2026. Source: Pew Research Center.*
 
-## Answers on pace lean heavily one way
+## Answers on Pace Lean Heavily One Way
 
 On pace there are four answers (too quickly, about the right pace, too slowly, not sure), and in October 2026 the weight clearly sits on the first. Those who think the technology is moving at about the right pace made up 15%, a small group next to those saying too quickly. Another 11% said they were not sure.
 
@@ -40,7 +40,7 @@ Still, these figures do not prove that the same people changed their minds; they
 ![Slope chart: Too quickly was the only answer that grew: Feb 2026: Too quickly: 63%, Right pace: 19%, Not sure: 16%, Too slowly: 2%; Oct 2026: Too quickly: 72%, Right pace: 15%, Not sure: 11%, Too slowly: 2%.](/grafik/amerikalilar-yapay-zekayi-fazla-hizli-buluyor/graf-7.svg)
 *Views on the pace of AI, percent of US adults. Source: Pew Research Center.*
 
-## Fewer are unsure, and age groups are close
+## Fewer Are Unsure, and Age Groups Are Close
 
 Fewer unsure answers are a separate piece of information. The share of people offering a view on the pace is higher in October 2026 than it was in February 2026. The 5-point decline in unsure answers is smaller than the 9-point increase in the too-quickly answer; so it does not seem possible to explain the entire increase by a move from the unsure. That the right-pace answer also shrank supports this reading.
 
@@ -48,7 +48,7 @@ What the data at hand do not show is why the increase happened. The survey quest
 
 On age, the report writes that the four age groups are close to one another in thinking AI is advancing too quickly. It gives no percentages for the groups, so we cannot compare the size of any gap. Even so, the publisher's sentence indicates that concern about pace is not specific to one generation.
 
-## A weak sense of control, though less so than before
+## A Weak Sense of Control, Though Less So than Before
 
 With the second question, the focus turns to the individual: how much control do people think they have over whether AI is used in their life? Its answer options run from a great deal of control to none at all. In October 2026, 31% of respondents said they had some control, 36% said not too much and 15% said none.
 
@@ -66,7 +66,7 @@ Despite this improvement, about half of adults still said in October 2026 that t
 ![Column chart: Fewer say they have little to no control: Little to no control: Aug 2024: 59%, Jun 2025: 57%, Oct 2026: 51%.](/grafik/amerikalilar-yapay-zekayi-fazla-hizli-buluyor/graf-9.svg)
 *Percent of US adults saying they have not too much or no control. Source: Pew Research Center.*
 
-## The wish for more control stayed high
+## The Wish for More Control Stayed High
 
 Feeling in control and wanting control are not the same thing, and the survey asks about them separately. In the third question, respondents choose among being comfortable with the current amount of control, wanting more, and not being sure. In October 2026, 60% wanted more control, 23% were comfortable with the current amount and 17% were not sure.
 
@@ -79,7 +79,7 @@ This increase in the share of the comfortable can be read together with the reco
 ![Line chart: Those wanting more control consistently outnumber the comfortable: Want more control: Aug 2024: 55%, Jun 2025: 61%, Oct 2026: 60%; Comfortable: Aug 2024: 19%, Jun 2025: 17%, Oct 2026: 23%.](/grafik/amerikalilar-yapay-zekayi-fazla-hizli-buluyor/graf-10.svg)
 *Attitudes to control over AI use in their own life, percent of US adults. Source: Pew Research Center.*
 
-## What the two questions say side by side
+## What the Two Questions Say Side by Side
 
 Answers on pace and control do not flow the same way. While the share of those complaining about speed grew from February 2026 to October 2026, the sense of lacking control declined over a longer interval. Nor do the measurement dates line up: the pace question rests on two waves in this comparison, the control questions on three separate ones. Reading them as a single curve would therefore mislead.
 
@@ -89,7 +89,7 @@ Also limited is the scope of what was asked. Its control questions measure perce
 
 It also remains open what people meant by too quickly. One respondent may have had in mind the tempo of new product releases, another changes at work, a third rules failing to keep up. Since the survey does not draw that distinction, the 72% share should be read as the size of an answer that puts different concerns in the same box, not of a single complaint.
 
-## What the measurement does not show
+## What the Measurement Does Not Show
 
 These results come from a sample survey. When the survey was fielded in October 2026, 5,273 panelists responded, for a survey-level response rate of 88%. Once recruitment into the panel and later attrition are taken into account, the cumulative response rate falls to 3%, and the distance between the two rates is one of the limits of the measurement.
 
@@ -97,7 +97,7 @@ For all US adults, the margin of error was ±1.5 points in October 2026. We ther
 
 In addition, the publisher notes that question wording and practical difficulties in running surveys can introduce error or bias into the results. These findings concern US adults and say nothing about what people in other countries think. A survey measures opinions, not whether those opinions turn into behavior. Whether someone who says they want more control has stopped using a tool or changed a setting is not in these figures.
 
-## How we read it
+## How We Read It
 
 Our source is the Pew Research Center report *Americans’ Views of AI Turned More Negative in 2026*, dated December 2026. Using the report's printed page numbers, we read p. 9 (age breakdown), p. 10 (sense of control), p. 15 (methodology), p. 22 (margin of error), p. 23 (result tables for the control questions) and p. 24 (result table for the pace question); the publisher's caveat was also taken from the area around the margin of error table. According to the publisher, the survey was conducted with a panel of US adults, and the number of people given above responded in October 2026. Point differences, the total for none or not too much in June 2025 and the total for a great deal or quite a bit in August 2024 are our own calculations from the rounded percentages in the tables. The results show opinions; they do not explain causes, show how individuals changed, or show how far the answers to the two questions overlap in the same people.
 

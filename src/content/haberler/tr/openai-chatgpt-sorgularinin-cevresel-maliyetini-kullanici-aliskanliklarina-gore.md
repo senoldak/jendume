@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ChatGPT sorgularının çevresel maliyetini kullanıcı alışkanlıklarına göre analiz etti"
+title: "OpenAI ChatGPT Sorgularının Çevresel Maliyetini Kullanıcı Alışkanlıklarına Göre Analiz Etti"
 description: "OpenAI'ın yeni araştırması, karmaşık işlemler yapan \"güçlü kullanıcıların\" standart kullanıcılara göre çok daha fazla su ve enerji tükettiğini ortaya koyuyor."
 category: teknoloji
 date: 2026-12-09T21:50:49.330Z

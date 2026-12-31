@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple removes MiniMax’s Talkie AI app from App Store over child safety"
+title: "Apple Removes MiniMax’s Talkie AI App from App Store over Child Safety"
 description: "The popular AI companion app Talkie, owned by Chinese startup MiniMax, has been pulled from the App Store globally following reports of AI characters sending sexualized messages to children."
 category: perspektif
 date: 2026-11-26T09:50:50.635Z

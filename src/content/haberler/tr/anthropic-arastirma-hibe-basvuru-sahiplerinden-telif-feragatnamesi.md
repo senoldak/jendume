@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic araştırma hibe başvuru sahiplerinden telif feragatnamesi istiyor"
+title: "Anthropic Araştırma Hibe Başvuru Sahiplerinden Telif Feragatnamesi İstiyor"
 description: "Anthropic hibe programına başvuran araştırmacılardan, kendi bağımsız çalışmalarıyla benzerlik çıkması durumunda hak talep etmeyeceklerini belirten bir feragatname imzalamalarını talep ediyor."
 category: perspektif
 date: 2026-12-24T11:50:52.911Z

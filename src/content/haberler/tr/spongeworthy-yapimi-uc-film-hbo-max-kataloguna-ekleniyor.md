@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Spongeworthy yapımı üç film HBO Max kataloğuna ekleniyor"
+title: "Spongeworthy Yapımı Üç Film HBO Max Kataloğuna Ekleniyor"
 description: "İstanbul merkezli stüdyo Spongeworthy, tamamen yapay zekâ araçlarıyla ürettiği üç filmi HBO Max platformuna taşıyor."
 category: yapay-zeka
 date: 2026-12-14T17:50:54.497Z

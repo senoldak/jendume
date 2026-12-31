@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA and South Korean leaders advance secure agentic AI ecosystem"
+title: "NVIDIA and South Korean Leaders Advance Secure Agentic AI Ecosystem"
 description: "Hyundai and LG are leveraging NVIDIA's security platforms and synthetic datasets to build safer, localized autonomous AI agents."
 category: teknoloji
 date: 2026-11-09T05:50:51.673Z

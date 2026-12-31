@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Heimstaden adopts OpenAI technology to transform property letting and operations"
+title: "Heimstaden Adopts OpenAI Technology to Transform Property Letting and Operations"
 description: "European residential real estate operator Heimstaden is integrating OpenAI tools to overhaul home lettings and environmental-risk assessments."
 category: teknoloji
 date: 2026-11-03T11:50:58.091Z

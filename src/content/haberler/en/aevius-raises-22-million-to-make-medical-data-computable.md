@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Aevius raises $22 million to make medical data computable"
+title: "Aevius Raises $22 Million to Make Medical Data Computable"
 description: "Clinical AI startup Aevius has secured $22 million in seed funding to transform how healthcare systems utilize complex patient data."
 category: yapay-zeka
 date: 2026-11-23T09:50:55.288Z

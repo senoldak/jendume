@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD seçimlerinde yapay zekâ odaklı siyasi grupların harcamaları sonuçları etkiledi"
+title: "ABD Seçimlerinde Yapay Zekâ Odaklı Siyasi Grupların Harcamaları Sonuçları Etkiledi"
 description: "Yapay zekâ endüstrisini destekleyen ve düzenlemeleri savunan siyasi gruplar, 2026 ara seçimlerinde adayları etkilemek için milyonlarca dolar harcadı."
 category: dunya
 date: 2026-11-05T03:50:51.747Z

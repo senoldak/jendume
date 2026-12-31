@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI seyahat odaklı yapay zekâ girişimi Odessia'yı bünyesine kattı"
+title: "OpenAI Seyahat Odaklı Yapay Zekâ Girişimi Odessia'yı Bünyesine Kattı"
 description: "OpenAI, Sonder'in kurucusu Francis Davidson tarafından kurulan yapay zekâ seyahat asistanı Odessia'yı satın aldı."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

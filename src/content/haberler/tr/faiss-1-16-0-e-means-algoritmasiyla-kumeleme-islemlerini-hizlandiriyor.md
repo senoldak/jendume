@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Faiss 1.16.0, e-means algoritmasıyla kümeleme işlemlerini hızlandırıyor"
+title: "Faiss 1.16.0, E-Means Algoritmasıyla Kümeleme İşlemlerini Hızlandırıyor"
 description: "Meta, veri işleme süreçlerini hızlandırmak için geliştirdiği e-means kümeleme algoritmasını Faiss 1.16.0 sürümüyle kullanıma sundu."
 category: teknoloji
 date: 2026-11-11T03:50:50.939Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Thinking Machines açık kaynaklı modelleriyle OpenAI'a alternatif oluşturuyor"
+title: "Thinking Machines Açık Kaynaklı Modelleriyle OpenAI'a Alternatif Oluşturuyor"
 description: "OpenAI'ın eski teknoloji lideri Mira Murati tarafından kurulan Thinking Machines, açık ağırlıklı modelleriyle yapay zekâ ekosisteminde merkeziyetsiz bir gelecek hedefliyor."
 category: yapay-zeka
 date: 2026-12-16T11:50:53.675Z

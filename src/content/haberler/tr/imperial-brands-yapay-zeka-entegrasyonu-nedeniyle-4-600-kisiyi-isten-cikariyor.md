@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Imperial Brands yapay zekâ entegrasyonu nedeniyle 4.600 kişiyi işten çıkarıyor"
+title: "Imperial Brands Yapay Zekâ Entegrasyonu Nedeniyle 4.600 Kişiyi İşten Çıkarıyor"
 description: "Tütün devi Imperial Brands, yapay zekâ ve yeni teknolojileri iş süreçlerine dahil ederek operasyonel verimliliği artırmak amacıyla binlerce çalışanıyla yollarını ayırıyor."
 category: ekonomi
 date: 2026-11-17T09:50:57.632Z

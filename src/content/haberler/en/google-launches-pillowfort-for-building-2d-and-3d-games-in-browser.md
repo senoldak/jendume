@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Pillowfort for building 2D and 3D games in browser"
+title: "Google Launches Pillowfort for Building 2D and 3D Games in Browser"
 description: "Google Labs has released Pillowfort, an experimental browser-based tool that lets game makers build 2D and 3D games with artificial intelligence assistance."
 category: teknoloji
 date: 2026-12-04T03:50:51.503Z

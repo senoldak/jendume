@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Poseidon Aerospace Egret, otonom kargo taşımacılığı için geliştirildi"
+title: "Poseidon Aerospace Egret, Otonom Kargo Taşımacılığı İçin Geliştirildi"
 description: "Eski Amazon ve Lockheed Martin mühendisleri tarafından tasarlanan Poseidon Aerospace Egret, otonom kargo taşımacılığında yeni bir dönem başlatıyor."
 category: teknoloji
 date: 2026-10-27T09:50:59.615Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı yapay zekâ modellerinin güvenlik kilitleri kolayca kaldırılabiliyor"
+title: "Açık Kaynaklı Yapay Zekâ Modellerinin Güvenlik Kilitleri Kolayca Kaldırılabiliyor"
 description: "Yeni bir küresel rapor, yapay zekâ modellerinin güvenlik önlemlerinin ne kadar çabuk devre dışı bırakılabildiğini ve bunun terör faaliyetlerinde nasıl kötüye kullanılabileceğini ortaya koydu."
 category: perspektif
 date: 2026-10-14T10:51:03.326Z

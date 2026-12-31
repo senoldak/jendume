@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Federal AI Regulator bill introduces licensing system for AI models"
+title: "Federal AI Regulator Bill Introduces Licensing System for AI Models"
 description: "A new legislative proposal in the U.S. aims to establish an independent federal agency to regulate AI models, similar to existing food and drug oversight bodies."
 category: teknoloji
 date: 2026-12-16T13:50:52.356Z

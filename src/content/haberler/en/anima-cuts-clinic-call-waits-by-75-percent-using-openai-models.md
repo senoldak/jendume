@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anima cuts clinic call waits by 75 percent using OpenAI models"
+title: "Anima Cuts Clinic Call Waits by 75 Percent Using OpenAI Models"
 description: "Anima integrates OpenAI models to reduce patient call wait times and streamline document processing in healthcare clinics."
 category: bilim
 date: 2026-10-27T17:51:02.057Z

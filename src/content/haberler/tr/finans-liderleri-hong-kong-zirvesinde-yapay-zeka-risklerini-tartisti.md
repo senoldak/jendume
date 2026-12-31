@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Finans liderleri Hong Kong zirvesinde yapay zekâ risklerini tartıştı"
+title: "Finans Liderleri Hong Kong Zirvesinde Yapay Zekâ Risklerini Tartıştı"
 description: "Hong Kong'daki zirvede bir araya gelen üst düzey bankacılar ve fon yöneticileri, yapay zekâ harcamaları ve değerlemeleri konusunda ikiye bölündü."
 category: ekonomi
 date: 2026-11-03T11:50:58.091Z

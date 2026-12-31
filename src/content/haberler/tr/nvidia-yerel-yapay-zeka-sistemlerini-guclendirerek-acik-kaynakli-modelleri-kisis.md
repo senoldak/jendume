@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA yerel yapay zekâ sistemlerini güçlendirerek açık kaynaklı modelleri kişisel cihazlara taşıyor"
+title: "NVIDIA Yerel Yapay Zekâ Sistemlerini Güçlendirerek Açık Kaynaklı Modelleri Kişisel Cihazlara Taşıyor"
 description: "Yerel donanımlar ve yeni güvenlik araçları, yapay zekâ ajanlarının bulut yerine doğrudan kullanıcı cihazlarında, daha güvenli ve özel çalışmasını sağlıyor."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

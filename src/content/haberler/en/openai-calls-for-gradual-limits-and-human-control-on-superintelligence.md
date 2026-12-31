@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI calls for gradual limits and human control on superintelligence"
+title: "OpenAI Calls for Gradual Limits and Human Control on Superintelligence"
 description: "OpenAI leadership emphasized the need to introduce gradual limits on advanced artificial intelligence and ensure humans retain control of the future."
 category: perspektif
 date: 2026-12-01T09:51:04.218Z

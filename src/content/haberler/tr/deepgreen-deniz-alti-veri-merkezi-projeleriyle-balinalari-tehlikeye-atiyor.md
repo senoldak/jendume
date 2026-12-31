@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepGreen deniz altı veri merkezi projeleriyle balinaları tehlikeye atıyor"
+title: "DeepGreen Deniz Altı Veri Merkezi Projeleriyle Balinaları Tehlikeye Atıyor"
 description: "DeepGreen Holdings, Maine ve Alaska açıklarında 100 milyon dolarlık su altı yapay zekâ veri merkezleri kurmayı önerdi; ancak bu projeler nesli tükenmekte olan balina türlerini tehdit ediyor."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

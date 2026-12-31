@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Walmart yeni Agent Gateway sistemiyle yapay zekâ ajanlarına kapılarını açıyor"
+title: "Walmart Yeni Agent Gateway Sistemiyle Yapay Zekâ Ajanlarına Kapılarını Açıyor"
 description: "Walmart, internet sitesinde alışveriş yapay zekâ ajanlarının işlem yapabilmesine olanak tanıyan yeni sistemini duyurdu. Rakibinin aksine bu teknolojiyi kısıtlamayan perakende devi, kullanıcıların harcama limiti belirlemesine ve ajanları yönetmesine imkan veriyor."
 category: teknoloji
 date: 2026-10-21T19:50:56.537Z

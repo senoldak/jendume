@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin yapay zekâ endeksi son dönemde büyük değer kaybı yaşadı"
+title: "Çin Yapay Zekâ Endeksi Son Dönemde Büyük Değer Kaybı Yaşadı"
 description: "Çin'in yapay zekâ ve yarı iletken şirketlerinin yer aldığı borsa endeksi ciddi bir düşüş yaşayarak milyarlarca dolar kaybetti."
 category: ekonomi
 date: 2026-10-27T15:51:07.146Z

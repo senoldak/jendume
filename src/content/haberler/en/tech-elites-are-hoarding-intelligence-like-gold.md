@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tech elites are hoarding intelligence like gold"
+title: "Tech Elites Are Hoarding Intelligence like Gold"
 description: "The tendency of AI power players to treat intelligence as a scarce resource is being compared to mercantilism."
 category: perspektif
 date: 2026-11-02T19:51:01.794Z

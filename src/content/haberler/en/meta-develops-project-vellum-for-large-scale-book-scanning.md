@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta develops Project Vellum for large-scale book scanning"
+title: "Meta Develops Project Vellum for Large-Scale Book Scanning"
 description: "Unsealed court documents reveal Meta's Project Vellum, which involved legally purchasing and scanning millions of books for AI training."
 category: perspektif
 date: 2026-12-14T21:50:51.557Z

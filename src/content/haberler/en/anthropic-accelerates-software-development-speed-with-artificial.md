@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic accelerates software development speed with artificial intelligence"
+title: "Anthropic Accelerates Software Development Speed with Artificial Intelligence"
 description: "The speed of turning ideas into working software has surpassed human planning capacity."
 category: yapay-zeka
 date: 2026-12-22T09:50:58.546Z

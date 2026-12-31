@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Intelligence doğal dil komutlarıyla kısa yollar oluşturulmasını sağlıyor"
+title: "Apple Intelligence Doğal Dil Komutlarıyla Kısa Yollar Oluşturulmasını Sağlıyor"
 description: "Apple Intelligence desteği alan Shortcuts uygulaması, kullanıcıların doğal dil komutlarıyla iPhone kısayolları oluşturmasına olanak tanıyor."
 category: teknoloji
 date: 2026-10-17T13:50:57.809Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI GPT-6.3 Astra modeli siber güvenlik yeteneklerini artırdı"
+title: "OpenAI GPT-6.3 Astra Modeli Siber Güvenlik Yeteneklerini Artırdı"
 description: "OpenAI, yazılım açıklarını tespit etme ve kod çalıştırma konusunda daha yetenekli olan yeni modeli GPT-6.3 Astra'yı kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-11T19:50:55.961Z

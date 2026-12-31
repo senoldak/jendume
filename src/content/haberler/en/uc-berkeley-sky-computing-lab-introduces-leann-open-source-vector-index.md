@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UC Berkeley Sky Computing Lab introduces LEANN open-source vector index"
+title: "UC Berkeley Sky Computing Lab Introduces LEANN Open-Source Vector Index"
 description: "Researchers at UC Berkeley have developed LEANN, an open-source vector index that drastically reduces storage needs in RAG systems, enabling semantic search on personal laptops."
 category: teknoloji
 date: 2026-10-28T03:52:26.757Z

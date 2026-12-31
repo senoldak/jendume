@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic mathematician and Claude claim proof of Riemann hypothesis"
+title: "Anthropic Mathematician and Claude Claim Proof of Riemann Hypothesis"
 description: "Anthropic mathematician Levent Alpöge announced he used Claude to solve the Riemann hypothesis, prompting Stanford mathematicians to quickly release a competing human-authored draft."
 category: bilim
 date: 2026-11-21T11:50:50.943Z

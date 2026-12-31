@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Xiaomi humanoid robots complete eight-hour shift in automotive factory"
+title: "Xiaomi Humanoid Robots Complete Eight-Hour Shift in Automotive Factory"
 description: "Xiaomi has demonstrated its humanoid robots successfully completing an eight-hour shift on an automotive production line, showcasing their ability to self-correct errors."
 category: teknoloji
 date: 2026-11-05T07:50:59.692Z

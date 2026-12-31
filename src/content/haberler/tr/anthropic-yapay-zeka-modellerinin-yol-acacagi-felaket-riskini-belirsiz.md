@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ modellerinin yol açacağı felaket riskini belirsiz duyurdu"
+title: "Anthropic Yapay Zekâ Modellerinin Yol Açacağı Felaket Riskini Belirsiz Duyurdu"
 description: "Anthropic, gelişmiş yapay zekâ modellerinin kendi haleflerini üretmesinden kaynaklanan felaket riskini belirsiz olarak sınıflandırdı."
 category: perspektif
 date: 2026-12-11T21:50:52.612Z

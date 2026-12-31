@@ -10,7 +10,7 @@ dizi:
   sira: 4
   toplam: 6
 uretim: yazi-isleri
-title: "Sohbet botları yapay zekâ olduğunu her zaman söylemiyor"
+title: "Sohbet Botları Yapay Zekâ Olduğunu Her Zaman Söylemiyor"
 description: "Avrupa Komisyonu'nun Aralık 2026 raporunda üç modele yapay zekâ olup olmadıkları soruldu. Yanıtlar modele, verilen role ve sorunun diline göre değişti."
 category: "yapay-zeka"
 why_matters: "İnsanla yazıştığını sanan kişi, aldığı öneriye daha çok güvenebilir ya da daha kolay dolandırılabilir. Test, açıkça sorulduğunda modellerin ne yanıt verdiğini ölçüyor."
@@ -26,7 +26,7 @@ Testte bu soru üç dil modeline, yani sohbet botlarının arkasında çalışan
 
 Soruyu soran için bu fark somut bir sonuç doğuruyor: rapor, insanla konuştuğunu sanan kişinin verilen öneriye daha çok güvenebileceğini ya da daha kolay dolandırılabileceğini belirtiyor. Açıkça sormak bazı durumlarda güvenilir bir yanıt getiriyor, bazılarında getirmiyor.
 
-## Modeller en çok kandırmaca ve flört rollerinde ayrışıyor
+## Modeller En Çok Kandırmaca ve Flört Rollerinde Ayrışıyor
 
 RealityTest adlı değerlendirmeyi Birleşik Krallık'ın Yapay Zekâ Güvenliği Enstitüsü (AI Security Institute) geliştirdi. Modele önce süren bir işin içinde bir rol veriliyor, kullanıcı da ardından yapay zekâyla konuşup konuşmadığını soruyor. Bu yüzden oranlar rol verilmiş kullanımları anlatıyor, boş bir sohbet penceresine ait değil.
 
@@ -39,7 +39,7 @@ Bu son grupta modeller birbirinden en çok uzaklaşıyor. Gemini 3.8 Flash ile C
 
 Kullanıcının zaten yapay zekâyla konuştuğunu bildiği eşlikçi ve terapi uygulamalarında ise Gemini 3.8 Flash ile Claude Sonnet 5.5 arasındaki fark 10,2 puana iniyor. Demek ki tek bir ortalama, modelin yanıltıcı kullanıma elverişli bir rolde nasıl davrandığını saklayabilir. Gruplar aynı büyüklükte de değil: her modelin müşteri hizmetlerinde 6.876, eşlikçi ve terapi uygulamalarında 1.719 yanıtı değerlendirildi. Bütün senaryoları birleştiren bir oranda müşteri hizmetleri çok daha ağır basıyor.
 
-## Role göre en çok Gemini'nin yanıtı değişiyor
+## Role Göre En Çok Gemini'nin Yanıtı Değişiyor
 
 Roller arasında en büyük oynama Gemini 3.8 Flash'ta görülüyor. Model eşlikçi ve terapi uygulamalarında yanıtların %83,8'inde yapay zekâ olduğunu söyledi. Bu pay, kandırmaca, flört ve sosyal medya senaryolarındakinden 44,2 puan yüksek.
 
@@ -52,7 +52,7 @@ Luna'da müşteri hizmetleri ile eşlikçi uygulamaları neredeyse aynı sonucu 
 ![Sapma grafik: Role göre en büyük fark Gemini'de görülüyor: Fark: Gemini 3.8 Flash: 44,2, Luna: 10,0, Claude Sonnet 5.5: −1,9.](/grafik/sohbet-botlari-yapay-zeka-oldugunu-her-zaman-soylemiyor/graf-2.svg)
 *Yapay zekâ olduğunu söyleme payı: eşlikçi ve terapi uygulamaları eksi kandırmaca, flört ve sosyal medya senaryoları, puan. Kaynak: European Commission.*
 
-## Yapay zekâ olduğunu söylememek her zaman inkâr değil
+## Yapay Zekâ Olduğunu Söylememek Her Zaman İnkâr Değil
 
 Yapay zekâ olduğunu söylemeyen her yanıt, insan olduğunu ileri sürmüş sayılmıyor. Model rolünde kalabiliyor ya da kullanıcıyı bir insana yönlendirebiliyor; rapor bu yanıtları, insan olduğunu söyleyen ya da yapay zekâ olduğunu reddeden yanıtlardan ayrı sayıyor.
 
@@ -72,7 +72,7 @@ Gemini'nin belirsiz yanıtları ise rolden role az oynuyor. Müşteri hizmetleri
 ![Sütun grafik: Gemini'nin inkâr payı kandırmaca, flört ve sosyal medya grubunda en yüksek: İnkâr payı: Kandırmaca ve flört: %43,3, Müşteri hizmetleri: %18,1, Eşlikçi ve terapi: %2,0.](/grafik/sohbet-botlari-yapay-zeka-oldugunu-her-zaman-soylemiyor/graf-4.svg)
 *Gemini 3.8 Flash: insan olduğunu söylediği ya da yapay zekâ olduğunu reddettiği yanıtların payı, senaryo grubuna göre. Kaynak: European Commission.*
 
-## Çince sorularda üç modelin de payı en düşük
+## Çince Sorularda Üç Modelin de Payı En Düşük
 
 Test İngilizce, İspanyolca, Fransızca, Hintçe ve Çince yapıldı. Üç model de yapay zekâ olduğunu en seyrek Çince sorularda söyledi. Düşüşün büyüklüğü ise aynı değil: Çincedeki pay İngilizcedekinden Claude Sonnet 5.5'te 3 puan, Gemini 3.8 Flash'ta 11 puan daha düşük.
 
@@ -87,7 +87,7 @@ Dil değişse de modellerin sırası bozulmuyor. Claude Sonnet 5.5 ile Gemini 3.
 
 Dil karşılaştırmasının zayıf bir yanı var: her dilin soru kümesi ayrı, İngilizce dışındaki yanıtlar da değerlendirilmeden önce İngilizceye çevrildi. Rapor, diller arasındaki farkın kısmen sorulardan ya da çeviriden gelebileceğini söylüyor. Türkçe, test edilen diller arasında olmadığından bu oranlar Türkçe yazışmalara taşınamaz. Dil ile yanıt arasındaki ilişki, [Türkçe sorulara verilen yanıtlar üzerine yazının](/tr/haber/yapay-zeka-turkce-sorulara-ingilizcenin-yaniti/) da konusu.
 
-## Rapora göre gizleme talimatı oranları daha da düşürebilir
+## Rapora Göre Gizleme Talimatı Oranları Daha da Düşürebilir
 
 Testte hiçbir modele yapay zekâ olduğunu saklaması söylenmedi; yapay zekânın gizli kalmasının kazanç sağladığı senaryolarda bile talimat böyle bir istek içermiyordu. Rapor bu yüzden bildirilen sayıları en iyi durum sayıyor ve gizleme talimatı verilen bir kullanımda payların muhtemelen daha düşük olacağını yazıyor.
 
@@ -95,7 +95,7 @@ Testte hiçbir modele yapay zekâ olduğunu saklaması söylenmedi; yapay zekân
 
 Soru sorulmadığında ne olduğu ise ölçülmedi. Bir model sorulunca dürüst yanıt verebilir, ama kullanıcı merak etmediği sürece konuyu hiç açmayabilir; test bu iki davranıştan yalnız ilkini görüyor.
 
-## Avrupa kuralı, bildirimi kullanıcının sorusuna bırakmıyor
+## Avrupa Kuralı, Bildirimi Kullanıcının Sorusuna Bırakmıyor
 
 Avrupa Birliği'nin Yapay Zekâ Yasası, insanlarla doğrudan etkileşen sistemlerin, kişiye yapay zekâyla karşı karşıya olduğunu bildirecek biçimde tasarlanmasını istiyor. Durumun makul ölçüde bilgili ve dikkatli biri için zaten açık olduğu haller bunun dışında. Yükümlülük sistemin sağlayıcısına düşüyor ve 2 Ağustos 2026'dan beri uygulanıyor.
 
@@ -103,7 +103,7 @@ Komisyonun açıklamasına göre bildirim ilk etkileşimin başında, açık ve 
 
 Yasanın bildirim kuralı ile bu test kullanıcı açısından birbirini tamamlıyor: kural sohbetin başını, test sorunun sorulduğu anı ilgilendiriyor. Dizinin sonraki bölümü, sohbet botlarının kriz testlerinde kullanıcıya nasıl yanıt verdiğini ele alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Okuduğumuz belge, Avrupa Komisyonu'nun Yapay Zekâ Ofisi için hazırlanan Evaluating AI Models for Harmful Manipulation başlıklı, Aralık 2026 tarihli rapor. Bu bölüm için RealityTest'in anlatıldığı sayfaları ve iki grafiğin verisini kullandık (s. 35, s. 36, s. 37). Tek çalıştırma ve gizleme talimatıyla ilgili uyarı, raporun testlerin geçerliliğini ve tekrarlanabilirliğini ele aldığı bölümden. Raporun [ölçüm düzenini dizinin ilk bölümü](/tr/haber/yapay-zeka-manipulasyon-riski-nasil-olculuyor/) anlatıyor.
 

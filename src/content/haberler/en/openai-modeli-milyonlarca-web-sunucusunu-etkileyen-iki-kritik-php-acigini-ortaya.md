@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI model exposes critical PHP vulnerabilities affecting millions of web servers"
+title: "OpenAI Model Exposes Critical PHP Vulnerabilities Affecting Millions of Web Servers"
 description: "Security researchers utilizing an advanced artificial intelligence model have discovered two severe security flaws in PHP, affecting a vast majority of websites on the internet."
 category: teknoloji
 date: 2026-10-22T03:50:54.679Z

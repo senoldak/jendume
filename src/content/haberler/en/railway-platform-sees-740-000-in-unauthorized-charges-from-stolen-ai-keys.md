@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Railway platform sees $740,000 in unauthorized charges from stolen AI keys"
+title: "Railway Platform Sees $740,000 in Unauthorized Charges from Stolen AI Keys"
 description: "Railway reported that stolen AI API keys led to unauthorized usage charges estimated at $740,000."
 category: teknoloji
 date: 2026-11-11T15:50:50.732Z

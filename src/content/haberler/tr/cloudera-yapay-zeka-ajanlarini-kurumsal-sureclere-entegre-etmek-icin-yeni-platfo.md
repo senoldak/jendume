@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudera, yapay zekâ ajanlarını kurumsal süreçlere entegre etmek için yeni platformunu tanıttı"
+title: "Cloudera, Yapay Zekâ Ajanlarını Kurumsal Süreçlere Entegre Etmek İçin Yeni Platformunu Tanıttı"
 description: "Şirketler, yapay zekâ ajanlarını güvenli bir şekilde kullanmak için model seçiminden ziyade veri yönetişimine odaklanıyor."
 category: teknoloji
 date: 2026-10-30T13:51:58.733Z

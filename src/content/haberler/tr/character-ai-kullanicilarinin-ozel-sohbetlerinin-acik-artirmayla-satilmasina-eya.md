@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Character.ai kullanıcılarının özel sohbetlerinin açık artırmayla satılmasına eyalet başsavcılarından itiraz"
+title: "Character.ai Kullanıcılarının Özel Sohbetlerinin Açık Artırmayla Satılmasına Eyalet Başsavcılarından İtiraz"
 description: "Kapanma sürecindeki sohbet robotu platformu Character.ai'ın milyonlarca kullanıcının özel verilerini satışa çıkarması, 42 eyalet başsavcısının harekete geçmesine yol açtı."
 category: perspektif
 date: 2026-11-25T19:50:51.179Z

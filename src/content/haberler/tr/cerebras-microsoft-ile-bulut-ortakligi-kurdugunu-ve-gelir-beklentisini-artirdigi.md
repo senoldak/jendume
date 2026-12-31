@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cerebras Microsoft ile bulut ortaklığı kurduğunu ve gelir beklentisini artırdığını açıkladı"
+title: "Cerebras Microsoft ile Bulut Ortaklığı Kurduğunu ve Gelir Beklentisini Artırdığını Açıkladı"
 description: "Yapay zekâ çip üreticisi Cerebras, üçüncü çeyrekte beklentileri aşan finansal sonuçlar elde ederken Microsoft'u yeni bulut müşterisi olarak portföyüne ekledi."
 category: ekonomi
 date: 2026-11-13T15:50:53.241Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Riemann hypothesis solved with the assistance of artificial intelligence"
+title: "Riemann Hypothesis Solved with the Assistance of Artificial Intelligence"
 description: "One of the most challenging unsolved problems in mathematics since the 19th century has seemingly been solved by AI."
 category: bilim
 date: 2026-11-25T21:50:52.366Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Runlayer raises ninety million dollars in funding round"
+title: "Runlayer Raises Ninety Million Dollars in Funding Round"
 description: "Enterprise artificial intelligence security startup Runlayer secured ninety million dollars in a funding round, bringing its valuation to eight hundred fifty million dollars."
 category: ekonomi
 date: 2026-12-11T11:51:00.938Z

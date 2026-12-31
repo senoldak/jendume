@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ohio State University president integrates AI deeper into campus education"
+title: "Ohio State University President Integrates AI Deeper into Campus Education"
 description: "Ohio State University president Ravi Bellamkonda defends the rapid adoption of AI on campus, describing students as the guinea pigs of our time."
 category: yapay-zeka
 date: 2026-12-31T13:51:02.180Z

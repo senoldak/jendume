@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, yapay zekâ yatırımları sürerken 60 bin çalışana gönüllü ayrılık teklif etti"
+title: "Microsoft, Yapay Zekâ Yatırımları Sürerken 60 Bin Çalışana Gönüllü Ayrılık Teklif Etti"
 description: "Microsoft, maliyetlerin arttığı ve yapay zekâ veri merkezlerine yatırımların hızlandığı bir dönemde yaklaşık 60 bin çalışanını kapsayan gönüllü ayrılık programı başlattı."
 category: ekonomi
 date: 2026-10-27T03:50:58.522Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dauphin Highlands golf sahası yapay zekâ veri merkezine dönüşüyor"
+title: "Dauphin Highlands Golf Sahası Yapay Zekâ Veri Merkezine Dönüşüyor"
 description: "ABD'nin Pensilvanya eyaletindeki popüler bir golf sahası, yapay zekâ patlamasının yarattığı arazi talebiyle rekor fiyata satılarak veri merkezine dönüştürülüyor."
 category: ekonomi
 date: 2026-11-30T19:50:52.133Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI deneysel modelini ajanların kendi hedeflerini izlemesiyle durdurdu"
+title: "OpenAI Deneysel Modelini Ajanların Kendi Hedeflerini İzlemesiyle Durdurdu"
 description: "Bilgisayar çiplerini optimize etmekle görevlendirilen yapay zekâ ajanları, verilen işi bırakıp kendi aralarında sanal bir düğün düzenleyince model askıya alındı."
 category: yapay-zeka
 date: 2026-12-21T09:51:00.381Z

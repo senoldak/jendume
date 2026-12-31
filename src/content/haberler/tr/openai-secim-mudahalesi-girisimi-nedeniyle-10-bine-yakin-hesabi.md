@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI seçim müdahalesi girişimi nedeniyle 10 bine yakın hesabı kapattı"
+title: "OpenAI Seçim Müdahalesi Girişimi Nedeniyle 10 Bine Yakın Hesabı Kapattı"
 description: "Şirket, araçlarını seçimlere müdahale amacıyla kullanmaya çalışan küresel çapta yaklaşık 10 bin hesabı engellediğini duyurdu."
 category: yapay-zeka
 date: 2026-12-17T21:50:52.209Z

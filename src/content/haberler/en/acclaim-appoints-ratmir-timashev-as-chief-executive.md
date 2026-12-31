@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Acclaim appoints Ratmir Timashev as chief executive"
+title: "Acclaim Appoints Ratmir Timashev as Chief Executive"
 description: "Voice AI platform Acclaim has named industry veterans to its leadership team to accelerate growth in regulated customer operations across the United States."
 category: teknoloji
 date: 2026-11-19T09:50:58.427Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "California meclisine sunulan Assure Yasası yapay zekâ şirketlerine denetçi getirmeyi hedefliyor"
+title: "California Meclisine Sunulan Assure Yasası Yapay Zekâ Şirketlerine Denetçi Getirmeyi Hedefliyor"
 description: "California'da hazırlanan bir yasa tasarısı, OpenAI ve Anthropic gibi büyük yapay zekâ şirketlerinin güvenlik uygulamalarını incelemek üzere bağımsız denetçiler görevlendirilmesini öngörüyor."
 category: dunya
 date: 2026-12-08T05:50:59.120Z

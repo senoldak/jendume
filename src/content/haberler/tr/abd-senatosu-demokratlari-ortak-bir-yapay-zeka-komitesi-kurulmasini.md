@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Senatosu Demokratları ortak bir yapay zekâ komitesi kurulmasını destekliyor"
+title: "ABD Senatosu Demokratları Ortak Bir Yapay Zekâ Komitesi Kurulmasını Destekliyor"
 description: "ABD Senatosu'ndaki Demokratlar, yapay zekâ yasaları hazırlama yetkisine sahip ortak bir kongre komitesi kurulması yönünde oy kullandı."
 category: dunya
 date: 2026-12-11T15:50:59.210Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fabrika işçilerinin kameralı kaydı yapay zekâ rehberlerine dönüşüyor"
+title: "Fabrika İşçilerinin Kameralı Kaydı Yapay Zekâ Rehberlerine Dönüşüyor"
 description: "Deneyimli fabrika işçilerinin kafa kameralarıyla kaydettiği çalışma görüntüleri yapay zekâ sistemleri tarafından dijital kılavuzlara dönüştürülüyor ve üretim verimliliği artırılıyor."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

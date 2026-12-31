@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Runway, robot kontrol modeli Praxis-1'i açık kaynak olarak kullanıma sundu"
+title: "Runway, Robot Kontrol Modeli Praxis-1'i Açık Kaynak Olarak Kullanıma Sundu"
 description: "Runway, videolardan öğrendiklerini robot hareketlerine dönüştüren Praxis-1 modelini kaynak kodları ve ağırlıklarıyla birlikte erişime açtı."
 category: teknoloji
 date: 2026-11-14T09:50:54.981Z

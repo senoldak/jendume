@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind çalışanları yapay zekâ risklerini açıklamalarının engellendiğini belirtiyor"
+title: "Google DeepMind Çalışanları Yapay Zekâ Risklerini Açıklamalarının Engellendiğini Belirtiyor"
 description: "Google DeepMind bünyesindeki çalışanlar, imzaladıkları gizlilik ve eleştirmeme anlaşmalarının, yapay zekâ teknolojisinin olası zararları hakkında kamuoyunu bilgilendirmelerini engellediğini savunuyor."
 category: perspektif
 date: 2026-11-05T15:50:54.353Z

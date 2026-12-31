@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerinde bakır kabloların devri kapanıyor"
+title: "Veri Merkezlerinde Bakır Kabloların Devri Kapanıyor"
 description: "Cisco, yapay zekâ altyapılarında veri iletim hızını artırmak ve fiziksel sınırları aşmak için ışık tabanlı optik bağlantılara geçiş yapıyor."
 category: teknoloji
 date: 2026-10-14T14:51:01.970Z

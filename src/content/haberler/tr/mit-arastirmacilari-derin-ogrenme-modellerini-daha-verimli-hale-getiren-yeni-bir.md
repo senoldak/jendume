@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları derin öğrenme modellerini daha verimli hale getiren yeni bir yöntem geliştirdi"
+title: "MIT Araştırmacıları Derin Öğrenme Modellerini Daha Verimli Hale Getiren Yeni Bir Yöntem Geliştirdi"
 description: "Massachusetts Teknoloji Enstitüsü araştırmacıları, derin öğrenme modellerinin performansını korurken daha az bellek ve güç harcamasını sağlayan yeni bir eğitim yöntemi geliştirdi."
 category: bilim
 date: 2026-12-09T05:50:51.455Z

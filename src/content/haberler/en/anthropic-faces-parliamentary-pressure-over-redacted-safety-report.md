@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic faces parliamentary pressure over redacted safety report"
+title: "Anthropic Faces Parliamentary Pressure over Redacted Safety Report"
 description: "The UK Parliament has summoned Anthropic to testify again, demanding access to the full, unredacted safety report regarding the company's AI development pace."
 category: dunya
 date: 2026-12-18T15:50:54.679Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Knit Health sağlık odaklı yapay zekâ modeli Med-BEAM için 35 milyon dolar yatırım aldı"
+title: "Knit Health Sağlık Odaklı Yapay Zekâ Modeli Med-BEAM İçin 35 Milyon Dolar Yatırım Aldı"
 description: "Knit Health, hastaların gelecekteki tedavi ihtiyaçlarını tahmin eden ve sağlık sektörü için bir dünya modeli olarak tanımlanan Med-BEAM'i yaygınlaştırmak için yeni bir fon sağladı."
 category: bilim
 date: 2026-11-16T18:50:58.163Z

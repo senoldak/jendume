@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba HappyShrimp 2.0 modeliyle ses taklidi yapan müzikler üretiyor"
+title: "Alibaba HappyShrimp 2.0 Modeliyle Ses Taklidi Yapan Müzikler Üretiyor"
 description: "Alibaba, referans kayıtlardan alınan ses tonu, aksan ve teknikleri kopyalayarak on dakikaya kadar şarkı oluşturabilen yeni yapay zekâ modelini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-26T11:50:58.744Z

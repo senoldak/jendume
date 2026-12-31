@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, bilgisayarı sesli komutla yöneten Skydive özelliğini Mac için çıkardı"
+title: "OpenAI, Bilgisayarı Sesli Komutla Yöneten Skydive Özelliğini Mac İçin Çıkardı"
 description: "OpenAI, Mac kullanıcılarının bilgisayarlarını sesli komutlarla yönetmesini sağlayan Skydive arayüzünü kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-15T09:50:56.122Z

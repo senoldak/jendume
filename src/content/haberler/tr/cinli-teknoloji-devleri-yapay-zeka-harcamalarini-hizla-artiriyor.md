@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çinli teknoloji devleri yapay zekâ harcamalarını hızla artırıyor"
+title: "Çinli Teknoloji Devleri Yapay Zekâ Harcamalarını Hızla Artırıyor"
 description: "Çin'in önde gelen teknoloji şirketleri yapay zekâ altyapısına milyarlarca dolar yatırırken, bu yatırımların gelir karşılığı oldukça düşük kalıyor."
 category: ekonomi
 date: 2026-11-21T17:50:54.453Z

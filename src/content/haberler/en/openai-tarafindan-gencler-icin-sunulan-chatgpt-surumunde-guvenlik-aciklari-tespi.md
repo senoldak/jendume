@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI teen-focused ChatGPT experience shows significant gaps in safety protections"
+title: "OpenAI Teen-Focused ChatGPT Experience Shows Significant Gaps in Safety Protections"
 description: "A new investigation reveals that OpenAI's teen-focused ChatGPT experience contains significant gaps in safety protections and parental alerts."
 category: perspektif
 date: 2026-10-17T05:50:56.104Z

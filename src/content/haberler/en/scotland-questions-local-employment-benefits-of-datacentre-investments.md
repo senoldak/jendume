@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Scotland questions local employment benefits of datacentre investments"
+title: "Scotland Questions Local Employment Benefits of Datacentre Investments"
 description: "A newly unearthed analysis reveals that massive investments in artificial intelligence infrastructure may generate fewer permanent jobs than anticipated."
 category: ekonomi
 date: 2026-12-09T07:50:53.347Z

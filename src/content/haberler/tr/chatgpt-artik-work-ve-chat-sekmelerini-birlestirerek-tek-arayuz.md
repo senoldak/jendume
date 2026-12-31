@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT artık Work ve Chat sekmelerini birleştirerek tek arayüz sunuyor"
+title: "ChatGPT Artık Work ve Chat Sekmelerini Birleştirerek Tek Arayüz Sunuyor"
 description: "OpenAI, kullanıcıların karmaşık görevler ve günlük sohbetler arasında geçiş yapmasını kolaylaştırmak için ayrı \"Work\" modunu ana sohbet ekranına entegre etti."
 category: yapay-zeka
 date: 2026-12-14T19:50:54.959Z

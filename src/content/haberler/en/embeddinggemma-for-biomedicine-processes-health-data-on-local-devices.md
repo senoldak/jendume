@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "EmbeddingGemma for Biomedicine processes health data on local devices"
+title: "EmbeddingGemma for Biomedicine Processes Health Data on Local Devices"
 description: "Google DeepMind has released an open-source model capable of securely processing health data on hospital servers or offline devices."
 category: bilim
 date: 2026-12-17T17:51:01.720Z

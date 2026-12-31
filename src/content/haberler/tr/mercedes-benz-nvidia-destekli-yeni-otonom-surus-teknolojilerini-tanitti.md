@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mercedes-Benz, Nvidia destekli yeni otonom sürüş teknolojilerini tanıttı"
+title: "Mercedes-Benz, Nvidia Destekli Yeni Otonom Sürüş Teknolojilerini Tanıttı"
 description: "Alman otomotiv devi Mercedes-Benz, Nvidia altyapısını kullanan iki gelişmiş sürüş destek sistemini kamuoyuna açıkladı."
 category: teknoloji
 date: 2026-11-17T05:50:51.498Z

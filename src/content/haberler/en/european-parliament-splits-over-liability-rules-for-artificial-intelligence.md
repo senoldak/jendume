@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European Parliament splits over liability rules for artificial intelligence"
+title: "European Parliament Splits over Liability Rules for Artificial Intelligence"
 description: "Centrist parties in the European Parliament divided over whether artificial intelligence companies should be held legally liable for harm caused by their models."
 category: dunya
 date: 2026-10-26T11:50:59.153Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sam Altman claims artificial intelligence has surpassed brightest human scientists"
+title: "Sam Altman Claims Artificial Intelligence Has Surpassed Brightest Human Scientists"
 description: "OpenAI CEO Sam Altman stated that artificial intelligence has mostly surpassed the cognitive abilities of the brightest human scientists."
 category: yapay-zeka
 date: 2026-11-03T19:50:55.983Z

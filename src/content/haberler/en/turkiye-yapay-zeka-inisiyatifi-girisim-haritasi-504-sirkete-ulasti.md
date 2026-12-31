@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Türkiye Yapay Zeka İnisiyatifi startup map reaches 504 companies"
+title: "Türkiye Yapay Zeka İnisiyatifi Startup Map Reaches 504 Companies"
 description: "Türkiye Yapay Zeka İnisiyatifi added 43 new startups to its map in the October update, bringing the total count to 504."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

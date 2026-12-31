@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla rolls out Full Self-Driving V15 software update"
+title: "Tesla Rolls Out Full Self-Driving V15 Software Update"
 description: "Tesla has started rolling out the V15 version of its Full Self-Driving system, bringing visual and safety enhancements."
 category: teknoloji
 date: 2026-11-22T03:50:52.079Z

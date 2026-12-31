@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ajan tabanlı RAG mimarisi klasik arama yöntemlerinin ötesine geçiyor"
+title: "Ajan Tabanlı RAG Mimarisi Klasik Arama Yöntemlerinin Ötesine Geçiyor"
 description: "Klasik RAG sistemlerinin tek seferlik arama sınırlamaları, akıl yürüten ajan tabanlı yapay zekâ mimarileriyle aşılıyor."
 category: teknoloji
 date: 2026-10-16T23:20:56.430Z

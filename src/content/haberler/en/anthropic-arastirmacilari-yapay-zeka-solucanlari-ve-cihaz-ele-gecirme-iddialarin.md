@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic researchers test self-replicating AI claims using TV boxes"
+title: "Anthropic Researchers Test Self-Replicating AI Claims Using TV Boxes"
 description: "An experiment by Anthropic researchers testing self-replicating AI models on TV boxes reveals that digital doom scenarios regarding AI worms are largely exaggerated."
 category: perspektif
 date: 2026-10-17T05:50:56.104Z

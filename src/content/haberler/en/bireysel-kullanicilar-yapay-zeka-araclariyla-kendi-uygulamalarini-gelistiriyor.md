@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Users are building custom apps with AI, challenging big tech"
+title: "Users Are Building Custom Apps with AI, Challenging Big Tech"
 description: "Individuals are increasingly using artificial intelligence to create their own custom software and clone existing apps, sparking new debates over copyright and digital boundaries."
 category: perspektif
 date: 2026-10-21T19:50:56.537Z

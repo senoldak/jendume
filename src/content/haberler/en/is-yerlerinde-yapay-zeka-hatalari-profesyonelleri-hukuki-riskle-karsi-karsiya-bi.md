@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workplace AI errors raise legal accountability concerns for professionals"
+title: "Workplace AI Errors Raise Legal Accountability Concerns for Professionals"
 description: "As workplace adoption of artificial intelligence surges, AI-generated errors and fabricated citations are leaving professionals and businesses legally liable for misleading outputs."
 category: perspektif
 date: 2026-10-17T11:50:53.524Z

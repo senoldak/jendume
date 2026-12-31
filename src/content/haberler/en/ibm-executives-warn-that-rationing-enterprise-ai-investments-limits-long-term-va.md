@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IBM executives warn that rationing enterprise AI investments limits long-term value"
+title: "IBM Executives Warn That Rationing Enterprise AI Investments Limits Long-Term Value"
 description: "IBM finance and operations leaders stress that enterprise AI strategies should focus on workflow redesign and value creation rather than just cost control."
 category: ekonomi
 date: 2026-12-02T17:50:59.325Z

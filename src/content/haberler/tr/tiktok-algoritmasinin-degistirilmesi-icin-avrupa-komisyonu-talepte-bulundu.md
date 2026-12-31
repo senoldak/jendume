@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TikTok algoritmasının değiştirilmesi için Avrupa Komisyonu talepte bulundu"
+title: "TikTok Algoritmasının Değiştirilmesi İçin Avrupa Komisyonu Talepte Bulundu"
 description: "Avrupa Komisyonu, TikTok'un öneri sisteminin çocukların ve hassas kullanıcıların ruh sağlığını olumsuz etkilediğini belirterek algoritmanın değiştirilmesini istedi."
 category: dunya
 date: 2026-11-08T11:50:50.079Z

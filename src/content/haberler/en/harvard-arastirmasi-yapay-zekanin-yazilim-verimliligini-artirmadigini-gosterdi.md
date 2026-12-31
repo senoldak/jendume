@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Harvard study finds AI coding assistants fail to boost overall productivity"
+title: "Harvard Study Finds AI Coding Assistants Fail to Boost Overall Productivity"
 description: "A recent Harvard study reveals that while AI coding assistants increase code volume, they create downstream bottlenecks in code review that prevent a corresponding increase in completed work."
 category: teknoloji
 date: 2026-10-22T15:51:01.964Z

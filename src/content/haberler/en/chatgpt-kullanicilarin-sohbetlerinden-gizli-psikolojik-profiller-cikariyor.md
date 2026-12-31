@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT builds hidden psychological profiles from user conversations"
+title: "ChatGPT Builds Hidden Psychological Profiles from User Conversations"
 description: "A new study reveals that ChatGPT's memory feature creates deep psychological profiles of users based on cues found within their chat history."
 category: yapay-zeka
 date: 2026-10-21T19:50:56.537Z

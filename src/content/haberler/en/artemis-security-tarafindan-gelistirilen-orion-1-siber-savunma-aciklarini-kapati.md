@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Artemis Security launches Orion-1 to strengthen corporate cyber defense"
+title: "Artemis Security Launches Orion-1 to Strengthen Corporate Cyber Defense"
 description: "US-based startup Artemis Security has introduced Orion-1, an autonomous model designed to investigate and respond to cyber attacks on corporate networks."
 category: teknoloji
 date: 2026-10-14T14:51:01.970Z

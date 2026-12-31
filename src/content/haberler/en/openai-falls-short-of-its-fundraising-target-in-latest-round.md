@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI falls short of its fundraising target in latest round"
+title: "OpenAI Falls Short of Its Fundraising Target in Latest Round"
 description: "OpenAI managed to raise less than half of its targeted 30 billion dollars, with its valuation settling at 1.25 trillion dollars."
 category: ekonomi
 date: 2026-11-02T21:51:01.149Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Artex adlı yapay zekâ aracı ABD devlet kurumlarına yönelik siber saldırılarda kullanıldı"
+title: "Artex Adlı Yapay Zekâ Aracı ABD Devlet Kurumlarına Yönelik Siber Saldırılarda Kullanıldı"
 description: "Çin bağlantılı bilgisayar korsanlarının, CIA ve FBI gibi kritik ABD devlet kurumlarının ağlarına sızmak için Artex adlı yapay zekâ destekli bir aracı kullandığı belirtiliyor."
 category: teknoloji
 date: 2026-12-06T15:50:49.140Z

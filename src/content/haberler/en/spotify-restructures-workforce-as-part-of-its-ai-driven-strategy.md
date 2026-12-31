@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Spotify restructures workforce as part of its AI-driven strategy"
+title: "Spotify Restructures Workforce as Part of Its AI-Driven Strategy"
 description: "Music streaming platform Spotify is reducing its workforce by 5% as it reshapes its operations to better align with its AI-focused business strategy."
 category: ekonomi
 date: 2026-12-09T15:51:06.574Z

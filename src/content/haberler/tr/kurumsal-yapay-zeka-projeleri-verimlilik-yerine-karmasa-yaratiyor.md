@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal yapay zekâ projeleri verimlilik yerine karmaşa yaratıyor"
+title: "Kurumsal Yapay Zekâ Projeleri Verimlilik Yerine Karmaşa Yaratıyor"
 description: "Şirketlerin yapay zekâ denemeleri, iş süreçlerini dönüştürmek yerine sadece yüzeysel bir meşguliyet görüntüsü oluşturuyor."
 category: perspektif
 date: 2026-11-19T07:50:52.701Z

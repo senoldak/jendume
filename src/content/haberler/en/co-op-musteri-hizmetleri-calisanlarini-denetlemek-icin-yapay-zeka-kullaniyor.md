@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Co-op deploys AI models to monitor customer service workers constantly"
+title: "Co-Op Deploys AI Models to Monitor Customer Service Workers Constantly"
 description: "Companies are increasingly using AI-powered surveillance tools to track workers' every move and evaluate customer interactions."
 category: perspektif
 date: 2026-10-18T13:50:58.594Z

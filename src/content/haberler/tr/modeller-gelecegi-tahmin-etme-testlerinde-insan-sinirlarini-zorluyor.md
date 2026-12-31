@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Modeller geleceği tahmin etme testlerinde insan sınırlarını zorluyor"
+title: "Modeller Geleceği Tahmin Etme Testlerinde İnsan Sınırlarını Zorluyor"
 description: "Araştırmacılar, yapay zekâ modellerinin veri analiz yeteneklerini kullanarak gelecekteki olayları tahmin etme becerilerini test ediyor."
 category: yapay-zeka
 date: 2026-10-28T19:51:35.120Z

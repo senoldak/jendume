@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Intuit rewires accounting education as AI shifts focus to advisory"
+title: "Intuit Rewires Accounting Education as AI Shifts Focus to Advisory"
 description: "As artificial intelligence streamlines financial tasks, Intuit launched the Accounting Futures program to prepare new graduates for client advisory roles."
 category: ekonomi
 date: 2026-10-28T07:51:31.580Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, yeni Siri yapay zekâ özelliklerine günlük kullanım sınırı getirdi"
+title: "Apple, Yeni Siri Yapay Zekâ Özelliklerine Günlük Kullanım Sınırı Getirdi"
 description: "Apple, iOS 27.3 güncellemesiyle gelişmiş yapay zekâ özelliklerine günlük kullanım kotası getirdi. Kullanıcılar bu sınırı aştıklarında, özellikleri kullanmaya devam etmek için ücretli abonelik planlarına geçmek zorunda kalacak."
 category: yapay-zeka
 date: 2026-12-16T13:50:52.356Z

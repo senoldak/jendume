@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, telif ihlali iddiasıyla Elvis Presley mirası tarafından dava edildi"
+title: "Anthropic, Telif İhlali İddiasıyla Elvis Presley Mirası Tarafından Dava Edildi"
 description: "Elvis Presley müzik kataloğunun sahipleri, yapay zekâ modellerini izinsiz eğittiği gerekçesiyle Anthropic'e 41 milyon dolarlık dava açtı."
 category: perspektif
 date: 2026-10-26T11:50:59.153Z

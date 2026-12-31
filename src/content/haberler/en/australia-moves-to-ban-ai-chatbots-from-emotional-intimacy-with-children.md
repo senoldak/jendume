@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australia moves to ban AI chatbots from emotional intimacy with children"
+title: "Australia Moves to Ban AI Chatbots from Emotional Intimacy with Children"
 description: "The Australian House of Representatives passed a digital duty of care bill that bars AI chatbots from building emotional intimacy with children."
 category: dunya
 date: 2026-10-28T19:51:35.120Z

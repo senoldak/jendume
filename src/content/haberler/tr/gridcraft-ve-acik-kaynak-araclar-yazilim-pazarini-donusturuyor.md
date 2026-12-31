@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GridCraft ve açık kaynak araçlar yazılım pazarını dönüştürüyor"
+title: "GridCraft ve Açık Kaynak Araçlar Yazılım Pazarını Dönüştürüyor"
 description: "Adobe ve Microsoft Office uygulamalarına ücretsiz ve açık kaynaklı alternatifler, yapay zeka ajanları kullanılarak geliştirildi."
 category: teknoloji
 date: 2026-10-18T09:50:55.409Z

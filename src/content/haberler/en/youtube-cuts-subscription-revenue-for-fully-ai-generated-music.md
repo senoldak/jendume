@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "YouTube cuts subscription revenue for fully AI-generated music"
+title: "YouTube Cuts Subscription Revenue for Fully AI-Generated Music"
 description: "YouTube is blocking fully AI-generated music from earning subscription revenue while introducing new tools for artists to detect and manage unauthorized voice clones."
 category: yapay-zeka
 date: 2026-12-05T03:50:49.798Z

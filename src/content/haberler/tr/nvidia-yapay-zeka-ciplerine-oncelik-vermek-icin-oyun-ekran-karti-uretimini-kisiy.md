@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, yapay zekâ çiplerine öncelik vermek için oyun ekran kartı üretimini kısıyor"
+title: "Nvidia, Yapay Zekâ Çiplerine Öncelik Vermek İçin Oyun Ekran Kartı Üretimini Kısıyor"
 description: "Nvidia, veri merkezlerine yönelik yapay zekâ hızlandırıcılarına olan yoğun talebi karşılamak amacıyla oyun odaklı ekran kartı sevkiyatlarını azaltma kararı aldı."
 category: ekonomi
 date: 2026-11-26T09:50:50.635Z

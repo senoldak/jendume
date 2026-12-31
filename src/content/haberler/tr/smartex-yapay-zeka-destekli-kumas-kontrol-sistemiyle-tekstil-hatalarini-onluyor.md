@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Smartex yapay zekâ destekli kumaş kontrol sistemiyle tekstil hatalarını önlüyor"
+title: "Smartex Yapay Zekâ Destekli Kumaş Kontrol Sistemiyle Tekstil Hatalarını Önlüyor"
 description: "iPod ve iPhone'un geliştirilmesinde rol oynayan Tony Fadell, yapay zekâ tabanlı tekstil kontrol girişimi Smartex'in yönetim kurulu başkanı oldu."
 category: teknoloji
 date: 2026-11-19T11:50:52.244Z

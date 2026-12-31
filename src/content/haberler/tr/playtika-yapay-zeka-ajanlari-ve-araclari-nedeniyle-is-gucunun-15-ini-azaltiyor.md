@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Playtika yapay zekâ ajanları ve araçları nedeniyle iş gücünün %15'ini azaltıyor"
+title: "Playtika Yapay Zekâ Ajanları ve Araçları Nedeniyle İş Gücünün %15'ini Azaltıyor"
 description: "İsrail merkezli mobil oyun şirketi Playtika, olgunlaşan yapay zekâ araçları ve ajanları gerekçesiyle çalışanlarının yaklaşık %15'ini işten çıkaracağını duyurdu."
 category: ekonomi
 date: 2026-12-02T19:50:58.025Z

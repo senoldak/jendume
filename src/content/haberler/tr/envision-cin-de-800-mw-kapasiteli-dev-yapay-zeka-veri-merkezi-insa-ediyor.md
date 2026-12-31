@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Envision Çin'de 800 MW kapasiteli dev yapay zekâ veri merkezi inşa ediyor"
+title: "Envision Çin'de 800 MW Kapasiteli Dev Yapay Zekâ Veri Merkezi İnşa Ediyor"
 description: "İç Moğolistan'da yükselen Galaxy AI kampüsü, yenilenebilir enerji odaklı altyapısı ve 800V güç sistemiyle ABD'nin en büyük projelerine rakip oluyor."
 category: teknoloji
 date: 2026-11-10T15:50:54.454Z

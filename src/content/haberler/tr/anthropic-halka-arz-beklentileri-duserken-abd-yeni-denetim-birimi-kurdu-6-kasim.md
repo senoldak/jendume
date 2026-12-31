@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz beklentileri düşerken ABD yeni denetim birimi kurdu · 6 Kasım, kapanış"
+title: "Anthropic Halka Arz Beklentileri Düşerken ABD Yeni Denetim Birimi Kurdu · 6 Kasım, Kapanış"
 description: "Anthropic'in piyasa değerleme beklentileri gerilerken, ABD Adalet Bakanlığı yapay zekâ teknolojilerini korumak için Süper Zekâ Görev Gücü'nü oluşturdu."
 category: ekonomi
 date: 2026-11-07T03:50:47.080Z

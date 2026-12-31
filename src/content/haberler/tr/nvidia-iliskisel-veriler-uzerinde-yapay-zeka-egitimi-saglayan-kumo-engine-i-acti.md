@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA, ilişkisel veriler üzerinde yapay zekâ eğitimi sağlayan Kumo Engine'i açtı"
+title: "NVIDIA, İlişkisel Veriler Üzerinde Yapay Zekâ Eğitimi Sağlayan Kumo Engine'i Açtı"
 description: "NVIDIA, büyük ölçekli veritabanlarında yapay zekâ modellerinin eğitimini hızlandıran açık kaynaklı Kumo Engine aracını duyurdu."
 category: teknoloji
 date: 2026-12-03T09:50:56.018Z

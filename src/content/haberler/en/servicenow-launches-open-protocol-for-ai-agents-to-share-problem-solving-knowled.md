@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ServiceNow launches open protocol for AI agents to share problem-solving knowledge"
+title: "ServiceNow Launches Open Protocol for AI Agents to Share Problem-Solving Knowledge"
 description: "ServiceNow has introduced an open-source protocol that allows AI agents and human teams to save and reuse successful problem-solving workflows across different tools."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

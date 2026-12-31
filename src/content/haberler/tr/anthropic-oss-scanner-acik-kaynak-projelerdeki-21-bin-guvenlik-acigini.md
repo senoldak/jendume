@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic OSS Scanner açık kaynak projelerdeki 21 bin güvenlik açığını yamalattı"
+title: "Anthropic OSS Scanner Açık Kaynak Projelerdeki 21 Bin Güvenlik Açığını Yamalattı"
 description: "Anthropic'in yapay zekâ destekli güvenlik aracı, açık kaynak kodlardaki binlerce güvenlik açığını tespit ederek geliştiricilerin bunları yamalamasını sağladı."
 category: yapay-zeka
 date: 2026-12-24T07:50:55.123Z

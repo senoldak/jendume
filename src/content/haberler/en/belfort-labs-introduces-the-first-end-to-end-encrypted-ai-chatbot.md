@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Belfort Labs introduces the first end-to-end encrypted AI chatbot"
+title: "Belfort Labs Introduces the First End-to-End Encrypted AI Chatbot"
 description: "Belgian startup Belfort Labs has launched a research preview of Bel-0, described as the first AI chatbot to use fully homomorphic encryption."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

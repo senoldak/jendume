@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, JUPITER süper bilgisayarında 104 kübitlik kuantum bilgisayar simüle etti"
+title: "Nvidia, JUPITER Süper Bilgisayarında 104 Kübitlik Kuantum Bilgisayar Simüle Etti"
 description: "Nvidia, Almanya’daki JUPITER süper bilgisayarını kullanarak hata düzeltebilen 104 kübitlik bir kuantum bilgisayarın en büyük tam simülasyonunu gerçekleştirdi."
 category: bilim
 date: 2026-10-21T09:50:57.022Z

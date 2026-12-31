@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches Rattle programming language for software verification"
+title: "Anthropic Launches Rattle Programming Language for Software Verification"
 description: "Anthropic has unveiled Rattle, a programming language designed to mathematically prove software correctness and achieve high compilation speeds."
 category: teknoloji
 date: 2026-12-19T13:51:14.248Z

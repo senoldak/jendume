@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robotlar taklit yerine simülasyonla deneme yanılma yoluyla öğreniyor"
+title: "Robotlar Taklit Yerine Simülasyonla Deneme Yanılma Yoluyla Öğreniyor"
 description: "Robotların insan hareketlerini taklit ederek öğrenme dönemi kapanıyor; simülasyon ortamında yapılan milyonlarca deneme, makinelerin hata payını düşürerek başarı oranını artırıyor."
 category: yapay-zeka
 date: 2026-12-15T09:50:56.122Z

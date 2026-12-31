@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic valuation expectations drop as US launches new oversight unit · 6 November, closing"
+title: "Anthropic Valuation Expectations Drop as US Launches New Oversight Unit · 6 November, Closing"
 description: "Anthropic faces lowered valuation expectations, while the US Department of Justice launches a new oversight task force to protect super intelligence technologies."
 category: ekonomi
 date: 2026-11-07T03:50:47.080Z

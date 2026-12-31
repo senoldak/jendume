@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Maaş dengeleri yapay zekâ becerileriyle yeniden şekilleniyor"
+title: "Maaş Dengeleri Yapay Zekâ Becerileriyle Yeniden Şekilleniyor"
 description: "Kolay İK ve PwC verilerine göre, yapay zekâ becerisi gerektiren pozisyonlar standart işlere kıyasla çok daha yüksek gelir vadediyor."
 category: ekonomi
 date: 2026-10-15T08:50:57.022Z

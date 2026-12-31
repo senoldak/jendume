@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Subquadratic, 4 milyon token bağlam penceresine sahip Savant modelini duyurdu"
+title: "Subquadratic, 4 Milyon Token Bağlam Penceresine Sahip Savant Modelini Duyurdu"
 description: "Subquadratic Inc., uzun süreli görevler yürüten yapay zekâ ajanları için düşük maliyetli ve geniş bağlam penceresi sunan Savant modelini duyurdu."
 category: teknoloji
 date: 2026-12-02T17:50:59.325Z

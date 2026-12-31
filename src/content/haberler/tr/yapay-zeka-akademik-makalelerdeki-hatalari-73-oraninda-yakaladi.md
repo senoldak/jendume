@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sakana’nın inceleme sistemi makale hatalarının %73’ünü yakaladı"
+title: "Sakana’nın İnceleme Sistemi Makale Hatalarının %73’ünü Yakaladı"
 description: "Sakana AI tarafından geliştirilen çok katmanlı yapay zekâ inceleme sistemi, bilimsel makalelerdeki temel iddia hatalarını yüksek başarıyla tespit ediyor."
 category: bilim
 date: 2026-10-13T10:50:39.807Z

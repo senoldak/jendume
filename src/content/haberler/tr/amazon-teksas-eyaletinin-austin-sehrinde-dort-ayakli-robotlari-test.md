@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Teksas eyaletinin Austin şehrinde dört ayaklı robotları test ediyor"
+title: "Amazon Teksas Eyaletinin Austin Şehrinde Dört Ayaklı Robotları Test Ediyor"
 description: "Amazon, mart ayında bünyesine kattığı Rivr şirketinin geliştirdiği dört ayaklı teslimat robotlarıyla Austin şehrinde saha testlerine başladı."
 category: teknoloji
 date: 2026-12-13T09:50:51.262Z

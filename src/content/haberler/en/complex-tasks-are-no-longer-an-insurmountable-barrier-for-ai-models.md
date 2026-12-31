@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Complex tasks are no longer an insurmountable barrier for AI models"
+title: "Complex Tasks Are No Longer an Insurmountable Barrier for AI Models"
 description: "AI models are advancing rapidly in complex areas like judgment and strategic thinking, moving beyond simple math to manage long-term, professional projects."
 category: yapay-zeka
 date: 2026-12-13T13:50:52.055Z

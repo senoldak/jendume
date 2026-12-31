@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA halts AI server shipments to Southeast Asia"
+title: "NVIDIA Halts AI Server Shipments to Southeast Asia"
 description: "NVIDIA has reportedly stopped AI server hardware shipments to Malaysia, Singapore, Thailand, and Indonesia following tightening US export controls."
 category: ekonomi
 date: 2026-11-26T19:50:52.846Z

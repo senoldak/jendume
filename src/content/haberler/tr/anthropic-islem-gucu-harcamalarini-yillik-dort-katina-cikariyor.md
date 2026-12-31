@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, işlem gücü harcamalarını yıllık dört katına çıkarıyor"
+title: "Anthropic, İşlem Gücü Harcamalarını Yıllık Dört Katına Çıkarıyor"
 description: "Yapay zekâ modellerini eğitmek için gereken devasa işlem gücü yatırımları, Anthropic ve OpenAI arasındaki rekabeti yeni bir boyuta taşıyor."
 category: ekonomi
 date: 2026-11-18T21:50:51.394Z

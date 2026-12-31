@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Indonesia's AI copyright bill faces opposition from major tech platforms"
+title: "Indonesia's AI Copyright Bill Faces Opposition from Major Tech Platforms"
 description: "Proposed legislation in Indonesia aims to mandate that digital platforms compensate publishers for news content and establishes new rules for AI usage."
 category: dunya
 date: 2026-11-11T15:50:50.732Z

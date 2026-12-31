@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT, Chat ve Work kullanım limitlerini tek bir havuzda birleştiriyor"
+title: "ChatGPT, Chat ve Work Kullanım Limitlerini Tek Bir Havuzda Birleştiriyor"
 description: "OpenAI, abonelik planlarındaki Chat ve Work özelliklerinin kullanım limitlerini birleştirerek tek bir kota sistemine geçiş yapıyor. Bu değişiklik, yoğun kullanıcıların limitlerine daha erken ulaşabileceği anlamına geliyor."
 category: yapay-zeka
 date: 2026-11-25T21:50:52.366Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Niantic Spatial, dünyayı gerçeğe en yakın şekilde haritalayan Vega modelini tanıttı"
+title: "Niantic Spatial, Dünyayı Gerçeğe En Yakın Şekilde Haritalayan Vega Modelini Tanıttı"
 description: "Pokémon Go'nun geliştiricilerinden doğan Niantic Spatial, fiziksel dünyayı yüksek doğrulukla dijital ortama aktaran Vega adlı yeni yapay zekâ modelini duyurdu."
 category: teknoloji
 date: 2026-12-08T17:50:53.505Z

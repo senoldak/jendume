@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sam Altman yapay zekânın en zeki bilim insanlarını geride bıraktığını açıkladı"
+title: "Sam Altman Yapay Zekânın En Zeki Bilim İnsanlarını Geride Bıraktığını Açıkladı"
 description: "OpenAI Yöneticisi Sam Altman, yapay zekânın artık en parlak insan bilim insanlarından çoğunlukla daha akıllı olduğunu belirtti."
 category: yapay-zeka
 date: 2026-11-03T19:50:55.983Z

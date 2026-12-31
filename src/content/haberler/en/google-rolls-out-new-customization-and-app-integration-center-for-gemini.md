@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google rolls out new customization and app integration center for Gemini"
+title: "Google Rolls Out New Customization and App Integration Center for Gemini"
 description: "Google has launched a new Customize hub for Gemini, bringing together personal skills and connected apps to streamline user preferences and workflows."
 category: teknoloji
 date: 2026-10-26T15:51:37.096Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kardi Ai secures Series A funding for AI-powered ECG monitoring"
+title: "Kardi Ai Secures Series A Funding for AI-Powered ECG Monitoring"
 description: "Czech healthtech startup Kardi Ai has closed a Series A funding round to expand its AI-driven long-term cardiac rhythm monitoring system."
 category: bilim
 date: 2026-11-11T11:50:51.918Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Neuralink receives FDA approval for its first clinical trial of a brain implant in ALS patients"
+title: "Neuralink Receives FDA Approval for Its First Clinical Trial of a Brain Implant in ALS Patients"
 description: "Neuralink has secured FDA authorization to launch its first clinical trial for the LINK brain-computer interface in patients with ALS."
 category: bilim
 date: 2026-11-26T07:50:49.479Z

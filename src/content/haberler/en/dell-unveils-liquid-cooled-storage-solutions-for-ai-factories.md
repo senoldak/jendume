@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dell unveils liquid-cooled storage solutions for AI factories"
+title: "Dell Unveils Liquid-Cooled Storage Solutions for AI Factories"
 description: "Addressing the growing data processing and cooling needs of AI systems, Dell has introduced fully liquid-cooled storage units."
 category: teknoloji
 date: 2026-11-18T07:51:00.288Z

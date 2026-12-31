@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Shopify launches Shell app powered by AI agents for merchants"
+title: "Shopify Launches Shell App Powered by AI Agents for Merchants"
 description: "Shopify introduced Shell, an experimental application where a team of artificial intelligence agents generates custom digital solutions for online stores."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

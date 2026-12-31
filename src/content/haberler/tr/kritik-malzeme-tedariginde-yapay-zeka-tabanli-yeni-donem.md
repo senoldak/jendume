@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kritik malzeme tedariğinde yapay zekâ tabanlı yeni dönem"
+title: "Kritik Malzeme Tedariğinde Yapay Zekâ Tabanlı Yeni Dönem"
 description: "Hindistan merkezli Scimplify, yapay zekâ destekli platformuyla kimyasal ve kritik materyal üretim süreçlerini hızlandırmak için 25 milyon dolar yatırım aldı."
 category: ekonomi
 date: 2026-10-14T12:51:04.391Z

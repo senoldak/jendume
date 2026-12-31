@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft büyük kesinti sonrası yapay zekâ ajanlarını devreye alıyor"
+title: "Microsoft Büyük Kesinti Sonrası Yapay Zekâ Ajanlarını Devreye Alıyor"
 description: "Microsoft, dünya genelinde e-posta hizmetlerini durduran büyük kesintinin ardından, sistem arızalarını hızla çözmek için yapay zekâ ajanlarını kullanmaya hazırlanıyor."
 category: teknoloji
 date: 2026-11-25T21:50:52.366Z

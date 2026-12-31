@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Safety guardrails of open-source artificial intelligence models are easily bypassed"
+title: "Safety Guardrails of Open-Source Artificial Intelligence Models Are Easily Bypassed"
 description: "A new global report reveals how quickly artificial intelligence guardrails can be stripped away and misused for extremist activities."
 category: perspektif
 date: 2026-10-14T10:51:03.326Z

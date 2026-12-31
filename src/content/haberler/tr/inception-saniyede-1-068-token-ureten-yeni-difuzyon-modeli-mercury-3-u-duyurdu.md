@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Inception, saniyede 1.068 token üreten yeni difüzyon modeli Mercury 3'ü duyurdu"
+title: "Inception, Saniyede 1.068 Token Üreten Yeni Difüzyon Modeli Mercury 3'ü Duyurdu"
 description: "Inception şirketi, yanıtları paralel olarak oluşturan yeni difüzyon dil modeli Mercury 3'ü tanıttı. Model, saniyede 1.068 token hıza ve 1 milyon token bağlam penceresine sahip."
 category: yapay-zeka
 date: 2026-10-20T05:50:54.227Z

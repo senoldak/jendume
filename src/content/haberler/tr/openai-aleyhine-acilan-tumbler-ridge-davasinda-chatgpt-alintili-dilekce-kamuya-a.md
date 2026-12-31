@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI aleyhine açılan Tumbler Ridge davasında ChatGPT alıntılı dilekçe kamuya açıldı"
+title: "OpenAI Aleyhine Açılan Tumbler Ridge Davasında ChatGPT Alıntılı Dilekçe Kamuya Açıldı"
 description: "Kanada'daki okul saldırısının ardından açılan davada, ChatGPT görüşmelerinden alıntılar içeren güncellenmiş dilekçe mahkemeye sunuldu."
 category: perspektif
 date: 2026-12-10T07:50:51.561Z

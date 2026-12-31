@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Enterprise IT moves toward autonomous operations with AI observability"
+title: "Enterprise IT Moves Toward Autonomous Operations with AI Observability"
 description: "Recent advancements showcased at the LogicMonitor Elevate event highlight how AI-driven observability and autonomous IT are transforming enterprise infrastructure management."
 category: teknoloji
 date: 2026-10-16T00:51:14.401Z

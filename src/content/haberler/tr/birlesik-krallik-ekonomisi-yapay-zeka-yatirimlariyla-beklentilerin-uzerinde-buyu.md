@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşik Krallık ekonomisi yapay zekâ yatırımlarıyla beklentilerin üzerinde büyüdü"
+title: "Birleşik Krallık Ekonomisi Yapay Zekâ Yatırımlarıyla Beklentilerin Üzerinde Büyüdü"
 description: "Yapay zekâ odaklı veri merkezi yatırımları ve bilişim sektörü, Birleşik Krallık ekonomisinin son iki buçuk yılın en hızlı büyümesini kaydetmesini sağladı."
 category: ekonomi
 date: 2026-11-12T13:50:50.442Z

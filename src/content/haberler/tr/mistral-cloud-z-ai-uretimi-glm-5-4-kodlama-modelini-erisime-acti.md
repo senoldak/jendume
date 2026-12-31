@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral Cloud, Z.ai üretimi GLM-5.4 kodlama modelini erişime açtı"
+title: "Mistral Cloud, Z.ai Üretimi GLM-5.4 Kodlama Modelini Erişime Açtı"
 description: "Z.ai tarafından geliştirilen yeni amiral gemisi GLM-5.4 yapay zekâ modeli, duyurulduğu ilk gün Mistral Cloud platformunda kullanıma sunuldu."
 category: yapay-zeka
 date: 2026-12-02T17:50:59.325Z

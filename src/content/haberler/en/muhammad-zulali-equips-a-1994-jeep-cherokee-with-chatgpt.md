@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Muhammad Zulali equips a 1994 Jeep Cherokee with ChatGPT"
+title: "Muhammad Zulali Equips a 1994 Jeep Cherokee with ChatGPT"
 description: "YouTuber Muhammad Zulali has transformed a vintage 1994 Jeep Cherokee into an AI-powered vehicle."
 category: teknoloji
 date: 2026-12-04T13:51:00.051Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT Professor Paris Smaragdis develops artificial intelligence systems that enable machines to hear and understand sound"
+title: "MIT Professor Paris Smaragdis Develops Artificial Intelligence Systems That Enable Machines to Hear and Understand Sound"
 description: "MIT Professor Paris Smaragdis is developing technologies using artificial intelligence and machine learning to help machines hear and understand sounds even better than humans."
 category: bilim
 date: 2026-10-28T05:51:31.027Z

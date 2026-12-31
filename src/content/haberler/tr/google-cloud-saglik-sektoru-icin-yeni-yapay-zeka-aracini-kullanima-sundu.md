@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Cloud sağlık sektörü için yeni yapay zekâ aracını kullanıma sundu"
+title: "Google Cloud Sağlık Sektörü İçin Yeni Yapay Zekâ Aracını Kullanıma Sundu"
 description: "Google Cloud, hastanelerin idari yükünü hafifletmek için hasta kayıtları ve sigorta sistemleriyle entegre çalışan yeni yapay zekâ ajanını tanıttı."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

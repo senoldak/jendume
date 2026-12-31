@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "xAI Mississippi'deki veri merkezi yakınındaki evleri satın alıyor"
+title: "xAI Mississippi'deki Veri Merkezi Yakınındaki Evleri Satın Alıyor"
 description: "Elon Musk'ın şirketi xAI, Mississippi Southaven'daki güç santrali yakınındaki evleri satın almak için teklif sunarken, ev sahiplerinden gürültü davasından vazgeçmelerini istiyor."
 category: teknoloji
 date: 2026-10-30T15:51:54.513Z

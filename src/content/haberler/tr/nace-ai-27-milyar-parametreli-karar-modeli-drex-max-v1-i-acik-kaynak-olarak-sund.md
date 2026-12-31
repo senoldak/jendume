@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nace AI, 27 milyar parametreli karar modeli Drex Max v1'i açık kaynak olarak sundu"
+title: "Nace AI, 27 Milyar Parametreli Karar Modeli Drex Max v1'i Açık Kaynak Olarak Sundu"
 description: "Nace AI, yerel cihazlarda çalışabilen ve karmaşık karar süreçlerini yönetebilen yeni modeli Drex Max v1'i erişime açtı."
 category: teknoloji
 date: 2026-11-01T09:51:00.812Z

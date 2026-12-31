@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US data centers threaten 15 years of emission reductions"
+title: "US Data Centers Threaten 15 Years of Emission Reductions"
 description: "New data centers and AI projects in the United States are projected to drive a massive surge in greenhouse gas emissions."
 category: teknoloji
 date: 2026-11-01T17:50:58.361Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tedarik zincirindeki güvenlik açıkları şirketleri tehdit ediyor"
+title: "Tedarik Zincirindeki Güvenlik Açıkları Şirketleri Tehdit Ediyor"
 description: "Şirketlerin kullandığı yapay zekâ araçları, temel güvenlik standartlarını karşılamakta zorlanıyor ve dijital tedarik zincirinde ciddi riskler oluşturuyor."
 category: perspektif
 date: 2026-11-10T13:50:53.026Z

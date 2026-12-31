@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Germany softens climate rules for AI data centers to spur growth"
+title: "Germany Softens Climate Rules for AI Data Centers to Spur Growth"
 description: "The German government has eased mandatory waste heat recycling rules for data centers to make it easier to build crucial AI infrastructure."
 category: dunya
 date: 2026-10-21T09:50:57.022Z

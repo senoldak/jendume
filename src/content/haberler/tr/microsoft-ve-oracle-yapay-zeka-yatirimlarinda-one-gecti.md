@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft ve Oracle yapay zekâ yatırımlarında öne geçti"
+title: "Microsoft ve Oracle Yapay Zekâ Yatırımlarında Öne Geçti"
 description: "Yapay zekâ yatırımları teknoloji devlerinin bütçelerini zorlarken, Microsoft ve Oracle güçlü nakit akışlarıyla piyasada öne çıktı."
 category: ekonomi
 date: 2026-10-29T05:51:56.332Z

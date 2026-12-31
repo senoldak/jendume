@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Optical computing emerges as a potential solution to AI energy demands"
+title: "Optical Computing Emerges as a Potential Solution to AI Energy Demands"
 description: "Researchers are turning to optical computing to replace traditional electronic circuits, aiming to drastically reduce the energy consumption of data centers."
 category: teknoloji
 date: 2026-11-18T07:51:00.288Z

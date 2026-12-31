@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Intuit ve OpenAI karmaşık iş akışları için NightFalcon'ı duyurdu"
+title: "Intuit ve OpenAI Karmaşık İş Akışları İçin NightFalcon'ı Duyurdu"
 description: "Intuit ve OpenAI, karmaşık iş akışlarındaki güvenlik açıklarını yapay zekâ ajanlarıyla tespit eden NightFalcon sistemini açık kaynaklı olarak yayımladı."
 category: teknoloji
 date: 2026-12-03T15:50:54.967Z

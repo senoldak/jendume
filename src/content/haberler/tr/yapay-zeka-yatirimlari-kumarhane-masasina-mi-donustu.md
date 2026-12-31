@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Broadcom CEO’sunun kumarhane benzetmesi çip hisselerini sarstı"
+title: "Broadcom CEO’sunun Kumarhane Benzetmesi Çip Hisselerini Sarstı"
 description: "Broadcom CEO'sunun yapay zekâ yatırımlarını kumarhaneye benzetmesi ve Çinli rakip CXMT'nin çip teknolojisindeki ilerlemeleri küresel piyasalarda çip hisselerini sarstı."
 category: ekonomi
 date: 2026-10-13T08:50:26.774Z

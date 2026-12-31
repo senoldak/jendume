@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google faces class-action lawsuit from US parents over school AI"
+title: "Google Faces Class-Action Lawsuit from US Parents over School AI"
 description: "Parents from eight states filed a federal class-action lawsuit demanding the removal of Google's Gemini AI technology from school products."
 category: perspektif
 date: 2026-12-02T03:51:01.226Z

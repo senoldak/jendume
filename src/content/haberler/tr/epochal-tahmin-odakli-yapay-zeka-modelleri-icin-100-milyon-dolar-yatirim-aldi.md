@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Epochal, tahmin odaklı yapay zekâ modelleri için 100 milyon dolar yatırım aldı"
+title: "Epochal, Tahmin Odaklı Yapay Zekâ Modelleri İçin 100 Milyon Dolar Yatırım Aldı"
 description: "Eski xAI kurucuları tarafından kurulan Epochal, yapay zekâ modellerinin 30 yıllık geçmiş verilerle eğitilmesini sağlayan yeni bulut platformunu tanıttı."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

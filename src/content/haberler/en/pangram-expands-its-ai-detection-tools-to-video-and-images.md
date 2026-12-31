@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pangram expands its AI detection tools to video and images"
+title: "Pangram Expands Its AI Detection Tools to Video and Images"
 description: "Known for AI text detection, Pangram has released new tools capable of flagging AI-generated images and videos."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

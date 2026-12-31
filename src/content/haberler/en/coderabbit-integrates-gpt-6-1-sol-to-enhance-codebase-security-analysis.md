@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CodeRabbit integrates GPT-6.1 Sol to enhance codebase security analysis"
+title: "CodeRabbit Integrates GPT-6.1 Sol to Enhance Codebase Security Analysis"
 description: "CodeRabbit is utilizing GPT-6.1 Sol as the primary model for its security agent to improve vulnerability detection across complex codebases."
 category: teknoloji
 date: 2026-10-26T21:50:59.976Z

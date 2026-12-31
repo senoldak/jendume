@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic faces rising compute costs ahead of IPO"
+title: "Anthropic Faces Rising Compute Costs Ahead of IPO"
 description: "Anthropic's latest financial filing reveals rising compute costs relative to revenue as the company scales its infrastructure ahead of a major IPO."
 category: ekonomi
 date: 2026-11-05T15:50:54.353Z

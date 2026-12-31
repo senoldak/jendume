@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, halka arz öncesi maliyet baskısıyla karşı karşıya"
+title: "Anthropic, Halka Arz Öncesi Maliyet Baskısıyla Karşı Karşıya"
 description: "Anthropic'in son finansal raporu, şirketin işlem gücü maliyetlerinin gelirlerine oranla arttığını ve devasa altyapı yatırımlarının sürdüğünü ortaya koyuyor."
 category: ekonomi
 date: 2026-11-05T15:50:54.353Z

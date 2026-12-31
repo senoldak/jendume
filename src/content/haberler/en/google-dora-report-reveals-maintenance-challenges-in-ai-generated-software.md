@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DORA report reveals maintenance challenges in AI-generated software"
+title: "Google DORA Report Reveals Maintenance Challenges in AI-Generated Software"
 description: "While AI coding tools speed up software creation, they reduce overall system stability. Companies are now turning to autonomous remediation tools to manage the operational load."
 category: teknoloji
 date: 2026-11-15T11:50:52.681Z

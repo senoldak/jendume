@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Suno, müzik parçaları için görsel ve video oluşturma aracını kullanıma sundu"
+title: "Suno, Müzik Parçaları İçin Görsel ve Video Oluşturma Aracını Kullanıma Sundu"
 description: "Suno, kullanıcıların şarkılarıyla uyumlu 15 saniyelik videolar ve görseller oluşturmasını sağlayan \"Visuals\" aracını tanıttı."
 category: yapay-zeka
 date: 2026-11-18T07:51:00.288Z

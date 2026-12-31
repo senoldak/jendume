@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Artcraft ekibi Claude yardımıyla Adobe uygulamalarının açık kaynaklı kopyalarını geliştirdi"
+title: "Artcraft Ekibi Claude Yardımıyla Adobe Uygulamalarının Açık Kaynaklı Kopyalarını Geliştirdi"
 description: "Yazılımcılar, yapay zekâ araçlarını kullanarak popüler yazılımların ücretsiz ve açık kaynaklı alternatiflerini oluşturuyor. Bu durum, telif hakları ve yazılım abonelik modelleri üzerine yoğun tartışmaları beraberinde getiriyor."
 category: teknoloji
 date: 2026-11-01T15:50:57.935Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Universal Cart alışveriş aracı ABD’de kullanıma açıldı"
+title: "Universal Cart Alışveriş Aracı ABD’de Kullanıma Açıldı"
 description: "Google’ın arama ve Gemini uygulaması üzerinden ürünleri tek bir yerde toplamaya ve takip etmeye olanak tanıyan Universal Cart aracı ABD'deki kullanıcıların erişimine sunuldu."
 category: teknoloji
 date: 2026-10-15T14:51:08.933Z

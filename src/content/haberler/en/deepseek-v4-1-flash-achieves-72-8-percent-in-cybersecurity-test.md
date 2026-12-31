@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Deepseek V4.1 Flash achieves 72.8 percent in cybersecurity test"
+title: "Deepseek V4.1 Flash Achieves 72.8 Percent in Cybersecurity Test"
 description: "Deepseek V4.1 Flash successfully completed 72.8 percent of targets in Vals AI's CyberOffense test, standing out with its low running cost."
 category: teknoloji
 date: 2026-11-08T05:50:50.766Z

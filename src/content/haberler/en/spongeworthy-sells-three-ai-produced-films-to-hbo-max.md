@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Spongeworthy sells three AI-produced films to HBO Max"
+title: "Spongeworthy Sells Three AI-Produced Films to HBO Max"
 description: "Istanbul-based studio Spongeworthy has licensed three films created entirely with generative AI tools to the HBO Max platform."
 category: yapay-zeka
 date: 2026-12-14T17:50:54.497Z

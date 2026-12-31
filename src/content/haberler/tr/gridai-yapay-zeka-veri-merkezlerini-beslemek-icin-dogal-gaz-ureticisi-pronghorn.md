@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GridAI, yapay zekâ veri merkezlerini beslemek için doğal gaz üreticisi Pronghorn'u satın alıyor"
+title: "GridAI, Yapay Zekâ Veri Merkezlerini Beslemek İçin Doğal Gaz Üreticisi Pronghorn'u Satın Alıyor"
 description: "GridAI Technologies, yapay zekâ veri merkezlerine elektrik sağlamak amacıyla Wyoming merkezli doğal gaz üreticisi Pronghorn Resources'ı satın alma kararı aldı."
 category: ekonomi
 date: 2026-11-13T17:50:54.274Z

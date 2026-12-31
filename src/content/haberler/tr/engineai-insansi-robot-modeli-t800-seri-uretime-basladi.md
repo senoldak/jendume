@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "EngineAI insansı robot modeli T800 seri üretime başladı"
+title: "EngineAI İnsansı Robot Modeli T800 Seri Üretime Başladı"
 description: "Çin merkezli robotik girişimi EngineAI, 1,73 metre boyundaki T800 insansı robotunun seri üretimine 16 Aralık 2026 tarihinde başladı."
 category: teknoloji
 date: 2026-12-20T11:50:54.223Z

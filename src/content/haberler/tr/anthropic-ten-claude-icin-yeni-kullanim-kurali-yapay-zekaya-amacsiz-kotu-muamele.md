@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic’ten Claude için yeni kullanım kuralı: Yapay zekâya amaçsız kötü muamele yasaklandı"
+title: "Anthropic’ten Claude İçin Yeni Kullanım Kuralı: Yapay Zekâya Amaçsız Kötü Muamele Yasaklandı"
 description: "Anthropic, seçim müdahalesi ve gözetim kısıtlamalarını genişletirken, sohbet botuna yönelik sürekli ve nedensiz saldırgan davranışları da kullanım politikasına ekledi."
 category: yapay-zeka
 date: 2026-10-10T18:00:00Z
@@ -15,7 +15,7 @@ Yapay zekâ laboratuvarı Anthropic, asistanı Claude için geçerli olan kullan
 
 Güncellemenin en dikkat çekici maddesini ise kullanıcıların yapay zekâ modeliyle kurduğu iletişim biçimi oluşturdu. Şirket, Claude’a yönelik “sürekli ve gereksiz şekilde saldırgan ya da acımasız davranışları” açıkça kullanım ihlali kapsamına aldı.
 
-## Hangi durumlar kapsam dışında?
+## Hangi Durumlar Kapsam Dışında?
 
 Anthropic, bu kuralın günlük iş stresinden kaynaklanan anlık tepkileri, modelin verdiği yanıtlara itiraz edilmesini, karanlık temalı edebi ve yaratıcı çalışmaları ya da güvenlik araştırmalarını kapsamadığını özellikle belirtiyor. Düzenleme yalnızca ortada hiçbir amaç yokken modele tekrar tekrar kötü muamele edilen uç durumları hedefliyor.
 

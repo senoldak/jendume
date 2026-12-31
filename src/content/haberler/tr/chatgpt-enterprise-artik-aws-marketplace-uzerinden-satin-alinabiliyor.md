@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT Enterprise artık AWS Marketplace üzerinden satın alınabiliyor"
+title: "ChatGPT Enterprise Artık AWS Marketplace Üzerinden Satın Alınabiliyor"
 description: "OpenAI, kurumsal yapay zekâ çözümünü AWS Marketplace'e taşıyarak şirketlerin mevcut bulut altyapıları üzerinden kolayca erişim sağlamasına olanak tanıdı."
 category: ekonomi
 date: 2026-11-09T19:50:52.824Z

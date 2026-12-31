@@ -4,7 +4,7 @@ uretim: ajan
 yaziTuru: analiz
 lang: en
 esId: "isin-gelecegi-turkiye"
-title: "Large employers in Türkiye give climate regulation twice the global average weight; the sample is small"
+title: "Large Employers in Türkiye Give Climate Regulation Twice the Global Average Weight; the Sample Is Small"
 description: "In the Türkiye profile of the World Economic Forum's Future of Jobs Report 2027, employers view growth more positively than the global average and voice less concern about human capital. The report does not give Türkiye's number of respondents."
 category: ekonomi
 dizi:
@@ -24,7 +24,7 @@ The Türkiye profile in the World Economic Forum's (WEF) Future of Jobs Report 2
 
 Taking these differences seriously requires knowing how small a sample the profile comes from. The employers in the survey are all large companies, and the report does not say how many companies in Türkiye responded.
 
-## Whose expectations are these?
+## Whose Expectations Are These?
 
 The profile rests on the WEF's Future of Jobs Survey, carried out between May and September 2026. Only companies with 500 or more employees worldwide could take part, so small businesses and the informal sector are outside the scope. The figures are employers' expectations and are not counted as a forecast. Most of the percentages in the profile show the share of employers who gave a particular answer to the question concerned, and not the share of workers.
 
@@ -32,7 +32,7 @@ Economy profiles are built from employers operating in that economy. A company c
 
 On the sample, the only information we have is that at least 20 responses are required before an economy's results are published. Türkiye's actual number of responses is in neither the profile nor the methodology annex. If the number is close to the threshold, a single employer's answer is worth about 5 points, and a difference of a few points cannot be treated as a firm distinction. No figure in this article relies on that number.
 
-## Comparison with the global average
+## Comparison with the Global Average
 
 The table below collects the comparisons that can be read as text in the Türkiye profile. Global values come from the profile itself, the key findings and Chapter 5; the difference column is the gap in percentage points between the two values.
 
@@ -58,7 +58,7 @@ The remaining indicators are close to the global average. AI literacy is the ski
 
 The need for training is also close to the global picture. The Türkiye profile splits a representative group of 100 workers into four clusters: 40 will need no training, 30 will be upskilled in their current role, 18 will be upskilled and redeployed, and 12 are unlikely to be upskilled. Globally the same split is 36, 31, 19 and 14.
 
-## Six roles most often chosen by employers
+## Six Roles Most Often Chosen by Employers
 
 The profile gives the six roles most often selected by employers in Türkiye and each role's net growth. The value is calculated from the answers of employers who selected that role, and role-level metrics are published only when they meet statistical criteria. The report does not show how many employers selected each role.
 
@@ -73,17 +73,17 @@ The profile gives the six roles most often selected by employers in Türkiye and
 
 For all six roles, Türkiye and the world point the same way: AI specialists and factory workers grow, while clerical and accounting work shrinks. The Türkiye value for AI specialists is more than twice the global one, but because the number of employers who selected the role is unknown, it is impossible to say how much of this gap comes from the sample. The profile does not show the unit of these values on the chart; the methodology annex defines net growth as a percentage.
 
-## No comparison between Türkiye and a region
+## No Comparison Between Türkiye and a Region
 
 The report's region profiles cover employers headquartered in the region, while economy profiles cover employers operating in the economy. The two samples are built differently, and the region profile pages contain no statement that ties Türkiye by name to a region, so Türkiye is not compared with a region here.
 
-## How much should these figures be trusted?
+## How Much Should These Figures Be Trusted?
 
 In a small sample, large differences show a direction but do not give a firm result. For this reason the article highlights only the gaps in climate regulation, public education and the human-capital constraint; the smaller ones appear only in the table. Because the sample is limited to companies with 500 or more employees, the profile does not reflect the view of all employers in Türkiye, and workers' own expectations are not in the survey.
 
 The five articles in the series looked at different layers of the same survey: the calculation of job counts, the shrinking and growing occupations, how narrow the path from one job to another is, and finally the Türkiye profile. The same frame applies to all of them: the figures are large employers' expectations, and the report does not present them as a forecast.
 
-## How we read it
+## How We Read It
 
 - The Türkiye figures are from the Türkiye economy profile in the WEF's Future of Jobs Report 2027 (pp. 217–218). From the profile's charts, only values readable as text were used. The rankings of skill, policy and strategy lists and the chart-only part of the global values are therefore left out.
 - Global values come from the profile text, the key findings (pp. 6–7) and the Chapter 5 public-policy paragraphs (p. 90). The 60% of employers choosing AI globally comes from Chapter 1 (p. 12).

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Chapman Üniversitesi anketi yapay zekâ korkusunun yeni boyutunu ortaya koydu"
+title: "Chapman Üniversitesi Anketi Yapay Zekâ Korkusunun Yeni Boyutunu Ortaya Koydu"
 description: "Chapman Üniversitesi'nin yıllık American Fears anketi, Amerikalıların yapay zekâdan duyduğu endişenin sevdiklerinin kansere yakalanma korkusunu geride bıraktığını gösterdi."
 category: perspektif
 date: 2026-10-26T19:51:00.942Z

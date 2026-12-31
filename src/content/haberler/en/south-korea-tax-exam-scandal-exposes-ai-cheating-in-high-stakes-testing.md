@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "South Korea tax exam scandal exposes AI cheating in high-stakes testing"
+title: "South Korea Tax Exam Scandal Exposes AI Cheating in High-Stakes Testing"
 description: "A top-scoring candidate in South Korea's tax accountant exam has confessed to using AI to cheat. The incident has triggered urgent security reviews ahead of the national college entrance exam."
 category: perspektif
 date: 2026-11-15T09:50:51.108Z

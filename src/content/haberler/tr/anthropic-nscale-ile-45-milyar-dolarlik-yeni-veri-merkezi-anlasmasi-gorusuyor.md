@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Nscale ile 45 milyar dolarlık yeni veri merkezi anlaşması görüşüyor"
+title: "Anthropic, Nscale ile 45 Milyar Dolarlık Yeni Veri Merkezi Anlaşması Görüşüyor"
 description: "Claude’un geliştiricisi Anthropic, yapay zeka altyapısını genişletmek amacıyla Nscale ile 45 milyar dolarlık ek bilgisayar kapasitesi için masaya oturdu."
 category: ekonomi
 date: 2026-10-20T19:50:57.434Z

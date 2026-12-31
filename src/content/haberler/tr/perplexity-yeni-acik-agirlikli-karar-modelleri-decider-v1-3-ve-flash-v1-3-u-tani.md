@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity yeni açık ağırlıklı karar modelleri Decider v1.3 ve Flash v1.3'ü tanıttı"
+title: "Perplexity Yeni Açık Ağırlıklı Karar Modelleri Decider v1.3 ve Flash v1.3'ü Tanıttı"
 description: "Perplexity, metin üretmek yerine olasılık döndüren yeni açık ağırlıklı karar modelleri Decider v1.3 ve Flash v1.3 sürümlerini yayımladı."
 category: yapay-zeka
 date: 2026-11-13T17:50:54.274Z

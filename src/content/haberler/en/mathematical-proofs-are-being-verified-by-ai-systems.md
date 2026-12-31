@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mathematical proofs are being verified by AI systems"
+title: "Mathematical Proofs Are Being Verified by AI Systems"
 description: "AI systems have successfully verified the longest mathematical proofs in human history, marking a new era in the digitization of mathematics."
 category: bilim
 date: 2026-11-18T13:50:57.193Z

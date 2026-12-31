@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SolarWinds, kurumsal bilgi işlem operasyonları için Avior sistemini çıkardı"
+title: "SolarWinds, Kurumsal Bilgi İşlem Operasyonları İçin Avior Sistemini Çıkardı"
 description: "SolarWinds, bilgi işlem ekiplerinin rutin operasyon yükünü hafifletmek amacıyla yeni otonom yazılımı Avior'u duyurdu."
 category: teknoloji
 date: 2026-10-14T10:51:03.326Z

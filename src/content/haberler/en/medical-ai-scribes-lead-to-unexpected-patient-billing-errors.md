@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Medical AI scribes lead to unexpected patient billing errors"
+title: "Medical AI Scribes Lead to Unexpected Patient Billing Errors"
 description: "AI tools recording doctor-patient visits are causing surprise bills for patients as casual comments are misinterpreted as medical procedures."
 category: yapay-zeka
 date: 2026-12-28T15:50:56.093Z

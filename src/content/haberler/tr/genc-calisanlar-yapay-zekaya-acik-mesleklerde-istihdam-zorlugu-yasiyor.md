@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Genç çalışanlar yapay zekâya açık mesleklerde istihdam zorluğu yaşıyor"
+title: "Genç Çalışanlar Yapay Zekâya Açık Mesleklerde İstihdam Zorluğu Yaşıyor"
 description: "Yapay zekâ genel istihdamı henüz sarsmasa da yazılım ve müşteri hizmetleri gibi alanlara giren genç çalışanlar iş bulmakta zorlanıyor."
 category: ekonomi
 date: 2026-11-15T11:50:52.681Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI releases new report detailing water consumption data for its models"
+title: "OpenAI Releases New Report Detailing Water Consumption Data for Its Models"
 description: "OpenAI has published a new report detailing water consumption data and efficiency improvements for its artificial intelligence models."
 category: teknoloji
 date: 2026-12-12T19:50:52.580Z

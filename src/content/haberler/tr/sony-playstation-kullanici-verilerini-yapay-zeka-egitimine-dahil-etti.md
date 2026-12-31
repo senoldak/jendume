@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sony, PlayStation kullanıcı verilerini yapay zekâ eğitimine dahil etti"
+title: "Sony, PlayStation Kullanıcı Verilerini Yapay Zekâ Eğitimine Dahil Etti"
 description: "Sony, güncellediği gizlilik politikasıyla oyuncuların kişisel bilgilerini ve oyun içi verilerini yapay zekâ modellerini eğitmek için kullanabileceğini duyurdu."
 category: teknoloji
 date: 2026-12-29T13:50:57.906Z

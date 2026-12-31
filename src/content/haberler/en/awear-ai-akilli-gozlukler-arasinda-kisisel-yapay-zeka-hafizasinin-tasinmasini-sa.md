@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Awear AI introduces a platform allowing personal AI memory transfer across smart glasses"
+title: "Awear AI Introduces a Platform Allowing Personal AI Memory Transfer Across Smart Glasses"
 description: "Founded by former Apple and Microsoft executives, Awear AI has unveiled Agentic System One, a software platform that lets users transfer their AI assistant memory between different eyewear brands."
 category: teknoloji
 date: 2026-10-17T05:50:56.104Z

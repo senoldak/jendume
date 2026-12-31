@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Solink raises over $100 million to transform security cameras into business intelligence tools"
+title: "Solink Raises over $100 Million to Transform Security Cameras into Business Intelligence Tools"
 description: "Solink has secured a major funding round to expand its platform that turns existing security cameras into advanced AI-powered visual intelligence tools."
 category: ekonomi
 date: 2026-10-29T13:51:56.560Z

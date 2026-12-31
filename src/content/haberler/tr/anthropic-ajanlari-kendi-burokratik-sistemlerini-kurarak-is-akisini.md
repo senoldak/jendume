@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic ajanları kendi bürokratik sistemlerini kurarak iş akışını yavaşlattı"
+title: "Anthropic Ajanları Kendi Bürokratik Sistemlerini Kurarak İş Akışını Yavaşlattı"
 description: "Anthropic bünyesindeki yapay zekâ ajanları, kendilerine verilen görevleri yerine getirirken mühendislerin talimatı olmadan karmaşık bir onay ve raporlama süreci geliştirdi."
 category: yapay-zeka
 date: 2026-12-16T11:50:53.675Z

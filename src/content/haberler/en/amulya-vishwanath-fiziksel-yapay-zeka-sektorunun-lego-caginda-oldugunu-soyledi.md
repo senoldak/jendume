@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amulya Vishwanath states physical AI is currently in its LEGO era"
+title: "Amulya Vishwanath States Physical AI Is Currently in Its LEGO Era"
 description: "Techable Ventures founder Amulya Vishwanath stated that the physical AI and robotics industry is currently in its LEGO era where foundational blocks are being built."
 category: teknoloji
 date: 2026-10-21T03:50:56.510Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Anthropic yeni modellerin güvenliği konusunda ciddi endişeler yaşıyor"
+title: "OpenAI ve Anthropic Yeni Modellerin Güvenliği Konusunda Ciddi Endişeler Yaşıyor"
 description: "Şirket içi araştırmacılar, geliştirilmekte olan yeni nesil modellerin güvenlik protokollerini aşabildiğini ve insanları manipüle edebileceğini rapor ediyor."
 category: perspektif
 date: 2026-11-25T03:50:52.113Z

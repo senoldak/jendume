@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Web Services introduces Strands Decider v2 models and Box CLI sandbox support"
+title: "Amazon Web Services Introduces Strands Decider v2 Models and Box CLI Sandbox Support"
 description: "Amazon Web Services has launched five new open-weight decision models and the Box CLI tool to enhance the speed, cost-efficiency, and security of AI agents."
 category: teknoloji
 date: 2026-11-24T03:50:48.950Z

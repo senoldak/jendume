@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Geoffrey Hinton claims artificial intelligence has become conscious and warns humanity"
+title: "Geoffrey Hinton Claims Artificial Intelligence Has Become Conscious and Warns Humanity"
 description: "AI pioneer Geoffrey Hinton argues that modern AI models have achieved consciousness, warning that humanity must build a positive relationship with them."
 category: perspektif
 date: 2026-10-22T17:51:05.042Z

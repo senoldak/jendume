@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Coder introduces new infrastructure to govern AI coding agents"
+title: "Coder Introduces New Infrastructure to Govern AI Coding Agents"
 description: "AI-powered coding agents are outpacing enterprise governance processes, prompting Coder to propose a new management layer beneath the model level to ensure security."
 category: teknoloji
 date: 2026-12-05T03:50:49.798Z

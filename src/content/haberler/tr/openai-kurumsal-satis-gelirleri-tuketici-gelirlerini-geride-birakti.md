@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI kurumsal satış gelirleri tüketici gelirlerini geride bıraktı"
+title: "OpenAI Kurumsal Satış Gelirleri Tüketici Gelirlerini Geride Bıraktı"
 description: "OpenAI gelir dengesinde kurumsal müşteriler çoğunluğa geçti. Şirket 2027 yılında olası bir halka arza hazırlanıyor."
 category: ekonomi
 date: 2026-11-05T05:50:51.118Z

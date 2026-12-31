@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Character.ai plan to auction off private chats faces opposition from state attorneys general"
+title: "Character.ai Plan to Auction Off Private Chats Faces Opposition from State Attorneys General"
 description: "A coalition of 42 state attorneys general is intervening to stop bankrupt chatbot maker Character.ai from auctioning off millions of users' private chat histories."
 category: perspektif
 date: 2026-11-25T19:50:51.179Z

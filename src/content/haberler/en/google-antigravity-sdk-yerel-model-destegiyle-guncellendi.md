@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Antigravity SDK adds local model support"
+title: "Google Antigravity SDK Adds Local Model Support"
 description: "Google has updated its Antigravity SDK with local model support, enabling developers to build hybrid workflows combining local execution and cloud models."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

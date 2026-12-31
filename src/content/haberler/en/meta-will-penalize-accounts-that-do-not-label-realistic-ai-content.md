@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta will penalize accounts that do not label realistic AI content"
+title: "Meta Will Penalize Accounts That Do Not Label Realistic AI Content"
 description: "Meta is updating its rules on Facebook and Instagram to reduce the reach of creators who fail to label realistic AI-generated content."
 category: perspektif
 date: 2026-12-02T17:50:59.325Z

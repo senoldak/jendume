@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US government intensifies regulatory scrutiny of AI companies"
+title: "US Government Intensifies Regulatory Scrutiny of AI Companies"
 description: "Growing security concerns surrounding AI companies and intense congressional scrutiny of industry leaders are paving the way for stricter US regulations."
 category: dunya
 date: 2026-12-08T17:50:53.505Z

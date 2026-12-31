@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Agent Toolkit kurumsal yapay zekâ ajanları için genişletildi"
+title: "NVIDIA Agent Toolkit Kurumsal Yapay Zekâ Ajanları İçin Genişletildi"
 description: "NVIDIA, şirket verilerini güvenli bir şekilde kullanan ve denetleyen açık kaynaklı Agent Toolkit yazılımını yeni araçlarla genişletti."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

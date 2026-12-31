@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TinyFish otonom arama ajanları için yeni mimari yayınladı"
+title: "TinyFish Otonom Arama Ajanları İçin Yeni Mimari Yayınladı"
 description: "TinyFish, yapay zekâ arama ajanlarının üretim ortamlarında karşılaştığı zorlukları aşmak için yeni bir arama mimarisi ve derin araştırma kılavuzları yayınladı."
 category: teknoloji
 date: 2026-10-23T09:50:57.526Z

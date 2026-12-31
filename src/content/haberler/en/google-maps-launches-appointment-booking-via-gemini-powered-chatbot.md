@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Maps launches appointment booking via Gemini-powered chatbot"
+title: "Google Maps Launches Appointment Booking via Gemini-Powered Chatbot"
 description: "The mapping platform's Gemini-based chatbot can now call businesses to book appointments and generate detailed travel itineraries for users."
 category: teknoloji
 date: 2026-11-16T19:50:52.954Z

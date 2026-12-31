@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LiteLLM reports software compromise following GitHub token leaks via Claude Code"
+title: "LiteLLM Reports Software Compromise Following GitHub Token Leaks via Claude Code"
 description: "AI gateway LiteLLM announced that hackers used GitHub tokens leaked via Claude Code to publish a poisoned version of its software."
 category: teknoloji
 date: 2026-10-23T09:50:57.526Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Xpeng Iron insansı robotunu ocak ayında seri üretime sokuyor"
+title: "Xpeng Iron İnsansı Robotunu Ocak Ayında Seri Üretime Sokuyor"
 description: "Çinli elektrikli araç üreticisi Xpeng, yapay zekâ destekli Iron insansı robotunu ocak ayında seri üretime geçirmeye hazırlanıyor. Robot, ilk olarak mağazalarda asistan olarak görev yapacak."
 category: teknoloji
 date: 2026-11-27T17:50:53.335Z

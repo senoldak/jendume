@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Torus raises $500 million to deploy AI computing units directly at industrial sites"
+title: "Torus Raises $500 Million to Deploy AI Computing Units Directly at Industrial Sites"
 description: "Torus has launched a new system that utilizes existing grid capacity to run AI models directly at business and factory locations."
 category: teknoloji
 date: 2026-11-11T15:50:50.732Z

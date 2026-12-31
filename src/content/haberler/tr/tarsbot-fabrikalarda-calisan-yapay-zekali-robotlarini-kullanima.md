@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TARSBOT, fabrikalarda çalışan yapay zekâlı robotlarını kullanıma sunuyor"
+title: "TARSBOT, Fabrikalarda Çalışan Yapay Zekâlı Robotlarını Kullanıma Sunuyor"
 description: "Robotik girişimi TARSBOT, fiziksel dünyada görev yapabilen yapay zekâ modellerini gerçek üretim hatlarına taşıyor."
 category: teknoloji
 date: 2026-12-15T09:50:56.122Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US Army plans to build private AI data centers on military bases"
+title: "US Army Plans to Build Private AI Data Centers on Military Bases"
 description: "The US Army is seeking partnerships with commercial developers to build data centers and integrated power generation facilities across nine military bases nationwide."
 category: teknoloji
 date: 2026-11-28T17:50:55.595Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Motorola boyna takılabilen yeni yapay zekâ cihazı Moto AI Pin'i geliştiriyor"
+title: "Motorola Boyna Takılabilen Yeni Yapay Zekâ Cihazı Moto AI Pin'i Geliştiriyor"
 description: "Motorola, Harmony kod adıyla geliştirdiği giyilebilir yapay zekâ cihazıyla telefon bağımlılığını azaltmayı ve günlük işleri kolaylaştırmayı hedefliyor."
 category: teknoloji
 date: 2026-12-23T13:50:58.790Z

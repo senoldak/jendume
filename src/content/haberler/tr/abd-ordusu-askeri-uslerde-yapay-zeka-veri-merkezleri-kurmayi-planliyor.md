@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Ordusu askeri üslerde yapay zekâ veri merkezleri kurmayı planlıyor"
+title: "ABD Ordusu Askeri Üslerde Yapay Zekâ Veri Merkezleri Kurmayı Planlıyor"
 description: "ABD Ordusu, yapay zekâ veri merkezlerinin enerji ihtiyacını karşılamak ve altyapı geliştirmek amacıyla ülke genelindeki dokuz askeri üste ticari tesisler kurulması için ortaklık arıyor."
 category: teknoloji
 date: 2026-11-28T17:50:55.595Z

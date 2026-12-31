@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CyberCartel grubu yapay zekâ ajanlarıyla Latin Amerika'daki finans kurumlarını hedef aldı"
+title: "CyberCartel Grubu Yapay Zekâ Ajanlarıyla Latin Amerika'daki Finans Kurumlarını Hedef Aldı"
 description: "Araştırmalara göre CyberCartel grubu, Latin Amerika'daki 400'den fazla finans kuruluşuna yönelik siber saldırılarda Claude, Grok ve Kimi gibi yapay zekâ modellerini ortak olarak kullandı."
 category: yapay-zeka
 date: 2026-10-22T13:51:02.891Z

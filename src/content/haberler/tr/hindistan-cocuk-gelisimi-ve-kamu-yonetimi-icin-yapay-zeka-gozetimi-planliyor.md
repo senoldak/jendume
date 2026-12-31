@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hindistan çocuk gelişimi ve kamu yönetimi için yapay zekâ gözetimi planlıyor"
+title: "Hindistan Çocuk Gelişimi ve Kamu Yönetimi İçin Yapay Zekâ Gözetimi Planlıyor"
 description: "Hindistan hükümeti, üç yaşındaki çocukların yeteneklerini analiz eden bir uygulama ve eyalet düzeyinde kapsamlı bir yapay zekâ izleme sistemi kurmaya hazırlanıyor."
 category: dunya
 date: 2026-11-26T09:50:50.635Z

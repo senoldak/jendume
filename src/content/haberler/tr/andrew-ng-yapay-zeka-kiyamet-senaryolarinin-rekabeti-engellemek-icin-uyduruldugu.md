@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Andrew Ng yapay zekâ kıyamet senaryolarının rekabeti engellemek için uydurulduğunu söyledi"
+title: "Andrew Ng Yapay Zekâ Kıyamet Senaryolarının Rekabeti Engellemek İçin Uydurulduğunu Söyledi"
 description: "Google Brain kurucularından Andrew Ng, yapay zekanın insanlığı yok edeceği iddialarının gerçekçi olmadığını belirterek bu korkuların büyük teknoloji şirketleri tarafından rekabeti sınırlamak amacıyla kullanıldığını vurguladı."
 category: perspektif
 date: 2026-10-17T11:50:53.524Z

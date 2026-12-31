@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare executive Matthew Prince issues cryptography warning"
+title: "Cloudflare Executive Matthew Prince Issues Cryptography Warning"
 description: "Cloudflare executive Matthew Prince discussed the need to transition to new encryption standards to protect internet security against future threats."
 category: teknoloji
 date: 2026-12-03T17:50:53.622Z

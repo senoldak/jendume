@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Awear AI, akıllı gözlükler arasında kişisel yapay zekâ hafızasının taşınmasını sağlayan platformunu tanıttı"
+title: "Awear AI, Akıllı Gözlükler Arasında Kişisel Yapay Zekâ Hafızasının Taşınmasını Sağlayan Platformunu Tanıttı"
 description: "Eski Apple ve Microsoft yöneticileri tarafından kurulan Awear AI, kullanıcıların yapay zekâ asistan hafızasını farklı gözlük markaları arasında taşımasına olanak tanıyan Agentic System One yazılımını duyurdu."
 category: teknoloji
 date: 2026-10-17T05:50:56.104Z

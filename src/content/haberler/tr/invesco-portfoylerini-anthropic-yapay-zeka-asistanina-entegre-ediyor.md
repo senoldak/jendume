@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Invesco portföylerini Anthropic yapay zekâ asistanına entegre ediyor"
+title: "Invesco Portföylerini Anthropic Yapay Zekâ Asistanına Entegre Ediyor"
 description: "Invesco, finansal danışmanların model portföylerini ve araçlarını Claude for Financial Advisors üzerinden kullanabilmesi için Anthropic ile ortaklık kurdu."
 category: ekonomi
 date: 2026-10-27T21:50:59.920Z

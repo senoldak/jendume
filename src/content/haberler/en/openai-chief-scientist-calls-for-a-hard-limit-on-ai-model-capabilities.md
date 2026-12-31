@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI chief scientist calls for a hard limit on AI model capabilities"
+title: "OpenAI Chief Scientist Calls for a Hard Limit on AI Model Capabilities"
 description: "OpenAI chief scientist Jakub Pachocki warned that an unchecked AI development race could produce uncontrollable systems, urging the industry to agree on a shared ceiling."
 category: perspektif
 date: 2026-12-07T19:50:54.691Z

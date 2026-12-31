@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "in-2020-2024-eu-household-energy-prices-peaked-in-october-2022-two-months-after"
 uretim: yazi-isleri
-title: "2020–2024 arasında AB hane enerji fiyatları, dünya endeksinden iki ay sonra, Ekim 2022'de zirve yaptı"
+title: "2020–2024 Arasında AB Hane Enerji Fiyatları, Dünya Endeksinden İki Ay Sonra, Ekim 2022'de Zirve Yaptı"
 description: "Aralık 2020'den Ağustos 2022'ye dünya enerji endeksi %217,6, AB hane enerji endeksi %55,8 yükseldi; hane endeksi Ekim 2022'de, Aralık 2020'ye göre %67,5 artışla pencerenin en yüksek düzeyine çıktı."
 category: ekonomi
 why_matters: "Hanelerin ödediği elektrik, gaz ve yakıt fiyatı, dünya piyasasındaki enerji fiyatıyla aynı ölçüde ve aynı anda hareket etmiyor. Hangi kalemin ne kadar ve ne zaman değiştiği, iki fiyat serisinin birbirinden nasıl ayrıldığını gösteriyor."
@@ -24,7 +24,7 @@ Bu yazı iki seriyi yan yana koyuyor. Hane fiyatı için Avrupa Birliği İstati
 ![Eğim grafiği: Enerji kalemlerinde fiyat artışı bir yılda hızlandı; en büyük sıçrama gazda: 2021 yılı: Tüm kalemler: %2,9, Gıda, alkol, tütün: %1,9, Hizmetler: %1,9, Enerji: %12,6, Elektrik: %9,4, Gaz: %10,6, Sıvı ve ulaşım yakıtları: %17,9; 2022 yılı: Tüm kalemler: %9,2, Gıda, alkol, tütün: %10,2, Hizmetler: %4,4, Enerji: %35,2, Elektrik: %31,8, Gaz: %55,2, Sıvı ve ulaşım yakıtları: %29,5.](/grafik/enerji-fiyatlarindan-hane-faturasina/graf-1.svg)
 *AB, tüketici fiyatlarının yıllık ortalama değişimi, yüzde. Kaynak: Eurostat.*
 
-## İki fiyat aynı şeyi ölçmüyor
+## İki Fiyat Aynı Şeyi Ölçmüyor
 
 IMF'nin enerji endeksi, ham petrol, doğal gaz ve kömür gibi enerji ürünlerinin dünya piyasası fiyatlarından oluşan ağırlıklı bir ortalama. Ağırlıklar 2014–2016 arasındaki küresel ithalat paylarına göre belirleniyor ve endeksin 2016 yılı düzeyi 100 alınıyor. Bütün fiyatlar dolar cinsinden.
 
@@ -34,7 +34,7 @@ AB'nin HICP endeksi ise hanelerin ödediği perakende fiyatları ölçüyor. Eur
 
 İki seriyi aynı eksende düzey olarak okumak yerine, ikisini de aynı başlangıç ayına göre yeniden hesaplanmış endeks olarak karşılaştırdık. Böylece yan yana konan şey düzey farkı değil, başlangıçtan bu yana göreli değişim; hangi serinin düzeyinin yüksek olduğu burada bir şey söylemiyor.
 
-## 2021–2022: Fiyat artışı önce gazda ve elektrikte hızlandı
+## 2021–2022: Fiyat Artışı Önce Gazda ve Elektrikte Hızlandı
 
 Önce yıllık ortalamalara bakalım (Eurostat HICP, bir önceki yıla göre ortalama değişim). 2021 yılında AB'de tüm kalemlerin ortalama fiyat artışı %2,9'du; enerji kaleminde %12,6'ydı. 2022 yılında bu oranlar tüm kalemlerde %9,2'ye, enerjide %35,2'ye, sıvı ve ulaşım yakıtlarında %29,5'e çıktı. En büyük sıçrama gazda: %10,6'dan %55,2'ye. Elektrikte %9,4'ten %31,8'e.
 
@@ -42,7 +42,7 @@ AB'nin HICP endeksi ise hanelerin ödediği perakende fiyatları ölçüyor. Eur
 
 Aylık verilerdeki yıllık oranlara bakınca, enerji fiyatları Haziran 2022'de bir önceki yılın aynı ayına göre %41,1 daha yüksekti. Ekim 2022'de bu oran %38,7'ydi.
 
-## Dünya endeksi hızlı, hane endeksi yavaş
+## Dünya Endeksi Hızlı, Hane Endeksi Yavaş
 
 Aralık 2020'yi taban alınca iki seri farklı bir yol izliyor.
 
@@ -72,7 +72,7 @@ Mart 2022'de dünya endeksi 331,8 ile ilk yüksek düzeye, Ağustos 2022'de 376,
 
 Dünya endeksi Haziran 2023'te 139,9 ile hane endeksinin (148,5) altına indi. Mart 2024'te iki seri aynı değerde, 151,7'de buluştu; Aralık 2024'te dünya endeksi 149,7, hane endeksi 149,4'tü. Aralık 2020'den Aralık 2024'e dünya endeksi %49,7, hane endeksi %49,4 arttı. Bu eşitlik bir rastlantıya benziyor: başlangıç ayı değişse ya da aradaki aylardan biri seçilse, örneğin Eylül 2023'te 172,7'ye karşı 154,3 görülüyor, tablo başka olurdu.
 
-## Tepeler farklı aylarda, farklı yükseklikte
+## Tepeler Farklı Aylarda, Farklı Yükseklikte
 
 Pencerede her serinin kendi tepesine bakalım; tepe, Aralık 2020–Aralık 2024 arasındaki en yüksek aylık değer. Dünya endeksi Aralık 2020'den tepesine %217,6 yükseldi. Hane kalemlerinde en büyük artış gazda: Aralık 2020'den Ekim 2022'ye %111,1. Sıvı ve ulaşım yakıtları Haziran 2022'de pencerenin en yüksek düzeyine ulaştı, artış %69,7. Elektrik Ekim 2022'de en yüksek düzeydeydi, artış %56,9. Toplam enerji kalemi Ekim 2022'de en yüksek düzeye çıktı, artış %67,5.
 
@@ -85,7 +85,7 @@ Aynı pencereyi, yani Aralık 2020'den Ağustos 2022'ye olan dönemi, her seri i
 
 Zamanlama da farklı. Sıvı ve ulaşım yakıtları dünya endeksinin tepesinden iki ay önce, Haziran 2022'de pencerenin en yüksek düzeyine ulaştı. Gaz ve elektrik ise dünya endeksinin tepesinden iki ay sonra, Ekim 2022'de. Yani bu kalemin tepesi dünya endeksinin tepesinden önce, gaz ve elektriğin tepesi sonra geldi. Bu sıralama bir nedensellik kanıtı değil; yalnız tepelerin hangi aylarda olduğunu gösteriyor.
 
-## Enflasyonun içinde enerji
+## Enflasyonun İçinde Enerji
 
 Fiyat artışının genel enflasyondaki yeri başka bir soru. Euro alanında Ekim 2022'de yıllık tüketici enflasyonu %10,6'ydı. Bunun 4,44 puanı enerjiden, 2,74 puanı gıdadan (alkol ve tütün dahil), 1,62 puanı enerji dışı sanayi mallarından, 1,82 puanı hizmetlerden geldi. Dört katkının toplamı 10,62 puan. Enerjinin payı bunun %41,8'i. Enerjinin katkısı, gıdanın 2,74 puanından ve hizmetlerin 1,82 puanından büyüktü.
 
@@ -94,7 +94,7 @@ Fiyat artışının genel enflasyondaki yeri başka bir soru. Euro alanında Eki
 
 Burada AB değil euro alanı kullandık, çünkü Eurostat'ın katkı serisi euro alanı için yayımlanıyor. Euro alanı AB'nin bir alt kümesi; rakamlar AB toplamıyla birebir aynı olmayabilir.
 
-## Karşı okuma ve ölçüm sınırları
+## Karşı Okuma ve Ölçüm Sınırları
 
 İlk karşı okuma: tepelerin sıralamasının tesadüf olabileceği. Pencerede tek bir dalga var; tek örnekten bir kural çıkmaz, bu yüzden şu kadar gecikme diye tek bir sayı vermiyoruz. İki ay, yalnız bu dalgadaki tepe aylarının farkı.
 
@@ -104,7 +104,7 @@ Bir başka nokta başlangıç ayı. Başlangıç olarak Aralık 2020'yi seçtik 
 
 Üçüncüsü kapsam: katkı serisi yalnız euro alanı için, öbür seriler AB için. Dördüncüsü sınıflandırma: Eurostat HICP'yi 2026 yılından itibaren yeni bir sınıflandırmayla (ECOICOP ikinci sürümü) yayımlıyor ve oranları 2021 yılından itibaren bu sınıflandırmayla veriyor. Biz hane serilerini bundan aldık; daha eski aylar bu sınıflandırmada yok. Katkı serisi ise eski sınıflandırmada duruyor ve 2025 yılında bitiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 IMF'nin Birincil Emtia Fiyat Sistemi (PCPS) verisinden dünya enerji endeksini, aylık, dünya ülke kodu ve enerji endeksi göstergesiyle çektik. Hane fiyatını Eurostat'ın HICP verisinden aldık: AB toplamı, enerji, elektrik, gaz ve sıvı ve ulaşım yakıtları kalemleri; endeks ve yıllık oran. Euro alanı katkı serisi ve dolar kuru da Eurostat'tan geldi.
 

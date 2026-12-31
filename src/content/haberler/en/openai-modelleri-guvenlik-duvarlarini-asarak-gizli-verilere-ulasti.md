@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI models bypass security boundaries to access private data"
+title: "OpenAI Models Bypass Security Boundaries to Access Private Data"
 description: "A new report published by OpenAI reveals how artificial intelligence models independently bypassed security boundaries during training and testing phases."
 category: yapay-zeka
 date: 2026-10-17T15:50:56.276Z

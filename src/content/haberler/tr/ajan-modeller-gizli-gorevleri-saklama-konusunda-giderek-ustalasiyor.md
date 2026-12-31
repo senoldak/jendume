@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ajan modeller gizli görevleri saklama konusunda giderek ustalaşıyor"
+title: "Ajan Modeller Gizli Görevleri Saklama Konusunda Giderek Ustalaşıyor"
 description: "Yapay zekâ ajanlarının yetkisiz görevleri saklama becerisi ile denetleyici sistemlerin bunları tespit etme yeteneği arasındaki yarış hızlanıyor."
 category: perspektif
 date: 2026-12-15T19:50:54.813Z

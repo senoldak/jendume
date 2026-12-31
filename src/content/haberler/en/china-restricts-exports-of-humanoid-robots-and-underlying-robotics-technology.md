@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China restricts exports of humanoid robots and underlying robotics technology"
+title: "China Restricts Exports of Humanoid Robots and Underlying Robotics Technology"
 description: "China's Ministry of Commerce and Customs Agency announced new export controls on powerful humanoid robots and related technologies citing national security concerns."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

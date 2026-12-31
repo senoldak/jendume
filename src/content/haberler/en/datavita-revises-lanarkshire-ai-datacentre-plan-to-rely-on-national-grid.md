@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DataVita revises Lanarkshire AI datacentre plan to rely on National Grid"
+title: "DataVita Revises Lanarkshire AI Datacentre Plan to Rely on National Grid"
 description: "A massive AI datacentre planned in Lanarkshire, Scotland, will rely entirely on the National Grid instead of direct renewable energy sources."
 category: teknoloji
 date: 2026-11-07T11:50:51.244Z

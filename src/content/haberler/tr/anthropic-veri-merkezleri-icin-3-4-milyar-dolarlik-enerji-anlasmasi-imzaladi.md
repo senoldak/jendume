@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, veri merkezleri için 3,4 milyar dolarlık enerji anlaşması imzaladı"
+title: "Anthropic, Veri Merkezleri İçin 3,4 Milyar Dolarlık Enerji Anlaşması İmzaladı"
 description: "Anthropic, yapay zekâ modellerini besleyecek veri merkezleri için Teksas merkezli OnePWR Solutions ile devasa bir enerji anlaşmasına imza attı."
 category: ekonomi
 date: 2026-11-09T21:50:51.242Z

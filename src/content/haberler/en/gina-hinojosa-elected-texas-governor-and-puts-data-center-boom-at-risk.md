@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gina Hinojosa elected Texas governor and puts data center boom at risk"
+title: "Gina Hinojosa Elected Texas Governor and Puts Data Center Boom at Risk"
 description: "Gina Hinojosa's gubernatorial victory in Texas threatens billions of dollars in AI data center investments as she campaigns to halt new developments."
 category: ekonomi
 date: 2026-11-04T07:50:56.541Z

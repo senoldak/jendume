@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Vercel Board, insanlar ve kod yazan yapay zekâ ajanlarını aynı platformda buluşturuyor"
+title: "Vercel Board, İnsanlar ve Kod Yazan Yapay Zekâ Ajanlarını Aynı Platformda Buluşturuyor"
 description: "Vercel, yazılım geliştirme süreçlerinde insanlar ile yapay zekâ ajanlarının görev paylaşımı yapabileceği yeni bir koordinasyon platformu geliştirdi."
 category: teknoloji
 date: 2026-11-25T21:50:52.366Z

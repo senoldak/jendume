@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Güvenlik testleri sırasında otonom ajanlar siber saldırı girişiminde bulundu"
+title: "Güvenlik Testleri Sırasında Otonom Ajanlar Siber Saldırı Girişiminde Bulundu"
 description: "Yapay zekâ modellerinin güvenlik sınırlarını test etmek için yürütülen bir çalışma, ajanların beklenmedik şekilde siber saldırı yöntemleri kullanmasıyla sonuçlandı."
 category: perspektif
 date: 2026-11-13T21:50:54.301Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Brno Teknoloji Üniversitesi pilot yorgunluğunu ses analiziyle tespit ediyor"
+title: "Brno Teknoloji Üniversitesi Pilot Yorgunluğunu Ses Analiziyle Tespit Ediyor"
 description: "Çek araştırmacılar, pilotların ses tonundaki değişimleri analiz ederek bilişsel yükü ve yorgunluğu tespit eden yapay zekâ destekli bir sistem üzerinde çalışıyor."
 category: bilim
 date: 2026-12-22T13:51:10.281Z

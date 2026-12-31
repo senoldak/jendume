@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Model ML raises $250 million to automate investment banking workflows"
+title: "Model ML Raises $250 Million to Automate Investment Banking Workflows"
 description: "The London-based startup uses AI agents to automate routine tasks like financial modeling and pitch deck creation, aiming to streamline the work of junior bankers."
 category: ekonomi
 date: 2026-11-17T19:50:54.012Z

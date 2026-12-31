@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google develops virtual computer infrastructure for artificial intelligence agents"
+title: "Google Develops Virtual Computer Infrastructure for Artificial Intelligence Agents"
 description: "Google Cloud has announced Agent Compute Engine, a new infrastructure designed to run AI agents in isolated virtual machines."
 category: teknoloji
 date: 2026-10-24T05:51:05.193Z

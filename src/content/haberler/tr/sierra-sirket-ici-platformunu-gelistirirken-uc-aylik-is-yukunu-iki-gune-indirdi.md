@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sierra, şirket içi platformunu geliştirirken üç aylık iş yükünü iki güne indirdi"
+title: "Sierra, Şirket İçi Platformunu Geliştirirken Üç Aylık İş Yükünü İki Güne İndirdi"
 description: "Şirket, çalışanların günlük işlerini kolaylaştıran platformunu yapay zekâ ajanları kullanarak iki günde güncelledi."
 category: yapay-zeka
 date: 2026-12-05T03:50:49.798Z

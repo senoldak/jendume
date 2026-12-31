@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arzıyla teknoloji dünyasında rekor kırdı"
+title: "Anthropic Halka Arzıyla Teknoloji Dünyasında Rekor Kırdı"
 description: "Anthropic, 81,3 milyar dolar sermaye toplayarak tarihin en büyük halka arzını gerçekleştirdi ve Nasdaq borsasında işlem görmeye başladı."
 category: ekonomi
 date: 2026-11-19T15:51:03.569Z

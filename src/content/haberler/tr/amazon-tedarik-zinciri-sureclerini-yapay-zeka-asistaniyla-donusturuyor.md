@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon, tedarik zinciri süreçlerini yapay zekâ asistanıyla dönüştürüyor"
+title: "Amazon, Tedarik Zinciri Süreçlerini Yapay Zekâ Asistanıyla Dönüştürüyor"
 description: "Amazon, tedarik zinciri yöneticilerinin farklı sistemler arasında manuel geçiş yapmadan, tek bir sohbet arayüzü üzerinden operasyonel kararlar almasını sağlayan yeni sistemini tanıttı."
 category: teknoloji
 date: 2026-10-20T19:50:57.434Z

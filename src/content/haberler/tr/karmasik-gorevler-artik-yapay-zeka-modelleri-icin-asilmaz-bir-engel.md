@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Karmaşık görevler artık yapay zekâ modelleri için aşılmaz bir engel değil"
+title: "Karmaşık Görevler Artık Yapay Zekâ Modelleri İçin Aşılmaz Bir Engel Değil"
 description: "Yapay zekâ modelleri, yargılama ve stratejik düşünme gibi karmaşık alanlarda hızla ilerleyerek sadece matematiksel işlemlerde değil, uzun süreli projelerde de yetkinleşiyor."
 category: yapay-zeka
 date: 2026-12-13T13:50:52.055Z

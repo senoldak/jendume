@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft integrates its own AI models into products"
+title: "Microsoft Integrates Its Own AI Models into Products"
 description: "Microsoft is rolling out seven new in-house AI models to replace third-party alternatives, aiming to reduce costs for enterprise customers."
 category: teknoloji
 date: 2026-11-18T19:50:53.615Z

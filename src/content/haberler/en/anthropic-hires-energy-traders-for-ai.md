@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic hires energy traders for AI"
+title: "Anthropic Hires Energy Traders for AI"
 description: "Artificial intelligence companies are hiring energy traders and engineers to power their data centres."
 category: ekonomi
 date: 2026-12-21T13:50:56.192Z

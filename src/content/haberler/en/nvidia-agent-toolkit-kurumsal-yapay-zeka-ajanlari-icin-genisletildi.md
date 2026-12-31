@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA expands Agent Toolkit to ground enterprise AI agents in company data"
+title: "NVIDIA Expands Agent Toolkit to Ground Enterprise AI Agents in Company Data"
 description: "NVIDIA has expanded its open-source Agent Toolkit with new tools to help enterprises customize, control, and secure AI agents using internal data."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

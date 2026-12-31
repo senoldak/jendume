@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI güvenlik araştırmacılarının işten çıkarılması nedeniyle milletvekillerinin takibinde · 31 Ekim, kapanış"
+title: "OpenAI Güvenlik Araştırmacılarının İşten Çıkarılması Nedeniyle Milletvekillerinin Takibinde · 31 Ekim, Kapanış"
 description: "ABD Temsilciler Meclisi üyeleri, OpenAI yöneticilerine mektup göndererek işten çıkarılan güvenlik araştırmacılarının durumunu sordu ve en güçlü modellerin geliştirilmesine ara verilmesini talep etti."
 category: dunya
 date: 2026-11-01T03:50:58.761Z

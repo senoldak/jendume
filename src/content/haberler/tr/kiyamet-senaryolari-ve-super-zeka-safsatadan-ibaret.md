@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kıyamet senaryoları ve süper zeka safsatadan ibaret"
+title: "Kıyamet Senaryoları ve Süper Zeka Safsatadan İbaret"
 description: "Makine öğreniminin öncülerinden UC Berkeley profesörü Michael I. Jordan, yapay zeka kıyamet senaryolarını ve süper zeka tartışmalarını bilimsellikten uzak birer tiyatro olarak nitelendirdi."
 category: perspektif
 date: 2026-10-13T18:52:55.320Z

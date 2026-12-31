@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Datadog, yapay zekâ ajanlarının gerçek dünya performansını ölçmeyi kolaylaştırıyor"
+title: "Datadog, Yapay Zekâ Ajanlarının Gerçek Dünya Performansını Ölçmeyi Kolaylaştırıyor"
 description: "Datadog, yapay zekâ ajanlarının performansını statik testler yerine gerçek kullanıcı trafiği üzerinde ölçümlemeye olanak tanıyan yeni bir deney platformunu kullanıma sundu."
 category: teknoloji
 date: 2026-11-17T13:50:57.134Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ arama özetleri nedeniyle Almanya'da hukuki baskı altında"
+title: "Google Yapay Zekâ Arama Özetleri Nedeniyle Almanya'da Hukuki Baskı Altında"
 description: "Alman mahkemeleri, Google'ın yapay zekâ arama özetlerini tarafsız üçüncü taraf bilgisi olarak değil şirketin kendi içeriği olarak değerlendiriyor."
 category: perspektif
 date: 2026-10-18T11:50:54.743Z

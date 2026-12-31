@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI faces lawsuit over allegations of collecting children data"
+title: "OpenAI Faces Lawsuit over Allegations of Collecting Children Data"
 description: "A new class action lawsuit filed in a San Francisco federal court accuses OpenAI of gathering minor users' sensitive data without parental consent to train its models."
 category: perspektif
 date: 2026-10-16T22:50:54.432Z

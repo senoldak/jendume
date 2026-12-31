@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Google mühendislik alanında yeni yapay zekâ modellerini duyurdu"
+title: "OpenAI ve Google Mühendislik Alanında Yeni Yapay Zekâ Modellerini Duyurdu"
 description: "OpenAI, Google Cloud ve Google DeepMind donanım tasarımı, mühendislik testleri ve ilaç kimyası alanlarında yeni yapay zekâ çalışmalarını paylaştı."
 category: teknoloji
 date: 2026-11-04T13:50:51.290Z

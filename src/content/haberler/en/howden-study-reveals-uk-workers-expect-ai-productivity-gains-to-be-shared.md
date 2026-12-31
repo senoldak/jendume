@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Howden study reveals UK workers expect AI productivity gains to be shared"
+title: "Howden Study Reveals UK Workers Expect AI Productivity Gains to Be Shared"
 description: "UK employees are willing to embrace AI if its benefits, such as higher pay and shorter hours, are shared with them rather than just the employer."
 category: ekonomi
 date: 2026-11-13T11:50:51.330Z

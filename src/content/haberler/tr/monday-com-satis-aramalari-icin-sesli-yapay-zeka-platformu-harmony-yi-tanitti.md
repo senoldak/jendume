@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Monday.com satış aramaları için sesli yapay zekâ platformu Harmony'yi tanıttı"
+title: "Monday.com Satış Aramaları İçin Sesli Yapay Zekâ Platformu Harmony'yi Tanıttı"
 description: "Monday.com, satış görüşmeleri yapan, potansiyel müşterileri değerlendiren ve insan temsilcilere aktaran sesli yapay zekâ platformu Harmony'yi kullanıma sundu."
 category: teknoloji
 date: 2026-10-19T17:50:57.903Z

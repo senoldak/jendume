@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Jasjeet Sekhon leaves Google DeepMind to join Anthropic"
+title: "Jasjeet Sekhon Leaves Google DeepMind to Join Anthropic"
 description: "Google DeepMind's strategy chief Jasjeet Sekhon has joined Anthropic to focus on enhancing the reliability and epistemic rigor of the Claude AI model."
 category: yapay-zeka
 date: 2026-11-18T03:50:52.651Z

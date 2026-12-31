@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Center for AI Safety dashboard tracks the monetary cost of AI-driven layoffs"
+title: "Center for AI Safety Dashboard Tracks the Monetary Cost of AI-Driven Layoffs"
 description: "The Wage Loss Dashboard developed by the Center for AI Safety quantifies the financial impact of AI-related job cuts on households and local economies across the country."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Together Compiler, yapay zekâ modellerinin çalışma hızını 2,6 kata kadar artırıyor"
+title: "Together Compiler, Yapay Zekâ Modellerinin Çalışma Hızını 2,6 Kata Kadar Artırıyor"
 description: "Together AI tarafından geliştirilen yeni sistem, yapay zekâ modellerinin çalışma trafiğine göre kendini sürekli optimize ederek hız kazandırıyor."
 category: teknoloji
 date: 2026-11-05T09:50:52.830Z

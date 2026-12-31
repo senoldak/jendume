@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Voxel51 3.0 launches as a unified multimodal data platform for physical AI"
+title: "Voxel51 3.0 Launches as a Unified Multimodal Data Platform for Physical AI"
 description: "Voxel51 has released version 3.0 of its data platform, combining search, curation, and annotation into a single system."
 category: teknoloji
 date: 2026-10-18T05:50:53.743Z

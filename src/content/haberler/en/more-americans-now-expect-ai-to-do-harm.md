@@ -10,7 +10,7 @@ dizi:
   sira: 3
   toplam: 4
 uretim: yazi-isleri
-title: "More Americans now expect AI to do harm"
+title: "More Americans Now Expect AI to Do Harm"
 description: "In a Pew Research Center survey from October 2026, more people than in February expect AI to have a negative impact on society and on themselves."
 category: "yapay-zeka"
 why_matters: "Questions that the same organization asked twice in the same year show how expectations for society and for people's own lives changed separately."
@@ -26,7 +26,7 @@ Negative expectations are therefore less widespread when people consider their o
 
 A sharper question in the survey asks whether AI will cause major harm to humans. The share who see this as extremely or very likely rose between August 2024 and October 2026, but the two surveys did not ask the question in the same way, so the comparison calls for caution.
 
-## The negative share grew for society
+## The Negative Share Grew for Society
 
 Set side by side, the two readings from the same year show the share expecting a negative impact on society at 40% in February and 45% in October. That 5-point increase indicates that part of the public moved to a more pessimistic answer during the year. The publisher sums it up the same way: Americans now take a more negative view of AI's overall impact on society.
 
@@ -41,7 +41,7 @@ The gap between the two ends of the October distribution also stands out. Only 5
 
 In October 2026, 45% gave a negative answer on the question about society, 15% a positive one, and 30% said the two effects would be equal. The small remainder were not sure or did not answer. In other words, people with negative expectations form the largest single group on this question, yet more than half of adults fall outside it. A sweeping statement that all Americans expect harm would make the picture look sharper than it is.
 
-## People expect less harm in their own lives
+## People Expect Less Harm in Their Own Lives
 
 Respondents also answered the same question about themselves, and here the negative share was 31% in February 2026 and 36% in October 2026. The rise is again 5 points, so the personal outlook worsened by the same amount as the outlook for society.
 
@@ -56,7 +56,7 @@ While “somewhat negative” climbed from 19% to 21%, “somewhat positive” w
 
 People who expect positive and negative effects to be equal account for 28% on the personal question, close to the 30% on the question about society. Uncertainty, however, is more common when respondents think about their own lives: in October 2026, 15% said they were not sure, against 9% for society.
 
-## Fewer people are unsure
+## Fewer People Are Unsure
 
 Both questions show their clearest decline among those who answered “not sure.” On the question about society, this share fell from 13% in February 2026 to 9% in October 2026, and on the personal question it dropped from 19% to 15%.
 
@@ -69,7 +69,7 @@ This pairing does not mean that the same people moved straight from uncertainty 
 
 Answers in the middle hardly moved. The share who think the impact on society will be equally positive and negative went from 31% to 30%, and on the personal question from 27% to 28%. In both readings, more than one in four adults held this balanced expectation.
 
-## Chances of major harm to humans
+## Chances of Major Harm to Humans
 
 Another question in the survey focuses directly on harm: how likely is it that AI will cause major harm to humans over the next twenty years? In August 2024, 35% considered this extremely or very likely. By October 2026 the share had reached 42%, a difference of 7 points.
 
@@ -84,13 +84,13 @@ It also helps to be clear about what the question measures. Respondents do not k
 
 From 2024 to 2026, the largest rise in the share seeing major harm as extremely or very likely was among 18–29-year-olds, at 14 points. The previous installment of this series covered the differences by age.
 
-## Why it rose: the timing the report notes
+## Why It Rose: The Timing the Report Notes
 
 No tested cause for this increase appears in the report. It points to timing instead: according to the publisher, the rise came after technology company leaders sounded warnings about the harm AI could do to humans in the future.
 
 That statement does not show that the warnings changed how people answered the survey. The two developments follow each other in the same period, and the report offers no result measuring whether respondents heard the warnings or whether those who did answered differently. So these data also do not tell us why the February–October increase occurred on the questions about impact on society and on oneself.
 
-## Limits of the measurement
+## Limits of the Measurement
 
 On the major harm question, the most important limit is how it was asked. A footnote in the report says that the 2024 survey asked it in a battery with three other items, while the 2026 survey asked it on its own. The two surveys therefore did not present the question in the same setting. The table cannot tell us whether part of the 7-point difference between the two years comes from this change.
 
@@ -104,7 +104,7 @@ Only US adults were surveyed, so the results support no conclusion about expecta
 
 Next in this series is a look at what Americans think about the pace of AI and control over it.
 
-## How we read it
+## How We Read It
 
 Our source is the Pew Research Center report *Americans’ Views of AI Turned More Negative in 2026*, published in December 2026. For the impact on society and on oneself we read p. 6, p. 22 and p. 23; for the major harm question p. 8, p. 13 and p. 26; and for the methodology p. 15 and p. 20. Combined shares and point differences are either our own calculations from the rounded percentages in the tables or figures given in the report's text. Because of rounding, a total may differ slightly from what the publisher would get from unrounded data.
 

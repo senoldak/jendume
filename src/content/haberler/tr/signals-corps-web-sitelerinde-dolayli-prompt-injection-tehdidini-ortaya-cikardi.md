@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Signals Corps web sitelerinde dolaylı prompt injection tehdidini ortaya çıkardı"
+title: "Signals Corps Web Sitelerinde Dolaylı Prompt Injection Tehdidini Ortaya Çıkardı"
 description: "Signals Corps’un 217 milyon HTTP sayfa yanıtını incelemesi, bazı web sitelerinin HTTP başlıkları aracılığıyla yapay zekâ ajanlarına dolaylı prompt injection girişiminde bulunduğunu gösterdi."
 category: perspektif
 date: 2026-10-16T14:50:56.066Z

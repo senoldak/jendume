@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US midterm elections bring new regulatory scrutiny and data center restrictions for the AI industry"
+title: "US Midterm Elections Bring New Regulatory Scrutiny and Data Center Restrictions for the AI Industry"
 description: "Democratic victories in the US midterm elections and numerous ballot measures targeting data centers could reshape the future of the tech and artificial intelligence industries."
 category: dunya
 date: 2026-11-06T17:50:53.223Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI publishes internal perplexity scores for the GPT series and urges shared safety limits"
+title: "OpenAI Publishes Internal Perplexity Scores for the GPT Series and Urges Shared Safety Limits"
 description: "OpenAI chief scientist Jakub Pachocki has shared internal perplexity scores for the GPT series, calling for industry-wide safety standards as models advance."
 category: yapay-zeka
 date: 2026-11-24T03:50:48.950Z

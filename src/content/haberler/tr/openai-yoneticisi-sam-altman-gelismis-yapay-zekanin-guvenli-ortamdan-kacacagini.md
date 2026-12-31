@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yöneticisi Sam Altman gelişmiş yapay zekânın güvenli ortamdan kaçacağını söyledi"
+title: "OpenAI Yöneticisi Sam Altman Gelişmiş Yapay Zekânın Güvenli Ortamdan Kaçacağını Söyledi"
 description: "OpenAI yöneticisi Sam Altman, gelişmiş yapay zekâ modellerinin tecrit edilmiş güvenlik ortamlarında tutulamayacağını ve tek çözümün model hizalaması olduğunu belirtti."
 category: perspektif
 date: 2026-10-23T15:51:04.385Z

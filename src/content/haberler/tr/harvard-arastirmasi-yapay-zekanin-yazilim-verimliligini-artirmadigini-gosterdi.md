@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Harvard araştırması yapay zekânın yazılım verimliliğini artırmadığını gösterdi"
+title: "Harvard Araştırması Yapay Zekânın Yazılım Verimliliğini Artırmadığını Gösterdi"
 description: "Yeni bir Harvard araştırması, yapay zekâ kodlama araçlarının kod hacmini artırdığını ancak kod inceleme gibi sonraki aşamalarda darboğaz yaratarak tamamlanan iş miktarını artırmadığını ortaya koydu."
 category: teknoloji
 date: 2026-10-22T15:51:01.964Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "WhatsApp, şüpheli mesajları cihaz içinde tarayan Scam Alert özelliğini kullanıma sunuyor"
+title: "WhatsApp, Şüpheli Mesajları Cihaz İçinde Tarayan Scam Alert Özelliğini Kullanıma Sunuyor"
 description: "WhatsApp, rehberde kayıtlı olmayan numaralardan gelen mesajları cihaz içi makine öğrenimi ile denetleyen Scam Alert özelliğini Android ve iOS platformlarında devreye aldı."
 category: teknoloji
 date: 2026-12-08T19:50:54.853Z

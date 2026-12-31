@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic and OpenAI prepare for high-stakes IPO race"
+title: "Anthropic and OpenAI Prepare for High-Stakes IPO Race"
 description: "Two AI giants are heading to public markets to secure the massive capital needed for computing power. Anthropic is expected to list first in November, while OpenAI refines its broader business strategy."
 category: ekonomi
 date: 2026-11-12T17:50:52.116Z

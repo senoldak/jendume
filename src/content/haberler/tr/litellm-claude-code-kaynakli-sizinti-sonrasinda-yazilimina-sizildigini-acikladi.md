@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LiteLLM, Claude Code kaynaklı sızıntı sonrasında yazılımına sızıldığını açıkladı"
+title: "LiteLLM, Claude Code Kaynaklı Sızıntı Sonrasında Yazılımına Sızıldığını Açıkladı"
 description: "Yapay zekâ ağ geçidi LiteLLM, Claude Code tarafından sızdırılan GitHub jetonlarının korsanlar tarafından kullanılmasıyla yazılımının zehirlendiğini duyurdu."
 category: teknoloji
 date: 2026-10-23T09:50:57.526Z

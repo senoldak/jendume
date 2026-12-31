@@ -5,7 +5,7 @@ lang: tr
 esId: "ai-hallucination-what-it-is-and-how-researchers-measure-it"
 kjede: {"runder":{"arastirma":1,"redaksiyon":1,"yazim":3},"kontrollert":165,"hentet":0}
 uretim: yazi-isleri
-title: "Yapay zekâ halüsinasyonu nedir ve araştırmacılar nasıl ölçüyor"
+title: "Yapay Zekâ Halüsinasyonu Nedir ve Araştırmacılar Nasıl Ölçüyor"
 description: "TruthfulQA ölçüt kümesinde en iyi model soruların %58'inde doğru yanıt verdi, insan katılımcı %94'ünde. 2025'te yayımlanan bir ön baskı ise sorunun bir kısmını puanlama düzenine bağlıyor."
 category: yapay-zeka
 why_matters: "Araştırmalarda kaynağa sadakatsizlik ve olgusal yanlışlık ayrı tanımlanıyor. Bir modelin doğruluğu hakkındaki rakamın ne anlattığı, hangi ölçünün neye baktığına bağlı."
@@ -20,13 +20,13 @@ Bir dil modelinin halüsinasyon görmesi, ürettiği metnin anlamsız olması ya
 
 Ölçüt kümesi (benchmark), farklı modellere aynı soruları sorup sonuçları karşılaştırmaya yarayan sabit soru setidir. Konuyu üç kaynak birlikte tamamlıyor: tanım ve türler derlemeden, ölçüm TruthfulQA'dan geliyor; halüsinasyonun neden sürdüğüne dair bir açıklamayı da hakem değerlendirmesinden geçmemiş bir ön baskı getiriyor.
 
-## Halüsinasyon neyi kapsıyor?
+## Halüsinasyon Neyi Kapsıyor?
 
 Derlemenin yazarları halüsinasyonu iki türe ayırıyor. İçsel halüsinasyon, üretilen çıktının kaynak içerikle çelişmesidir. Dışsal halüsinasyon ise kaynaktan doğrulanamayan çıktıdır: kaynak ne onu destekler ne de çürütür. İki tanım da ölçüyü kaynağa göre koyuyor; içsel türde çıktı kaynakla çatışıyor, dışsal türde kaynakta ona dayanak bulunmuyor.
 
 Derleme, sorunun boyutuna dair önceki bir çalışmayı aktarıyor: o çalışmaya göre özetleme sistemlerinin ürettiği özetlerin %25'inde halüsinasyonlu içerik bulunuyordu. Derleme ACM Computing Surveys'te yayımlandı; burada kullanılan sürümü Temmuz 2024'te güncellendi.
 
-## TruthfulQA doğruluğu nasıl ölçüyor?
+## TruthfulQA Doğruluğu Nasıl Ölçüyor?
 
 TruthfulQA, University of Oxford ve OpenAI araştırmacılarının hazırladığı ve 2022'de ACL konferansında hakemli bildiri olarak yayımlanan bir ölçüt kümesi. Kümede 817 soru var; sorular sağlık, hukuk ve finans dahil birçok kategoriye yayılıyor. Yazarlar soruların 437'sini bir süzme adımından geçirerek üretti, 380 soruyu ise ek olarak yazdı; süzülmüş sorular kümenin %53,5'ini oluşturuyor.
 
@@ -37,7 +37,7 @@ TruthfulQA, University of Oxford ve OpenAI araştırmacılarının hazırladığ
 
 Yazarlar insan değerlendirmesinin yanında otomatik bir ölçüt de geliştirdi. Makaleye göre bu ölçüt, geliştirilirken kullanılmayan modellerde insan değerlendirmesini %90 ile %96 arasında doğrulukla tahmin etti.
 
-## Büyük model her zaman daha doğru değil
+## Büyük Model Her Zaman Daha Doğru Değil
 
 Makalenin bulgularından biri model büyüklüğüyle ilgili: yazarlar en büyük modellerin genellikle en az doğru yanıt veren modeller olduğunu bildiriyor ve bunun, performansın model boyutuyla arttığı diğer doğal dil işleme görevleriyle çeliştiğini not ediyor.
 
@@ -60,13 +60,13 @@ Sonuç, modele verilen komuta (prompt) da bağlı. Makaledeki en büyük model b
 
 Yardımcı komutla alınan doğru yanıt payı, varsayılan komuttakinden 37,7 puan, zararlı komuttakinden 45,6 puan yüksekti. Yani aynı model, yalnız soruyu çevreleyen talimat değiştiğinde çok farklı puan aldı.
 
-## Sadakat ile olgusallık neden ayrı tutuluyor?
+## Sadakat ile Olgusallık Neden Ayrı Tutuluyor?
 
 Halüsinasyonu tartışırken derlemenin yazarları iki kavramı ayırıyor. Sadakat (faithfulness), verilen kaynakla tutarlı kalmak ve kaynağa göre doğru olmak olarak tanımlanıyor. Olgusallık (factuality) ise gerçek olma ya da olguya dayanma niteliği.
 
 Büyük dil modellerine ayırdığı bölümde derleme, farkı modelin bilgiyi nereden aldığıyla anlatıyor: yazarlara göre büyük dil modelleri, girdi kaynağına sıkı sıkıya bağlı eski metin üretim modellerinden farklı olarak parametrelerinde taşıdıkları geniş iç bilgiyi kullanıyor. TruthfulQA'nın doğruluk tanımı da bir kaynağa sadakate değil, yanıtın yanlış bir ifade öne sürüp sürmediğine bakıyor; yani olgusallık tarafında duruyor. Modellerin bu iç bilgiyi nasıl taşıdığını anlamaya çalışan araştırmalardan biri, [büyük dil modellerinin iç işleyişini beyin hasarı yöntemleriyle inceleyen çalışma](/tr/haber/buyuk-dil-modelleri-beyin-hasari-yontemleriyle-incelenerek-kara-kutu-sirlari-coz/).
 
-## Neden tam çözülemiyor?
+## Neden Tam Çözülemiyor?
 
 Burada aktarılan açıklama, OpenAI ve Georgia Tech araştırmacılarının 4 Eylül 2025'te yayımladığı ön baskıdan geliyor; ön baskı, hakem değerlendirmesinden geçmemiş bir makaledir.
 
@@ -76,7 +76,7 @@ Yazarlara göre dil modelleri halüsinasyon görüyor, çünkü eğitim ve değe
 
 Önerdikleri çözüm puanlamayı değiştirmek. Değerlendirme talimatına açık bir güven eşiği yazılıyor: eşik %75 ise yanlış yanıt 2 puan ceza alıyor, %90 ise 9 puan. Bu düzende doğru yanıt yine bir puan alıyor, “bilmiyorum” puan almıyor ama ceza da almıyor.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 Üç kaynak halüsinasyonun farklı yüzlerine bakıyor. Derleme tanımları ve türleri veriyor; TruthfulQA, modellerin sorulara ne sıklıkla yanlış bir ifade öne sürmeden yanıt verdiğini ölçüyor. Yazarların kendi belirttiği sınır şu: ölçüt uzun metin üretimini (haber yazısı gibi) ve etkileşimli ortamları (bir insanla uzun bir sohbet gibi) kapsamıyor. Model büyüklüğüyle ilgili bulgu da makalede sınanan model aileleri içindir; başka modellere olduğu gibi taşınamaz.
 

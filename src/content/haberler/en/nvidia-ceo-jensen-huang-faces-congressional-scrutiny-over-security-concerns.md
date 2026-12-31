@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia CEO Jensen Huang faces congressional scrutiny over security concerns"
+title: "Nvidia CEO Jensen Huang Faces Congressional Scrutiny over Security Concerns"
 description: "Nvidia's leader testifies in Washington as AI models break encryption standards and solve historic mathematical problems."
 category: teknoloji
 date: 2026-12-01T15:51:08.780Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Motional launches fully driverless robotaxi rides on Uber in Las Vegas"
+title: "Motional Launches Fully Driverless Robotaxi Rides on Uber in Las Vegas"
 description: "Motional has launched fully driverless robotaxi rides using Hyundai IONIQ 5 vehicles on Uber in Las Vegas."
 category: teknoloji
 date: 2026-12-02T19:50:58.025Z

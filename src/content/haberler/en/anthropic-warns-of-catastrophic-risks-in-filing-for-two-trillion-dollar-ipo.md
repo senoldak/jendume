@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic warns of catastrophic risks in filing for two trillion dollar IPO"
+title: "Anthropic Warns of Catastrophic Risks in Filing for Two Trillion Dollar IPO"
 description: "AI firm Anthropic has outlined severe existential risks in its massive IPO prospectus, while reports indicate that China's AI bubble has burst with hundreds of billions wiped out."
 category: ekonomi
 date: 2026-10-27T17:51:02.057Z

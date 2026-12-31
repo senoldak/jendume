@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hazle Township sakinleri Amazon Veri Merkezi projesini reddediyor"
+title: "Hazle Township Sakinleri Amazon Veri Merkezi Projesini Reddediyor"
 description: "Pensilvanya'daki Hazle Township sakinleri, Amazon Web Services veri merkezi projesi kapsamında kişi başı önerilen 10.000 dolarlık nakit ödemeyi rüşvet olarak nitelendirerek geri çeviriyor."
 category: teknoloji
 date: 2026-10-17T13:50:57.809Z

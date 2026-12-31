@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Boise State University researchers use Morse code to test AI models"
+title: "Boise State University Researchers Use Morse Code to Test AI Models"
 description: "Researchers have developed a new benchmarking protocol using human Morse code signals to test the timing capabilities of brain-inspired AI systems."
 category: bilim
 date: 2026-12-14T21:50:51.557Z

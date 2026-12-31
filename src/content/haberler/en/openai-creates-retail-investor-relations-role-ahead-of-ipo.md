@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI creates retail investor relations role ahead of IPO"
+title: "OpenAI Creates Retail Investor Relations Role Ahead of IPO"
 description: "OpenAI is preparing for its public debut by creating a dedicated role to engage with individual retail investors."
 category: ekonomi
 date: 2026-12-17T17:51:01.720Z

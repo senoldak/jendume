@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic ve Arm endüstriyel cihazlar için yapay zekâ standardı geliştiriyor"
+title: "Anthropic ve Arm Endüstriyel Cihazlar İçin Yapay Zekâ Standardı Geliştiriyor"
 description: "Anthropic ve Arm, yapay zekâ ajanlarının farklı üreticilere ait sensör ve robotlarla ortak bir dilde iletişim kurmasını sağlayan standardı genişletiyor."
 category: teknoloji
 date: 2026-12-17T05:50:49.604Z

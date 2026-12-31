@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MonoRace autonomous drone outperforms human world champions"
+title: "MonoRace Autonomous Drone Outperforms Human World Champions"
 description: "Developed by Delft University of Technology researchers, the AI-powered drone MonoRace outperformed human world champions."
 category: bilim
 date: 2026-10-21T15:51:28.381Z

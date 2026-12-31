@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zyphra, kodlama ve ajan görevleri için ZAYA1.5-8B-Diffusion modelini yayımladı"
+title: "Zyphra, Kodlama ve Ajan Görevleri İçin ZAYA1.5-8B-Diffusion Modelini Yayımladı"
 description: "Zyphra, tek bir geçişte metin üretip doğrulayabilen ve işlem hızını 2,1 kata kadar artıran yeni açık ağırlıklı modelini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-11T13:50:51.998Z

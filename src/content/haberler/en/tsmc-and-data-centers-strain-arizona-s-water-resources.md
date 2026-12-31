@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TSMC and data centers strain Arizona's water resources"
+title: "TSMC and Data Centers Strain Arizona's Water Resources"
 description: "Massive semiconductor foundries and new data center projects in Arizona are putting immense pressure on the state's limited water supply."
 category: teknoloji
 date: 2026-10-29T13:51:56.560Z

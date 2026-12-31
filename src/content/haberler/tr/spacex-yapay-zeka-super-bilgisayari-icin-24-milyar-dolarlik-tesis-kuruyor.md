@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX yapay zekâ süper bilgisayarı için 24 milyar dolarlık tesis kuruyor"
+title: "SpaceX Yapay Zekâ Süper Bilgisayarı İçin 24 Milyar Dolarlık Tesis Kuruyor"
 description: "Elon Musk'ın uzay şirketi SpaceX, Teksas'ta yapay zekâ altyapısını desteklemek amacıyla devasa bir veri merkezi ve kendi elektrik santralini inşa etmeyi planlıyor."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

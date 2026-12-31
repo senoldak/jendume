@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI launches Decisions API powered by GPT-6 Luna for general use"
+title: "OpenAI Launches Decisions API Powered by GPT-6 Luna for General Use"
 description: "OpenAI has made its Decisions API generally available, offering fast and cost-effective decision-making for applications."
 category: yapay-zeka
 date: 2026-10-22T19:51:05.575Z

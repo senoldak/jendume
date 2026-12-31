@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerinin su tüketimi yerel kaynakları zorluyor"
+title: "Veri Merkezlerinin Su Tüketimi Yerel Kaynakları Zorluyor"
 description: "Yapay zekâ modellerini çalıştıran veri merkezlerinin dörtte biri, su kaynaklarının kısıtlı olduğu bölgelerde yer alıyor ve bu durum yerel topluluklar için risk oluşturuyor."
 category: teknoloji
 date: 2026-11-09T07:50:48.384Z

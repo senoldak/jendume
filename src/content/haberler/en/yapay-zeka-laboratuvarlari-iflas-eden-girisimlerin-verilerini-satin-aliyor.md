@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Labs are buying data from dead startups to train models"
+title: "Labs Are Buying Data from Dead Startups to Train Models"
 description: "As AI labs run out of public data to train their models, they are turning to the digital archives and codebases of failing startups."
 category: yapay-zeka
 date: 2026-10-13T10:50:39.807Z

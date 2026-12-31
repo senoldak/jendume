@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple Silicon Macs pooled into shared GPU network via Minions system"
+title: "Apple Silicon Macs Pooled into Shared GPU Network via Minions System"
 description: "Apple researchers have introduced the Minions system, which pools idle Apple Silicon Macs into a shared AI computing network."
 category: teknoloji
 date: 2026-10-18T11:50:54.743Z

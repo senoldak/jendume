@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple Watch new features record surrounding conversations for AI"
+title: "Apple Watch New Features Record Surrounding Conversations for AI"
 description: "New features added to Apple Watch record surrounding conversations and feed them into Siri AI for summaries."
 category: teknoloji
 date: 2026-12-05T17:50:53.100Z

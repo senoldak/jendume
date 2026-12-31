@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "xAI offers to buy homes near Mississippi data center plant"
+title: "xAI Offers to Buy Homes near Mississippi Data Center Plant"
 description: "Elon Musk's xAI is offering to buy homes near its Southaven power plant in Mississippi, requiring homeowners to drop noise lawsuits as a condition."
 category: teknoloji
 date: 2026-10-30T15:51:54.513Z

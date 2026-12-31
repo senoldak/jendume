@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Senator Josh Hawley proposes one-year moratorium on AI data center projects"
+title: "Senator Josh Hawley Proposes One-Year Moratorium on AI Data Center Projects"
 description: "Senator Josh Hawley has introduced legislation to pause AI data center construction for one year, citing concerns over utility costs and community impact."
 category: dunya
 date: 2026-12-09T21:50:49.330Z

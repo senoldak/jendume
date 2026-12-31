@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Labor market shows signs of shifting due to AI impact"
+title: "Labor Market Shows Signs of Shifting Due to AI Impact"
 description: "New research indicates that AI is increasing entry-level unemployment and complicating hiring processes for job seekers."
 category: ekonomi
 date: 2026-12-23T21:50:54.822Z

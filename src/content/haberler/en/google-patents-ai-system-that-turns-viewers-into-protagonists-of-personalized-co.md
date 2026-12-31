@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google patents AI system that turns viewers into protagonists of personalized content"
+title: "Google Patents AI System That Turns Viewers into Protagonists of Personalized Content"
 description: "Google has filed a patent for an AI system that analyzes viewing habits to place users as the main characters in custom-generated films and shows."
 category: yapay-zeka
 date: 2026-11-25T11:50:54.976Z

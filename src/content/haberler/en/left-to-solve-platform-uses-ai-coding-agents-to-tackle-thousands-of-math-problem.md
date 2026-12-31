@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Left to Solve platform uses AI coding agents to tackle thousands of math problems"
+title: "Left to Solve Platform Uses AI Coding Agents to Tackle Thousands of Math Problems"
 description: "Created by an 18-year-old student in France, Left to Solve invites users to harness their AI subscriptions for mathematical research."
 category: bilim
 date: 2026-12-01T07:50:52.558Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nick Cammarata publishes a 26,000-word claim arguing AI models are easier to understand"
+title: "Nick Cammarata Publishes a 26,000-Word Claim Arguing AI Models Are Easier to Understand"
 description: "Goodfire researcher Nick Cammarata argues that neural networks follow a hidden logic and may be far easier to interpret than previously thought."
 category: bilim
 date: 2026-10-19T17:50:57.903Z

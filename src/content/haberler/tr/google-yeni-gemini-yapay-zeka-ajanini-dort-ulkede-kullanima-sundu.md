@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yeni Gemini yapay zekâ ajanını dört ülkede kullanıma sundu"
+title: "Google Yeni Gemini Yapay Zekâ Ajanını Dört Ülkede Kullanıma Sundu"
 description: "Google, uygulamalar arası çalışan ve proaktif görev yönetimi sunan yeni Gemini ajanını Amerika Birleşik Devletleri, Kanada, Avustralya ve Güney Kore'de ücretsiz olarak erişime açtı."
 category: yapay-zeka
 date: 2026-12-14T17:50:54.497Z

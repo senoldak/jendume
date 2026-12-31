@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tata Communications Hindistan genelinde yapay zekâ fiber ağı kuruyor"
+title: "Tata Communications Hindistan Genelinde Yapay Zekâ Fiber Ağı Kuruyor"
 description: "Tata Communications, Hindistan'daki yapay zekâ veri merkezlerini birbirine bağlamak için yaklaşık 450 milyon dolar yatırımla yeni fiber ağ kuruyor."
 category: teknoloji
 date: 2026-10-26T09:51:01.440Z

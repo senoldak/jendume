@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "United Kingdom plans to continue AI data center construction"
+title: "United Kingdom Plans to Continue AI Data Center Construction"
 description: "The UK growth minister stated that data center construction will continue as essential infrastructure projects to support economic growth."
 category: dunya
 date: 2026-11-08T19:50:53.736Z

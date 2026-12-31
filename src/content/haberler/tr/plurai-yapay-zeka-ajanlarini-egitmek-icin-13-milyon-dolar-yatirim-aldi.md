@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Plurai, yapay zekâ ajanlarını eğitmek için 13 milyon dolar yatırım aldı"
+title: "Plurai, Yapay Zekâ Ajanlarını Eğitmek İçin 13 Milyon Dolar Yatırım Aldı"
 description: "Plurai, otonom araç teknolojilerinden esinlenen simülasyon platformuyla yapay zekâ ajanlarının güvenilirliğini artırmayı hedefliyor."
 category: yapay-zeka
 date: 2026-11-11T15:50:50.732Z

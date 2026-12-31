@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bull and Schwarz Digits partner to build European AI cloud infrastructure"
+title: "Bull and Schwarz Digits Partner to Build European AI Cloud Infrastructure"
 description: "French tech firm Bull and Schwarz Digits, the IT arm of Lidl's parent company, have joined forces to create a sovereign European AI and cloud stack to ensure data jurisdiction."
 category: teknoloji
 date: 2026-11-03T15:50:53.072Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ByteDance AI research chief Wu Yonghui leaves the company"
+title: "ByteDance AI Research Chief Wu Yonghui Leaves the Company"
 description: "Wu Yonghui, who led AI models at ByteDance, is leaving the company shortly after CEO Liang Rubo took direct control of the Seed research division."
 category: ekonomi
 date: 2026-12-25T17:50:58.351Z

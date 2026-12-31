@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA DLSS 5 Neural Rendering delivers up to forty percent performance boost in games"
+title: "NVIDIA DLSS 5 Neural Rendering Delivers up to Forty Percent Performance Boost in Games"
 description: "NVIDIA's new DLSS 5 Neural Rendering model has been integrated into unsupported games by modders, delivering a significant increase in frame rates."
 category: teknoloji
 date: 2026-10-17T09:50:58.218Z

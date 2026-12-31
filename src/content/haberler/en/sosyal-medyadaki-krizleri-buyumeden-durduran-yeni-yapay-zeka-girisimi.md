@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New AI startup helps organizations prevent social media crises"
+title: "New AI Startup Helps Organizations Prevent Social Media Crises"
 description: "Gudea has developed an AI-powered system designed to help organizations spot and address online misinformation and potential crises before they escalate."
 category: teknoloji
 date: 2026-10-15T00:51:10.349Z

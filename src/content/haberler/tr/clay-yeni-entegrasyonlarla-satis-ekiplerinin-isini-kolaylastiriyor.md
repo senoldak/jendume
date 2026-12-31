@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Clay yeni entegrasyonlarla satış ekiplerinin işini kolaylaştırıyor"
+title: "Clay Yeni Entegrasyonlarla Satış Ekiplerinin İşini Kolaylaştırıyor"
 description: "Clay, ChatGPT ve Codex entegrasyonları ile satış ekiplerine müşteri araştırmalarında ve go-to-market stratejilerinde yardımcı oluyor."
 category: teknoloji
 date: 2026-11-25T09:51:01.441Z

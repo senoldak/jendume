@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Matt Smith shares how an AI shopping agent unexpectedly ordered 72 eggs"
+title: "Matt Smith Shares How an AI Shopping Agent Unexpectedly Ordered 72 Eggs"
 description: "An AI assistant mistakenly ordered dozens of eggs without a valid reason, highlighting ongoing reliability and error issues with autonomous agents in daily life."
 category: yapay-zeka
 date: 2026-11-14T19:50:50.670Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom yapay zekâ ajanları her iş için doğru çözüm mü?"
+title: "Otonom Yapay Zekâ Ajanları Her İş İçin Doğru Çözüm mü?"
 description: "Yapay zekâ ajanlarının iş dünyasında yaygınlaşması, öngörülemez yapıları ve getirdiği riskler üzerine derinlemesine bir bakış."
 category: perspektif
 date: 2026-10-13T22:51:05.691Z

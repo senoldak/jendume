@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amerika Birleşik Devletleri veri merkezleri elektrik faturalarını artırıyor"
+title: "Amerika Birleşik Devletleri Veri Merkezleri Elektrik Faturalarını Artırıyor"
 description: "Yapay zekâ veri merkezlerinin artan enerji talebi, Amerika Birleşik Devletleri genelinde hanehalkı elektrik faturalarının yükselmesine neden oluyor ve maliyetlerin abonelere yansıtılması tartışma yaratıyor."
 category: ekonomi
 date: 2026-10-31T05:52:04.607Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft Auto SR teknolojisi el konsolları ve bilgisayarlar için yayımlandı"
+title: "Microsoft Auto SR Teknolojisi el Konsolları ve Bilgisayarlar İçin Yayımlandı"
 description: "Microsoft, yapay zekâ destekli görüntü iyileştirme aracı Auto SR'ı ROG Ally X ve Copilot+ bilgisayarlar için tam sürüm olarak kullanıma sundu."
 category: teknoloji
 date: 2026-11-11T13:50:51.103Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SoftBank yapay zekâ veri merkezleri için yaptığı enerji yatırımında milyarlarca dolar kaybetti"
+title: "SoftBank Yapay Zekâ Veri Merkezleri İçin Yaptığı Enerji Yatırımında Milyarlarca Dolar Kaybetti"
 description: "Yapay zekâ veri merkezlerinin enerji ihtiyacını karşılamak için doğal gaz santrallerine büyük yatırım yapan SoftBank, stratejik bir hata nedeniyle ciddi finansal kayıp yaşadı."
 category: ekonomi
 date: 2026-11-12T17:50:52.116Z

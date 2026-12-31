@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Wikimedia asks court to rule AI training fair use in copyright case"
+title: "Wikimedia Asks Court to Rule AI Training Fair Use in Copyright Case"
 description: "The Wikimedia Foundation argued in a copyright lawsuit filing that training AI models on copyrighted works is likely fair use, while chatbot copying should be evaluated separately."
 category: perspektif
 date: 2026-10-30T11:51:34.759Z

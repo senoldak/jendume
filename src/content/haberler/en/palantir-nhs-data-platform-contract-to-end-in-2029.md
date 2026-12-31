@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Palantir NHS data platform contract to end in 2029"
+title: "Palantir NHS Data Platform Contract to End in 2029"
 description: "The UK government will end Palantir's NHS data platform contract in 2029 rather than cutting the deal early."
 category: dunya
 date: 2026-11-19T09:50:58.427Z

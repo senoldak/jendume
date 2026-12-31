@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI kişisel verilerin arama sonuçlarını nasıl şekillendirdiğini açıkladı"
+title: "OpenAI Kişisel Verilerin Arama Sonuçlarını Nasıl Şekillendirdiğini Açıkladı"
 description: "OpenAI, ChatGPT arama sonuçlarının alaka düzeyi, güncellik, arama niyeti ve kullanıcı hafızasına göre nasıl belirlendiğini paylaştı."
 category: teknoloji
 date: 2026-12-25T15:50:53.429Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic açık kaynaklı projeler için ücretsiz güvenlik tarayıcısı sundu"
+title: "Anthropic Açık Kaynaklı Projeler İçin Ücretsiz Güvenlik Tarayıcısı Sundu"
 description: "Anthropic, kritik açık kaynaklı projeler için Claude modellerini kullanan ücretsiz ve isteğe bağlı bir güvenlik tarayıcısı olan OSS Scanner aracını duyurdu."
 category: teknoloji
 date: 2026-10-25T13:50:57.227Z

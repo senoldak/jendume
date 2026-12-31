@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Software vulnerabilities are addressed through game theory in the AI era"
+title: "Software Vulnerabilities Are Addressed Through Game Theory in the AI Era"
 description: "As frontier AI models rapidly multiply cybersecurity vulnerabilities, researchers have developed a game theory model to give software vendors a strategic head start."
 category: perspektif
 date: 2026-10-26T17:51:09.812Z

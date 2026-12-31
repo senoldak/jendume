@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Factory yeni yazılım asistanı Droid 1.0 sürümünü duyurdu"
+title: "Factory Yeni Yazılım Asistanı Droid 1.0 Sürümünü Duyurdu"
 description: "Factory, programlı araç çağırma özelliğine sahip model bağımsız kodlama asistanı Droid 1.0 sürümünü yayınladı."
 category: teknoloji
 date: 2026-10-31T13:52:04.963Z

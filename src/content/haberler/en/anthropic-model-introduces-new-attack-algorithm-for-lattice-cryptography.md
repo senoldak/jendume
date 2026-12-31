@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic model introduces new attack algorithm for lattice cryptography"
+title: "Anthropic Model Introduces New Attack Algorithm for Lattice Cryptography"
 description: "Anthropic has developed a new attack algorithm using an unreleased AI model to target lattice-based cryptography. Experts note the method is vastly impractical, requiring computational resources exceeding the age of the universe."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

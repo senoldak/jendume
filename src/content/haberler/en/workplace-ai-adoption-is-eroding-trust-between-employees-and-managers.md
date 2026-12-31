@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workplace AI adoption is eroding trust between employees and managers"
+title: "Workplace AI Adoption Is Eroding Trust Between Employees and Managers"
 description: "Companies pushing employees to use AI tools are facing an unexpected trust crisis. New research shows that employees who rely on AI are perceived as less trustworthy by their supervisors."
 category: perspektif
 date: 2026-11-07T17:50:51.988Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dell executive discusses token economics and rising infrastructure costs"
+title: "Dell Executive Discusses Token Economics and Rising Infrastructure Costs"
 description: "Enterprises are shifting toward open models to reduce AI inference costs as hybrid infrastructure gains prominence."
 category: ekonomi
 date: 2026-10-23T21:51:00.408Z

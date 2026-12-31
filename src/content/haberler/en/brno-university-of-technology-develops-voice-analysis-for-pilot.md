@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Brno University of Technology develops voice analysis for pilot fatigue"
+title: "Brno University of Technology Develops Voice Analysis for Pilot Fatigue"
 description: "Researchers are developing an AI-powered system that analyzes voice patterns to estimate pilot cognitive workload and identify signs of fatigue."
 category: bilim
 date: 2026-12-22T13:51:10.281Z

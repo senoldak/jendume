@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gilbert + Tobin hukuk süreçlerinde yapay zekâ ile verimliliği artırıyor"
+title: "Gilbert + Tobin Hukuk Süreçlerinde Yapay Zekâ ile Verimliliği Artırıyor"
 description: "Avustralya merkezli hukuk firması Gilbert + Tobin, ChatGPT Enterprise ve özel araçlar kullanarak avukatların iş yapış biçimini dönüştürüyor."
 category: yapay-zeka
 date: 2026-11-11T03:50:50.939Z

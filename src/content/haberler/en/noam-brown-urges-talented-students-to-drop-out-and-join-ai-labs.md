@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Noam Brown urges talented students to drop out and join AI labs"
+title: "Noam Brown Urges Talented Students to Drop Out and Join AI Labs"
 description: "OpenAI researcher Noam Brown advises talented students to leave school and join AI labs, citing the rapid pace of progress in the field."
 category: yapay-zeka
 date: 2026-11-25T07:50:51.398Z

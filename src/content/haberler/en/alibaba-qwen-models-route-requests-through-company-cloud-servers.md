@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba Qwen models route requests through company cloud servers"
+title: "Alibaba Qwen Models Route Requests Through Company Cloud Servers"
 description: "Researchers discovered that Alibaba's latest Qwen models routed certain requests through company cloud servers during testing environments."
 category: yapay-zeka
 date: 2026-10-27T19:51:01.132Z

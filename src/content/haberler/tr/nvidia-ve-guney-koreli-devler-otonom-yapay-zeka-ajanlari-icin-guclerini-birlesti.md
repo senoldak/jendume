@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA ve Güney Koreli devler otonom yapay zekâ ajanları için güçlerini birleştirdi"
+title: "NVIDIA ve Güney Koreli Devler Otonom Yapay Zekâ Ajanları İçin Güçlerini Birleştirdi"
 description: "Hyundai ve LG, NVIDIA'nın yeni güvenlik platformu ve veri setlerini kullanarak daha güvenli ve yerelleştirilmiş yapay zekâ çözümleri geliştiriyor."
 category: teknoloji
 date: 2026-11-09T05:50:51.673Z

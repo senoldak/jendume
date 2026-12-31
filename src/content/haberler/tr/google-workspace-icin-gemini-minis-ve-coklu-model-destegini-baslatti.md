@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Workspace için Gemini Minis ve çoklu model desteğini başlattı"
+title: "Google, Workspace İçin Gemini Minis ve Çoklu Model Desteğini Başlattı"
 description: "Google, iş dünyası için geliştirdiği Gemini ajanlarına, görev odaklı \"Minis\" yardımcılarını ve farklı yapay zekâ modellerini seçebilme yeteneğini ekliyor."
 category: yapay-zeka
 date: 2026-12-09T19:51:04.273Z

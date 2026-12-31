@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Motorola develops new wearable AI device Moto AI Pin"
+title: "Motorola Develops New Wearable AI Device Moto AI Pin"
 description: "Motorola is developing a wearable AI device codenamed Harmony, aiming to reduce smartphone reliance and simplify daily tasks through ambient computing."
 category: teknoloji
 date: 2026-12-23T13:50:58.790Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic completes record-breaking initial public offering"
+title: "Anthropic Completes Record-Breaking Initial Public Offering"
 description: "AI company Anthropic has officially gone public on the Nasdaq, marking a record-breaking milestone for the technology sector."
 category: ekonomi
 date: 2026-11-19T13:50:53.683Z

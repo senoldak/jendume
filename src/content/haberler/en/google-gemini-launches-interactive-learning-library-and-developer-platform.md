@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Gemini launches interactive learning library and developer platform"
+title: "Google Gemini Launches Interactive Learning Library and Developer Platform"
 description: "Google has introduced an interactive exploration library for Gemini to visualize complex topics and launched a new platform to streamline third-party application integrations."
 category: yapay-zeka
 date: 2026-10-29T17:52:11.586Z

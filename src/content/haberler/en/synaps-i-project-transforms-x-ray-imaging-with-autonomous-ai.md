@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SYNAPS-I project transforms X-ray imaging with autonomous AI"
+title: "SYNAPS-I Project Transforms X-Ray Imaging with Autonomous AI"
 description: "U.S. Department of Energy laboratories have integrated AI into X-ray experiments, enabling real-time data analysis and autonomous experimental guidance."
 category: bilim
 date: 2026-11-04T15:50:49.438Z

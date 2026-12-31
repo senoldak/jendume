@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepSeek commissions external safety evaluation for V4 Pro AI model"
+title: "DeepSeek Commissions External Safety Evaluation for V4 Pro AI Model"
 description: "DeepSeek hired Beijing-based AI safety consultancy Concordia AI to test whether its flagship V4 Pro model could evade human control."
 category: perspektif
 date: 2026-11-28T13:50:52.488Z

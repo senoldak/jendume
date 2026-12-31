@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bland launches Tofu-1 speech-to-speech model for phone calls"
+title: "Bland Launches Tofu-1 Speech-to-Speech Model for Phone Calls"
 description: "San Francisco-based voice AI company Bland has released Tofu-1, a full-duplex speech-to-speech model designed for phone calls, in a research preview."
 category: yapay-zeka
 date: 2026-11-15T11:50:52.681Z

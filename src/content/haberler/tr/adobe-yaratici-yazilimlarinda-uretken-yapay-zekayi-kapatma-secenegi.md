@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Adobe yaratıcı yazılımlarında üretken yapay zekâyı kapatma seçeneği sunuyor"
+title: "Adobe Yaratıcı Yazılımlarında Üretken Yapay Zekâyı Kapatma Seçeneği Sunuyor"
 description: "Adobe, popüler yaratıcı uygulamalarında kullanıcıların üretken yapay zekâ özelliklerini tamamen devre dışı bırakmasına olanak tanıyan yeni bir ayar seçeneğini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-16T17:50:57.300Z

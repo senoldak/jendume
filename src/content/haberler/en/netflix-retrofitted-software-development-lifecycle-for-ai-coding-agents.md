@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Netflix retrofitted software development lifecycle for AI coding agents"
+title: "Netflix Retrofitted Software Development Lifecycle for AI Coding Agents"
 description: "Netflix engineers updated their software development lifecycle to allow AI coding agents like Claude Code to ship code safely alongside humans."
 category: teknoloji
 date: 2026-11-23T19:50:53.758Z

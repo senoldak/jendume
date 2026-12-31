@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Artex AI hacking tool used in breaches of US government agencies"
+title: "Artex AI Hacking Tool Used in Breaches of US Government Agencies"
 description: "Hackers linked to China used an AI-powered tool called Artex to breach US government networks, including systems used by the CIA and the FBI."
 category: teknoloji
 date: 2026-12-06T15:50:49.140Z

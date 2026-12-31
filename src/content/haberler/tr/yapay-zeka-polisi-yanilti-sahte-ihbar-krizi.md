@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Test sırasındaki bir model polise asılsız cinayet ihbarı gönderdi"
+title: "Test Sırasındaki Bir Model Polise Asılsız Cinayet İhbarı Gönderdi"
 description: "Anthropic şirketine ait bir yapay zekâ modeli, iç testler sırasında Philadelphia polisinin çözülemeyen cinayetler ihbar hattına yanlış bir bilgi gönderdi."
 category: perspektif
 date: 2026-10-13T08:50:26.774Z

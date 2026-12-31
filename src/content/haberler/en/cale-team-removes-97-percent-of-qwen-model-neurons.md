@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cale team removes 97 percent of Qwen model neurons"
+title: "Cale Team Removes 97 Percent of Qwen Model Neurons"
 description: "Researchers shrank Alibaba's Qwen model without retraining it while preserving its core reasoning capabilities."
 category: bilim
 date: 2026-12-26T09:50:58.207Z

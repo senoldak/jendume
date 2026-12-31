@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Health AI asistanındaki güvenlik açıkları giderildi"
+title: "Amazon Health AI Asistanındaki Güvenlik Açıkları Giderildi"
 description: "Amazon'un sağlık asistanında tespit edilen güvenlik açıkları, yapay zekâ ajanlarının yetkilendirme süreçlerini gündeme getirdi."
 category: perspektif
 date: 2026-12-28T18:00:54.637Z

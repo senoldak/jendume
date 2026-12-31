@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Walmart and US retailers face intense backlash over rising AI workplace surveillance"
+title: "Walmart and US Retailers Face Intense Backlash over Rising AI Workplace Surveillance"
 description: "The growing implementation of artificial intelligence tools in US retail stores for scheduling and surveillance has sparked criticism from workers and labor unions."
 category: ekonomi
 date: 2026-11-27T10:44:51.033Z

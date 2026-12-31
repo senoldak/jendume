@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Center for AI Safety yeni panosuyla yapay zekânın ekonomik faturasını hesaplıyor"
+title: "Center for AI Safety Yeni Panosuyla Yapay Zekânın Ekonomik Faturasını Hesaplıyor"
 description: "Center for AI Safety tarafından geliştirilen Wage Loss Dashboard, yapay zekâ kaynaklı işten çıkarmaların hanelere ve yerel ekonomilere maliyetini somut verilerle gözler önüne seriyor."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

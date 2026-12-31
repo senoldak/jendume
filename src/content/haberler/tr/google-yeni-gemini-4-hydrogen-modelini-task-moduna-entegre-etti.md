@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yeni Gemini 4 Hydrogen modelini Task moduna entegre etti"
+title: "Google Yeni Gemini 4 Hydrogen Modelini Task Moduna Entegre Etti"
 description: "Google, Gemini yapay zekâ asistanının çok adımlı görevleri yerine getiren Task modunu yeni Gemini 4 Hydrogen modeliyle güncelledi."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Gemini rebrands custom AI bots as Skills for all users"
+title: "Google Gemini Rebrands Custom AI Bots as Skills for All Users"
 description: "Google is replacing its custom Gemini bots known as Gems with a new feature called Skills, making them integrated and free for every user."
 category: yapay-zeka
 date: 2026-12-26T11:50:58.744Z

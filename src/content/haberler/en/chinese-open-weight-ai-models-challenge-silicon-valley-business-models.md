@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chinese open-weight AI models challenge Silicon Valley business models"
+title: "Chinese Open-Weight AI Models Challenge Silicon Valley Business Models"
 description: "Open-weight artificial intelligence models from Chinese labs are rapidly outpacing closed U.S. models in developer usage."
 category: ekonomi
 date: 2026-12-10T17:50:54.840Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Abu Dhabi sign four deals to advance AI integration"
+title: "OpenAI and Abu Dhabi Sign Four Deals to Advance AI Integration"
 description: "OpenAI chief executive Sam Altman signed four agreements in Abu Dhabi covering public services, investment analysis, education, and the energy sector."
 category: ekonomi
 date: 2026-11-02T15:51:02.238Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK Parliament committee proposes legislation to regulate dangerous AI models"
+title: "UK Parliament Committee Proposes Legislation to Regulate Dangerous AI Models"
 description: "Lawmakers in the UK are calling for the creation of an independent regulatory body with the power to halt dangerous AI models."
 category: dunya
 date: 2026-11-18T11:50:50.424Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple updates App Store rules for non-consensual AI images"
+title: "Apple Updates App Store Rules for Non-Consensual AI Images"
 description: "Apple has updated its App Store guidelines to explicitly include non-consensual intimate AI-generated images under content moderation rules."
 category: yapay-zeka
 date: 2026-10-17T09:50:58.218Z

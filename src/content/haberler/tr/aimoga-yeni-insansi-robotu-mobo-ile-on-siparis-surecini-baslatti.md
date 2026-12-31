@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AiMOGA yeni insansı robotu Mobo ile ön sipariş sürecini başlattı"
+title: "AiMOGA Yeni İnsansı Robotu Mobo ile Ön Sipariş Sürecini Başlattı"
 description: "AiMOGA, farklı yaş gruplarının günlük yaşamına eşlik etmek üzere tasarlanan yeni insansı robotu Mobo'yu tanıttı ve küresel ön sipariş sürecini başlattı."
 category: teknoloji
 date: 2026-10-26T09:51:01.440Z

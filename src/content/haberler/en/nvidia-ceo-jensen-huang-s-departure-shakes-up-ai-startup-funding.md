@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia CEO Jensen Huang's departure shakes up AI startup funding"
+title: "Nvidia CEO Jensen Huang's Departure Shakes Up AI Startup Funding"
 description: "Jensen Huang has stepped down as Nvidia's CEO after 33 years, raising concerns over a massive funding gap for artificial intelligence startups."
 category: ekonomi
 date: 2026-11-14T03:50:52.888Z

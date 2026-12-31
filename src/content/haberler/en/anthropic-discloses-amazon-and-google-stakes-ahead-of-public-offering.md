@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic discloses Amazon and Google stakes ahead of public offering"
+title: "Anthropic Discloses Amazon and Google Stakes Ahead of Public Offering"
 description: "Artificial intelligence startup Anthropic has shared details regarding its share distribution with tech giants Amazon and Google as it moves toward an IPO."
 category: ekonomi
 date: 2026-11-18T09:50:52.538Z

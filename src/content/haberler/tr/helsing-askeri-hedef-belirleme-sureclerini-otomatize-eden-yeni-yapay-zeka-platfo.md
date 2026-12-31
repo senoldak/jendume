@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Helsing, askeri hedef belirleme süreçlerini otomatize eden yeni yapay zekâ platformu Clarity'yi tanıttı"
+title: "Helsing, Askeri Hedef Belirleme Süreçlerini Otomatize Eden Yeni Yapay Zekâ Platformu Clarity'yi Tanıttı"
 description: "Alman savunma teknolojileri şirketi Helsing, askeri verileri işleyerek hedef önerileri sunan yapay zekâ tabanlı yeni platformu Clarity'yi kullanıma sundu."
 category: teknoloji
 date: 2026-11-11T15:50:50.732Z

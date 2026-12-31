@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MBZUAI releases PAN 2 as an open world model for physical AI"
+title: "MBZUAI Releases PAN 2 as an Open World Model for Physical AI"
 description: "The Institute of Foundation Models at MBZUAI has launched PAN 2, an open-source world model designed to simulate physical actions for robotics and agents."
 category: yapay-zeka
 date: 2026-11-11T07:50:52.763Z

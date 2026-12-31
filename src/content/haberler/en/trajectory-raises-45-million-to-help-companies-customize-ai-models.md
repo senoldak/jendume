@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Trajectory raises $45 million to help companies customize AI models"
+title: "Trajectory Raises $45 Million to Help Companies Customize AI Models"
 description: "The US-based startup Trajectory secured funding for its platform that enables businesses to train general-purpose AI models for specialized fields like law and finance."
 category: ekonomi
 date: 2026-11-03T15:50:53.072Z

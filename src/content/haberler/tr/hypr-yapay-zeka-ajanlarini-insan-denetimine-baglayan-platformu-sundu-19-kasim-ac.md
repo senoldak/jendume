@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "HYPR, yapay zeka ajanlarını insan denetimine bağlayan platformu sundu · 19 Kasım, açılış"
+title: "HYPR, Yapay Zeka Ajanlarını İnsan Denetimine Bağlayan Platformu Sundu · 19 Kasım, Açılış"
 description: "HYPR, otonom yapay zeka ajanlarının gerçekleştirdiği işlemleri doğrulanmış insan süpervizörlerin yetkisiyle ilişkilendiren yeni güvenlik platformunu kullanıma sundu."
 category: teknoloji
 date: 2026-11-20T03:50:53.631Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "How reliable are artificial intelligence refusal mechanisms?"
+title: "How Reliable Are Artificial Intelligence Refusal Mechanisms?"
 description: "Training modern artificial intelligence models to refuse harmful requests forms a critical safety wall, while simultaneously sparking intense debates over censorship and control."
 category: perspektif
 date: 2026-10-14T00:50:25.740Z

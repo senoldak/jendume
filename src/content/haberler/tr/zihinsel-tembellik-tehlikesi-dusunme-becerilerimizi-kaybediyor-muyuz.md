@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zihinsel tembellik tehlikesi: Düşünme becerilerimizi kaybediyor muyuz?"
+title: "Zihinsel Tembellik Tehlikesi: Düşünme Becerilerimizi Kaybediyor Muyuz?"
 description: "Massachusetts Teknoloji Enstitüsü'nden Profesör Eric So, yapay zekânın aşırı kullanımının bilişsel zayıflamaya yol açabileceği konusunda uyardı ve üretken mücadelenin önemine dikkat çekti."
 category: perspektif
 date: 2026-10-15T06:50:52.295Z

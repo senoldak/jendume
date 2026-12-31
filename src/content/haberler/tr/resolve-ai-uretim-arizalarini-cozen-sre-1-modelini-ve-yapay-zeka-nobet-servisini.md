@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Resolve AI, üretim arızalarını çözen SRE-1 modelini ve yapay zekâ nöbet servisini duyurdu"
+title: "Resolve AI, Üretim Arızalarını Çözen SRE-1 Modelini ve Yapay Zekâ Nöbet Servisini Duyurdu"
 description: "Yazılım arıza giderme şirketi Resolve AI, üretim ortamındaki alarm ve sorunların kök nedenini bulan SRE-1 adlı yeni modelini ve yapay zekâ ajanlarını nöbetçi yapan Primary On-call servisini tanıttı."
 category: yapay-zeka
 date: 2026-11-20T03:50:53.631Z

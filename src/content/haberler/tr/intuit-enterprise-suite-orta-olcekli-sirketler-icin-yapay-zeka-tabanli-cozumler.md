@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Intuit Enterprise Suite orta ölçekli şirketler için yapay zekâ tabanlı çözümler sunuyor"
+title: "Intuit Enterprise Suite Orta Ölçekli Şirketler İçin Yapay Zekâ Tabanlı Çözümler Sunuyor"
 description: "Intuit, orta ölçekli işletmelerin finansal yönetimdeki zorluklarını aşması ve süreçleri otomatikleştirmesi için yapay zekâ tabanlı yeni araçlarını duyurdu."
 category: ekonomi
 date: 2026-10-30T15:51:54.513Z

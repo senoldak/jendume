@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teknoloji şirketleri kendi enerji ve altyapı ağlarını kuruyor"
+title: "Teknoloji Şirketleri Kendi Enerji ve Altyapı Ağlarını Kuruyor"
 description: "Yapay zekâ devrimi, geleneksel enerji ve telekomünikasyon altyapılarının hızına ayak uyduramaması nedeniyle teknoloji devlerini kendi enerji üretim tesislerini kurmaya yöneltiyor."
 category: teknoloji
 date: 2026-10-24T13:51:01.006Z

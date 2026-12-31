@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NorForge researcher uncovers massive cyberattacks using autonomous AI agents"
+title: "NorForge Researcher Uncovers Massive Cyberattacks Using Autonomous AI Agents"
 description: "A cybercriminal utilized autonomous AI agents to launch a massive hacking spree against more than 100 global companies."
 category: teknoloji
 date: 2026-10-22T19:51:05.575Z

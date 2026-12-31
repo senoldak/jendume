@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Conduct raises 100 million dollars in a new funding round"
+title: "Conduct Raises 100 Million Dollars in a New Funding Round"
 description: "Founded by former Palantir executives, AI enterprise startup Conduct has raised 100 million dollars in a new funding round, pushing its valuation to 1.35 billion dollars."
 category: ekonomi
 date: 2026-12-10T13:50:52.129Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPT-6 modelleri matematik problemlerini daha fazla işlem gücüyle çözüyor"
+title: "GPT-6 Modelleri Matematik Problemlerini Daha Fazla İşlem Gücüyle Çözüyor"
 description: "Araştırmacılar, yapay zekâ modellerine daha fazla işlem bütçesi ayırmanın matematiksel yetenekleri üzerindeki etkisini inceledi. Deneyler, modellerin daha uzun süre ve çoklu ajanlarla çalıştırıldığında zorlu problemleri çözebildiğini gösterdi."
 category: bilim
 date: 2026-12-17T03:50:51.271Z

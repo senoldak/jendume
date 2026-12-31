@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robots learn through simulation and trial rather than human imitation"
+title: "Robots Learn Through Simulation and Trial Rather than Human Imitation"
 description: "The era of robots learning by imitating humans is ending; millions of trials in simulated environments are significantly reducing error rates and boosting performance."
 category: yapay-zeka
 date: 2026-12-15T09:50:56.122Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş yerlerinde yapay zekâ hataları profesyonelleri hukuki riskle karşı karşıya bırakıyor"
+title: "İş Yerlerinde Yapay Zekâ Hataları Profesyonelleri Hukuki Riskle Karşı Karşıya Bırakıyor"
 description: "Yapay zekâ araçlarının iş yerlerinde kullanımı hızla yaygınlaşırken, sistemlerin ürettiği hatalı bilgiler ve uydurma kaynaklar çalışanları ve şirketleri hukuki sorumlulukla karşı karşıya bırakıyor."
 category: perspektif
 date: 2026-10-17T11:50:53.524Z

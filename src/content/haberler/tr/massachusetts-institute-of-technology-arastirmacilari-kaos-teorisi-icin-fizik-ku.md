@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Massachusetts Institute of Technology araştırmacıları kaos teorisi için fizik kurallarına uyan yapay zekâ modeli geliştirdi"
+title: "Massachusetts Institute of Technology Araştırmacıları Kaos Teorisi İçin Fizik Kurallarına Uyan Yapay Zekâ Modeli Geliştirdi"
 description: "Massachusetts Institute of Technology araştırmacıları, karmaşık ve kaotik sistemlerin fizik kurallarına tam olarak uyan yapay zekâ modelleriyle simüle edilmesini sağlayan yeni bir yöntem geliştirdi."
 category: bilim
 date: 2026-11-24T03:50:48.950Z

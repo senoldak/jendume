@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla Cybercab araçları Austin'de ilk 2 ayında 8 kazaya karıştı"
+title: "Tesla Cybercab Araçları Austin'de İlk 2 Ayında 8 Kazaya Karıştı"
 description: "Tesla'nın sürücüsüz taksi hizmeti Cybercab, Austin'deki operasyonlarının başlangıcından bu yana 8 trafik kazasıyla gündeme geldi."
 category: teknoloji
 date: 2026-11-18T09:50:52.538Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Waymo robotaksileri sürücülerin geçim kaynağını tehdit ediyor"
+title: "Waymo Robotaksileri Sürücülerin Geçim Kaynağını Tehdit Ediyor"
 description: "Otonom araçların sokaklarda yaygınlaşması, geleneksel taksi ve araç paylaşım sürücüleri için yeni bir ekonomik kaygı dalgası yaratıyor."
 category: ekonomi
 date: 2026-10-31T11:51:55.401Z

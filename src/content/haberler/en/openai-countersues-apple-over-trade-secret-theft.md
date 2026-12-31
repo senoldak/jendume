@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI countersues Apple over trade secret theft"
+title: "OpenAI Countersues Apple over Trade Secret Theft"
 description: "OpenAI has filed a counterclaims lawsuit against Apple, accusing the iPhone maker of trade secret theft and pressuring shared suppliers."
 category: ekonomi
 date: 2026-11-27T19:50:59.677Z

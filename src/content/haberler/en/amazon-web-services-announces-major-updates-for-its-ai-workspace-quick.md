@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Web Services announces major updates for its AI workspace Quick"
+title: "Amazon Web Services Announces Major Updates for Its AI Workspace Quick"
 description: "Amazon Web Services has released updates for its AI workspace Quick, introducing chat-built workflows, multi-agent orchestration, and an updated web experience."
 category: teknoloji
 date: 2026-11-21T03:50:51.800Z

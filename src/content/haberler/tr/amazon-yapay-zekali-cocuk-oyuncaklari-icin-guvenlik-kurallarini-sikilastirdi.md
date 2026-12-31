@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon yapay zekâlı çocuk oyuncakları için güvenlik kurallarını sıkılaştırdı"
+title: "Amazon Yapay Zekâlı Çocuk Oyuncakları İçin Güvenlik Kurallarını Sıkılaştırdı"
 description: "Amazon, yapay zekâ destekli çocuk oyuncaklarında yaşanan güvenlik ihlallerinin ardından, bu ürünlerin satış öncesi denetim süreçlerini zorunlu hale getirdi."
 category: teknoloji
 date: 2026-12-03T21:50:54.475Z

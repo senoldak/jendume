@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bağımsız araştırmacılar yapay zekâ laboratuvarında çalışan seviyesinde yetki aldı"
+title: "Bağımsız Araştırmacılar Yapay Zekâ Laboratuvarında Çalışan Seviyesinde Yetki Aldı"
 description: "Yapay zekâ geliştiricisi Anthropic, güvenlik risklerini bağımsız olarak inceleyebilmeleri için METR araştırmacıklarına şirket içi çalışan erişimi sağladı."
 category: perspektif
 date: 2026-10-15T20:51:00.086Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google ve Meta, PyTorch için TorchTPU yazılımını açık kaynak olarak duyurdu"
+title: "Google ve Meta, PyTorch İçin TorchTPU Yazılımını Açık Kaynak Olarak Duyurdu"
 description: "Google ve Meta, yapay zekâ modellerinin Google Tensor İşleme Birimleri üzerinde doğrudan çalışmasını sağlayan TorchTPU'yu açık kaynaklı hale getirdi."
 category: teknoloji
 date: 2026-10-25T19:50:57.673Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Chatbotlar doğa yürüyüşlerinde yanlış rota önerileriyle tehlike yaratıyor"
+title: "Chatbotlar Doğa Yürüyüşlerinde Yanlış Rota Önerileriyle Tehlike Yaratıyor"
 description: "Yapay zekâ sohbet robotlarının sunduğu hatalı rota ve ekipman tavsiyeleri, dünya genelinde doğa yürüyüşçülerinin mahsur kalmasına ve kurtarma operasyonlarına yol açıyor."
 category: perspektif
 date: 2026-12-13T15:51:03.332Z

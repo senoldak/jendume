@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İlaç keşif girişimi Isomorphic Labs 50 milyar dolar değerleme peşinde"
+title: "İlaç Keşif Girişimi Isomorphic Labs 50 Milyar Dolar Değerleme Peşinde"
 description: "Alphabet bünyesinden doğan ilaç keşif girişimi Isomorphic Labs, yapay zekâ tabanlı teknolojisiyle 50 milyar dolara varan değerlemeyle yeni yatırım turuna hazırlanıyor."
 category: ekonomi
 date: 2026-10-13T10:50:39.807Z

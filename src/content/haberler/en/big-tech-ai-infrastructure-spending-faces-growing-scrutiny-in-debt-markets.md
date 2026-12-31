@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Big Tech AI infrastructure spending faces growing scrutiny in debt markets"
+title: "Big Tech AI Infrastructure Spending Faces Growing Scrutiny in Debt Markets"
 description: "Massive AI infrastructure spending by tech giants is prompting investors to become more selective in debt markets and question the long-term returns."
 category: ekonomi
 date: 2026-11-25T07:50:51.398Z

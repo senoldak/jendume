@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Educational chatbots linked to lower cognitive performance in teenagers"
+title: "Educational Chatbots Linked to Lower Cognitive Performance in Teenagers"
 description: "A new study reveals that teenagers using educational AI tools perform worse on cognitive tests compared to their peers who do not use them."
 category: yapay-zeka
 date: 2026-12-18T15:50:54.679Z

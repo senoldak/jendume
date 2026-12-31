@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TSMC rekor kâr açıklayarak yapay zekâ çip talebinin hız kesmediğini gösterdi"
+title: "TSMC Rekor Kâr Açıklayarak Yapay Zekâ Çip Talebinin Hız Kesmediğini Gösterdi"
 description: "Dünyanın en büyük çip üreticisi TSMC, yapay zekâ çip talebinin etkisiyle üçüncü çeyrekte net kârını yüzde 68,7 artırarak rekor tazeledi."
 category: ekonomi
 date: 2026-10-16T22:50:54.432Z

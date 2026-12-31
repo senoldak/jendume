@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Thinking Machines launches real-time model Inkling Interaction in preview"
+title: "Thinking Machines Launches Real-Time Model Inkling Interaction in Preview"
 description: "Thinking Machines Lab, led by Mira Murati, has released a limited public preview of its new real-time AI model, Inkling Interaction, capable of voice, video, and screen sharing."
 category: yapay-zeka
 date: 2026-12-18T03:51:19.476Z

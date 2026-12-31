@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI enterprise revenue surpasses consumer subscription earnings"
+title: "OpenAI Enterprise Revenue Surpasses Consumer Subscription Earnings"
 description: "OpenAI reports that enterprise sales have overtaken consumer revenue. The company is also eyeing a potential 2027 IPO."
 category: ekonomi
 date: 2026-11-05T05:50:51.118Z

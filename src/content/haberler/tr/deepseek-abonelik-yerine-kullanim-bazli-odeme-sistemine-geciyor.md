@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepSeek abonelik yerine kullanım bazlı ödeme sistemine geçiyor"
+title: "DeepSeek Abonelik Yerine Kullanım Bazlı Ödeme Sistemine Geçiyor"
 description: "DeepSeek, kullanıcılarına aylık sabit ücretler yerine tükettikleri kadar ödeme yapacakları yeni bir fiyatlandırma modelini sunmaya hazırlanıyor."
 category: yapay-zeka
 date: 2026-12-21T17:50:58.881Z

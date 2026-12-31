@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TinyFish introduces infrastructure making web search free for AI agents"
+title: "TinyFish Introduces Infrastructure Making Web Search Free for AI Agents"
 description: "Web infrastructure company TinyFish has made search and fetch operations free within specific limits for AI agents."
 category: teknoloji
 date: 2026-10-18T19:50:59.763Z

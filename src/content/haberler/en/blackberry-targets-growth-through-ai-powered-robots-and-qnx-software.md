@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "BlackBerry targets growth through AI-powered robots and QNX software"
+title: "BlackBerry Targets Growth Through AI-Powered Robots and QNX Software"
 description: "Canada-based BlackBerry is expanding its QNX operating system beyond the automotive sector to target the physical AI and robotics market."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

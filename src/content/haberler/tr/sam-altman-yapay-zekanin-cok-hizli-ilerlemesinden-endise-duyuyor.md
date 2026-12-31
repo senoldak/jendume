@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sam Altman yapay zekânın çok hızlı ilerlemesinden endişe duyuyor"
+title: "Sam Altman Yapay Zekânın Çok Hızlı İlerlemesinden Endişe Duyuyor"
 description: "OpenAI CEO'su Sam Altman, yapay zekânın hızla ilerlemesi karşısında insan kontrolünün korunması gerektiğini vurguladı."
 category: perspektif
 date: 2026-12-01T19:50:59.932Z

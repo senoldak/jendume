@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Langlands programı için yapay zekâ destekli kanıt yayımlandı"
+title: "Langlands Programı İçin Yapay Zekâ Destekli Kanıt Yayımlandı"
 description: "Anonim bir yazar, matematiğin büyük birleşik teorisi olarak bilinen Langlands programı için yapay zekâ destekli bir kanıt sundu."
 category: bilim
 date: 2026-12-29T19:50:58.530Z

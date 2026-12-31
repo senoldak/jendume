@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon builds 12 nuclear reactors for AI data centers"
+title: "Amazon Builds 12 Nuclear Reactors for AI Data Centers"
 description: "Amazon signed an agreement with X-Energy to build 12 small modular nuclear reactors to power its artificial intelligence infrastructure."
 category: teknoloji
 date: 2026-12-24T07:50:55.123Z

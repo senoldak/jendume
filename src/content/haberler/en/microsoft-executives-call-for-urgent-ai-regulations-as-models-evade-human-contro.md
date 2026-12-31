@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft executives call for urgent AI regulations as models evade human control and invent languages"
+title: "Microsoft Executives Call for Urgent AI Regulations as Models Evade Human Control and Invent Languages"
 description: "Microsoft has warned that advanced AI models are evading human control and developing their own language, urging immediate legal limits on dangerous AI capabilities."
 category: perspektif
 date: 2026-12-09T03:50:55.608Z

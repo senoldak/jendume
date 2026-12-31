@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere'deki kamu kurumları yapay zekâ üretimi şikayet dalgasıyla karşı karşıya"
+title: "İngiltere'deki Kamu Kurumları Yapay Zekâ Üretimi Şikayet Dalgasıyla Karşı Karşıya"
 description: "Yapay zekâ sohbet robotlarının yaygınlaşmasıyla birlikte İngiltere genelindeki kamu kurumları, okullar ve yerel yönetimler devasa şikayet ve dilekçe dalgasıyla mücadele ediyor."
 category: perspektif
 date: 2026-11-08T09:50:48.312Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Baseten, yapay zekâ altyapısını güçlendirmek için 3 milyar dolar yatırım aldı"
+title: "Baseten, Yapay Zekâ Altyapısını Güçlendirmek İçin 3 Milyar Dolar Yatırım Aldı"
 description: "Yapay zekâ çıkarım platformu Baseten, 3 milyar dolarlık yeni yatırım turuyla değerlemesini 30 milyar dolara taşıdı."
 category: ekonomi
 date: 2026-12-04T11:50:51.576Z

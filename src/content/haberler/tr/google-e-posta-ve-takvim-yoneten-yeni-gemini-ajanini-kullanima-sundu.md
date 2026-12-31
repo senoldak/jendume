@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, e-posta ve takvim yöneten yeni Gemini ajanını kullanıma sundu"
+title: "Google, E-Posta ve Takvim Yöneten Yeni Gemini Ajanını Kullanıma Sundu"
 description: "Google, kullanıcıların günlük işlerini otomatikleştiren ve doğrudan Google uygulamalarıyla entegre çalışan yeni Gemini ajanını erişime açtı."
 category: yapay-zeka
 date: 2026-12-15T21:50:49.977Z

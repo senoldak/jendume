@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stanford öğrencisi yapay zekâ ile yeni virüsler tasarladı"
+title: "Stanford Öğrencisi Yapay Zekâ ile Yeni Virüsler Tasarladı"
 description: "Stanford Üniversitesi'nden Samuel King, üretken yapay zekâ modellerini kullanarak mikroskobik virüsler için genetik planlar oluşturdu."
 category: bilim
 date: 2026-10-13T18:52:55.320Z

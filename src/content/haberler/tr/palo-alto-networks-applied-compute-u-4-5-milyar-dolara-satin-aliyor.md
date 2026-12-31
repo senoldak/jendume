@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Palo Alto Networks, Applied Compute'u 4,5 milyar dolara satın alıyor"
+title: "Palo Alto Networks, Applied Compute'u 4,5 Milyar Dolara Satın Alıyor"
 description: "Palo Alto Networks, yapay zekâ altyapı şirketi Applied Compute'u 4,5 milyar dolarlık tamamen hisse bazlı bir anlaşmayla bünyesine katıyor."
 category: ekonomi
 date: 2026-11-19T05:50:50.376Z

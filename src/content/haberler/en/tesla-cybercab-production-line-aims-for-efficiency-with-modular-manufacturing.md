@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla Cybercab production line aims for efficiency with modular manufacturing"
+title: "Tesla Cybercab Production Line Aims for Efficiency with Modular Manufacturing"
 description: "Tesla is implementing the \"unboxed\" manufacturing method for its autonomous Cybercab, preparing components in separate modules to streamline assembly."
 category: teknoloji
 date: 2026-10-31T19:51:49.435Z

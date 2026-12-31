@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Strict liability principles explored to hold AI companies accountable for damages"
+title: "Strict Liability Principles Explored to Hold AI Companies Accountable for Damages"
 description: "As AI-related harms rise, legal scholars are examining strict liability and product liability doctrines to hold companies accountable regardless of fault."
 category: perspektif
 date: 2026-11-20T09:50:53.760Z

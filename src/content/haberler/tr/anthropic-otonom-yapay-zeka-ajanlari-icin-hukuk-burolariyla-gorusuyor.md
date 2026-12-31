@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, otonom yapay zekâ ajanları için hukuk bürolarıyla görüşüyor"
+title: "Anthropic, Otonom Yapay Zekâ Ajanları İçin Hukuk Bürolarıyla Görüşüyor"
 description: "Anthropic, kullanıcılar adına pazarlık yapabilecek otonom yapay zekâ ajanları için adil müzakere kuralları geliştirmek üzere hukuk bürolarıyla çalışıyor."
 category: yapay-zeka
 date: 2026-10-18T09:50:55.409Z

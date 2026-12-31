@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gen Z frontline workers plan to quit over company artificial intelligence deployment strategies"
+title: "Gen Z Frontline Workers Plan to Quit over Company Artificial Intelligence Deployment Strategies"
 description: "Poor AI implementation in the workplace could trigger a massive exodus among younger frontline employees, highlighting a stark disconnect between management and staff."
 category: ekonomi
 date: 2026-12-07T19:50:54.691Z

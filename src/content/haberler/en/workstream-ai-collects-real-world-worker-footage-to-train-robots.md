@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workstream AI collects real-world worker footage to train robots"
+title: "Workstream AI Collects Real-World Worker Footage to Train Robots"
 description: "Workstream AI has launched a new lab to record on-the-job footage of hourly workers, aiming to provide real-world training data for robotics."
 category: teknoloji
 date: 2026-12-17T15:50:55.063Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla'nın otonom sürüş sistemi Çin'de trafik kazalarına ve ihlallere yol açtı"
+title: "Tesla'nın Otonom Sürüş Sistemi Çin'de Trafik Kazalarına ve İhlallere Yol Açtı"
 description: "Tesla'nın Çin'de kullanıma sunduğu otonom sürüş özelliği, devreye alınmasından kısa süre sonra çok sayıda trafik kazası ve kural ihlaliyle gündeme geldi."
 category: teknoloji
 date: 2026-12-09T19:51:04.273Z

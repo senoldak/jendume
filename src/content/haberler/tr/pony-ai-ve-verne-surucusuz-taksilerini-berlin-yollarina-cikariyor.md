@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pony.ai ve Verne sürücüsüz taksilerini Berlin yollarına çıkarıyor"
+title: "Pony.ai ve Verne Sürücüsüz Taksilerini Berlin Yollarına Çıkarıyor"
 description: "Çinli otonom sürüş girişimi Pony.ai, operatör Verne ve Uber iş birliğiyle 2027 yılında Berlin'de sürücüsüz taksi testlerine başlayacağını duyurdu."
 category: teknoloji
 date: 2026-12-23T11:50:57.447Z

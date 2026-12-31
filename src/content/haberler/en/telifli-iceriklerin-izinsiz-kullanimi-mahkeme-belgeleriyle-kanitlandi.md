@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Internal documents reveal systematic unauthorized use of copyrighted data"
+title: "Internal Documents Reveal Systematic Unauthorized Use of Copyrighted Data"
 description: "Court documents from the copyright lawsuit against Microsoft and OpenAI show that tech executives knowingly used unauthorized data to train their models."
 category: perspektif
 date: 2026-10-14T14:51:01.970Z

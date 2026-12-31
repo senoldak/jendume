@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Advanced AI agent safety and monitoring assessment frameworks evaluated for developers"
+title: "Advanced AI Agent Safety and Monitoring Assessment Frameworks Evaluated for Developers"
 description: "A new framework discusses how assessors can evaluate the reliability of internal monitoring systems and control measures for AI developers' agents."
 category: perspektif
 date: 2026-10-17T07:50:57.459Z

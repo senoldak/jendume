@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Desert Ant Labs yerel cihazlarda çalışan yapay zekâ modelleri için yatırım aldı"
+title: "Desert Ant Labs Yerel Cihazlarda Çalışan Yapay Zekâ Modelleri İçin Yatırım Aldı"
 description: "Amsterdam merkezli girişim, bulut sunucularına ihtiyaç duymadan telefon ve dizüstü bilgisayarlarda çalışan küçük ölçekli yapay zekâ modelleri geliştirmek için fon sağladı."
 category: ekonomi
 date: 2026-12-21T09:51:00.381Z

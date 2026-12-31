@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI signs agreements with independent evaluators for safety work"
+title: "OpenAI Signs Agreements with Independent Evaluators for Safety Work"
 description: "OpenAI has partnered with four independent research organizations to conduct pilot safety assessments and review its artificial intelligence models."
 category: perspektif
 date: 2026-11-16T18:50:58.163Z

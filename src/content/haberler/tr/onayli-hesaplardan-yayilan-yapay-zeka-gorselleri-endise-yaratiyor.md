@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Onaylı hesaplardan yayılan yapay zekâ görselleri endişe yaratıyor"
+title: "Onaylı Hesaplardan Yayılan Yapay Zekâ Görselleri Endişe Yaratıyor"
 description: "Oyuncu Mia Goth, kendi adını taşıyan onaylı bir Instagram hesabından yayılan yapay zekâ üretimi sahte görselin hızla yayılmasını anlaşılmaz olarak nitelendirdi."
 category: perspektif
 date: 2026-10-13T18:52:55.320Z

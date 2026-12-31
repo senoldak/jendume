@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Almanya ve NVIDIA endüstriyel yapay zekâ entegrasyonu için güçlerini birleştiriyor"
+title: "Almanya ve NVIDIA Endüstriyel Yapay Zekâ Entegrasyonu İçin Güçlerini Birleştiriyor"
 description: "Almanya, geleneksel mühendislik gücünü yapay zekâ ile buluşturmak amacıyla NVIDIA ile yeni bir stratejik ortaklık ve ortak niyet beyanı imzaladı."
 category: teknoloji
 date: 2026-10-19T19:50:59.833Z

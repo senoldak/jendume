@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom yapay zekâ ajanları yazılım testlerinin kurallarını değiştiriyor"
+title: "Otonom Yapay Zekâ Ajanları Yazılım Testlerinin Kurallarını Değiştiriyor"
 description: "Yapay zekâ ajanlarının geleneksel yazılım altyapılarında yarattığı yeni operasyonel zorluklar ve görünmeyen maliyetler."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

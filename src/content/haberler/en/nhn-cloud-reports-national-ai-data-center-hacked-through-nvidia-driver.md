@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NHN Cloud reports national AI data center hacked through Nvidia driver flaw"
+title: "NHN Cloud Reports National AI Data Center Hacked Through Nvidia Driver Flaw"
 description: "South Korea's national AI data center suffered a security breach via an Nvidia GPU driver vulnerability, affecting virtual servers."
 category: teknoloji
 date: 2026-12-10T13:50:52.129Z

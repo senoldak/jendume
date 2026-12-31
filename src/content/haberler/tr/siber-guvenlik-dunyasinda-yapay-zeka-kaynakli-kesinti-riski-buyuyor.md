@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber güvenlik dünyasında yapay zekâ kaynaklı kesinti riski büyüyor"
+title: "Siber Güvenlik Dünyasında Yapay Zekâ Kaynaklı Kesinti Riski Büyüyor"
 description: "Microsoft CEO'su Satya Nadella, yapay zekânın yazılım açıklarını hızla bulmasının siber saldırı riskini artırdığını ve sistem kesintilerini tetiklediğini belirtti."
 category: teknoloji
 date: 2026-11-21T19:50:50.132Z

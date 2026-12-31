@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers constrain AI models of chaotic systems with physical laws"
+title: "MIT Researchers Constrain AI Models of Chaotic Systems with Physical Laws"
 description: "Researchers have developed a new method that prevents AI models from drifting into physically impossible predictions in weather, climate, and fluid dynamics systems."
 category: bilim
 date: 2026-11-20T21:50:51.541Z

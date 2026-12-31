@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, büyük dil modellerinde veri transferini hızlandıran TPU Sync kütüphanesini açık kaynaklı hale getirdi"
+title: "Google, Büyük Dil Modellerinde Veri Transferini Hızlandıran TPU Sync Kütüphanesini Açık Kaynaklı Hale Getirdi"
 description: "Google, yapay zekâ modellerinin veri işleme süreçlerinde yaşanan darboğazları aşmak için geliştirdiği TPU Sync kütüphanesini erişime açtı. Bu adım, özellikle uzun bağlamlı modellerde veri transfer hızını önemli ölçüde artırıyor."
 category: teknoloji
 date: 2026-11-12T11:50:52.435Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "U.S. Treasury proposes expanded restrictions on artificial intelligence investments"
+title: "U.S. Treasury Proposes Expanded Restrictions on Artificial Intelligence Investments"
 description: "The U.S. Treasury Department proposed a new rule to tighten restrictions on outbound high-tech and artificial intelligence investments in countries of concern."
 category: dunya
 date: 2026-10-23T17:51:01.150Z

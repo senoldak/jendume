@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cisco ağ güvenliğini güçlendirmek için OpenAI modellerini kullanıyor"
+title: "Cisco Ağ Güvenliğini Güçlendirmek İçin OpenAI Modellerini Kullanıyor"
 description: "Cisco, yapay zekâ destekli siber saldırılara karşı ağ istihbaratını OpenAI modelleriyle birleştirerek savunma mekanizmalarını güçlendiriyor."
 category: teknoloji
 date: 2026-11-03T21:50:55.215Z

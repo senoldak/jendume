@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Social Signal Bench, yapay zekânın sosyal ipuçlarını anlama becerisini ölçüyor"
+title: "Social Signal Bench, Yapay Zekânın Sosyal İpuçlarını Anlama Becerisini Ölçüyor"
 description: "Interhuman AI tarafından geliştirilen kıyaslama aracı, yapay zekâ modellerinin ses ve görüntüdeki sözel olmayan ipuçlarını yorumlama becerisini test ediyor."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

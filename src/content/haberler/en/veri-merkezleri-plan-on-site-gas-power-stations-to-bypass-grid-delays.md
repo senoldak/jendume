@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Veri merkezleri plan on-site gas power stations to bypass grid delays"
+title: "Veri Merkezleri Plan On-Site Gas Power Stations to Bypass Grid Delays"
 description: "Research reveals that AI datacentres planned across the US and Europe are proposing 181GW of on-site gas-fired capacity due to national grid connection delays."
 category: teknoloji
 date: 2026-11-11T13:50:51.103Z

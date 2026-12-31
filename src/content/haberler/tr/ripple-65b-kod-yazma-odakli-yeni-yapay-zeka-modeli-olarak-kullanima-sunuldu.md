@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ripple-65B kod yazma odaklı yeni yapay zekâ modeli olarak kullanıma sunuldu"
+title: "Ripple-65B Kod Yazma Odaklı Yeni Yapay Zekâ Modeli Olarak Kullanıma Sunuldu"
 description: "Ricursive tarafından geliştirilen Ripple-65B, yoğun mimarisiyle kod yazma görevlerinde yüksek performans sunan açık ağırlıklı bir model olarak dikkat çekiyor."
 category: yapay-zeka
 date: 2026-11-05T03:50:51.747Z

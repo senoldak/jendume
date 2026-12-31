@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft executive Satya Nadella predicts AI agents will reshape internet economics"
+title: "Microsoft Executive Satya Nadella Predicts AI Agents Will Reshape Internet Economics"
 description: "Microsoft CEO Satya Nadella stated that the rise of AI agents will transform internet traffic and digital advertising business models."
 category: ekonomi
 date: 2026-11-19T03:50:54.087Z

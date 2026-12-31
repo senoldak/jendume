@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yeni kısıtlamalar ve şeffaflık tartışmaları nedeniyle tepki çekiyor"
+title: "Anthropic Yeni Kısıtlamalar ve Şeffaflık Tartışmaları Nedeniyle Tepki Çekiyor"
 description: "Anthropic, Claude modellerine getirdiği yeni kısıtlamalar ve geçmişteki şeffaflık sorunları nedeniyle kullanıcıların boykotuyla karşı karşıya."
 category: perspektif
 date: 2026-12-22T03:51:10.132Z

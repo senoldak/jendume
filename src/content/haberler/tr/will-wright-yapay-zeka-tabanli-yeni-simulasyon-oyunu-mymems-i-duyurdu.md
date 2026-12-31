@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Will Wright, yapay zekâ tabanlı yeni simülasyon oyunu MyMems'i duyurdu"
+title: "Will Wright, Yapay Zekâ Tabanlı Yeni Simülasyon Oyunu MyMems'i Duyurdu"
 description: "SimCity ve The Sims oyunlarının yaratıcısı Will Wright, oyuncuların kişisel anılarını yapay zekâ ile dijital dünyaya aktaran yeni projesi MyMems'i tanıttı."
 category: yapay-zeka
 date: 2026-11-19T07:50:52.701Z

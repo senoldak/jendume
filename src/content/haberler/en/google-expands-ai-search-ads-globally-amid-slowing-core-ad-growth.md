@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google expands AI search ads globally amid slowing core ad growth"
+title: "Google Expands AI Search Ads Globally amid Slowing Core Ad Growth"
 description: "Google is expanding ads in its AI-powered search experiences to international markets as it seeks new revenue opportunities amidst decelerating growth in core search advertising."
 category: ekonomi
 date: 2026-10-28T21:51:45.739Z

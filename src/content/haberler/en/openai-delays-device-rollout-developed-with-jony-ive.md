@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI delays device rollout developed with Jony Ive"
+title: "OpenAI Delays Device Rollout Developed with Jony Ive"
 description: "OpenAI has postponed the unveiling of its first consumer hardware device, developed with Jony Ive, to 2027 due to supply chain issues."
 category: teknoloji
 date: 2026-12-14T11:50:52.777Z

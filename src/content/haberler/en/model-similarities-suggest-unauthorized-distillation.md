@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Model similarities suggest unauthorized distillation"
+title: "Model Similarities Suggest Unauthorized Distillation"
 description: "Researchers analyzed 131 AI models and found evidence suggesting some systems may have been trained using the outputs of more advanced models."
 category: yapay-zeka
 date: 2026-12-18T19:51:19.476Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Human understanding becomes a core objective in AI development"
+title: "Human Understanding Becomes a Core Objective in AI Development"
 description: "A new strategic framework prioritizes human comprehension and transparency to ensure AI systems remain under human oversight."
 category: perspektif
 date: 2026-12-15T03:50:50.997Z

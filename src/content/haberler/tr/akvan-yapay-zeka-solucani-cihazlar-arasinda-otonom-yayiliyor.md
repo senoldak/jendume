@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Akvan yapay zekâ solucanı cihazlar arasında otonom yayılıyor"
+title: "Akvan Yapay Zekâ Solucanı Cihazlar Arasında Otonom Yayılıyor"
 description: "Araştırmacılar, merkezi bir sunucuya ihtiyaç duymadan kendi kendine öğrenen ve yayılan Akvan adlı otonom yapay zekâ solucanını geliştirdi."
 category: yapay-zeka
 date: 2026-12-15T15:50:53.045Z

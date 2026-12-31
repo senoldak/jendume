@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Quantum AI researchers reduce quantum computer errors"
+title: "Google Quantum AI Researchers Reduce Quantum Computer Errors"
 description: "Researchers demonstrated an improved error-correction method on the Willow quantum computer, reducing errors by fortyfold."
 category: bilim
 date: 2026-10-16T22:50:54.432Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI-designed chips aim to solve compute crisis"
+title: "AI-Designed Chips Aim to Solve Compute Crisis"
 description: "Ricursive Intelligence founders believe that using artificial intelligence to design more efficient chips can help overcome the upcoming compute crisis."
 category: teknoloji
 date: 2026-10-15T06:50:52.295Z

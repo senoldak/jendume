@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ambient AI devices will soon replace the need for traditional apps"
+title: "Ambient AI Devices Will Soon Replace the Need for Traditional Apps"
 description: "Amazon devices chief Panos Panay envisions a future where ambient AI computing replaces apps, allowing background intelligence to handle daily tasks naturally."
 category: teknoloji
 date: 2026-10-15T20:51:00.086Z

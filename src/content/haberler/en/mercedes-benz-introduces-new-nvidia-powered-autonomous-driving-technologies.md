@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mercedes-Benz introduces new Nvidia-powered autonomous driving technologies"
+title: "Mercedes-Benz Introduces New Nvidia-Powered Autonomous Driving Technologies"
 description: "German automotive manufacturer Mercedes-Benz has announced two advanced driving assistance systems utilizing Nvidia infrastructure."
 category: teknoloji
 date: 2026-11-17T05:50:51.498Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fauna insansı robotu Sprout ile ev içi yardımcılar geliştiriyor"
+title: "Fauna İnsansı Robotu Sprout ile Ev İçi Yardımcılar Geliştiriyor"
 description: "Amazon tarafından satın alınan robotik girişimi Fauna, günlük işlere yardımcı olabilecek insansı robotu Sprout modelini geliştiriyor."
 category: teknoloji
 date: 2026-12-12T13:50:55.455Z

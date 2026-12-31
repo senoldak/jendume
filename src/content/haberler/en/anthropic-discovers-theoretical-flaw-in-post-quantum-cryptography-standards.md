@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic discovers theoretical flaw in post-quantum cryptography standards"
+title: "Anthropic Discovers Theoretical Flaw in Post-Quantum Cryptography Standards"
 description: "AI lab Anthropic revealed a mathematical breakthrough that challenges the security of algorithms designed to withstand future quantum computer attacks."
 category: perspektif
 date: 2026-12-01T11:50:54.374Z

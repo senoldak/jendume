@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple acquires AI-powered audio editing startup Samplab"
+title: "Apple Acquires AI-Powered Audio Editing Startup Samplab"
 description: "Apple has acquired Samplab, an AI-based audio editing platform, to strengthen its music production capabilities."
 category: teknoloji
 date: 2026-10-20T13:50:57.703Z

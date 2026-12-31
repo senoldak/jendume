@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ByteDance SeedWorld adını verdiği programlanabilir dünya modelini tanıttı"
+title: "ByteDance SeedWorld Adını Verdiği Programlanabilir Dünya Modelini Tanıttı"
 description: "ByteDance, fizik kurallarına uyum sağlayan ve robotik eğitiminde başarı oranını artıran etkileşimli 4D dünya modeli SeedWorld 1.0 Preview'ı duyurdu."
 category: teknoloji
 date: 2026-12-30T15:50:58.643Z

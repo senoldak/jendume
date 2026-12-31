@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Palantir ve NHS veri platformu sözleşmesi 2029 yılında sona erecek"
+title: "Palantir ve NHS Veri Platformu Sözleşmesi 2029 Yılında Sona Erecek"
 description: "İngiltere hükümeti, Palantir'in NHS veri platformu işletme sözleşmesini planlandığı gibi 2029 yılında sonlandıracak."
 category: dunya
 date: 2026-11-19T09:50:58.427Z

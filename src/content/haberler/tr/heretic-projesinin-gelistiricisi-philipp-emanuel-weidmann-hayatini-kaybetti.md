@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Heretic projesinin geliştiricisi Philipp Emanuel Weidmann hayatını kaybetti"
+title: "Heretic Projesinin Geliştiricisi Philipp Emanuel Weidmann Hayatını Kaybetti"
 description: "Açık kaynaklı yapay zekâ modellerindeki kısıtlamaları kaldıran Heretic aracının yaratıcısı, Hindistan'daki evinde yaşamını yitirdi."
 category: perspektif
 date: 2026-12-01T09:51:04.218Z

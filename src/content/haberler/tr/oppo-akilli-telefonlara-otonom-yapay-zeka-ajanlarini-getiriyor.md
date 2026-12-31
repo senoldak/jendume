@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OPPO, akıllı telefonlara otonom yapay zekâ ajanlarını getiriyor"
+title: "OPPO, Akıllı Telefonlara Otonom Yapay Zekâ Ajanlarını Getiriyor"
 description: "OPPO, Manus ile iş birliği yaparak ColorOS 17 işletim sistemine çok adımlı görevleri tek hamlede tamamlayan otonom yapay zekâ yetenekleri ekliyor."
 category: yapay-zeka
 date: 2026-11-20T13:50:56.879Z

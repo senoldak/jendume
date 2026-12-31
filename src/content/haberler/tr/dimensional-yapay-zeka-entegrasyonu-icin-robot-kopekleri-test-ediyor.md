@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dimensional yapay zekâ entegrasyonu için robot köpekleri test ediyor"
+title: "Dimensional Yapay Zekâ Entegrasyonu İçin Robot Köpekleri Test Ediyor"
 description: "San Francisco merkezli Dimensional, yapay zekâ ajanlarıyla entegre çalışabilen otonom robot köpeklere veri toplamak amacıyla insanlara saatlik ücret ödüyor."
 category: teknoloji
 date: 2026-11-04T11:50:50.153Z

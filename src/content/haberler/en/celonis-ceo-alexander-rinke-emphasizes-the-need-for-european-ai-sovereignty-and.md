@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Celonis CEO Alexander Rinke emphasizes the need for European AI sovereignty and local champions"
+title: "Celonis CEO Alexander Rinke Emphasizes the Need for European AI Sovereignty and Local Champions"
 description: "Celonis co-founder Alexander Rinke argues that Europe must foster its own local tech champions to secure a stake in the global AI economy."
 category: dunya
 date: 2026-11-13T19:50:51.882Z

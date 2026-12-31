@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Model karşılaştırma platformu Arena 3,1 milyar dolar değerlemeye ulaştı"
+title: "Model Karşılaştırma Platformu Arena 3,1 Milyar Dolar Değerlemeye Ulaştı"
 description: "Yapay zeka modellerinin performansını ve güvenliğini değerlendiren Arena, 200 milyon dolar yatırım alarak değerlemesini 3,1 milyar dolara yükseltti."
 category: ekonomi
 date: 2026-10-13T00:50:25.537Z

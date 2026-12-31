@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European Union proposes 50 billion euro fund for AI and quantum technologies"
+title: "European Union Proposes 50 Billion Euro Fund for AI and Quantum Technologies"
 description: "The European Commission plans to launch a 50 billion euro investment fund to support AI and quantum startups, aiming to reduce reliance on foreign technology."
 category: ekonomi
 date: 2026-11-25T09:51:01.441Z

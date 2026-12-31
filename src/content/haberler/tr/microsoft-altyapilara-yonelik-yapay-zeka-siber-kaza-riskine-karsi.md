@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, altyapılara yönelik yapay zekâ siber kaza riskine karşı uyardı"
+title: "Microsoft, Altyapılara Yönelik Yapay Zekâ Siber Kaza Riskine Karşı Uyardı"
 description: "Microsoft Başkanı Brad Smith, yapay zekâ kontrol kayıpları nedeniyle su, gıda ve enerji şebekelerinde 60 gün içinde siber kaza yaşanabileceğini belirtti."
 category: perspektif
 date: 2026-12-11T15:50:59.210Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere hükümeti yapay zekâ ajanları için arama yetkisi hazırlığında"
+title: "İngiltere Hükümeti Yapay Zekâ Ajanları İçin Arama Yetkisi Hazırlığında"
 description: "İngiltere'de hazırlanan yeni bir yasa tasarısı, kontrolden çıkan yapay zekâ ajanlarını denetlemek ve soruşturmak üzere bakanlıklara geniş yetkiler tanımayı öngörüyor."
 category: dunya
 date: 2026-11-06T11:50:53.114Z

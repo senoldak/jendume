@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Figure trains multiple robots with shared experience at new facility"
+title: "Figure Trains Multiple Robots with Shared Experience at New Facility"
 description: "Figure announced The Loop research center where F.03 humanoid robots learn kitchen tasks and share experiences."
 category: teknoloji
 date: 2026-12-26T13:51:00.471Z

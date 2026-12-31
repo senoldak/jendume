@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SYNAPS-I projesi X-ışını görüntülemede otonom dönemi başlattı"
+title: "SYNAPS-I Projesi X-Işını Görüntülemede Otonom Dönemi Başlattı"
 description: "ABD Enerji Bakanlığı laboratuvarları, yapay zekâyı X-ışını deneylerine entegre ederek verilerin gerçek zamanlı analiz edilmesini ve deneylerin otonom olarak yönlendirilmesini sağladı."
 category: bilim
 date: 2026-11-04T15:50:49.438Z

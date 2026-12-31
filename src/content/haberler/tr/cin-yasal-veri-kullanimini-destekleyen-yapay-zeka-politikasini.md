@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin yasal veri kullanımını destekleyen yapay zekâ politikasını hızlandırıyor"
+title: "Çin Yasal Veri Kullanımını Destekleyen Yapay Zekâ Politikasını Hızlandırıyor"
 description: "Çin Ulusal Veri İdaresi, yapay zekâ modellerinin yasal yollardan elde edilen verilerle eğitilmesini destekleyen politikayı hızlandırma kararı aldı."
 category: dunya
 date: 2026-12-26T15:50:54.333Z

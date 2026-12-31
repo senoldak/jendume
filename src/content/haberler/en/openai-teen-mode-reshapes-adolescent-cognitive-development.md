@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI Teen Mode reshapes adolescent cognitive development"
+title: "OpenAI Teen Mode Reshapes Adolescent Cognitive Development"
 description: "OpenAI's Teen Mode for users under 18 transforms ChatGPT into a 'Socratic tutor,' raising questions about how constant AI guidance affects identity formation."
 category: perspektif
 date: 2026-11-10T11:50:50.385Z

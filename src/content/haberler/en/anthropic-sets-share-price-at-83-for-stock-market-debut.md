@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic sets share price at $83 for stock market debut"
+title: "Anthropic Sets Share Price at $83 for Stock Market Debut"
 description: "Artificial intelligence firm Anthropic has set its share price above expectations as it prepares to list on the Nasdaq."
 category: ekonomi
 date: 2026-11-18T21:50:51.394Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Distributed systems architecture shifts from microservices to agentic systems"
+title: "Distributed Systems Architecture Shifts from Microservices to Agentic Systems"
 description: "Advances in large language models and reasoning systems are driving a shift in software architecture from predefined rules to dynamic decision-making mechanisms."
 category: teknoloji
 date: 2026-10-19T11:50:54.213Z

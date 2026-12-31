@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tersine mühendislik araçları yazılım dünyasında dengeleri değiştiriyor"
+title: "Tersine Mühendislik Araçları Yazılım Dünyasında Dengeleri Değiştiriyor"
 description: "Yapay zekâ, ücretli yazılımların kodlarını analiz ederek ücretsiz alternatiflerini oluşturmayı mümkün kılıyor."
 category: teknoloji
 date: 2026-10-28T13:51:34.689Z

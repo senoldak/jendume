@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tencent, metin komutları ve kamera hareketleriyle çalışan Hy-Nomas modelini çıkardı"
+title: "Tencent, Metin Komutları ve Kamera Hareketleriyle Çalışan Hy-Nomas Modelini Çıkardı"
 description: "Tencent'in Hunyuan yapay zeka ekibi, kullanıcıların metin komutları ve kamera yörüngeleriyle yönlendirebildiği Hy-Nomas video modelini açık kaynak olarak kullanıma sundu."
 category: yapay-zeka
 date: 2026-10-23T19:51:05.283Z

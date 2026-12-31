@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Unreal Engine 6 yapay zekâ kodlama araçlarına uyum sağlamak için değişiyor"
+title: "Unreal Engine 6 Yapay Zekâ Kodlama Araçlarına Uyum Sağlamak İçin Değişiyor"
 description: "Epic Games, yapay zekâ modellerinin kod tabanlı çalışmayı tercih etmesi nedeniyle Unreal Engine 6 sürümünde görsel araçları kaldırmaya hazırlanıyor."
 category: yapay-zeka
 date: 2026-11-19T09:50:58.427Z

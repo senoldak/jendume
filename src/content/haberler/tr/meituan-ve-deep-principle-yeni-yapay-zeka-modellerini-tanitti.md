@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meituan ve Deep Principle yeni yapay zekâ modellerini tanıttı"
+title: "Meituan ve Deep Principle Yeni Yapay Zekâ Modellerini Tanıttı"
 description: "Meituan ajan görevleri için LongCat-2.5 modelini, Deep Principle ise bilimsel araştırmalar için Hydrogen-1.0 modelini duyurdu."
 category: yapay-zeka
 date: 2026-11-03T13:50:48.538Z

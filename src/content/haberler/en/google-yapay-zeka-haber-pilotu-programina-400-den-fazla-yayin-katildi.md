@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google AI news pilot program expands to over 400 publications"
+title: "Google AI News Pilot Program Expands to over 400 Publications"
 description: "More than 400 global publications now participate in Google's news AI licensing pilot as new partners join the program."
 category: teknoloji
 date: 2026-10-17T19:50:54.767Z

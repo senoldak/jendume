@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Brain-inspired chips enter consumer market starting in 2027"
+title: "Brain-Inspired Chips Enter Consumer Market Starting in 2027"
 description: "Neuromorphic chips, designed to mimic the brain's efficiency, are bringing always-on intelligence to everyday consumer devices."
 category: teknoloji
 date: 2026-12-28T15:50:56.093Z

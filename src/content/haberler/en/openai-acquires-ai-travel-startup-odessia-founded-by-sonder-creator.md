@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI acquires AI travel startup Odessia founded by Sonder creator"
+title: "OpenAI Acquires AI Travel Startup Odessia Founded by Sonder Creator"
 description: "OpenAI has acquired Odessia, an AI travel agent startup created by Sonder founder Francis Davidson."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

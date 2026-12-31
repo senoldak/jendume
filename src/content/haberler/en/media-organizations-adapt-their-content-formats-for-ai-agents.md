@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Media organizations adapt their content formats for AI agents"
+title: "Media Organizations Adapt Their Content Formats for AI Agents"
 description: "As news consumption habits shift, media outlets are beginning to optimize their content for AI agents alongside traditional human readers."
 category: teknoloji
 date: 2026-10-27T11:51:06.014Z

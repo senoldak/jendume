@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sarvam AI launches Sarvam Token Factory for open-weight models in India"
+title: "Sarvam AI Launches Sarvam Token Factory for Open-Weight Models in India"
 description: "Sarvam AI has rolled out Sarvam Token Factory, an inference platform serving its own and open-weight models from GPU clusters in India via a single API."
 category: teknoloji
 date: 2026-11-17T11:51:04.290Z

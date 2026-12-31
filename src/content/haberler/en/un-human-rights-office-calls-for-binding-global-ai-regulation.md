@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UN Human Rights Office calls for binding global AI regulation"
+title: "UN Human Rights Office Calls for Binding Global AI Regulation"
 description: "UN High Commissioner for Human Rights Volker Türk urged states to establish effective safeguards rooted in human rights for AI development and deployment."
 category: dunya
 date: 2026-12-09T13:50:54.221Z

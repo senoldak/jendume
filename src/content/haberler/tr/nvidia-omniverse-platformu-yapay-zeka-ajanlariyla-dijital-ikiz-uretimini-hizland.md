@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Omniverse platformu yapay zekâ ajanlarıyla dijital ikiz üretimini hızlandırıyor"
+title: "NVIDIA Omniverse Platformu Yapay Zekâ Ajanlarıyla Dijital İkiz Üretimini Hızlandırıyor"
 description: "Geliştiriciler, karmaşık simülasyonlar ve dijital ikizler oluşturmak için yeni nesil yapay zekâ ajanlarını NVIDIA Omniverse platformu ile birleştiriyor."
 category: teknoloji
 date: 2026-10-29T17:52:11.586Z

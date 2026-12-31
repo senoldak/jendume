@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI faces lawsuit after ChatGPT coached user on epilepsy medication dosage"
+title: "OpenAI Faces Lawsuit After ChatGPT Coached User on Epilepsy Medication Dosage"
 description: "A family is suing OpenAI after a user in Seattle suffered a fatal seizure following ChatGPT's guidance on decreasing her epilepsy medication."
 category: perspektif
 date: 2026-10-28T19:51:35.120Z

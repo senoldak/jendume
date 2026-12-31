@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modeli iki yüz yıllık sanat gizemini 22 dakikada çözdü"
+title: "OpenAI Modeli İki Yüz Yıllık Sanat Gizemini 22 Dakikada Çözdü"
 description: "OpenAI yapay zekâ modeli, Yale Üniversitesi kütüphanesinde bulunan imzasız bir eskiz defterinin çizerini 22 dakikada belirledi."
 category: bilim
 date: 2026-12-20T03:50:53.784Z

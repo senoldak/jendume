@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity Teammates launches autonomous agents that work proactively for users"
+title: "Perplexity Teammates Launches Autonomous Agents That Work Proactively for Users"
 description: "Perplexity has released its autonomous agents, designed to work in the background without constant prompting and communicate via Slack, for Max subscribers."
 category: yapay-zeka
 date: 2026-11-05T19:50:51.809Z

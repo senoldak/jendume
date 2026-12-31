@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Samsung ve Verizon ABD'de yapay zekâ destekli 5G şebekesini kurdu"
+title: "Samsung ve Verizon ABD'de Yapay Zekâ Destekli 5G Şebekesini Kurdu"
 description: "Samsung ve Verizon, Intel Xeon 6 işlemcili yeni vRAN altyapısını ABD'deki canlı 5G sahalarında devreye alarak şebeke verimliliğini artırdı."
 category: teknoloji
 date: 2026-12-11T15:50:59.210Z

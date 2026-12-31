@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta ve Nvidia hisseleri yapay zekâ finansman endişeleriyle geriledi"
+title: "Meta ve Nvidia Hisseleri Yapay Zekâ Finansman Endişeleriyle Geriledi"
 description: "Yapay zekâ altyapı harcamalarının finansmanına yönelik endişeler ve Meta'nın nakit akışı açıklaması piyasalarda hareketliliğe neden oldu."
 category: ekonomi
 date: 2026-10-24T17:51:00.859Z

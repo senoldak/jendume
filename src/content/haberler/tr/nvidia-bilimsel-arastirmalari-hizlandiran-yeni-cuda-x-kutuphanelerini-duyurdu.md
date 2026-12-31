@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA bilimsel araştırmaları hızlandıran yeni CUDA-X kütüphanelerini duyurdu"
+title: "NVIDIA Bilimsel Araştırmaları Hızlandıran Yeni CUDA-X Kütüphanelerini Duyurdu"
 description: "NVIDIA, astrofizik, füzyon enerjisi, ilaç keşfi ve biyoloji alanlarındaki veri analizlerini devasa oranlarda hızlandıran yeni CUDA-X kütüphanelerini tanıttı."
 category: bilim
 date: 2026-11-16T19:13:24.746Z

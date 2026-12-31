@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta faces challenges while shifting content moderation to AI"
+title: "Meta Faces Challenges While Shifting Content Moderation to AI"
 description: "Meta is shifting its content moderation from human reviewers to automated AI systems, drawing internal criticism over system flaws and operational difficulties."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

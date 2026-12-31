@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fizik temelli yapay zekâ çip ve donanım tasarımını hızlandırıyor"
+title: "Fizik Temelli Yapay Zekâ Çip ve Donanım Tasarımını Hızlandırıyor"
 description: "Silikon Vadisi merkezli girişim Vinci4D, donanım mühendislerinin simülasyon süreçlerini bin kat daha hızlı ve yüksek doğrulukla gerçekleştirmesini sağlayan yapay zekâ yazılımını tanıttı."
 category: teknoloji
 date: 2026-10-15T22:50:58.489Z

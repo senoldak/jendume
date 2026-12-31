@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Quantum processors increase AI capacity by utilizing internal energy levels"
+title: "Quantum Processors Increase AI Capacity by Utilizing Internal Energy Levels"
 description: "Researchers at the University of Science and Technology of China have developed a method to boost quantum neural network capacity without adding physical units."
 category: bilim
 date: 2026-11-16T13:50:53.047Z

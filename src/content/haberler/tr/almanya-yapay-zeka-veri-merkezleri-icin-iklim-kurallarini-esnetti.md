@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Almanya yapay zekâ veri merkezleri için iklim kurallarını esnetti"
+title: "Almanya Yapay Zekâ Veri Merkezleri İçin İklim Kurallarını Esnetti"
 description: "Almanya hükümeti, enerji yoğun yapay zekâ veri merkezlerinin inşasını kolaylaştırmak amacıyla tartışmalı atık ısı geri dönüşüm zorunluluğunu hafifletti."
 category: dunya
 date: 2026-10-21T09:50:57.022Z

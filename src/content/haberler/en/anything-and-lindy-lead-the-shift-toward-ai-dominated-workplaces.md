@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anything and Lindy lead the shift toward AI-dominated workplaces"
+title: "Anything and Lindy Lead the Shift Toward AI-Dominated Workplaces"
 description: "Companies are increasingly replacing human roles with autonomous AI agents for tasks ranging from administrative support to software coding."
 category: ekonomi
 date: 2026-10-29T15:52:15.776Z

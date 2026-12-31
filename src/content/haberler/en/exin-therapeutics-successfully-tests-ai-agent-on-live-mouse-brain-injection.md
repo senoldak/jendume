@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Exin Therapeutics successfully tests AI agent on live mouse brain injection"
+title: "Exin Therapeutics Successfully Tests AI Agent on Live Mouse Brain Injection"
 description: "Biotech startup Exin Therapeutics used an AI agent connected to laboratory equipment to successfully carry out a brain injection on a living mouse."
 category: bilim
 date: 2026-10-31T11:51:55.401Z

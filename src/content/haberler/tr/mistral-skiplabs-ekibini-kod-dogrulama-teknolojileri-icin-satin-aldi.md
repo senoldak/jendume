@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral, SkipLabs ekibini kod doğrulama teknolojileri için satın aldı"
+title: "Mistral, SkipLabs Ekibini Kod Doğrulama Teknolojileri İçin Satın Aldı"
 description: "Fransız yapay zekâ girişimi Mistral, otonom ajanların yazdığı kodlardaki hataları otomatik olarak denetlemek amacıyla SkipLabs ekibini bünyesine kattı."
 category: ekonomi
 date: 2026-11-09T05:50:51.673Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic IPO reveals significant ownership stakes for Amazon and Google"
+title: "Anthropic IPO Reveals Significant Ownership Stakes for Amazon and Google"
 description: "Anthropic's IPO process clarifies the stakes held by major tech giants. Amazon and Google will control nearly 30% of the company's total shares."
 category: ekonomi
 date: 2026-11-18T03:50:52.651Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Jensen Huang tells senators computers with Nvidia chips are being smuggled"
+title: "Jensen Huang Tells Senators Computers with Nvidia Chips Are Being Smuggled"
 description: "Nvidia CEO Jensen Huang admitted to senators that computers containing Nvidia chips are being smuggled during his testimony on export controls."
 category: ekonomi
 date: 2026-12-03T17:50:53.622Z

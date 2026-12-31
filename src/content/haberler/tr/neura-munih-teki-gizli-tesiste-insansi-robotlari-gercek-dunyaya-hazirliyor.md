@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Neura, Münih'teki gizli tesiste insansı robotları gerçek dünyaya hazırlıyor"
+title: "Neura, Münih'teki Gizli Tesiste İnsansı Robotları Gerçek Dünyaya Hazırlıyor"
 description: "Alman robotik girişim Neura, Münih'te açtığı robogym tesisi ile insansı robotların gerçek dünya görevlerini öğrenmesini sağlıyor."
 category: teknoloji
 date: 2026-10-31T15:52:17.400Z

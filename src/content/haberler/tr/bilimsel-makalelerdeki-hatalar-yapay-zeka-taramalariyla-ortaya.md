@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bilimsel makalelerdeki hatalar yapay zekâ taramalarıyla ortaya çıkarılıyor"
+title: "Bilimsel Makalelerdeki Hatalar Yapay Zekâ Taramalarıyla Ortaya Çıkarılıyor"
 description: "Araştırmacılar, bilimsel literatürdeki olası sahtekarlıkları ve hatalı verileri tespit etmek için yapay zekâ araçlarını kullanmaya başladı."
 category: bilim
 date: 2026-12-16T15:50:55.660Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezleri enerji krizi nedeniyle eski uçak motorlarını kullanmaya başladı"
+title: "Veri Merkezleri Enerji Krizi Nedeniyle Eski Uçak Motorlarını Kullanmaya Başladı"
 description: "Yapay zekâ veri merkezleri, elektrik şebekesindeki uzun bağlantı süreleri nedeniyle doğal gazla çalışacak şekilde dönüştürülen eski uçak motorlarını enerji üretimi için kullanıyor."
 category: teknoloji
 date: 2026-11-04T03:50:57.540Z

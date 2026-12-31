@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SemiAnalysis GDPx benchmark reveals AI agents struggle with real-world work"
+title: "SemiAnalysis GDPx Benchmark Reveals AI Agents Struggle with Real-World Work"
 description: "The newly released GDPx benchmark shows that even the most advanced AI models fail to score above 12 percent in simulated professional work environments."
 category: yapay-zeka
 date: 2026-11-05T17:50:52.539Z

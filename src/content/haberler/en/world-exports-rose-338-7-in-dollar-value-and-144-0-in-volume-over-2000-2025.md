@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "dunya-ihracati-deger-ve-hacim"
 uretim: yazi-isleri
-title: "World exports rose 338.7% in dollar value and 144.0% in volume over 2000–2025"
+title: "World Exports Rose 338.7% in Dollar Value and 144.0% in Volume over 2000–2025"
 description: "The two measures of the same series moved apart several times: in 2023, the dollar value fell by 1.2%; the volume rose by 0.8%."
 category: ekonomi
 why_matters: "The dollar figure for exports and the volume of exports do not say the same thing; which one we read decides whether the answer is about exports growing or about the ratio of the current-dollar series to the constant-price series changing."
@@ -21,7 +21,7 @@ Both measures are right. One is a total written at the prices of each year; the 
 
 We set the two series side by side year by year: in which years they fell together, in which they parted, how much of the dollar rise corresponds to volume, and how the same split looks across countries. We do not go into the causes of the divergence; we only show what the two measures did.
 
-## Two measures, one question
+## Two Measures, One Question
 
 Our data come from the World Bank's goods-and-services export series in the World Development Indicators (WDI) database. The sources are official statistics and national accounts of the countries, and the world total is compiled by filling in missing country data. The series covers exports of services as well as goods; exports of services are services provided by residents of one economy to non-residents. The current-dollar series shows each year at the prices of that year, in US dollars. The constant-price series adjusts the same exports for price changes and expresses the values at prices of the year 2015.
 
@@ -32,13 +32,13 @@ The first chart shows how the position of the two curves relative to each other 
 ![Dot chart: The current-dollar value of world exports grew faster than the constant-price value, but the two curves swapped places several times: Current dollars: 7,953 billion dollars in 2000, 7,709 billion dollars in 2001, 8,094 billion dollars in 2002, 9,374 billion dollars in 2003, 11,381 billion dollars in 2004, 12,927 billion dollars in 2005, 14,867 billion dollars in 2006, 17,312 billion dollars in 2007, 19,760 billion dollars in 2008, 15,975 billion dollars in 2009, 19,002 billion dollars in 2010, 22,503 billion dollars in 2011, 22,833 billion dollars in 2012, 23,468 billion dollars in 2013, 23,860 billion dollars in 2014, 21,273 billion dollars in 2015, 20,878 billion dollars in 2016, 22,995 billion dollars in 2017, 25,213 billion dollars in 2018, 24,812 billion dollars in 2019, 22,486 billion dollars in 2020, 28,117 billion dollars in 2021, 31,601 billion dollars in 2022, 31,208 billion dollars in 2023, 32,471 billion dollars in 2024, 34,891 billion dollars in 2025; Constant-price dollars: 11,613 billion dollars in 2000, 11,690 billion dollars in 2001, 12,012 billion dollars in 2002, 12,524 billion dollars in 2003, 13,803 billion dollars in 2004, 14,765 billion dollars in 2005, 16,019 billion dollars in 2006, 17,085 billion dollars in 2007, 17,592 billion dollars in 2008, 15,904 billion dollars in 2009, 17,788 billion dollars in 2010, 18,770 billion dollars in 2011, 19,285 billion dollars in 2012, 19,892 billion dollars in 2013, 20,583 billion dollars in 2014, 21,273 billion dollars in 2015, 21,816 billion dollars in 2016, 22,944 billion dollars in 2017, 23,891 billion dollars in 2018, 24,196 billion dollars in 2019, 22,136 billion dollars in 2020, 24,346 billion dollars in 2021, 26,061 billion dollars in 2022, 26,259 billion dollars in 2023, 27,012 billion dollars in 2024, 28,331 billion dollars in 2025.](/grafik/dunya-ihracati-deger-ve-hacim/graf-5.svg)
 *Exports of goods and services, US dollars; at current prices and at constant prices (base year 2015). Source: World Bank.*
 
-## 2000–2008: value outran volume
+## 2000–2008: Value Outran Volume
 
 At 0.68 in 2000, the price ratio meant the current-dollar value was only 68% of the value of the same exports at 2015 prices. The current value reached 12,927 billion dollars in 2005, and 19,760 billion dollars in 2008, while the constant-price value in the same years was 14,765 billion dollars and 17,592 billion dollars. The price ratio was 0.88 in 2005, 1.01 in 2007 and 1.12 in 2008.
 
 Even the start of this period saw the two measures move in opposite directions. In 2001, the current-dollar value fell by 3.1%; volume rose by 0.7%. In 2004, the current value grew by 21.4% and volume by 10.2%. In 2008, the current value rose by 14.1% and volume by only 3.0%. Except in 2001, in every year up to the year 2008, the rise in the current value was larger than the rise in volume.
 
-## 2009–2019: a fall, a rebound and a retreating price ratio
+## 2009–2019: A Fall, a Rebound and a Retreating Price Ratio
 
 Falls came first in 2009, when the current-dollar value fell by 19.2% and volume by 9.6%. The fall in the current value was twice that in volume. The price ratio went from 1.12 to 1.00; so in that year the current value fell by more than the constant-price value.
 
@@ -48,7 +48,7 @@ Then the price ratio retreated. In 2015 the current-dollar value fell by 10.8%; 
 
 Over 2001–2025 there are five years in which the current-dollar value fell while volume rose: in 2001, in 2015, in 2016, in 2019 and in 2023. Three of the five fall in 2009–2019. Exports read in dollars seem to shrink in these years, while the volume measure shows growth.
 
-## 2020–2025: a second fall and a renewed rise in the price ratio
+## 2020–2025: A Second Fall and a Renewed Rise in the Price Ratio
 
 In 2020 the two measures fell very close together: the current value fell by 9.4% while volume fell by 8.51%. The price ratio was 1.03 in 2019 and 1.02 in 2020, almost unchanged. The chart below shows the annual change in volume over 2018–2025; in this period volume fell only in 2020. Before that it had fallen only in 2009.
 
@@ -59,7 +59,7 @@ After falling to 22,486 billion dollars in 2020, the current value reached 28,11
 
 Then, in 2023, the current value fell by 1.2%; volume rose by 0.76%. The current value rose by 4.0% in 2024 and volume by 2.87%; in 2025 by 7.5% and 4.88%. The price ratio was 1.19, 1.20 and 1.23 over 2023–2025. In 2025, the current value is 34,891 billion dollars and volume 28,331 billion dollars.
 
-## How much of the dollar rise is volume?
+## How Much of the Dollar Rise Is Volume?
 
 Over 2000–2025 the current-dollar value of world exports rose by 26,938 billion dollars. Over the same period the value measured at 2015 prices rose by 16,718 billion dollars. The 10,220 billion dollars between the two is what remains when the constant-price rise is subtracted from the current-dollar rise; this piece does not break the remainder into components. As shares: 62.1% of the rise is volume and 37.9% is the remainder.
 
@@ -68,7 +68,7 @@ This is a decomposition calculation done only on the 2015 base; we did not repea
 ![Share chart: Most of the rise in dollar terms corresponds to the rise in volume at 2015 prices, and the rest is the difference between the current and constant-price series: Shares: Volume rise: 62.1%, Remainder: 37.9%.](/grafik/dunya-ihracati-deger-ve-hacim/graf-7.svg)
 *Shares of the current-dollar rise in world exports over 2000–2025, per cent. Source: World Bank.*
 
-## Two rises by country
+## Two Rises by Country
 
 For some countries the value in 2025 is not yet available, so we compare countries over 2000–2024. For the world total over this period the current-dollar value rose by 308% and volume by 133%; that is, the current value rose to 4.1 times and volume to 2.3 times.
 
@@ -79,19 +79,19 @@ This difference relates to the ratio of the current and constant-price series, w
 ![Table: In five of the seven countries we selected the rise in current dollars is larger than the rise in volume; in two it is the reverse: Current dollars: World: 308%, Türkiye: 582%, Germany: 232%, India: 1,261%, South Korea: 324%, Brazil: 485%, United States: 193%, Japan: 77%; Volume: World: 133%, Türkiye: 285%, Germany: 115%, India: 702%, South Korea: 347%, Brazil: 169%, United States: 99%, Japan: 116%.](/grafik/dunya-ihracati-deger-ve-hacim/graf-8.svg)
 *Rise in exports over 2000–2024, per cent; current dollars and constant-price dollars. Source: World Bank.*
 
-## Constant-price dollars are a calculation too
+## Constant-Price Dollars Are a Calculation Too
 
 Now the counter-reading: the volume series is not an observed quantity but the result of a calculation. It is obtained by removing the change in prices from the current value, and this removal relies on the national accounts of the countries. Methods may differ from country to country. In other words, the constant-price series is the output of a calculation, not a direct measurement. Second, choosing 2015 as the base year is what makes the price ratio exactly 1.00 in 2015; had another base year been chosen, the constant-price series would sit at a different level and the ratio would be 1.00 in another year.
 
 Third, any series read in US dollars can also be affected by the value of national currencies against the dollar. This piece does not separate out exchange rates; it uses the constant-price series as published.
 
-## The limits of measurement
+## The Limits of Measurement
 
 According to the World Bank, export data are compiled from customs records and the balance of payments. Although balance of payments data are relatively reliable for cross-border transactions, they may not fully follow the definitions of valuation and timing. So the levels in the two series should be read as the values the compilation gives, not as exact values. Because we rounded values to whole billions of dollars, percentage changes calculated from the source's raw values could differ slightly in the last digit.
 
 Because the world total is calculated by filling in missing country data, an update to a single country's value can move the total slightly. All values in this piece come from the version of the World Bank database published in October 2026; they may change in later versions. As the value in 2025 is the newest observation, it is more likely to be updated later, and we cannot measure that.
 
-## How we calculated
+## How We Calculated
 
 - We downloaded the NE.EXP.GNFS.CD (current US dollars) and NE.EXP.GNFS.KD (constant 2015 US dollars) series from the World Bank WDI for the world total every year over 2000–2025; for countries we took the values in 2000 and in 2024. We converted values to billion dollars and rounded them to whole numbers.
 - Annual change: the percentage change of a year's value against the previous year, for both the current and the constant-price series.

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Patchwork Health yapay zekâ tabanlı vardiya planlama sistemiyle hastane yönetimini kolaylaştırıyor"
+title: "Patchwork Health Yapay Zekâ Tabanlı Vardiya Planlama Sistemiyle Hastane Yönetimini Kolaylaştırıyor"
 description: "Sağlık sektöründeki idari yükü hafifletmeyi hedefleyen yapay zekâ çözümleri, doktor ve hemşirelerin vardiya planlamasını daha esnek ve adil hale getiriyor."
 category: teknoloji
 date: 2026-11-29T07:50:50.408Z

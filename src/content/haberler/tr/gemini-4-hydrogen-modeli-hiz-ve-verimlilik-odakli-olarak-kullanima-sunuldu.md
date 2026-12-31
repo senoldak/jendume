@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini 4 Hydrogen modeli hız ve verimlilik odaklı olarak kullanıma sunuldu"
+title: "Gemini 4 Hydrogen Modeli Hız ve Verimlilik Odaklı Olarak Kullanıma Sunuldu"
 description: "Google, Gemini 4 serisinin yeni üyesi Hydrogen modelini tanıttı. Hız ve otonom iş akışlarına odaklanan model, selefi Flash serisine göre 2,5 kat daha hızlı çalışıyor."
 category: yapay-zeka
 date: 2026-11-13T07:50:54.786Z

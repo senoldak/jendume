@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI launches Skydive to speed up computer interaction for ChatGPT"
+title: "OpenAI Launches Skydive to Speed Up Computer Interaction for ChatGPT"
 description: "OpenAI introduces Skydive, a feature allowing ChatGPT to process computer screens in real-time and execute commands instantly."
 category: yapay-zeka
 date: 2026-12-14T19:50:54.959Z

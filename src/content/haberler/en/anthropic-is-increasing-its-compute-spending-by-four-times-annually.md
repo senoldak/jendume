@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic is increasing its compute spending by four times annually"
+title: "Anthropic Is Increasing Its Compute Spending by Four Times Annually"
 description: "Massive investments in compute power are driving the competition between Anthropic and OpenAI to new heights."
 category: ekonomi
 date: 2026-11-18T21:50:51.394Z

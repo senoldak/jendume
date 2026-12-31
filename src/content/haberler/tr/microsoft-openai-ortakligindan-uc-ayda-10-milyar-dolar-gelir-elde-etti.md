@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, OpenAI ortaklığından üç ayda 10 milyar dolar gelir elde etti"
+title: "Microsoft, OpenAI Ortaklığından Üç Ayda 10 Milyar Dolar Gelir Elde Etti"
 description: "Microsoft, yapay zekâ iş birliğinden elde ettiği geliri ilk kez açıkladı; bu tutar şirketin toplam gelirinin yüzde 11'ine ulaştı."
 category: ekonomi
 date: 2026-10-29T19:51:47.673Z

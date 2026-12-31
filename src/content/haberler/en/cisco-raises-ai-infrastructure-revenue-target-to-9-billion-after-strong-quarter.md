@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cisco raises AI infrastructure revenue target to $9 billion after strong quarter"
+title: "Cisco Raises AI Infrastructure Revenue Target to $9 Billion After Strong Quarter"
 description: "Cisco beat financial estimates in its fiscal first quarter and doubled its AI infrastructure revenue outlook driven by demand from major cloud providers."
 category: ekonomi
 date: 2026-11-12T21:50:50.960Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CrowdStrike introduced the SafeMind AI cybersecurity tool"
+title: "CrowdStrike Introduced the SafeMind AI Cybersecurity Tool"
 description: "As AI-driven cyberattacks rise, the cybersecurity industry is increasingly turning to artificial intelligence for defense. CrowdStrike's SafeMind tool runs attack simulations and automatically patches vulnerabilities."
 category: teknoloji
 date: 2026-10-20T11:50:55.506Z

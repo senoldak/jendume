@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity launches Monitor API to wake agents on web changes"
+title: "Perplexity Launches Monitor API to Wake Agents on Web Changes"
 description: "Perplexity introduced a new Monitor API that watches the web on a schedule to wake agents and apps only when relevant changes occur."
 category: teknoloji
 date: 2026-11-22T15:50:51.019Z

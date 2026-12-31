@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI faced with congressional inquiry over safety researcher dismissals · 31 October, closing"
+title: "OpenAI Faced with Congressional Inquiry over Safety Researcher Dismissals · 31 October, Closing"
 description: "US House Democrats have asked OpenAI leadership to address the dismissal of safety researchers and pause advanced model development."
 category: dunya
 date: 2026-11-01T03:50:58.761Z

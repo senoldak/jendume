@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta builds a humanoid robot prototype for household chores"
+title: "Meta Builds a Humanoid Robot Prototype for Household Chores"
 description: "Meta has developed a humanoid robot prototype designed to assist with household chores, created with the help of Chinese robotics firm Fourier."
 category: teknoloji
 date: 2026-11-01T17:50:58.361Z

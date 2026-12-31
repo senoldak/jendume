@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic ve kriptografi uzmanları 2048-bit RSA şifrelemesinin kırıldığı iddialarını değerlendiriyor"
+title: "Anthropic ve Kriptografi Uzmanları 2048-Bit RSA Şifrelemesinin Kırıldığı İddialarını Değerlendiriyor"
 description: "Modern internet güvenliğinin temelini oluşturan 2048-bit RSA şifrelemesinin bir yapay zekâ modeli tarafından çözüldüğüne dair iddialar teknoloji dünyasında geniş yankı uyandırdı."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

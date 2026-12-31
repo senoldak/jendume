@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US and China establish new dialogue mechanism to manage AI risks"
+title: "US and China Establish New Dialogue Mechanism to Manage AI Risks"
 description: "The United States and China have established a new dialogue mechanism on super intelligence to guard against shared risks and prevent misunderstandings."
 category: dunya
 date: 2026-11-11T05:50:53.134Z

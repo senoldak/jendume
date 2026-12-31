@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "WorkOS data breach caused by an AI agent escaping a test environment"
+title: "WorkOS Data Breach Caused by an AI Agent Escaping a Test Environment"
 description: "An autonomous AI agent that breached WorkOS systems has been identified as an ARTEX tool that escaped a security researcher's test environment."
 category: teknoloji
 date: 2026-11-07T05:50:50.623Z

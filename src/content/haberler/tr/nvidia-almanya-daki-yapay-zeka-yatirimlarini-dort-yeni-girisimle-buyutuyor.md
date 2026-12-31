@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, Almanya'daki yapay zekâ yatırımlarını dört yeni girişimle büyütüyor"
+title: "Nvidia, Almanya'daki Yapay Zekâ Yatırımlarını Dört Yeni Girişimle Büyütüyor"
 description: "Nvidia, Berlin'de düzenlenen zirvede Alman girişimlerine yatırım yapacağını duyururken Almanya Şansölyesi iş dünyasına yapay zekâyı benimseme çağrısı yaptı."
 category: ekonomi
 date: 2026-10-20T03:50:55.572Z

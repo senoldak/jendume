@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Instagram gerçekçi yapay zekâ içeriklerinde etiket zorunluluğunu genişletiyor"
+title: "Instagram Gerçekçi Yapay Zekâ İçeriklerinde Etiket Zorunluluğunu Genişletiyor"
 description: "Instagram, gerçekçi yapay zekâ içeriklerinin etiketlenmesini zorunlu hale getirirken, etiketlenmeyen paylaşımların öneri akışlarından çıkarılacağını duyurdu."
 category: yapay-zeka
 date: 2026-12-02T17:50:59.325Z

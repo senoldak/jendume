@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meshy yeni masaüstü uygulamasıyla 3D baskı sürecini otomatize ediyor"
+title: "Meshy Yeni Masaüstü Uygulamasıyla 3D Baskı Sürecini Otomatize Ediyor"
 description: "Meshy, metin komutlarını hareketli parçalara sahip 3D modellere dönüştüren ve baskı hazırlığını tamamen otomatize eden yeni masaüstü uygulamasını kullanıma sundu."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, Siri Recap ve Live Rewind özelliklerini erteledi"
+title: "Apple, Siri Recap ve Live Rewind Özelliklerini Erteledi"
 description: "Apple, Apple Watch modelleri için geliştirdiği iki yapay zekâ özelliğinin çıkışını, kullanıcı geri bildirimlerini değerlendirmek amacıyla erteledi."
 category: teknoloji
 date: 2026-12-15T03:50:50.997Z

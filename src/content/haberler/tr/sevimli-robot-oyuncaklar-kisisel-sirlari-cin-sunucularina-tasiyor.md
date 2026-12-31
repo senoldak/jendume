@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sevimli robot oyuncaklar kişisel sırları Çin sunucularına taşıyor"
+title: "Sevimli Robot Oyuncaklar Kişisel Sırları Çin Sunucularına Taşıyor"
 description: "Eiliko adlı yapay zekâ destekli robot oyuncak, kullanıcıların tüm konuşmalarını Çin'deki sunucularda depoluyor ve ciddi güvenlik açıklarına kapı aralıyor."
 category: perspektif
 date: 2026-10-15T12:50:59.336Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Low-income workers pay a hidden \"cognitive tax\" in the AI economy"
+title: "Low-Income Workers Pay a Hidden \"Cognitive Tax\" in the AI Economy"
 description: "As AI reshapes the labor market, the mental burden of financial insecurity is creating a significant barrier for vulnerable workers to adapt."
 category: perspektif
 date: 2026-11-20T11:50:51.570Z

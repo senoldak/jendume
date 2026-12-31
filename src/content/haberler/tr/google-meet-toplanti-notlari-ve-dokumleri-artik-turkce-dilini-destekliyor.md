@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Meet toplantı notları ve dökümleri artık Türkçe dilini destekliyor"
+title: "Google Meet Toplantı Notları ve Dökümleri Artık Türkçe Dilini Destekliyor"
 description: "Google Meet, Gemini tabanlı toplantı notu ve döküm özelliklerine Türkçe desteği getirdi."
 category: yapay-zeka
 date: 2026-12-09T11:50:54.108Z

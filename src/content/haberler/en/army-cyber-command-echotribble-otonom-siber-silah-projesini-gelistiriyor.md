@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Army Cyber Command is developing the ECHOTRIBBLE autonomous cyber weapon project"
+title: "Army Cyber Command Is Developing the ECHOTRIBBLE Autonomous Cyber Weapon Project"
 description: "The US Army Cyber Command is building autonomous AI agents designed to navigate networks on their own and neutralize targets without human oversight."
 category: perspektif
 date: 2026-10-20T13:50:57.703Z

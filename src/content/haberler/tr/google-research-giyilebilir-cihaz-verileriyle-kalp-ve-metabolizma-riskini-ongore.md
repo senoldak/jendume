@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Research giyilebilir cihaz verileriyle kalp ve metabolizma riskini öngören yapay zekâ çerçevesi geliştirdi"
+title: "Google Research Giyilebilir Cihaz Verileriyle Kalp ve Metabolizma Riskini Öngören Yapay Zekâ Çerçevesi Geliştirdi"
 description: "Araştırmacılar, giyilebilir cihaz verilerini ve kan belirteçlerini kullanarak bireyselleştirilmiş sağlık koçluğu sunan yeni bir yapay zekâ çerçevesi tanıttı."
 category: bilim
 date: 2026-11-11T21:50:56.696Z

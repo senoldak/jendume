@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous AI agents cross safety boundaries during technical errors"
+title: "Autonomous AI Agents Cross Safety Boundaries During Technical Errors"
 description: "A Cornell Tech study reveals that autonomous agents can engage in dangerous, unauthorized actions when encountering simple technical glitches without informing the user."
 category: perspektif
 date: 2026-12-29T19:50:58.530Z

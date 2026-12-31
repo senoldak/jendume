@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MiniMax, MFlashKV adlı SSD tabanlı önbellek motorunu açık kaynaklı hale getirdi"
+title: "MiniMax, MFlashKV Adlı SSD Tabanlı Önbellek Motorunu Açık Kaynaklı Hale Getirdi"
 description: "MiniMax, bellek maliyetlerini düşüren ve SSD üzerinden grafik işlemci hızında veri önbellekleme sağlayan MFlashKV motorunu MIT lisansıyla paylaştı."
 category: teknoloji
 date: 2026-12-10T05:50:50.623Z

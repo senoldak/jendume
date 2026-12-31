@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "XPENG introduces IRON humanoid robot with advanced physical AI"
+title: "XPENG Introduces IRON Humanoid Robot with Advanced Physical AI"
 description: "XPENG has unveiled its new humanoid robot, IRON, featuring 76 degrees of freedom and a three-layer AI architecture, set to debut in stores in 2027."
 category: yapay-zeka
 date: 2026-11-26T11:50:50.466Z

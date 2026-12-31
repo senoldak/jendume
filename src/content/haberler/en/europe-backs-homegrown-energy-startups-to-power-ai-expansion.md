@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Europe backs homegrown energy startups to power AI expansion"
+title: "Europe Backs Homegrown Energy Startups to Power AI Expansion"
 description: "European investors are pouring billions into homegrown battery and energy storage startups to meet soaring power demand from artificial intelligence and reduce reliance on Asian supply chains."
 category: teknoloji
 date: 2026-12-12T07:50:59.993Z

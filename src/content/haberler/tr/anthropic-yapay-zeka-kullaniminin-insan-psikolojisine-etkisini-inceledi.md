@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ kullanımının insan psikolojisine etkisini inceledi"
+title: "Anthropic Yapay Zekâ Kullanımının İnsan Psikolojisine Etkisini İnceledi"
 description: "Anthropic'in araştırması, yapay zekânın bilinçli kullanımının bireylerin kendilerini iyi hissetmesiyle doğrudan ilişkili olduğunu gösterdi."
 category: perspektif
 date: 2026-12-02T19:50:58.025Z

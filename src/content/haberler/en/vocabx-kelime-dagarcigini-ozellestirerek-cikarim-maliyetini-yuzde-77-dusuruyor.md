@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "VocabX cuts inference cost by 77 percent by specializing model vocabulary"
+title: "VocabX Cuts Inference Cost by 77 Percent by Specializing Model Vocabulary"
 description: "Researchers at Dharma-AI introduced VocabX, a method that customizes the vocabulary of open-source language models for specific tasks, significantly reducing inference costs without changing the base model."
 category: teknoloji
 date: 2026-10-21T17:50:58.201Z

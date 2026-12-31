@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic lets Claude-based apps offer zero data retention to customers"
+title: "Anthropic Lets Claude-Based Apps Offer Zero Data Retention to Customers"
 description: "Anthropic has launched a public beta allowing companies building products on Claude to offer zero data retention to their eligible customers."
 category: yapay-zeka
 date: 2026-12-17T21:50:52.209Z

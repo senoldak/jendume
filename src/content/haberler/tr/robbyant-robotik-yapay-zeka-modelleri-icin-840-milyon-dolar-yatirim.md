@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robbyant robotik yapay zekâ modelleri için 840 milyon dolar yatırım aldı"
+title: "Robbyant Robotik Yapay Zekâ Modelleri İçin 840 Milyon Dolar Yatırım Aldı"
 description: "Ant Group tarafından kurulan robotik yapay zekâ girişimi Robbyant, temel modellerini geliştirmek ve ticarileştirmek için büyük bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-12-29T11:50:58.414Z

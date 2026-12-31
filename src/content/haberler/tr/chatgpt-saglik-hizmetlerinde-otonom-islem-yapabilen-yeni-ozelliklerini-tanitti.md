@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT sağlık hizmetlerinde otonom işlem yapabilen yeni özelliklerini tanıttı"
+title: "ChatGPT Sağlık Hizmetlerinde Otonom İşlem Yapabilen Yeni Özelliklerini Tanıttı"
 description: "ChatGPT for Healthcare, sağlık profesyonellerinin farklı sistemler arasında manuel işlem yapma yükünü azaltan otonom ajanlar ve yeni eklentilerle güncellendi."
 category: yapay-zeka
 date: 2026-11-16T15:50:52.618Z

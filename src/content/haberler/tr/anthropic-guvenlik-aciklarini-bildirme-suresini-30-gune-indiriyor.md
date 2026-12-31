@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, güvenlik açıklarını bildirme süresini 30 güne indiriyor"
+title: "Anthropic, Güvenlik Açıklarını Bildirme Süresini 30 Güne İndiriyor"
 description: "Yapay zekâ modellerinin yazılım hatalarını hızla tespit etmesi, Anthropic'i güvenlik açıklarını düzeltme sürelerini kısaltmaya zorladı."
 category: teknoloji
 date: 2026-11-16T21:50:54.664Z

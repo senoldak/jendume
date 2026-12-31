@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX Super Intelligence bundles Grok and Cursor into one plan"
+title: "SpaceX Super Intelligence Bundles Grok and Cursor into One Plan"
 description: "SpaceX Super Intelligence has combined X Premium, Grok, and Cursor into a single subscription bundle."
 category: teknoloji
 date: 2026-10-13T20:51:04.486Z

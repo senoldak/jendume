@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Goldman Sachs CEO says AI infrastructure investment demand remains robust"
+title: "Goldman Sachs CEO Says AI Infrastructure Investment Demand Remains Robust"
 description: "Financing demand for artificial intelligence infrastructure remains strong despite recent market volatility."
 category: ekonomi
 date: 2026-11-09T19:50:52.824Z

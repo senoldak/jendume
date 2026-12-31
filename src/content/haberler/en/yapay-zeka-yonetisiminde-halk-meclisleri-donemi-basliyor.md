@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Citizens assemblies emerge as a new path for AI governance"
+title: "Citizens Assemblies Emerge as a New Path for AI Governance"
 description: "A grassroots assembly in Utah protesting massive datacentres highlights a growing global push to bring public oversight to artificial intelligence development."
 category: perspektif
 date: 2026-10-14T10:51:03.326Z

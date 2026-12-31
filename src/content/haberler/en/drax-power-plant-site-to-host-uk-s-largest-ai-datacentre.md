@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Drax power plant site to host UK's largest AI datacentre"
+title: "Drax Power Plant Site to Host UK's Largest AI Datacentre"
 description: "A £20bn deal has been struck to build the UK's largest AI datacentre on the site of the Drax power plant in North Yorkshire."
 category: teknoloji
 date: 2026-11-03T13:50:48.538Z

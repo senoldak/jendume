@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google introduces new controls to opt out of using search data for AI training"
+title: "Google Introduces New Controls to Opt out of Using Search Data for AI Training"
 description: "Google is rolling out a new setting that lets users prevent their future search activity from being used to train AI models while keeping their search history."
 category: teknoloji
 date: 2026-11-30T21:50:50.425Z

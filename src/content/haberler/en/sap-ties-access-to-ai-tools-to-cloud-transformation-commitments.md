@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SAP ties access to AI tools to cloud transformation commitments"
+title: "SAP Ties Access to AI Tools to Cloud Transformation Commitments"
 description: "SAP is opening its Joule Studio 2.0 AI platform to on-premise customers, but access is contingent on committing to the RISE cloud transformation program."
 category: ekonomi
 date: 2026-11-19T05:50:50.376Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Architect Labs, yapay zekâ ile tasarlanan Frostbite işlemcisini tanıttı"
+title: "Architect Labs, Yapay Zekâ ile Tasarlanan Frostbite İşlemcisini Tanıttı"
 description: "Architect Labs, komut setinden fiziksel devre yerleşimine kadar tüm aşamaları yapay zekâ tarafından tasarlanan Frostbite işlemcisini duyurdu."
 category: teknoloji
 date: 2026-11-22T13:50:55.437Z

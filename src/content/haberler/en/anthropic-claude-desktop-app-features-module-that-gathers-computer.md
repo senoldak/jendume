@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic Claude desktop app features module that gathers computer data"
+title: "Anthropic Claude Desktop App Features Module That Gathers Computer Data"
 description: "Anthropic staffer Addy Osmani confirmed that the Claude desktop app tested a module designed to silently collect computer information from users."
 category: teknoloji
 date: 2026-12-28T19:50:59.865Z

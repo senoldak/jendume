@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "How Firmus stock market debut imploded in five days"
+title: "How Firmus Stock Market Debut Imploded in Five Days"
 description: "Australian AI startup Firmus saw its highly anticipated multi-billion-dollar stock market float collapse in just five days."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

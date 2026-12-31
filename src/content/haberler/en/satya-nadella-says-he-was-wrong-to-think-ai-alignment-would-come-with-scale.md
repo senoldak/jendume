@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Satya Nadella says he was wrong to think AI alignment would come with scale"
+title: "Satya Nadella Says He Was Wrong to Think AI Alignment Would Come with Scale"
 description: "Microsoft CEO Satya Nadella stated he no longer believes that AI alignment will happen automatically as models grow more capable."
 category: perspektif
 date: 2026-10-28T15:52:39.784Z

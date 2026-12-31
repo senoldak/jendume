@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD ara seçimleri sonrasında veri merkezleri ve yapay zekâ sektörü yeni düzenlemelerle karşı karşıya"
+title: "ABD Ara Seçimleri Sonrasında Veri Merkezleri ve Yapay Zekâ Sektörü Yeni Düzenlemelerle Karşı Karşıya"
 description: "Amerika Birleşik Devletleri'ndeki ara seçimlerde Demokratların elde ettiği zaferler ve veri merkezleriyle ilgili kararlar, teknoloji endüstrisini ve yapay zekâ yatırımlarını etkilemeye hazırlanıyor."
 category: dunya
 date: 2026-11-06T17:50:53.223Z

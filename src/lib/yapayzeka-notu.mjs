@@ -13,7 +13,7 @@ const METINLER = {
     bot: 'Bu haber yapay zekâ ile otomatik yazıldı ve otomatik denetimden geçti.',
     sahip:
       'Yazıyı yazar kendisi yazdı; yapay zekâ araçları yalnız imla ve dil düzeltmesinde kullanıldı. Bütün rakamlar resmî kaynaklardan alındı ve yazar ile program tarafından kontrol edildi.',
-    nasilBaslik: 'Bu yazı nasıl hazırlandı',
+    nasilBaslik: 'Bu Yazı Nasıl Hazırlandı',
     nasil: [
       {
         etiket: 'Yazar',
@@ -51,7 +51,7 @@ const METINLER = {
     bot: 'This story was written automatically with AI and checked automatically.',
     sahip:
       'Written in Turkish by the author; AI tools were used only for translation into English and language editing. All figures come from official sources and were checked by the author and automatically.',
-    nasilBaslik: 'How this article was made',
+    nasilBaslik: 'How This Article Was Made',
     nasil: [
       {
         etiket: 'Author',

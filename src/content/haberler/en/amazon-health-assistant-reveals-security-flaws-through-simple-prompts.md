@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon health assistant reveals security flaws through simple prompts"
+title: "Amazon Health Assistant Reveals Security Flaws Through Simple Prompts"
 description: "A cybersecurity startup successfully manipulated Amazon's health AI assistant using simple English prompts, exposing internal code and potential security vulnerabilities."
 category: yapay-zeka
 date: 2026-12-28T19:50:59.865Z

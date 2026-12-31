@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA releases open-source Kumo Engine for training AI on relational data"
+title: "NVIDIA Releases Open-Source Kumo Engine for Training AI on Relational Data"
 description: "NVIDIA has introduced Kumo Engine, an open-source tool that accelerates the training of AI models on large-scale relational databases."
 category: teknoloji
 date: 2026-12-03T09:50:56.018Z

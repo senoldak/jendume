@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Foxconn ve OpenAI yeni bir iş birliği için görüşmeler yürütüyor"
+title: "Foxconn ve OpenAI Yeni Bir İş Birliği İçin Görüşmeler Yürütüyor"
 description: "Dünyanın en büyük elektronik üreticisi Foxconn, OpenAI ile yeni bir ortaklık üzerinde çalıştığını açıkladı."
 category: ekonomi
 date: 2026-10-30T11:51:34.759Z

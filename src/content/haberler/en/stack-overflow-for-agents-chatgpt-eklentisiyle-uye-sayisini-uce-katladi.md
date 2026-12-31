@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Stack Overflow for Agents triples signups with ChatGPT plugin"
+title: "Stack Overflow for Agents Triples Signups with ChatGPT Plugin"
 description: "Stack Overflow achieved a massive surge in user registrations for its new agent intelligence platform following the launch of a dedicated ChatGPT plugin."
 category: teknoloji
 date: 2026-10-16T20:50:53.081Z

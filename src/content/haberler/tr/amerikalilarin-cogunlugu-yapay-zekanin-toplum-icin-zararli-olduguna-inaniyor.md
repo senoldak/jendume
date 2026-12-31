@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amerikalıların çoğunluğu yapay zekânın toplum için zararlı olduğuna inanıyor"
+title: "Amerikalıların Çoğunluğu Yapay Zekânın Toplum İçin Zararlı Olduğuna İnanıyor"
 description: "Yeni bir kamuoyu araştırması, Amerikalıların yüzde 57'sinin yapay zekâyı toplum için zararlı olarak gördüğünü ortaya koydu."
 category: perspektif
 date: 2026-10-25T14:56:57.695Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Queensland, Anthropic veri merkezi kararını 2027 yılına erteledi"
+title: "Queensland, Anthropic Veri Merkezi Kararını 2027 Yılına Erteledi"
 description: "Avustralya'nın Queensland eyaleti, Anthropic'in ülkedeki ilk tesisine ev sahipliği yapacak dev veri merkezi projesinin kararını 60 iş günü askıya aldı."
 category: teknoloji
 date: 2026-11-30T11:50:53.511Z

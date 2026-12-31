@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nasdaq 100 endeksi yapay zekâ yatırımlarının yarattığı endişelerle geriledi"
+title: "Nasdaq 100 Endeksi Yapay Zekâ Yatırımlarının Yarattığı Endişelerle Geriledi"
 description: "ABD borsalarında teknoloji hisselerinde yaşanan düşüş, yapay zekâ yatırımlarının sürdürülebilirliği konusundaki kaygıları artırdı."
 category: ekonomi
 date: 2026-10-30T15:51:54.513Z

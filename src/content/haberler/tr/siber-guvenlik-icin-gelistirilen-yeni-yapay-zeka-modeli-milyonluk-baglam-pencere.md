@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber güvenlik için geliştirilen yeni yapay zekâ modeli milyonluk bağlam penceresiyle duyuruldu"
+title: "Siber Güvenlik İçin Geliştirilen Yeni Yapay Zekâ Modeli Milyonluk Bağlam Penceresiyle Duyuruldu"
 description: "OrcaRouter, güvenlik araştırmaları ve sızma testleri için tasarlanan OrcaCyber Zero 1.5 modelini kullanıma sundu."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

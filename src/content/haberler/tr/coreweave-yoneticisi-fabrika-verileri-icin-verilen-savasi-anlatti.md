@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave yöneticisi fabrika verileri için verilen savaşı anlattı"
+title: "CoreWeave Yöneticisi Fabrika Verileri İçin Verilen Savaşı Anlattı"
 description: "Fabrikalar ve robot üreticileri tesis verileri için rekabet ederken, CoreWeave fiziksel yapay zekâ kıdemli başkan yardımcısı Richard Ahlfeld sektördeki veri savaşlarını anlattı."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

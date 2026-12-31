@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Satış ekiplerinin veri toplama yükünü otonom yapay zekâ ajanları üstleniyor"
+title: "Satış Ekiplerinin Veri Toplama Yükünü Otonom Yapay Zekâ Ajanları Üstleniyor"
 description: "Floqer, müşteri verilerini otomatik olarak toplayan ve güncelleyen yapay zekâ tabanlı otonom ajan platformunu tanıttı."
 category: ekonomi
 date: 2026-10-14T16:51:03.626Z

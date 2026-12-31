@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT introduces a cartoonification method to combat election deepfakes"
+title: "ChatGPT Introduces a Cartoonification Method to Combat Election Deepfakes"
 description: "OpenAI has rolled out a new safeguard in ChatGPT to prevent the creation of political deepfake images by automatically turning photorealistic requests into stylized illustrations."
 category: perspektif
 date: 2026-10-27T17:51:02.057Z

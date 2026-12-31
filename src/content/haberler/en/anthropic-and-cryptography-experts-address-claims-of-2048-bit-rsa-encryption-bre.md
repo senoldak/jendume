@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic and cryptography experts address claims of 2048-bit RSA encryption breach"
+title: "Anthropic and Cryptography Experts Address Claims of 2048-Bit RSA Encryption Breach"
 description: "Claims that a leading artificial intelligence model has broken 2048-bit RSA encryption have sparked widespread discussion across the tech world."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

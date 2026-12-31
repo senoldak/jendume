@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US tech stocks slump following midterm elections and data center hurdles"
+title: "US Tech Stocks Slump Following Midterm Elections and Data Center Hurdles"
 description: "Political shifts in the US midterm elections and local opposition to data center projects have triggered a sharp sell-off in artificial intelligence and technology stocks."
 category: ekonomi
 date: 2026-11-06T13:50:56.034Z

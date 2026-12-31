@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Agentcy Labs new buyer guide examines sovereign AI infrastructure and control"
+title: "Agentcy Labs New Buyer Guide Examines Sovereign AI Infrastructure and Control"
 description: "A new buyer's guide evaluates data sovereignty and control layers across major cloud providers for enterprise artificial intelligence infrastructure."
 category: perspektif
 date: 2026-11-20T03:50:53.631Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic risk report sparks debate over automated research and development thresholds"
+title: "Anthropic Risk Report Sparks Debate over Automated Research and Development Thresholds"
 description: "METR reviews Anthropic's August 2026 risk report, suggesting that the company's assessment of automated research risks may be overly optimistic regarding early warning thresholds."
 category: perspektif
 date: 2026-11-05T19:50:51.809Z

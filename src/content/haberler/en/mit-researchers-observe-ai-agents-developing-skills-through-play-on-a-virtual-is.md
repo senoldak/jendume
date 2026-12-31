@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers observe AI agents developing skills through play on a virtual island"
+title: "MIT Researchers Observe AI Agents Developing Skills Through Play on a Virtual Island"
 description: "MIT researchers observed that AI agents left alone on a virtual island without specific tasks spontaneously invented games and learned new skills."
 category: yapay-zeka
 date: 2026-10-23T03:50:56.832Z

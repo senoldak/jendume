@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "G20 summit adopts super intelligence term in latest declaration"
+title: "G20 Summit Adopts Super Intelligence Term in Latest Declaration"
 description: "G20 nations have officially adopted the term \"super intelligence\" to replace \"artificial intelligence\" in the Doral Declaration issued after the Miami summit."
 category: dunya
 date: 2026-12-16T11:50:53.675Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fabrika robotları artık haftalar yerine dakikalar içinde yeni işler öğrenebiliyor"
+title: "Fabrika Robotları Artık Haftalar Yerine Dakikalar İçinde Yeni İşler Öğrenebiliyor"
 description: "Industrial Next adlı girişim, yapay zekâ tabanlı robot istasyonlarıyla üretim hatlarının haftalar süren yeniden programlama ihtiyacını dakikalara indiriyor."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

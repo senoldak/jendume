@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amerikan Tabipler Birliği sağlıkta yapay zekâ odaklı dönüşümü tartışıyor"
+title: "Amerikan Tabipler Birliği Sağlıkta Yapay Zekâ Odaklı Dönüşümü Tartışıyor"
 description: "ABD'de doktorların %80'den fazlası artık yapay zekâ kullanırken, uzmanlar teknolojinin piyasa odaklı faturalandırma yerine kamu yararına ve toplum sağlığına yönlendirilmesi gerektiğini savunuyor."
 category: perspektif
 date: 2026-12-04T13:51:00.051Z

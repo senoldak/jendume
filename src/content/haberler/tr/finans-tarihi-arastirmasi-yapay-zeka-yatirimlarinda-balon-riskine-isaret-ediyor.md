@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Finans tarihi araştırması yapay zekâ yatırımlarında balon riskine işaret ediyor"
+title: "Finans Tarihi Araştırması Yapay Zekâ Yatırımlarında Balon Riskine İşaret Ediyor"
 description: "170 yıllık finans verilerini inceleyen araştırmacılar, mevcut yapay zekâ yatırımlarının dot-com balonunun zirve dönemine ulaştığını hesapladı."
 category: ekonomi
 date: 2026-11-27T10:44:51.033Z

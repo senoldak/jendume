@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Clark denetim süreçlerini otomatikleştiren yapay zekâ ajanları için 11 milyon dolar topladı"
+title: "Clark Denetim Süreçlerini Otomatikleştiren Yapay Zekâ Ajanları İçin 11 Milyon Dolar Topladı"
 description: "New York merkezli girişim Clark, muhasebe firmaları için belge inceleyen ve testler yürüten 'Clerk' adlı otonom yapay zekâ çalışanlarını tanıttı."
 category: ekonomi
 date: 2026-11-02T17:51:00.306Z

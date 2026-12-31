@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PROTEO V1 quadruped domestic robot model introduced"
+title: "PROTEO V1 Quadruped Domestic Robot Model Introduced"
 description: "Hyperever has introduced the upgraded PROTEO V1 robot, featuring domestic components ranging from its actuators to its battery pack."
 category: teknoloji
 date: 2026-12-13T11:50:51.701Z

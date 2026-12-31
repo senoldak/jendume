@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US Department of Energy and NVIDIA mark first year of Genesis Mission"
+title: "US Department of Energy and NVIDIA Mark First Year of Genesis Mission"
 description: "The U.S. Department of Energy and NVIDIA's Genesis Mission has expanded into hundreds of projects ranging from fusion energy to critical materials in its first year."
 category: bilim
 date: 2026-12-03T03:50:50.559Z

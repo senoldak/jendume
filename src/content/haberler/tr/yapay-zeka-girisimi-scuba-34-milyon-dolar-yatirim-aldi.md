@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zeka girişimi Scuba 34 milyon dolar yatırım aldı"
+title: "Yapay Zeka Girişimi Scuba 34 Milyon Dolar Yatırım Aldı"
 description: "Şirket içi bilgileri tek merkezde toplayan yapay zeka platformu Scuba, Accel ve IVP liderliğinde 34 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-10-14T14:51:01.970Z

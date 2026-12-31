@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sızma ve siber savunmada yapay zekâ dönemi için yeni strateji planı yayımlandı"
+title: "Sızma ve Siber Savunmada Yapay Zekâ Dönemi İçin Yeni Strateji Planı Yayımlandı"
 description: "Yapay zekâ teknolojilerinin siber güvenlik alanındaki rolünü güçlendirmek ve olası riskleri önlemek amacıyla yeni bir eylem planı duyuruldu."
 category: perspektif
 date: 2026-10-21T19:50:56.537Z

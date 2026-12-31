@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic releases sandbox-runtime to secure AI agents at the OS level"
+title: "Anthropic Releases Sandbox-Runtime to Secure AI Agents at the OS Level"
 description: "Anthropic has introduced sandbox-runtime, an open-source, containerless OS-level sandboxing tool designed for AI agents."
 category: teknoloji
 date: 2026-10-24T13:51:01.006Z

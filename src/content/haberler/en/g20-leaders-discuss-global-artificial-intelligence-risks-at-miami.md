@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "G20 leaders discuss global artificial intelligence risks at Miami summit"
+title: "G20 Leaders Discuss Global Artificial Intelligence Risks at Miami Summit"
 description: "World leaders at the G20 summit in Miami issued warnings over artificial intelligence risks as the gathering leans toward flexible regulations."
 category: dunya
 date: 2026-12-15T03:50:50.997Z

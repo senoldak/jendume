@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers develop generative artificial intelligence to create sustainable weed killers"
+title: "MIT Researchers Develop Generative Artificial Intelligence to Create Sustainable Weed Killers"
 description: "Researchers at the Massachusetts Institute of Technology are leading a federally funded project to design generative artificial intelligence tools for discovering safer and more effective alternatives to traditional herbicides."
 category: bilim
 date: 2026-11-10T05:50:51.528Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Boltz secures $110 million to accelerate drug discovery with specialized AI models"
+title: "Boltz Secures $110 Million to Accelerate Drug Discovery with Specialized AI Models"
 description: "Boltz, a startup developing AI models for pharmaceutical research, has raised $110 million in a new funding round."
 category: bilim
 date: 2026-11-19T21:51:00.183Z

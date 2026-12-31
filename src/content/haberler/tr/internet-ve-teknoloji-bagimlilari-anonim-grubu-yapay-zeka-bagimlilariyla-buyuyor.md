@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İnternet ve Teknoloji Bağımlıları Anonim grubu yapay zekâ bağımlılarıyla büyüyor"
+title: "İnternet ve Teknoloji Bağımlıları Anonim Grubu Yapay Zekâ Bağımlılarıyla Büyüyor"
 description: "Yapay zekâ sohbet botlarına bağımlı hâle gelen kullanıcılar, destek gruplarında çözüm arıyor."
 category: perspektif
 date: 2026-11-30T07:50:50.046Z

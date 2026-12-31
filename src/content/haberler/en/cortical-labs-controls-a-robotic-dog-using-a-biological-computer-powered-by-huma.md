@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cortical Labs controls a robotic dog using a biological computer powered by human blood cells"
+title: "Cortical Labs Controls a Robotic Dog Using a Biological Computer Powered by Human Blood Cells"
 description: "A biological computer named CL1, developed by Cortical Labs using human blood cells, has successfully controlled the movements of a robotic dog."
 category: bilim
 date: 2026-10-26T15:51:37.096Z

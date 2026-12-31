@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, Microsoft, OpenAI ve Notion yapay zekâ ajanlarını birbirine bağlıyor"
+title: "Nvidia, Microsoft, OpenAI ve Notion Yapay Zekâ Ajanlarını Birbirine Bağlıyor"
 description: "Teknoloji devleri, farklı platformlardaki yapay zekâ ajanlarının birbiriyle iletişim kurmasını ve veri paylaşmasını sağlayacak yeni bir standart girişimi başlattı."
 category: teknoloji
 date: 2026-12-08T07:50:53.510Z

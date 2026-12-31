@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Chrome otomatik doldurma özelliği Gemini ile güncelleniyor"
+title: "Google Chrome Otomatik Doldurma Özelliği Gemini ile Güncelleniyor"
 description: "Google Chrome, Gemini yapay zekâ modelini entegre ederek otomatik doldurma özelliğine Gmail desteği getiriyor."
 category: teknoloji
 date: 2026-10-29T11:52:11.682Z

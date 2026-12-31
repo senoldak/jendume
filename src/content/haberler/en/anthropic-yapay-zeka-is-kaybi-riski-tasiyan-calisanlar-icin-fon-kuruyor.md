@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches public benefit fund for workers threatened by AI"
+title: "Anthropic Launches Public Benefit Fund for Workers Threatened by AI"
 description: "Anthropic is establishing a new public benefit fund that will explore direct payouts to workers at risk of displacement from fast-moving artificial intelligence systems."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

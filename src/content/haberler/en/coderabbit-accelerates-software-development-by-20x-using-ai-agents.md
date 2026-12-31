@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CodeRabbit accelerates software development by 20x using AI agents"
+title: "CodeRabbit Accelerates Software Development by 20x Using AI Agents"
 description: "New platforms are transforming how software is built by automating the governance and security of AI-generated code."
 category: teknoloji
 date: 2026-11-09T21:50:51.242Z

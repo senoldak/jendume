@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Federal job guarantee proposals emerge as a response to AI unemployment"
+title: "Federal Job Guarantee Proposals Emerge as a Response to AI Unemployment"
 description: "Amid growing concerns that artificial intelligence could trigger mass unemployment, policymakers are revisiting federal job guarantees and AI taxation."
 category: ekonomi
 date: 2026-10-23T11:51:02.167Z

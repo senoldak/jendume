@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD kamu sendikaları yapay zekâ takibine ve iş kayıplarına karşı yeni haklar kazandı"
+title: "ABD Kamu Sendikaları Yapay Zekâ Takibine ve İş Kayıplarına Karşı Yeni Haklar Kazandı"
 description: "ABD kamu kurumlarının %70'inde yapay zekâ kullanımı yaygınlaşırken sendikalar otomasyon, işten çıkarmalar ve dijital gözetime karşı koruyucu önlemler elde ediyor."
 category: dunya
 date: 2026-11-13T17:50:54.274Z

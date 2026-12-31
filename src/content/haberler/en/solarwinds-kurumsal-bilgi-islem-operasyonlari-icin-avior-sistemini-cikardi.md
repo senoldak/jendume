@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SolarWinds introduces Avior platform to manage enterprise technology operations"
+title: "SolarWinds Introduces Avior Platform to Manage Enterprise Technology Operations"
 description: "SolarWinds has released Avior, an autonomous software designed to shoulder routine operational tasks for technology teams."
 category: teknoloji
 date: 2026-10-14T10:51:03.326Z

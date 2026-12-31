@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nasdaq 100 index drops sharply amid growing concerns over AI investments"
+title: "Nasdaq 100 Index Drops Sharply amid Growing Concerns over AI Investments"
 description: "A sharp decline in tech stocks across US stock markets has heightened anxieties regarding the sustainability of massive AI investments."
 category: ekonomi
 date: 2026-10-30T15:51:54.513Z

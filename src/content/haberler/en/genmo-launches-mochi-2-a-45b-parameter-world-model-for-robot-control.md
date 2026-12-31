@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Genmo launches Mochi 2, a 45B parameter world model for robot control"
+title: "Genmo Launches Mochi 2, a 45B Parameter World Model for Robot Control"
 description: "Genmo introduces Mochi 2, a new model capable of simulating robot futures and controlling hardware in real-time."
 category: yapay-zeka
 date: 2026-12-15T13:51:00.045Z

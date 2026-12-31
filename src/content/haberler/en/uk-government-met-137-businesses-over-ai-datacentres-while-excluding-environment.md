@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK government met 137 businesses over AI datacentres while excluding environmental groups"
+title: "UK Government Met 137 Businesses over AI Datacentres While Excluding Environmental Groups"
 description: "An investigation reveals that the UK government developed its AI datacentre policies through extensive meetings with tech businesses, completely bypassing environmental organizations."
 category: dunya
 date: 2026-10-27T07:50:56.978Z

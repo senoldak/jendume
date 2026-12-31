@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI metin komutlarıyla katmanlı stereo ses üretimi başlattı"
+title: "OpenAI Metin Komutlarıyla Katmanlı Stereo Ses Üretimi Başlattı"
 description: "ChatGPT ve Codex artık kullanıcıların metin açıklamalarından video, animasyon ve oyunlar için gerçekçi ses efektleri, ambient sesler ve müzikler üretmesine olanak sağlıyor."
 category: yapay-zeka
 date: 2026-12-24T09:50:55.253Z

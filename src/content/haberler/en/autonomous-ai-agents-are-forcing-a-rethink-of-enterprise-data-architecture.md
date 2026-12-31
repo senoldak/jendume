@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous AI agents are forcing a rethink of enterprise data architecture"
+title: "Autonomous AI Agents Are Forcing a Rethink of Enterprise Data Architecture"
 description: "The rise of AI agents is fundamentally reshaping how enterprises manage data, moving away from traditional pipelines toward dynamic, real-time architectures."
 category: teknoloji
 date: 2026-11-12T11:50:52.435Z

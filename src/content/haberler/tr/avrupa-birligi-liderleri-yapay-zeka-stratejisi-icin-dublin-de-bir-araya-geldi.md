@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa Birliği liderleri yapay zekâ stratejisi için Dublin'de bir araya geldi"
+title: "Avrupa Birliği Liderleri Yapay Zekâ Stratejisi İçin Dublin'de Bir Araya Geldi"
 description: "Avrupa Birliği liderleri, yapay zekâ alanında ABD ve Çin ile aradaki farkı kapatmak ve kıtanın teknolojik bağımsızlığını sağlamak amacıyla ilk kez özel bir zirvede buluştu."
 category: dunya
 date: 2026-11-13T07:50:54.786Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Modal plans to run AI sandboxes on Nvidia Vera CPU, doubling throughput"
+title: "Modal Plans to Run AI Sandboxes on Nvidia Vera CPU, Doubling Throughput"
 description: "Modal plans to run its AI agent sandboxes on Nvidia's Arm-based Vera CPU, marking its first step away from x86 chips."
 category: teknoloji
 date: 2026-10-19T19:50:59.833Z

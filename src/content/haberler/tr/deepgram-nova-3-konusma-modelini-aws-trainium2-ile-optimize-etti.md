@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Deepgram, Nova-3 konuşma modelini AWS Trainium2 ile optimize etti"
+title: "Deepgram, Nova-3 Konuşma Modelini AWS Trainium2 ile Optimize Etti"
 description: "Deepgram, Nova-3 konuşmadan metne dönüştürme modelini AWS Trainium2 çiplerine uyarlayarak maliyetleri düşürdü ve işlem verimliliğini artırdı."
 category: teknoloji
 date: 2026-10-19T17:50:57.903Z

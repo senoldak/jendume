@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MiniMax, kodlama ekibinin kullandığı MCode Stack araç setini açık kaynaklı hale getirdi"
+title: "MiniMax, Kodlama Ekibinin Kullandığı MCode Stack Araç Setini Açık Kaynaklı Hale Getirdi"
 description: "MiniMax, geliştiricilerin yapay zekâ ajanları oluşturmasını kolaylaştıran iş akışlarını ve becerileri MIT lisansıyla paylaştı."
 category: teknoloji
 date: 2026-10-28T17:51:38.873Z

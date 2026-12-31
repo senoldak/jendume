@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NEURA Robotics İspanya Aragón bölgesinde robot eğitim merkezi kuruyor"
+title: "NEURA Robotics İspanya Aragón Bölgesinde Robot Eğitim Merkezi Kuruyor"
 description: "Alman robotik firması NEURA Robotics, Aragón hükümeti ve Costa Group ile iş birliği yaparak İspanya'da yeni bir robot eğitim merkezi açmaya hazırlanıyor."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

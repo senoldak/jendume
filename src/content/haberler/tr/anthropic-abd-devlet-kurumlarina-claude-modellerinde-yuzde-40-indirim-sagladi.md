@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, ABD devlet kurumlarına Claude modellerinde yüzde 40 indirim sağladı"
+title: "Anthropic, ABD Devlet Kurumlarına Claude Modellerinde Yüzde 40 İndirim Sağladı"
 description: "Anthropic, Genel Hizmetler İdaresi ile yaptığı genişletilmiş anlaşma kapsamında ABD devlet alıcılarına Claude için yüzde 40 indirim sunuyor."
 category: ekonomi
 date: 2026-10-28T19:51:35.120Z

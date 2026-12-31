@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MedGemma 2, sağlık uygulamaları için açık kaynaklı model olarak duyuruldu"
+title: "MedGemma 2, Sağlık Uygulamaları İçin Açık Kaynaklı Model Olarak Duyuruldu"
 description: "Google Research, sağlık teknolojisi geliştiricileri için hazırlanan yeni açık modeli MedGemma 2'yi duyurdu."
 category: bilim
 date: 2026-12-03T17:50:53.622Z

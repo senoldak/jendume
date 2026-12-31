@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Younger audiences increasingly reject AI-generated media content"
+title: "Younger Audiences Increasingly Reject AI-Generated Media Content"
 description: "A Bain & Co report reveals that younger audiences, particularly those aged 18-24, are increasingly rejecting AI-generated content."
 category: perspektif
 date: 2026-12-23T17:51:01.984Z

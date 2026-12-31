@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chinese stock markets lose trillions amid artificial intelligence race"
+title: "Chinese Stock Markets Lose Trillions amid Artificial Intelligence Race"
 description: "Massive amounts of capital have vanished from China's stock markets as the race for AI supremacy takes its toll. Lack of profits and western restrictions weigh heavily on the sector."
 category: ekonomi
 date: 2026-10-27T05:51:02.005Z

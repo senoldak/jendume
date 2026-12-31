@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "macOS için geliştirilen yerel yapay zekâ aracı tanıtıldı"
+title: "macOS İçin Geliştirilen Yerel Yapay Zekâ Aracı Tanıtıldı"
 description: "Bilgisayarda çalışan açık kaynaklı uygulama, metin üretimi, ses tanıma ve seslendirme yeteneklerini tek tuşla Mac cihazlara getiriyor."
 category: teknoloji
 date: 2026-12-21T19:50:59.825Z

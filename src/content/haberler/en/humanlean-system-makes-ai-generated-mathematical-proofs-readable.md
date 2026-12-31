@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "HumanLean system makes AI-generated mathematical proofs readable"
+title: "HumanLean System Makes AI-Generated Mathematical Proofs Readable"
 description: "Researchers are addressing the inconsistencies between AI-generated mathematical proofs and their accompanying academic papers using a new system."
 category: bilim
 date: 2026-12-04T11:50:51.576Z

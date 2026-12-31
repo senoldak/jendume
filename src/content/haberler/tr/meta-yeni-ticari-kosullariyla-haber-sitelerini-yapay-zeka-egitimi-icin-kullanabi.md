@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yeni ticari koşullarıyla haber sitelerini yapay zekâ eğitimi için kullanabilir"
+title: "Meta Yeni Ticari Koşullarıyla Haber Sitelerini Yapay Zekâ Eğitimi İçin Kullanabilir"
 description: "Meta’nın 30 Ekim 2026’da yürürlüğe girecek yeni koşulları, işletmelerin sitelerindeki içeriklerin yapay zekâ modellerini eğitmekte kullanılmasına kapı aralayabilir."
 category: perspektif
 date: 2026-10-17T13:50:57.809Z

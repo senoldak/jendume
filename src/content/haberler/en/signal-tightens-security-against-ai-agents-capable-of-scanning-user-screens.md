@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Signal tightens security against AI agents capable of scanning user screens"
+title: "Signal Tightens Security Against AI Agents Capable of Scanning User Screens"
 description: "Messaging app Signal is implementing new protections against AI agents that can read onscreen data, citing significant privacy and security risks."
 category: teknoloji
 date: 2026-11-24T07:50:51.886Z

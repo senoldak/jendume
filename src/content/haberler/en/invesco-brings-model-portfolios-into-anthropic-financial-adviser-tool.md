@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Invesco brings model portfolios into Anthropic financial adviser tool"
+title: "Invesco Brings Model Portfolios into Anthropic Financial Adviser Tool"
 description: "Invesco is partnering with Anthropic to allow financial advisers to access its model portfolios and research tools directly inside Claude for Financial Advisors."
 category: ekonomi
 date: 2026-10-27T21:50:59.920Z

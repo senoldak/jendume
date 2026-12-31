@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Researchers explore ethical boundaries and trust in AI research agents"
+title: "Researchers Explore Ethical Boundaries and Trust in AI Research Agents"
 description: "Researchers and institutions are evaluating the safety, transparency, and verification standards needed to safely integrate autonomous AI agents into scientific studies."
 category: bilim
 date: 2026-11-25T19:50:51.179Z

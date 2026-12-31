@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Smartex deploys AI fabric inspection technology as Tony Fadell joins as chair"
+title: "Smartex Deploys AI Fabric Inspection Technology as Tony Fadell Joins as Chair"
 description: "Tony Fadell, co-creator of the iPod and iPhone, has become chair of AI textile inspection startup Smartex, with H&M adopting its technology."
 category: teknoloji
 date: 2026-11-19T11:50:52.244Z

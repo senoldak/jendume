@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI'dan kovulan araştırmacılar sızıntı iddialarını reddetti"
+title: "OpenAI'dan Kovulan Araştırmacılar Sızıntı İddialarını Reddetti"
 description: "OpenAI tarafından gizli bilgi sızdırdığı gerekçesiyle işten çıkarılan üç güvenlik araştırmacısı, suçlamaların gerçeği yansıtmadığını ve yapay zekâ şeffaflığı savunuculuğu nedeniyle hedef alındıklarını belirtti."
 category: perspektif
 date: 2026-10-24T15:50:58.846Z

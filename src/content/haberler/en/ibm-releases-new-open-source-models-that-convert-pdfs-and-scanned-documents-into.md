@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IBM releases new open-source models that convert PDFs and scanned documents into structured data"
+title: "IBM Releases New Open-Source Models That Convert PDFs and Scanned Documents into Structured Data"
 description: "IBM has released two new open-source AI models that transform scanned pages and PDF files into structured data while preserving tables, formulas, and code blocks."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

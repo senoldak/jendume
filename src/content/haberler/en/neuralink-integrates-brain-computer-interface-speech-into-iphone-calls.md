@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Neuralink integrates brain-computer interface speech into iPhone calls"
+title: "Neuralink Integrates Brain-Computer Interface Speech into iPhone Calls"
 description: "Neuralink has tested new software prototypes that stream thought-generated speech directly into iPhone phone calls."
 category: teknoloji
 date: 2026-10-30T09:51:59.673Z

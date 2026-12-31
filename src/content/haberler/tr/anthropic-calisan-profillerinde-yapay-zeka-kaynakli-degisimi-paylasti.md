@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic çalışan profillerinde yapay zekâ kaynaklı değişimi paylaştı"
+title: "Anthropic Çalışan Profillerinde Yapay Zekâ Kaynaklı Değişimi Paylaştı"
 description: "Anthropic yayımladığı yeni araştırmada, yapay zekâ kullanımının şirket içindeki junior çalışan oranını düşürdüğünü ve toplantı sürelerini artırdığını duyurdu."
 category: ekonomi
 date: 2026-10-19T13:50:58.281Z

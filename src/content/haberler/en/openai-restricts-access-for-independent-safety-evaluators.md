@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI restricts access for independent safety evaluators"
+title: "OpenAI Restricts Access for Independent Safety Evaluators"
 description: "Independent researchers tasked with auditing OpenAI's models report that the company is failing to provide the promised access, limiting the scope of safety evaluations."
 category: perspektif
 date: 2026-12-04T21:50:51.086Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI researchers value coding agents more than many colleagues"
+title: "OpenAI Researchers Value Coding Agents More than Many Colleagues"
 description: "A new report from OpenAI reveals that internal use of coding agents is surging, with researchers stating they would rather give up colleagues or compute capacity than lose their AI tools."
 category: yapay-zeka
 date: 2026-11-20T03:50:53.631Z

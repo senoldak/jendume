@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kendi fabrikasını kuran yapay zekâ sistemleri fiziksel engellere takılıyor"
+title: "Kendi Fabrikasını Kuran Yapay Zekâ Sistemleri Fiziksel Engellere Takılıyor"
 description: "Yapay zekânın fiziksel dünyada kendi kendini kopyalayan sistemler inşa etmesi, karmaşık tedarik zinciri ve enerji gereksinimleri nedeniyle henüz mümkün görünmüyor."
 category: perspektif
 date: 2026-12-11T15:50:59.210Z

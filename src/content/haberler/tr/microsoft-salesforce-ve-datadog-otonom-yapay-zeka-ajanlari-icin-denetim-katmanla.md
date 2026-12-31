@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, Salesforce ve Datadog otonom yapay zekâ ajanları için denetim katmanları geliştiriyor"
+title: "Microsoft, Salesforce ve Datadog Otonom Yapay Zekâ Ajanları İçin Denetim Katmanları Geliştiriyor"
 description: "Şirketler, binlerce otonom yapay zekâ ajanının verilere erişimini ve işlem yetkilerini anlık olarak yönetmek için yeni denetim mekanizmaları inşa ediyor."
 category: teknoloji
 date: 2026-12-08T11:50:56.032Z

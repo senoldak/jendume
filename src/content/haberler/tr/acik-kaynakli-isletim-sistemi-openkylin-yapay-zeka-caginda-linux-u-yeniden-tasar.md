@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı işletim sistemi openKylin yapay zekâ çağında Linux'u yeniden tasarlıyor"
+title: "Açık Kaynaklı İşletim Sistemi openKylin Yapay Zekâ Çağında Linux'u Yeniden Tasarlıyor"
 description: "Prag'daki Açık Kaynak Zirvesi'nde tanıtılan openKylin 3.0, geleneksel kaynak yönetiminden niyet yönetimine geçerek yapay zekâyı masaüstü deneyiminin merkezine yerleştiriyor."
 category: teknoloji
 date: 2026-10-15T14:51:08.933Z

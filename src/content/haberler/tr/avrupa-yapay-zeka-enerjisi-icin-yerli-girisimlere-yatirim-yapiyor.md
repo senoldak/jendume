@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa yapay zekâ enerjisi için yerli girişimlere yatırım yapıyor"
+title: "Avrupa Yapay Zekâ Enerjisi İçin Yerli Girişimlere Yatırım Yapıyor"
 description: "Avrupa, yapay zekâ veri merkezlerinin enerji ihtiyacını karşılamak ve dışa bağımlılığı azaltmak amacıyla yerli enerji ve batarya girişimlerine milyarlarca euro yatırım yapıyor."
 category: teknoloji
 date: 2026-12-12T07:50:59.993Z

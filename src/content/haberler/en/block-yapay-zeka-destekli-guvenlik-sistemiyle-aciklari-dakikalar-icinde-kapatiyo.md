@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Block uses AI-powered security to patch vulnerabilities in minutes"
+title: "Block Uses AI-Powered Security to Patch Vulnerabilities in Minutes"
 description: "Block, the company behind platforms like Square and Cash App, is leveraging OpenAI technology to compress vulnerability detection and patching times from weeks down to minutes."
 category: teknoloji
 date: 2026-10-15T00:51:10.349Z

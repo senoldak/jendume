@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AlphaGenome 2, genetik hastalıkların anlaşılmasında yeni bir dönem başlatıyor"
+title: "AlphaGenome 2, Genetik Hastalıkların Anlaşılmasında Yeni Bir Dönem Başlatıyor"
 description: "Google DeepMind, DNA dizilimindeki değişimlerin hücre türlerini nasıl etkilediğini tahmin eden yeni modelini kullanıma sundu."
 category: bilim
 date: 2026-11-11T15:50:50.732Z

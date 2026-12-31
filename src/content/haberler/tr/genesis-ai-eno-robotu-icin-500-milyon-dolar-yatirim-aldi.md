@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Genesis AI, Eno robotu için 500 milyon dolar yatırım aldı"
+title: "Genesis AI, Eno Robotu İçin 500 Milyon Dolar Yatırım Aldı"
 description: "Genesis AI, genel amaçlı robotu Eno'nun seri üretimi ve geniş ölçekli kurulumları için 500 milyon dolarlık A serisi yatırım topladı."
 category: ekonomi
 date: 2026-11-18T07:51:00.288Z

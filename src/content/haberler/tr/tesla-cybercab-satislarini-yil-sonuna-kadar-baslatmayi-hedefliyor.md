@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla Cybercab satışlarını yıl sonuna kadar başlatmayı hedefliyor"
+title: "Tesla Cybercab Satışlarını Yıl Sonuna Kadar Başlatmayı Hedefliyor"
 description: "Tesla, direksiyonsuz ve pedalsız otonom aracı Cybercab'i yıl sonuna kadar satışa sunmayı ve kendi robotaksi filosuna dahil etmeyi planlıyor."
 category: teknoloji
 date: 2026-10-22T05:50:54.282Z

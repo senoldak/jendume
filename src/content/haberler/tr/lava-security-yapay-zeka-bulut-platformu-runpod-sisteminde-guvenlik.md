@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Lava Security yapay zekâ bulut platformu RunPod sisteminde güvenlik açığı buldu"
+title: "Lava Security Yapay Zekâ Bulut Platformu RunPod Sisteminde Güvenlik Açığı Buldu"
 description: "Araştırmacılar, RunPod platformunda binlerce müşterinin verilerini riske atabilecek kritik bir güvenlik açığı tespit etti ve şirket açığı kapattı."
 category: teknoloji
 date: 2026-12-10T15:50:55.381Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ yönetişiminde halk meclisleri dönemi başlıyor"
+title: "Yapay Zekâ Yönetişiminde Halk Meclisleri Dönemi Başlıyor"
 description: "Utah eyaletindeki veri merkezi projelerine karşı başlatılan halk meclisi, yapay zekâ kararlarının sadece teknoloji şirketlerine bırakılamayacağını gösteren küresel bir model sunuyor."
 category: perspektif
 date: 2026-10-14T10:51:03.326Z

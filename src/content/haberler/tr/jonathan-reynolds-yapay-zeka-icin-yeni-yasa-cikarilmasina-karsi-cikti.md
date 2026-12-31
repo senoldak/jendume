@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Jonathan Reynolds yapay zekâ için yeni yasa çıkarılmasına karşı çıktı"
+title: "Jonathan Reynolds Yapay Zekâ İçin Yeni Yasa Çıkarılmasına Karşı Çıktı"
 description: "Birleşik Krallık iş dünyası bakanı Jonathan Reynolds, yeni bir yapay zekâ yasasının ülkenin en son teknolojilere erişimini tehlikeye atacağını belirterek bu çağrıları reddetti."
 category: dunya
 date: 2026-12-06T11:50:59.866Z

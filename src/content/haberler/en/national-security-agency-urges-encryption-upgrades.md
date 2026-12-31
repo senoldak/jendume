@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "National Security Agency urges encryption upgrades"
+title: "National Security Agency Urges Encryption Upgrades"
 description: "The National Security Agency and National Institute of Standards and Technology released a list of cryptographic standards most at risk from artificial intelligence."
 category: dunya
 date: 2026-12-31T11:51:05.523Z

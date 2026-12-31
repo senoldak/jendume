@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare releases Clairic extraction model on Workers AI"
+title: "Cloudflare Releases Clairic Extraction Model on Workers AI"
 description: "Cloudflare has launched a preview of Clairic, a new extraction model on Workers AI designed to pull typed values from text and images."
 category: teknoloji
 date: 2026-10-20T09:50:56.012Z

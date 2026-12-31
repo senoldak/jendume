@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Spotify AI music projects see significant drop in monthly listeners"
+title: "Spotify AI Music Projects See Significant Drop in Monthly Listeners"
 description: "Data from June to December 2026 reveals that AI-generated music projects are struggling to retain audiences as the initial novelty fades."
 category: yapay-zeka
 date: 2026-12-30T09:50:58.486Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uluslararası Enerji Ajansı veri merkezlerinin karbon emisyonlarında %70 artış öngörüyor"
+title: "Uluslararası Enerji Ajansı Veri Merkezlerinin Karbon Emisyonlarında %70 Artış Öngörüyor"
 description: "Uluslararası Enerji Ajansı raporuna göre yapay zekâ yatırımları nedeniyle veri merkezlerinin karbon emisyonları 2030 yılına kadar %70 artabilir."
 category: ekonomi
 date: 2026-11-20T05:50:51.530Z

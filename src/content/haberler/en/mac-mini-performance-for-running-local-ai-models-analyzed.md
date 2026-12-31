@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mac mini performance for running local AI models analyzed"
+title: "Mac Mini Performance for Running Local AI Models Analyzed"
 description: "Apple's Mac mini lineup offers significant unified memory capacity for running local artificial intelligence models, balancing hardware costs and data privacy. However, it faces performance trade-offs compared to dedicated desktop graphics cards."
 category: teknoloji
 date: 2026-11-29T21:50:55.090Z

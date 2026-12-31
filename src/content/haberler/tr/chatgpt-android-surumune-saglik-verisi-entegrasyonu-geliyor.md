@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT Android sürümüne sağlık verisi entegrasyonu geliyor"
+title: "ChatGPT Android Sürümüne Sağlık Verisi Entegrasyonu Geliyor"
 description: "ChatGPT'nin Android uygulaması için geliştirilen Health Connect entegrasyonu, kilo ve uyku gibi sağlık verilerine erişim izni isteyecek."
 category: teknoloji
 date: 2026-11-03T03:50:56.971Z

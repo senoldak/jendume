@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Salesforce acquires defense tech startup Rune Technologies for $375 million"
+title: "Salesforce Acquires Defense Tech Startup Rune Technologies for $375 Million"
 description: "Salesforce has agreed to acquire Rune Technologies, a defense technology startup developing AI-powered logistics software."
 category: ekonomi
 date: 2026-11-02T11:50:57.538Z

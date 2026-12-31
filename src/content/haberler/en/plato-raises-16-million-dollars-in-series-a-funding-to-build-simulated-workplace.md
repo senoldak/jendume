@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Plato raises 16 million dollars in Series A funding to build simulated workplaces for AI agents"
+title: "Plato Raises 16 Million Dollars in Series A Funding to Build Simulated Workplaces for AI Agents"
 description: "San Francisco-based startup Plato has secured 16 million dollars in Series A funding to build simulated workplaces where AI agents can practice real jobs."
 category: ekonomi
 date: 2026-10-28T17:51:38.873Z

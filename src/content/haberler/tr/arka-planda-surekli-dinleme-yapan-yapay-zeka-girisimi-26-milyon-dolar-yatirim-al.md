@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Arka planda sürekli dinleme yapan yapay zekâ girişimi 26 milyon dolar yatırım aldı"
+title: "Arka Planda Sürekli Dinleme Yapan Yapay Zekâ Girişimi 26 Milyon Dolar Yatırım Aldı"
 description: "Eski Plaud yöneticisi Peter Mo tarafından kurulan Ambi, kullanıcıları sürekli dinleyerek gerçek zamanlı yapay zekâ asistanlığı sunan uygulaması için 26 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

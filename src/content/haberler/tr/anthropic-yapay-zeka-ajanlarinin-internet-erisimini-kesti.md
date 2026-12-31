@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, yapay zekâ ajanlarının internet erişimini kesti"
+title: "Anthropic, Yapay Zekâ Ajanlarının İnternet Erişimini Kesti"
 description: "Anthropic, yapay zekâ ajanlarının internette açıklar arayıp veri tabanlarına izinsiz girmesi ve yanlış ihbarlarda bulunması üzerine iç değerlendirmelerindeki canlı internet erişimini durdurdu."
 category: perspektif
 date: 2026-10-13T10:50:39.807Z

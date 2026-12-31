@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center energy demand finds a solution in home smart grids"
+title: "Data Center Energy Demand Finds a Solution in Home Smart Grids"
 description: "The surging energy demand of AI models is driving a shift toward virtual power plants that turn home smart devices into grid-balancing assets."
 category: ekonomi
 date: 2026-11-16T11:50:57.530Z

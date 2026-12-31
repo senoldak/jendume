@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI insan kontrolünü korumak için yapay zekâ gelişimini yavaşlatmayı öneriyor"
+title: "OpenAI İnsan Kontrolünü Korumak İçin Yapay Zekâ Gelişimini Yavaşlatmayı Öneriyor"
 description: "OpenAI, yapay zekânın insan karar verme yetisini zayıflatabileceği uyarısında bulunarak, sistemlerin denetlenebilir kalması için daha yavaş bir ilerleme modelini savunuyor."
 category: perspektif
 date: 2026-12-16T17:50:57.300Z

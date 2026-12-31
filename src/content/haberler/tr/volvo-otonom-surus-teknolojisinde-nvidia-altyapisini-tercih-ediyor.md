@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Volvo otonom sürüş teknolojisinde Nvidia altyapısını tercih ediyor"
+title: "Volvo Otonom Sürüş Teknolojisinde Nvidia Altyapısını Tercih Ediyor"
 description: "Volvo, gelişmiş otonom sürüş sistemleri için Nvidia'nın yapay zekâ ve işlemci platformlarını araçlarına entegre edeceğini duyurdu."
 category: teknoloji
 date: 2026-10-16T22:50:54.432Z

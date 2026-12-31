@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Flock çalışanları yapay zekâ tabanlı takip sistemleri yüzünden istifa ediyor"
+title: "Flock Çalışanları Yapay Zekâ Tabanlı Takip Sistemleri Yüzünden İstifa Ediyor"
 description: "Yapay zekâ destekli plaka tanıma sistemleri üreten Flock şirketinde çalışanlar, teknolojinin polis tarafından kötüye kullanımı ve etik kaygılar sebebiyle işten ayrılıyor."
 category: perspektif
 date: 2026-12-27T11:50:56.597Z

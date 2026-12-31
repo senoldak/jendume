@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "John Deere, tarım teknolojileri girişimi Orchard Robotics'i satın aldı"
+title: "John Deere, Tarım Teknolojileri Girişimi Orchard Robotics'i Satın Aldı"
 description: "Tarım makineleri devi John Deere, yapay zekâ destekli ürün takibi yapan Orchard Robotics'i bünyesine katarak hassas tarım teknolojilerindeki yatırımlarını genişletti."
 category: ekonomi
 date: 2026-11-20T19:51:02.484Z

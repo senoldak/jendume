@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, GPT-5.6 modelini emekliye ayıracağını duyurdu"
+title: "OpenAI, GPT-5.6 Modelini Emekliye Ayıracağını Duyurdu"
 description: "OpenAI, popüler yapay zekâ modeli GPT-5.6'nın 23 Aralık 2026 tarihinde emekliye ayrılacağını ve yerini GPT-6.2 modellerine bırakacağını açıkladı."
 category: yapay-zeka
 date: 2026-11-24T21:50:51.499Z

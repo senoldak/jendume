@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gallatin AI secures $50M in funding for military logistics platform"
+title: "Gallatin AI Secures $50M in Funding for Military Logistics Platform"
 description: "Gallatin AI, a developer of military supply chain management software, has raised $50 million in a Series A funding round."
 category: ekonomi
 date: 2026-10-13T16:56:53.981Z

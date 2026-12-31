@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sterling raises funding to develop AI agents for portfolio management"
+title: "Sterling Raises Funding to Develop AI Agents for Portfolio Management"
 description: "Sterling secures funding to build autonomous AI agents that manage personal portfolios."
 category: ekonomi
 date: 2026-12-22T03:51:10.132Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPT-Ada fizikçilerin karmaşık teorik problemleri çözmesine destek sağlıyor"
+title: "GPT-Ada Fizikçilerin Karmaşık Teorik Problemleri Çözmesine Destek Sağlıyor"
 description: "Fizikçiler, evrenin genişlemesi ve temel parçacık simülasyonları üzerine süren teorik çalışmaları GPT-Ada ile hızlandırdı."
 category: bilim
 date: 2026-12-21T15:51:01.417Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla, Grok asistanını araç içi komut sisteminin merkezine yerleştiriyor"
+title: "Tesla, Grok Asistanını Araç İçi Komut Sisteminin Merkezine Yerleştiriyor"
 description: "Tesla, araç içi sesli komut sistemini güncelleyerek Grok'u tek yetkili asistan haline getiriyor ve erişimini kolaylaştırıyor."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

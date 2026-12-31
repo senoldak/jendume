@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic kurumsal yapısı güvenlik odaklı bir yönetim modeli sunuyor"
+title: "Anthropic Kurumsal Yapısı Güvenlik Odaklı Bir Yönetim Modeli Sunuyor"
 description: "Anthropic, kâr odaklı baskılara karşı güvenlik misyonunu korumak için Long-Term Benefit Trust gibi özgün bir yönetim yapısı kullanıyor."
 category: perspektif
 date: 2026-12-10T19:50:54.121Z

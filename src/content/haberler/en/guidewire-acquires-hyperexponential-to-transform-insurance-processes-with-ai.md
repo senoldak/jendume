@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Guidewire acquires Hyperexponential to transform insurance processes with AI"
+title: "Guidewire Acquires Hyperexponential to Transform Insurance Processes with AI"
 description: "Insurance technology firm Guidewire is acquiring AI-driven risk assessment startup Hyperexponential for $1.7 billion."
 category: ekonomi
 date: 2026-10-28T13:51:34.689Z

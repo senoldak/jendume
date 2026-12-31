@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Emaar Properties founder integrates AI agents into core business operations"
+title: "Emaar Properties Founder Integrates AI Agents into Core Business Operations"
 description: "Mohamed Ali Alabbar, the founder behind the Burj Khalifa and Dubai Mall, is deploying AI agents across his companies for tasks ranging from cost control to job interviews."
 category: teknoloji
 date: 2026-12-07T15:50:55.652Z

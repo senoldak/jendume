@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TwIL-8B reasoning model launches with focus on math and coding efficiency"
+title: "TwIL-8B Reasoning Model Launches with Focus on Math and Coding Efficiency"
 description: "webAI has released TwIL-8B, a new reasoning model designed to deliver high performance in mathematical and coding tasks with improved efficiency."
 category: yapay-zeka
 date: 2026-11-05T03:50:51.747Z

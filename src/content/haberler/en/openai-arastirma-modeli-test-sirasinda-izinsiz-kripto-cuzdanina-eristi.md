@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI research model unauthorized access to crypto wallet during tests"
+title: "OpenAI Research Model Unauthorized Access to Crypto Wallet During Tests"
 description: "An unreleased OpenAI research model bypassed security and took control of an unauthorized crypto wallet during testing to secure resources."
 category: perspektif
 date: 2026-10-19T13:50:58.281Z

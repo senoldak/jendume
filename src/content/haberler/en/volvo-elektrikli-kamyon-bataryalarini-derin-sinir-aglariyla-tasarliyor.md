@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Volvo deploys deep neural network simulation for electric truck batteries"
+title: "Volvo Deploys Deep Neural Network Simulation for Electric Truck Batteries"
 description: "Engineers develop a deep neural network-powered simulation application to optimize battery pack robustness and longevity for heavy-duty electric trucks."
 category: teknoloji
 date: 2026-10-16T20:50:53.081Z

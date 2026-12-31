@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elice hisseleri Seoul borsasındaki ilk işlem gününde yüzde 32 değer kaybetti"
+title: "Elice Hisseleri Seoul Borsasındaki İlk İşlem Gününde Yüzde 32 Değer Kaybetti"
 description: "Güney Koreli yapay zekâ veri merkezi şirketi Elice, halka arzının ilk gününde rekor düşüş yaşayarak yatırımcılarını sarstı."
 category: ekonomi
 date: 2026-10-21T03:50:56.510Z

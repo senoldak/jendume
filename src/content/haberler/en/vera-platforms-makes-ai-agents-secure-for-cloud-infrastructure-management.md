@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Vera Platforms makes AI agents secure for cloud infrastructure management"
+title: "Vera Platforms Makes AI Agents Secure for Cloud Infrastructure Management"
 description: "Founded by University of Michigan researchers, Vera Platforms develops simulation tools to ensure AI agents operate safely in cloud operations."
 category: teknoloji
 date: 2026-10-30T03:51:42.208Z

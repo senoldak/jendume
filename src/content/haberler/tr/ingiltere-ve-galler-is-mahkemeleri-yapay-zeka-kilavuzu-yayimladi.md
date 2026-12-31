@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere ve Galler iş mahkemeleri yapay zekâ kılavuzu yayımladı"
+title: "İngiltere ve Galler İş Mahkemeleri Yapay Zekâ Kılavuzu Yayımladı"
 description: "İş mahkemeleri başkanı Barry Clarke, yapay zekâ ile hazırlanan uzun ve hatalı belgelerin davaları yavaşlatması üzerine yeni kurallar getirdi."
 category: dunya
 date: 2026-12-25T21:50:52.874Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Lyria 4 müzik üretiminde yapısal düzenleme imkânı sunuyor"
+title: "Lyria 4 Müzik Üretiminde Yapısal Düzenleme İmkânı Sunuyor"
 description: "Google'ın yeni müzik modeli, şarkı yapısını önceden planlayarak kullanıcıların vokal ve enstrüman katmanlarını bağımsızca düzenlemesine olanak tanıyor."
 category: yapay-zeka
 date: 2026-12-16T07:50:56.663Z

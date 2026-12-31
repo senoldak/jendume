@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini Decisions API metin üretmeden çok modlu verileri milisaniyeler içinde analiz ediyor"
+title: "Gemini Decisions API Metin Üretmeden Çok Modlu Verileri Milisaniyeler İçinde Analiz Ediyor"
 description: "Google DeepMind, metin oluşturmak yerine doğrudan karar verme süreçlerine odaklanan yeni Gemini Decisions API ve Gemini Decision 1 modelini kullanıma sundu."
 category: teknoloji
 date: 2026-12-08T21:50:53.808Z

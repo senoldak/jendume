@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Earendil launches Pi Roam and raises 25 million dollars in funding"
+title: "Earendil Launches Pi Roam and Raises 25 Million Dollars in Funding"
 description: "Vienna-based AI start-up Earendil has released Pi Roam, an open-source platform for multi-user AI agents, alongside a 25 million dollar seed funding round."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

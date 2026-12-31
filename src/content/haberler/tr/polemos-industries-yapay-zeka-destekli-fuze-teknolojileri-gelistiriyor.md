@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Polemos Industries yapay zekâ destekli füze teknolojileri geliştiriyor"
+title: "Polemos Industries Yapay Zekâ Destekli Füze Teknolojileri Geliştiriyor"
 description: "On altı yaşındaki Henrijs Dandzbergs, yapay zekâ destekli ucuz ve hassas füzeler üretmek amacıyla Polemos Industries şirketini kurdu ve Y Combinator programına kabul edildi."
 category: teknoloji
 date: 2026-11-20T07:51:02.465Z

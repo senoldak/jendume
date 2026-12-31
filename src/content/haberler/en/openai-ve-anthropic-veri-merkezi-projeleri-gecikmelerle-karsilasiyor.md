@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Anthropic data center projects face mounting delays"
+title: "OpenAI and Anthropic Data Center Projects Face Mounting Delays"
 description: "The construction of artificial intelligence data centers is slowing down due to rising costs and energy hurdles."
 category: ekonomi
 date: 2026-10-20T03:50:55.572Z

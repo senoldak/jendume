@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reflection AI launches its first open-weight model Beam"
+title: "Reflection AI Launches Its First Open-Weight Model Beam"
 description: "Reflection AI cofounder and CEO Misha Laskin discusses the launch of Beam and the competitive landscape of open-source artificial intelligence."
 category: yapay-zeka
 date: 2026-11-29T11:50:52.956Z

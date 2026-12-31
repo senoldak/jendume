@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Intuit Enterprise Suite introduces AI-driven solutions for mid-market companies"
+title: "Intuit Enterprise Suite Introduces AI-Driven Solutions for Mid-Market Companies"
 description: "Intuit announced new AI-powered tools to help mid-sized businesses overcome financial management challenges and automate routine tasks."
 category: ekonomi
 date: 2026-10-30T15:51:54.513Z

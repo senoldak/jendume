@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New machine learning model decodes how cells communicate during development"
+title: "New Machine Learning Model Decodes How Cells Communicate During Development"
 description: "Researchers have developed an artificial intelligence model called IRIS that decodes signaling pathways and cell-to-cell communication in embryos."
 category: bilim
 date: 2026-10-15T22:50:58.489Z

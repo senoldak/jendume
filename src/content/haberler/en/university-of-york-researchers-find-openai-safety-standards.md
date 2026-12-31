@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "University of York researchers find OpenAI safety standards insufficient"
+title: "University of York Researchers Find OpenAI Safety Standards Insufficient"
 description: "Scientists warn that OpenAI's proposed safety frameworks fall far short of the rigorous standards required in high-risk industries like aviation and healthcare."
 category: perspektif
 date: 2026-12-21T13:50:56.192Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic faces cloud capacity challenges amid growing competition"
+title: "Anthropic Faces Cloud Capacity Challenges amid Growing Competition"
 description: "Anthropic is struggling to secure enough cloud capacity from major tech giants as big players increasingly view the AI developer as a competitor."
 category: ekonomi
 date: 2026-10-20T21:50:54.756Z

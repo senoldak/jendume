@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alphabet yapay zekâ yatırımlarının maliyetiyle üçüncü çeyrek finansal sonuçlarını açıklıyor"
+title: "Alphabet Yapay Zekâ Yatırımlarının Maliyetiyle Üçüncü Çeyrek Finansal Sonuçlarını Açıklıyor"
 description: "Alphabet, yapay zekâ altyapı yatırımları ve artan maliyetler gölgesinde üçüncü çeyrek finansal sonuçlarını duyurmaya hazırlanıyor."
 category: ekonomi
 date: 2026-10-28T17:51:38.873Z

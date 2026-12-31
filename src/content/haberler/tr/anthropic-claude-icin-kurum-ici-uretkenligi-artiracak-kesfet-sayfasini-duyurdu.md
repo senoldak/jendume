@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Claude için kurum içi üretkenliği artıracak Keşfet sayfasını duyurdu"
+title: "Anthropic Claude İçin Kurum İçi Üretkenliği Artıracak Keşfet Sayfasını Duyurdu"
 description: "Anthropic, Claude platformunda çalışma arkadaşlarının oluşturduğu artifact içeriklerinin kolayca bulunmasını ve tekrar kullanılmasını sağlayan yeni Keşfet sayfasını beta olarak kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-09T19:51:04.273Z

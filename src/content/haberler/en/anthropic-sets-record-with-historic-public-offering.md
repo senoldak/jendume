@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic sets record with historic public offering"
+title: "Anthropic Sets Record with Historic Public Offering"
 description: "Anthropic has executed the largest initial public offering in history, raising $81.3 billion and beginning trading on the Nasdaq."
 category: ekonomi
 date: 2026-11-19T15:51:03.569Z

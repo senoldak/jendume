@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Drug discovery startup Isomorphic Labs eyes $50B valuation"
+title: "Drug Discovery Startup Isomorphic Labs Eyes $50B Valuation"
 description: "Alphabet spinoff Isomorphic Labs is reportedly raising a new funding round, eyeing a valuation of up to $50 billion for its AI-driven drug discovery platform."
 category: ekonomi
 date: 2026-10-13T10:50:39.807Z

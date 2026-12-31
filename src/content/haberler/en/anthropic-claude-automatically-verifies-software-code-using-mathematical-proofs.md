@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic Claude automatically verifies software code using mathematical proofs"
+title: "Anthropic Claude Automatically Verifies Software Code Using Mathematical Proofs"
 description: "In a partnership with Theorem, Anthropic used Claude to mathematically verify existing software code, automatically detecting and fixing security bugs."
 category: yapay-zeka
 date: 2026-10-23T11:51:02.167Z

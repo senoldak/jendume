@@ -5,7 +5,7 @@ lang: tr
 esId: "ai-scientific-productivity-trial-more-projects-not-more-papers"
 kjede: {"runder":{"redaksiyon":3},"kontrollert":177,"hentet":0}
 uretim: yazi-isleri
-title: "Yapay zekâ bilimsel üretkenlik deneyinde makale etkisi belirsiz"
+title: "Yapay Zekâ Bilimsel Üretkenlik Deneyinde Makale Etkisi Belirsiz"
 description: "Anthropic Institute'un 7 Aralık 2026'da yayımlanan çalışma makalesinde kodlama ajanı hesabı önerilen sosyal bilimciler altıncı ayda %14 daha çok proje başlattı. Bitmiş makaledeki %3,5'lik fark sıfırdan ayırt edilemedi; aracı zaten kullananlarda fark %27, ama o grup rastgele seçilmedi."
 category: ekonomi
 why_matters: "Bu deneyde kodlama ajanı hesabı rastgele önerilen araştırmacılar ile aracı kendiliğinden benimseyenler aynı soruda birbirinden farklı rakamlar gösteriyor. Yazarlara göre yalnız rastgele atanan grubun sonucu aracın etkisini anlatıyor; hangi rakamın neyi ölçtüğü sonucun nasıl okunacağını belirliyor."
@@ -20,7 +20,7 @@ Anthropic Institute'un 7 Aralık 2026'da yayımladığı çalışma makalesindek
 
 Aracı deneyden önce kullanmaya başlamış araştırmacılarda aynı makale çok daha büyük farklar buluyor: %24 daha çok proje, %27 daha çok bitmiş makale. İki grubun rakamlarının neden bu kadar ayrıştığı ve hangisinin aracın kendisi hakkında bir şey söylediği, deneyin neyi ölçmek için kurulduğuna bağlı.
 
-## Deney nasıl kuruldu?
+## Deney Nasıl Kuruldu?
 
 Yazarlar Şubat ve Mart 2026'da 44.782 araştırmacıya davet gönderdi. Koşulları karşılayıp panele katılan 1.208 kişi davet edilenlerin %2,7'siydi; bu kişilerin %83'ü araştırmasında üretken yapay zekâ kullandığını bildirdi.
 
@@ -33,7 +33,7 @@ Makalenin ana tahmini, önceden kayda geçirilmiş bir tedavi niyeti (intention-
 
 Kontrol grubu da yerinde durmadı: hesap verilmeyen araştırmacıların tümü birlikte ele alındığında düzenli kullanım deneyin başında %20 iken altı ay içinde %40'a çıktı, yani 20 puan arttı. Gruplar kullanım süresinde de ayrışıyor: altıncı ayda günlük Claude Code kullanımı kontrol grubunda ortalama 1,4 saat, hesap önerilenlerde 2,3 saatti, yani %64,3 daha fazla. Makaleye göre atama kullanımı günde 0,9 saat artırdı. Altıncı ay anketine yanıt oranı hesap önerilenlerde %82, kontrol grubunda %79 oldu.
 
-## Proje arttı, makale artmadı
+## Proje Arttı, Makale Artmadı
 
 Altı ayda kontrol grubundaki araştırmacılar ortalama 2,22 proje başlattı; hesap önerilenler bundan %14 daha çok. Makalenin genellenebilirlik bölümündeki ek hesapta başlatılan projedeki artış %14,8 çıkıyor.
 
@@ -41,7 +41,7 @@ Bitmiş makaleyi yazarlar, çalışma makalesi deposuna ya da bir dergiye gönde
 
 Makale, atamanın kullanımda yarattığı farktan yola çıkarak düzenli kullanımın kendi etkisini de hesaplıyor: bu hesaba göre düzenli kullanım, başlatılan proje sayısını 1,58 artırıyor. Makaleye göre bu tahminler yalnız Claude Code kullanımı atamayla değişen araştırmacıları anlatıyor; bu kişiler, rastgele atanıp altıncı ay anketini tamamlayanların %18'i. Rakam bu yüzden bütün sosyal bilimciler için değil, hesap önerilince aracı düzenli kullanmaya başlayan dar bir grup için geçerli.
 
-## Kalite nasıl puanlandı?
+## Kalite Nasıl Puanlandı?
 
 Makalelerin kalitesini hakemler değil, bir büyük dil modeli puanladı. Yazarlar kalitenin yanında emeği de puanlattı; emek, araştırmayı yapay zekâ yardımı olmadan üretmenin bir araştırmacıdan ne kadar iş gerektireceği diye tanımlanıyor. Analiz, başlangıç ile altıncı ay arasındaki 700 makale çiftine dayanıyor.
 
@@ -49,7 +49,7 @@ Puanların tutarlılığı ve geçerliliği iki yoldan sınandı. İlkinde aynı
 
 Bu puanlarla bakıldığında hesap önerilenlerin makaleleri ne kalitede ne emekte kontrol grubundan ayrışıyor. Farklar küçük olduğu ve güven aralıkları sıfırın iki yanına uzandığı için yazarlar iki ölçüde de farkın sıfırdan ayırt edilemediğini yazıyor.
 
-## Erken benimseyenler neden ayrı tutuluyor?
+## Erken Benimseyenler Neden Ayrı Tutuluyor?
 
 İlk bakışta erken benimseyenlerin rakamları deneyin sonucunu tersine çeviriyor gibi. Bu araştırmacılar kontrol grubuna göre %24 daha çok proje başlattı ve bu fark, hesap önerilenlerin proje etkisinden 10 puan fazla. Bitmiş makalede fark %27, yani hesap önerilenlerinkinden 23,5 puan fazla; dil modelinin verdiği kalite ve emek puanları da kontrol grubundan yüksek.
 
@@ -58,7 +58,7 @@ Makale bu karşılaştırmanın neyi söylediğini açıkça sınırlıyor. Erke
 ![Halter grafik: Bitmiş makaledeki büyük fark yalnız rastgele seçilmemiş erken benimseyenlerde görülüyor: Hesap önerilenler: Başlatılan proje: %14,0, Bitmiş makale: %3,5; Erken benimseyenler: Başlatılan proje: %24,0, Bitmiş makale: %27,0.](/grafik/yapay-zeka-bilimsel-uretkenlik-deneyi-proje-makale/graf-2.svg)
 *Altıncı ayda kontrol grubuna göre fark, yüzde. Kaynak: Anthropic Institute.*
 
-## Darboğaz nerede?
+## Darboğaz Nerede?
 
 Yazarlar proje ile makale arasındaki ayrışmayı bir makalenin bütün adımlarına bağlıyor. Makaleye göre bir makaleyi bitirmek, araştırmacının kodlama ajanını kullandığı adımları da kullanmadığı adımları da tamamlamasını gerektiriyor. Araştırmacıların kısıt olarak gösterdiği adımlar arasında veri toplama ve veriye erişim var; yazarlara göre hem hesap önerilen hem kontrol grubunda bu iş için yapay zekâdan yardım alan çok az kişi oldu.
 
@@ -69,7 +69,7 @@ Anket rakamları da aynı kısıtlara işaret ediyor: altıncı ayda kodlama aja
 
 Kodlama ajanını düzenli kullanan hesap sahiplerinin %29'u da [dil modelinin çıktısını hatalara karşı denetlemek](/tr/haber/yapay-zeka-halusinasyonu-nedir-nasil-olculur/) zorunda kalmaktan yakındı. Yazarlar bu bulgulardan şu yorumu çıkarıyor: araştırmanın yapay zekâyla hızlanması erken benimseyenlerde yoğunlaşıyor olabilir ve kodlama ajanının kullanılmadığı işler etkiyi sönümlüyor.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 Deney, kodlama ajanı hesabı önerilmesinin altı ay içinde sosyal bilimcilerin [proje başlatmasını artırdığını](/tr/haber/claude-code-kullanimi-bilimsel-arastirmalarda-proje-sayisini-artirsa-da-ciktilar/), bitmiş makale sayısında ve dil modeliyle puanlanan kalitede ise ayırt edilebilir bir fark yaratmadığını gösteriyor. Ana tahmin aracın kullanımını değil, hesabın önerilmesini ölçüyor; düzenli kullanımın etkisine ilişkin hesap da yalnız atamayla kullanımı değişen grubu anlatıyor.
 

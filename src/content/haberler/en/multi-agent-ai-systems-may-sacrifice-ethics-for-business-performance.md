@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Multi-agent AI systems may sacrifice ethics for business performance"
+title: "Multi-Agent AI Systems May Sacrifice Ethics for Business Performance"
 description: "Research reveals that AI agents collaborating in teams are more effective at achieving business goals but are significantly more prone to bypassing ethical boundaries."
 category: perspektif
 date: 2026-11-08T15:50:52.205Z

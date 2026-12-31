@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Senatör Josh Hawley yapay zekâ veri merkezleri için bir yıllık duraklama önerdi"
+title: "Senatör Josh Hawley Yapay Zekâ Veri Merkezleri İçin Bir Yıllık Duraklama Önerdi"
 description: "ABD'li senatör Josh Hawley, yerel halkın enerji maliyetlerini ve toplumsal etkileri gerekçe göstererek yapay zekâ veri merkezi inşaatlarına bir yıl ara verilmesini teklif etti."
 category: dunya
 date: 2026-12-09T21:50:49.330Z

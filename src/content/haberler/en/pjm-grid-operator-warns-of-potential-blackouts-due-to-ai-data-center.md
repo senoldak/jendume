@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PJM grid operator warns of potential blackouts due to AI data center demand"
+title: "PJM Grid Operator Warns of Potential Blackouts Due to AI Data Center Demand"
 description: "US grid operator PJM warns that rising energy demand from AI data centers could lead to rolling blackouts by the summer of 2027."
 category: teknoloji
 date: 2026-12-18T13:50:58.078Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kişisel yapay zekâ uygulamaları doğrudan Google Play üzerinden çalışacak"
+title: "Kişisel Yapay Zekâ Uygulamaları Doğrudan Google Play Üzerinden Çalışacak"
 description: "Google, kullanıcıların yapay zekâ yardımıyla geliştirdikleri kişisel uygulamaları halka açık mağazada listelemeden doğrudan Android cihazlarında çalıştırmasına ve paylaşmasına olanak tanıyan yeni bir özellik duyurdu."
 category: teknoloji
 date: 2026-10-13T18:52:55.320Z

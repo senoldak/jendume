@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşik Krallık mülteci çocukların fotoğraflarını yapay zekâ testinde kullandı"
+title: "Birleşik Krallık Mülteci Çocukların Fotoğraflarını Yapay Zekâ Testinde Kullandı"
 description: "Birleşik Krallık İçişleri Bakanlığı, yaş doğrulama yapay zekâsını eğitmek için mülteci çocukların fotoğraflarını rızaları olmadan kullandı."
 category: dunya
 date: 2026-12-18T09:50:55.256Z

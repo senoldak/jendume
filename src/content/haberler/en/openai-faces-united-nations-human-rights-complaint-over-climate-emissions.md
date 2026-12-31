@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI faces United Nations human rights complaint over climate emissions"
+title: "OpenAI Faces United Nations Human Rights Complaint over Climate Emissions"
 description: "Two advocacy groups have filed a human rights complaint with the United Nations targeting OpenAI over its carbon emissions and climate impact."
 category: perspektif
 date: 2026-12-03T03:50:50.559Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia ve SpaceX yörünge tabanlı Kyber Galaxy sistemini tanıttı"
+title: "Nvidia ve SpaceX Yörünge Tabanlı Kyber Galaxy Sistemini Tanıttı"
 description: "Nvidia ve SpaceX, 72 Rubin GPU barındıran uzay uyumlu Kyber Galaxy sistemini tanıttı. Sistem güneş enerjili uydularla yörüngeye fırlatılacak."
 category: teknoloji
 date: 2026-12-01T13:50:56.124Z

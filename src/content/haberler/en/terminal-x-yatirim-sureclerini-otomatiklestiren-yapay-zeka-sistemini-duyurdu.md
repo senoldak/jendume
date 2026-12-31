@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Terminal X introduces AI system to automate investment workflows and memory"
+title: "Terminal X Introduces AI System to Automate Investment Workflows and Memory"
 description: "Terminal X has launched a new operating system powered by OpenAI models to capture investment judgment and preserve institutional memory for firms."
 category: ekonomi
 date: 2026-10-21T03:50:56.510Z

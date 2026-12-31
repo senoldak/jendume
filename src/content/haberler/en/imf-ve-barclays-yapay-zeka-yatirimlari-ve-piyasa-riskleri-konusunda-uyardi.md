@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IMF and Barclays warn over artificial intelligence investments and market risks"
+title: "IMF and Barclays Warn over Artificial Intelligence Investments and Market Risks"
 description: "IMF and Barclays have raised concerns over whether massive artificial intelligence investments will translate into real revenue, warning of potential market corrections."
 category: ekonomi
 date: 2026-10-19T15:51:16.207Z

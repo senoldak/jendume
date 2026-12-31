@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yeni modelleri Fable 5.2 ve Mythos 5.2'yi halka arz öncesi tanıttı"
+title: "Anthropic Yeni Modelleri Fable 5.2 ve Mythos 5.2'yi Halka Arz Öncesi Tanıttı"
 description: "Anthropic, halka arz sürecine girdiği dönemde performans artışı sağlayan yeni yapay zekâ modellerini kullanıma sundu."
 category: ekonomi
 date: 2026-11-09T21:50:51.242Z

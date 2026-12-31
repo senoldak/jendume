@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches custom home screen widgets for Claude app"
+title: "Anthropic Launches Custom Home Screen Widgets for Claude App"
 description: "Claude users can now design custom home screen widgets for their phones using text prompts."
 category: yapay-zeka
 date: 2026-12-15T13:51:00.045Z

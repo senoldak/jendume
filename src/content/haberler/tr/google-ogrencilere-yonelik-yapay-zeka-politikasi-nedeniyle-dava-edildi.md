@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, öğrencilere yönelik yapay zekâ politikası nedeniyle dava edildi"
+title: "Google, Öğrencilere Yönelik Yapay Zekâ Politikası Nedeniyle Dava Edildi"
 description: "Bir grup ebeveyn, Google'ın arama araçlarına yapay zekâ entegre etmesi ve okullardaki yasaklara rağmen bu özellikleri dayatması nedeniyle toplu dava açtı."
 category: yapay-zeka
 date: 2026-12-01T21:50:52.612Z

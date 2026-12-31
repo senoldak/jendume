@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple restricts AI agent disk access on macOS with new controls"
+title: "Apple Restricts AI Agent Disk Access on macOS with New Controls"
 description: "Apple has implemented new security measures in its latest macOS beta, requiring explicit user permission for AI applications to access system files."
 category: teknoloji
 date: 2026-11-17T07:50:49.574Z

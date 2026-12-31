@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Midstream Health, sağlık finans operasyonlarını optimize etmek için 20 milyon dolar yatırım aldı"
+title: "Midstream Health, Sağlık Finans Operasyonlarını Optimize Etmek İçin 20 Milyon Dolar Yatırım Aldı"
 description: "Sağlık sistemlerinin finansal süreçlerini yapay zeka ile otomatikleştiren Midstream Health, A serisi yatırım turunda 20 milyon dolar topladı."
 category: ekonomi
 date: 2026-10-30T13:51:58.733Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Abu Dhabi emerges as a hub for AI-powered exoskeleton technology"
+title: "Abu Dhabi Emerges as a Hub for AI-Powered Exoskeleton Technology"
 description: "Equipped with AI and sensors, exoskeletons are expanding human physical capabilities, revolutionizing both rehabilitation and industrial labor."
 category: teknoloji
 date: 2026-12-15T11:50:54.824Z

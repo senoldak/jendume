@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, Ignite 2026 konferansında Copilot Workspaces ve Autopilot sistemlerini tanıttı"
+title: "Microsoft, Ignite 2026 Konferansında Copilot Workspaces ve Autopilot Sistemlerini Tanıttı"
 description: "Microsoft, Ignite konferansında yapay zekâ destekli yeni iş alanı araçları ve otonom ajan yeteneklerini duyurdu."
 category: teknoloji
 date: 2026-11-18T03:50:52.651Z

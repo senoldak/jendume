@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zalando beats third quarter sales forecasts and introduces its first AI shopping tool"
+title: "Zalando Beats Third Quarter Sales Forecasts and Introduces Its First AI Shopping Tool"
 description: "Europe's largest online fashion retailer Zalando reported stronger-than-expected third-quarter revenue and introduced a new AI-powered shopping feature."
 category: ekonomi
 date: 2026-11-03T13:50:48.538Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yeni COBOL testinde yüzde 97,9 doğruluk oranına ulaştı"
+title: "OpenAI Yeni COBOL Testinde Yüzde 97,9 Doğruluk Oranına Ulaştı"
 description: "OpenAI, eski programlama dili COBOL'un yeni dillere taşınması testlerinde GPT-6.1 Sol modeliyle yüksek doğruluk oranına ulaştı ancak uzmanlar sistem geçişlerinin insan denetimi gerektirdiğini vurguluyor."
 category: teknoloji
 date: 2026-10-27T09:50:59.615Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, yapay zekâ ajanlarındaki hataları tespit eden AQuA aracını açık kaynaklı hale getirdi"
+title: "Google, Yapay Zekâ Ajanlarındaki Hataları Tespit Eden AQuA Aracını Açık Kaynaklı Hale Getirdi"
 description: "Google, üretim ortamındaki yapay zekâ ajanlarının gizli kalite düşüşlerini ve hatalarını tespit etmek için geliştirdiği AQuA aracını açık kaynak olarak yayımladı."
 category: teknoloji
 date: 2026-11-13T15:50:53.241Z

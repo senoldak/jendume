@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta, OpenAI, and Google make major moves ~ AI Industry Update · 4 November, closing"
+title: "Meta, OpenAI, and Google Make Major Moves ~ AI Industry Update · 4 November, Closing"
 description: "Major tech companies are taking new steps to expand their AI capabilities and increase infrastructure investments."
 category: teknoloji
 date: 2026-11-05T03:50:51.747Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Samsung ilk insansı robotunu üretmek için hazırlıklara başladı"
+title: "Samsung İlk İnsansı Robotunu Üretmek İçin Hazırlıklara Başladı"
 description: "Samsung, fabrikalarında insansı robot dönemi başlatmak için Robotics eXperience birimi çatısı altında çalışmalarını sürdürüyor."
 category: teknoloji
 date: 2026-11-29T17:50:54.910Z

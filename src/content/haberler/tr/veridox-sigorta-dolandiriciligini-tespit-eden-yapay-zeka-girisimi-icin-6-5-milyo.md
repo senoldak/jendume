@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veridox, sigorta dolandırıcılığını tespit eden yapay zekâ girişimi için 6,5 milyon dolar yatırım aldı"
+title: "Veridox, Sigorta Dolandırıcılığını Tespit Eden Yapay Zekâ Girişimi İçin 6,5 Milyon Dolar Yatırım Aldı"
 description: "Manchester merkezli girişim, sigorta sektöründeki sahte belge ve görüntüleri tespit etmek için geliştirdiği yapay zekâ teknolojisiyle tohum yatırım turunu tamamladı."
 category: yapay-zeka
 date: 2026-12-01T09:51:04.218Z

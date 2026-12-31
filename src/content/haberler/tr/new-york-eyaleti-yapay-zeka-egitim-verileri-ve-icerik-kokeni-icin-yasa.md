@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "New York eyaleti yapay zekâ eğitim verileri ve içerik kökeni için yasa çıkardı"
+title: "New York Eyaleti Yapay Zekâ Eğitim Verileri ve İçerik Kökeni İçin Yasa Çıkardı"
 description: "New York yönetimi, yapay zekâ modellerinin eğitim verilerini açıklamayı ve üretilen içeriklerin kökenini etiketlemeyi zorunlu kılan iki yeni yasayı onayladı."
 category: dunya
 date: 2026-12-21T19:50:59.825Z

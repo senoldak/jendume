@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robots are learning to understand the physical world on their own"
+title: "Robots Are Learning to Understand the Physical World on Their Own"
 description: "A new physical reasoning model enables robots to understand 3D spaces, generate code, and execute complex physical tasks with unprecedented precision."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

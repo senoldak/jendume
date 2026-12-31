@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alphabet earnings miss reflects AI impact on traditional search"
+title: "Alphabet Earnings Miss Reflects AI Impact on Traditional Search"
 description: "Alphabet's latest quarterly earnings report showed search revenue missing estimates, marking the first clear sign that artificial intelligence bots are starting to impact traditional search."
 category: ekonomi
 date: 2026-10-29T11:52:11.682Z

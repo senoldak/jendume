@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google okullarda arama motoru ile yapay zekâyı birleşik paket olarak sunuyor"
+title: "Google Okullarda Arama Motoru ile Yapay Zekâyı Birleşik Paket Olarak Sunuyor"
 description: "Google, eğitim kurumlarına sunduğu arama motoru hizmetini Gemini yapay zekâsıyla birleştirerek okulları zorlu bir seçimle karşı karşıya bırakıyor."
 category: dunya
 date: 2026-11-05T17:50:52.539Z

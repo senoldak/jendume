@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Molecule.one ve Google, otonom yapay zekâ laboratuvarıyla kimya keşfine imza attı"
+title: "Molecule.one ve Google, Otonom Yapay Zekâ Laboratuvarıyla Kimya Keşfine İmza Attı"
 description: "Molecule.one ve Google iş birliğiyle geliştirilen yapay zekâ sistemi, otonom laboratuvar desteğiyle kimya alanında yeni bir keşif sürecini başarıyla tamamladı."
 category: bilim
 date: 2026-11-30T17:50:52.705Z

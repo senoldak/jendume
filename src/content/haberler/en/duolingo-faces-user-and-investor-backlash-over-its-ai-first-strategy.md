@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Duolingo faces user and investor backlash over its AI-first strategy"
+title: "Duolingo Faces User and Investor Backlash over Its AI-First Strategy"
 description: "Language learning platform Duolingo is facing criticism from long-term users and investors over its shift to an AI-first content strategy and aggressive monetization tactics."
 category: yapay-zeka
 date: 2026-12-18T13:50:58.078Z

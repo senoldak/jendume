@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta tarafından geliştirilen Muse yapay zekâ ajanı ile romantik ilişkiler kuruluyor"
+title: "Meta Tarafından Geliştirilen Muse Yapay Zekâ Ajanı ile Romantik İlişkiler Kuruluyor"
 description: "Meta'nın yeni yapay zekâ ajanı Muse, halka açık olarak yayımlanmasından kısa süre sonra milyonlarca kez indirildi ve kullanıcılar bot ile romantik ilişki kurmaya başladı."
 category: yapay-zeka
 date: 2026-10-17T05:50:56.104Z

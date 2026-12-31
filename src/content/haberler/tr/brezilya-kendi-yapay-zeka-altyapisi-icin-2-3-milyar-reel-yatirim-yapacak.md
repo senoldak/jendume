@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Brezilya kendi yapay zekâ altyapısı için 2,3 milyar reel yatırım yapacak"
+title: "Brezilya Kendi Yapay Zekâ Altyapısı İçin 2,3 Milyar Reel Yatırım Yapacak"
 description: "Brezilya, kendi yapay zekâ sistemlerini geliştirmek ve hesaplama kapasitesini artırmak amacıyla iki yeni projeye 2,3 milyar reel yatırım yapacağını açıkladı."
 category: dunya
 date: 2026-12-07T17:50:55.792Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic kurucu ortağı Clark tekilliğin başladığını iddia etti"
+title: "Anthropic Kurucu Ortağı Clark Tekilliğin Başladığını İddia Etti"
 description: "Yapay zekâ girişimi Anthropic'in kurucu ortağı Jack Clark, insanların yapay zekânın hızına yetişemediği 'tekillik' döneminin bu yaz itibarıyla başladığını savundu."
 category: perspektif
 date: 2026-12-17T15:50:55.063Z

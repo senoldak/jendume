@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Adobe Firefly yeni otonom ajan yetenekleriyle iş akışlarını yönetiyor"
+title: "Adobe Firefly Yeni Otonom Ajan Yetenekleriyle İş Akışlarını Yönetiyor"
 description: "Adobe, MAX konferansında Firefly AI Assistant için çok adımlı görevleri planlayabilen ve tekrarlayan işleri arka planda yürüten yeni ajan özelliklerini duyurdu."
 category: yapay-zeka
 date: 2026-11-10T15:50:54.454Z

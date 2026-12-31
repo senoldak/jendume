@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare launches Clef 2 open weight decision model"
+title: "Cloudflare Launches Clef 2 Open Weight Decision Model"
 description: "Cloudflare releases Clef 2, the second generation of its open weight decision model on Workers AI."
 category: teknoloji
 date: 2026-12-13T03:50:53.661Z

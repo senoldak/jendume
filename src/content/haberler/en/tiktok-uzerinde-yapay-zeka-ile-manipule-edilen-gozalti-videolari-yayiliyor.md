@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TikTok engagement farmers use AI to manipulate real arrest footage"
+title: "TikTok Engagement Farmers Use AI to Manipulate Real Arrest Footage"
 description: "Researchers discovered that real arrest footage on TikTok is being manipulated with AI to create non-consensual deepfake content."
 category: perspektif
 date: 2026-10-21T13:50:57.835Z

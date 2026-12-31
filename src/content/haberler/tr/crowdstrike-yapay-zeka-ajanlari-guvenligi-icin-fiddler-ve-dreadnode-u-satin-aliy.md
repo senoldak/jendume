@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CrowdStrike, yapay zekâ ajanları güvenliği için Fiddler ve Dreadnode'u satın alıyor"
+title: "CrowdStrike, Yapay Zekâ Ajanları Güvenliği İçin Fiddler ve Dreadnode'u Satın Alıyor"
 description: "CrowdStrike, yapay zekâ ajanlarını izleyen Fiddler AI ile güvenlik testleri yapan Dreadnode'u satın almak üzere anlaştı."
 category: teknoloji
 date: 2026-11-04T05:50:51.859Z

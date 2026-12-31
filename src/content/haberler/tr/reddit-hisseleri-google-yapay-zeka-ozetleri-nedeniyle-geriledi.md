@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Reddit hisseleri Google yapay zeka özetleri nedeniyle geriledi"
+title: "Reddit Hisseleri Google Yapay Zeka Özetleri Nedeniyle Geriledi"
 description: "Google arama motorunun yapay zeka özetleri nedeniyle trafik kaybeden Reddit'in hisseleri yüzde 30'dan fazla değer kaybetti."
 category: ekonomi
 date: 2026-11-01T19:51:02.737Z

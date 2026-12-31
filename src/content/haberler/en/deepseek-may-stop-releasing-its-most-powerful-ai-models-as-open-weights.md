@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepSeek may stop releasing its most powerful AI models as open weights"
+title: "DeepSeek May Stop Releasing Its Most Powerful AI Models as Open Weights"
 description: "Chinese AI lab DeepSeek may stop releasing its most powerful models as open weights under a new safety policy targeting four major risk areas."
 category: perspektif
 date: 2026-12-06T17:50:54.522Z

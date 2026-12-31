@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft patents AI system to alter live video and speech in real time"
+title: "Microsoft Patents AI System to Alter Live Video and Speech in Real Time"
 description: "Microsoft has filed a patent for an artificial intelligence system capable of modifying speakers' words, audio, and facial expressions in live video streams in real time."
 category: teknoloji
 date: 2026-11-01T17:50:58.361Z

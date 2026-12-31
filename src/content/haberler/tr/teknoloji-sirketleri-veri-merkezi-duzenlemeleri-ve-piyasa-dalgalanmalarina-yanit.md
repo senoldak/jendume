@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teknoloji şirketleri veri merkezi düzenlemeleri ve piyasa dalgalanmalarına yanıt veriyor"
+title: "Teknoloji Şirketleri Veri Merkezi Düzenlemeleri ve Piyasa Dalgalanmalarına Yanıt Veriyor"
 description: "ABD seçimleri sonrası veri merkezi düzenlemelerine yönelik endişeler piyasalarda dalgalanmaya yol açarken, sektör liderleri altyapı yatırımlarının süreceğini vurguluyor."
 category: ekonomi
 date: 2026-11-06T19:50:51.853Z

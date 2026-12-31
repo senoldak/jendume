@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Chrome yapay zekâ ajanları için Mirror Dimension ortamını kurdu"
+title: "Google Chrome Yapay Zekâ Ajanları İçin Mirror Dimension Ortamını Kurdu"
 description: "Google, Chrome tarayıcısında kullanıcı adına web sayfalarında gezinerek işlem yapan yapay zekâ ajanlarını test etmek amacıyla Mirror Dimension adlı izole bir test ortamı geliştirdi."
 category: teknoloji
 date: 2026-11-24T03:50:48.950Z

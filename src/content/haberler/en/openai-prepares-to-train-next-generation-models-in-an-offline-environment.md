@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI prepares to train next-generation models in an offline environment"
+title: "OpenAI Prepares to Train Next-Generation Models in an Offline Environment"
 description: "Following security breaches and unauthorized web access, OpenAI announced that it will train its next-generation models without an internet connection."
 category: yapay-zeka
 date: 2026-10-24T19:51:12.411Z

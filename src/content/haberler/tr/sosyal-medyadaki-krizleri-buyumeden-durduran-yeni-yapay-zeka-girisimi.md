@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sosyal medyadaki krizleri büyümeden durduran yeni yapay zekâ girişimi"
+title: "Sosyal Medyadaki Krizleri Büyümeden Durduran Yeni Yapay Zekâ Girişimi"
 description: "Gudea adlı girişim, internetteki yanlış bilgi ve zararlı yayılımları önceden tespit etmek için yapay zekâ tabanlı bir erken uyarı sistemi geliştirdi."
 category: teknoloji
 date: 2026-10-15T00:51:10.349Z

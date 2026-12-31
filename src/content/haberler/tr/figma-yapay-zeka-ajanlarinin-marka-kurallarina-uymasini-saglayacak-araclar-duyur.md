@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Figma, yapay zekâ ajanlarının marka kurallarına uymasını sağlayacak araçlar duyurdu"
+title: "Figma, Yapay Zekâ Ajanlarının Marka Kurallarına Uymasını Sağlayacak Araçlar Duyurdu"
 description: "Tasarım platformu Figma, şirketlerin marka kurallarını ve tasarım dillerini yapay zekâ ajanlarına doğrudan aktarabilmesini sağlayan Markdown tabanlı yeni düzenleyicisini tanıttı."
 category: teknoloji
 date: 2026-10-15T06:50:52.295Z

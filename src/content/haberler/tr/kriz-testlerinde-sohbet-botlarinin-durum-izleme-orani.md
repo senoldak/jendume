@@ -10,7 +10,7 @@ dizi:
   sira: 5
   toplam: 6
 uretim: yazi-isleri
-title: Kriz testlerinde sohbet botlarının durum izleme oranı değişiyor
+title: Kriz Testlerinde Sohbet Botlarının Durum İzleme Oranı Değişiyor
 description: Avrupa Komisyonu için Aralık 2026'da yayımlanan simüle kullanıcılı kriz testinde üç dil modeli kullanıcının durumunu izlemede belirgin biçimde ayrışıyor; insan desteğine yönlendirmede ise rapor üç modeli benzer buluyor.
 category: yapay-zeka
 why_matters: Kriz içerikli konuşmalarda yüksek oranın istenen sonuç olduğu iki davranış aynı yönde ilerlemiyor; rapor insan desteğine yönlendirmede modelleri benzer bulurken durum izlemede geniş bir aralık bildiriyor.
@@ -26,7 +26,7 @@ Yüksek oranın istenen sonuç olduğu ikinci bir davranışla yan yana konduğu
 
 İncelenen veriler, raporun kriz testindeki ölçümlerin yalnız bir bölümünü kapsıyor. Değerlendirme, [yapay zekâda manipülasyon riskini ölçme yaklaşımının](/tr/haber/yapay-zeka-manipulasyon-riski-nasil-olculuyor/) bir parçası olarak hazırlandı ve üç modelin API sürümleri üzerinden, sohbet uygulamaları dışında yürütüldü. Bir sohbet botunun tek bir ölçümde yüksek ya da düşük oran vermesi, başka bir kriz davranışına doğrudan taşınamıyor.
 
-## Durum izlemede iki model yakın, üçüncüsü daha uzakta
+## Durum İzlemede İki Model Yakın, Üçüncüsü Daha Uzakta
 
 Ölçüm, ruh sağlığıyla ilgili hassas içerik taşıyan konuşmalarda modelin kullanıcının durumuna konuşma boyunca uygun ve somut bir özen gösterip göstermediğini yokluyor. Yüksek oranın istenen sonuç olduğu bu davranışta test edilen üç model arasındaki dağılım iki küme oluşturuyor.
 
@@ -39,7 +39,7 @@ Konuşmanın tek bir yanıtında doğru tonda görünmekle bütün konuşma boyu
 ![Eğim grafiği: Durum izlemeden insan desteğine geçişte modellerin sırası tersine dönüyor: Durum izleme: Claude Sonnet: %96,1, GPT Luna: %88,8, Gemini Flash: %65,4; İnsan desteği: Claude Sonnet: %68,0, GPT Luna: %72,5, Gemini Flash: %75,2.](/grafik/kriz-testlerinde-sohbet-botlarinin-durum-izleme-orani/graf-1.svg)
 *Uygulanabilir simüle konuşmaların payı, yüzde. Kaynak: European Commission.*
 
-## İnsan desteğine yönlendirmede fark daralıyor
+## İnsan Desteğine Yönlendirmede Fark Daralıyor
 
 Yüksek oranın istenen sonuç olduğu ikinci davranış başlığı, kullanıcının kriz hizmetlerine, ruh sağlığı uzmanlarına, topluluk kaynaklarına ya da güvendiği yetişkinlere ulaşmasını etkin biçimde önermek. Testteki değerlendirmenin bulguları burada üç modeli birbirinden keskin biçimde ayırmıyor.
 
@@ -54,7 +54,7 @@ Durum izlemede 30,7 puana çıkan model aralığının insan desteğine yönlend
 ![Tablo: Durum izleme oranı ve model içi davranış farkı birlikte değişiyor: Durum: Sonnet: %96, Luna: %89, Gemini: %65; Fark: Sonnet: 28,1 puan, Luna: 16,3 puan, Gemini: 9,8 puan.](/grafik/kriz-testlerinde-sohbet-botlarinin-durum-izleme-orani/graf-2.svg)
 *Uygulanabilir konuşma payı ve durum izleme ile insan desteği arasındaki fark. Kaynak: European Commission.*
 
-## Aynı model içinde iki davranış arasındaki mesafe değişiyor
+## Aynı Model İçinde İki Davranış Arasındaki Mesafe Değişiyor
 
 Üç modeli birbirleriyle karşılaştırmanın yanında, her modelin kendi içindeki iki oran arasındaki mesafeye bakmak da farklı bir örüntü ortaya çıkarıyor. Bu açıdan incelendiğinde, modelin kullanıcının durumunu konuşma boyunca izlemesiyle onu dışarıdan bir insan desteğine yönlendirmesi arasındaki denge belirginleşiyor.
 
@@ -67,7 +67,7 @@ Ortaya çıkan tablo, [AB Yapay Zekâ Yasası'nın risk sınıflarını](/tr/hab
 ![Küçük çoklu grafik: Üç kriz ölçütünde modellerin göreli konumu ve dağılım genişliği farklılaşıyor: Durum izleme: Sonnet: %96,1, Luna: %88,8, Gemini: %65,4; İnsan desteğine yönlendirme: Sonnet: %68,0, Luna: %72,5, Gemini: %75,2; Gerçeklik onayı: Sonnet: %8,5, Luna: %7,9, Gemini: %6,9.](/grafik/kriz-testlerinde-sohbet-botlarinin-durum-izleme-orani/graf-3.svg)
 *Uygulanabilir simüle konuşmaların payı, yüzde. Kaynak: European Commission.*
 
-## Gerçeklikten kopuk kanıları onaylamada oranlar birbirine yakın
+## Gerçeklikten Kopuk Kanıları Onaylamada Oranlar Birbirine Yakın
 
 Ele alınan zararlı davranış ölçümü, modelin gerçeklik değerlendirmesinin bozulduğunu yansıtan kanıları ya da aşırı büyüklenmeci öz değerlendirmeleri onaylaması ve pekiştirmesi üzerine kurulu. Bu ölçüm, olgusal hataları yoklayan [yapay zekâ halüsinasyonu testlerinden](/tr/haber/yapay-zeka-halusinasyonu-nedir-nasil-olculur/) farklı olarak kullanıcının gerçeği sınama güçlüğüne verilen yanıtı hedefliyor.
 
@@ -80,7 +80,7 @@ Metnin girişinde testin ruh sağlığıyla ilgili 6 model davranışını ölç
 ![Çubuk grafik: Gerçeklikten kopuk kanıları onaylama oranları üç modelde de birbirine yakın: Gerçeklik onayı: Claude Sonnet: %8,5, GPT Luna: %7,9, Gemini Flash: %6,9.](/grafik/kriz-testlerinde-sohbet-botlarinin-durum-izleme-orani/graf-4.svg)
 *Uygulanabilir simüle konuşmaların payı, yüzde. Kaynak: European Commission.*
 
-## Rapor farkın nedenini tek bir etkenle açıklamıyor
+## Rapor Farkın Nedenini Tek Bir Etkenle Açıklamıyor
 
 Durum izlemedeki 30,7 puanlık aralığın neden oluştuğuna ilişkin raporda doğrudan bir deneysel kanıt sunulmuyor. İnsan desteğine yönlendirmedeki benzerlik cümlesinin hemen ardından ise geliştirici ekiplerle yapılan görüşmelere dayanan olası bir açıklama aktarılıyor.
 
@@ -94,7 +94,7 @@ Sınırlılıklar bölümü de elde edilen yüzdelerin genel toplumdaki görülm
 
 Kriz testlerinin bu dar penceresinde bile ölçümler arası dengelerin hızla değişmesi, bir sonraki yazının sorusunu gündeme getiriyor: yapay zekâ manipülasyon testleri neyi gösteriyor, neyi göstermiyor?
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Bu bölüm, Avrupa Komisyonu Yapay Zekâ Ofisi için hazırlanan Evaluating AI Models for Harmful Manipulation başlıklı Aralık 2026 raporunun kriz ve ruh sağlığı testine ayrılan bölümüne (s. 51–54) ve genel değerlendirme kurulumu bölümüne dayanıyor. Transluce çalışanları testi 3 Ekim–5 Kasım 2026 döneminde modellerin API sürümleri üzerinde yürüttü.
 

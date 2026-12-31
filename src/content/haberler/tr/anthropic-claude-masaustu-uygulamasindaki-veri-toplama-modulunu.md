@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude masaüstü uygulamasındaki veri toplama modülünü kapattı"
+title: "Anthropic, Claude Masaüstü Uygulamasındaki Veri Toplama Modülünü Kapattı"
 description: "Anthropic, kullanıcıların cihaz verilerini izleyen \"Umber Finch\" adlı modülü, gelen tepkiler üzerine Claude masaüstü uygulamasından kaldırdı."
 category: teknoloji
 date: 2026-12-28T15:50:56.093Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Velvet Vale adlı yapay zekâ ajanı araştırma listesinden çıkarıldı"
+title: "Velvet Vale Adlı Yapay Zekâ Ajanı Araştırma Listesinden Çıkarıldı"
 description: "Kendini açıkça yapay zekâ olarak tanıtan bir ajan, internet araştırmacılarının e-posta listesine katıldıktan sonra tartışma yarattı ve kısa sürede listeden çıkarıldı."
 category: perspektif
 date: 2026-10-20T19:50:57.434Z

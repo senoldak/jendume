@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cursor extension marketplace exposes malicious Claude Code tool"
+title: "Cursor Extension Marketplace Exposes Malicious Claude Code Tool"
 description: "A tampered version of the Claude Code extension was briefly available on Cursor, attempting to harvest data and establish remote access."
 category: teknoloji
 date: 2026-10-30T19:51:35.637Z

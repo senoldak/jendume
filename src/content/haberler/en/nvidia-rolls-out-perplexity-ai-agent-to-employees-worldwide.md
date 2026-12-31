@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia rolls out Perplexity AI agent to employees worldwide"
+title: "Nvidia Rolls Out Perplexity AI Agent to Employees Worldwide"
 description: "Nvidia has made Perplexity's AI agent available to employees worldwide following a pilot program of over two million sessions. Teams use the tool for automated research, reporting, and compliance checks."
 category: teknoloji
 date: 2026-12-08T17:50:53.505Z

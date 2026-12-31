@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPU tedarik krizi bellek kıtlığı ve çipflasyon ile derinleşiyor"
+title: "GPU Tedarik Krizi Bellek Kıtlığı ve Çipflasyon ile Derinleşiyor"
 description: "Yapay zekâ veri merkezlerinin bellek talebi tüketici elektroniği fiyatlarını yukarı iterken, çip üreticileri kaynaklarını yapay zekâya kaydırmaya devam ediyor."
 category: ekonomi
 date: 2026-11-07T21:50:51.442Z

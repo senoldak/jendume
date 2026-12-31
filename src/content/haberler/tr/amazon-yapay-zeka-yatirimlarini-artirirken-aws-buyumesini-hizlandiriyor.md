@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon yapay zekâ yatırımlarını artırırken AWS büyümesini hızlandırıyor"
+title: "Amazon Yapay Zekâ Yatırımlarını Artırırken AWS Büyümesini Hızlandırıyor"
 description: "Amazon'un bulut birimi AWS'nin beş çeyrektir üst üste büyüme ivmesi yakalaması ve şirketin yapay zekâ altyapısına yönelik devasa harcamaları dikkat çekiyor."
 category: ekonomi
 date: 2026-10-29T17:52:11.586Z

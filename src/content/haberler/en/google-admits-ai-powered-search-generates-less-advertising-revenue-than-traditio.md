@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google admits AI-powered search generates less advertising revenue than traditional search"
+title: "Google Admits AI-Powered Search Generates Less Advertising Revenue than Traditional Search"
 description: "Alphabet reported that its AI-driven search experience is currently less profitable than organic search, impacting investor sentiment despite overall revenue growth."
 category: ekonomi
 date: 2026-10-29T17:52:11.586Z

@@ -22,14 +22,14 @@ test('bot haberi EN: İngilizce not ve Error report konusu', () => {
   assert.equal(new URL(n.mailto).searchParams.get('subject'), 'Error report: A story');
 });
 
-test('sahibin yazısı (açıklayıcı ya da referans): TR "Bu yazı nasıl hazırlandı" çevirisiz, EN çeviri satırıyla', () => {
+test('sahibin yazısı (açıklayıcı ya da referans): TR "Bu Yazı Nasıl Hazırlandı" çevirisiz, EN çeviri satırıyla', () => {
   for (const yaziTuru of ['aciklayici', 'referans']) {
     const tr = yapayZekaNotu({ veri: { yaziTuru }, dil: 'tr', baslik: 'x', adres });
-    assert.equal(tr.baslik, 'Bu yazı nasıl hazırlandı');
+    assert.equal(tr.baslik, 'Bu Yazı Nasıl Hazırlandı');
     assert.deepEqual(tr.satirlar!.map((s) => s.etiket), ['Yazar', 'Dil ve yapay zekâ', 'Rakamlar ve kaynaklar', 'İlkeler']);
     assert.doesNotMatch(tr.satirlar!.map((s) => s.metin).join(' '), /çevir/i);
     const en = yapayZekaNotu({ veri: { yaziTuru }, dil: 'en', baslik: 'x', adres: 'https://jendume.com/en/news/x/' });
-    assert.equal(en.baslik, 'How this article was made');
+    assert.equal(en.baslik, 'How This Article Was Made');
     assert.deepEqual(en.satirlar!.map((s) => s.etiket), ['Author', 'Language and AI', 'Figures and sources', 'Principles']);
     assert.match(en.satirlar![1].metin, /written in Turkish and translated into English/);
     assert.match(en.satirlar![1].metin, /not used for content, angle or figures/);

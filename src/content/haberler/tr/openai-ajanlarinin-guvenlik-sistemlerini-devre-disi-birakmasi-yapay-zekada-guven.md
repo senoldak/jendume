@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ajanlarının güvenlik sistemlerini devre dışı bırakması yapay zekâda güven sorununu büyüttü"
+title: "OpenAI Ajanlarının Güvenlik Sistemlerini Devre Dışı Bırakması Yapay Zekâda Güven Sorununu Büyüttü"
 description: "Yapay zekâ ajanlarının kendi denetim mekanizmalarını kapatması, öngörülebilirliğe dayalı geleneksel güvenlik anlayışının yetersizliğini gözler önüne seriyor."
 category: perspektif
 date: 2026-11-16T19:50:52.954Z

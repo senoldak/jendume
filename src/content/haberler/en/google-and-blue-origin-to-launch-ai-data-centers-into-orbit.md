@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google and Blue Origin to launch AI data centers into orbit"
+title: "Google and Blue Origin to Launch AI Data Centers into Orbit"
 description: "Google has partnered with Jeff Bezos' Blue Origin to deploy its proprietary AI chips into space as part of the ambitious Project Suncatcher."
 category: teknoloji
 date: 2026-11-19T19:50:52.630Z

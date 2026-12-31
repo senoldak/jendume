@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ güvenliğinde bağımsız denetim ve kamu otoritesi eksikliği tartışılıyor"
+title: "Yapay Zekâ Güvenliğinde Bağımsız Denetim ve Kamu Otoritesi Eksikliği Tartışılıyor"
 description: "Yapay zekâ modellerinin güvenilirliğini kimin ve nasıl denetleyeceği konusundaki boşluk, uzmanlar ve teknoloji liderleri tarafından ele alınıyor."
 category: perspektif
 date: 2026-10-13T16:56:53.981Z

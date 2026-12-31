@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yeni yatırım turunda hedeflediği fonu toplamakta zorlanıyor"
+title: "OpenAI Yeni Yatırım Turunda Hedeflediği Fonu Toplamakta Zorlanıyor"
 description: "OpenAI, artan maliyetler ve yatırımcı endişeleri nedeniyle 20 milyar dolarlık yeni fon toplama turunu tamamlama konusunda güçlük çekiyor."
 category: ekonomi
 date: 2026-12-02T21:50:54.189Z

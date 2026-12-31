@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind araştırmacısı Henry Shevlin bilinçli yapay zekâ geliştirilmesine karşı uyardı"
+title: "Google DeepMind Araştırmacısı Henry Shevlin Bilinçli Yapay Zekâ Geliştirilmesine Karşı Uyardı"
 description: "Google DeepMind filozofu ve araştırmacısı Henry Shevlin, henüz insan zihnindeki bilincin yapısı çözülmeden bilinçli yapay zekâ modelleri üretmeye çalışmanın büyük bir hata olacağını belirtti."
 category: perspektif
 date: 2026-11-23T03:50:50.467Z

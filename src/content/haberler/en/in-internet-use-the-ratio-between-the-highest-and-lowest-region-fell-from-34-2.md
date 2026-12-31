@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "internetin-dunya-bolgeleri"
 uretim: yazi-isleri
-title: "In internet use, the ratio between the highest and lowest region fell from 34.2 times to 2.7"
+title: "In Internet Use, the Ratio Between the Highest and Lowest Region Fell from 34.2 Times to 2.7"
 description: "Over 2005–2025 the gap in percentage points between the same two regions fell by 6.4 points; ratio and difference tell two different stories."
 category: teknoloji
 why_matters: "Regional aggregates show how internet use is spread across regions and how much the gap has narrowed depending on the measure used to read it."
@@ -21,7 +21,7 @@ That ranking is a single snapshot. The story lies in the change over 2005–2025
 
 Below we look first at how the measure is defined, then at the regional curves, the changes in order and the two ways of measuring the gap. We also place Türkiye's value in the same frame. The piece relies only on the series the World Bank publishes, and we offer no judgements about causes.
 
-## Seven aggregates, one measure
+## Seven Aggregates, One Measure
 
 The series is the World Bank's indicator of individuals using the internet as a share of the population, in the World Development Indicators (WDI) database. The underlying compiler is the International Telecommunication Union (ITU). By its definition an internet user is a person who has used the internet from any location in the last 3 months, whether on a computer, a mobile phone or another device. So the measure is not a count of subscriptions or a connection speed; it records whether a person used the internet in a given period.
 
@@ -32,7 +32,7 @@ Because the measure is a percentage, it has a ceiling. North America's value rea
 ![Small multiples: Internet use rose in every region over 2005–2025, but the shape of the curves differs: East Asia and Pacific: 14.7% in 2005, 20.8% in 2007, 29.5% in 2009, 37.3% in 2011, 43.2% in 2013, 48.3% in 2015, 57.8% in 2017, 67.1% in 2019, 78.8% in 2021, 84.9% in 2023, 88.4% in 2025; Europe and Central Asia: 34.7% in 2005, 43.6% in 2007, 52.7% in 2009, 60.2% in 2011, 66.1% in 2013, 69.9% in 2015, 74.5% in 2017, 80.3% in 2019, 86.3% in 2021, 89.6% in 2023, 92.4% in 2025; Latin America and the Caribbean: 16.6% in 2005, 23.7% in 2007, 31.0% in 2009, 39.3% in 2011, 46.1% in 2013, 54.4% in 2015, 60.2% in 2017, 67.8% in 2019, 75.8% in 2021, 80.0% in 2023, 83.7% in 2025; North America: 68.3% in 2005, 74.8% in 2007, 71.9% in 2009, 71.0% in 2011, 72.8% in 2013, 76.1% in 2015, 87.8% in 2017, 89.7% in 2019, 91.5% in 2021, 93.3% in 2023, 95.6% in 2025; South Asia: 2.1% in 2005, 3.7% in 2007, 4.9% in 2009, 9.4% in 2011, 11.7% in 2013, 14.7% in 2015, 18.8% in 2017, 29.7% in 2019, 48.0% in 2021, 58.3% in 2023, 67.8% in 2025; Sub-Saharan Africa: 2.0% in 2005, 3.1% in 2007, 4.3% in 2009, 7.5% in 2011, 11.2% in 2013, 16.2% in 2015, 20.0% in 2017, 24.4% in 2019, 29.0% in 2021, 32.3% in 2023, 35.7% in 2025.](/grafik/internetin-dunya-bolgeleri/graf-5.svg)
 *Share of the population using the internet, per cent; every second year, 2005–2025. Source: World Bank.*
 
-## Each region, its own curve
+## Each Region, Its Own Curve
 
 Each region has its own panel on a common scale in the first chart. The world aggregate appears in the next chart.
 
@@ -42,7 +42,7 @@ Starting from the lowest values, two regions followed separate paths. South Asia
 
 Expressed as multiples, the picture changes. In 2025, South Asia's value is 32.3 times its value in 2005, and Sub-Saharan Africa's is 17.9 times. In North America the multiple is 1.4. A region that starts from a small value produces a very large multiple from the same absolute rise; that is a natural property of the measure.
 
-## Which decade added how much?
+## Which Decade Added How Much?
 
 If we split the twenty years into two equal slices, something else appears. Over 2005–2015 East Asia and Pacific rose by 33.6 points, Europe and Central Asia by 35.2 points and Latin America and the Caribbean by 37.8 points. Over 2015–2025 the rises in the same regions were 40.1, 22.5 and 29.3 points respectively. So in Europe and Central Asia and in Latin America and the Caribbean the second decade added less than the first; in East Asia and Pacific it added more.
 
@@ -50,7 +50,7 @@ Among the two regions with lower values, the rise in the second slice is larger 
 
 There is a small coincidence here: over 2015–2025 North America and Sub-Saharan Africa rose by exactly the same amount, 19.5 points. That is why the gap between the two regions is 59.9 points both in 2015 and in 2025. In that decade the measure moved the same distance in points in the two regions, while the ratio kept falling.
 
-## Where did the order change?
+## Where Did the Order Change?
 
 The slope chart sets the seven aggregates side by side, in 2005 and in 2025. The order is largely the same in the two years: North America and Europe and Central Asia are in the top two places in both years, and Sub-Saharan Africa is at the bottom in both. In the middle, three aggregates changed order. In 2005, East Asia and Pacific, the world aggregate and Latin America and the Caribbean stood, from lowest to highest, at 14.7%, 15.6% and 16.6%. In 2025, the world aggregate, Latin America and the Caribbean and East Asia and Pacific stood at 73.6%, 83.7% and 88.4%.
 
@@ -75,7 +75,7 @@ Each column of the table says something different. By points the largest rise is
 ![Slope chart: The regions’ values rose over 2005–2025, and the two ends of the order stayed the same: in 2005: East Asia & Pacific: 14.7%, Europe & Central Asia: 34.7%, Latin America & Caribbean: 16.6%, North America: 68.3%, South Asia: 2.1%, Sub-Saharan Africa: 2.0%, World: 15.6%; in 2025: East Asia & Pacific: 88.4%, Europe & Central Asia: 92.4%, Latin America & Caribbean: 83.7%, North America: 95.6%, South Asia: 67.8%, Sub-Saharan Africa: 35.7%, World: 73.6%.](/grafik/internetin-dunya-bolgeleri/graf-6.svg)
 *Share of the population using the internet, per cent. Source: World Bank.*
 
-## Difference or ratio?
+## Difference or Ratio?
 
 We can measure the distance between two regions in two ways. The first is the difference in percentage points: we subtract Sub-Saharan Africa's value from North America's. The second is to divide one by the other.
 
@@ -93,13 +93,13 @@ Both measures are correct, and neither replaces the other. The difference in poi
 ![Key figure: The ratio between the highest and the lowest region fell steeply over 2005–2025: Ratio: 2.7 in 2025; Earlier years: 34.2 in 2005, 4.7 in 2015.](/grafik/internetin-dunya-bolgeleri/graf-8.svg)
 *Ratio of the North American value to the Sub-Saharan African value, times. Source: World Bank.*
 
-## Where does Türkiye sit on this map?
+## Where Does Türkiye Sit on This Map?
 
 Türkiye is counted by the World Bank in the Europe and Central Asia region. Türkiye's value was 15.5% in 2005, almost the same as the world aggregate for that year (15.6%). It rose to 53.7% in 2015 and 89.8% in 2025. The rise over twenty years is 74.3 points.
 
 Türkiye's value was 13.8 points above the world aggregate and 16.2 points below the Europe and Central Asia aggregate in 2015. In 2025, it is 16.2 points above the world aggregate and 2.6 points below the Europe and Central Asia aggregate. So Türkiye's distance from the regional aggregate fell from 16.2 points to 2.6 points over that decade. Here we only report the measure.
 
-## Does the average describe the region?
+## Does the Average Describe the Region?
 
 Here is the counter-reading: regional aggregates combine the differing values of the countries inside them into a single number. Countries with very high and very low values can sit together in the same aggregate. None of the figures in this piece shows the distribution inside a region. So a sentence saying that internet use in South Asia is 67.8% does not hold for every country in the region; it describes only the weighted average.
 
@@ -107,7 +107,7 @@ Another counter-reading concerns the percentage itself. For a person to count as
 
 One more counter-reading concerns looking every second year. That values for the years in between, for example in 2006 and in 2008, do not appear in the charts hides how the curves moved between two observations. The annual series stays on the page the World Bank publishes; we took only as many points as it takes to show the shape of the curves.
 
-## What these aggregates do not measure
+## What These Aggregates Do Not Measure
 
 There are two visible steps in the series, and we report both as they stand. North America's value rose by 3.3 points over 2013–2015, and by 11.7 points over 2015–2017. In South Asia the rises are 4.1 points over 2015–2017, 10.9 points over 2017–2019 and 18.3 points over 2019–2021. We do not know the reasons for either, and this piece does not look inside the series to produce an explanation. A regional aggregate is a weighted average; this piece does not investigate where the steps come from at country level.
 
@@ -115,7 +115,7 @@ On the limits of the indicator, the World Bank writes this: data quality varies 
 
 Finally, all values in this piece come from the version of the World Bank database published in October 2026. Values may change in later versions.
 
-## How we calculated
+## How We Calculated
 
 - We downloaded the IT.NET.USER.ZS series from the World Bank WDI for seven aggregates (the regions and the world), every second year over 2005–2025; for Türkiye we took the values in 2005, in 2015 and in 2025. Each value was rounded to one decimal place and stored in the evidence file together with the raw value from the source.
 - Gap in points: for the same year we subtracted Sub-Saharan Africa's value from North America's.

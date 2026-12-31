@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz sonrası 1,5 trilyon dolarlık değere ulaştı ancak hisseleri hızla geriledi"
+title: "Anthropic Halka Arz Sonrası 1,5 Trilyon Dolarlık Değere Ulaştı Ancak Hisseleri Hızla Geriledi"
 description: "Anthropic'in halka arzı sonrasında değerlemesi 1,5 trilyon dolara ulaştı; ancak yatırımcıların kâr satışı hisseleri %12 düşürdü."
 category: ekonomi
 date: 2026-11-21T13:50:50.702Z

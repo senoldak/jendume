@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Intelligence artık Çin'deki iPad ve Mac cihazlarına geliyor"
+title: "Apple Intelligence Artık Çin'deki iPad ve Mac Cihazlarına Geliyor"
 description: "Apple'ın yapay zekâ hizmeti, Çin'deki düzenleyici onayını alarak iPad ve Mac modellerinde kullanıma sunulmaya hazırlanıyor."
 category: teknoloji
 date: 2026-11-09T15:50:50.985Z

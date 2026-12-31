@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Blackwall 100 milyon dolar yatırım alarak değerlemesini 2,2 milyar dolara çıkardı"
+title: "Blackwall 100 Milyon Dolar Yatırım Alarak Değerlemesini 2,2 Milyar Dolara Çıkardı"
 description: "Estonya merkezli siber güvenlik ve yapay zekâ koruma şirketi Blackwall, 100 milyon dolarlık yeni yatırım turuyla değerlemesini dörde katladı."
 category: ekonomi
 date: 2026-10-20T17:50:55.962Z

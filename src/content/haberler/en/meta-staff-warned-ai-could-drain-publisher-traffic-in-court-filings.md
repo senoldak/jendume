@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta staff warned AI could drain publisher traffic in court filings"
+title: "Meta Staff Warned AI Could Drain Publisher Traffic in Court Filings"
 description: "Court documents reveal Meta employees discussed how the company's AI assistant benefits from publisher content while cutting off their web traffic."
 category: perspektif
 date: 2026-12-24T15:50:55.482Z

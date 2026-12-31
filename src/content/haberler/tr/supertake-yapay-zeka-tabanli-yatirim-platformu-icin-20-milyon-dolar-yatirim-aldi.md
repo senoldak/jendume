@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Supertake, yapay zekâ tabanlı yatırım platformu için 20 milyon dolar yatırım aldı"
+title: "Supertake, Yapay Zekâ Tabanlı Yatırım Platformu İçin 20 Milyon Dolar Yatırım Aldı"
 description: "Yatırım dünyasını demokratikleştirmeyi hedefleyen Supertake, yapay zekâ ajanlarını kullanarak kullanıcıların piyasa öngörülerini hisse senedi portföylerine dönüştürüyor."
 category: ekonomi
 date: 2026-11-25T05:50:52.498Z

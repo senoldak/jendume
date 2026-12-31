@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Canva tasarım araçlarını yapay zekâ ajanlarına ve geliştiricilere açtı"
+title: "Canva Tasarım Araçlarını Yapay Zekâ Ajanlarına ve Geliştiricilere Açtı"
 description: "Canva, Model Context Protocol sunucusunu genel kullanıma açarak ve yeni API'ler ekleyerek tasarım araçlarının başka yazılımlarda çalışmasını sağladı."
 category: teknoloji
 date: 2026-11-24T11:50:52.477Z

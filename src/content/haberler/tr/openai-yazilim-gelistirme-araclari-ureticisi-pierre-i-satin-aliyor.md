@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, yazılım geliştirme araçları üreticisi Pierre'i satın alıyor"
+title: "OpenAI, Yazılım Geliştirme Araçları Üreticisi Pierre'i Satın Alıyor"
 description: "Yapay zekâ devi OpenAI, Codex platformunu güçlendirmek ve yapay zekâ ajanlarının kod yazma süreçlerini iyileştirmek amacıyla Pierre Computer Company'yi bünyesine katıyor."
 category: teknoloji
 date: 2026-11-04T15:50:49.438Z

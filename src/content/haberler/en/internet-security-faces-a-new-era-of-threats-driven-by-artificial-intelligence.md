@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Internet security faces a new era of threats driven by artificial intelligence"
+title: "Internet Security Faces a New Era of Threats Driven by Artificial Intelligence"
 description: "Artificial intelligence is rapidly uncovering hidden software vulnerabilities, prompting the US National Security Agency (NSA) to urge organizations to urgently upgrade their cryptographic defenses."
 category: teknoloji
 date: 2026-12-04T17:51:03.442Z

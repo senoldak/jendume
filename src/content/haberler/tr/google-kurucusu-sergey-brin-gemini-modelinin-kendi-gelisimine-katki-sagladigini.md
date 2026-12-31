@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google kurucusu Sergey Brin, Gemini modelinin kendi gelişimine katkı sağladığını açıkladı"
+title: "Google Kurucusu Sergey Brin, Gemini Modelinin Kendi Gelişimine Katkı Sağladığını Açıkladı"
 description: "Google kurucusu Sergey Brin, yeni Gemini modellerinin kendi sürümlerini geliştirmede rol oynamaya başladığını belirtti."
 category: yapay-zeka
 date: 2026-10-17T19:50:54.767Z

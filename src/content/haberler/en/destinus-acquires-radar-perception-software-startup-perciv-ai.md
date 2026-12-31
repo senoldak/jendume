@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Destinus acquires radar perception software startup Perciv AI"
+title: "Destinus Acquires Radar Perception Software Startup Perciv AI"
 description: "Destinus has acquired Delft-based radar perception startup Perciv AI to expand its sensing capabilities for autonomous systems."
 category: teknoloji
 date: 2026-10-27T09:50:59.615Z

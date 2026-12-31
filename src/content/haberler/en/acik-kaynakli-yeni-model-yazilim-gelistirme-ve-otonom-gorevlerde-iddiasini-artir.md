@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New open-weight model sets a high bar for coding and autonomous agent workflows"
+title: "New Open-Weight Model Sets a High Bar for Coding and Autonomous Agent Workflows"
 description: "Meta has released the open weights for its Muse Spark model, tailored for software coding and long-running agent tasks with a 1-million-token context window."
 category: teknoloji
 date: 2026-10-15T22:50:58.489Z

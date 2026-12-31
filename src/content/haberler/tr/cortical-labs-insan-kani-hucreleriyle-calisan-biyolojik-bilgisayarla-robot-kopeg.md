@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cortical Labs insan kanı hücreleriyle çalışan biyolojik bilgisayarla robot köpeği kontrol etti"
+title: "Cortical Labs İnsan Kanı Hücreleriyle Çalışan Biyolojik Bilgisayarla Robot Köpeği Kontrol Etti"
 description: "Cortical Labs tarafından geliştirilen CL1 adlı biyolojik bilgisayar, insan kanı hücrelerinden elde edilen canlı hücrelerle bir robot köpeğin hareketlerini yönetti."
 category: bilim
 date: 2026-10-26T15:51:37.096Z

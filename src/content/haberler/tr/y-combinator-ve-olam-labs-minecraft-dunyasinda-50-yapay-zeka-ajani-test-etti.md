@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Y Combinator ve Olam Labs, Minecraft dünyasında 50 yapay zekâ ajanı test etti"
+title: "Y Combinator ve Olam Labs, Minecraft Dünyasında 50 Yapay Zekâ Ajanı Test Etti"
 description: "Araştırmacılar, Minecraft ve Mindustry oyunlarında büyük yapay zekâ ajan sürülerini test etti ve ajanların bürokrasi kurma ile rekabet etme yeteneklerini inceledi."
 category: yapay-zeka
 date: 2026-11-02T15:51:02.238Z

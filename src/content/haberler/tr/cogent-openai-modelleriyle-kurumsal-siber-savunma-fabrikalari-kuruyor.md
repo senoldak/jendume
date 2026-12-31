@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cogent, OpenAI modelleriyle kurumsal siber savunma fabrikaları kuruyor"
+title: "Cogent, OpenAI Modelleriyle Kurumsal Siber Savunma Fabrikaları Kuruyor"
 description: "Cogent Security, şirketlerin siber güvenlik açıklarını otomatik olarak tespit edip gidermesini sağlayan yeni yapay zekâ tabanlı siber savunma fabrikalarını duyurdu."
 category: teknoloji
 date: 2026-11-11T05:50:53.134Z

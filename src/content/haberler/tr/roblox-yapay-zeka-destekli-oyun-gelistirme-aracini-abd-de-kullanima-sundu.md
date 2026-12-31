@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Roblox, yapay zekâ destekli oyun geliştirme aracını ABD'de kullanıma sundu"
+title: "Roblox, Yapay Zekâ Destekli Oyun Geliştirme Aracını ABD'de Kullanıma Sundu"
 description: "Roblox, kullanıcıların mobil cihazlarında doğal dilde komutlar vererek oyun tasarlamalarını sağlayan Build özelliğini ABD'de erişime açtı."
 category: yapay-zeka
 date: 2026-12-09T09:50:52.279Z

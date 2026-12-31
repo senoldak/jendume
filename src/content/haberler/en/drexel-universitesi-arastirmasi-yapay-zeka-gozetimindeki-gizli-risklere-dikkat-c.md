@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Drexel University research highlights latent risks in artificial intelligence oversight"
+title: "Drexel University Research Highlights Latent Risks in Artificial Intelligence Oversight"
 description: "As artificial intelligence systems take over decision-making processes in workplaces, employees face the risk of losing their independent judgment capabilities."
 category: perspektif
 date: 2026-10-18T09:50:55.409Z

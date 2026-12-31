@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sandia Ulusal Laboratuvarları yapay zekâ ile yeni alaşımlar keşfediyor"
+title: "Sandia Ulusal Laboratuvarları Yapay Zekâ ile Yeni Alaşımlar Keşfediyor"
 description: "Araştırmacılar, elektron dizilimlerini temel alan yeni bir yapay zekâ modeliyle, yüksek performanslı metal alaşımlarının özelliklerini çok az veriyle tahmin etmeyi başardı."
 category: bilim
 date: 2026-11-18T21:50:51.394Z

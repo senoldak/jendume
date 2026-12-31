@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Goldman Sachs CEO'su yapay zekâ altyapı yatırımlarının gücünü koruduğunu belirtti"
+title: "Goldman Sachs CEO'su Yapay Zekâ Altyapı Yatırımlarının Gücünü Koruduğunu Belirtti"
 description: "Piyasalardaki dalgalanmalara rağmen yapay zekâ altyapısına yönelik finansman talebinin güçlü kaldığı vurgulandı."
 category: ekonomi
 date: 2026-11-09T19:50:52.824Z

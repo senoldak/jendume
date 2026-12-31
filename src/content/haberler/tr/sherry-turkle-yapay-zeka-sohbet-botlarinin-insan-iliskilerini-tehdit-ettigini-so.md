@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sherry Turkle yapay zekâ sohbet botlarının insan ilişkilerini tehdit ettiğini söylüyor"
+title: "Sherry Turkle Yapay Zekâ Sohbet Botlarının İnsan İlişkilerini Tehdit Ettiğini Söylüyor"
 description: "Araştırmacı Sherry Turkle, yapay zekâ sohbet botlarıyla kurulan aşırı samimiyetin insanlığı ve gerçek ilişkileri tehlikeye attığını vurguluyor."
 category: perspektif
 date: 2026-10-16T16:50:55.013Z

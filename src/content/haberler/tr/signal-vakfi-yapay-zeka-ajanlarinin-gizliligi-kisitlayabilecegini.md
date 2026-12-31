@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Signal Vakfı, yapay zekâ ajanlarının gizliliği kısıtlayabileceğini duyurdu"
+title: "Signal Vakfı, Yapay Zekâ Ajanlarının Gizliliği Kısıtlayabileceğini Duyurdu"
 description: "Signal Vakfı Başkanı Meredith Whittaker, işletim sistemlerine yerleştirilen yapay zekâ ajanlarının mesajlaşma uygulamalarının sunduğu gizliliği ortadan kaldırabileceği konusunda uyardı."
 category: perspektif
 date: 2026-12-17T15:50:55.063Z

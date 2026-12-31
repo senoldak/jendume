@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Marvell Technology to acquire Lumentum in $115bn all-stock deal for AI data centres"
+title: "Marvell Technology to Acquire Lumentum in $115bn All-Stock Deal for AI Data Centres"
 description: "Marvell Technology has agreed to buy optical components maker Lumentum in a $115 billion all-stock transaction to bolster AI data centre infrastructure."
 category: ekonomi
 date: 2026-11-02T13:50:59.479Z

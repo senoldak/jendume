@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ancep, sigorta brokerlarının küçük riskleri yönetmesi için 8,5 milyon dolar yatırım aldı"
+title: "Ancep, Sigorta Brokerlarının Küçük Riskleri Yönetmesi İçin 8,5 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli Ancep, sigorta brokerlarının zaman kaybı nedeniyle geri çevirdiği küçük ölçekli işleri kârlı hale getiren yapay zekâ ajanları geliştirmek için fon sağladı."
 category: yapay-zeka
 date: 2026-11-10T15:50:54.454Z

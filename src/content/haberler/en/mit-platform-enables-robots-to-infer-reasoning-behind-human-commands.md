@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT platform enables robots to infer reasoning behind human commands"
+title: "MIT Platform Enables Robots to Infer Reasoning Behind Human Commands"
 description: "Researchers at MIT and NYU have developed FLEX, a system that integrates large language models into robot motion planning to let machines understand implicit human intent."
 category: teknoloji
 date: 2026-11-09T05:50:51.673Z

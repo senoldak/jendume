@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic CEO once suggested video games could prevent AI-driven unrest"
+title: "Anthropic CEO Once Suggested Video Games Could Prevent AI-Driven Unrest"
 description: "A profile reveals that Anthropic CEO Dario Amodei previously suggested immersive video games could serve as a solution to widespread unrest sparked by AI job displacement."
 category: perspektif
 date: 2026-11-25T05:50:52.498Z

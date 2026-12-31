@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin'in 3,2 milyar dolarlık yapay zekâ projeleri ABD ihracat denetimleriyle risk altında"
+title: "Çin'in 3,2 Milyar Dolarlık Yapay Zekâ Projeleri ABD İhracat Denetimleriyle Risk Altında"
 description: "ABD'nin Nvidia çiplerine yönelik ihracat kısıtlamalarını sıkılaştırması, Çin'deki milyarlarca dolarlık yapay zekâ projelerinin geleceğini belirsizliğe sürüklüyor."
 category: ekonomi
 date: 2026-11-14T11:50:49.267Z

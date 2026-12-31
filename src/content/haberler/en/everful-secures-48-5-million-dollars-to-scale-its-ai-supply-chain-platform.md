@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Everful secures 48.5 million dollars to scale its AI supply chain platform"
+title: "Everful Secures 48.5 Million Dollars to Scale Its AI Supply Chain Platform"
 description: "AI-driven B2B supply platform Everful has secured 48.5 million dollars in a Series A funding round to expand its global operations."
 category: ekonomi
 date: 2026-11-20T13:50:56.879Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple delays Siri Recap and Live Rewind features"
+title: "Apple Delays Siri Recap and Live Rewind Features"
 description: "Apple has postponed the release of two AI-powered features for its smartwatches to address user feedback and refine functionality."
 category: teknoloji
 date: 2026-12-15T03:50:50.997Z

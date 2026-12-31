@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Prime Intellect releases trainable fused MoE kernel to accelerate AI training"
+title: "Prime Intellect Releases Trainable Fused MoE Kernel to Accelerate AI Training"
 description: "Prime Intellect has expanded DeepSeek's Mega MoE kernel to support full model training, significantly boosting processing speeds."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

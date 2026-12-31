@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA introduces DSX POD modular AI infrastructure to accelerate deployments"
+title: "NVIDIA Introduces DSX POD Modular AI Infrastructure to Accelerate Deployments"
 description: "NVIDIA announced DSX POD, a modular AI infrastructure design built in factories. The solution aims to reduce deployment times at prepared sites from six months to 14 days."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

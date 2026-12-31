@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CrowdStrike yapay zekâ tabanlı SafeMind aracını tanıttı"
+title: "CrowdStrike Yapay Zekâ Tabanlı SafeMind Aracını Tanıttı"
 description: "Yapay zekâ destekli siber saldırıların artmasıyla birlikte siber güvenlik sektörü de savunmada yapay zekâ çözümlerine yöneliyor. CrowdStrike tarafından duyurulan SafeMind, hem saldırı simülasyonları yapıyor hem de açıkları kapatıyor."
 category: teknoloji
 date: 2026-10-20T11:50:55.506Z

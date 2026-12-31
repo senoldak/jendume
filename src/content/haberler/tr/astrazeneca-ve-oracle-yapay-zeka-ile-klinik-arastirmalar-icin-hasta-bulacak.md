@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AstraZeneca ve Oracle yapay zekâ ile klinik araştırmalar için hasta bulacak"
+title: "AstraZeneca ve Oracle Yapay Zekâ ile Klinik Araştırmalar İçin Hasta Bulacak"
 description: "AstraZeneca ve Oracle, yapay zekâ ve gerçek hasta verilerini kullanarak ilaç denemeleri için hasta bulma süreçlerini hızlandırmayı amaçlayan bir iş birliğine imza attı."
 category: bilim
 date: 2026-10-20T11:50:55.506Z

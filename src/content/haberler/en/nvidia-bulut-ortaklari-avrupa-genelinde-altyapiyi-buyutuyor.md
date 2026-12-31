@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA cloud partners scale infrastructure across Europe"
+title: "NVIDIA Cloud Partners Scale Infrastructure Across Europe"
 description: "AI cloud partners across Europe are expanding regional compute capacity to build secure and open artificial intelligence infrastructure."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

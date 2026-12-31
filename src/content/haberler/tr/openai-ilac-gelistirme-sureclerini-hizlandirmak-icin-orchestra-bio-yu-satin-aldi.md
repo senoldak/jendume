@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ilaç geliştirme süreçlerini hızlandırmak için Orchestra Bio'yu satın aldı"
+title: "OpenAI İlaç Geliştirme Süreçlerini Hızlandırmak İçin Orchestra Bio'yu Satın Aldı"
 description: "OpenAI, ilaç geliştirme süreçlerini takip eden yapay zekâ ajanı geliştiricisi Orchestra Bio'yu bünyesine kattı."
 category: bilim
 date: 2026-10-21T03:50:56.510Z

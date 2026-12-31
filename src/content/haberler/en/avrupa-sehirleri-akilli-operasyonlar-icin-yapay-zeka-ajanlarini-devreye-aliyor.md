@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European cities deploy AI agents to power smart urban operations"
+title: "European Cities Deploy AI Agents to Power Smart Urban Operations"
 description: "Cities and technology partners across Europe are deploying physical and agentic AI systems to enhance urban planning, mobility, and public services."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

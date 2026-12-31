@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Aikido Security raises $370 million to scale AI-driven cyber defense"
+title: "Aikido Security Raises $370 Million to Scale AI-Driven Cyber Defense"
 description: "European cybersecurity startup Aikido Security has reached a $4 billion valuation to advance its AI-powered autonomous defense technologies."
 category: teknoloji
 date: 2026-12-03T09:50:56.018Z

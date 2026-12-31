@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uluslararası Para Fonu yapay zekâ balonunun küresel ekonomiyi sarsabileceğini belirtti"
+title: "Uluslararası Para Fonu Yapay Zekâ Balonunun Küresel Ekonomiyi Sarsabileceğini Belirtti"
 description: "Uluslararası Para Fonu yayımladığı küresel finansal istikrar raporunda, yapay zekâ yatırımlarındaki aşırı büyümenin ve kârlılığın gecikmesinin büyük bir ekonomik düzeltmeye yol açabileceğini belirtti."
 category: ekonomi
 date: 2026-10-19T19:50:59.833Z

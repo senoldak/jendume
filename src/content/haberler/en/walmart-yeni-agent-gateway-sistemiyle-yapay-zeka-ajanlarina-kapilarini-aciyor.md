@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Walmart rolls out new Agent Gateway system to welcome AI shopping agents"
+title: "Walmart Rolls Out New Agent Gateway System to Welcome AI Shopping Agents"
 description: "Walmart is embracing agentic commerce by allowing AI agents to shop on its website on behalf of users. Unlike other online businesses, the retail giant is introducing special controls, spending limits, and guidelines for AI shoppers."
 category: teknoloji
 date: 2026-10-21T19:50:56.537Z

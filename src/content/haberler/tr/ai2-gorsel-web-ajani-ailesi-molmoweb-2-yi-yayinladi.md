@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ai2, görsel web ajanı ailesi MolmoWeb 2'yi yayınladı"
+title: "Ai2, Görsel Web Ajanı Ailesi MolmoWeb 2'yi Yayınladı"
 description: "Ai2, tarayıcı ekranlarını okuyup kullanıcı adına işlem yapabilen yeni nesil açık kaynaklı web ajanlarını kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-03T07:50:52.467Z

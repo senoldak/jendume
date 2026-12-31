@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google research reveals technical debt causes AI coding agents to lose focus"
+title: "Google Research Reveals Technical Debt Causes AI Coding Agents to Lose Focus"
 description: "Google engineers found that AI coding agents are frequently derailed by stale technical debt, leading them to pursue unnecessary tasks."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

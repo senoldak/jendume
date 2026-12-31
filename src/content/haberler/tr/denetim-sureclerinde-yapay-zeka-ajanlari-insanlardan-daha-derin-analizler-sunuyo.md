@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Denetim süreçlerinde yapay zekâ ajanları insanlardan daha derin analizler sunuyor"
+title: "Denetim Süreçlerinde Yapay Zekâ Ajanları İnsanlardan Daha Derin Analizler Sunuyor"
 description: "KPMG, bir denetim sürecinde 100'den fazla yapay zekâ ajanını kullanarak geleneksel ekiplerle paralel bir çalışma yürüttü."
 category: ekonomi
 date: 2026-11-18T19:50:53.615Z

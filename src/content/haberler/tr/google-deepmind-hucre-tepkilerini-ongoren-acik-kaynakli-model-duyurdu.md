@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind hücre tepkilerini öngören açık kaynaklı model duyurdu"
+title: "Google DeepMind Hücre Tepkilerini Öngören Açık Kaynaklı Model Duyurdu"
 description: "Google DeepMind, ilaçların ve genetik müdahalelerin hücreler üzerindeki etkilerini önceden tahmin eden CellGemma modelini erişime açtı."
 category: bilim
 date: 2026-12-02T07:50:58.595Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind Gemini Robotics 2.5 ile robotların el becerisini artırıyor"
+title: "Google DeepMind Gemini Robotics 2.5 ile Robotların el Becerisini Artırıyor"
 description: "Google DeepMind, robotların karmaşık fiziksel görevleri yerine getirmesini sağlayan Gemini Robotics 2.5 platformunu ve yeni güvenlik standartlarını duyurdu."
 category: teknoloji
 date: 2026-11-10T15:50:54.454Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic hisseleri şifreleme iddialarıyla tırmanışa geçti"
+title: "Anthropic Hisseleri Şifreleme İddialarıyla Tırmanışa Geçti"
 description: "Anthropic hisseleri, şirketin yapay zekâ destekli şifreleme alanında çığır açıcı bir gelişme duyuracağına dair söylentilerle birlikte yükselişe geçti."
 category: ekonomi
 date: 2026-11-30T21:50:50.425Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Turkey launches 50 percent grant support for humanoid robot projects"
+title: "Turkey Launches 50 Percent Grant Support for Humanoid Robot Projects"
 description: "The Ministry of Industry and Technology has launched a new R&D call providing a 50 percent grant for humanoid robots and critical components."
 category: teknoloji
 date: 2026-11-24T03:50:48.950Z

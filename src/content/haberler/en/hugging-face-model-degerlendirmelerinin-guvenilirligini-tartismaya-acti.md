@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hugging Face questions the reliability of AI evaluation methods"
+title: "Hugging Face Questions the Reliability of AI Evaluation Methods"
 description: "Hugging Face chief policy officer Irene Solaiman stated that AI model benchmarking is still maturing and lacks a consistent scientific approach."
 category: perspektif
 date: 2026-10-20T03:50:55.572Z

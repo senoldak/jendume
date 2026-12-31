@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Görme yetisini geri kazandıran çip ilk Stargardt hastasına takıldı"
+title: "Görme Yetisini Geri Kazandıran Çip İlk Stargardt Hastasına Takıldı"
 description: "Science Corporation, görme kaybına yol açan kalıtsal Stargardt hastalığı tedavisinde PRIMA adlı çipini ilk kez bir hastaya başarıyla uyguladı."
 category: bilim
 date: 2026-10-14T00:50:25.740Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yunusların iletişim dili yapay zekâ ile çözülmeye çalışılıyor"
+title: "Yunusların İletişim Dili Yapay Zekâ ile Çözülmeye Çalışılıyor"
 description: "Deniz memelilerinin karmaşık sesleri, yapay zekâ algoritmaları sayesinde anlamlandırılmaya çalışılıyor."
 category: bilim
 date: 2026-11-05T13:50:50.475Z

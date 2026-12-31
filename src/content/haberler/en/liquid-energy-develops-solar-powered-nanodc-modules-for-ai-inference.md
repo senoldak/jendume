@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Liquid Energy develops solar-powered NanoDC modules for AI inference"
+title: "Liquid Energy Develops Solar-Powered NanoDC Modules for AI Inference"
 description: "Liquid Energy has unveiled solar-powered, off-grid NanoDC modules designed specifically for AI inference workloads."
 category: teknoloji
 date: 2026-11-06T07:50:49.694Z

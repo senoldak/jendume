@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave gelirini artırdı ve yapay zekâ altyapı talebinin güçlü kaldığını açıkladı"
+title: "CoreWeave Gelirini Artırdı ve Yapay Zekâ Altyapı Talebinin Güçlü Kaldığını Açıkladı"
 description: "CoreWeave, beklentileri aşan üç aylık gelir açıklayarak 2026 yılı beklentilerini yukarı yönlü revize etti ve yapay zekâ altyapısına olan talebin güçlü seyrettiğini gösterdi."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

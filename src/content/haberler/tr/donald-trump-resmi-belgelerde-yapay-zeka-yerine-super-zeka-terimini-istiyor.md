@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Donald Trump resmi belgelerde yapay zekâ yerine süper zekâ terimini istiyor"
+title: "Donald Trump Resmi Belgelerde Yapay Zekâ Yerine Süper Zekâ Terimini İstiyor"
 description: "ABD Başkanı Donald Trump, resmi belgelerde yapay zekâ teriminin yerine süper zekâ ifadesinin kullanılmasını zorunlu hale getirmeyi amaçlıyor."
 category: dunya
 date: 2026-10-28T09:51:33.510Z

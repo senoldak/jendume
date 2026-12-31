@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla aims to begin Cybercab sales by the end of the year"
+title: "Tesla Aims to Begin Cybercab Sales by the End of the Year"
 description: "Tesla plans to start selling its steering-wheel-free and pedal-free autonomous vehicle, the Cybercab, by the end of the year."
 category: teknoloji
 date: 2026-10-22T05:50:54.282Z

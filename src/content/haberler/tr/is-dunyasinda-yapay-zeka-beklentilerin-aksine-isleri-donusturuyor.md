@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş dünyasında yapay zekâ beklentilerin aksine işleri dönüştürüyor"
+title: "İş Dünyasında Yapay Zekâ Beklentilerin Aksine İşleri Dönüştürüyor"
 description: "Yapay zekânın 2026 yılındaki etkisi, kitlesel iş kayıplarından ziyade çalışma biçimlerinin kökten değişmesiyle sonuçlandı."
 category: perspektif
 date: 2026-12-22T15:51:06.328Z

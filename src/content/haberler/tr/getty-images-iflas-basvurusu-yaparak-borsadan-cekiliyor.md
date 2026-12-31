@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Getty Images iflas başvurusu yaparak borsadan çekiliyor"
+title: "Getty Images İflas Başvurusu Yaparak Borsadan Çekiliyor"
 description: "Yapay zekâ araçlarının görsel üretimindeki yükselişi stok fotoğraf devini zor durumda bıraktı. Getty Images iflas başvurusu yaparak yeniden yapılaşma sürecine giriyor."
 category: ekonomi
 date: 2026-10-23T17:51:01.150Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Human-like artificial intelligence is still not perceived as conscious"
+title: "Human-like Artificial Intelligence Is Still Not Perceived as Conscious"
 description: "A new study from Ludwig Maximilian University shows that people are reluctant to attribute consciousness to artificial intelligence, even when machines behave exactly like humans."
 category: perspektif
 date: 2026-10-14T06:50:24.996Z

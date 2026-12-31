@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş dünyasında yapay zekâ kullanımı çalışanların beceri gelişimini tehdit ediyor"
+title: "İş Dünyasında Yapay Zekâ Kullanımı Çalışanların Beceri Gelişimini Tehdit Ediyor"
 description: "Yeni bir araştırma, şirketlerin yapay zekâya geçiş sürecinde uzun vadeli stratejilerden ziyade kısa vadeli verimliliğe odaklandığını ve bunun çalışanların yetenek gelişimini olumsuz etkilediğini ortaya koyuyor."
 category: ekonomi
 date: 2026-11-17T11:51:04.290Z

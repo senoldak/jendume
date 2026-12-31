@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robbyant raises 840 million dollars for robotic AI models"
+title: "Robbyant Raises 840 Million Dollars for Robotic AI Models"
 description: "The robotic AI startup Robbyant, founded by Ant Group, has secured funding to develop and commercialize its foundational models."
 category: ekonomi
 date: 2026-12-29T11:50:58.414Z

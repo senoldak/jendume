@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "METR, yapay zekâ geliştiricileri için yeni şeffaflık önerisi sundu"
+title: "METR, Yapay Zekâ Geliştiricileri İçin Yeni Şeffaflık Önerisi Sundu"
 description: "Araştırma kuruluşu METR, öncü yapay zekâ geliştiricilerinin iç denetim ve kontrol riskleri konusunda kamuoyunu daha iyi bilgilendirmesi için somut bir öneri yayınladı."
 category: perspektif
 date: 2026-10-17T03:50:54.401Z

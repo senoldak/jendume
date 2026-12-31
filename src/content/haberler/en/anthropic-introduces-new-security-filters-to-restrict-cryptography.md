@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic introduces new security filters to restrict cryptography research"
+title: "Anthropic Introduces New Security Filters to Restrict Cryptography Research"
 description: "New restrictions on AI models following the discovery of encryption flaws are raising concerns about the future of independent cybersecurity research."
 category: perspektif
 date: 2026-12-14T15:50:50.912Z

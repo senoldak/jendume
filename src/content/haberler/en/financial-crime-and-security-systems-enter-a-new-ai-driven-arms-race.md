@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Financial crime and security systems enter a new AI-driven arms race"
+title: "Financial Crime and Security Systems Enter a New AI-Driven Arms Race"
 description: "Both fraudsters and security teams are weaponizing AI in finance; the competitive edge now lies in data and collaboration rather than just the model itself."
 category: perspektif
 date: 2026-12-08T21:50:53.808Z

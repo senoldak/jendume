@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "StitchStudio raises $8 million to automate insurance paperwork with AI agents"
+title: "StitchStudio Raises $8 Million to Automate Insurance Paperwork with AI Agents"
 description: "StitchStudio, which builds AI-powered autonomous agents for insurance carriers, has secured new funding to scale its operations and product offerings."
 category: ekonomi
 date: 2026-11-11T17:50:49.675Z

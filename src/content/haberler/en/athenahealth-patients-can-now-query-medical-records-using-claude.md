@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Athenahealth patients can now query medical records using Claude"
+title: "Athenahealth Patients Can Now Query Medical Records Using Claude"
 description: "A major US healthcare technology provider has partnered with Anthropic to allow patients to query their medical records using the Claude AI model."
 category: yapay-zeka
 date: 2026-11-02T19:51:01.794Z

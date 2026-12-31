@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Omen AI acquires Aquatic Labs to enhance data center cooling systems"
+title: "Omen AI Acquires Aquatic Labs to Enhance Data Center Cooling Systems"
 description: "Omen AI, a developer of cooling fluid monitoring for AI data centers, has acquired ocean sensor specialist Aquatic Labs for $16 million."
 category: teknoloji
 date: 2026-11-04T19:50:54.161Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GridAI acquires natural gas producer to power AI data centers"
+title: "GridAI Acquires Natural Gas Producer to Power AI Data Centers"
 description: "GridAI Technologies has agreed to acquire Wyoming-based natural gas producer Pronghorn Resources to secure energy for its AI data centers."
 category: ekonomi
 date: 2026-11-13T17:50:54.274Z

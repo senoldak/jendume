@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kawasaki CEO questions the value of humanoids in mass production"
+title: "Kawasaki CEO Questions the Value of Humanoids in Mass Production"
 description: "Kawasaki Heavy Industries CEO Yasuhiko Hashimoto argues that specialized industrial robots outperform multi-purpose humanoids on mass production lines."
 category: teknoloji
 date: 2026-12-28T13:51:13.844Z

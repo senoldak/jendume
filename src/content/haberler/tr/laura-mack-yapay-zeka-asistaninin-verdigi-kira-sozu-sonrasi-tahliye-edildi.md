@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Laura Mack, yapay zekâ asistanının verdiği kira sözü sonrası tahliye edildi"
+title: "Laura Mack, Yapay Zekâ Asistanının Verdiği Kira Sözü Sonrası Tahliye Edildi"
 description: "Kuzey Karolina'da bir kiracı, mülk yönetiminin yapay zekâ asistanının verdiği süre uzatımına rağmen tahliye edildi. Yaşanan olay, yapay zekânın ticari sözleşmelerdeki sorumluluğu ve yasal bağlayıcılığı tartışmalarını alevlendirdi."
 category: perspektif
 date: 2026-11-25T05:50:52.498Z

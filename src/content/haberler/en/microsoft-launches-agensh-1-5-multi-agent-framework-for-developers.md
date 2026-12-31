@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft launches Agensh 1.5 multi-agent framework for developers"
+title: "Microsoft Launches Agensh 1.5 Multi-Agent Framework for Developers"
 description: "Microsoft Research introduced Agensh 1.5, an open-source framework that manages teams of coding agents without requiring a lead orchestrator."
 category: teknoloji
 date: 2026-12-24T15:50:55.482Z

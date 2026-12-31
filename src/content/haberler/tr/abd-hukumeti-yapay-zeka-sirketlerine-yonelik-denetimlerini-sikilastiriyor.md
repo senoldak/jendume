@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD hükümeti yapay zekâ şirketlerine yönelik denetimlerini sıkılaştırıyor"
+title: "ABD Hükümeti Yapay Zekâ Şirketlerine Yönelik Denetimlerini Sıkılaştırıyor"
 description: "Yapay zekâ şirketlerinin yarattığı güvenlik endişeleri ve şirket liderlerinin kongre sorgulamaları, ABD'de yeni yasal düzenlemelerin kapısını aralıyor."
 category: dunya
 date: 2026-12-08T17:50:53.505Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Agile Robots reaches $8.5 billion valuation with SoftBank-led funding round"
+title: "Agile Robots Reaches $8.5 Billion Valuation with SoftBank-Led Funding Round"
 description: "Munich-based robotics firm Agile Robots has secured $500 million in new funding to expand its humanoid robot production and global operations."
 category: ekonomi
 date: 2026-11-12T09:50:49.333Z

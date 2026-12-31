@@ -5,7 +5,7 @@ lang: en
 esId: "yapay-zeka-genc-istihdami-genc-payi"
 kjede: {"runder":{"arastirma":1,"ceviri":1,"dil":1,"grafik":1,"redaksiyon":2,"yazim":1},"kontrollert":250,"hentet":0}
 uretim: yazi-isleri
-title: "AI and youth jobs: the share can fall while the headcount holds"
+title: "AI and Youth Jobs: The Share Can Fall While the Headcount Holds"
 description: "In South Korean data, the falling youth share in AI-exposed occupations comes from growth among 35–54-year-olds. In the US, about 38% of the drop in the relative employment of young workers comes from a rise in the older group, and that estimate is highly uncertain."
 category: ekonomi
 why_matters: "The youth share is a ratio, and it can fall without young people losing their jobs. Unless we know which age group is behind the fall, the ratio cannot be read as evidence that AI is putting young people out of work."
@@ -20,7 +20,7 @@ A falling youth share in occupations exposed to artificial intelligence (AI) doe
 
 Dividing the number of young workers by the total of young and older workers gives the youth share, so it falls when the young become fewer and also when the older group grows. A similar distinction can be drawn between [the numerator and denominator of the old-age dependency ratio](/en/news/the-old-age-dependency-ratio-rose-from-10-9-to-15-4-over-2000-2023-the-numerator/).
 
-## In South Korea, the fall comes from the older group
+## In South Korea, the Fall Comes from the Older Group
 
 Drawing on the country's Local Area Labor Force Survey, the South Korean study covers 163 occupations. Its authors compare 20–29-year-old wage workers with 35–54-year-olds, leaving out the 30–34-year-olds in between.
 
@@ -44,7 +44,7 @@ When the period or the method changes, the older group's contribution remains la
 
 For the last row, the authors note that the difference between the two contributions is not statistically distinguishable.
 
-## Two occupations, two reasons for a falling youth share
+## Two Occupations, Two Reasons for a Falling Youth Share
 
 Software and accounting show what the ratio hides. Among computer systems and software professionals, the number of 20–29-year-old workers rose from an average of 91.4 thousand in 2021–2022 to 98.5 thousand in 2024–2026. That is an increase of 7.8%, but the number of 35–54-year-olds grew by 28.5%, from 186.2 thousand to 239.2 thousand, and so the youth share fell from 32.9% to 29.2%.
 
@@ -57,7 +57,7 @@ Anyone looking at the share sees a change in the same direction in both occupati
 
 Nationwide, the number of young wage workers also declined, from 3.48 million in the first half of 2023 to 3.08 million in the first half of 2026. Over the course of that 11.5% fall, the population of the same age shrank by 9.9%; these totals are not broken down by occupation.
 
-## Older workers have overtaken the young in education
+## Older Workers Have Overtaken the Young in Education
 
 According to the preprint's authors, changes in the older group's educational profile can affect how a falling youth share is interpreted. In 2016, qualifications at associate degree level or above were more common among the young: 59.6% of 20–29-year-old wage workers held one, against 52.5% of 35–54-year-olds. By 2026 the order had reversed, with 63.4% among young workers and 71.0% in the older group.
 
@@ -66,7 +66,7 @@ According to the preprint's authors, changes in the older group's educational pr
 
 In one calculation, the authors hold the probabilities of working in each occupation at their 2018–2019 level and change only the population's mix of sex, age and education. This reproduces 54.4% of the decline in the youth share, with an interval from 37.2% to 92.3%. Adding teleworkability lowers the figure to 36.6%. When education is taken out and only sex and age are left, the expected change is a rise of 0.1 points instead of a fall.
 
-## In the US, the relative employment of young workers is also declining
+## In the US, the Relative Employment of Young Workers Is Also Declining
 
 A different measure is used in the US study, which is based on files from the Current Population Survey (CPS), a monthly household survey, for January 2015 to October 2026. The study sorts occupations into five bands by exposure. For each age group it then divides employment in the two most exposed bands by employment in the other three, and compares the ratio for 22–25-year-olds with the ratio for 35–49-year-olds.
 
@@ -79,7 +79,7 @@ Employment levels show the same split. On an index that sets the quarter ending 
 
 Results also depend on the age group and period being compared. With 50–64-year-olds as the comparison group, the estimate is −5.0% and its interval includes zero. Among the annual periods, the only one whose interval excludes zero is December 2025 to October 2026, with an estimate of −12.1%.
 
-## What it shows, and what it does not
+## What It Shows, and What It Does Not
 
 Both preprints measure how workers are distributed across age groups and occupations; neither measures hiring. The South Korean data, which count existing workers, also do not show how much the number of young workers would have grown under other conditions, and the authors write that the intervals do not rule out a modest decline for the young.
 

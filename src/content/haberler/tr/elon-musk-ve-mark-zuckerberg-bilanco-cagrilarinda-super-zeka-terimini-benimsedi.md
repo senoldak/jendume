@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elon Musk ve Mark Zuckerberg bilanço çağrılarında süper zeka terimini benimsedi"
+title: "Elon Musk ve Mark Zuckerberg Bilanço Çağrılarında Süper Zeka Terimini Benimsedi"
 description: "Elon Musk ve Mark Zuckerberg, resmi kararların ardından çeyrek dönem kazanç açıklamalarında yapay zekâ yerine süper zeka ifadesine yer verdi."
 category: dunya
 date: 2026-10-30T11:51:34.759Z

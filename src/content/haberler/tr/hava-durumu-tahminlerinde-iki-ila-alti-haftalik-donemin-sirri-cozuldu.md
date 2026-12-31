@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hava durumu tahminlerinde iki ila altı haftalık dönemin sırrı çözüldü"
+title: "Hava Durumu Tahminlerinde İki İla Altı Haftalık Dönemin Sırrı Çözüldü"
 description: "Araştırmacılar, mevcut hava durumu tahmin modellerindeki hataları düzelten ve iki ila altı haftalık öngörü doğruluğunu iki katına çıkaran yeni bir yapay zekâ tekniği geliştirdi."
 category: bilim
 date: 2026-10-14T16:51:03.626Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Y Combinator and Olam Labs test 50 AI agents in Minecraft survival worlds"
+title: "Y Combinator and Olam Labs Test 50 AI Agents in Minecraft Survival Worlds"
 description: "Researchers tested large AI agent swarms in Minecraft and Mindustry, observing unexpected bureaucratic behaviors and fierce competitive strategies."
 category: yapay-zeka
 date: 2026-11-02T15:51:02.238Z

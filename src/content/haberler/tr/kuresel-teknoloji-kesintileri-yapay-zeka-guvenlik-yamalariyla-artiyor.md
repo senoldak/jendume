@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Küresel teknoloji kesintileri yapay zekâ güvenlik yamalarıyla artıyor"
+title: "Küresel Teknoloji Kesintileri Yapay Zekâ Güvenlik Yamalarıyla Artıyor"
 description: "Yapay zekâ araçlarının yazılımlardaki açıkları hızla tespit etmesiyle başlayan acil güncelleme dalgası, küresel altyapıda ardı ardına teknik kesintilere yol açıyor."
 category: teknoloji
 date: 2026-11-19T11:50:52.244Z

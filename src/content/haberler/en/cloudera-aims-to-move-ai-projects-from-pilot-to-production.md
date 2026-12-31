@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudera aims to move AI projects from pilot to production"
+title: "Cloudera Aims to Move AI Projects from Pilot to Production"
 description: "Enterprises are shifting their focus from experimenting with AI to generating measurable business results."
 category: ekonomi
 date: 2026-10-30T13:51:58.733Z

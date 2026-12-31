@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PayPal, yapay zekâ araçlarını yönetmek için yeni bir ağ geçidi kurdu"
+title: "PayPal, Yapay Zekâ Araçlarını Yönetmek İçin Yeni Bir Ağ Geçidi Kurdu"
 description: "Şirket, kurum içi yapay zekâ sistemlerini daha verimli hale getirmek için 200'e yakın sunucuyu ve binlerce aracı tek bir merkezde birleştiren yeni bir protokol geliştirdi."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

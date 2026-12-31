@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic adds spreadsheet and video assistant tools to Claude"
+title: "Anthropic Adds Spreadsheet and Video Assistant Tools to Claude"
 description: "Anthropic is transforming its Claude model from a chatbot into a comprehensive workspace platform by introducing new office tools."
 category: teknoloji
 date: 2026-11-10T17:50:51.161Z

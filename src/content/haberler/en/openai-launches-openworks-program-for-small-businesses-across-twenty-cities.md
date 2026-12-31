@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI launches OpenWorks program for small businesses across twenty cities"
+title: "OpenAI Launches OpenWorks Program for Small Businesses Across Twenty Cities"
 description: "OpenAI has introduced the OpenWorks pilot program, offering free AI consulting and a three-month ChatGPT Business subscription to small businesses across twenty US cities."
 category: ekonomi
 date: 2026-11-26T13:50:51.299Z

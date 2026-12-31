@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LG, iki bacaklı insansı robotu CLOiD ile evlere girmeye hazırlanıyor"
+title: "LG, İki Bacaklı İnsansı Robotu CLOiD ile Evlere Girmeye Hazırlanıyor"
 description: "LG, tekerlekli robot tasarımlarını geride bırakarak geliştirdiği yeni iki bacaklı insansı robotunu CES 2027 fuarında sergileyecek."
 category: teknoloji
 date: 2026-12-03T13:50:52.747Z

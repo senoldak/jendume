@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Newport sakinleri yapay zekâ veri merkezlerine karşı mücadele ediyor"
+title: "Newport Sakinleri Yapay Zekâ Veri Merkezlerine Karşı Mücadele Ediyor"
 description: "Yapay zekâ modellerinin enerji ihtiyacını karşılamak için kurulan dev veri merkezleri, Galler'in Newport şehrinde yerel halk ile teknoloji devlerini karşı karşıya getirdi."
 category: teknoloji
 date: 2026-10-24T11:50:59.819Z

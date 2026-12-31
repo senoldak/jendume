@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uber, yapay zekâ ajanlarının becerilerini test etmek için yeni bir yöntem geliştirdi"
+title: "Uber, Yapay Zekâ Ajanlarının Becerilerini Test Etmek İçin Yeni Bir Yöntem Geliştirdi"
 description: "Şirket, yapay zekâ ajanlarının görev başarısını artırmak için kullandığı becerileri izole ortamlarda test ederek verimliliği ölçüyor."
 category: teknoloji
 date: 2026-12-09T11:50:54.108Z

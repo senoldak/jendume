@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Discovery Loop raises $1.2 billion seed round to automate scientific research"
+title: "Discovery Loop Raises $1.2 Billion Seed Round to Automate Scientific Research"
 description: "Founded by former Google AI leaders, Discovery Loop has secured a massive seed round to build AI agents capable of automating scientific experiments and engineering research."
 category: ekonomi
 date: 2026-12-02T17:50:59.325Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Promise Robotics, konut üretimini otomatikleştirmek için 40 milyon Kanada doları yatırım aldı"
+title: "Promise Robotics, Konut Üretimini Otomatikleştirmek İçin 40 Milyon Kanada Doları Yatırım Aldı"
 description: "Robotik fabrikalarla konut parçaları üreten girişim, Kuzey Amerika'daki üretim ağını genişletmek için yeni bir yatırım turunu tamamladı."
 category: teknoloji
 date: 2026-11-17T19:50:54.012Z

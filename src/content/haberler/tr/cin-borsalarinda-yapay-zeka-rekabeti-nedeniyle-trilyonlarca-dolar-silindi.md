@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin borsalarında yapay zekâ rekabeti nedeniyle trilyonlarca dolar silindi"
+title: "Çin Borsalarında Yapay Zekâ Rekabeti Nedeniyle Trilyonlarca Dolar Silindi"
 description: "Çin’in yapay zekâ sektöründeki küresel yarışta ABD ile mücadelesi sürerken, borsalar milyarlarca dolar kaybetti. Karlılık sorunları ve batı ülkelerinin kısıtlamaları piyasalarda endişe yaratıyor."
 category: ekonomi
 date: 2026-10-27T05:51:02.005Z

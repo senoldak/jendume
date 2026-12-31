@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Salesforce launches Missionforce Foundry for secure government AI"
+title: "Salesforce Launches Missionforce Foundry for Secure Government AI"
 description: "Salesforce has introduced Missionforce Foundry, a sovereign AI platform designed for government agencies and highly regulated organizations to build custom AI agents securely."
 category: teknoloji
 date: 2026-12-01T13:50:56.124Z

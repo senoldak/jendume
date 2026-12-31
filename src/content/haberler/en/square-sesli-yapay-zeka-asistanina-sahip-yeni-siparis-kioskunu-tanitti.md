@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Square launches new ordering kiosk featuring conversational AI"
+title: "Square Launches New Ordering Kiosk Featuring Conversational AI"
 description: "Square is introducing a new hardware kiosk equipped with a conversational voice layer, allowing customers to place orders and ask questions using natural speech."
 category: teknoloji
 date: 2026-10-14T18:50:57.817Z

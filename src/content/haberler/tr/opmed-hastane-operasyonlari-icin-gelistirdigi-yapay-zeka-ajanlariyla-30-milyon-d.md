@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Opmed hastane operasyonları için geliştirdiği yapay zekâ ajanlarıyla 30 milyon dolar yatırım aldı"
+title: "Opmed Hastane Operasyonları İçin Geliştirdiği Yapay Zekâ Ajanlarıyla 30 Milyon Dolar Yatırım Aldı"
 description: "Boston merkezli sağlık teknolojileri girişimi Opmed, hastane ameliyathane süreçlerini ve kaynak planlamasını otonom yapay zekâ ajanlarıyla yönetmek üzere 30 milyon dolar B serisi yatırım topladı."
 category: bilim
 date: 2026-12-08T15:50:58.437Z

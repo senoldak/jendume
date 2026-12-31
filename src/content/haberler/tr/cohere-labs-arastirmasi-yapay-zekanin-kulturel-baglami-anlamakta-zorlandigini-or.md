@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cohere Labs araştırması yapay zekânın kültürel bağlamı anlamakta zorlandığını ortaya koydu"
+title: "Cohere Labs Araştırması Yapay Zekânın Kültürel Bağlamı Anlamakta Zorlandığını Ortaya Koydu"
 description: "Cohere Labs tarafından geliştirilen yeni bir test, yapay zekâ modellerinin kültürel bulmacaları çözmekte ve yerel bağlamları kavramakta yetersiz kaldığını gösterdi."
 category: perspektif
 date: 2026-10-21T17:50:58.201Z

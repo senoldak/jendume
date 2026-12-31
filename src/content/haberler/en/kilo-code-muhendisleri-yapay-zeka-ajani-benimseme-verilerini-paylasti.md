@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kilo Code engineers share developer AI agent adoption data"
+title: "Kilo Code Engineers Share Developer AI Agent Adoption Data"
 description: "Brendan O'Leary from Kilo Code analyzed massive token usage data to reveal how developers actually adopt AI agents and why trust matters more than benchmarks."
 category: teknoloji
 date: 2026-10-17T05:50:56.104Z

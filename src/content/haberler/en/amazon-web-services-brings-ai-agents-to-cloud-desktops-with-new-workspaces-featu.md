@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Web Services brings AI agents to cloud desktops with new WorkSpaces features"
+title: "Amazon Web Services Brings AI Agents to Cloud Desktops with New WorkSpaces Features"
 description: "Amazon Web Services announced new capabilities for its cloud desktop service, WorkSpaces, allowing companies to govern and run AI agents securely within existing IT policies."
 category: teknoloji
 date: 2026-11-30T21:50:50.425Z

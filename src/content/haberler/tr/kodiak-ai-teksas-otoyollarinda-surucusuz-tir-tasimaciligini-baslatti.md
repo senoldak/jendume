@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kodiak AI, Teksas otoyollarında sürücüsüz tır taşımacılığını başlattı"
+title: "Kodiak AI, Teksas Otoyollarında Sürücüsüz Tır Taşımacılığını Başlattı"
 description: "Kodiak AI, Teksas'ta kabininde güvenlik operatörü bulunmayan tamamen otonom tırlarla ticari taşımacılığa başladı. Şirket, Dallas ve Houston arasında Ikea için lojistik hizmeti sunuyor."
 category: teknoloji
 date: 2026-12-18T21:50:50.163Z

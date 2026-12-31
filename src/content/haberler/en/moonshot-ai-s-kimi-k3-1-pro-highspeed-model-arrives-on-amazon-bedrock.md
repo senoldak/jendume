@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Moonshot AI’s Kimi K3.1 Pro Highspeed model arrives on Amazon Bedrock"
+title: "Moonshot AI’s Kimi K3.1 Pro Highspeed Model Arrives on Amazon Bedrock"
 description: "Amazon Web Services has integrated the high-speed AI model developed by Moonshot AI into its platform."
 category: yapay-zeka
 date: 2026-11-11T03:50:50.939Z

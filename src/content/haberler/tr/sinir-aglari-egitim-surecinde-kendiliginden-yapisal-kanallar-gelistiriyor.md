@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sinir ağları eğitim sürecinde kendiliğinden yapısal kanallar geliştiriyor"
+title: "Sinir Ağları Eğitim Sürecinde Kendiliğinden Yapısal Kanallar Geliştiriyor"
 description: "Ludwig Maximilian Üniversitesi'nden araştırmacılar, yapay sinir ağlarının eğitim sırasında veriden bağımsız olarak kendi içlerinde düzenli yapılar oluşturduğunu keşfetti."
 category: bilim
 date: 2026-12-09T21:50:49.330Z

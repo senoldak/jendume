@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic faces safety criticism ahead of major IPO"
+title: "Anthropic Faces Safety Criticism Ahead of Major IPO"
 description: "A coalition of Nobel laureates and tech leaders has signed a statement labeling Anthropic an unsafe AI company just before its public market debut."
 category: perspektif
 date: 2026-11-19T13:50:53.683Z

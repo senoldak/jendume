@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Seoul Ulusal Üniversitesi yapay zekâ veri trafiğini ve gecikmeleri azaltan sistemler geliştirdi"
+title: "Seoul Ulusal Üniversitesi Yapay Zekâ Veri Trafiğini ve Gecikmeleri Azaltan Sistemler Geliştirdi"
 description: "Araştırmacılar, akıllı cihazlarda yapay zekâ analizleri için gereken veri miktarını düşüren TACToC ve uygulama geçişlerindeki bekleme süresini kısaltan mzCache teknolojilerini tanıttı."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

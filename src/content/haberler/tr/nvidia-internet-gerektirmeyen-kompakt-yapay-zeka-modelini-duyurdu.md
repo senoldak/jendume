@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia internet gerektirmeyen kompakt yapay zekâ modelini duyurdu"
+title: "Nvidia İnternet Gerektirmeyen Kompakt Yapay Zekâ Modelini Duyurdu"
 description: "Nvidia, telefonlar ve küçük cihazlar için tasarlanan, internet bağlantısı olmadan çalışabilen yeni açık yapay zekâ modeli Nemotron 3.5 Bolt E4B'yi yayımladı."
 category: teknoloji
 date: 2026-10-25T09:50:58.211Z

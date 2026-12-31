@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Moonshot AI’ın Kimi K3.1 Pro Highspeed modeli Amazon Bedrock’a eklendi"
+title: "Moonshot AI’ın Kimi K3.1 Pro Highspeed Modeli Amazon Bedrock’a Eklendi"
 description: "Amazon Web Services, Moonshot AI tarafından geliştirilen yüksek hızlı yapay zekâ modelini platformuna entegre etti."
 category: yapay-zeka
 date: 2026-11-11T03:50:50.939Z

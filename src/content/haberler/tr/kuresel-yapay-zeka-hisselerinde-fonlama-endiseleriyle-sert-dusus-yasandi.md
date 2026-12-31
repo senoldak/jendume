@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Küresel yapay zekâ hisselerinde fonlama endişeleriyle sert düşüş yaşandı"
+title: "Küresel Yapay Zekâ Hisselerinde Fonlama Endişeleriyle Sert Düşüş Yaşandı"
 description: "Yapay zekâ ve yarı iletken hisseleri, artan borçlanma maliyetleri ve finansman endişeleriyle bir haftada 1 trilyon dolardan fazla değer kaybetti."
 category: ekonomi
 date: 2026-10-17T03:50:54.401Z

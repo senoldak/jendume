@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Airbnb is developing an AI travel agent for planning and booking"
+title: "Airbnb Is Developing an AI Travel Agent for Planning and Booking"
 description: "Airbnb announced plans to roll out a specialized AI travel agent in the first half of 2027 to assist users with trip planning, booking, and support."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

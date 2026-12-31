@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft introduces new decision-scoring model focused on fast choices"
+title: "Microsoft Introduces New Decision-Scoring Model Focused on Fast Choices"
 description: "Microsoft has released Microsoft-Decision-1, a specialized model designed to return calibrated probabilities for fixed options instead of generating general text."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

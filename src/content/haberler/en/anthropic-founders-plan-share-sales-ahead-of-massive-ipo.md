@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic founders plan share sales ahead of massive IPO"
+title: "Anthropic Founders Plan Share Sales Ahead of Massive IPO"
 description: "AI company Anthropic has disclosed share sale plans for its seven co-founders as it moves toward an IPO. The company is eyeing a potential valuation of $1.4 trillion."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Anthropic veri merkezi projeleri gecikmelerle karşılaşıyor"
+title: "OpenAI ve Anthropic Veri Merkezi Projeleri Gecikmelerle Karşılaşıyor"
 description: "Yapay zeka veri merkezlerinin inşası, artan maliyetler ve enerji engelleri nedeniyle yavaşlıyor."
 category: ekonomi
 date: 2026-10-20T03:50:55.572Z

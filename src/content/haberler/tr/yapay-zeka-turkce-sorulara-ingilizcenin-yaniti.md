@@ -5,7 +5,7 @@ lang: tr
 esId: "ai-models-sometimes-give-the-english-answer-to-turkish-questions"
 kjede: {"runder":{"ceviri":1},"kontrollert":213,"hentet":0}
 uretim: yazi-isleri
-title: "Yapay zekâ Türkçe sorulara bazen İngilizcenin yanıtını veriyor"
+title: "Yapay Zekâ Türkçe Sorulara Bazen İngilizcenin Yanıtını Veriyor"
 description: "Doğru yanıtı dile göre değişen olgularda modellerin Türkçe sorulara İngilizcenin yanıtını verme payı, dil soruda açıkça belirtilince %24,3'ten %9,9'a iniyor. Karışma en çok film adlarında görülüyor."
 category: yapay-zeka
 why_matters: "Akıcı bir Türkçe yanıt, içindeki bilginin de Türkçeye ait olduğunu göstermiyor. Ön baskının ek tabloları, İngilizceden gelen yanıtı öteki yanlışlardan ayırarak bu farkı ölçülebilir kılıyor."
@@ -20,7 +20,7 @@ Doğru yanıtı dile göre değişen bir olgu Türkçe sorulduğunda, büyük di
 
 Yazarlar 14 modeli bir ölçüt kümesiyle (benchmark), yani her modele aynı soruların sorulduğu ortak bir sınavla karşılaştırıyor. Kümede Almanca, Fransızca, Hintçe ve Türkçenin her biri İngilizceyle eşleniyor ve her dil için 66 olgu bulunuyor. Türkçedeki 52 olguda doğru yanıtı dilin kendisi belirliyor: film adları, atasözleri, hayvan sesleri gibi. Kalan 14 olgu, ölçü birimi ve takvim gibi ülkeden ülkeye değişen standartlardan oluşuyor. Her soru her modele 3 kez sorulmuş, toplam 96.768 yanıt otomatik puanlanmış; insan eliyle işaretlenen 239 yanıtta otomatik puanlama insan değerlendirmesiyle %95,8 oranında uyuşuyor.
 
-## Dili belirtmek karışmayı azaltıyor, doğruyu o kadar artırmıyor
+## Dili Belirtmek Karışmayı Azaltıyor, Doğruyu O Kadar Artırmıyor
 
 Makale her yanıtı üç gruptan birine ayırıyor: doğru yanıt, öteki dilin yanıtı ve ikisine de uymayan öteki hatalar. Öteki dilin yanıtını vermeye dil karışması deniyor; örneğin bir filmin Türkçe adı İngilizcesinden farklıysa ve model Türkçe soruya İngilizce adla karşılık veriyorsa, yanıt bu gruba giriyor.
 
@@ -33,7 +33,7 @@ Dil karışması, Türkçe açıkça belirtildiğinde 14,4 puan geriliyor, doğr
 
 Bu ortalamaların arkasında modeller de birbirinden ayrılıyor: dil belirtilmeden sorulan Türkçe sorularda karışma payı modele göre %14,7 ile %32,7 arasında değişiyor. Sınanan 14 modelin 9'u aynı şirketin, OpenAI'ın modeli; dolayısıyla ortalamada bu şirketin modelleri ağır basıyor. Yazarlar bunun etkisini de sınamış: üreticilere eşit ağırlık verildiğinde de yalnız öteki şirketlerin modellerine bakıldığında da örüntülerin korunduğunu bildiriyorlar.
 
-## Karışma en çok film adlarında görülüyor
+## Karışma En Çok Film Adlarında Görülüyor
 
 Karışma, soru türüne göre tek bir ortalamanın göstermediği ölçüde değişiyor. Dil belirtilmeden sorulduğunda modeller Türkçe film sorularının %71,2'sinde İngilizcenin yanıtını veriyor; hayvan seslerinde ise bu pay yalnız %1,2.
 
@@ -56,19 +56,19 @@ Yanıltıcı benzer sözcüklerde dil belirtilince karışma %28,6'dan %34,5'e y
 
 Yazarlar film adlarını, yanıltıcı benzer sözcükleri ve tıp terimlerini dışarıda bırakan bir hesap da yapmış. Yalnız hayvan sesleri, yerelleştirilmiş adlar ve atasözlerinden oluşan bu kümede dil karışması %9,8, ama Türkçe ile İngilizce soru arasındaki doğruluk farkı burada da kapanmıyor: doğru yanıt payı Türkçede %60,4, İngilizcede %86,5.
 
-## Yazarlara göre yerel bilgi çoğu kez var, ama varsayılan yanıt İngilizce
+## Yazarlara Göre Yerel Bilgi Çoğu Kez Var, Ama Varsayılan Yanıt İngilizce
 
 Makalenin yazarlarına göre modeller yerel bilgiyi çoğu kez barındırıyor, ama yönlendirilmedikçe İngilizce merkezli yanıta dönüyor. Dört dilin toplamında İngilizcenin yanıtının verildiği durumların %40,2'si dil belirtilince doğruya dönüyor, %36,9'u ise yine İngilizcenin yanıtında kalıyor.
 
 Doğruluk, Türkçe için doğru olan yanıt açıkça istendiğinde Türkçe soruda %63,6, İngilizce soruda %62,3. İngilizce için doğru olan yanıt istendiğinde ise aynı oranlar %82,4 ve %91,3. Sorunun dili değişse de Türkçeye ait yanıtı bulmak modellere daha zor geliyor.
 
-## Ölçü birimi ve takvimde yön tersine dönüyor
+## Ölçü Birimi ve Takvimde Yön Tersine Dönüyor
 
 Ülkeye göre değişen standartlarda İngilizce sorular ABD standardına göre puanlanıyor; bu puanlama biçimi Türkçe soruyu avantajlı gösteriyor. Türkçe sorulduğunda yanıtların %75,3'ü doğru, dil karışması %1,2. Aynı olgular ülke ya da dil belirtilmeden İngilizce sorulduğunda yanıtların %28,1'i ABD standardıyla, %38,1'i ise Türkçe için beklenen yanıtla eşleşiyor. Yazarlar bunu olgusal hatadan çok, Fahrenhayt yerine santigrat vermek gibi uluslararası ölçülere yönelme olarak yorumluyor.
 
 İngilizce soruda dil ya da ABD açıkça belirtildiğinde ABD standardıyla eşleşen yanıtların payı %68,9'a çıkıyor, Türkçe için beklenen yanıtın payı %2,9'a iniyor. Bu olgularda açık belirtme, Türkçe sorudan çok İngilizce soruda fark yaratıyor: Türkçe soruda doğruluk %75,5 ile neredeyse aynı kalıyor.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 Ölçüt kümesine yalnız yanıtı dile ya da ülkeye göre değişen olgular alınmış. Bu yüzden buradaki paylar, rastgele bir Türkçe sorunun yanlış yanıtlanma olasılığı olarak okunamaz. Ölçülen şey, [yapay zekâ halüsinasyonunun nasıl ölçüldüğü](/tr/haber/yapay-zeka-halusinasyonu-nedir-nasil-olculur/) ya da [token sayısının dile göre nasıl değiştiği](/tr/haber/token-nedir-token-sayisi-dile-gore-degisiyor/) sorularından da ayrı; burada modelin iki dilin doğrusundan hangisini verdiğine bakılıyor.
 

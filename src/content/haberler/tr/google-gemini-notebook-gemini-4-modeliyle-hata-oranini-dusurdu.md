@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini Notebook, Gemini 4 modeliyle hata oranını düşürdü"
+title: "Google Gemini Notebook, Gemini 4 Modeliyle Hata Oranını Düşürdü"
 description: "Google, not asistanı Gemini Notebook'u yeni Gemini 4 modelleriyle güncelledi; sistem artık daha hızlı ve daha az hatalı yanıt veriyor."
 category: yapay-zeka
 date: 2026-12-11T07:50:57.134Z

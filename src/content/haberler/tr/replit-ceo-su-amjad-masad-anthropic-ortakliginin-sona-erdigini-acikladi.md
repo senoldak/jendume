@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Replit CEO'su Amjad Masad, Anthropic ortaklığının sona erdiğini açıkladı"
+title: "Replit CEO'su Amjad Masad, Anthropic Ortaklığının Sona Erdiğini Açıkladı"
 description: "Yapay zekâ kodlama platformu Replit, maliyet, performans ve ortaklık tercihleri doğrultusunda Anthropic ile çalışmayı bıraktığını duyurdu."
 category: teknoloji
 date: 2026-10-16T22:50:54.432Z

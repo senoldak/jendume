@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Together Compiler boosts AI model inference speeds by up to 2.6x"
+title: "Together Compiler Boosts AI Model Inference Speeds by up to 2.6x"
 description: "Together AI has introduced a system that continuously optimizes model performance in real-time as traffic patterns shift."
 category: teknoloji
 date: 2026-11-05T09:50:52.830Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic market cap surpasses $2 trillion for the first time"
+title: "Anthropic Market Cap Surpasses $2 Trillion for the First Time"
 description: "Shares of AI company Anthropic jumped 12%, pushing its market capitalization above $2 trillion."
 category: ekonomi
 date: 2026-12-19T03:50:54.265Z

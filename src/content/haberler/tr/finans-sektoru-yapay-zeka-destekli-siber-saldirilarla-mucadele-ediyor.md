@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Finans sektörü yapay zekâ destekli siber saldırılarla mücadele ediyor"
+title: "Finans Sektörü Yapay Zekâ Destekli Siber Saldırılarla Mücadele Ediyor"
 description: "Bankalar ve finans kuruluşları, insan müdahalesi olmadan gerçekleştirilen gelişmiş yapay zekâ saldırılarına karşı savunma bütçelerini artırıyor."
 category: teknoloji
 date: 2026-12-18T19:51:19.476Z

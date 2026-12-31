@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European workforce AI adoption lags behind United States at twenty five percent"
+title: "European Workforce AI Adoption Lags Behind United States at Twenty Five Percent"
 description: "Only twenty five percent of EU workers use artificial intelligence for work compared to forty three percent in the US, highlighting an organizational change gap."
 category: perspektif
 date: 2026-11-22T11:50:54.272Z

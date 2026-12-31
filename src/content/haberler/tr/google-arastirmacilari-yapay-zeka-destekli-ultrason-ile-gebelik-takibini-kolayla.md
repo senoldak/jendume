@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google araştırmacıları yapay zekâ destekli ultrason ile gebelik takibini kolaylaştırıyor"
+title: "Google Araştırmacıları Yapay Zekâ Destekli Ultrason ile Gebelik Takibini Kolaylaştırıyor"
 description: "Yeni bir araştırma, yapay zekâ destekli ultrason taramalarının uzman olmayan sağlık çalışanlarının gebelik yaşını doğru şekilde hesaplamasını sağladığını gösteriyor."
 category: bilim
 date: 2026-10-21T17:50:58.201Z

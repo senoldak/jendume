@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New York state law freezes new data center construction"
+title: "New York State Law Freezes New Data Center Construction"
 description: "New York has enacted legislation to pause the construction of large data centers, impacting the physical infrastructure essential for AI development."
 category: dunya
 date: 2026-12-25T13:50:54.491Z

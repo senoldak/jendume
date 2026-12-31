@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Papa Leo ölümcül otonom silahların yasaklanmasını istedi"
+title: "Papa Leo Ölümcül Otonom Silahların Yasaklanmasını İstedi"
 description: "Papa Leo XIV, insan yaşamı ve güç kullanımına ilişkin kararların her zaman insan kontrolünde kalması gerektiğini belirterek ölümcül otonom silahların yasaklanmasını talep etti."
 category: perspektif
 date: 2026-10-31T21:51:58.385Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Papa John's müşterileri yapay zekâ ajanıyla ilk kartsız ödeme siparişini verdi"
+title: "Papa John's Müşterileri Yapay Zekâ Ajanıyla İlk Kartsız Ödeme Siparişini Verdi"
 description: "Birleşik Krallık'ta ilk kez bir yapay zekâ ajanı, banka güvenlik bilgileri paylaşılmadan kartsız ödeme teknolojisiyle pizza siparişi verdi."
 category: teknoloji
 date: 2026-11-27T10:44:51.033Z

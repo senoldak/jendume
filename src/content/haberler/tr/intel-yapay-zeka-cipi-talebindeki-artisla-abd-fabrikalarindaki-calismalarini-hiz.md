@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Intel, yapay zekâ çipi talebindeki artışla ABD fabrikalarındaki çalışmalarını hızlandırdı"
+title: "Intel, Yapay Zekâ Çipi Talebindeki Artışla ABD Fabrikalarındaki Çalışmalarını Hızlandırdı"
 description: "Intel, Phoenix'teki Fab 62 fabrikasına ekipman yerleştirmeye başladı ve Ohio'daki uzun süredir geciken tesisinde ilk çatı makasını kaldırdı."
 category: teknoloji
 date: 2026-10-21T17:50:58.201Z

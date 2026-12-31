@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Global artificial intelligence safety concerns rise as tech industry races forward"
+title: "Global Artificial Intelligence Safety Concerns Rise as Tech Industry Races Forward"
 description: "While debates over artificial intelligence safety and regulation intensify, tech companies continue to race ahead with new models and hardware."
 category: perspektif
 date: 2026-10-16T16:50:55.013Z

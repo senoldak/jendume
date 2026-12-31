@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic hits $2 trillion valuation in historic stock market debut"
+title: "Anthropic Hits $2 Trillion Valuation in Historic Stock Market Debut"
 description: "AI pioneer Anthropic completed a massive stock market debut, raising billions and seeing its valuation soar as investors piled into the artificial intelligence boom."
 category: ekonomi
 date: 2026-11-19T21:51:00.183Z

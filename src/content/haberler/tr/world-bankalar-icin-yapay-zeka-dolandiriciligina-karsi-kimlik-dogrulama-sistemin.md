@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "World, bankalar için yapay zekâ dolandırıcılığına karşı kimlik doğrulama sistemini duyurdu"
+title: "World, Bankalar İçin Yapay Zekâ Dolandırıcılığına Karşı Kimlik Doğrulama Sistemini Duyurdu"
 description: "World, finans kurumlarının canlı görüntülü görüşmelerde ve yapay zekâ ajanlarında sahte kimlikleri engellemesi için geliştirdiği yeni doğrulama araçlarını tanıttı."
 category: teknoloji
 date: 2026-10-19T05:50:52.852Z

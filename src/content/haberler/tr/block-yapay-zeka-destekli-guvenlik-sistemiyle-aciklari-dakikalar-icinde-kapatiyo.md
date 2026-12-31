@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Block, yapay zekâ destekli güvenlik sistemiyle açıkları dakikalar içinde kapatıyor"
+title: "Block, Yapay Zekâ Destekli Güvenlik Sistemiyle Açıkları Dakikalar İçinde Kapatıyor"
 description: "Square ve Cash App gibi popüler finans platformlarının arkasındaki Block, OpenAI teknolojilerini kullanarak güvenlik açıklarını tespit etme ve yama uygulama süresini haftalardan dakikalara indirdi."
 category: teknoloji
 date: 2026-10-15T00:51:10.349Z

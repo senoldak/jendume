@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerinde bellek tıkanıklığını aşmak için yeni nesil SSD kontrolcüleri geliştiriliyor"
+title: "Veri Merkezlerinde Bellek Tıkanıklığını Aşmak İçin Yeni Nesil SSD Kontrolcüleri Geliştiriliyor"
 description: "Yapay zekâ modellerinin veri işleme hızına yetişemeyen depolama sistemleri, akıllı SSD kontrolcüleri ve yeni bellek teknolojileriyle yeniden tasarlanıyor."
 category: teknoloji
 date: 2026-10-14T12:51:04.391Z

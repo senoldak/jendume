@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Üçüncü çeyrekte 16,8 milyar dolar gelir elde eden Anthropic halka arza hazırlanıyor"
+title: "Üçüncü Çeyrekte 16,8 Milyar Dolar Gelir Elde Eden Anthropic Halka Arza Hazırlanıyor"
 description: "Yapay zekâ şirketi Anthropic, kasım ayındaki halka arzı öncesinde yatırımcılarla paylaştığı mali verilerde büyümenin yavaşladığını duyurdu."
 category: ekonomi
 date: 2026-10-15T10:50:53.347Z

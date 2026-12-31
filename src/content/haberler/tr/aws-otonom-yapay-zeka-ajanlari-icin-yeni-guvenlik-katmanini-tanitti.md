@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS otonom yapay zekâ ajanları için yeni güvenlik katmanını tanıttı"
+title: "AWS Otonom Yapay Zekâ Ajanları İçin Yeni Güvenlik Katmanını Tanıttı"
 description: "Amazon Web Services, şirketlerin otonom yapay zekâ ajanlarına daha fazla yetki verirken kontrolü elden bırakmamasını sağlayan yeni güvenlik yaklaşımını duyurdu."
 category: teknoloji
 date: 2026-10-17T05:50:56.104Z

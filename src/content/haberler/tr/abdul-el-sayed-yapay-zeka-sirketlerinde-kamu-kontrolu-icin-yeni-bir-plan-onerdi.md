@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Abdul El-Sayed, yapay zekâ şirketlerinde kamu kontrolü için yeni bir plan önerdi"
+title: "Abdul El-Sayed, Yapay Zekâ Şirketlerinde Kamu Kontrolü İçin Yeni Bir Plan Önerdi"
 description: "Michigan senato adayı Abdul El-Sayed, yapay zekâ şirketlerinin yönetiminde kamu söz hakkını artırmayı ve teknoloji devlerinin sektör üzerindeki hakimiyetini sınırlamayı hedefleyen kapsamlı bir reform planı sundu."
 category: dunya
 date: 2026-10-29T13:51:56.560Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Instagram expands AI disclosure rules for realistic content"
+title: "Instagram Expands AI Disclosure Rules for Realistic Content"
 description: "Instagram announced new rules requiring labels on realistic AI-generated content, limiting recommendations for posts that lack proper disclosure."
 category: yapay-zeka
 date: 2026-12-02T17:50:59.325Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Envision Energy yapay zekâ veri merkezleri için ilk 800V güç sistemini devreye aldı"
+title: "Envision Energy Yapay Zekâ Veri Merkezleri İçin İlk 800V Güç Sistemini Devreye Aldı"
 description: "Çinli enerji şirketi Envision Energy, yapay zekâ veri merkezlerine yönelik dünyanın ilk ticari entegre 800 volt doğru akım güç sistemini İç Moğolistan'da faaliyete geçirdi."
 category: teknoloji
 date: 2026-11-04T09:52:44.183Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS Emulator, otonom yapay zekâ ajanları tarafından geliştirilen yerel bulut simülatörü"
+title: "AWS Emulator, Otonom Yapay Zekâ Ajanları Tarafından Geliştirilen Yerel Bulut Simülatörü"
 description: "AWS, geliştiricilerin bulut servislerini yerel ortamda çalıştırmasını sağlayan yeni aracını tamamen otonom yapay zekâ ajanlarına inşa ettirdi."
 category: teknoloji
 date: 2026-11-12T17:50:52.116Z

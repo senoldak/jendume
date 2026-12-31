@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LiquidCodec launches to accelerate speech-to-token processing for models"
+title: "LiquidCodec Launches to Accelerate Speech-to-Token Processing for Models"
 description: "Liquid AI has introduced LiquidCodec, a new technology that converts audio data into a format optimized for language models. This development aims to significantly improve speed and quality in real-time voice interactions."
 category: teknoloji
 date: 2026-11-13T03:50:51.222Z

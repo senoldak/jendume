@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini Omni video düzenleme ve üretim özellikleriyle genel kullanıma sunuldu"
+title: "Google Gemini Omni Video Düzenleme ve Üretim Özellikleriyle Genel Kullanıma Sunuldu"
 description: "Google, metin, görsel ve ses girdilerini tek bir modelde işleyerek sohbet üzerinden video düzenlemeye olanak tanıyan Gemini Omni modelini genel kullanıma açtı."
 category: yapay-zeka
 date: 2026-10-27T13:51:00.538Z

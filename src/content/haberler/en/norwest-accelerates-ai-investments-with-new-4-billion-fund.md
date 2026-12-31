@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Norwest accelerates AI investments with new $4 billion fund"
+title: "Norwest Accelerates AI Investments with New $4 Billion Fund"
 description: "Global investment firm Norwest has announced Norwest 18, its largest fund to date, with a strategic focus on AI-driven startups and infrastructure."
 category: ekonomi
 date: 2026-11-12T15:50:50.111Z

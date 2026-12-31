@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya dijital özen yükümlülüğü yasası ile algoritma filtresine düzenleme getiriyor"
+title: "Avustralya Dijital Özen Yükümlülüğü Yasası ile Algoritma Filtresine Düzenleme Getiriyor"
 description: "Avustralya’nın çevrimiçi güvenlik düzenleyicisi, yeni yasa tasarısının aşırı sansüre yol açacağı yönündeki büyük teknoloji şirketlerinin uyarılarını reddetti."
 category: dunya
 date: 2026-11-10T09:50:52.381Z

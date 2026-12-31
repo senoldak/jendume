@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic governance structure faces scrutiny ahead of public listing"
+title: "Anthropic Governance Structure Faces Scrutiny Ahead of Public Listing"
 description: "Claude developer Anthropic draws attention with its unique power balance designed to handle existential AI risks ahead of its $1.4tn listing."
 category: perspektif
 date: 2026-11-16T19:13:24.746Z

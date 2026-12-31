@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reverse game theory offers a new way to keep AI models in check"
+title: "Reverse Game Theory Offers a New Way to Keep AI Models in Check"
 description: "Researchers propose designing incentive systems that make following the rules the most rational choice for AI models, rather than trying to peer inside their complex workings."
 category: perspektif
 date: 2026-11-03T11:50:58.091Z

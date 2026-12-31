@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "enerji-fiyatlarindan-hane-faturasina"
 uretim: yazi-isleri
-title: "In 2020–2024, EU household energy prices peaked in October 2022, two months after the world index"
+title: "In 2020–2024, EU Household Energy Prices Peaked in October 2022, Two Months After the World Index"
 description: "From December 2020 to August 2022 the world energy index rose 217.6% and the EU household energy index 55.8%; the household index reached the window's highest level in October 2022, 67.5% above December 2020."
 category: ekonomi
 why_matters: "The electricity, gas and fuel prices households pay do not move by the same amount or at the same time as world energy prices. Which item changes, by how much and when shows how the two price series part ways."
@@ -24,7 +24,7 @@ This article sets the two series side by side. For household prices we used the 
 ![Slope chart: Price rises in the energy items accelerated within a year; gas rose the most: In 2021: All items: 2.9%, Food, alcohol, tobacco: 1.9%, Services: 1.9%, Energy: 12.6%, Electricity: 9.4%, Gas: 10.6%, Liquid and transport fuels: 17.9%; In 2022: All items: 9.2%, Food, alcohol, tobacco: 10.2%, Services: 4.4%, Energy: 35.2%, Electricity: 31.8%, Gas: 55.2%, Liquid and transport fuels: 29.5%.](/grafik/enerji-fiyatlarindan-hane-faturasina/graf-5.svg)
 *EU, annual average change in consumer prices, percent. Source: Eurostat.*
 
-## The two prices do not measure the same thing
+## The Two Prices Do Not Measure the Same Thing
 
 The IMF energy index is a weighted average of world market prices of energy products such as crude oil, natural gas and coal. The weights follow global import shares over 2014–2016, and the index is set to 100 at its level in 2016. All prices are in US dollars.
 
@@ -34,7 +34,7 @@ There are three differences between the measures. The first is coverage: the hou
 
 We did not read the two series as levels on one axis; we compared them as indices recalculated from the same starting month. What is set side by side is then relative change since the start, not a difference in level; which series has the higher level says nothing here.
 
-## 2021–2022: price rises accelerated first in gas and electricity
+## 2021–2022: Price Rises Accelerated First in Gas and Electricity
 
 Start with annual averages (Eurostat HICP, average change against the previous year). In 2021 the average price rise across all items in the EU was 2.9%; in the energy item it was 12.6%. In 2022, those rates reached 9.2% for all items, 35.2% for energy and 29.5% for liquid and transport fuels. The largest jump was in gas, from 10.6% to 55.2%. In electricity it was from 9.4% to 31.8%.
 
@@ -42,7 +42,7 @@ Among the energy items, liquid and transport fuels had the largest rise in 2021:
 
 Looking at monthly annual rates, energy prices in June 2022 were 41.1% higher than in the same month a year earlier. In October 2022 the rate was 38.7%.
 
-## The world index fast, the household index slow
+## The World Index Fast, the Household Index Slow
 
 Taking December 2020 as the base, the two series follow different paths.
 
@@ -72,7 +72,7 @@ A first high came in March 2022, at 331.8, and the window's highest level in Aug
 
 By June 2023 the world index, at 139.9, had fallen below the household index (148.5). In March 2024 the two series met at the same value, 151.7; in December 2024 the world index was 149.7 and the household index 149.4. From December 2020 to December 2024 the world index rose 49.7% and the household index 49.4%. That equality looks like a coincidence: with another starting month or another month in between, for example 172.7 against 154.3 in September 2023, the picture would be different.
 
-## Peaks in different months, at different heights
+## Peaks in Different Months, at Different Heights
 
 Within the window, take the peak of each series, meaning its highest monthly value between December 2020 and December 2024. The world index rose 217.6% from December 2020 to its peak. Among household items the largest rise to the peak was in gas: 111.1% from December 2020 to October 2022. Liquid and transport fuels reached the window's highest level in June 2022, a rise of 69.7%. Electricity was highest in October 2022, a rise of 56.9%. The total energy item reached its highest level in October 2022, a rise of 67.5%.
 
@@ -85,7 +85,7 @@ Over the same window, from December 2020 to August 2022, we also calculated ever
 
 Timing differs as well. Liquid and transport fuels reached the window's highest level two months before the world index peak, in June 2022. Gas and electricity did so two months after it, in October 2022. So the peak of that item came before the world index peak, and those of gas and electricity after it. This order is not evidence of causation; it only shows in which months the peaks fell.
 
-## Energy inside inflation
+## Energy Inside Inflation
 
 Energy's place in overall inflation is a separate question. In the euro area, annual consumer inflation in October 2022 was 10.6%. Of this, 4.44 points came from energy, 2.74 points from food (including alcohol and tobacco), 1.62 points from non-energy industrial goods and 1.82 points from services. The four contributions add up to 10.62 points. Energy's share of that total is 41.8%. Energy's contribution was larger than the 2.74 points from food and the 1.82 points from services.
 
@@ -94,7 +94,7 @@ Energy's place in overall inflation is a separate question. In the euro area, an
 
 Here we used the euro area rather than the EU, because Eurostat publishes the contribution series for the euro area. The euro area is a subset of the EU; the figures may not match the EU totals exactly.
 
-## Counter-readings and measurement limits
+## Counter-Readings and Measurement Limits
 
 One counter-reading is that the order of the peaks may be chance. The window holds a single wave; one example does not make a rule, so we do not give a single number for the delay. The two months are only the difference between the peak months of this wave.
 
@@ -104,7 +104,7 @@ Another point is the starting month. We chose December 2020 as the base, and the
 
 Third is coverage: the contribution series is for the euro area only, the other series are for the EU. Fourth is classification: Eurostat has published the HICP under a new classification (the second edition of ECOICOP) since 2026 and gives rates under it since 2021. We took the household series from it; earlier months are not in this classification. The contribution series stays in the old classification and ends in 2025.
 
-## How we calculated
+## How We Calculated
 
 We took the world energy index from the IMF's Primary Commodity Price System (PCPS), monthly, with the world country code and the energy index indicator. We took the household price from Eurostat's HICP data: the EU total, and the energy, electricity, gas and liquid and transport fuel items, as index and annual rate. The euro area contribution series and the dollar exchange rate also come from Eurostat.
 

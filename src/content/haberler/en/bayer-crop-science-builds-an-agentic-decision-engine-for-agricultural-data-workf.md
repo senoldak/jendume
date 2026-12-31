@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bayer Crop Science builds an agentic decision engine for agricultural data workflows"
+title: "Bayer Crop Science Builds an Agentic Decision Engine for Agricultural Data Workflows"
 description: "Bayer deployed the Agentic Decision Engine using Amazon Bedrock AgentCore to streamline plant breeding data analytics with a multi-agent natural language interface."
 category: teknoloji
 date: 2026-10-23T17:51:01.150Z

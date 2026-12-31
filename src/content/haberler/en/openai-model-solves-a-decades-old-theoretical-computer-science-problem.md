@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI model solves a decades-old theoretical computer science problem"
+title: "OpenAI Model Solves a Decades-Old Theoretical Computer Science Problem"
 description: "An unreleased AI model from OpenAI has inadvertently solved a major problem in theoretical computer science while working on matrix multiplication."
 category: bilim
 date: 2026-12-04T15:50:49.231Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TCL, yeni 5G AI CPE X5 yönlendirici cihazını tanıttı"
+title: "TCL, Yeni 5G AI CPE X5 Yönlendirici Cihazını Tanıttı"
 description: "TCL, Network X 2026 etkinliğinde tanıttığı yapay zekâ tabanlı 5G yönlendirici cihazı ile ev internetinde otomatik optimizasyon ve arıza giderme dönemini başlatıyor."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

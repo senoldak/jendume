@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS Lambda now supports GPU-accelerated AI model inference"
+title: "AWS Lambda Now Supports GPU-Accelerated AI Model Inference"
 description: "AWS has introduced GPU support to its serverless computing platform, simplifying the deployment of AI models."
 category: teknoloji
 date: 2026-11-22T07:50:47.978Z

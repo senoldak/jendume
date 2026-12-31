@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Donald Trump suggests data centers pay community dividends to win support"
+title: "Donald Trump Suggests Data Centers Pay Community Dividends to Win Support"
 description: "U.S. President Donald Trump urged data center operators to make financial deals and pay community dividends to ease public opposition."
 category: ekonomi
 date: 2026-10-21T07:50:55.213Z

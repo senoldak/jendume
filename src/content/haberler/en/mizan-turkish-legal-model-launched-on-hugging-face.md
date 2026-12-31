@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mizan Turkish legal model launched on Hugging Face"
+title: "Mizan Turkish Legal Model Launched on Hugging Face"
 description: "Developed by Alican Kiraz, the Mizan-27B-Turkish-Legal-Decision-Model assigns probabilities to options instead of generating long responses for legal texts."
 category: yapay-zeka
 date: 2026-10-31T17:51:40.651Z

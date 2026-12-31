@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, IBM ve Google yapay zeka alanında yeni hamleler duyurdu · 20 Ekim, kapanış"
+title: "OpenAI, IBM ve Google Yapay Zeka Alanında Yeni Hamleler Duyurdu · 20 Ekim, Kapanış"
 description: "OpenAI biyoteknoloji girişimini satın alırken, IBM müşteri hizmetleri ajanlarını geliştirdi ve Google açık kaynak TorchTPU yazılımını yayınladı."
 category: bilim
 date: 2026-10-21T03:50:56.510Z

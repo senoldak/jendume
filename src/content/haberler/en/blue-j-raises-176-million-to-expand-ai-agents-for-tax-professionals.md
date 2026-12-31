@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Blue J raises $176 million to expand AI agents for tax professionals"
+title: "Blue J Raises $176 Million to Expand AI Agents for Tax Professionals"
 description: "Toronto-based Blue J has secured $176 million in Series E funding to advance its AI agents designed for automating complex tax workflows."
 category: ekonomi
 date: 2026-11-10T17:50:51.161Z

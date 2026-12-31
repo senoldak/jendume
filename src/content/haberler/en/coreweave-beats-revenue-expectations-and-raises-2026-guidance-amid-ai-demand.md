@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave beats revenue expectations and raises 2026 guidance amid AI demand"
+title: "CoreWeave Beats Revenue Expectations and Raises 2026 Guidance amid AI Demand"
 description: "CoreWeave reported better-than-expected quarterly revenue, lifting its 2026 guidance and demonstrating robust demand for artificial intelligence infrastructure."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

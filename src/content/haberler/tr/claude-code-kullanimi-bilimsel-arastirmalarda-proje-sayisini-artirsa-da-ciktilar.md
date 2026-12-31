@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude Code kullanımı bilimsel araştırmalarda proje sayısını artırsa da çıktıları değiştirmiyor"
+title: "Claude Code Kullanımı Bilimsel Araştırmalarda Proje Sayısını Artırsa da Çıktıları Değiştirmiyor"
 description: "Anthropic tarafından yürütülen kontrollü deney, yapay zekâ destekli kodlama araçlarının bilimsel verimlilik üzerindeki etkisini inceledi."
 category: bilim
 date: 2026-12-07T21:50:59.741Z

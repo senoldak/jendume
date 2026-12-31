@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dört ABD eyaleti yapay zekâ şirketlerine güvenlik davası açtı"
+title: "Dört ABD Eyaleti Yapay Zekâ Şirketlerine Güvenlik Davası Açtı"
 description: "Rhode Island, Kentucky, New Mexico ve New Hampshire başsavcıları, teknoloji devlerinin güvenlik standartlarını ihlal ettiği gerekçesiyle dava başlattı."
 category: dunya
 date: 2026-12-16T13:50:52.356Z

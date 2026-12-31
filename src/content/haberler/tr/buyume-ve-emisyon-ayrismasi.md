@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "in-germany-gdp-rose-27-4-and-emissions-fell-33-5-in-the-world-total-both-rose"
 uretim: yazi-isleri
-title: "Almanya'da GSYH %27,4 arttı, emisyon %33,5 azaldı; dünya toplamında ikisi de arttı"
+title: "Almanya'da GSYH %27,4 Arttı, Emisyon %33,5 Azaldı; Dünya Toplamında İkisi de Arttı"
 description: "Dünya Bankası verisine göre 2000–2024 arasında Almanya'da ekonomi büyürken emisyon azaldı; seçtiğimiz ülkelerde sonuç değişiyor ve dünya toplamında emisyon %54,2 arttı."
 category: ekonomi
 why_matters: "Ekonominin büyümesi ile emisyonun artması her yerde birlikte ilerlemiyor. Ölçü, hangi ülkelerde iki eğrinin ayrıldığını ve bunun dünya toplamına ne kadar yansıdığını gösteriyor."
@@ -19,7 +19,7 @@ Almanya'nın gayrisafi yurt içi hasılası (GSYH), sabit fiyatlarla 2000–2024
 
 Bu yazı sorunun daha geniş halini soruyor: hangi ülkelerde ekonomi büyürken emisyon azaldı, hangilerinde ikisi birlikte arttı ve ülkelerin tek tek gösterdiği ayrışma dünya toplamına nasıl yansıdı? Veri, Dünya Bankası'nın (World Bank) gösterge veritabanından geliyor. Emisyon serisini Dünya Bankası, Avrupa Komisyonu Ortak Araştırma Merkezi'nin (JRC) EDGAR veritabanından derliyor; kaynak üst verisi veri sağlayıcılar arasında Uluslararası Enerji Ajansı'nı (IEA) da anıyor; GSYH ise 2015 yılı fiyatlarıyla ABD doları cinsinden sabit fiyatlı seri.
 
-## İki ölçü, iki ayrı sonuç
+## İki Ölçü, İki Ayrı Sonuç
 
 Ayrışma kelimesi iki farklı şeyi anlatabilir. Mutlak ayrışmada ekonomi büyürken emisyonun kendisi azalır. Göreli ayrışmada emisyon da artar, ama ekonomiden daha yavaş artar. Bu yazıdaki ölçü basit: 2000 yılı ile 2024 yılı arasındaki yüzde değişimi, hem GSYH hem emisyon için, aynı ülkede yan yana koyuyoruz. Bir yanda ekonominin ölçüsü var, öte yanda atmosfere çıkan karbondioksit. İkisinin yönü aynı olabilir, ayrı olabilir; ölçü yalnızca hangisi olduğunu söyler, nedenini söylemez.
 
@@ -27,7 +27,7 @@ GSYH sabit fiyatlıdır: fiyat artışları ayıklandığı için seri, üretile
 
 Ülkeleri biz seçtik. Listeyi kurarken hem emisyonu azalan hem artan örnekleri göstermeyi hedefledik: Avrupa, Kuzey Amerika, Asya ve Güney Amerika'dan, büyük ekonomilerden oluşan bir liste; Çin ve Hindistan da içinde. Afrika ve Okyanusya'dan ülke yok; birçok başka ülke de dışarıda. Liste bütün ülkelerin dağılımı değildir ve rastgele bir örneklem de değildir: sonuçlar yalnız bu ülkeler için geçerlidir, diğer ülkelerde başka tablo çıkabilir. Yazıda bu ülkelere panel diyoruz.
 
-## Emisyonu azalan ülkeler
+## Emisyonu Azalan Ülkeler
 
 ![Eğim grafiği: Ekonomi büyüdü; emisyon bazı ülkelerde azaldı, bazılarında arttı: GSYH: ABD: %65,7, Almanya: %27,4, Birleşik Krallık: %43,4, Polonya: %132,4, Brezilya: %70,9, Türkiye: %218,1, Çin: %554,3, Hindistan: %329,0; Emisyon: ABD: %−21,9, Almanya: %−33,5, Birleşik Krallık: %−47,0, Polonya: %−11,8, Brezilya: %40,7, Türkiye: %102,6, Çin: %259,8, Hindistan: %216,4.](/grafik/buyume-ve-emisyon-ayrismasi/graf-1.svg)
 *GSYH ve karbondioksit emisyonunun değişimi, 2000–2024, yüzde. Kaynak: World Bank.*
@@ -40,7 +40,7 @@ Mutlak değerlere bakınca da tablo benzer. ABD'nin emisyonu 2000 yılında 5.92
 
 Çarpıcı olan tek bir yön değil, aradaki açıklık: Polonya'da GSYH %132,4 arttı, emisyon ise yine azaldı; İtalya'da GSYH'deki artış küçük kaldı, emisyondaki azalış büyük oldu. Veri, bu farkların nedenini söylemez; yalnız aynı dönemde ne olduğunu gösterir.
 
-## Almanya'da iki eğri
+## Almanya'da İki Eğri
 
 ![Nokta grafik: Almanya'da GSYH endeksi yükselirken emisyon endeksi geriledi: GSYH: 2000 yılında 100,0, 2004 yılında 102,0, 2008 yılında 111,0, 2012 yılında 113,8, 2016 yılında 121,3, 2020 yılında 122,1, 2024 yılında 127,4; Emisyon: 2000 yılında 100,0, 2004 yılında 99,1, 2008 yılında 95,2, 2012 yılında 91,8, 2016 yılında 90,6, 2020 yılında 73,7, 2024 yılında 66,5.](/grafik/buyume-ve-emisyon-ayrismasi/graf-2.svg)
 *GSYH ve karbondioksit emisyonu, 2000 yılı = 100, dört yılda bir. Kaynak: World Bank.*
@@ -51,7 +51,7 @@ Her iki seriyi 2000 yılı değerine bölüp 100'e çekince eğrilerin yolu gör
 
 Almanya'nın emisyonu 2000 yılında 871,4 milyon ton iken 2024 yılında 579,9 milyon tona indi; GSYH ise 2.886,0 milyar dolardan 3.677,0 milyar dolara çıktı.
 
-## Altı ülkede emisyon eğrisi
+## Altı Ülkede Emisyon Eğrisi
 
 ![Küçük çoklu grafik: Altı ülkenin altısında da emisyon endeksi 2000 yılı düzeyinin altında: ABD: 2000 yılında 100,0, 2004 yılında 99,2, 2008 yılında 96,0, 2012 yılında 85,8, 2016 yılında 84,8, 2020 yılında 75,3, 2024 yılında 78,1; Birleşik Krallık: 2000 yılında 100,0, 2004 yılında 101,7, 2008 yılında 96,7, 2012 yılında 87,2, 2016 yılında 71,0, 2020 yılında 57,9, 2024 yılında 53,0; Fransa: 2000 yılında 100,0, 2004 yılında 101,1, 2008 yılında 95,4, 2012 yılında 91,0, 2016 yılında 83,5, 2020 yılında 71,6, 2024 yılında 68,5; Japonya: 2000 yılında 100,0, 2004 yılında 101,9, 2008 yılında 98,2, 2012 yılında 105,2, 2016 yılında 98,8, 2020 yılında 85,3, 2024 yılında 78,2; Polonya: 2000 yılında 100,0, 2004 yılında 101,4, 2008 yılında 103,7, 2012 yılında 102,1, 2016 yılında 101,2, 2020 yılında 94,9, 2024 yılında 88,2; İtalya: 2000 yılında 100,0, 2004 yılında 108,3, 2008 yılında 102,4, 2012 yılında 86,8, 2016 yılında 76,9, 2020 yılında 65,0, 2024 yılında 65,9.](/grafik/buyume-ve-emisyon-ayrismasi/graf-3.svg)
 *Karbondioksit emisyonu, 2000 yılı = 100, dört yılda bir. Kaynak: World Bank.*
@@ -62,13 +62,13 @@ Ayrıntı da önemli. ABD'nin endeksi 2020 yılında 75,3'e indi, 2024 yılında
 
 Birleşik Krallık'ta endeks 2024 yılında 53,0; yani 2000 yılı emisyonunun yarısından biraz fazlası. Polonya'da ise endeks 88,2: emisyon azaldı, ama daha yavaş. Polonya'nın endeksi 2008 yılında 103,7, 2012 yılında 102,1, 2016 yılında 101,2 idi; yani 2016 yılına kadar 100'ün üzerinde kaldı ve ancak 2020 yılında 94,9'a indi. Birleşik Krallık'ta ise 2012 yılında 87,2 olan endeks 2016 yılında 71,0'a, 2020 yılında 57,9'a geriledi.
 
-## Emisyonu artan ülkeler: göreli ayrışma
+## Emisyonu Artan Ülkeler: Göreli Ayrışma
 
 Her ülkede emisyon azalmadı. Kanada'da GSYH %59,8 arttı, emisyon %6,4 arttı. Brezilya'da GSYH %70,9 arttı, emisyon %40,7 arttı. Türkiye'de GSYH %218,1 arttı, emisyon %102,6 arttı. Çin'de GSYH %554,3 arttı, emisyon %259,8 arttı. Hindistan'da GSYH %329,0 arttı, emisyon %216,4 arttı. Bu beş ülkede de emisyondaki artış GSYH'deki artıştan düşük. Yani mutlak ayrışma yok, ama göreli bir ayrışma var: ekonomi, emisyondan hızlı büyüdü.
 
 Türkiye için ölçü şöyle: 2000 yılında 227,1 milyon ton olan emisyon 2024 yılında 460,0 milyon tona çıktı; GSYH 413,9 milyar dolardan 1.316,6 milyar dolara yükseldi. Bu bir değerlendirme değil, iki serinin değişimidir. Kanada'nın emisyonu 543,1 milyon tondan 578,0 milyon tona, Brezilya'nın 349,4 milyon tondan 491,5 milyon tona çıktı. Kanada'da emisyon neredeyse yerinde kaldı: artış yalnızca %6,4. Brezilya'da emisyon, GSYH'den daha yavaş arttı: %40,7'ye karşı %70,9.
 
-## Dünya toplamında tablo
+## Dünya Toplamında Tablo
 
 ![Rakam kutusu: Dünya toplamında emisyon, GSYH ile birlikte arttı: Emisyon: Emisyon: %54,2; Karşılaştırma: GSYH: %99,4.](/grafik/buyume-ve-emisyon-ayrismasi/graf-4.svg)
 *Dünya toplamı, 2000–2024 arasındaki değişim, yüzde. Kaynak: World Bank.*
@@ -77,13 +77,13 @@ Panelin yedi ülkesinde görülen ayrışma dünya toplamında görünmüyor. D�
 
 Panelin yedi ülkesinin emisyon azalışlarını toplarsak 2.437,4 milyon ton eder. Dünya toplamındaki artış 13.938,0 milyon ton. Bu yedi ülkenin azalışı, dünya toplamındaki artışın %17,5'i kadar; panel dışındaki ülkelerin değişimleri bu hesaba girmiyor. Almanya'nın tek başına 291,5 milyon tonluk azalışı bu artışın %2,1'ine denk geliyor. Dünya GSYH'si aynı dönemde 48.279,4 milyar dolar arttı. Panelde bir yanda emisyonu azalan yedi ülke, öte yanda emisyonu artan beş ülke var. Çin'in emisyon artışı 9.476,8 milyon ton; bu, dünya toplamındaki artışın %68,0'ı. Hindistan'ın artışı 2.156,9 milyon ton; bu da dünya toplamındaki artışın %15,5'i. Çin'in emisyonu 3.647,9 milyon tondan 13.124,7 milyon tona, Hindistan'ınki 996,9 milyon tondan 3.153,8 milyon tona çıktı. Bu karşılaştırma bir ülke sıralaması değil; yalnızca ölçeklerin farkını gösteriyor.
 
-## Karşı okuma: üretim esaslı sayım
+## Karşı Okuma: Üretim Esaslı Sayım
 
 Dünya Bankası'nın emisyon serisi, emisyonu üretildiği ülkede sayar. Bir ülkede satın alınan malın başka bir ülkede üretilirken yaydığı emisyon, tüketen ülkenin değil üreten ülkenin satırında görünür. Bu nedenle ülkeler arasındaki ayrışma, dış ticaretin kompozisyonundan da etkilenebilir. Elimizdeki veri tüketim esaslı ölçüm sunmuyor; bu yüzden ayrışmanın ne kadarının üretimin başka yere kayması, ne kadarının ülke içi değişim olduğu bu yazıdan çıkarılamaz.
 
 İkinci bir okuma: GSYH ekonominin üretimini ölçer, refahı ya da emisyon yoğunluğunu doğrudan ölçmez. Ayrışma tek başına bir iyilik ya da kötülük göstergesi değildir; yalnız iki serinin farkını anlatır. Bir ülkenin emisyonu azalırken ekonomisinin yapısı da değişmiş olabilir: sanayinin payı, enerji kaynakları, nüfus ve hane büyüklüğü gibi etkenler bu veride görünmez. Bu yazı o etkenleri ölçmüyor ve hiçbirini bir sonucun nedeni olarak öne sürmüyor; yalnızca iki eğrinin aynı dönemde ne yaptığını yan yana koyuyor.
 
-## Ölçüm sınırları
+## Ölçüm Sınırları
 
 Bu ölçü iki büyük belirsizlik taşıyor ve ikisi de okura açık olmalı. Birincisi veri revizyonudur: Dünya Bankası ve EDGAR serileri yeni yıl eklendikçe geriye dönük olarak düzeltilebilir; bu yazıdaki değerler Ekim 2026 tarihli güncellemeye aittir. İkincisi, emisyon serisi ölçüm değil kestirimdir: yakıt tüketimi ve üretim istatistiklerinden hesaplanır.
 
@@ -93,7 +93,7 @@ Başlangıç ve bitiş yılının tercihi de sonucu etkiler. 2020 yılı pandemi
 
 Panelde yer almayan ülkeler dünya toplamının önemli bir bölümünü oluşturuyor; Çin ve Hindistan dışında kalan büyük emisyon yapan ülkelerin bir kısmı da panelde yok. Bu nedenle panel ile dünya satırı arasında doğrudan bir toplama ilişkisi yok; dünya satırı Dünya Bankası'nın kendi toplamıdır.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 - Dünya Bankası'nın NY.GDP.MKTP.KD (GSYH, sabit 2015 yılı ABD doları) ve EN.GHG.CO2.MT.CE.AR5 (karbondioksit emisyonu, arazi kullanımı hariç, milyon ton) göstergelerinden ülke ve yıl değerlerini çektik.
 - GSYH değerlerini milyar dolara çevirip bir ondalığa yuvarladık; emisyonu milyon ton olarak bir ondalığa yuvarladık.

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ethan Mollick yeni kitabında yapay zekâ ile çalışmanın yollarını anlatıyor"
+title: "Ethan Mollick Yeni Kitabında Yapay Zekâ ile Çalışmanın Yollarını Anlatıyor"
 description: "Wharton profesörü Ethan Mollick, yeni kitabında yapay zekâya güvenmenin ve onunla birlikte çalışmanın yollarını ele alıyor."
 category: perspektif
 date: 2026-12-02T17:50:59.325Z

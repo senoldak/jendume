@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Generative artificial intelligence translation tools sound convincing but hide critical errors"
+title: "Generative Artificial Intelligence Translation Tools Sound Convincing but Hide Critical Errors"
 description: "Generative artificial intelligence tools offer fast translations, but fluency does not equal accuracy, often hiding critical errors and cultural misunderstandings."
 category: perspektif
 date: 2026-11-02T13:50:59.479Z

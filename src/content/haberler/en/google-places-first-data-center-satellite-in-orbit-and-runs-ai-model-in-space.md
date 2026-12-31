@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google places first data center satellite in orbit and runs AI model in space"
+title: "Google Places First Data Center Satellite in Orbit and Runs AI Model in Space"
 description: "Google's Suncatcher prototype space data center satellite has gone online in orbit and successfully generated poetry using an AI model."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

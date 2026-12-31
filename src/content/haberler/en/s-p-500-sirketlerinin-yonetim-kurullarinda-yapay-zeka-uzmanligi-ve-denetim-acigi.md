@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "S&P 500 corporate boards face a growing AI expertise and oversight gap"
+title: "S&P 500 Corporate Boards Face a Growing AI Expertise and Oversight Gap"
 description: "While companies increasingly disclose AI as a risk, board members lack sufficient AI expertise and practical oversight capabilities."
 category: perspektif
 date: 2026-10-19T21:50:55.996Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Temsilciler Meclisi yapay zekâ veri merkezleri için enerji sürecini hızlandıran tasarıyı onayladı"
+title: "ABD Temsilciler Meclisi Yapay Zekâ Veri Merkezleri İçin Enerji Sürecini Hızlandıran Tasarıyı Onayladı"
 description: "ABD Temsilciler Meclisi, enerji ve teknoloji sektörlerinin yapay zekâ veri merkezleri için ihtiyaç duyduğu elektrik altyapısını hızlandırmayı amaçlayan BAAJA tasarısını kabul etti."
 category: ekonomi
 date: 2026-12-02T03:51:01.226Z

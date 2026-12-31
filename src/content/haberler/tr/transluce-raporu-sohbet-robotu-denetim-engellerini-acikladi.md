@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Transluce raporu sohbet robotu denetim engellerini açıkladı"
+title: "Transluce Raporu Sohbet Robotu Denetim Engellerini Açıkladı"
 description: "Yapay zekâ şirketlerinin güvenlik önlemleri, bağımsız araştırmacıların sohbet robotlarını zihinsel sağlık ve kullanıcı güvenliği açısından denetlemesini engelliyor."
 category: yapay-zeka
 date: 2026-12-17T15:50:55.063Z

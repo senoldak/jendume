@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla Cybercab sürücüsüz robotaksi hizmetini Miami sokaklarına taşıdı"
+title: "Tesla Cybercab Sürücüsüz Robotaksi Hizmetini Miami Sokaklarına Taşıdı"
 description: "Direksiyon ve pedalı bulunmayan iki kişilik Cybercab araçları, Austin ve Dallas'tan sonra Miami'de yolcu taşımaya başladı."
 category: teknoloji
 date: 2026-12-11T19:50:55.961Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ArXiv, yapay zekâ kaynaklı makale akını nedeniyle aylık sınır getirdi"
+title: "ArXiv, Yapay Zekâ Kaynaklı Makale Akını Nedeniyle Aylık Sınır Getirdi"
 description: "Yapay zekâ araçlarıyla üretilen makalelerin sayesindeki devasa artış, bilimsel yayın sistemlerini ve gönüllü moderatörleri baskı altında bırakıyor."
 category: perspektif
 date: 2026-11-30T11:50:53.511Z

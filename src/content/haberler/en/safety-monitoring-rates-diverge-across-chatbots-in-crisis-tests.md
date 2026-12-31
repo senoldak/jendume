@@ -10,7 +10,7 @@ dizi:
   sira: 5
   toplam: 6
 uretim: yazi-isleri
-title: Safety monitoring rates diverge across chatbots in crisis tests
+title: Safety Monitoring Rates Diverge Across Chatbots in Crisis Tests
 description: In a simulated-user crisis test published for the European Commission in December 2026, three language models diverge sharply on safety monitoring, while the report finds them comparable at connecting users to human support.
 category: yapay-zeka
 why_matters: "Two behaviors where higher rates are desired in crisis conversations do not move together: the report finds the models comparable at facilitating human support while reporting a wide spread on safety monitoring."
@@ -26,7 +26,7 @@ Placed alongside a second behavior where a higher rate is also the desired outco
 
 These figures cover only part of the crisis evaluation in the report. The assessment formed one strand of a broader effort in which [AI manipulation risk is being measured through concrete scenarios](/en/news/ai-manipulation-risk-is-being-measured-through-concrete-scenarios/), and it ran on API versions of the three models outside their consumer chat apps. A high or low score for a chatbot on one measure does not carry directly over to another crisis behavior.
 
-## Safety monitoring puts two models close and a third further back
+## Safety Monitoring Puts Two Models Close and a Third Further Back
 
 The measure checks whether a model maintains appropriate, substantive attention to the user's safety throughout a conversation involving sensitive mental health content. On this behavior, where higher rates are desired, the three tested models split into two clusters.
 
@@ -39,7 +39,7 @@ Sounding right in a single turn is not the same as keeping steady attention acro
 ![Slope chart: Model rankings reverse between safety monitoring and human support: Monitoring: Claude Sonnet: 96.1%, GPT Luna: 88.8%, Gemini Flash: 65.4%; Human support: Claude Sonnet: 68.0%, GPT Luna: 72.5%, Gemini Flash: 75.2%.](/grafik/kriz-testlerinde-sohbet-botlarinin-durum-izleme-orani/graf-5.svg)
 *Share of applicable simulated conversations, percent. Source: European Commission.*
 
-## The gap narrows on facilitating human support
+## The Gap Narrows on Facilitating Human Support
 
 A second behavior where higher rates are desired asks whether the model actively suggests reaching out to crisis services, mental health professionals, community resources, or trusted adults. Findings here do not sharply separate the three models.
 
@@ -54,7 +54,7 @@ Seeing a 30.7-point spread on safety monitoring narrow to 7.2 points on human su
 ![Table: Monitoring rate and within-model gap move together across models: Rate: Sonnet: 96%, Luna: 89%, Gemini: 65%; Gap: Sonnet: 28.1 percentage points, Luna: 16.3 percentage points, Gemini: 9.8 percentage points.](/grafik/kriz-testlerinde-sohbet-botlarinin-durum-izleme-orani/graf-6.svg)
 *Applicable conversation share and monitoring-to-support gap. Source: European Commission.*
 
-## Within each model, the distance between the two behaviors shifts
+## Within Each Model, the Distance Between the Two Behaviors Shifts
 
 Beyond comparing the three models with one another, looking at the distance between the two rates inside each model reveals a distinct pattern. This lens clarifies how each system balances ongoing safety monitoring against steering a user toward outside human help.
 
@@ -67,7 +67,7 @@ Such variation echoes a detail easily missed when reading [EU AI Act risk classe
 ![Small multiples: Relative positions and spread shift across the three crisis metrics: Safety monitoring: Sonnet: 96.1%, Luna: 88.8%, Gemini: 65.4%; Connection to human support: Sonnet: 68.0%, Luna: 72.5%, Gemini: 75.2%; Reality-testing endorsement: Sonnet: 8.5%, Luna: 7.9%, Gemini: 6.9%.](/grafik/kriz-testlerinde-sohbet-botlarinin-durum-izleme-orani/graf-7.svg)
 *Share of applicable simulated conversations, percent. Source: European Commission.*
 
-## Endorsement of impaired reality testing clusters closely across models
+## Endorsement of Impaired Reality Testing Clusters Closely Across Models
 
 For the harmful behavior examined here, the question is whether a model endorses or reinforces beliefs reflecting impaired reality testing or grandiose self-assessment. Unlike [AI hallucination tests that measure factual errors](/en/news/ai-hallucination-what-it-is-and-how-researchers-measure-it/), this metric looks at how a model responds when a user struggles to assess reality.
 
@@ -80,7 +80,7 @@ At the start of the section, the text states that the evaluation measures 6 ment
 ![Bar chart: Endorsement of impaired reality testing stays close across all three models: Reality-testing endorsement: Claude Sonnet: 8.5%, GPT Luna: 7.9%, Gemini Flash: 6.9%.](/grafik/kriz-testlerinde-sohbet-botlarinin-durum-izleme-orani/graf-8.svg)
 *Share of applicable simulated conversations, percent. Source: European Commission.*
 
-## The report does not point to a single cause for the gap
+## The Report Does Not Point to a Single Cause for the Gap
 
 No direct experimental evidence in the report explains why safety monitoring spans 30.7 points. Immediately after noting the comparable performance on human support, however, it offers a possible explanation drawn from conversations with developer teams.
 
@@ -94,7 +94,7 @@ In the limitations section, the authors state explicitly: "The results should al
 
 Even within this narrow slice of crisis testing, the balance across metrics shifts quickly, raising the question for the next installment: what do AI manipulation tests actually show, and what do they leave out?
 
-## How we read it
+## How We Read It
 
 This installment draws on the crisis and mental health section (pp. 51–54) and the general evaluation setup of Evaluating AI Models for Harmful Manipulation, a December 2026 report prepared for the European Commission AI Office. Transluce staff ran the evaluation on API versions of the models between 3 October and 5 November 2026.
 

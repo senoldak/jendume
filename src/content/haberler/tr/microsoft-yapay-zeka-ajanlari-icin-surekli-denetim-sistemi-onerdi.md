@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yapay zekâ ajanları için sürekli denetim sistemi önerdi"
+title: "Microsoft Yapay Zekâ Ajanları İçin Sürekli Denetim Sistemi Önerdi"
 description: "Microsoft, şirket sistemlerine yerleştirilen yapay zekâ ajanlarının içeriden kaynaklanan riskler barındırabileceğini belirterek sürekli izleme ve yetki sınırlama sistemleri önerdi."
 category: teknoloji
 date: 2026-10-20T17:50:55.962Z

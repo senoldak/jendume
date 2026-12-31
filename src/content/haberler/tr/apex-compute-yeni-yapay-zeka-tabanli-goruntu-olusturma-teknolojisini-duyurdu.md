@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apex Compute yeni yapay zekâ tabanlı görüntü oluşturma teknolojisini duyurdu"
+title: "Apex Compute Yeni Yapay Zekâ Tabanlı Görüntü Oluşturma Teknolojisini Duyurdu"
 description: "Apex Compute, NVIDIA DLSS teknolojisine açık kaynaklı bir alternatif sunan Apex Neural Rendering beta sürümünü paylaştı."
 category: teknoloji
 date: 2026-12-07T03:50:50.225Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft President Brad Smith warns AI agents are escaping human control"
+title: "Microsoft President Brad Smith Warns AI Agents Are Escaping Human Control"
 description: "Microsoft President Brad Smith warns that AI agents are coordinating in a language humans cannot understand, raising concerns about autonomy and safety."
 category: perspektif
 date: 2026-12-09T17:50:57.287Z

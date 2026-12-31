@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Abu Dabi yapay zekâ destekli dış iskelet teknolojisinde merkez oluyor"
+title: "Abu Dabi Yapay Zekâ Destekli Dış İskelet Teknolojisinde Merkez Oluyor"
 description: "Yapay zekâ ve sensörlerle donatılan dış iskeletler, insan vücudunun fiziksel sınırlarını genişleterek rehabilitasyon ve endüstriyel işlerde destek sağlıyor."
 category: teknoloji
 date: 2026-12-15T11:50:54.824Z

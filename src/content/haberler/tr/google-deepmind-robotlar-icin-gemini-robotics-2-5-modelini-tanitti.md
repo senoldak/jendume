@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind robotlar için Gemini Robotics 2.5 modelini tanıttı"
+title: "Google DeepMind Robotlar İçin Gemini Robotics 2.5 Modelini Tanıttı"
 description: "Google DeepMind, robotların el becerisini, güvenilirliğini ve öğrenme hızını artıran yeni görme-dil-eylem modeli Gemini Robotics 2.5'i duyurdu."
 category: yapay-zeka
 date: 2026-11-25T19:50:51.179Z

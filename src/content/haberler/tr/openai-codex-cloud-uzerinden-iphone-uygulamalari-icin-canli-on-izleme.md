@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, Codex Cloud üzerinden iPhone uygulamaları için canlı ön izleme sunuyor"
+title: "OpenAI, Codex Cloud Üzerinden iPhone Uygulamaları İçin Canlı Ön İzleme Sunuyor"
 description: "OpenAI, uygulama geliştirme platformu Codex Cloud'a eklediği yeni özellikle, kullanıcıların iPhone ve iPad uygulamalarını tarayıcı üzerinden canlı olarak test etmesine olanak tanıyor."
 category: yapay-zeka
 date: 2026-12-29T09:50:56.421Z

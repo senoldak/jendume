@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple launches new study app to examine how people use AI for health"
+title: "Apple Launches New Study App to Examine How People Use AI for Health"
 description: "Apple has partnered with OpenEvidence to launch a new U.S. study examining how people interact with conversational health AI tools."
 category: bilim
 date: 2026-11-16T03:50:49.336Z

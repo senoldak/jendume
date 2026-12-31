@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Southeast Asia sees rapid AI adoption despite low personal subscription rates"
+title: "Southeast Asia Sees Rapid AI Adoption Despite Low Personal Subscription Rates"
 description: "Generative AI adoption in Southeast Asia reached 243 million people in under three years, though only 1% to 2% pay for personal subscriptions."
 category: ekonomi
 date: 2026-10-22T03:50:54.679Z

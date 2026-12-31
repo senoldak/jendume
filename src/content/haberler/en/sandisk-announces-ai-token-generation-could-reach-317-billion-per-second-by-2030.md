@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sandisk announces AI token generation could reach 317 billion per second by 2030"
+title: "Sandisk Announces AI Token Generation Could Reach 317 Billion per Second by 2030"
 description: "The Tokenomics 2030 report released by Sandisk examines the growth potential in global artificial intelligence data processing capacity."
 category: teknoloji
 date: 2026-11-24T11:50:52.477Z

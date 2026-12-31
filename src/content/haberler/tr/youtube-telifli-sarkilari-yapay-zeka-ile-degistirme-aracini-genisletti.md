@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "YouTube telifli şarkıları yapay zekâ ile değiştirme aracını genişletti"
+title: "YouTube Telifli Şarkıları Yapay Zekâ ile Değiştirme Aracını Genişletti"
 description: "YouTube, telif talebi alan videolar için yapay zekâ ile telifsiz enstrümantal parça üreten aracı dünya genelinde kullanıma sundu."
 category: teknoloji
 date: 2026-11-04T07:50:56.541Z

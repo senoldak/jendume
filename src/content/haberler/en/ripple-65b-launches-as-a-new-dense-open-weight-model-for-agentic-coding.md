@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ripple-65B launches as a new dense open-weight model for agentic coding"
+title: "Ripple-65B Launches as a New Dense Open-Weight Model for Agentic Coding"
 description: "Ricursive has released Ripple-65B, a dense model designed for coding tasks, offering high performance with a more efficient architecture."
 category: yapay-zeka
 date: 2026-11-05T03:50:51.747Z

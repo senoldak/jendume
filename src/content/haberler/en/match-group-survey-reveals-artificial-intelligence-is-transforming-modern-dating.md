@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Match Group survey reveals artificial intelligence is transforming modern dating"
+title: "Match Group Survey Reveals Artificial Intelligence Is Transforming Modern Dating"
 description: "A new survey published by Match Group shows that a significant portion of singles are using artificial intelligence to navigate romantic relationships."
 category: yapay-zeka
 date: 2026-10-31T13:52:04.963Z

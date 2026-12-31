@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Nasdaq borsasındaki ilk işlem gününde 2 trilyon dolarlık değere ulaştı"
+title: "Anthropic, Nasdaq Borsasındaki İlk İşlem Gününde 2 Trilyon Dolarlık Değere Ulaştı"
 description: "Yapay zekâ geliştiricisi Anthropic, Nasdaq'taki ilk halka arzında rekor bir rakam toplayarak büyük bir piyasa değerine ulaştı."
 category: ekonomi
 date: 2026-11-19T19:50:52.630Z

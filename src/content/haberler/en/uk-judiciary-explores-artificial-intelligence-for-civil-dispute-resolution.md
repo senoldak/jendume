@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK judiciary explores artificial intelligence for civil dispute resolution"
+title: "UK Judiciary Explores Artificial Intelligence for Civil Dispute Resolution"
 description: "Senior judge Geoffrey Vos discusses how artificial intelligence is transforming court procedures and legal practices in the United Kingdom."
 category: perspektif
 date: 2026-10-28T07:51:31.580Z

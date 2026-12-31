@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bee expands its personal AI wearable lineup with two new devices"
+title: "Bee Expands Its Personal AI Wearable Lineup with Two New Devices"
 description: "The Bee Frontier and Bee Eclipse have been announced, introducing wearable and magnetic devices designed to summarize daily conversations."
 category: teknoloji
 date: 2026-10-15T12:50:59.336Z

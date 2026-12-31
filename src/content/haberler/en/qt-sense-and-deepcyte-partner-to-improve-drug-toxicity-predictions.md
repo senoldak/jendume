@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "QT Sense and DeepCyte partner to improve drug toxicity predictions"
+title: "QT Sense and DeepCyte Partner to Improve Drug Toxicity Predictions"
 description: "Quantum sensing technology and AI-driven toxicology models are joining forces to detect drug effects on human cells earlier and more accurately."
 category: bilim
 date: 2026-12-08T09:50:52.742Z

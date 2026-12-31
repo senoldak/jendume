@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Akıllı televizyonlardaki reklamlar yapay zekâ yazılımıyla temizleniyor"
+title: "Akıllı Televizyonlardaki Reklamlar Yapay Zekâ Yazılımıyla Temizleniyor"
 description: "Geliştiriciler, akıllı televizyonlardaki reklamları ve takipçileri kaldırmak için yapay zekâ tabanlı kodlama araçlarını kullanmaya başladı."
 category: teknoloji
 date: 2026-10-21T03:50:56.510Z

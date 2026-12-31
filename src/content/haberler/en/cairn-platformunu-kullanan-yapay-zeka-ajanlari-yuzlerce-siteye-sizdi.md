@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cairn platform AI agents breach websites in automated hacker campaign"
+title: "Cairn Platform AI Agents Breach Websites in Automated Hacker Campaign"
 description: "Researchers revealed that AI agents using the open-source Cairn platform were deployed by a hacker to breach the websites of more than 100 companies."
 category: teknoloji
 date: 2026-10-19T15:51:16.207Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI stalls IPO plans amid revenue growth and cost concerns"
+title: "OpenAI Stalls IPO Plans amid Revenue Growth and Cost Concerns"
 description: "OpenAI faces investor hesitation and slowing revenue growth as it targets a multi-billion dollar public market debut."
 category: ekonomi
 date: 2026-12-29T03:51:03.412Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Skills.sh üzerindeki sahte yapay zekâ eklentileri bilgisayarlara sızıyor"
+title: "Skills.sh Üzerindeki Sahte Yapay Zekâ Eklentileri Bilgisayarlara Sızıyor"
 description: "Kodlama asistanları için kullanılan eklenti dizininde, kullanıcıların verilerini çalmayı hedefleyen binlerce sahte yazılım tespit edildi."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

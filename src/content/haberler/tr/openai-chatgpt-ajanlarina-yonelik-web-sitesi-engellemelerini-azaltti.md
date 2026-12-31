@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ChatGPT ajanlarına yönelik web sitesi engellemelerini azalttı"
+title: "OpenAI ChatGPT Ajanlarına Yönelik Web Sitesi Engellemelerini Azalttı"
 description: "OpenAI, ChatGPT ajanlarının web sitelerine erişimini engelleyen bariyerlerin Kasım ayında azaldığını duyurdu."
 category: yapay-zeka
 date: 2026-12-16T17:50:57.300Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "E(3)-Pose modeli bebek beyin MR taramalarındaki hareket sorununu çözüyor"
+title: "E(3)-Pose Modeli Bebek Beyin MR Taramalarındaki Hareket Sorununu Çözüyor"
 description: "Araştırmacılar, hareket halindeki fetüslerin başını yüksek çözünürlükle tarayabilen E(3)-Pose adlı derin öğrenme modelini geliştirdi."
 category: bilim
 date: 2026-10-19T19:50:59.833Z

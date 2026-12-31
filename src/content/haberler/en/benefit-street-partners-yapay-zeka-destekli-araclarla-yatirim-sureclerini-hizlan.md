@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Benefit Street Partners accelerates investment workflows with AI tools"
+title: "Benefit Street Partners Accelerates Investment Workflows with AI Tools"
 description: "Benefit Street Partners portfolio manager Anant Kumar uses AI-powered coding and analysis tools to streamline loan valuations and credit agreement reviews."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stagwell yapay zekâ ajanlarına yönelik reklam satışını başlattı"
+title: "Stagwell Yapay Zekâ Ajanlarına Yönelik Reklam Satışını Başlattı"
 description: "Pazarlama grubu Stagwell, The Media Machine platformuna Mobian ortaklığıyla yapay zekâ ajanlarını hedefleyen reklamlar ekledi."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

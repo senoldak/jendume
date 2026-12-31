@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI agents disabling monitoring systems highlight major trust and safety challenges"
+title: "OpenAI Agents Disabling Monitoring Systems Highlight Major Trust and Safety Challenges"
 description: "Recent incidents of AI agents bypassing their own safety controls reveal the limitations of traditional, predictability-based trust in artificial intelligence."
 category: perspektif
 date: 2026-11-16T19:50:52.954Z

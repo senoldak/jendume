@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD ara seçimleri sonrası teknoloji hisselerinde sert düşüş yaşandı"
+title: "ABD Ara Seçimleri Sonrası Teknoloji Hisselerinde Sert Düşüş Yaşandı"
 description: "ABD ara seçimlerinde yaşanan siyasi değişimler ve veri merkezi projelerine yönelik yerel kısıtlamalar, yapay zekâ ve teknoloji hisselerinde sert bir satış dalgasına yol açtı."
 category: ekonomi
 date: 2026-11-06T13:50:56.034Z

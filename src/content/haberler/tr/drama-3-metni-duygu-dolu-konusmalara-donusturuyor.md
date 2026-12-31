@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Drama 3 metni duygu dolu konuşmalara dönüştürüyor"
+title: "Drama 3 Metni Duygu Dolu Konuşmalara Dönüştürüyor"
 description: "Fish Audio tarafından geliştirilen 35 milyar parametrelik yeni açık ağırlıklı ses modeli Drama 3, metinleri duygu yönetimiyle birlikte doğal bir seslendirmeye dönüştürüyor."
 category: teknoloji
 date: 2026-10-15T00:51:10.349Z

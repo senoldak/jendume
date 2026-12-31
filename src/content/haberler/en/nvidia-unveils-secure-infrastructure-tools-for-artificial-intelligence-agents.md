@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA unveils secure infrastructure tools for artificial intelligence agents"
+title: "NVIDIA Unveils Secure Infrastructure Tools for Artificial Intelligence Agents"
 description: "At the GTC event in Washington D.C., NVIDIA announced new infrastructure tools and OpenShell software designed to ensure the secure operation of AI agents."
 category: teknoloji
 date: 2026-12-02T03:51:01.226Z

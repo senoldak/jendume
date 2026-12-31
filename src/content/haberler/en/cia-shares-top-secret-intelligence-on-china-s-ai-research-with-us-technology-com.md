@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CIA shares top-secret intelligence on China’s AI research with US technology companies"
+title: "CIA Shares Top-Secret Intelligence on China’s AI Research with US Technology Companies"
 description: "The US intelligence agency is sharing classified data on China's AI progress with leading tech firms to maintain a strategic advantage and protect national security."
 category: dunya
 date: 2026-12-09T19:51:04.273Z

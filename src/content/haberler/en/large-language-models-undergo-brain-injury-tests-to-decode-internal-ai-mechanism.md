@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Large language models undergo brain injury tests to decode internal AI mechanisms"
+title: "Large Language Models Undergo Brain Injury Tests to Decode Internal AI Mechanisms"
 description: "Researchers are applying clinical neurology methods to AI by inducing lesions in models to understand how they process language and why they fail."
 category: bilim
 date: 2026-11-19T19:50:52.630Z

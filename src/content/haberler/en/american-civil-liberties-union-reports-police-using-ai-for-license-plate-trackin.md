@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "American Civil Liberties Union reports police using AI for license plate tracking"
+title: "American Civil Liberties Union Reports Police Using AI for License Plate Tracking"
 description: "A new ACLU report reveals that police are using AI travel pattern analysis to pull over drivers with no evidence of a crime."
 category: perspektif
 date: 2026-10-28T07:51:31.580Z

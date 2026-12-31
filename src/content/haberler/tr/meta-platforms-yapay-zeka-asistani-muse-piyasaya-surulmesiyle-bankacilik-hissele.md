@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta Platforms yapay zekâ asistanı Muse piyasaya sürülmesiyle bankacılık hisselerinde düşüş yaşandı"
+title: "Meta Platforms Yapay Zekâ Asistanı Muse Piyasaya Sürülmesiyle Bankacılık Hisselerinde Düşüş Yaşandı"
 description: "Yapay zekâ ajanlarının banka mevduatlarını ve finans sektörünü sarsabileceği endişesi Wall Street'te tartışma yaratırken, banka yöneticileri bu tehdidin abartıldığını savunuyor."
 category: ekonomi
 date: 2026-10-23T15:51:04.385Z

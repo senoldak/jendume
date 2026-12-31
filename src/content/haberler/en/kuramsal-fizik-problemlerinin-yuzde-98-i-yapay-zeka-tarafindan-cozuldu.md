@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Advanced AI agents solve 98 percent of theoretical physics benchmark problems"
+title: "Advanced AI Agents Solve 98 Percent of Theoretical Physics Benchmark Problems"
 description: "A new evaluation benchmark created by thirty-five researchers shows that leading AI agents can accurately solve complex theoretical physics problems at a minimal cost per problem."
 category: bilim
 date: 2026-10-15T16:51:04.644Z

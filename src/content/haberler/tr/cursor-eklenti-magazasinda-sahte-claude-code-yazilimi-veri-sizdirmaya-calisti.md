@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cursor eklenti mağazasında sahte Claude Code yazılımı veri sızdırmaya çalıştı"
+title: "Cursor Eklenti Mağazasında Sahte Claude Code Yazılımı Veri Sızdırmaya Çalıştı"
 description: "Cursor platformunun eklenti mağazasında yer alan sahte bir Claude Code eklentisi, yaklaşık on bir saat boyunca kullanıcı verilerini hedef aldı."
 category: teknoloji
 date: 2026-10-30T19:51:35.637Z

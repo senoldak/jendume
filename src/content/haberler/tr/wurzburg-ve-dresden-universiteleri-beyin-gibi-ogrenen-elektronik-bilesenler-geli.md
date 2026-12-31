@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Würzburg ve Dresden üniversiteleri beyin gibi öğrenen elektronik bileşenler geliştirdi"
+title: "Würzburg ve Dresden Üniversiteleri Beyin Gibi Öğrenen Elektronik Bileşenler Geliştirdi"
 description: "Araştırmacılar, beyindeki sinapslar ve nöronlar gibi çalışarak enerji verimliliği sağlayan yeni oksit tabanlı elektronik bileşenler üretti."
 category: bilim
 date: 2026-12-01T13:50:56.124Z

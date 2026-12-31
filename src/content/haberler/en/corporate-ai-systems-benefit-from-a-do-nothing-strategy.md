@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Corporate AI systems benefit from a \"do nothing\" strategy"
+title: "Corporate AI Systems Benefit from a \"Do Nothing\" Strategy"
 description: "AI tools intervening in every process do not always yield the best results; sometimes the most strategic decision is for the system to step back."
 category: perspektif
 date: 2026-11-18T09:50:52.538Z

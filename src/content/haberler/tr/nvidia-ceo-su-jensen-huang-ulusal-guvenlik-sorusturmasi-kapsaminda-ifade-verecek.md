@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia CEO'su Jensen Huang, ulusal güvenlik soruşturması kapsamında ifade verecek"
+title: "Nvidia CEO'su Jensen Huang, Ulusal Güvenlik Soruşturması Kapsamında İfade Verecek"
 description: "Nvidia'nın eski CEO'su Jensen Huang, şirketin gelişmiş çip teknolojilerinin Çin'e sızdırılması iddiaları ve ulusal güvenlik endişeleri üzerine Kongre'de kapalı oturuma katılacak."
 category: dunya
 date: 2026-12-05T03:50:49.798Z

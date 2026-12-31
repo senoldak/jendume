@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind detects RSA-1024 encryption vulnerabilities 1600 times faster"
+title: "Google DeepMind Detects RSA-1024 Encryption Vulnerabilities 1600 Times Faster"
 description: "AI agents developed by Google DeepMind have identified vulnerabilities in the legacy RSA-1024 encryption standard 1600 times faster than previous methods."
 category: bilim
 date: 2026-11-08T15:50:52.205Z

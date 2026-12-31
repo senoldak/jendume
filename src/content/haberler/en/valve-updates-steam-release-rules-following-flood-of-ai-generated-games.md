@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Valve updates Steam release rules following flood of AI-generated games"
+title: "Valve Updates Steam Release Rules Following Flood of AI-Generated Games"
 description: "Valve is updating its Steam release rules to clear a backlog of approvals caused by a recent wave of AI-generated games."
 category: teknoloji
 date: 2026-11-04T09:52:44.183Z

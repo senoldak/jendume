@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Artcraft develops open-source clones of Adobe apps using Claude"
+title: "Artcraft Develops Open-Source Clones of Adobe Apps Using Claude"
 description: "Developers are using artificial intelligence tools to create free and open-source alternatives to popular software, sparking intense debates over copyright and subscription business models."
 category: teknoloji
 date: 2026-11-01T15:50:57.935Z

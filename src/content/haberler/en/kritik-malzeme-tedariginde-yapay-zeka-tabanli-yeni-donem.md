@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI-powered platform secures funding to reshape critical supply chains"
+title: "AI-Powered Platform Secures Funding to Reshape Critical Supply Chains"
 description: "Indian startup Scimplify has raised $25 million to expand its AI-driven approach to producing specialty chemicals and critical materials."
 category: ekonomi
 date: 2026-10-14T12:51:04.391Z

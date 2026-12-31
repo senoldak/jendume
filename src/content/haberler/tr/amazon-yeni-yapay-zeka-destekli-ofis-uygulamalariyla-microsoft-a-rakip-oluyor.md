@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon yeni yapay zekâ destekli ofis uygulamalarıyla Microsoft'a rakip oluyor"
+title: "Amazon Yeni Yapay Zekâ Destekli Ofis Uygulamalarıyla Microsoft'a Rakip Oluyor"
 description: "Amazon Web Services (AWS), Microsoft'un Word, Excel ve PowerPoint uygulamalarına rakip olarak tasarlanan yapay zekâ odaklı Quick Docs, Quick Sheets ve Quick Slides yazılımlarını tanıttı."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

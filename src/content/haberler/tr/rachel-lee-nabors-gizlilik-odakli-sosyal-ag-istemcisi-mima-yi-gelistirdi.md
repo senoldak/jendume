@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Rachel Lee Nabors, gizlilik odaklı sosyal ağ istemcisi Mima'yı geliştirdi"
+title: "Rachel Lee Nabors, Gizlilik Odaklı Sosyal Ağ İstemcisi Mima'yı Geliştirdi"
 description: "Eski React ekibinden Rachel Lee Nabors, farklı sosyal ağları cihaz üstü küçük dil modelleriyle bir araya getiren Mima projesini anlattı."
 category: teknoloji
 date: 2026-10-19T11:50:54.213Z

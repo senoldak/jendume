@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla otonom sürüş yazılımı FSD V15 sürümünü kullanıma sundu"
+title: "Tesla Otonom Sürüş Yazılımı FSD V15 Sürümünü Kullanıma Sundu"
 description: "Tesla, tam otonom sürüş destek sistemi FSD'nin V15 sürümünü kademeli olarak kullanıcılarla buluşturmaya başladı."
 category: teknoloji
 date: 2026-11-22T03:50:52.079Z

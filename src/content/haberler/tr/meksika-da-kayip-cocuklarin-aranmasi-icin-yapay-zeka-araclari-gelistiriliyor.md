@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meksika'da kayıp çocukların aranması için yapay zekâ araçları geliştiriliyor"
+title: "Meksika'da Kayıp Çocukların Aranması İçin Yapay Zekâ Araçları Geliştiriliyor"
 description: "Meksika'daki iki üniversite, ülkede sayısı 134 bini aşan kayıp kişilerin bulunması ve yaşlandırma süreçlerinin yürütülmesi için iki yeni yapay zekâ aracı geliştirdi."
 category: bilim
 date: 2026-10-17T03:50:54.401Z

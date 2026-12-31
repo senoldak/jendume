@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic uses AI to uncover theoretical weaknesses in post-quantum cryptography"
+title: "Anthropic Uses AI to Uncover Theoretical Weaknesses in Post-Quantum Cryptography"
 description: "Anthropic has utilized unreleased Claude models to identify theoretical vulnerabilities in emerging post-quantum encryption standards."
 category: teknoloji
 date: 2026-12-01T09:51:04.218Z

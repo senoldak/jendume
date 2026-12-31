@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT introduces autonomous agents for healthcare workflows"
+title: "ChatGPT Introduces Autonomous Agents for Healthcare Workflows"
 description: "ChatGPT for Healthcare has been updated with autonomous agents and new plugins to reduce manual administrative tasks for medical professionals."
 category: yapay-zeka
 date: 2026-11-16T15:50:52.618Z

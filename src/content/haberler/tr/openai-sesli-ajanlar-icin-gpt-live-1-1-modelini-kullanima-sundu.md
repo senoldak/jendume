@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI sesli ajanlar için GPT-Live-1.1 modelini kullanıma sundu"
+title: "OpenAI Sesli Ajanlar İçin GPT-Live-1.1 Modelini Kullanıma Sundu"
 description: "OpenAI, iki yönlü sesli iletişim sunan GPT-Live-1.1 modelini API üzerinden erişime açarak bekleme süresi maliyetini dakikada 0,02 dolara düşürdü."
 category: yapay-zeka
 date: 2026-11-21T13:50:50.702Z

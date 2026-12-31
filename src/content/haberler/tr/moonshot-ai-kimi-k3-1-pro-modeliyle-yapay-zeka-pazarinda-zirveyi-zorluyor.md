@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Moonshot AI, Kimi K3.1 Pro modeliyle yapay zekâ pazarında zirveyi zorluyor"
+title: "Moonshot AI, Kimi K3.1 Pro Modeliyle Yapay Zekâ Pazarında Zirveyi Zorluyor"
 description: "Moonshot AI tarafından geliştirilen yeni akıl yürütme modeli Kimi K3.1 Pro, yapay zekâ endeksinde dördüncü sıraya yerleşerek lider modellere yaklaştı."
 category: yapay-zeka
 date: 2026-10-23T19:51:05.283Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Revolut cuts AI coding costs by 90 percent through self-hosting"
+title: "Revolut Cuts AI Coding Costs by 90 Percent Through Self-Hosting"
 description: "Fintech giant Revolut has significantly reduced software development expenses by shifting to open-source AI models hosted on its own infrastructure."
 category: ekonomi
 date: 2026-11-05T13:50:50.475Z

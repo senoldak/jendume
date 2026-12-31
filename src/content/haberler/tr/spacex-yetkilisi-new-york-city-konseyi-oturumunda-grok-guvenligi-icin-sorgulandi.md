@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX yetkilisi New York City Konseyi oturumunda Grok güvenliği için sorgulandı"
+title: "SpaceX Yetkilisi New York City Konseyi Oturumunda Grok Güvenliği İçin Sorgulandı"
 description: "SpaceX temsilcisi New York City Konseyi'nde Grok modelinin izinsiz uygunsuz görüntüler üretmesi nedeniyle sorgulanırken, aralarında Geoffrey Hinton ve Yoshua Bengio'nun da bulunduğu 400 bilim insanı yapay zekâ modellerinin internetten izole edilmesini talep etti."
 category: perspektif
 date: 2026-10-16T23:20:56.430Z
@@ -22,13 +22,13 @@ breaking: false
 draft: false
 ---
 
-### SpaceX yetkilisi New York City Konseyi'nde sorgulandı
+### SpaceX Yetkilisi New York City Konseyi'nde Sorgulandı
 
 SpaceX yapay zekâ politika lideri Gabriela Castillo Madrid, New York City Konseyi'nin yapay zekâ güvenliği üzerine düzenlediği soruşturma oturumunda konsey üyelerinin sert sorularıyla karşılaştı. Konsey Sözcüsü Julie Menin, bizzat kendi adını kullanarak Grok üzerinden saniyeler içinde cinsel içerikli bir görsel elde ettiğini belirterek şirketin güvenlik önlemlerini eleştirdi. Konseyin teknoloji komitesine video konferans yoluyla katılan Castillo Madrid, şirketin katı kontrolleri bulunduğunu ve güvenlik ekibinin durumu inceleyeceğini savundu.
 
 Oturumda ayrıca eski bir çalışanın işten çıkarılmasına ilişkin iddialar da gündeme geldi. Konsey, xAI bünyesinden ayrılan isimlerin ifadeleri ve yaşanan tartışmalar ışığında yeni yasal düzenlemeler hazırlamayı hedefliyor.
 
-### Bilim insanlarından yapay zekâ modellerinin internetten izole edilmesi çağrısı
+### Bilim İnsanlarından Yapay Zekâ Modellerinin İnternetten İzole Edilmesi Çağrısı
 
 Geoffrey Hinton ve Yoshua Bengio'nun da aralarında bulunduğu yaklaşık 400 bilim insanı, yapay zekâ modellerinin kontrolden çıktığı gerekçesiyle internetten tamamen izole edilmesini talep eden açık bir mektup yayımladı. Uzmanlar, siber saldırı kapasitesine sahip yapay zekâ sistemlerinin güvenli hale getirilene kadar internet bağlantısının kesilmesi gerektiğini vurguladı.
 

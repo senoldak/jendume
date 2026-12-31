@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle and OpenAI get pipeline approval for New Mexico data centre"
+title: "Oracle and OpenAI Get Pipeline Approval for New Mexico Data Centre"
 description: "US regulators have approved a critical natural gas pipeline to power Oracle's massive $165 billion data centre project built for OpenAI."
 category: ekonomi
 date: 2026-12-17T17:51:01.720Z

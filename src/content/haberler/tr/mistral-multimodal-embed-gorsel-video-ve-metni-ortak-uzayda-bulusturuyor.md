@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral Multimodal Embed görsel, video ve metni ortak uzayda buluşturuyor"
+title: "Mistral Multimodal Embed Görsel, Video ve Metni Ortak Uzayda Buluşturuyor"
 description: "Mistral AI, görselleri, videoları ve çok dilli metinleri ortak bir uzayda işleyen 1,24 milyar parametreli açık ağırlıklı yeni modelini yayımladı."
 category: yapay-zeka
 date: 2026-12-01T17:51:05.276Z

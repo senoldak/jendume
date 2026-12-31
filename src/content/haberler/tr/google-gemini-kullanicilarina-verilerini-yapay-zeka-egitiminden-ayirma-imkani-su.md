@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Gemini kullanıcılarına verilerini yapay zekâ eğitiminden ayırma imkânı sunuyor"
+title: "Google, Gemini Kullanıcılarına Verilerini Yapay Zekâ Eğitiminden Ayırma İmkânı Sunuyor"
 description: "Google, Gemini uygulamasında sohbet geçmişini yapay zekâ eğitiminden bağımsız hale getiren yeni gizlilik kontrollerini kullanıma sunuyor."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

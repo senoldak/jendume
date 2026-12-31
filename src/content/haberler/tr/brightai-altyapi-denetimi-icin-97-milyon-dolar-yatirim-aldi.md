@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "BrightAI, altyapı denetimi için 97 milyon dolar yatırım aldı"
+title: "BrightAI, Altyapı Denetimi İçin 97 Milyon Dolar Yatırım Aldı"
 description: "Kaliforniya merkezli BrightAI, enerji ve su altyapılarını yapay zekâ destekli sensörler ve robotlarla izlemek için 97 milyon dolarlık yeni bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-11-18T17:50:55.889Z

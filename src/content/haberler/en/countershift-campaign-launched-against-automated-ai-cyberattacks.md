@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Countershift campaign launched against automated AI cyberattacks"
+title: "Countershift Campaign Launched Against Automated AI Cyberattacks"
 description: "A 90-day campaign named Countershift has been launched to help organizations defend against faster, automated cyberattacks driven by artificial intelligence."
 category: dunya
 date: 2026-12-01T21:50:52.612Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Nscale ve OpenAI şirketlerinde finansal ve hukuki süreçler · 10 Aralık, kapanış"
+title: "Anthropic, Nscale ve OpenAI Şirketlerinde Finansal ve Hukuki Süreçler · 10 Aralık, Kapanış"
 description: "Yapay zeka dünyasında Anthropic telif davalarıyla, Nscale finansman kriziyle, OpenAI ise halka arz planlarıyla gündemde."
 category: ekonomi
 date: 2026-12-11T03:50:51.445Z

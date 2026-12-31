@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic requires grant applicants to waive claims over independent research"
+title: "Anthropic Requires Grant Applicants to Waive Claims over Independent Research"
 description: "Anthropic asks researchers applying for its grants to waive any claims regarding similarities between their proposals and the company's independent research."
 category: perspektif
 date: 2026-12-24T11:50:52.911Z

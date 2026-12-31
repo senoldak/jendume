@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PaperCut print servers face attacks built by artificial intelligence"
+title: "PaperCut Print Servers Face Attacks Built by Artificial Intelligence"
 description: "PaperCut has urged customers to disconnect print servers from the internet due to active cyberattacks leveraging artificial intelligence to exploit vulnerabilities."
 category: teknoloji
 date: 2026-12-25T17:50:58.351Z

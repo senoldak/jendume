@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Gemini Decision 1, a model that classifies instead of generating"
+title: "Google Launches Gemini Decision 1, a Model That Classifies Instead of Generating"
 description: "Google has introduced Gemini Decision 1, a new AI model designed to classify and score data rather than generating text."
 category: yapay-zeka
 date: 2026-11-18T17:50:55.889Z

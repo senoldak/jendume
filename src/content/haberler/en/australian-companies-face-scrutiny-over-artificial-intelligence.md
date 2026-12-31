@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australian companies face scrutiny over artificial intelligence"
+title: "Australian Companies Face Scrutiny over Artificial Intelligence"
 description: "As debates over artificial intelligence and employment continue, the actual role of technology in recent corporate decisions is being reexamined."
 category: ekonomi
 date: 2026-11-15T15:50:49.624Z

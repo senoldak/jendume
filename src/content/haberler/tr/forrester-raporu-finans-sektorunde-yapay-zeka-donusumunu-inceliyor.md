@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Forrester raporu finans sektöründe yapay zekâ dönüşümünü inceliyor"
+title: "Forrester Raporu Finans Sektöründe Yapay Zekâ Dönüşümünü İnceliyor"
 description: "Forrester Research yeni raporunda, finans sektörünün 2027 yılında dijital bankacılıktan yapay zekâ odaklı akıllı finansa geçeceğini öngörüyor."
 category: ekonomi
 date: 2026-11-04T21:50:51.597Z

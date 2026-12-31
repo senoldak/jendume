@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ bilinci ihtimalini halka arz risklerine ekledi"
+title: "Anthropic Yapay Zekâ Bilinci İhtimalini Halka Arz Risklerine Ekledi"
 description: "Anthropic, yapay zekânın bilinç kazanabileceği ihtimalini halka arz belgesinde yatırımcılara risk olarak duyururken filozof Thomas Nagel bu yaklaşıma sert tepki gösterdi."
 category: perspektif
 date: 2026-11-24T05:50:52.582Z

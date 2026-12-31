@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Irregular raises $200 million to scale AI model safety testing"
+title: "Irregular Raises $200 Million to Scale AI Model Safety Testing"
 description: "AI safety startup Irregular secures $200 million in funding at a $1.5 billion valuation to expand its model testing infrastructure."
 category: ekonomi
 date: 2026-12-15T13:51:00.045Z

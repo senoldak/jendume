@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI is testing Private Inference to protect enterprise data privacy"
+title: "OpenAI Is Testing Private Inference to Protect Enterprise Data Privacy"
 description: "OpenAI has started testing Private Inference, a new feature designed to protect business prompts and replies using confidential computing."
 category: teknoloji
 date: 2026-11-25T19:50:51.179Z

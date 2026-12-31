@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Haipeng Luo yapay zekâ modellerinin aşırı özgüven sorununu inceliyor"
+title: "Haipeng Luo Yapay Zekâ Modellerinin Aşırı Özgüven Sorununu İnceliyor"
 description: "Yapay zekâ modellerinin insan tercihlerine göre eğitilmesi, sistemlerin olduğundan daha özgüvenli yanıtlar vermesine yol açabiliyor."
 category: perspektif
 date: 2026-12-10T21:50:56.718Z

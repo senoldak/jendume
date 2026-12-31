@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral AI introduces Crashtral for vehicle crash simulations"
+title: "Mistral AI Introduces Crashtral for Vehicle Crash Simulations"
 description: "A new physics-based foundation model has been launched to accelerate crash testing in automotive engineering."
 category: teknoloji
 date: 2026-12-04T17:51:03.442Z

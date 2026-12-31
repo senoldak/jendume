@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI-powered devices are keeping wildlife away from trains and airports"
+title: "AI-Powered Devices Are Keeping Wildlife Away from Trains and Airports"
 description: "Flox Intelligence has developed edge devices powered by artificial intelligence to detect wildlife behavior and deter animals safely."
 category: teknoloji
 date: 2026-10-13T18:52:55.320Z

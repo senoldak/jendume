@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "in-2025-household-internet-is-higher-in-turkiye-than-in-the-eu-total-online"
 uretim: yazi-isleri
-title: "2025'te hane interneti Türkiye'de AB toplamından yüksek, çevrimiçi alışveriş ve vergi beyanı düşük"
+title: "2025'te Hane İnterneti Türkiye'de AB Toplamından Yüksek, Çevrimiçi Alışveriş ve Vergi Beyanı Düşük"
 description: "Eurostat'ın 2025 yılı anketinde kamu kurumlarıyla çevrimiçi etkileşim Türkiye'de AB toplamından yüksek; fark basamağa göre işaret değiştiriyor."
 category: teknoloji
 why_matters: "Dijital hizmetlere erişim tek bir sayıya sığmaz: bağlantı, kullanım ve işlem ayrı basamaklardır ve her basamaktaki pay farklı bir şeyi ölçer."
@@ -21,7 +21,7 @@ Avrupa Birliği İstatistik Ofisi (Eurostat), Türkiye için de AB toplamı içi
 
 Bu yazı o sayıları iyi ya da kötü diye okumuyor. Her basamağın tam olarak neyi sorduğuna ve basamakların birbirinin içinde olup olmadığına bakıyor. Cevabı baştan söyleyebiliriz: bunlar bir merdivenin iç içe basamakları gibi değil, aynı kişilere sorulan ayrı sorular gibi davranıyor.
 
-## Hangi basamakları sayıyoruz?
+## Hangi Basamakları Sayıyoruz?
 
 Eurostat, ulusal istatistik kurumlarının yürüttüğü hane halkı ve bireyler anketini derliyor. Anketin bireylerle ilgili bölümü 16 yaş ile 74 yaş arasındaki kişileri kapsıyor; hane bölümü bu yaş aralığında en az bir kişinin bulunduğu haneleri. Biz bu anketten beş göstergeyi sırayla dizdik.
 
@@ -29,7 +29,7 @@ Birincisi, hanelerin internet bağlantısına sahip olma payı. İkincisi, birey
 
 İlk gösterge haneleri sayıyor, ötekiler bireyleri. Bu fark küçük görünür ama önemli: bir hanede bağlantı varken evdeki herkes interneti kullanıyor olmayabilir. Bu yüzden ilk basamaktan ikinciye geçişte görülen farkı bir kayıp gibi değil, iki ayrı paydanın farkı gibi okuyoruz.
 
-## İlk basamakta fark küçük, ikincide yön değişiyor
+## İlk Basamakta Fark Küçük, İkincide Yön Değişiyor
 
 Hane interneti 2025 yılında Türkiye'de %96,2, AB toplamında %94,8. Aradaki fark 1,4 puan ve Türkiye'nin değeri yüksek. Üç yıl önce, 2022'de, iki değer %94,2 ve %92,4'tü; ikisi de yükselmiş.
 
@@ -42,7 +42,7 @@ Bireylere geçince tablo değişiyor. Son üç ayda interneti kullananların pay
 ![Kare grafik: AB'de bireylerin büyük çoğunluğu son üç ayda interneti kullanmış: AB: Son üç ayda kullandı: %93,79, Daha önce kullandı: %1,77, Hiç kullanmadı: %4,37.](/grafik/dijital-basamaklar/graf-1.svg)
 *AB toplamı, 2025 yılı: bireyler son internet kullanımına göre, yüzde. Kaynak: Eurostat.*
 
-## Bağlananların kaçı alışveriş yapıyor?
+## Bağlananların Kaçı Alışveriş Yapıyor?
 
 Üçüncü basamak çevrimiçi alışveriş. Son üç ayda çevrimiçi alışveriş yapanların payı Türkiye'de %42,3, AB toplamında %62,4. Bu basamakta iki değer arasındaki fark 20,1 puan ve Türkiye'nin değeri düşük.
 
@@ -55,7 +55,7 @@ Alışveriş yapanların kendi içinde de bir dağılım var, çünkü Eurostat 
 
 AB toplamında aynı dört grup %21,3, %20,9, %10,5 ve %9,5. Türkiye'nin değeri bir ya da iki kez alışveriş edenlerde 7,4 puan düşük; üç ile beş kez edenlerde 6,8 puan düşük; altı ile on kez edenlerde 4,8 puan düşük; on kezden çok edenlerde 1,0 puan düşük. Yani fark sıklık arttıkça küçülüyor. Altı kez ya da daha fazla alışveriş edenlerin payı Türkiye'de %14,3, AB toplamında %20,1. Alışveriş farkı bu yüzden yalnızca hiç almayanların farkı değil; seyrek alışveriş edenlerde daha geniş, sık alışveriş edenlerde dar.
 
-## Kamu kurumlarında fark ters dönüyor
+## Kamu Kurumlarında Fark Ters Dönüyor
 
 Dördüncü basamakta tablo tersine dönüyor. Son on iki ayda kamu kurumlarıyla çevrimiçi etkileşime giren bireylerin payı Türkiye'de %71,3, AB toplamında %57,7; Türkiye'nin değeri 13,7 puan yüksek. Alışveriş basamağında düşük olan bir değerin kamu hizmetlerinde yüksek olabilmesi, basamakların birbirini otomatik olarak izlemediğini gösteriyor.
 
@@ -65,7 +65,7 @@ Kişisel bilgilere erişimde ve belge talebinde Türkiye'nin değeri yüksek, ya
 
 Aynı ankette, aynı kişilere, aynı kamu kurumları başlığı altında sorulan iki soruda iki taraf farklı yönlerde ayrışıyor. Bu, genel bir dijital kamu hizmeti düzeyi sayısının olmadığını gösteriyor: her işlem ayrı bir davranış.
 
-## Vergi beyanında fark en geniş
+## Vergi Beyanında Fark En Geniş
 
 Beşinci basamak, vergi beyanını çevrimiçi vermek. 2025 yılında bireylerin %9,7'si Türkiye'de, %38,2'si AB toplamında son on iki ayda vergi beyanını çevrimiçi vermiş. Aradaki fark 28,5 puan ve Türkiye'nin değeri düşük. Beş basamak içindeki en geniş fark bu.
 
@@ -76,7 +76,7 @@ Farkın kaynağı hakkında veri bir şey söylemiyor. Payda tüm bireyler. Beya
 
 Grafikte beş farkı yan yana koyduk: hane interneti 1,4 puan, internet kullanımı −4,0 puan, çevrimiçi alışveriş −20,1 puan, kamu kurumlarıyla etkileşim 13,7 puan, vergi beyanı −28,5 puan. Fark iki basamakta pozitif, üçünde negatif. Tek yönlü bir hikâye bu veriden çıkmıyor.
 
-## Üç yılda ne değişti?
+## Üç Yılda Ne Değişti?
 
 Karşılaştırma için 2022 yılını seçtik, çünkü kamu kurumlarıyla etkileşim sorusu Eurostat'ta 2022 yılında yeni tanımıyla başladı; vergi beyanı göstergesi sonradan eklendiği için bu karşılaştırmanın dışında. Türkiye'de hane interneti 2022–2025 arasında 2,0 puan arttı; internet kullanımı 6,3 puan arttı; çevrimiçi alışveriş 8,7 puan arttı; kamu kurumlarıyla etkileşim 5,3 puan arttı.
 
@@ -87,7 +87,7 @@ AB toplamında aynı dönemde artışlar sırasıyla 2,3, 3,9, 6,3 ve 7,0 puan o
 
 Alışveriş basamağında Türkiye'nin değeri 2022 yılında %33,6, 2025 yılında %42,3. AB toplamında aynı değerler %56,0 ve %62,4. 2025 yılında Türkiye'nin değeri AB toplamından 20,1 puan düşük.
 
-## Karşı okuma: basamaklar gerçekten merdiven mi?
+## Karşı Okuma: Basamaklar Gerçekten Merdiven mi?
 
 Yazının başlığındaki basamak sözü bir kolaylık. Beş gösterge bir merdiven oluşturmuyor, çünkü paydaları farklı ve kimin kimin içinde olduğu her çiftte belli değil. Hane interneti haneleri sayıyor. Alışveriş ve internet kullanımı son üç ayı soruyor; kamu kurumlarıyla etkileşim ve vergi beyanı son on iki ayı. Zaman pencereleri bile aynı değil.
 
@@ -97,13 +97,13 @@ Eurostat vergi beyanı için payı son on iki ayda interneti kullananlar içinde
 
 Bir başka okuma, basamaklar arasındaki farkı davranışın doğal bir özelliği olarak görmek. Alışveriş yapmayan bir kişi kamu kurumunun sitesini kullanıyor olabilir; bunun tersi de doğru. Bu iki basamak aynı kişiler içinde farklı kümeler oluşturuyor. Bu nedenle bir basamağın yüksek olması ötekinin yüksek olacağı anlamına gelmiyor.
 
-## Bu sayıların söylemediği şeyler
+## Bu Sayıların Söylemediği Şeyler
 
 Birincisi, veri kişilerin kendi bildirimlerine dayanıyor; bir işlemin gerçekte yapılıp yapılmadığı kayıtlardan doğrulanmış değil. İkincisi, anket her ülkede ulusal istatistik kurumunca aynı soru listesiyle yürütülüyor ama örneklemin büyüklüğü ve yöntemi ülkeden ülkeye değişebilir; Eurostat bu ayrıntıları ulusal raporlarda tutuyor. Üçüncüsü, vergi beyanı gibi göstergelerde payda tüm bireyler kuralı, beyan verme koşullarının ülkeler arasındaki farkını da sayıya taşıyor. Bunun ne kadarının davranıştan, ne kadarının koşuldan geldiği veriden ayrılamıyor.
 
 Dördüncüsü, bu yazı kısa bir kesit gösteriyor: iki taraf, iki yıl ve beş gösterge. Çevrimiçi bankacılık, çevrimiçi eğitim ya da sağlık hizmeti gibi başka basamaklar başka bir tablo verebilir. Gösterge tanımlarının da zamanla değiştiğini not etmek gerekiyor: kamu kurumlarıyla etkileşim sorusu 2022 yılından itibaren yeni biçimiyle yayımlanıyor, bu yüzden 2022 yılı öncesiyle doğrudan karşılaştırmadık.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 - Eurostat'ın dört veri tablosundan Türkiye ve AB toplamı için 2025 yılı değerlerini çektik: hane internet erişimi, bireylerin internet kullanımı, çevrimiçi alışveriş, kamu kurumlarıyla etkileşim. Karşılaştırma için 2022 yılı değerlerini de aldık.
 - Bireylerin internet kullanım dağılımını kurmak için, interneti üç ay ile on iki ay önce son kez kullananların payını, on iki aydan önce son kez kullananların payına ekledik; sonuç, interneti daha önce kullanmış olanların payı. Bu payı, son üç ayda kullananların ve hiç kullanmayanların payıyla birlikte gösterdik.

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IBM releases Granite Speech 5.0 2B model for multilingual speech transcription"
+title: "IBM Releases Granite Speech 5.0 2B Model for Multilingual Speech Transcription"
 description: "IBM has launched Granite Speech 5.0 2B, an open-source speech-language model designed for transcription and translation across six languages under the Apache 2.0 license."
 category: yapay-zeka
 date: 2026-10-22T07:31:36.476Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic prospectus highlights unseen scale challenges in AI economics"
+title: "Anthropic Prospectus Highlights Unseen Scale Challenges in AI Economics"
 description: "Anthropic's prospective initial public offering prospectus outlines numerous risks, bringing the unique economic challenges of frontier artificial intelligence to light."
 category: ekonomi
 date: 2026-10-30T15:51:54.513Z

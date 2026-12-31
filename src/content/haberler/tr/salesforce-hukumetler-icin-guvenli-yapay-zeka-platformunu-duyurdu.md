@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Salesforce hükümetler için güvenli yapay zekâ platformunu duyurdu"
+title: "Salesforce Hükümetler İçin Güvenli Yapay Zekâ Platformunu Duyurdu"
 description: "Salesforce, gizli istihbarat ve ulusal güvenlik gibi hassas alanlarda faaliyet gösteren kurumlar için özel yapay zekâ platformu Missionforce Foundry'yi tanıttı."
 category: teknoloji
 date: 2026-12-01T13:50:56.124Z

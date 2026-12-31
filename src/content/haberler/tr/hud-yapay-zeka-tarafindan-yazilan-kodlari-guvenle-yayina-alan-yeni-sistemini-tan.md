@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hud, yapay zekâ tarafından yazılan kodları güvenle yayına alan yeni sistemini tanıttı"
+title: "Hud, Yapay Zekâ Tarafından Yazılan Kodları Güvenle Yayına Alan Yeni Sistemini Tanıttı"
 description: "Yazılım geliştirme süreçlerinde yapay zekânın hızına ayak uyduramayan manuel onay süreçleri, Hud'un 'agentic rollouts' teknolojisiyle otonom hale geliyor."
 category: teknoloji
 date: 2026-10-29T15:52:15.776Z

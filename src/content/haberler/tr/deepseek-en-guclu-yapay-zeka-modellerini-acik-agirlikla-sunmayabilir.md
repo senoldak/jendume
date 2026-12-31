@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepSeek en güçlü yapay zekâ modellerini açık ağırlıkla sunmayabilir"
+title: "DeepSeek En Güçlü Yapay Zekâ Modellerini Açık Ağırlıkla Sunmayabilir"
 description: "Çinli yapay zekâ laboratuvarı DeepSeek, küresel lider sistemlerle eşleşen en güçlü modellerini açık ağırlıkla paylaşmaktan vazgeçebilir. Yeni güvenlik politikası, siber saldırılar ve biyolojik tehditler gibi dört risk alanını hedefliyor."
 category: perspektif
 date: 2026-12-06T17:50:54.522Z

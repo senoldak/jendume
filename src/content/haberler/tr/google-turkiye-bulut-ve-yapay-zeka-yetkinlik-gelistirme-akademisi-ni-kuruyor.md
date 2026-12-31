@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Türkiye Bulut ve Yapay Zeka Yetkinlik Geliştirme Akademisi'ni kuruyor"
+title: "Google, Türkiye Bulut ve Yapay Zeka Yetkinlik Geliştirme Akademisi'ni Kuruyor"
 description: "Google Cloud hibesiyle finanse edilen akademi, ilk bir yılda binden fazla resmi sertifika vermeyi hedefliyor."
 category: teknoloji
 date: 2026-10-28T07:51:31.580Z

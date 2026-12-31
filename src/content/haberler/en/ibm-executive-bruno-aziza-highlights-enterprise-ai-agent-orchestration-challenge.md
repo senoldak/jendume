@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IBM executive Bruno Aziza highlights enterprise AI agent orchestration challenges"
+title: "IBM Executive Bruno Aziza Highlights Enterprise AI Agent Orchestration Challenges"
 description: "As enterprise AI moves past pilot projects, the rapid creation of autonomous agents by employees creates new orchestration, security, and cost challenges."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI commits to covering full power costs for its data centers"
+title: "OpenAI Commits to Covering Full Power Costs for Its Data Centers"
 description: "The company has announced new commitments to increase transparency and protect local communities from rising energy costs associated with its infrastructure."
 category: ekonomi
 date: 2026-11-05T11:50:53.328Z

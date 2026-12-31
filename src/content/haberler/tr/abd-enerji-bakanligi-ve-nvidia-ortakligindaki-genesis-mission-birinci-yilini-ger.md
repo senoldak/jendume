@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Enerji Bakanlığı ve NVIDIA ortaklığındaki Genesis Mission birinci yılını geride bıraktı"
+title: "ABD Enerji Bakanlığı ve NVIDIA Ortaklığındaki Genesis Mission Birinci Yılını Geride Bıraktı"
 description: "ABD Enerji Bakanlığı ve NVIDIA iş birliğiyle yürütülen Genesis Mission, ilk yılında füzyon enerjisinden kritik malzemelere kadar yüzlerce projeye ulaştı."
 category: bilim
 date: 2026-12-03T03:50:50.559Z

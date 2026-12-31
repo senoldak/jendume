@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Digitomy yapay zekâ destekli akıllı sinek kapanı ile sivrisinekleri tespit ediyor"
+title: "Digitomy Yapay Zekâ Destekli Akıllı Sinek Kapanı ile Sivrisinekleri Tespit Ediyor"
 description: "Güney Florida Üniversitesi'nden araştırmacıların geliştirdiği yapay zekâ destekli akıllı sinek kapanı, sivrisinek türlerini laboratuvar testlerinde yüzde 98'den fazla doğrulukla tespit ediyor."
 category: bilim
 date: 2026-10-26T15:51:37.096Z

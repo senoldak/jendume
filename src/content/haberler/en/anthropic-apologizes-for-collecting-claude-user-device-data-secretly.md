@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic apologizes for collecting Claude user device data secretly"
+title: "Anthropic Apologizes for Collecting Claude User Device Data Secretly"
 description: "AI startup Anthropic is deleting data and shutting down a hidden 'fingerprinting' test in its Claude apps following user backlash over privacy concerns."
 category: perspektif
 date: 2026-12-29T15:50:58.076Z

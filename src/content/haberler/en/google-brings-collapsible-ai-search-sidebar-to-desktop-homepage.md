@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google brings collapsible AI search sidebar to desktop homepage"
+title: "Google Brings Collapsible AI Search Sidebar to Desktop Homepage"
 description: "Google is introducing a collapsible sidebar on its desktop search homepage to help users easily find and resume recent AI chats and queries."
 category: teknoloji
 date: 2026-11-20T05:50:51.530Z

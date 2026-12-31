@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Glean launches new AI task agents to automate recurring enterprise workflows"
+title: "Glean Launches New AI Task Agents to Automate Recurring Enterprise Workflows"
 description: "Glean has introduced new task agents to its enterprise AI assistant, allowing employees to automate repetitive daily work."
 category: yapay-zeka
 date: 2026-12-17T17:51:01.720Z

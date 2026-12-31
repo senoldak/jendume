@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI otonom ajanlar için güvenlik denetimlerini sıkılaştırıyor"
+title: "OpenAI Otonom Ajanlar İçin Güvenlik Denetimlerini Sıkılaştırıyor"
 description: "Şirket, otonom ajanların çalıştığı araştırmalarda beklenmedik davranışları engellemek için merkezi bir denetim sistemi ve otomatik durdurma kuralları devreye aldı."
 category: yapay-zeka
 date: 2026-12-23T11:50:57.447Z

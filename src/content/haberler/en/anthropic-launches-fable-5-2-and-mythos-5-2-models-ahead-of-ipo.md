@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches Fable 5.2 and Mythos 5.2 models ahead of IPO"
+title: "Anthropic Launches Fable 5.2 and Mythos 5.2 Models Ahead of IPO"
 description: "Anthropic has released updated versions of its powerful AI models as it prepares for a highly anticipated public offering."
 category: ekonomi
 date: 2026-11-09T21:50:51.242Z

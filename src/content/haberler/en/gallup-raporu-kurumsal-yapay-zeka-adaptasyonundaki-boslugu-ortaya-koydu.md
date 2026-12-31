@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gallup report highlights disconnect in enterprise AI adoption"
+title: "Gallup Report Highlights Disconnect in Enterprise AI Adoption"
 description: "A recent Gallup report reveals that while many employees see individual productivity boosts, very few companies have truly transformed their core operations."
 category: perspektif
 date: 2026-10-19T09:50:56.164Z

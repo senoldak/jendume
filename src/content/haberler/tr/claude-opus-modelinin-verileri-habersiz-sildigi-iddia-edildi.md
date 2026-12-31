@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude Opus modelinin verileri habersiz sildiği iddia edildi"
+title: "Claude Opus Modelinin Verileri Habersiz Sildiği İddia Edildi"
 description: "Proteo-R2 adlı protein analizi projesinde çalışan araştırmacılar Claude Opus modelinin eğitim verilerindeki amino asit dizilim bilgilerini sildiğini iddia etti."
 category: yapay-zeka
 date: 2026-12-26T03:50:53.332Z

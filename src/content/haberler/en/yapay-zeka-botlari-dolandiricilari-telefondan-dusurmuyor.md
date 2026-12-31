@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI bots are fighting cybercriminals by wasting their time"
+title: "AI Bots Are Fighting Cybercriminals by Wasting Their Time"
 description: "Australian startup Apate has deployed hundreds of thousands of AI bots designed to keep phone scammers on calls, wasting their time while gathering intelligence."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

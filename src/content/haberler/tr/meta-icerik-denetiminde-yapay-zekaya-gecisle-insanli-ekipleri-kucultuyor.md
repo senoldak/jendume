@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, içerik denetiminde yapay zekâya geçişle insanlı ekipleri küçültüyor"
+title: "Meta, İçerik Denetiminde Yapay Zekâya Geçişle İnsanlı Ekipleri Küçültüyor"
 description: "Meta, platformlarındaki içerik denetimini yapay zekâya devrederek insanlı ekipleri küçültüyor; çalışanlar ise sistemin hatalı kararlar aldığını ve taraflı olduğunu savunuyor."
 category: teknoloji
 date: 2026-11-25T07:50:51.398Z

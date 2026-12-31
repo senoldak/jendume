@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI deploys Control Room system to halt research models"
+title: "OpenAI Deploys Control Room System to Halt Research Models"
 description: "OpenAI has introduced Control Room, a centralized system designed to track research workloads and quickly halt model outputs when safety concerns safety arise."
 category: yapay-zeka
 date: 2026-11-10T03:50:57.410Z

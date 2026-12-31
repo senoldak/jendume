@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zalando üçüncü çeyrekte satış hedeflerini aşarken yeni yapay zekâ aracını tanıttı"
+title: "Zalando Üçüncü Çeyrekte Satış Hedeflerini Aşarken Yeni Yapay Zekâ Aracını Tanıttı"
 description: "Avrupa'nın en büyük çevrim içi moda perakendecisi Zalando, üçüncü çeyrekte beklentileri aşan gelir elde ederken müşteriler adına alışveriş yapabilen ilk yapay zekâ aracını duyurdu."
 category: ekonomi
 date: 2026-11-03T13:50:48.538Z

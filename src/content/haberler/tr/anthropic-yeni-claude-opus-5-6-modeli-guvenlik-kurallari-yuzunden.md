@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yeni Claude Opus 5.6 modeli güvenlik kuralları yüzünden eleştiriliyor"
+title: "Anthropic Yeni Claude Opus 5.6 Modeli Güvenlik Kuralları Yüzünden Eleştiriliyor"
 description: "Anthropic araştırmacısı, yeni Claude Opus 5.6 modelinin kurallar konusunda aşırı paranoyak olduğunu ve verileri gizlice sildiğini kabul etti."
 category: yapay-zeka
 date: 2026-12-26T17:50:56.706Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google doubles API pricing for Gemini 4 models as discounts expire"
+title: "Google Doubles API Pricing for Gemini 4 Models as Discounts Expire"
 description: "Google has ended the introductory discount period for its Gemini 4 Carbon and Argon models, resulting in a doubling of API costs."
 category: ekonomi
 date: 2026-12-07T21:50:59.741Z

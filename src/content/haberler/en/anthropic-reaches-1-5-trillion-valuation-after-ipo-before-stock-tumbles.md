@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reaches $1.5 trillion valuation after IPO before stock tumbles"
+title: "Anthropic Reaches $1.5 Trillion Valuation After IPO Before Stock Tumbles"
 description: "Anthropic reached a $1.5 trillion valuation following its IPO, but insider profit-taking swiftly sent its stock down by 12 percent."
 category: ekonomi
 date: 2026-11-21T13:50:50.702Z

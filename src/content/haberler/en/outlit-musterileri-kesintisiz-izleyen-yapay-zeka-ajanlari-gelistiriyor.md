@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Outlit develops AI agents to continuously monitor business customers"
+title: "Outlit Develops AI Agents to Continuously Monitor Business Customers"
 description: "Silicon Valley startup Outlit is building AI agents designed to keep a constant watch on corporate clients."
 category: yapay-zeka
 date: 2026-10-17T05:50:56.104Z

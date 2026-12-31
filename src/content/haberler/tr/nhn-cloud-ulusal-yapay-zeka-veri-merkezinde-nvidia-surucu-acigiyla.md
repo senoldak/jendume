@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NHN Cloud ulusal yapay zekâ veri merkezinde Nvidia sürücü açığıyla hacklendi"
+title: "NHN Cloud Ulusal Yapay Zekâ Veri Merkezinde Nvidia Sürücü Açığıyla Hacklendi"
 description: "Güney Kore ulusal yapay zekâ veri merkezi, bir Nvidia GPU sürücüsündeki açık nedeniyle siber saldırıya uğradı ve sanal sunucular etkilendi."
 category: teknoloji
 date: 2026-12-10T13:50:52.129Z

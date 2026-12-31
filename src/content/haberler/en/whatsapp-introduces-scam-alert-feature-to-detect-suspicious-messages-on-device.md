@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "WhatsApp introduces Scam Alert feature to detect suspicious messages on-device"
+title: "WhatsApp Introduces Scam Alert Feature to Detect Suspicious Messages On-Device"
 description: "WhatsApp is rolling out the Scam Alert feature for Android and iOS, using on-device machine learning to detect suspicious messages from unknown numbers."
 category: teknoloji
 date: 2026-12-08T19:50:54.853Z

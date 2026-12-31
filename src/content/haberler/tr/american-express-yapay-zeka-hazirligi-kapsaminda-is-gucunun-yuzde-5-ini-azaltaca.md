@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "American Express yapay zekâ hazırlığı kapsamında iş gücünün yüzde 5'ini azaltacak"
+title: "American Express Yapay Zekâ Hazırlığı Kapsamında İş Gücünün Yüzde 5'ini Azaltacak"
 description: "American Express, yapay zekâ teknolojilerine uyum sağlamak ve daha çevik bir yapıya kavuşmak amacıyla küresel iş gücünün yüzde 5'ini azaltacağını açıkladı."
 category: ekonomi
 date: 2026-10-26T13:51:04.362Z

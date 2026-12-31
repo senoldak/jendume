@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal veri yönetimi bilgi grafikleriyle yeniden şekilleniyor"
+title: "Kurumsal Veri Yönetimi Bilgi Grafikleriyle Yeniden Şekilleniyor"
 description: "McKinsey, yapay zekâ uygulamalarının karmaşık kurumsal verileri anlamlandırması için bilgi grafiği tabanlı yeni bir yaklaşım sunuyor."
 category: ekonomi
 date: 2026-10-14T00:50:25.740Z

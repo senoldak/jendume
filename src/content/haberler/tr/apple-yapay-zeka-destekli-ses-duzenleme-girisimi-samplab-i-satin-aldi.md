@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple yapay zekâ destekli ses düzenleme girişimi Samplab'i satın aldı"
+title: "Apple Yapay Zekâ Destekli Ses Düzenleme Girişimi Samplab'i Satın Aldı"
 description: "Apple, ses ve müzik prodüksiyonundaki yapay zekâ yeteneklerini artırmak amacıyla Samplab girişimini bünyesine kattı."
 category: teknoloji
 date: 2026-10-20T13:50:57.703Z

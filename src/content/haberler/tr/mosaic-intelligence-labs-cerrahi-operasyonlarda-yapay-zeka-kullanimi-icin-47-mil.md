@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mosaic Intelligence Labs, cerrahi operasyonlarda yapay zekâ kullanımı için 47 milyon dolar yatırım aldı"
+title: "Mosaic Intelligence Labs, Cerrahi Operasyonlarda Yapay Zekâ Kullanımı İçin 47 Milyon Dolar Yatırım Aldı"
 description: "Mosaic Intelligence Labs, damar içi cerrahi operasyonları daha güvenli ve hassas hale getirmek amacıyla geliştirdiği yapay zekâ destekli robotik sistemler için tohum yatırımı topladı."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

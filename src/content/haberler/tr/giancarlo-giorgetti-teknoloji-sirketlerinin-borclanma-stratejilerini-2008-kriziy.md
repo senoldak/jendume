@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Giancarlo Giorgetti, teknoloji şirketlerinin borçlanma stratejilerini 2008 kriziyle kıyasladı"
+title: "Giancarlo Giorgetti, Teknoloji Şirketlerinin Borçlanma Stratejilerini 2008 Kriziyle Kıyasladı"
 description: "İtalya Ekonomi Bakanı Giancarlo Giorgetti, ABD'li teknoloji devlerinin yapay zekâ yatırımları için başvurduğu yoğun borçlanmayı 2008 finansal kriziyle ilişkilendirerek uyardı."
 category: ekonomi
 date: 2026-12-09T05:50:51.455Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yapay zekâ hattı 30 saatte 948 Linux açığı üretti"
+title: "OpenAI Yapay Zekâ Hattı 30 Saatte 948 Linux Açığı Üretti"
 description: "OpenAI'nin geliştirdiği yapay zekâ sistemi, Linux işletim sistemlerinde yetki yükseltmeye olanak tanıyan 948 farklı güvenlik açığı kodunu sadece 30 saatte oluşturdu."
 category: teknoloji
 date: 2026-11-05T09:50:52.830Z

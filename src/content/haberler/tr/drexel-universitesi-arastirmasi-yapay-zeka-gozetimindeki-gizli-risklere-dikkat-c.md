@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Drexel Üniversitesi araştırması yapay zekâ gözetimindeki gizli risklere dikkat çekiyor"
+title: "Drexel Üniversitesi Araştırması Yapay Zekâ Gözetimindeki Gizli Risklere Dikkat Çekiyor"
 description: "Yapay zekâ sistemleri iş yerlerinde karar alma süreçlerini devralırken, çalışanların bağımsız karar verme yetilerini kaybetme riski taşıdığı belirtiliyor."
 category: perspektif
 date: 2026-10-18T09:50:55.409Z

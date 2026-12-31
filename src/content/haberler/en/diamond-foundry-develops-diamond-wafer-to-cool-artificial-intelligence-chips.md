@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Diamond Foundry develops diamond wafer to cool artificial intelligence chips"
+title: "Diamond Foundry Develops Diamond Wafer to Cool Artificial Intelligence Chips"
 description: "Diamond Foundry has developed the world's first 200 mm single-crystal diamond wafer to solve overheating issues in artificial intelligence processors."
 category: teknoloji
 date: 2026-11-09T13:50:55.991Z

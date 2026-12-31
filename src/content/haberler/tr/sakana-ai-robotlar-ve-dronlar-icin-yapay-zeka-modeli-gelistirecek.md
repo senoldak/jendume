@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sakana AI robotlar ve dronlar için yapay zekâ modeli geliştirecek"
+title: "Sakana AI Robotlar ve Dronlar İçin Yapay Zekâ Modeli Geliştirecek"
 description: "Japon devlet araştırma ajansı NEDO, kendi kendini geliştiren fiziksel yapay zekâ projeleri için Tokyo merkezli Sakana AI girişimini seçti."
 category: teknoloji
 date: 2026-12-25T19:50:56.128Z

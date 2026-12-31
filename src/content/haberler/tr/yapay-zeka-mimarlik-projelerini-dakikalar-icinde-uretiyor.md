@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mimari çizimler artık dakikalar içinde hazırlanıyor"
+title: "Mimari Çizimler Artık Dakikalar İçinde Hazırlanıyor"
 description: "Blueprints AI girişimi, 2 boyutlu taslaklardan veya PDF'lerden yerel yapı yönetmeliklerine uygun mimari çizimleri dakikalar içinde hazırlayan yazılımının ikinci versiyonunu duyurdu."
 category: teknoloji
 date: 2026-10-13T08:50:26.774Z

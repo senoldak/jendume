@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches Explore page for Claude to help teams share internal AI artifacts"
+title: "Anthropic Launches Explore Page for Claude to Help Teams Share Internal AI Artifacts"
 description: "Anthropic released a new Explore page in beta for Claude, allowing organization members to discover, reuse, and adapt AI-generated tools and artifacts created by colleagues."
 category: yapay-zeka
 date: 2026-12-09T19:51:04.273Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Catalyst Brands ve Xebia yöneticileri yapay zekâ ajanlı alışverişin perakende altyapısını değiştirdiğini açıkladı"
+title: "Catalyst Brands ve Xebia Yöneticileri Yapay Zekâ Ajanlı Alışverişin Perakende Altyapısını Değiştirdiğini Açıkladı"
 description: "Yapay zekâ ajanlarının tüketiciler adına alışveriş yapmaya başlaması, perakende şirketlerini veri altyapılarını yeniden düzenlemeye zorluyor."
 category: teknoloji
 date: 2026-12-03T03:50:50.559Z

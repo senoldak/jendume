@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cognition acquires security firm Zellic to bolster AI defenses"
+title: "Cognition Acquires Security Firm Zellic to Bolster AI Defenses"
 description: "Cognition, the developer of the AI coding agent Devin, has acquired security firm Zellic to strengthen its defenses against autonomous cyberattacks."
 category: yapay-zeka
 date: 2026-12-16T19:50:53.223Z

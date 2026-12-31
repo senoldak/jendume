@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini Helium modelini günlük iş akışları için kullanıma sundu"
+title: "Google Gemini Helium Modelini Günlük İş Akışları İçin Kullanıma Sundu"
 description: "Google, yazılım geliştirme ve rutin görevler için optimize ettiği yeni yapay zekâ modeli Gemini Helium'u dünya genelinde erişime açtı."
 category: yapay-zeka
 date: 2026-12-18T19:51:19.476Z

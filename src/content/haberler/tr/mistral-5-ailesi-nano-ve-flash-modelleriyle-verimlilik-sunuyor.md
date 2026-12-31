@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral 5 ailesi Nano ve Flash modelleriyle verimlilik sunuyor"
+title: "Mistral 5 Ailesi Nano ve Flash Modelleriyle Verimlilik Sunuyor"
 description: "Mistral, NVIDIA iş birliğiyle geliştirdiği Mistral 5 ailesini tanıttı. Nano ve Flash modelleri, yüksek performanslı yapay zekâyı daha küçük boyutlarda ve düşük maliyetle sunarak siber güvenlik süreçlerini dönüştürüyor."
 category: yapay-zeka
 date: 2026-12-17T19:50:50.458Z

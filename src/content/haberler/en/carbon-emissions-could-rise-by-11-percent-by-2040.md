@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Carbon emissions could rise by 11 percent by 2040"
+title: "Carbon Emissions Could Rise by 11 Percent by 2040"
 description: "A research paper warns that the surge of AI data centers and fossil fuel extraction could increase global carbon emissions by up to 11 percent by 2040."
 category: bilim
 date: 2026-12-20T13:50:56.692Z

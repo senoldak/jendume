@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle secures full funding for its OpenAI infrastructure contract"
+title: "Oracle Secures Full Funding for Its OpenAI Infrastructure Contract"
 description: "Oracle has confirmed it has secured the necessary funding to fulfill its infrastructure contract with OpenAI, dismissing recent financial speculation."
 category: ekonomi
 date: 2026-11-21T17:50:54.453Z

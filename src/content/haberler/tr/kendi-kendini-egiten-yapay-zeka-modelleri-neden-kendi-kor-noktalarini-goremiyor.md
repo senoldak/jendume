@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kendi kendini eğiten yapay zekâ modelleri neden kendi kör noktalarını göremiyor?"
+title: "Kendi Kendini Eğiten Yapay Zekâ Modelleri Neden Kendi Kör Noktalarını Göremiyor?"
 description: "Sakana AI ve UC Berkeley araştırmacıları, öğretmen modele ihtiyaç duymadan kendini geliştiren sistemlerin başarılarını ve kendi hatalarını onaylama riskini inceledi."
 category: bilim
 date: 2026-10-12T10:15:00Z
@@ -15,7 +15,7 @@ Sakana AI ve Kaliforniya Üniversitesi (UC Berkeley) araştırmacıları, bir di
 
 Bilimsel araştırmaların uç noktalarında bir sonucun doğruluğunu test etmek her zaman kolay olmuyor; örneğin tek bir plazma fiziği simülasyonu 120 milyon işlemci saatinden fazla sürebiliyor. Bu gibi durumlarda modelin kendi çıktısını denetlemesi hız kazandırsa da önemli bir açmaz yaratıyor.
 
-## Aynı kör noktayı paylaşmak
+## Aynı Kör Noktayı Paylaşmak
 
 Araştırma sonuçları, modelin görev çözme ve iş bölümü yapma becerisinin bu yöntemle belirgin biçimde arttığını ortaya koydu. Ancak aynı model hem çözücü hem de hakem olduğunda, kendi bilgi eksiklerini ve kör noktalarını fark edemiyor.
 

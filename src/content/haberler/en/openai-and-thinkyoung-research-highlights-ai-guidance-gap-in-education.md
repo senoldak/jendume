@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and ThinkYoung research highlights AI guidance gap in education"
+title: "OpenAI and ThinkYoung Research Highlights AI Guidance Gap in Education"
 description: "A new research report reveals that 79 percent of surveyed students use AI for homework, while only 47 percent have been shown how to use it."
 category: yapay-zeka
 date: 2026-11-10T09:50:52.381Z

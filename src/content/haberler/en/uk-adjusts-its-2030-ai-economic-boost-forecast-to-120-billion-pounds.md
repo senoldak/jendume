@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK adjusts its 2030 AI economic boost forecast to 120 billion pounds"
+title: "UK Adjusts Its 2030 AI Economic Boost Forecast to 120 Billion Pounds"
 description: "The UK government has revised its economic forecast, expecting AI to add 120 billion pounds to the economy by 2030."
 category: ekonomi
 date: 2026-11-06T13:50:56.034Z

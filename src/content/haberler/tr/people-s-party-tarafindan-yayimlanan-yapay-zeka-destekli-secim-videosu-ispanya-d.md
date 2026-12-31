@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "People’s party tarafından yayımlanan yapay zekâ destekli seçim videosu İspanya'da tartışma yarattı"
+title: "People’s Party Tarafından Yayımlanan Yapay Zekâ Destekli Seçim Videosu İspanya'da Tartışma Yarattı"
 description: "İspanya'da ana muhalefet partisinin yapay zekâ ile ürettiği seçim videosu, siyasi kampanyalarda derin sahte (deepfake) kullanımına ilişkin etik ve yasal tartışmaları alevlendirdi."
 category: perspektif
 date: 2026-10-23T17:51:01.150Z

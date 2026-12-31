@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nous Research yeni modeliyle Çin propagandasını temizledi"
+title: "Nous Research Yeni Modeliyle Çin Propagandasını Temizledi"
 description: "ABD merkezli yapay zekâ girişimi Nous Research, Alibaba'nın Qwen modelini ince ayarlarla arındırarak propaganda oranını yüzde yirmiden yüzde birin altına düşürdü."
 category: yapay-zeka
 date: 2026-11-07T13:50:52.144Z

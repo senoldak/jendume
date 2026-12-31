@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zyphra introduces Zyphra Hierarchical Attention to accelerate AI model processing speeds"
+title: "Zyphra Introduces Zyphra Hierarchical Attention to Accelerate AI Model Processing Speeds"
 description: "Zyphra has unveiled Zyphra Hierarchical Attention (ZHA), a new sparse attention method designed to reduce processing time and costs in massive text contexts."
 category: teknoloji
 date: 2026-11-03T03:50:56.971Z

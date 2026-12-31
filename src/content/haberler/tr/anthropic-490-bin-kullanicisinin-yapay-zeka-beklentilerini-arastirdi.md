@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic 490 bin kullanıcısının yapay zekâ beklentilerini araştırdı"
+title: "Anthropic 490 Bin Kullanıcısının Yapay Zekâ Beklentilerini Araştırdı"
 description: "Anthropic, Claude kullanıcılarının yapay zekâdan beklentilerini ve bu teknolojinin etkilerini incelediği geniş kapsamlı araştırmasının sonuçlarını açıkladı."
 category: perspektif
 date: 2026-12-14T11:50:52.777Z

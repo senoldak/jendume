@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı Çin yapay zekâ modelleri Silikon Vadisi pazarını tehdit ediyor"
+title: "Açık Kaynaklı Çin Yapay Zekâ Modelleri Silikon Vadisi Pazarını Tehdit Ediyor"
 description: "Çinli laboratuvarların geliştirdiği açık ağırlıklı yapay zekâ modelleri, ABD'li şirketlerin pazar payını hızla geride bırakıyor."
 category: ekonomi
 date: 2026-12-10T17:50:54.840Z

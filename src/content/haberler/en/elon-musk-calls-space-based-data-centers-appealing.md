@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elon Musk calls space-based data centers appealing"
+title: "Elon Musk Calls Space-Based Data Centers Appealing"
 description: "Following political shifts in Texas that threaten local artificial intelligence data center projects, Elon Musk highlighted the appeal of space-based alternatives."
 category: ekonomi
 date: 2026-11-04T09:52:44.183Z

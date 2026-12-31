@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cybersecurity blueprint for advanced artificial intelligence released globally"
+title: "Cybersecurity Blueprint for Advanced Artificial Intelligence Released Globally"
 description: "A new strategic blueprint outlines measures to empower cyber defenders and secure advanced artificial intelligence systems against emerging threats."
 category: perspektif
 date: 2026-10-21T19:50:56.537Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI eş zamanlı ses ve görüntü işleyen GPT-Live-1.2 modelini duyurdu"
+title: "OpenAI Eş Zamanlı Ses ve Görüntü İşleyen GPT-Live-1.2 Modelini Duyurdu"
 description: "OpenAI, ChatGPT için aynı anda dinleyen, konuşan ve ekran veya kamera görüntülerini değerlendiren GPT-Live-1.2 modelini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-19T13:51:14.248Z

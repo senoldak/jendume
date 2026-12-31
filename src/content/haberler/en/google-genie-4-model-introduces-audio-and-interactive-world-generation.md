@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Genie 4 model introduces audio and interactive world generation"
+title: "Google Genie 4 Model Introduces Audio and Interactive World Generation"
 description: "Google announced Genie 4, expanding interactive world generation with spatial audio, music, and real-time user steering capabilities."
 category: yapay-zeka
 date: 2026-10-27T19:51:01.132Z

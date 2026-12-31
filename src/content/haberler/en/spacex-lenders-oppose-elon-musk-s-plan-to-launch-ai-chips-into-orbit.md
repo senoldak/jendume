@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX lenders oppose Elon Musk's plan to launch AI chips into orbit"
+title: "SpaceX Lenders Oppose Elon Musk's Plan to Launch AI Chips into Orbit"
 description: "Banks financing SpaceX's massive debt package are attempting to block Elon Musk's idea to launch AI chips into space due to collateral concerns."
 category: ekonomi
 date: 2026-11-21T17:50:54.453Z

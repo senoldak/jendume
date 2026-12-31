@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meizu AI Cube yapay zekâ odaklı yeni cihazını tanıtıyor"
+title: "Meizu AI Cube Yapay Zekâ Odaklı Yeni Cihazını Tanıtıyor"
 description: "Meizu, akıllı telefonlara alternatif olarak geliştirdiği yapay zekâ etkileşimlerini merkeze alan kare ekranlı yeni cihazı AI Cube modelini duyuruyor."
 category: teknoloji
 date: 2026-12-28T18:00:54.637Z

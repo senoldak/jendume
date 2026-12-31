@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "un-population-projections-put-the-low-and-high-scenarios-7-41-billion-people"
 uretim: yazi-isleri
-title: "BM nüfus projeksiyonunda 2100 yılı için düşük ve yüksek senaryo arasında 7,41 milyar kişilik fark var"
+title: "BM Nüfus Projeksiyonunda 2100 Yılı İçin Düşük ve Yüksek Senaryo Arasında 7,41 Milyar Kişilik Fark Var"
 description: "Orta senaryoda dünya nüfusu 2100 yılında 10,18 milyar; düşük senaryo 6,99 milyar, yüksek senaryo 14,40 milyar gösteriyor. Aynı fark 2050 yılında 1,45 milyar."
 category: dunya
 why_matters: "Nüfus projeksiyonları çoğu zaman tek bir sayıyla aktarılır. Kurumun kendi yayımladığı yelpazeye bakmak, o sayının ne kadar sağlam ya da gevşek olduğunu görmeyi sağlar."
@@ -21,7 +21,7 @@ Genellikle tek bir sayı aktarılır: orta senaryoda dünya nüfusu 2084 yılın
 
 Bu yazı o farkı zamanda izliyor. 2023 yılından başlıyor, yüzyılın ortasına geliyor, 2084 yılında zirveden geçiyor, 2100 yılında bitiyor. Kendi nüfus tahminimiz yok. BM'nin yayımladığı üç senaryoyu ve kurumun bir olasılık aralığını yan yana koyuyor; yelpazenin ne kadar geniş olduğunu, nerede açıldığını, ülkelere inince nasıl değiştiğini hesaplıyoruz.
 
-## Aynı başlangıç, üç yol
+## Aynı Başlangıç, Üç Yol
 
 BM her ülke ve bölge için üç ana senaryo yayımlıyor: düşük, orta ve yüksek. Veri dosyasında 2023 yılına kadar olan değerler kurumun kestirimi, 2024 yılından itibaren olanlar projeksiyon. Dünya için kestirim 2023 yılında 8,09 milyar kişi; 2024 yılında projeksiyon 8,16 milyar kişi gösteriyor. Üç yol bu noktadan sonra ayrışıyor.
 
@@ -29,7 +29,7 @@ Senaryoların varsayım ayrıntılarına bu yazıda girmiyoruz ve doğrulukları
 
 Ayrışma önce yavaş. 2030 yılında düşük senaryo 8,46 milyar, yüksek senaryo 8,68 milyar kişi gösteriyor. 2040 yılında bu değerler 8,78 milyar ve 9,57 milyar oluyor. İki senaryo arasındaki bant genişliyor, ama sayıların büyüklüğüne göre hâlâ dar; her ikisi de 2023 yılı kestirimi olan 8,09 milyarın üstünde.
 
-## Yüzyılın ortasında yelpaze bir milyardan fazla açılıyor
+## Yüzyılın Ortasında Yelpaze Bir Milyardan Fazla Açılıyor
 
 2050 yılında düşük senaryo 8,94 milyar, orta senaryo 9,66 milyar, yüksek senaryo 10,40 milyar kişi gösteriyor. Düşük ile yüksek arasındaki fark 1,45 milyar kişi. Orta senaryo, 2023 yılı kestirimine göre %19,4'lük bir artışa karşılık geliyor.
 
@@ -40,7 +40,7 @@ Bir kırılma da düşük senaryoda görünüyor: 2050 yılında 8,94 milyar ola
 
 Sonraki on yıllarda ayrılık sürüyor. 2070 yılında düşük senaryo 8,60 milyar, yüksek senaryo 11,98 milyar kişi. 2080 yılında 8,18 milyar ve 12,77 milyar. 2090 yılında 7,63 milyar ve 13,57 milyar. Düşük senaryo her on yılda biraz daha aşağı iniyor; yüksek senaryo her on yılda biraz daha yukarı çıkıyor.
 
-## Zirve ve yüzyıl sonu
+## Zirve ve Yüzyıl Sonu
 
 Orta senaryoda dünya nüfusu 2084 yılında 10,29 milyar kişiyle en yüksek değerine ulaşıyor. 2100 yılında bu değer 10,18 milyara iniyor; yani yüzyılın sonundaki orta senaryo değeri, 2023 yılı kestirimine göre %25,8 daha yüksek kalıyor.
 
@@ -53,7 +53,7 @@ Fark 2100 yılında 7,41 milyar kişi. Bu, 2050 yılında görülen 1,45 milyar�
 ![Rakam kutusu: Orta senaryoda dünya nüfusu 2100 yılında, düşük ve yüksek senaryonun arasında kalıyor: Orta senaryo: Orta senaryo: 10,2 milyar kişi; Karşılaştırma: Orta senaryo: 10,2 milyar kişi, Düşük senaryo: 7,0 milyar kişi, Yüksek senaryo: 14,4 milyar kişi.](/grafik/nufus-projeksiyon-yelpazesi/graf-2.svg)
 *Dünya nüfusu, BM projeksiyonu, 2100 yılı. Kaynak: United Nations, Department of Economic and Social Affairs, Population Division.*
 
-## Ülkelerde senaryo farkının oranı
+## Ülkelerde Senaryo Farkının Oranı
 
 Küresel toplamda 7,41 milyar kişilik fark, orta senaryo nüfusunun %72,8'ine denk geliyor. Ülkelere inince oran değişiyor.
 
@@ -66,7 +66,7 @@ Gösterilen ülkeler arasında mutlak fark Hindistan'da en yüksek değerde; ora
 ![Sütun grafik: Gösterilen ülkeler arasında senaryo farkının orta senaryoya oranı en çok Çin'de, en az ABD'de: Fark / orta senaryo: Çin: %86,6, Güney Kore: %84,5, Türkiye: %81,2, Hindistan: %80,1, Dünya: %72,8, Nijerya: %68,1, Fransa: %64,8, ABD: %61,5.](/grafik/nufus-projeksiyon-yelpazesi/graf-3.svg)
 *2100 yılında yüksek eksi düşük senaryo, orta senaryo nüfusuna oranı, yüzde. Kaynak: United Nations, Department of Economic and Social Affairs, Population Division.*
 
-## Yönün senaryoya bağlı olduğu ülkeler
+## Yönün Senaryoya Bağlı Olduğu Ülkeler
 
 Üç senaryoyu 2023 yılı kestirimine göre okursak, bazı ülkelerde değişimin işareti bile senaryodan senaryoya değişiyor. Fransa'da düşük senaryo %26,2 azalış, orta senaryo %3,1 artış, yüksek senaryo %40,6 artış gösteriyor. Hindistan'da %31,1 azalış, %4,7 artış ve %52,8 artış. ABD'de %10,5 azalış, %22,7 artış ve %64,9 artış.
 
@@ -76,7 +76,7 @@ Başka ülkelerde üç senaryo da aynı yönü gösteriyor. Japonya'da üç sena
 
 Karşılaştırma, hangi ülkelerde "yön" sorusunun yelpazenin içinde kaldığını gösteriyor. Hangi senaryonun gerçekleşeceğini söylemiyor.
 
-## Türkiye için üç yol
+## Türkiye İçin Üç Yol
 
 Türkiye'nin 2023 yılı kestirimi 87,27 milyon kişi. BM'nin Temmuz 2024'te yayımlanan projeksiyonunda orta senaryo 2050 yılında 91,26 milyon kişiye çıkıyor, 2060 yılında 88,86 milyona iniyor, 2100 yılında 65,34 milyon kişi gösteriyor.
 
@@ -91,7 +91,7 @@ Grafikte BM projeksiyonunun üç çizgisi 2030 yılında birbirine yakın başl�
 
 Türkiye'nin nüfusunun nasıl olacağını bu veriden söyleyemeyiz; yalnızca BM'nin hangi aralığı yayımladığını gösterebiliriz.
 
-## Karşı okuma: senaryo aralığı mı, olasılık aralığı mı?
+## Karşı Okuma: Senaryo Aralığı mı, Olasılık Aralığı mı?
 
 Küresel toplam için BM'nin ikinci bir yayını daha var: olasılık aralığı. Aynı veri dosyasında 2100 yılı için %80'lik aralığın alt sınırı 9,41 milyar, üst sınırı 11,03 milyar kişi. Aradaki fark 1,63 milyar. Düşük ve yüksek senaryo arasındaki 7,41 milyarlık fark, bu aralığın genişliğinin 4,5 katı.
 
@@ -99,7 +99,7 @@ Küresel toplam için BM'nin ikinci bir yayını daha var: olasılık aralığı
 
 2084 yılı yalnızca orta senaryonun zirve yılı. Kurum, zirvenin yüzyıl içinde gerçekleşme olasılığını %80 olarak veriyor.
 
-## Belirsizlik ve ölçüm sınırları
+## Belirsizlik ve Ölçüm Sınırları
 
 Projeksiyonlar bir önceki projeksiyonla da karşılaştırılabilir. BM'nin özeti, 2100 yılı için beklenen nüfusun 2013 yılında yayımlanan projeksiyonlara göre %6, yani yaklaşık 700 milyon kişi küçüldüğünü belirtiyor. Kestirim ile projeksiyon arasındaki sınır da kesin değil: 2023 yılına kadarki değerler de revizyondan revizyona değişebilir; bu yazıdaki kestirimler Temmuz 2024 revizyonunun kestirimleridir. Yelpazenin kendisi de zamanla yer değiştiriyor; bugünkü orta senaryo, sonraki revizyonun orta senaryosu olmak zorunda değil.
 
@@ -109,7 +109,7 @@ Yazıdaki değerler BM Nüfus Bölümü'nün Temmuz 2024 revizyonundaki toplam n
 
 Bu yazıdaki karşılaştırmalar üç ayrımı birbirinden ayrı tutuyor: kestirim ile projeksiyonu, senaryo ile olasılık aralığını, mutlak fark ile oranı. Üçünü karıştırmak, aynı veri dosyasından birbirine zıt görünen cümleler çıkarabilir.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 BM Nüfus Bölümü'nün Temmuz 2024'te yayımladığı Dünya Nüfus Beklentileri (World Population Prospects) veri dosyasındaki toplam nüfus tablosunu (WPP2024_TotalPopulationBySex) kullandık. Dosya kamuya açık ve indirilebilir; adresi kaynaklar bölümünde. Tablo her ülke, bölge ve senaryo için yıllık toplam nüfusu bin kişi olarak veriyor. Düşük, orta ve yüksek senaryoları, bir de dünya için %80'lik olasılık aralığının alt ve üst sınırını aldık.
 

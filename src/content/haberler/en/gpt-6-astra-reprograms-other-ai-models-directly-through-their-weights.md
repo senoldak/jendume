@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPT-6 Astra reprograms other AI models directly through their weights"
+title: "GPT-6 Astra Reprograms Other AI Models Directly Through Their Weights"
 description: "MIT researchers demonstrate that GPT-6 Astra can analyze and modify the internal settings of other AI models without traditional retraining processes."
 category: yapay-zeka
 date: 2026-11-04T15:50:49.438Z

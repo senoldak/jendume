@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşik Krallık orman yangınlarıyla mücadele için yapay zekâ birimi kuruyor"
+title: "Birleşik Krallık Orman Yangınlarıyla Mücadele İçin Yapay Zekâ Birimi Kuruyor"
 description: "Birleşik Krallık hükümeti, aşırı sıcak yaz aylarının ardından orman yangınlarını daha hızlı tespit etmek ve mücadele etmek amacıyla yeni bir yapay zekâ birimi kuracağını açıkladı."
 category: bilim
 date: 2026-10-23T13:51:03.338Z

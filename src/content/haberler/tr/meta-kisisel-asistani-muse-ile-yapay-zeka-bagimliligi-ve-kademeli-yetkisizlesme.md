@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta kişisel asistanı Muse ile yapay zekâ bağımlılığı ve kademeli yetkisizleşme riski"
+title: "Meta Kişisel Asistanı Muse ile Yapay Zekâ Bağımlılığı ve Kademeli Yetkisizleşme Riski"
 description: "Uzmanlar, yapay zekâ araçlarına artan bağımlılığın insan bilişini zayıflattığı ve kademeli yetkisizleşme riskine yol açtığı konusunda uyarıyor."
 category: perspektif
 date: 2026-10-20T19:50:57.434Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Open-source operating system openKylin reimagines Linux for the AI era"
+title: "Open-Source Operating System openKylin Reimagines Linux for the AI Era"
 description: "Unveiled at the Open Source Summit Europe 2026, openKylin 3.0 shifts operating system design from resource management to intent management for AI integration."
 category: teknoloji
 date: 2026-10-15T14:51:08.933Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta pauses Muse chat sharing feature following privacy and security exposure"
+title: "Meta Pauses Muse Chat Sharing Feature Following Privacy and Security Exposure"
 description: "Meta has temporarily disabled the conversation-sharing feature of its recently launched Muse agentic AI platform after researchers uncovered a major privacy vulnerability."
 category: yapay-zeka
 date: 2026-10-20T21:50:54.756Z

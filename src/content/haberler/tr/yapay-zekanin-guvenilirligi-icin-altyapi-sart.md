@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic’ten Gurmeet Saran: Güvenilir ajanlar sağlam veri altyapısı ister"
+title: "Anthropic’ten Gurmeet Saran: Güvenilir Ajanlar Sağlam Veri Altyapısı İster"
 description: "Anthropic mühendisi Gurmeet Saran, yapay zekâ ajanlarının güvenilir ve şeffaf çalışabilmesi için sağlam veri altyapılarının kurulması gerektiğini belirtiyor."
 category: perspektif
 date: 2026-10-13T08:50:26.774Z

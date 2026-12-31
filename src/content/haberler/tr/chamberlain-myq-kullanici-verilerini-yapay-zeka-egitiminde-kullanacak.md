@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Chamberlain, myQ kullanıcı verilerini yapay zekâ eğitiminde kullanacak"
+title: "Chamberlain, myQ Kullanıcı Verilerini Yapay Zekâ Eğitiminde Kullanacak"
 description: "Chamberlain Group, akıllı ev cihazları için güncellediği kullanım koşullarıyla, kullanıcıların kamera ve ses kayıtlarını yapay zekâ modellerini eğitmek için kullanacağını duyurdu."
 category: perspektif
 date: 2026-12-05T15:50:54.053Z

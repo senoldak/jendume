@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siyasi seçim kampanyalarında yapay zekâ kaynaklı dezenformasyon artıyor"
+title: "Siyasi Seçim Kampanyalarında Yapay Zekâ Kaynaklı Dezenformasyon Artıyor"
 description: "Seçim dönemlerinde yapay zekâ ile üretilen yanıltıcı içeriklerin kullanımı hızla yaygınlaşıyor. Platformlar denetim konusunda zorlanırken, yasal düzenlemeler henüz bu hıza yetişemiyor."
 category: dunya
 date: 2026-11-03T17:51:01.548Z

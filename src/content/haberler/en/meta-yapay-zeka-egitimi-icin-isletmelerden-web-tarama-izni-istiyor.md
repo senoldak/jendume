@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta requires businesses to choose between platform access and web scraping"
+title: "Meta Requires Businesses to Choose Between Platform Access and Web Scraping"
 description: "Meta is offering businesses a choice between staying in its commercial ecosystem and allowing their web content to be scraped for AI training."
 category: ekonomi
 date: 2026-10-17T17:50:57.078Z

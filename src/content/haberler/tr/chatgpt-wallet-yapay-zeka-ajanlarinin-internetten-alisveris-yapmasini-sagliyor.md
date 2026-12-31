@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT Wallet yapay zekâ ajanlarının internetten alışveriş yapmasını sağlıyor"
+title: "ChatGPT Wallet Yapay Zekâ Ajanlarının İnternetten Alışveriş Yapmasını Sağlıyor"
 description: "OpenAI, kullanıcıların yapay zekâ ajanları aracılığıyla güvenli bir şekilde alışveriş yapmasına olanak tanıyan ChatGPT Wallet özelliğini duyurdu."
 category: teknoloji
 date: 2026-11-13T19:50:51.882Z

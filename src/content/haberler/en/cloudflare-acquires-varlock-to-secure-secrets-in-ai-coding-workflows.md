@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare acquires Varlock to secure secrets in AI coding workflows"
+title: "Cloudflare Acquires Varlock to Secure Secrets in AI Coding Workflows"
 description: "Cloudflare has acquired open-source tool Varlock to help AI coding agents work with application settings without exposing sensitive API keys."
 category: teknoloji
 date: 2026-12-02T17:50:59.325Z

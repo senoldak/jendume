@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity, yapay zekâ ajanları için geçmişi sorgulayan Time Machine aracını duyurdu"
+title: "Perplexity, Yapay Zekâ Ajanları İçin Geçmişi Sorgulayan Time Machine Aracını Duyurdu"
 description: "Perplexity, yapay zekâ ajanlarının geçmiş verileri kullanarak tahminleme yeteneklerini geliştirmesini sağlayan Time Machine API özelliğini kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-25T21:50:52.366Z

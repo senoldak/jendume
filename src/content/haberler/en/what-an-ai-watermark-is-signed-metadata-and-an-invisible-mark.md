@@ -5,7 +5,7 @@ lang: en
 esId: "yapay-zeka-filigrani-nedir-imzali-meta-veri"
 kjede: {"runder":{},"kontrollert":152,"hentet":0}
 uretim: yazi-isleri
-title: "What an AI watermark is: signed metadata and an invisible mark"
+title: "What an AI Watermark Is: Signed Metadata and an Invisible Mark"
 description: "The EU's code of practice calls for at least two layers of marking on AI output; for plain text a watermark alone is enough, though the code accepts that this watermark may be less reliable."
 category: perspektif
 why_matters: "Under a provision that has applied in the EU since 2 August 2026, AI output must be marked in a machine-readable format and be detectable as artificially generated. Knowing what each layer carries also shows how much a detection result can say."
@@ -18,13 +18,13 @@ key_points:
 
 An artificial intelligence (AI) watermark is a marker embedded in generated content in a way that people cannot perceive and that can still be read back after the content has been altered. The European Union (EU) wants providers to mark what their systems generate, so that an image or a text made with AI can be recognised as such. Its Code of Practice on Transparency of AI-Generated Content, published in June 2026, calls for at least two layers: digitally signed metadata and an imperceptible watermark. Plain text cannot carry metadata, so there a watermark alone is considered sufficient, but the code accepts that this watermark may be less reliable.
 
-## What does the law require?
+## What Does the Law Require?
 
 The [AI Act](/en/news/eu-ai-act-risk-classes-and-the-obligations-each-tier-carries/) requires providers of AI systems that generate audio, images, video or text to make sure the output is marked in a machine-readable format and can be detected as artificially generated. According to the European Commission's FAQ page, this transparency provision has applied since 2 August 2026. Systems placed on the market before that date were given a grace period for the marking and detection obligation only, and their providers have to comply with it from 2 December 2026.
 
 Independent experts drew up the code of practice, which describes how to comply with this provision, in a process run by the AI Office. Joining the code is voluntary, the Commission says, while the transparency requirements are legal obligations. The Commission and the AI Board have also confirmed the code as an adequate voluntary tool for demonstrating compliance. Fines for breaching the transparency obligations can reach 15 million euros or 3% of total worldwide turnover for the preceding financial year, according to the same Commission FAQ page.
 
-## Which layers mark the content?
+## Which Layers Mark the Content?
 
 First comes metadata, a descriptive record that travels with the content of a file. Under the code, all recorded information is digitally signed and, on systems where time information is available, time-stamped. The signature is applied in a way that makes tampering with the record evident.
 
@@ -32,7 +32,7 @@ A second layer, the imperceptible watermark, complements the signed metadata. Th
 
 There is also an optional third layer: fingerprinting, or keeping a log of the generated content. Providers that sign the code may apply it as an additional measure, but the code does not consider relying on fingerprinting or logging alone sufficient to meet the Act's quality requirements.
 
-## Why is one layer not enough?
+## Why Is One Layer Not Enough?
 
 According to the code's recitals, in most cases, and especially for content that can spread online, no single marking technique meets the Act's four requirements of effectiveness, interoperability, robustness and reliability. The NIST document reaches the same point: none of the techniques offers a comprehensive solution on its own, it says, and their value depends on the use case and on how they are implemented.
 
@@ -40,7 +40,7 @@ NIST uses an image to explain how the layers complement each other. Metadata rec
 
 Free-form text does not allow this pairing. The code's glossary defines it as a raw sequence of characters with no surrounding structure, schema or container format. Since such text cannot carry metadata, the code considers a single layer, the watermark, sufficient to comply with the Act. Free-form text longer than 200 tokens (the units into which a language model splits text) must still be watermarked, and the code notes that this watermark may be less reliable than one in very long text. In the glossary, text below 200 tokens counts as very short text.
 
-## How does a text watermark work?
+## How Does a Text Watermark Work?
 
 Most text watermarks, according to NIST, slightly shift the probabilities with which a model picks its next token, depending on several preceding words. A text watermark is described in a peer-reviewed paper published at the International Conference on Machine Learning (ICML) in 2023. Its authors report that the watermark makes synthetic text detectable from a span of as few as 25 tokens. In a simple calculation for the strictest form of the watermark, they also report that any watermarked sequence of 16 or more tokens will be detected. In the experiments, 98.4% of the texts generated with random sampling were caught at the chosen detection threshold.
 
@@ -54,7 +54,7 @@ Changes to the text weaken the watermark, and the paper also measures by how muc
 
 NIST draws a more general limit for [how well a text watermark withstands later edits](/en/news/openai-s-text-watermark-technology-struggles-against-simple-text-edits/): according to its document, multiple theoretical results show that any text watermarking scheme can, in principle, be defeated by deliberate modifications.
 
-## What does detection rely on?
+## What Does Detection Rely On?
 
 A mark is meaningful only if it can be read, and under the code the providers that sign it will offer their detection solution free of charge. Access to detection tools for free-form text watermarks may be restricted to the extent that those tools are less reliable and less robust.
 
@@ -62,7 +62,7 @@ Detection results, under the code, will also indicate whether they rest on a met
 
 One more distinction appears on the Commission's FAQ page. Those who use an AI system in their professional activity and publish deepfake content cannot simply rely on the machine-readable mark embedded by the provider to fulfil their own disclosure obligations.
 
-## What it shows, and what it does not
+## What It Shows, and What It Does Not
 
 Marking can show that content was generated with AI as long as the provider applied the mark and the mark has not been removed. The absence of a mark does not mean that a person made the content: metadata can be stripped when a file is shared, a text watermark weakens with edits, and when the code was published, detection methods that work without a mark were not considered mature enough.
 

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Baseten releases bison-1 and groundhog-1 decision models"
+title: "Baseten Releases Bison-1 and Groundhog-1 Decision Models"
 description: "Baseten has launched bison-1 and groundhog-1, two new decision models built on Google's backbone that return calibrated probabilities instead of generating text."
 category: teknoloji
 date: 2026-11-21T05:50:53.152Z

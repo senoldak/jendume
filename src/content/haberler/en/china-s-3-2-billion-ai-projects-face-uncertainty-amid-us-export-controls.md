@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China's $3.2 billion AI projects face uncertainty amid US export controls"
+title: "China's $3.2 Billion AI Projects Face Uncertainty amid US Export Controls"
 description: "Tightening US export controls on Nvidia chips are putting $3.2 billion worth of AI projects in China at risk of delays or cancellation."
 category: ekonomi
 date: 2026-11-14T11:50:49.267Z

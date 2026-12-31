@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Plurai raises $13 million to improve AI agent reliability through simulation"
+title: "Plurai Raises $13 Million to Improve AI Agent Reliability Through Simulation"
 description: "Plurai is leveraging simulation techniques inspired by autonomous vehicle technology to make AI agents more reliable for corporate environments."
 category: yapay-zeka
 date: 2026-11-11T15:50:50.732Z

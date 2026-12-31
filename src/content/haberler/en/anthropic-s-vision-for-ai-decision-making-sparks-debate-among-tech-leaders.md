@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic’s vision for AI decision-making sparks debate among tech leaders"
+title: "Anthropic’s Vision for AI Decision-Making Sparks Debate Among Tech Leaders"
 description: "Anthropic CEO Dario Amodei argues that AI could eventually take over certain decision-making roles, a proposal that has met strong opposition from other industry leaders."
 category: perspektif
 date: 2026-11-25T21:50:52.366Z

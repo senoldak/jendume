@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic shares research on how artificial intelligence shifts staff profiles"
+title: "Anthropic Shares Research on How Artificial Intelligence Shifts Staff Profiles"
 description: "Anthropic published a new study showing how the heavy adoption of artificial intelligence reduces junior staff shares and increases meeting times within the company."
 category: ekonomi
 date: 2026-10-19T13:50:58.281Z

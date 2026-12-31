@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic araştırmacısı Levent Alpöge matematik dünyasında boykot ediliyor"
+title: "Anthropic Araştırmacısı Levent Alpöge Matematik Dünyasında Boykot Ediliyor"
 description: "Yapay zekâ ile üretilen milyonlarca satırlık matematik kanıtlarının anlaşılamaz şekilde paylaşılması, bilim dünyasında etik ve şeffaflık tartışması başlattı."
 category: perspektif
 date: 2026-12-24T09:50:55.253Z

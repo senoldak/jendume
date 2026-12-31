@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla delivers first Cybercab to private customer"
+title: "Tesla Delivers First Cybercab to Private Customer"
 description: "Tesla has delivered its first steering-wheel-free Cybercab to a customer in Texas, moving autonomous vehicle design toward new configurations."
 category: teknoloji
 date: 2026-12-23T19:50:58.513Z

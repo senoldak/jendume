@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fujifilm to increase magnetic tape production fivefold to meet AI storage demand"
+title: "Fujifilm to Increase Magnetic Tape Production Fivefold to Meet AI Storage Demand"
 description: "Fujifilm announced a significant investment to expand its magnetic tape production fivefold to meet the soaring data storage demands of AI data centers."
 category: teknoloji
 date: 2026-10-29T09:51:34.726Z

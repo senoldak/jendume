@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Neil Lawrence says AI is surpassing human abstract reasoning capabilities"
+title: "Neil Lawrence Says AI Is Surpassing Human Abstract Reasoning Capabilities"
 description: "Machine learning professor Neil Lawrence states that AI has reached a point where it can surpass human-level abstract and deductive thinking processes."
 category: perspektif
 date: 2026-12-20T13:50:56.692Z

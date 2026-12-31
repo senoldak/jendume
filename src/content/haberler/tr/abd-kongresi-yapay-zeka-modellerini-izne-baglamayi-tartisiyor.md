@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Kongresi yapay zekâ modellerini izne bağlamayı tartışıyor"
+title: "ABD Kongresi Yapay Zekâ Modellerini İzne Bağlamayı Tartışıyor"
 description: "ABD'deki Demokratlar, gelişmiş yapay zekâ modellerinin eğitimini hükümet iznine bağlayacak ve denetimleri sıkılaştıracak yeni bir yasa tasarısı üzerinde çalışıyor."
 category: dunya
 date: 2026-11-11T15:50:50.732Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "England and Wales employment tribunals publish AI guidance"
+title: "England and Wales Employment Tribunals Publish AI Guidance"
 description: "Tribunal head Judge Barry Clarke released ready-made AI prompts and word limits to tackle inaccurate chatbot-written documents slowing down cases."
 category: dunya
 date: 2026-12-25T21:50:52.874Z

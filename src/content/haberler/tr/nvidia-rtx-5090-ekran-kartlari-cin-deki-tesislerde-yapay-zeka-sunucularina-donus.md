@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia RTX 5090 ekran kartları Çin'deki tesislerde yapay zekâ sunucularına dönüştürülüyor"
+title: "Nvidia RTX 5090 Ekran Kartları Çin'deki Tesislerde Yapay Zekâ Sunucularına Dönüştürülüyor"
 description: "Yapay zekâ veri merkezlerinin talebi nedeniyle Çin'deki tesislerde binlerce Nvidia RTX 5090 ekran kartı sökülerek yapay zekâ sunucularına uyarlanıyor."
 category: teknoloji
 date: 2026-10-26T19:51:00.942Z

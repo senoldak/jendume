@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dutch government cuts workforce in an AI-driven efficiency push"
+title: "Dutch Government Cuts Workforce in an AI-Driven Efficiency Push"
 description: "The Dutch cabinet plans to eliminate 25,000 full-time jobs by 2035 by leveraging artificial intelligence to drive public sector efficiency."
 category: dunya
 date: 2026-10-26T17:51:09.812Z

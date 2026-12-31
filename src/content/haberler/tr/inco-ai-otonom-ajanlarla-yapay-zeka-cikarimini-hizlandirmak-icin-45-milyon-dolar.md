@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Inco AI otonom ajanlarla yapay zekâ çıkarımını hızlandırmak için 45 milyon dolar topladı"
+title: "Inco AI Otonom Ajanlarla Yapay Zekâ Çıkarımını Hızlandırmak İçin 45 Milyon Dolar Topladı"
 description: "Yapay zekâ çıkarım sağlayıcısı Inco AI, sistem performansını otonom ajanlar aracılığıyla optimize etmek amacıyla 45 milyon dolar tohum yatırım aldı."
 category: ekonomi
 date: 2026-12-08T17:50:53.505Z

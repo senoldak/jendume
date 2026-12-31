@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dan Hendrycks and Max Hodak debate the future of frontier AI development"
+title: "Dan Hendrycks and Max Hodak Debate the Future of Frontier AI Development"
 description: "Experts in AI safety clashed over whether to pause the training of frontier models or rely on antitrust regulation to manage the industry."
 category: perspektif
 date: 2026-11-21T19:50:50.132Z

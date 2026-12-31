@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Jasmine Wang calls for multi-decade pause on superintelligence training"
+title: "Jasmine Wang Calls for Multi-Decade Pause on Superintelligence Training"
 description: "A former safety researcher at OpenAI has formally urged a pause in superintelligence training, citing the industry's inability to control these advanced systems."
 category: perspektif
 date: 2026-12-17T13:50:50.334Z

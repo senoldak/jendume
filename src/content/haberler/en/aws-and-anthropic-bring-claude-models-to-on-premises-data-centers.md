@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS and Anthropic bring Claude models to on-premises data centers"
+title: "AWS and Anthropic Bring Claude Models to On-Premises Data Centers"
 description: "AWS and Anthropic have launched a new infrastructure solution and agent technology that allows companies to run Claude models within their own data centers."
 category: teknoloji
 date: 2026-12-04T07:50:49.798Z

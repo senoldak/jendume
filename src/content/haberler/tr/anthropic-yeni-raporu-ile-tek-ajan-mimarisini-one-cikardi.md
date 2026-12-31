@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yeni raporu ile tek ajan mimarisini öne çıkardı"
+title: "Anthropic Yeni Raporu ile Tek Ajan Mimarisini Öne Çıkardı"
 description: "Anthropic tarafından yayınlanan son rapor, büyük dil modellerinin gelişmesiyle birlikte çoklu alt ajan yaklaşımlarının yerini tek ajanlı sistemlere bıraktığını ortaya koydu."
 category: yapay-zeka
 date: 2026-10-26T09:51:01.440Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, yeni yapay zekâ ajanı Muse ile gelir modelini dönüştürüyor"
+title: "Meta, Yeni Yapay Zekâ Ajanı Muse ile Gelir Modelini Dönüştürüyor"
 description: "Meta CEO'su Mark Zuckerberg, şirketin yeni kişisel yapay zekâ ajanı Muse'un kısa sürede milyonlarca kullanıcıya ulaştığını ve Facebook ile Instagram'dan daha fazla gelir getirmesini beklediklerini açıkladı."
 category: ekonomi
 date: 2026-10-22T03:50:54.679Z

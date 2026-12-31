@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber güvenlik stratejileri yeni nesil yapay zeka modelleriyle değişiyor"
+title: "Siber Güvenlik Stratejileri Yeni Nesil Yapay Zeka Modelleriyle Değişiyor"
 description: "Büyük teknoloji şirketleri, siber güvenlik açıklarını tespit edip kapatmak için özelleşmiş yapay zeka modellerini piyasaya sürüyor."
 category: perspektif
 date: 2026-11-09T15:50:50.985Z

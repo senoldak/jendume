@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT pazarlama eklentisi Canva ve HubSpot ile entegre çalışıyor"
+title: "ChatGPT Pazarlama Eklentisi Canva ve HubSpot ile Entegre Çalışıyor"
 description: "OpenAI, pazarlama ekiplerinin iş akışlarını tek merkezde birleştiren ChatGPT for Marketing eklentisini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-19T19:50:58.614Z

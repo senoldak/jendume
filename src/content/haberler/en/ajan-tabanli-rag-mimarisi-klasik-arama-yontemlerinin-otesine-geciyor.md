@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Agentic RAG architecture goes beyond traditional retrieval systems"
+title: "Agentic RAG Architecture Goes Beyond Traditional Retrieval Systems"
 description: "Agentic reasoning architectures are overcoming the single-pass limitations of traditional RAG systems in artificial intelligence."
 category: teknoloji
 date: 2026-10-16T23:20:56.430Z

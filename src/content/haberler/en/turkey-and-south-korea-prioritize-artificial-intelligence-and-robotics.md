@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Turkey and South Korea prioritize artificial intelligence and robotics"
+title: "Turkey and South Korea Prioritize Artificial Intelligence and Robotics"
 description: "Ahead of a high-level visit to Seoul, leadership highlighted artificial intelligence, semiconductors, and robotics as key areas for bilateral technology cooperation."
 category: ekonomi
 date: 2026-11-04T19:50:54.161Z

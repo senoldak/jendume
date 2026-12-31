@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PMAOS düşük donanımlı telefonlar için yapay zekâ işletim sistemi geliştirdi"
+title: "PMAOS Düşük Donanımlı Telefonlar İçin Yapay Zekâ İşletim Sistemi Geliştirdi"
 description: "PMAOS, yüksek işlem gücü gerektirmeyen ve 2G telefonlarda bile çalışabilen yeni bir yapay zekâ işletim sistemi tanıttı."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

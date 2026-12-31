@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çip tasarımı artık yapay zekâyla hızlanıyor"
+title: "Çip Tasarımı Artık Yapay Zekâyla Hızlanıyor"
 description: "Ricursive Intelligence kurucuları, yapay zekâ tarafından tasarlanan çiplerin gelecekteki işlemci krizini çözebileceğini belirtiyor."
 category: teknoloji
 date: 2026-10-15T06:50:52.295Z

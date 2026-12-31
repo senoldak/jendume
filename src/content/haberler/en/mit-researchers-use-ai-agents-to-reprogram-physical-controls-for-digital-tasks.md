@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers use AI agents to reprogram physical controls for digital tasks"
+title: "MIT Researchers Use AI Agents to Reprogram Physical Controls for Digital Tasks"
 description: "MIT researchers have developed TangiMap, a system that maps digital software functions to physical hardware controls. This technology allows users to manage complex digital workflows using tactile buttons instead of just screens."
 category: teknoloji
 date: 2026-11-24T21:50:51.499Z

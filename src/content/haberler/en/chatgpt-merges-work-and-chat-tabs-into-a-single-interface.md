@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT merges Work and Chat tabs into a single interface"
+title: "ChatGPT Merges Work and Chat Tabs into a Single Interface"
 description: "OpenAI has integrated its separate \"Work\" agent mode into the main chat interface, allowing users to transition between simple queries and complex tasks."
 category: yapay-zeka
 date: 2026-12-14T19:50:54.959Z

@@ -5,7 +5,7 @@ lang: tr
 esId: "what-an-ai-watermark-is-signed-metadata-and-an-invisible-mark"
 kjede: {"runder":{},"kontrollert":152,"hentet":0}
 uretim: yazi-isleri
-title: "Yapay zekâ filigranı nedir: imzalı meta veri ve görünmez işaret"
+title: "Yapay Zekâ Filigranı Nedir: İmzalı Meta Veri ve Görünmez İşaret"
 description: "AB'nin davranış kuralları yapay zekâ çıktısı için en az iki işaret katmanı öngörüyor; düz metinde tek başına filigran yetiyor, ama kurallar bu filigranın daha az güvenilir olabileceğini kabul ediyor."
 category: perspektif
 why_matters: "AB'de 2 Ağustos 2026'dan beri uygulanan hükme göre yapay zekâ çıktısı makinece okunur biçimde işaretlenmeli ve yapay olarak üretildiği tespit edilebilmeli. Hangi katmanın neyi taşıdığını bilmek, bir tespit sonucunun ne kadar şey söylediğini de gösteriyor."
@@ -18,13 +18,13 @@ key_points:
 
 Yapay zekâ filigranı, üretilen içeriğe insanların algılayamayacağı ve içerik değiştirildikten sonra da geri okunabilecek biçimde gömülen bir işaret. Avrupa Birliği (AB), yapay zekâyla üretilen bir görüntünün ya da metnin tanınabilmesi için üreticilerden içeriği işaretlemelerini istiyor; Haziran 2026'da yayımlanan Yapay Zekâ Üretimi İçerik Şeffaflığı Davranış Kuralları bunun için en az iki katman öngörüyor: dijital olarak imzalanmış meta veri ve görünmez filigran. Düz metin meta veri taşıyamadığından orada filigran tek başına yeterli sayılıyor, ama kural metni bu filigranın daha az güvenilir olabileceğini kabul ediyor.
 
-## Yasa ne istiyor?
+## Yasa Ne İstiyor?
 
 [Yapay Zekâ Yasası](/tr/haber/ab-yapay-zeka-yasasi-risk-siniflari/), ses, görüntü, video ya da metin üreten yapay zekâ sistemlerinin sağlayıcılarından çıktının makinece okunur biçimde işaretlenmesini ve yapay olarak üretildiğinin tespit edilebilmesini istiyor. Avrupa Komisyonunun sıkça sorulan sorular sayfasına göre bu şeffaflık hükmü 2 Ağustos 2026'dan beri uygulanıyor. Bu tarihten önce piyasaya sürülmüş sistemlere yalnız işaretleme ve tespit yükümlülüğünde bir geçiş süresi tanınmış; onların sağlayıcıları bu yükümlülüğe 2 Aralık 2026'dan itibaren uymak zorunda.
 
 Yasanın bu hükmüne nasıl uyulacağını tarif eden davranış kurallarını, Yapay Zekâ Ofisinin yürüttüğü süreçte bağımsız uzmanlar hazırladı. Komisyona göre kurallara katılmak gönüllü, şeffaflık yükümlülükleri ise yasal zorunluluk. Komisyon ve Yapay Zekâ Kurulu da kuralları, yükümlülüklere uyumu göstermek için yeterli bir gönüllü araç olarak onayladı. Komisyonun aynı sayfasına göre şeffaflık yükümlülüklerinin ihlalinde para cezası 15 milyon euroya ya da önceki mali yılın dünya genelindeki toplam cirosunun %3'üne kadar çıkabiliyor.
 
-## İçerik hangi katmanlarla işaretleniyor?
+## İçerik Hangi Katmanlarla İşaretleniyor?
 
 İlk katman meta veri, yani dosyanın içeriğiyle birlikte taşınan açıklayıcı kayıt. Davranış kurallarına göre kaydedilen bütün bilgi dijital olarak imzalanıyor ve zaman bilgisi bulunan sistemlerde zaman damgası taşıyor; imza, kayıtla oynandığında bunun fark edilmesini sağlayacak biçimde atılıyor.
 
@@ -32,7 +32,7 @@ Yasanın bu hükmüne nasıl uyulacağını tarif eden davranış kurallarını,
 
 Üçüncü bir katman isteğe bağlı: parmak izi çıkarma ya da üretilen içeriğin kaydını tutma. Kuralları imzalayan sağlayıcılar bunu ek bir önlem olarak uygulayabiliyor, ama kurallar yalnız parmak izine ya da kayda dayanmayı yasanın kalite gerekliliklerini karşılamak için yeterli saymıyor.
 
-## Neden tek katman yetmiyor?
+## Neden Tek Katman Yetmiyor?
 
 Davranış kurallarının gerekçe bölümüne göre çoğu durumda, özellikle internette yayılabilen içerikte, hiçbir işaretleme tekniği yasanın dört gerekliliğini, yani etkililik, birlikte çalışabilirlik, sağlamlık ve güvenilirliği, tek başına karşılamıyor. NIST belgesi de aynı noktaya varıyor: belgeye göre tekniklerin hiçbiri kendi başına kapsamlı bir çözüm sunmuyor, değerleri kullanım alanına ve uygulamaya bağlı.
 
@@ -40,7 +40,7 @@ Katmanların birbirini nasıl tamamladığını NIST bir görüntü örneğiyle 
 
 Serbest metinde bu ikili yapı kurulamıyor. Kuralların sözlüğü serbest metni, çevresinde hiçbir yapı, şema ya da taşıyıcı dosya biçimi bulunmayan ham karakter dizisi olarak tanımlıyor. Kurallara göre böyle bir metin meta veri taşıyamadığı için tek katman, yani filigran, yasaya uyum için yeterli sayılıyor. 200 token'dan (dil modelinin metni böldüğü birim) uzun serbest metinde filigran uygulanması yine de zorunlu; kurallar, bu filigranın çok uzun metindeki filigrana göre daha az güvenilir olabileceğini de belirtiyor. Sözlükte 200 token'ın altındaki metin çok kısa metin sayılıyor.
 
-## Metin filigranı nasıl çalışır?
+## Metin Filigranı Nasıl Çalışır?
 
 NIST'e göre metin filigranlarının çoğu, modelin bir sonraki token'ı seçme olasılıklarını önceki birkaç sözcüğe bağlı olarak hafifçe kaydırıyor. Bir metin filigranı, 2023'te Uluslararası Makine Öğrenmesi Konferansı'nda (ICML) yayımlanan hakemli bir bildiride anlatılıyor. Yazarlara göre filigran, sentetik metnin yalnız 25 token'lık bir diziden bile tespit edilmesini sağlıyor; filigranın en katı biçimi için yaptıkları basit hesapta da 16 ya da daha fazla token'lık her filigranlı dizinin yakalanacağını bildiriyorlar. Deneylerde, rastgele örneklemeyle üretilen metinlerin %98,4'ü belirlenen tespit eşiğiyle yakalandı.
 
@@ -54,7 +54,7 @@ Bildiri, filigranın değişiklikler karşısında ne kadar zayıfladığını d
 
 NIST belgesi [metin filigranının sonradan yapılan değişiklikler karşısındaki dayanıklılığı](/tr/haber/openai-nin-metin-filigrani-teknolojisi-basit-duzenlemeler-karsisinda-yetersiz-ka/) için daha genel bir sınır çiziyor: belgeye göre birden çok kuramsal sonuç, her metin filigranı yönteminin ilke olarak bilinçli değişikliklerle aşılabileceğini gösteriyor.
 
-## Tespit neye bakarak yapılıyor?
+## Tespit Neye Bakarak Yapılıyor?
 
 İşaretin bir anlamı olması için okunabilmesi gerekiyor; davranış kurallarına göre kuralları imzalayan sağlayıcılar tespit çözümünü ücretsiz sunacak. Serbest metin filigranının tespit araçlarına erişim ise bu araçların güvenilirliği ve sağlamlığı daha düşük olduğu ölçüde kısıtlanabilecek.
 
@@ -62,7 +62,7 @@ Kurallara göre tespit sonucu, teknik olarak mümkün olduğu ölçüde meta ver
 
 Komisyonun sıkça sorulan sorular sayfası bir ayrım daha yapıyor: yapay zekâ sistemini mesleki etkinliğinde kullanarak derin sahte (deepfake) içerik yayanlar, açıklama yükümlülüklerini yerine getirirken sağlayıcının içeriğe gömdüğü makinece okunur işaretle yetinemiyor.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 İşaretleme, sağlayıcı işareti koyduğu ve işaret silinmediği sürece içeriğin yapay zekâyla üretildiğini gösterebiliyor. Bir içeriğin işaretsiz olması, insan elinden çıktığı anlamına gelmiyor: meta veri paylaşımda silinebiliyor, metin filigranı değişikliklerle zayıflıyor ve kuralların yayımlandığı tarihte işaretten bağımsız tespit yöntemleri yeterince olgun sayılmıyordu.
 

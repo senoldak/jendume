@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ora, interneti yapay zekâ ajanlarına hazırlamak için 75 milyon dolar yatırım aldı"
+title: "Ora, İnterneti Yapay Zekâ Ajanlarına Hazırlamak İçin 75 Milyon Dolar Yatırım Aldı"
 description: "San Francisco merkezli Ora, web sitelerinin yapay zekâ ajanları tarafından daha verimli kullanılmasını sağlayan teknolojisiyle Sequoia ve Index Ventures liderliğinde yatırım aldı."
 category: ekonomi
 date: 2026-12-02T13:50:51.924Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tau Robotics insansı temizlik robotlarını evlere gönderiyor"
+title: "Tau Robotics İnsansı Temizlik Robotlarını Evlere Gönderiyor"
 description: "San Francisco merkezli girişim, ev temizliği yapan insansı robotları uzaktan yönlendirerek yapay zekâ eğitimi için veri topluyor."
 category: teknoloji
 date: 2026-11-06T11:50:53.114Z

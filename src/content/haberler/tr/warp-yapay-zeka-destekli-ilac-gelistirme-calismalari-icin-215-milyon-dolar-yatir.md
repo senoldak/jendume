@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Warp, yapay zekâ destekli ilaç geliştirme çalışmaları için 215 milyon dolar yatırım aldı"
+title: "Warp, Yapay Zekâ Destekli İlaç Geliştirme Çalışmaları İçin 215 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ve robotik teknolojilerini birleştirerek ilaç keşif süreçlerini otomatikleştiren girişim Warp, yeni turda büyük bir finansman sağladı."
 category: ekonomi
 date: 2026-10-23T11:51:02.167Z

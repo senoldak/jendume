@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Diraq silikon kuantum çiplerini geliştirmek için ABD'den 38 milyon dolar aldı"
+title: "Diraq Silikon Kuantum Çiplerini Geliştirmek İçin ABD'den 38 Milyon Dolar Aldı"
 description: "Kuantum bilişim şirketi Diraq, ABD Ticaret Bakanlığı ile CHIPS programı kapsamında 38 milyon dolarlık fon sözleşmesini imzaladı."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

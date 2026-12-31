@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Instagram head Adam Mosseri expects backlash against AI to intensify"
+title: "Instagram Head Adam Mosseri Expects Backlash Against AI to Intensify"
 description: "Adam Mosseri, the head of Instagram, predicts that anxiety and anger toward artificial intelligence will continue to grow among creators and the public over the next few years."
 category: perspektif
 date: 2026-10-29T15:52:15.776Z

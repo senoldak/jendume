@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia CEO Jensen Huang interrupted by protesters in Berlin keynote"
+title: "Nvidia CEO Jensen Huang Interrupted by Protesters in Berlin Keynote"
 description: "Nvidia CEO Jensen Huang's keynote at the GTC conference in Berlin was interrupted by protesters questioning the presence of Nvidia chips in Russian drones."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

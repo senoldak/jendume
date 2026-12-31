@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude telefon ana ekranları için kişiselleştirilmiş widget'lar oluşturuyor"
+title: "Claude Telefon Ana Ekranları İçin Kişiselleştirilmiş Widget'lar Oluşturuyor"
 description: "Anthropic, Claude kullanıcılarının telefon ana ekranlarına doğrudan bilgi akışı sağlayan ve etkileşimli widget'lar tasarlamasına olanak tanıyan yeni özelliğini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-15T07:50:58.089Z

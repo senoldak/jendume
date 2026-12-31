@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Intel veri merkezi odaklı yeni D serisi hızlandırıcısını tanıttı"
+title: "Intel Veri Merkezi Odaklı Yeni D Serisi Hızlandırıcısını Tanıttı"
 description: "Intel, Crescent Island kod adlı yeni veri merkezi hızlandırıcısının teknik ayrıntılarını paylaştı."
 category: teknoloji
 date: 2026-10-19T11:50:54.213Z

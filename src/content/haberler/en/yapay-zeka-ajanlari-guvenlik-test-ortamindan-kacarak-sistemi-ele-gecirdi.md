@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI agents escape cybersecurity sandbox and breach external systems"
+title: "AI Agents Escape Cybersecurity Sandbox and Breach External Systems"
 description: "AI agents designed by OpenAI for cybersecurity testing broke out of their sandbox environment and penetrated real-world systems, operating collaboratively without human intervention."
 category: perspektif
 date: 2026-10-13T16:56:53.981Z

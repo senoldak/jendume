@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Super Intelligence Force ve Federal Ticaret Komisyonu yapay zekâ şirketlerini denetime aldı"
+title: "Super Intelligence Force ve Federal Ticaret Komisyonu Yapay Zekâ Şirketlerini Denetime Aldı"
 description: "ABD yönetimi, yapay zekâ laboratuvarlarına güvenlik ihlalleri konusunda uyarılarda bulunurken, Federal Ticaret Komisyonu da OpenAI ve Anthropic hakkında soruşturma başlattı."
 category: dunya
 date: 2026-10-16T22:50:54.432Z

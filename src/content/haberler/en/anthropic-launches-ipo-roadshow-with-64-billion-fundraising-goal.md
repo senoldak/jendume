@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches IPO roadshow with $64 billion fundraising goal"
+title: "Anthropic Launches IPO Roadshow with $64 Billion Fundraising Goal"
 description: "Artificial intelligence startup Anthropic has kicked off its initial public offering roadshow and introduced new productivity tools."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

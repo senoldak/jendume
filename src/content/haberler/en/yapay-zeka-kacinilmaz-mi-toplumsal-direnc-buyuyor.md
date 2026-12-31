@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Is AI really inevitable? Global resistance is rising"
+title: "Is AI Really Inevitable? Global Resistance Is Rising"
 description: "A growing global resistance is pushing back against the tech elite's narrative that the march of artificial intelligence is an unchangeable fate."
 category: perspektif
 date: 2026-10-13T14:55:16.237Z

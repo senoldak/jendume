@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Shopping agents failed to gain traction during Black Friday"
+title: "Shopping Agents Failed to Gain Traction During Black Friday"
 description: "AI-powered shopping agents saw minimal usage during the busiest shopping season of the year, falling short of the industry's high expectations."
 category: yapay-zeka
 date: 2026-12-03T21:50:54.475Z

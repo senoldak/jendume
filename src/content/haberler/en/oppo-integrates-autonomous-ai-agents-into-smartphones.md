@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OPPO integrates autonomous AI agents into smartphones"
+title: "OPPO Integrates Autonomous AI Agents into Smartphones"
 description: "OPPO is partnering with Manus to integrate autonomous AI capabilities into ColorOS 17, enabling users to complete complex, multi-step tasks with a single command."
 category: yapay-zeka
 date: 2026-11-20T13:50:56.879Z

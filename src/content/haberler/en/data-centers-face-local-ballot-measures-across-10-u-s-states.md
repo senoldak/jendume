@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data centers face local ballot measures across 10 U.S. states"
+title: "Data Centers Face Local Ballot Measures Across 10 U.S. States"
 description: "Communities across 10 U.S. states are voting on 41 local measures to restrict or facilitate the development of AI data centers."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

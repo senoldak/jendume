@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Seoul National University develops tools to slash AI data traffic and response delays"
+title: "Seoul National University Develops Tools to Slash AI Data Traffic and Response Delays"
 description: "Researchers introduced TACToC and mzCache, technologies designed to reduce data transmission costs and eliminate memory bottlenecks for AI on mobile devices."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

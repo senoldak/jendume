@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, yapay zekâ veri merkezlerinin yarattığı bellek talebi nedeniyle tedarik stratejisini değiştiriyor"
+title: "Apple, Yapay Zekâ Veri Merkezlerinin Yarattığı Bellek Talebi Nedeniyle Tedarik Stratejisini Değiştiriyor"
 description: "Yapay zekâ altyapısına olan devasa talep, Apple'ın geleneksel bellek tedarik modelini değiştirmesine ve uzun vadeli anlaşmalara yönelmesine neden oluyor."
 category: ekonomi
 date: 2026-11-18T09:50:52.538Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arzı hayır kurumlarına 156 milyar dolar kazandırabilir"
+title: "Anthropic Halka Arzı Hayır Kurumlarına 156 Milyar Dolar Kazandırabilir"
 description: "Yapay zekâ girişimi Anthropic'in halka arzı, Kamu Yararı Fonu ve çalışan bağışları üzerinden hayırseverlik faaliyetlerine devasa bir kaynak aktaracak."
 category: ekonomi
 date: 2026-11-19T19:50:52.630Z

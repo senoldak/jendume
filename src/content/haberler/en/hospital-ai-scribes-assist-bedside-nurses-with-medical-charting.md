@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hospital AI scribes assist bedside nurses with medical charting"
+title: "Hospital AI Scribes Assist Bedside Nurses with Medical Charting"
 description: "AI-powered voice scribes are expanding from doctor offices into hospital rooms to help nurses draft medical charts more quickly."
 category: yapay-zeka
 date: 2026-12-11T11:51:00.938Z

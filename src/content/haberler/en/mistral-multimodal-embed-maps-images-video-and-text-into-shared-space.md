@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral Multimodal Embed maps images, video and text into shared space"
+title: "Mistral Multimodal Embed Maps Images, Video and Text into Shared Space"
 description: "Mistral AI has launched a new 1.24 billion-parameter open-weight model that maps images, videos, and multilingual text into a shared space."
 category: yapay-zeka
 date: 2026-12-01T17:51:05.276Z

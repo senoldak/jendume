@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Financial history study points to rising bubble risks in artificial intelligence"
+title: "Financial History Study Points to Rising Bubble Risks in Artificial Intelligence"
 description: "Researchers analyzing 170 years of financial data calculate that current AI investments mirror the peak of the dot-com bubble."
 category: ekonomi
 date: 2026-11-27T10:44:51.033Z

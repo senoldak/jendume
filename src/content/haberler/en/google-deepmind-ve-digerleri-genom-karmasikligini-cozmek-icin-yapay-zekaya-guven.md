@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind and others rely on AI to tackle genome complexity"
+title: "Google DeepMind and Others Rely on AI to Tackle Genome Complexity"
 description: "Genomic foundation models are trained to predict how DNA sequences affect biological processes, yet the intricate nature of the human genome poses a significant challenge for artificial intelligence."
 category: bilim
 date: 2026-10-17T09:50:58.218Z

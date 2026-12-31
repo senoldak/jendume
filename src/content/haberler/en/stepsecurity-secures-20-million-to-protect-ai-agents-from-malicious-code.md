@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "StepSecurity secures $20 million to protect AI agents from malicious code"
+title: "StepSecurity Secures $20 Million to Protect AI Agents from Malicious Code"
 description: "StepSecurity has raised new funding to bolster the security of software development pipelines and AI agents against emerging cyber threats."
 category: teknoloji
 date: 2026-11-20T19:51:02.484Z

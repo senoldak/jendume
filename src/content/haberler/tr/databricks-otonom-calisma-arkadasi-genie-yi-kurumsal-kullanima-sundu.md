@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Databricks, otonom çalışma arkadaşı Genie'yi kurumsal kullanıma sundu"
+title: "Databricks, Otonom Çalışma Arkadaşı Genie'yi Kurumsal Kullanıma Sundu"
 description: "Databricks, karmaşık ve çok adımlı iş süreçlerini denetimsiz yürütebilen yeni otonom yapay zekâ ajanı Genie'yi tanıttı."
 category: yapay-zeka
 date: 2026-11-11T15:50:50.732Z

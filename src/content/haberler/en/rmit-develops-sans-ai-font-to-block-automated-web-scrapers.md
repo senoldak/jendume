@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "RMIT develops Sans AI font to block automated web scrapers"
+title: "RMIT Develops Sans AI Font to Block Automated Web Scrapers"
 description: "RMIT University has introduced Sans AI, a new font designed to protect authors and publishers from unauthorized AI training data collection."
 category: teknoloji
 date: 2026-12-07T19:50:54.691Z

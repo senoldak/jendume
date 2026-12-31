@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind introduces Gemini Robotics 2.5 for advanced robots"
+title: "Google DeepMind Introduces Gemini Robotics 2.5 for Advanced Robots"
 description: "Google DeepMind has unveiled Gemini Robotics 2.5, a vision-language-action model designed to improve robot dexterity, reliability, and safety."
 category: yapay-zeka
 date: 2026-11-25T19:50:51.179Z

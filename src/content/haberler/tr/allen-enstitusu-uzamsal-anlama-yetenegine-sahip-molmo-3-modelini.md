@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Allen Enstitüsü uzamsal anlama yeteneğine sahip Molmo 3 modelini çıkardı"
+title: "Allen Enstitüsü Uzamsal Anlama Yeteneğine Sahip Molmo 3 Modelini Çıkardı"
 description: "Allen Enstitüsü tarafından geliştirilen Molmo 3, açık kaynaklı kodları, model ağırlıkları ve eğitim verileriyle birlikte iki farklı boyutta kullanıma sunuldu."
 category: teknoloji
 date: 2026-12-12T13:50:55.455Z

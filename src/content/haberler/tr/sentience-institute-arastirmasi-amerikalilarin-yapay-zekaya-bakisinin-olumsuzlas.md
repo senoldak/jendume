@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sentience Institute araştırması, Amerikalıların yapay zekâya bakışının olumsuzlaştığını ortaya koydu"
+title: "Sentience Institute Araştırması, Amerikalıların Yapay Zekâya Bakışının Olumsuzlaştığını Ortaya Koydu"
 description: "Sentience Institute tarafından yürütülen yıllık anket, Amerikalıların yapay zekâya yönelik endişelerinin ve olumsuz tutumlarının yıllar içinde giderek arttığını ortaya koydu."
 category: perspektif
 date: 2026-12-10T03:50:52.172Z

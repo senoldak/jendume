@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LitPivot araştırmacıların bilimsel fikir geliştirmesine yardımcı oluyor"
+title: "LitPivot Araştırmacıların Bilimsel Fikir Geliştirmesine Yardımcı Oluyor"
 description: "Allen Institute for AI ve Pensilvanya Üniversitesi araştırmacıları, akademik makaleleri analiz ederek araştırma fikirlerini geliştiren LitPivot adlı sistemi geliştirdi."
 category: bilim
 date: 2026-10-23T17:51:01.150Z

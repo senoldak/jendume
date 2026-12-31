@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dağıtık sistemler mimarisinde mikroservislerden ajan tabanlı sistemlere geçiş başlıyor"
+title: "Dağıtık Sistemler Mimarisinde Mikroservislerden Ajan Tabanlı Sistemlere Geçiş Başlıyor"
 description: "Büyük dil modelleri ve akıl yürütme sistemlerindeki ilerlemeler, yazılım mimarisinde önceden belirlenmiş kurallardan dinamik karar mekanizmalarına geçişi tetikliyor."
 category: teknoloji
 date: 2026-10-19T11:50:54.213Z

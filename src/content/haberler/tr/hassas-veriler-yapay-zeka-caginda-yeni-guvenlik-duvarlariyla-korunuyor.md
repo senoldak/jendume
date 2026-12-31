@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hassas veriler yapay zekâ çağında yeni güvenlik duvarlarıyla korunuyor"
+title: "Hassas Veriler Yapay Zekâ Çağında Yeni Güvenlik Duvarlarıyla Korunuyor"
 description: "Şirketlerin hassas ve düzenlemeye tabi verilerini yapay zekâ modelleriyle güvenle buluşturabilmesi için yeni mimari çözümler geliştiriliyor."
 category: teknoloji
 date: 2026-10-14T12:51:04.391Z

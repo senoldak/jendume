@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nuclear power plants reopen to fuel artificial intelligence data centers"
+title: "Nuclear Power Plants Reopen to Fuel Artificial Intelligence Data Centers"
 description: "Three closed nuclear power plants in the US are slated for revival to meet the surging electricity demand of artificial intelligence data centers."
 category: teknoloji
 date: 2026-10-21T15:51:28.381Z

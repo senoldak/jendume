@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI sales agent developed for manufacturing firms secures seed funding"
+title: "AI Sales Agent Developed for Manufacturing Firms Secures Seed Funding"
 description: "Forgepoint has raised $9.8 million in seed funding for Frank, an autonomous AI sales agent designed to automate and accelerate custom price quotes in manufacturing."
 category: ekonomi
 date: 2026-10-14T12:51:04.391Z

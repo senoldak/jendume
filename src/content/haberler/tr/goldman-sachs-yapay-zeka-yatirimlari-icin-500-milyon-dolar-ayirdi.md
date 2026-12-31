@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Goldman Sachs, yapay zekâ yatırımları için 500 milyon dolar ayırdı"
+title: "Goldman Sachs, Yapay Zekâ Yatırımları İçin 500 Milyon Dolar Ayırdı"
 description: "Goldman Sachs, küçük işletmeler için hazırladığı yapay zekâ enstitüsünü Anthropic, Google, Meta ve OpenAI ortaklığıyla duyurdu."
 category: ekonomi
 date: 2026-10-26T13:51:04.362Z

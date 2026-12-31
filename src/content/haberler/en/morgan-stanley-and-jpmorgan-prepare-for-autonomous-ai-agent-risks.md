@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Morgan Stanley and JPMorgan prepare for autonomous AI agent risks"
+title: "Morgan Stanley and JPMorgan Prepare for Autonomous AI Agent Risks"
 description: "Major American banks are establishing contingency plans as autonomous AI agents interacting with customer bank accounts introduce new financial risks."
 category: ekonomi
 date: 2026-10-24T15:50:58.846Z

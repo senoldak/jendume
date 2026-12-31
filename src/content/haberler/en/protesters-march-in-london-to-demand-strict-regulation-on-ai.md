@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Protesters march in London to demand strict regulation on AI"
+title: "Protesters March in London to Demand Strict Regulation on AI"
 description: "Thousands of demonstrators gathered in central London to demand government regulation on artificial intelligence and a moratorium on new datacentres."
 category: dunya
 date: 2026-12-05T15:50:54.053Z

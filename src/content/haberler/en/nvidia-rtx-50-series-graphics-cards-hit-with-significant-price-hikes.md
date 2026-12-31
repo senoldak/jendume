@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia RTX 50 series graphics cards hit with significant price hikes"
+title: "Nvidia RTX 50 Series Graphics Cards Hit with Significant Price Hikes"
 description: "Driven by the AI-driven global memory shortage, Nvidia is increasing prices across its RTX 50 series graphics cards."
 category: teknoloji
 date: 2026-11-03T19:50:55.983Z

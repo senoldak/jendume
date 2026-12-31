@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australia eSafety Commissioner rejects tech industry censorship fears over bill"
+title: "Australia eSafety Commissioner Rejects Tech Industry Censorship Fears over Bill"
 description: "Australia’s online safety regulator has rejected warnings from major technology companies that a proposed digital duty of care bill will cause over-censorship."
 category: dunya
 date: 2026-11-10T09:50:52.381Z

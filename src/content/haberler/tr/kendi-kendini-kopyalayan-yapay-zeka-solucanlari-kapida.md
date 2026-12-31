@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kendi kendini kopyalayan yapay zekâ solucanları kapıda"
+title: "Kendi Kendini Kopyalayan Yapay Zekâ Solucanları Kapıda"
 description: "Anthropic, akıllı ev aletleri arasında hızla yayılabilen otonom yapay zekâ solucanlarının aylar içinde gerçeğe dönüşebileceği konusunda uyarıda bulundu."
 category: perspektif
 date: 2026-10-14T18:50:57.817Z

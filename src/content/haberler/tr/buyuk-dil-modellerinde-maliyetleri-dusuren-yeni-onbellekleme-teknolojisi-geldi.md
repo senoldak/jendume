@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük dil modellerinde maliyetleri düşüren yeni önbellekleme teknolojisi geldi"
+title: "Büyük Dil Modellerinde Maliyetleri Düşüren Yeni Önbellekleme Teknolojisi Geldi"
 description: "Kendi sunucularında yapay zekâ modellerini çalıştıran şirketler için geliştirilen yeni bir teknoloji, işlem maliyetlerini %40'a kadar düşürürken yanıt sürelerini hızlandırıyor."
 category: teknoloji
 date: 2026-11-21T03:50:51.800Z

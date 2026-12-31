@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AiMOGA launches global pre-orders for its new humanoid robot Mobo"
+title: "AiMOGA Launches Global Pre-Orders for Its New Humanoid Robot Mobo"
 description: "AiMOGA has introduced its new humanoid robot Mobo, designed to assist different age groups in daily life, and launched global pre-orders."
 category: teknoloji
 date: 2026-10-26T09:51:01.440Z

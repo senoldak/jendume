@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI bireysel yatırımcılar için yeni bir birim kuruyor"
+title: "OpenAI Bireysel Yatırımcılar İçin Yeni Bir Birim Kuruyor"
 description: "Yapay zekâ devi OpenAI, beklenen halka arz öncesinde bireysel yatırımcılara yönelik özel bir ilişki yönetimi pozisyonu açarak hazırlıklarını hızlandırdı."
 category: ekonomi
 date: 2026-12-17T17:51:01.720Z

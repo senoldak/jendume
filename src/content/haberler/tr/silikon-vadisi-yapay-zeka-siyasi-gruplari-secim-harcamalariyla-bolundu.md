@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Silikon Vadisi yapay zekâ siyasi grupları seçim harcamalarıyla bölündü"
+title: "Silikon Vadisi Yapay Zekâ Siyasi Grupları Seçim Harcamalarıyla Bölündü"
 description: "Yapay zekânın geleceğini şekillendirmek isteyen Silikon Vadisi grupları, hız yanlıları ve güvenlik savunucuları olarak ikiye bölünerek seçim yarışlarında karşı karşıya geldi."
 category: dunya
 date: 2026-10-27T11:51:06.014Z

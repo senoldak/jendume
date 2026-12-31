@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS ve Anthropic, Claude modellerini şirket içi veri merkezlerine taşıyor"
+title: "AWS ve Anthropic, Claude Modellerini Şirket İçi Veri Merkezlerine Taşıyor"
 description: "AWS ve Anthropic, Claude modellerinin şirketlerin kendi veri merkezlerinde çalıştırılmasına olanak tanıyan yeni bir altyapı çözümü ve ajan teknolojisi geliştirdi."
 category: teknoloji
 date: 2026-12-04T07:50:49.798Z

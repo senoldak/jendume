@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "EMPAT projesi pilotların sesinden zihinsel yorgunluğu ölçüyor"
+title: "EMPAT Projesi Pilotların Sesinden Zihinsel Yorgunluğu Ölçüyor"
 description: "Çekya'da geliştirilen yapay zekâ tabanlı sistem, pilotların konuşma biçimlerini analiz ederek uçuş sırasındaki zihinsel yorgunluklarını anlık ölçmeyi hedefliyor."
 category: bilim
 date: 2026-12-22T15:51:06.328Z

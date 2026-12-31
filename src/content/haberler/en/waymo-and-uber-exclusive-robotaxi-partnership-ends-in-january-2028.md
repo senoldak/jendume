@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Waymo and Uber exclusive robotaxi partnership ends in January 2028"
+title: "Waymo and Uber Exclusive Robotaxi Partnership Ends in January 2028"
 description: "Waymo announced that its exclusive robotaxi partnership with Uber in Austin and Atlanta will conclude in January 2028, shifting to a direct-service model."
 category: teknoloji
 date: 2026-11-05T05:50:51.118Z

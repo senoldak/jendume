@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa'da veri merkezlerine karşı protestolar düzenleniyor"
+title: "Avrupa'da Veri Merkezlerine Karşı Protestolar Düzenleniyor"
 description: "Avrupa genelinde 15 ülkeden 100'den fazla grup, yapay zekâ altyapısının çevresel ve sosyal maliyetlerine dikkat çekmek için eylemler başlattı."
 category: perspektif
 date: 2026-11-05T09:50:52.830Z

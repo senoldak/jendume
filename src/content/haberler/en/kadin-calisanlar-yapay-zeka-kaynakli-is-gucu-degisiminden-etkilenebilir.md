@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Female workers may face higher exposure to AI job market shifts"
+title: "Female Workers May Face Higher Exposure to AI Job Market Shifts"
 description: "Historical shifts from automated telephone switches to personal computers offer insight into how artificial intelligence might affect female employment."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

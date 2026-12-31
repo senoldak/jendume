@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "XPENG, IRON adlı insansı robotuyla fiziksel dünyaya adım atıyor"
+title: "XPENG, IRON Adlı İnsansı Robotuyla Fiziksel Dünyaya Adım Atıyor"
 description: "XPENG, 76 serbestlik derecesine sahip yeni insansı robotu IRON'ı tanıttı. Üç katmanlı yapay zekâ mimarisiyle donatılan robot, 2027'de mağazalarda görev alacak."
 category: yapay-zeka
 date: 2026-11-26T11:50:50.466Z

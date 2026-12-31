@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dream secures $17 million to automate construction with world models"
+title: "Dream Secures $17 Million to Automate Construction with World Models"
 description: "Founded by former Palantir executives, Dream has developed an AI model that automates architectural design based on real-world physics."
 category: teknoloji
 date: 2026-10-29T17:52:11.586Z

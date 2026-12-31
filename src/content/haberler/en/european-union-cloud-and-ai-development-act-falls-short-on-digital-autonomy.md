@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European Union Cloud and AI Development Act falls short on digital autonomy"
+title: "European Union Cloud and AI Development Act Falls Short on Digital Autonomy"
 description: "Researchers at the University of Amsterdam warn that the EU's proposed Cloud and AI Development Act fails to secure true digital autonomy."
 category: dunya
 date: 2026-11-18T11:50:50.424Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Matematik dünyası yapay zekânın çözümleri karşısında sarsıldı"
+title: "Matematik Dünyası Yapay Zekânın Çözümleri Karşısında Sarsıldı"
 description: "OpenAI ve Anthropic gibi yapay zekâ şirketlerinin on yıllardır çözülemeyen matematik problemlerini hızla çözmesi, matematikçiler arasında kaygı ve tartışma yarattı."
 category: bilim
 date: 2026-11-29T07:50:50.408Z

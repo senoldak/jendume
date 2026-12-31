@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Electric vehicles prepare to integrate external artificial intelligence agents"
+title: "Electric Vehicles Prepare to Integrate External Artificial Intelligence Agents"
 description: "Electric vehicle maker Rivian plans to allow third-party artificial intelligence agents to run within its in-car software."
 category: teknoloji
 date: 2026-10-15T16:51:04.644Z

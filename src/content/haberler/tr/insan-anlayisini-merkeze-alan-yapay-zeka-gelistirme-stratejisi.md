@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İnsan anlayışını merkeze alan yapay zekâ geliştirme stratejisi açıklandı"
+title: "İnsan Anlayışını Merkeze Alan Yapay Zekâ Geliştirme Stratejisi Açıklandı"
 description: "Yapay zekâ sistemlerinin insan denetiminden çıkmaması için geliştirme süreçlerinde insan kavrayışını ve şeffaflığı temel alan yeni bir yaklaşım belirlendi."
 category: perspektif
 date: 2026-12-15T03:50:50.997Z

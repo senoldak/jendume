@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Harvard hukuk profesörü Martha Minow yapay zekânın demokrasiye etkilerini değerlendirdi"
+title: "Harvard Hukuk Profesörü Martha Minow Yapay Zekânın Demokrasiye Etkilerini Değerlendirdi"
 description: "Harvard Üniversitesi profesörü Martha Minow, yapay zekânın demokrasiyi ve eğitimi nasıl tehdit ettiğini ancak aynı zamanda güçlendirebileceğini MIT'deki Compton Konferansı'nda anlattı."
 category: perspektif
 date: 2026-10-23T21:51:00.408Z

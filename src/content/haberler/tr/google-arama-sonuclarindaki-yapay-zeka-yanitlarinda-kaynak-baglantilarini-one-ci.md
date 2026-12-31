@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google arama sonuçlarındaki yapay zekâ yanıtlarında kaynak bağlantılarını öne çıkarıyor"
+title: "Google Arama Sonuçlarındaki Yapay Zekâ Yanıtlarında Kaynak Bağlantılarını Öne Çıkarıyor"
 description: "Google, yapay zekâ tabanlı arama yanıtlarında kaynak bağlantılarını daha görünür hâle getirerek içerik üreticilerinin ve yayıncıların trafik kaybını önlemeyi hedefliyor."
 category: teknoloji
 date: 2026-10-16T22:50:54.432Z

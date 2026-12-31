@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Patent attorney study shows AI assistance may stunt professional growth for junior staff"
+title: "Patent Attorney Study Shows AI Assistance May Stunt Professional Growth for Junior Staff"
 description: "A new Google-funded field experiment reveals that while AI tools instantly improve patent attorneys' drafting performance, they may fail to build durable long-term skills for junior lawyers."
 category: perspektif
 date: 2026-10-24T15:50:58.846Z

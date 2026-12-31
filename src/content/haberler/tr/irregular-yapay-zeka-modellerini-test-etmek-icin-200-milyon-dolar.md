@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Irregular yapay zekâ modellerini test etmek için 200 milyon dolar yatırım aldı"
+title: "Irregular Yapay Zekâ Modellerini Test Etmek İçin 200 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ modellerinin güvenliğini test eden girişim Irregular, 1,5 milyar dolar değerleme üzerinden büyük bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-12-15T13:51:00.045Z

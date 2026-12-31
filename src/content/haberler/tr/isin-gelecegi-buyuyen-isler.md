@@ -4,7 +4,7 @@ uretim: ajan
 yaziTuru: analiz
 lang: tr
 esId: "future-of-jobs-growing-jobs"
-title: "İşverenler yüzdede en hızlı büyümeyi dijital işlerde, sayıda en büyük artışı tarım, inşaat ve bakımda bekliyor"
+title: "İşverenler Yüzdede En Hızlı Büyümeyi Dijital İşlerde, Sayıda En Büyük Artışı Tarım, İnşaat ve Bakımda Bekliyor"
 description: "Dünya Ekonomik Forumu'nun İşlerin Geleceği Raporu 2027'deki iki büyüyen meslekler listesi neredeyse hiç örtüşmüyor. Yüzde listesini veri ve güvenlik uzmanları, sayı listesini tarlada, şantiyede ve hastanede çalışanlar yönetiyor."
 category: ekonomi
 dizi:
@@ -24,13 +24,13 @@ Dünya Ekonomik Forumu'nun (WEF) İşlerin Geleceği Raporu 2027'de büyüyen me
 
 Fark, dijital uzmanlıkların küçük bir istihdam tabanından başlamasından geliyor: oransal büyüme yüksek olsa da çalışan sayısı az olduğu için eklenen iş sayısı sınırlı kalıyor. Milyonları tarlalar, şantiyeler ve bakım hizmetleri taşıyor. Hemşireler iki listede birden yer alan tek meslek.
 
-## Rakamlar kimin beklentisi?
+## Rakamlar Kimin Beklentisi?
 
 Rakamlar, WEF'in 2026'da yaptığı İşlerin Geleceği Anketi'ne dayanıyor. Ankete yalnız dünya genelinde en az 500 çalışanı olan şirketler katılabildiği için küçük işletmeler ve kayıt dışı ekonomi kapsamın dışında kalıyor. Rapor bu rakamları öngörü olarak sunmuyor; bunlar büyük işverenlerin beklentisi.
 
 Yüzde listesinde işverenler, her mesleğin kendi kadrosunda ne kadar büyüyeceğini ya da küçüleceğini kendileri tahmin etti. Sayı listesi ise bu beklentilerin ILO istihdam verileriyle birleştirilmesiyle çıkıyor. Anket verisi yeterli olan meslekler 1,48 milyar çalışanı, yani ILO'nun tahmin ettiği dünya istihdamının yaklaşık yarısını kapsıyor. Bu yüzden sayı listesi kapsamlı bir değerlendirme olarak okunmamalı; yalnızca işverenlerin hangi büyük iş gücü kesimlerinin genişleyeceğini düşündüğünü gösteriyor.
 
-## Yüzdede en hızlı büyüyenler: dijital ve veri işleri
+## Yüzdede En Hızlı Büyüyenler: Dijital ve Veri İşleri
 
 2032'ye kadar büyümenin en belirgin olması beklenen alan dijital, veri ve siber güvenlik meslekleri; en hızlı büyüyen 15 mesleğin onu bu gruptan. Listenin başındakiler şöyle:
 
@@ -47,7 +47,7 @@ Listenin devamında tam yığın mühendisleri, büyük veri uzmanları, yayın 
 
 Bu meslekleri işverenlere göre en çok teknoloji büyütüyor. Üretken ve ajan yapay zekânın yaygınlaşması, ilk dört mesleğin büyümesinin yüzde 20 ile 30'unu açıklıyor. Bilgi güvenliği analistleri, süreç otomasyonu uzmanları, büyük veri uzmanları ve yapay zekâ uzmanlarında büyüme beklentisinin yüzde 70'inden fazlası teknoloji eğilimlerine bağlanıyor. Enerji dönüşümü mesleklerinde tablo daha dağınık: yeni enerji teknolojileri başlıca etkenlerden biri olsa da büyümenin önemli bir bölümü tek bir eğilime bağlanamıyor. İklim ve enerji eğilimleri enerji ve çevre mühendisleri ile yenilenebilir enerji teknisyenlerinin büyüme beklentisinin dörtte biri ile üçte biri arasında bir paya sahip.
 
-## Sayıda en büyük artış: tarım, inşaat ve bakım
+## Sayıda En Büyük Artış: Tarım, İnşaat ve Bakım
 
 Sayı listesi, tarım ve gıda ile sağlık ve bakım işlerinin ağırlığıyla yüzde listesinden ayrılıyor. En çok büyüyen 15 meslek birlikte 81 milyon iş ekliyor ve başı şu işler çekiyor:
 
@@ -64,7 +64,7 @@ Tarım ve gıda, listedeki en büyük küme. Tarım işçileri ve bahçıvanlar�
 
 İşverenler, 2025 baskısında olduğu gibi, sayıca en büyük artışın iş gücünün çekirdeğini oluşturan, emek yoğun ve yüz yüze mesleklerden geleceğini düşünüyor. Dijital meslekler bu listede yer almıyor.
 
-## Fiziksel ve bakım işlerini ne büyütüyor?
+## Fiziksel ve Bakım İşlerini Ne Büyütüyor?
 
 Yüzde listesinde teknoloji öne çıkarken sayı listesinde etkenler çeşitleniyor. Beklenen iş yaratımının kabaca üçte biri teknolojiye, beşte biri demografik değişime ve iş gücü arzına bağlanıyor; tarım işçileri, inşaat ustaları, hemşireler ve yiyecek-içecek servis çalışanları gibi mesleklerde ise çok daha geniş bir eğilim yelpazesi etkili.
 
@@ -72,13 +72,13 @@ Demografinin payı bakım ve ön saf mesleklerinde belirgin. Hemşirelerde işve
 
 İnşaat ustalarında öne çıkan etken başka: işverenler beklenen büyümeyi en çok sanayi politikasına bağlıyor, rapor da bunu stratejik sanayilere yapılan kamu yatırımıyla ilişkilendiriyor. Göçün azalması ise net istihdamı düşürmesi beklenen üç eğilimden biri. Rapor bunu, göçmen işçilerin sağlık ve bakım, tarım, inşaat, konaklama ve yiyecek hizmetleri gibi yapısal iş gücü açığı olan sektörlerdeki rolüyle uyumlu buluyor.
 
-## Enerji dönüşümü iki listenin arasında kalıyor
+## Enerji Dönüşümü İki Listenin Arasında Kalıyor
 
 İklim ve enerji eğilimleri hesaba göre 11 milyon iş yaratırken yalnızca 1 milyon işi ortadan kaldırıyor. Bu eğilimlerle ilişkilendirilen çevre mühendisleri ile güneş enerjisi kurulum ve sistem mühendisleri yüzde listesinde yer alıyor, sayı listesinde ise hiçbir enerji mesleği bulunmuyor.
 
 Etkinin belirli sektörlerde ve bölgelerde yoğunlaşması bekleniyor. Temiz enerji yatırımı yenilenebilir enerjide, elektrik şebekelerinde, elektrikli araçlarda ve bataryalarda zaten iş yaratıyor, enerji işverenleri de elektrikçi, hat işçisi, santral operatörü ve mühendis gibi teknik mesleklerde işgücü sıkıntısı bildiriyor.
 
-## Sektör beklentileri
+## Sektör Beklentileri
 
 Raporun beşinci bölümü işverenlere başka bir soru soruyor: kendi sektörlerinin toplam iş gücü 2032'ye kadar nasıl değişecek? İşverenlerin dörtte üçü (%73) iş gücünün sabit kalmasını ya da artmasını bekliyor. İş gücünün artacağını söyleyenlerin toplamı, ılımlı ve belirgin artış beklentisi birleştirildiğinde %49'a ulaşıyor.
 
@@ -88,7 +88,7 @@ Raporun bir kutusu bu beklentileri çalışma yüküyle birlikte ele alıyor. WE
 
 Büyüyen işlerin listesi, azalan işlerde çalışanların bu işlere geçip geçemeyeceğini göstermiyor. Dizinin dördüncü yazısı, azalan bir meslekten büyüyen bir mesleğe geçişin ne kadar mümkün olduğuna ve bunun için hangi becerilerin gerektiğine bakıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 - Bütün rakamlar WEF'in İşlerin Geleceği Raporu 2027'den alındı: 2.1 bölümü (s. 22–26), 2.2 ve 2.3 bölümleri (s. 27–33) ve 5.1 bölümü ile Kutu 5.1 (s. 79–81).
 - Yüzde rakamları, işverenlerin bugünkü iş gücüne oranla büyüme beklentisini gösterir. Sayı rakamları bu beklentinin ILO istihdam verileriyle birleştirilmesiyle bulunur; yalnız yeterli veri olan mesleklerde hesaplanır.

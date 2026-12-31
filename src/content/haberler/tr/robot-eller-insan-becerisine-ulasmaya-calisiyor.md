@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robot eller insan becerisine ulaşmaya çalışıyor"
+title: "Robot Eller İnsan Becerisine Ulaşmaya Çalışıyor"
 description: "Yapay zekâ destekli robotların insan elinin karmaşık becerisini taklit etmesi, gelecekteki iş gücü ve otomasyon için kritik bir dönemeç olarak görülüyor."
 category: teknoloji
 date: 2026-11-21T07:50:48.383Z

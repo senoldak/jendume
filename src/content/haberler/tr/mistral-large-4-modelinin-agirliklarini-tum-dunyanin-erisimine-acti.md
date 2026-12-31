@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral Large 4 modelinin ağırlıklarını tüm dünyanın erişimine açtı"
+title: "Mistral Large 4 Modelinin Ağırlıklarını Tüm Dünyanın Erişimine Açtı"
 description: "Fransız yapay zekâ girişimi Mistral, 1 trilyon parametreli yeni dev modeli Le Chonk'un ağırlıklarını paylaşarak açık kaynaklı yazılım dünyasında yeni bir dönem başlattı."
 category: yapay-zeka
 date: 2026-10-29T15:52:15.776Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI introduces dots as an always-on personal AI assistant"
+title: "OpenAI Introduces Dots as an Always-on Personal AI Assistant"
 description: "OpenAI has launched dots, a new personal AI assistant designed to work continuously in the background and help users manage their daily tasks."
 category: yapay-zeka
 date: 2026-10-27T03:50:58.522Z

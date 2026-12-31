@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Voxtral Transcribe 3 53 dili destekleyen yeni modellerini tanıttı"
+title: "Voxtral Transcribe 3 53 Dili Destekleyen Yeni Modellerini Tanıttı"
 description: "Yeni ses tanıma modelleri Voxtral Transcribe 3 ve Mini versiyonu, 53 farklı dilde gelişmiş doğruluk ve düşük maliyet sunuyor."
 category: yapay-zeka
 date: 2026-12-01T15:51:08.780Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sapien robotik eğitimlerinde veri kalitesi sorununa yapay zekâ tabanlı çözüm getiriyor"
+title: "Sapien Robotik Eğitimlerinde Veri Kalitesi Sorununa Yapay Zekâ Tabanlı Çözüm Getiriyor"
 description: "Robotik eğitiminde veri miktarından ziyade veri kalitesinin önem kazandığı süreçte, Sapien süreçleri iyileştirmek için yapay zekâ değerlendirme sistemleri kullanıyor."
 category: teknoloji
 date: 2026-12-02T15:50:55.981Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modellerindeki trend kırılması ve yetenek metrikleri uzlaştırılıyor"
+title: "OpenAI Modellerindeki Trend Kırılması ve Yetenek Metrikleri Uzlaştırılıyor"
 description: "OpenAI model perplexity verilerindeki trend kırılması ile ECI ve MCI gibi yetenek metrikleri arasındaki uyumsuzluğun nedeni açıklandı."
 category: bilim
 date: 2026-12-06T03:50:53.854Z

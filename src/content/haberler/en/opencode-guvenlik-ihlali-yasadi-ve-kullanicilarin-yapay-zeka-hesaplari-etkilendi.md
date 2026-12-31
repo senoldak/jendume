@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenCode suffers security breach affecting users' AI accounts and API keys"
+title: "OpenCode Suffers Security Breach Affecting Users' AI Accounts and API Keys"
 description: "Open-source AI coding tool OpenCode reported a security breach on an older system, impacting a portion of its console users."
 category: teknoloji
 date: 2026-10-19T19:50:59.833Z

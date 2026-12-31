@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stanford ve UC Berkeley araştırmacıları uzun bağlamlı yapay zekâ ön yüklemesini 11,3 kata kadar hızlandıran TokenGate modülünü geliştirdi"
+title: "Stanford ve UC Berkeley Araştırmacıları Uzun Bağlamlı Yapay Zekâ Ön Yüklemesini 11,3 Kata Kadar Hızlandıran TokenGate Modülünü Geliştirdi"
 description: "Stanford ve UC Berkeley araştırmacılarının geliştirdiği TokenGate modülü, büyük dil modellerinin uzun metinleri işleme süresini ve bellek kullanımını önemli ölçüde azaltıyor."
 category: yapay-zeka
 date: 2026-10-25T13:50:57.227Z

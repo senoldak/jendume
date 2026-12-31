@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Character.AI satış sürecinde gizlilik anlaşmaları sağlandı"
+title: "Character.AI Satış Sürecinde Gizlilik Anlaşmaları Sağlandı"
 description: "İflas eden yapay zekâ sohbet platformu Character.AI'ın satışı ve Disney anlaşması için eyalet başsavcılıklarıyla gizlilik anlaşmalarına varıldı."
 category: ekonomi
 date: 2026-12-16T15:50:55.660Z

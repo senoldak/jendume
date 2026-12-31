@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CIA, Çin'in yapay zekâ stratejilerine dair gizli istihbaratı ABD'li teknoloji şirketleriyle paylaşıyor"
+title: "CIA, Çin'in Yapay Zekâ Stratejilerine Dair Gizli İstihbaratı ABD'li Teknoloji Şirketleriyle Paylaşıyor"
 description: "ABD istihbaratı, Çin'in yapay zekâ alanındaki ilerleyişini yakından takip etmek ve ulusal güvenliği korumak amacıyla, elde ettiği çok gizli verileri önde gelen teknoloji şirketlerine açıyor."
 category: dunya
 date: 2026-12-09T19:51:04.273Z

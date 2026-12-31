@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic details memory retention research for Claude AI agents"
+title: "Anthropic Details Memory Retention Research for Claude AI Agents"
 description: "Research published by Anthropic reveals that AI agents perform better across multi-day tasks when they selectively store key strategies and clean up past memory errors rather than logging every event."
 category: yapay-zeka
 date: 2026-11-16T15:50:52.618Z

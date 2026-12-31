@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Shopify opens its vast catalog to autonomous AI shopping agents"
+title: "Shopify Opens Its Vast Catalog to Autonomous AI Shopping Agents"
 description: "Shopify is expanding its autonomous commerce capabilities by allowing shoppers to configure their AI agents to browse and purchase items across its massive catalog."
 category: teknoloji
 date: 2026-10-13T20:51:04.486Z

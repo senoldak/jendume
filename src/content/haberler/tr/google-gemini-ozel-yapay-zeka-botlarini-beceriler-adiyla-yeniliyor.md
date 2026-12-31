@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Gemini özel yapay zekâ botlarını Beceriler adıyla yeniliyor"
+title: "Google, Gemini Özel Yapay Zekâ Botlarını Beceriler Adıyla Yeniliyor"
 description: "Google, Gemini içindeki özelleştirilmiş yapay zekâ asistanları olan Gems özelliğini Skills (Beceriler) olarak değiştirerek tüm kullanıcılara ücretsiz sunmaya başladı."
 category: yapay-zeka
 date: 2026-12-26T11:50:58.744Z

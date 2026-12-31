@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Axel Springer bünyesindeki medya kuruluşu yapay zekâ trafiği nedeniyle kadrosunu %25 küçültüyor"
+title: "Axel Springer Bünyesindeki Medya Kuruluşu Yapay Zekâ Trafiği Nedeniyle Kadrosunu %25 Küçültüyor"
 description: "Alman medya devi Axel Springer'a bağlı şirket, arama motorlarındaki yapay zekâ özetlerinin trafiği düşürmesi sebebiyle çalışanlarının %25'ini işten çıkarıyor."
 category: ekonomi
 date: 2026-12-03T05:50:53.763Z

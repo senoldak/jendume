@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google arama motorunu kişisel bilgi asistanına dönüştürüyor"
+title: "Google Arama Motorunu Kişisel Bilgi Asistanına Dönüştürüyor"
 description: "Google, arama motorunu kullanıcıların profillerini, projelerini ve uygulamalarını tanıyan kişisel bir bilgi asistanı haline getirmeyi planlıyor."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

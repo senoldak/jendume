@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Morgan Stanley and JPMorgan increase security measures against AI agents"
+title: "Morgan Stanley and JPMorgan Increase Security Measures Against AI Agents"
 description: "Major US banks are implementing restrictions due to growing concerns that autonomous AI agents connected to customer accounts could pose security risks."
 category: ekonomi
 date: 2026-10-22T21:50:57.813Z

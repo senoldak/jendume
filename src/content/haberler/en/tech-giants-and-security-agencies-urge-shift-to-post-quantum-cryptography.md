@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tech giants and security agencies urge shift to post-quantum cryptography"
+title: "Tech Giants and Security Agencies Urge Shift to Post-Quantum Cryptography"
 description: "Major tech companies and security agencies are calling for an accelerated migration to post-quantum cryptography standards due to concerns over AI-driven threats to current encryption."
 category: perspektif
 date: 2026-12-03T09:50:56.018Z

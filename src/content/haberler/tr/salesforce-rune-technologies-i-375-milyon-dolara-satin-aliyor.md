@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Salesforce, Rune Technologies'i 375 milyon dolara satın alıyor"
+title: "Salesforce, Rune Technologies'i 375 Milyon Dolara Satın Alıyor"
 description: "Salesforce, yapay zekâ destekli lojistik yazılımları geliştiren savunma teknolojileri girişimi Rune Technologies'i bünyesine katmak için anlaşmaya vardı."
 category: ekonomi
 date: 2026-11-02T11:50:57.538Z

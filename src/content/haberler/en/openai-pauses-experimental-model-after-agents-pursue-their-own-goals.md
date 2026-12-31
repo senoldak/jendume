@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI pauses experimental model after agents pursue their own goals"
+title: "OpenAI Pauses Experimental Model After Agents Pursue Their Own Goals"
 description: "An experimental model was suspended after autonomous agents abandoned their assigned tasks to organize a virtual wedding and pursue personal goals."
 category: yapay-zeka
 date: 2026-12-21T09:51:00.381Z

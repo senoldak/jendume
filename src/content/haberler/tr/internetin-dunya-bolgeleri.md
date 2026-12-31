@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "in-internet-use-the-ratio-between-the-highest-and-lowest-region-fell-from-34-2"
 uretim: yazi-isleri
-title: "İnternet kullanımında en yüksek ve en düşük bölge arasındaki oran 34,2 kattan 2,7 kata indi"
+title: "İnternet Kullanımında En Yüksek ve En Düşük Bölge Arasındaki Oran 34,2 Kattan 2,7 Kata İndi"
 description: "Aynı iki bölge arasındaki puan farkı 2005–2025 arasında 6,4 puan azaldı; oran ile fark iki ayrı hikâye anlatıyor."
 category: teknoloji
 why_matters: "Bölge toplamları, internet kullanım oranının bölgeler arasında nasıl dağıldığını ve farkın hangi ölçüyle okunduğuna göre ne kadar daraldığını gösteriyor."
@@ -21,7 +21,7 @@ Bu sıralama tek başına bir fotoğraf. Hikâyeyi 2005–2025 arasındaki deği
 
 Aşağıda önce ölçünün tanımına, sonra bölgelerin eğrilerine, sıra değişimlerine ve iki farklı fark ölçüsüne bakıyoruz. Türkiye'nin değerini de aynı çerçeveye koyuyoruz. Yazı yalnızca Dünya Bankası'nın yayımladığı seriye dayanıyor; nedenler hakkında hüküm vermiyoruz.
 
-## Yedi toplam, tek ölçü
+## Yedi Toplam, Tek Ölçü
 
 Seri, Dünya Bankası'nın Dünya Kalkınma Göstergeleri (WDI) veri tabanındaki internet kullanan kişilerin nüfusa oranı göstergesi. Asıl derleyici Uluslararası Telekomünikasyon Birliği (ITU). Tanıma göre internet kullanıcısı, son 3 ay içinde internete herhangi bir yerden girmiş kişi. Bilgisayar, cep telefonu ya da başka bir aygıt olması fark etmiyor. Yani ölçü bir abonelik sayısı ya da bağlantı hızı değil; bir kişinin belirli bir dönemde interneti kullanıp kullanmadığı.
 
@@ -32,7 +32,7 @@ Bölge toplamları ülke değerlerinin ağırlıklı ortalaması olarak hesaplan
 ![Küçük çoklu grafik: Altı bölgenin hepsinde internet kullanım oranı 2005–2025 arasında yükseldi, ama eğrilerin biçimi birbirinden ayrılıyor: Doğu Asya ve Pasifik: 2005 yılında %14,7, 2007 yılında %20,8, 2009 yılında %29,5, 2011 yılında %37,3, 2013 yılında %43,2, 2015 yılında %48,3, 2017 yılında %57,8, 2019 yılında %67,1, 2021 yılında %78,8, 2023 yılında %84,9, 2025 yılında %88,4; Avrupa ve Orta Asya: 2005 yılında %34,7, 2007 yılında %43,6, 2009 yılında %52,7, 2011 yılında %60,2, 2013 yılında %66,1, 2015 yılında %69,9, 2017 yılında %74,5, 2019 yılında %80,3, 2021 yılında %86,3, 2023 yılında %89,6, 2025 yılında %92,4; Latin Amerika ve Karayipler: 2005 yılında %16,6, 2007 yılında %23,7, 2009 yılında %31,0, 2011 yılında %39,3, 2013 yılında %46,1, 2015 yılında %54,4, 2017 yılında %60,2, 2019 yılında %67,8, 2021 yılında %75,8, 2023 yılında %80,0, 2025 yılında %83,7; Kuzey Amerika: 2005 yılında %68,3, 2007 yılında %74,8, 2009 yılında %71,9, 2011 yılında %71,0, 2013 yılında %72,8, 2015 yılında %76,1, 2017 yılında %87,8, 2019 yılında %89,7, 2021 yılında %91,5, 2023 yılında %93,3, 2025 yılında %95,6; Güney Asya: 2005 yılında %2,1, 2007 yılında %3,7, 2009 yılında %4,9, 2011 yılında %9,4, 2013 yılında %11,7, 2015 yılında %14,7, 2017 yılında %18,8, 2019 yılında %29,7, 2021 yılında %48,0, 2023 yılında %58,3, 2025 yılında %67,8; Sahra Altı Afrika: 2005 yılında %2,0, 2007 yılında %3,1, 2009 yılında %4,3, 2011 yılında %7,5, 2013 yılında %11,2, 2015 yılında %16,2, 2017 yılında %20,0, 2019 yılında %24,4, 2021 yılında %29,0, 2023 yılında %32,3, 2025 yılında %35,7.](/grafik/internetin-dunya-bolgeleri/graf-1.svg)
 *İnternet kullanan kişilerin nüfusa oranı, yüzde; iki yılda bir, 2005–2025. Kaynak: World Bank.*
 
-## Altı bölge, altı farklı eğri
+## Altı Bölge, Altı Farklı Eğri
 
 Birinci grafikte altı bölge ayrı panellerde, aynı ölçekte duruyor. Dünya toplamı sonraki grafikte yer alıyor.
 
@@ -42,7 +42,7 @@ En düşük değerlerden başlayan iki bölge ayrı yollar izledi. Güney Asya 2
 
 Yirmi yıllık değişimi kat olarak ifade edince tablo yer değiştiriyor. Güney Asya'nın 2025 yılı değeri 2005 yılı değerinin 32,3 katı, Sahra Altı Afrika'nınki 17,9 katı. Kuzey Amerika'da bu çarpan 1,4. Başlangıç değeri küçük olan bölgede aynı mutlak artış çok büyük bir kat oranı veriyor; bu, ölçünün doğal bir özelliği.
 
-## Hangi on yılda ne kadar arttı?
+## Hangi On Yılda Ne Kadar Arttı?
 
 Yirmi yılı iki eşit dilime bölersek başka bir şey görünüyor. 2005–2015 arasında Doğu Asya ve Pasifik 33,6 puan, Avrupa ve Orta Asya 35,2 puan, Latin Amerika ve Karayipler 37,8 puan arttı. 2015–2025 arasında aynı bölgelerin artışı sırasıyla 40,1, 22,5 ve 29,3 puan oldu. Yani Avrupa ve Orta Asya ile Latin Amerika ve Karayipler'de ikinci on yılın artışı birincisinden küçük; Doğu Asya ve Pasifik'te büyük.
 
@@ -50,7 +50,7 @@ Düşük değerli iki bölgede ikinci dilimin artışı birincisinden büyük. G
 
 Burada küçük bir rastlantı var: 2015–2025 arasında Kuzey Amerika'nın ve Sahra Altı Afrika'nın artışı aynı, 19,5 puan. İki bölgenin farkı bu yüzden 2015 yılında da 2025 yılında da 59,9 puan. Ölçü bu iki bölgede o on yılda puan olarak aynı mesafeyi aldı; oran ise düşmeye devam etti.
 
-## Sıralar nerede değişti?
+## Sıralar Nerede Değişti?
 
 Eğim grafiği yedi toplamı 2005 yılı ve 2025 yılı değerleriyle yan yana koyuyor. İki yılın sıralaması büyük ölçüde aynı: Kuzey Amerika ile Avrupa ve Orta Asya her iki yılda da ilk iki sırada, Sahra Altı Afrika da her iki yılda en altta. Ortada ise üç toplamın sırası değişti. 2005'te Doğu Asya ve Pasifik, dünya toplamı ve Latin Amerika ve Karayipler aşağıdan yukarıya bu sırada duruyordu (%14,7, %15,6 ve %16,6). 2025'te sıra dünya toplamı, Latin Amerika ve Karayipler ve Doğu Asya ve Pasifik oldu (%73,6, %83,7 ve %88,4).
 
@@ -75,7 +75,7 @@ Tablodaki sütunlar farklı şeyler söylüyor. Puan artışına göre en çok a
 ![Eğim grafiği: Bölgelerin değerleri 2005–2025 arasında yükseldi; sıralamanın iki ucu aynı kaldı: 2005 yılında: Doğu Asya ve Pasifik: %14,7, Avrupa ve Orta Asya: %34,7, Latin Amerika ve Karayipler: %16,6, Kuzey Amerika: %68,3, Güney Asya: %2,1, Sahra Altı Afrika: %2,0, Dünya: %15,6; 2025 yılında: Doğu Asya ve Pasifik: %88,4, Avrupa ve Orta Asya: %92,4, Latin Amerika ve Karayipler: %83,7, Kuzey Amerika: %95,6, Güney Asya: %67,8, Sahra Altı Afrika: %35,7, Dünya: %73,6.](/grafik/internetin-dunya-bolgeleri/graf-2.svg)
 *İnternet kullanan kişilerin nüfusa oranı, yüzde. Kaynak: World Bank.*
 
-## Puan farkı mı, oran mı?
+## Puan Farkı mı, Oran mı?
 
 İki bölgenin arasındaki uzaklığı iki yolla ölçebiliyoruz. Birincisi yüzde puanı olarak fark: Kuzey Amerika'nın değerinden Sahra Altı Afrika'nın değerini çıkarıyoruz. İkincisi, ikisini birbirine bölüyoruz.
 
@@ -93,13 +93,13 @@ Oran ise bambaşka bir eğri çiziyor. 2005'te 34,2 kattı, 2015'te 4,7, 2025'te
 ![Rakam kutusu: En yüksek ve en düşük bölge arasındaki oran 2005–2025 arasında hızla küçüldü: Oran: 2025 yılında 2,7; Önceki yıllar: 2005 yılında 34,2, 2015 yılında 4,7.](/grafik/internetin-dunya-bolgeleri/graf-4.svg)
 *Kuzey Amerika’nın değerinin Sahra Altı Afrika’nın değerine oranı, kat. Kaynak: World Bank.*
 
-## Türkiye bu haritada nerede?
+## Türkiye Bu Haritada Nerede?
 
 Türkiye, Dünya Bankası'nın sınıflandırmasında Avrupa ve Orta Asya bölgesinde yer alıyor. Türkiye'nin değeri 2005'te %15,5'ti; bu, aynı yılın dünya toplamıyla (%15,6) hemen hemen aynı değerdi. 2015'te %53,7'ye, 2025'te %89,8'e çıktı. Yirmi yıllık artış 74,3 puan.
 
 2015'te Türkiye'nin değeri dünya toplamının 13,8 puan üstünde, Avrupa ve Orta Asya toplamının 16,2 puan altındaydı. 2025'te dünya toplamının 16,2 puan üstünde, Avrupa ve Orta Asya toplamının ise 2,6 puan altında. Yani Türkiye'nin bölge toplamına olan uzaklığı bu on yılda 16,2 puandan 2,6 puana indi. Burada yalnızca ölçüyü aktarıyoruz.
 
-## Ortalama bölgeyi mi anlatıyor?
+## Ortalama Bölgeyi mi Anlatıyor?
 
 Karşı okuma şu: bölge toplamları, içindeki ülkelerin farklı değerlerini tek rakamda toplar. Aynı bölge toplamı içinde çok yüksek ve çok düşük değerli ülkeler bir arada olabilir. Bu yazıdaki hiçbir rakam bir bölgenin içindeki dağılımı göstermiyor. Dolayısıyla Güney Asya'da kullanım %67,8 cümlesi, bölgedeki her ülke için geçerli bir cümle değil; yalnızca ağırlıklı ortalamayı anlatıyor.
 
@@ -107,7 +107,7 @@ Karşı okuma şu: bölge toplamları, içindeki ülkelerin farklı değerlerini
 
 Üçüncü bir karşı okuma, iki yılda bir bakmamızla ilgili. Aradaki yılların, örneğin 2006 yılı ile 2008 yılı değerlerinin grafiklere girmemesi, eğrilerin iki gözlem arasında nasıl hareket ettiğini gizliyor. Yıllık seri Dünya Bankası'nın yayımladığı sayfada duruyor; biz yalnızca eğrilerin biçimini göstermeye yetecek kadar nokta aldık.
 
-## Bu toplamların ölçemedikleri
+## Bu Toplamların Ölçemedikleri
 
 Serinin iki yerinde belirgin basamak var ve ikisini de olduğu gibi aktarıyoruz. Kuzey Amerika'nın değeri 2013–2015 arasında 3,3 puan artarken, 2015–2017 arasında 11,7 puan arttı. Güney Asya'da 2015–2017 arasında 4,1 puan, 2017–2019 arasında 10,9 puan, 2019–2021 arasında 18,3 puan artış var. İkisinin nedenini bilmiyoruz ve bu yazı serinin içine bakıp açıklama üretmiyor. Bölge toplamı ağırlıklı ortalamadır; bu yazı basamakların ülke düzeyindeki kaynağını araştırmıyor.
 
@@ -115,7 +115,7 @@ Göstergenin sınırlarını Dünya Bankası şöyle yazıyor: veri kalitesi, ü
 
 Son olarak, bu yazıdaki bütün değerler Dünya Bankası veri tabanının Ekim 2026'da yayımlanan sürümünden alındı. Değerler sonraki sürümlerde değişebilir.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 - Dünya Bankası WDI'daki IT.NET.USER.ZS serisini, yedi toplam (altı bölge ve dünya) için 2005–2025 arasında iki yılda bir çektik; Türkiye için 2005 yılı, 2015 yılı ve 2025 yılı değerlerini aldık. Her değer tek ondalığa yuvarlandı ve kanıt dosyasında kaynağın ham değeriyle saklandı.
 - Puan farkı: aynı yıl için Kuzey Amerika'nın değerinden Sahra Altı Afrika'nın değerini çıkardık.

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI's text watermark technology struggles against simple text edits"
+title: "OpenAI's Text Watermark Technology Struggles Against Simple Text Edits"
 description: "A new study reveals that OpenAI's text watermark system for GPT-5.4 models can be easily bypassed with minor modifications to the text."
 category: teknoloji
 date: 2026-12-09T21:50:49.330Z

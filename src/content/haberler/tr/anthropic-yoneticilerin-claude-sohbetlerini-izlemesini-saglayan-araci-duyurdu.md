@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yöneticilerin Claude sohbetlerini izlemesini sağlayan aracı duyurdu"
+title: "Anthropic Yöneticilerin Claude Sohbetlerini İzlemesini Sağlayan Aracı Duyurdu"
 description: "Anthropic, yöneticilerin çalışanların Claude ile yaptığı iş sohbetlerini analiz etmesine olanak tanıyan Smart Reports özelliğini tanıttı."
 category: teknoloji
 date: 2026-11-03T19:50:55.983Z

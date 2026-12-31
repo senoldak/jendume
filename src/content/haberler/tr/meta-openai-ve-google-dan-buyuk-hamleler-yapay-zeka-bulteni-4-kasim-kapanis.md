@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, OpenAI ve Google'dan büyük hamleler ~ Yapay Zeka Bülteni · 4 Kasım, kapanış"
+title: "Meta, OpenAI ve Google'dan Büyük Hamleler ~ Yapay Zeka Bülteni · 4 Kasım, Kapanış"
 description: "Dev teknoloji şirketleri, yapay zekâ yeteneklerini genişletmek ve altyapı yatırımlarını artırmak için yeni adımlar atıyor."
 category: teknoloji
 date: 2026-11-05T03:50:51.747Z

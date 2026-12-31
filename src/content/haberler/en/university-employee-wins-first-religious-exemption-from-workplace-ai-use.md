@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "University employee wins first religious exemption from workplace AI use"
+title: "University Employee Wins First Religious Exemption from Workplace AI Use"
 description: "A University of Kentucky research administrator has secured a first-of-its-kind religious exemption from using AI at work after arguing that offloading human thought to a machine violates his humanist principles."
 category: perspektif
 date: 2026-10-30T17:51:49.117Z

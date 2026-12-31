@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon team open sources autonomous engineering agents for software development"
+title: "Amazon Team Open Sources Autonomous Engineering Agents for Software Development"
 description: "Amazon's Strands team has released Strands Factory, an open-source reference architecture of autonomous agents for routine software engineering tasks."
 category: teknoloji
 date: 2026-12-01T21:50:52.612Z

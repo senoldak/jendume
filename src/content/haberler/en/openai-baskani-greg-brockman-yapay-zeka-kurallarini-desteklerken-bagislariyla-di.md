@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI president Greg Brockman backs AI rules while funding political groups opposing them"
+title: "OpenAI President Greg Brockman Backs AI Rules While Funding Political Groups Opposing Them"
 description: "OpenAI president Greg Brockman has publicly supported US AI safety rules while donating millions to political groups that oppose strict regulations."
 category: perspektif
 date: 2026-10-21T11:50:54.930Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kawasaki CEO'su insansı robotların kitlesel üretimdeki yerini sorguluyor"
+title: "Kawasaki CEO'su İnsansı Robotların Kitlesel Üretimdeki Yerini Sorguluyor"
 description: "Kawasaki Heavy Industries CEO'su Yasuhiko Hashimoto, kitlesel üretimde tek bir işe odaklanan sanayi robotlarının çok amaçlı insansı robotlardan daha verimli olduğunu vurguladı."
 category: teknoloji
 date: 2026-12-28T13:51:13.844Z

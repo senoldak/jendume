@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CISA eski Direktörü Easterly yapay zekâ güvenlik risklerine karşı uyardı"
+title: "CISA Eski Direktörü Easterly Yapay Zekâ Güvenlik Risklerine Karşı Uyardı"
 description: "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansının eski direktörü Jen Easterly, bağlayıcı yasal düzenlemeler eksik olduğu için yapay zekâ kaynaklı siber güvenlik risklerinin kritik eşiğe ulaştığını söyledi."
 category: teknoloji
 date: 2026-12-12T13:50:55.455Z

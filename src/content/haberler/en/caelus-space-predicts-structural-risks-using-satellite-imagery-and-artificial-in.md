@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Caelus Space predicts structural risks using satellite imagery and artificial intelligence"
+title: "Caelus Space Predicts Structural Risks Using Satellite Imagery and Artificial Intelligence"
 description: "Founded by former military officers, Caelus Space uses satellite imagery and AI models to predict structural risks in buildings and bridges."
 category: teknoloji
 date: 2026-11-30T15:50:55.983Z

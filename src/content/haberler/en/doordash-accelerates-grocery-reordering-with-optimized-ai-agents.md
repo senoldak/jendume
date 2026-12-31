@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DoorDash accelerates grocery reordering with optimized AI agents"
+title: "DoorDash Accelerates Grocery Reordering with Optimized AI Agents"
 description: "DoorDash has optimized its AI-powered grocery reordering flow, reducing latency from 16 seconds to 2 seconds."
 category: teknoloji
 date: 2026-10-30T13:51:58.733Z

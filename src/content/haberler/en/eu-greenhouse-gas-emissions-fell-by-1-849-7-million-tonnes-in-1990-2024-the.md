@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "ab-sera-gazi-bilesenleri"
 uretim: yazi-isleri
-title: "EU greenhouse gas emissions fell by 1,849.7 million tonnes in 1990–2024; the transport item rose"
+title: "EU Greenhouse Gas Emissions Fell by 1,849.7 Million Tonnes in 1990–2024; the Transport Item Rose"
 description: "Eurostat data show that energy industries account for 43.2% of the total fall, while the share of transport in total emissions rose from 13.9% to 26.7%."
 category: bilim
 why_matters: "The headline total does not say where the fall came from. Split by sector, most of the decline sits in a few items, and transport moves in the opposite direction."
@@ -21,7 +21,7 @@ A single number does not say where the decline came from. It could have been spr
 
 The clues come in turn: which item shrank, which one grew, when the decline gathered pace, and what the figures do not count.
 
-## Where did the fall come from?
+## Where Did the Fall Come From?
 
 Splitting the total into its parts comes first. Eurostat uses the common reporting format of the United Nations (UN) Framework Convention on Climate Change; an emission is classified by the place where the gas leaves into the atmosphere. Grouped into eight items, the change in 1990–2024 looks like this.
 
@@ -32,7 +32,7 @@ Energy industries are the item that fell most: emissions dropped by 799.4 millio
 
 Only transport moves the other way: its emissions rose by 130.1 million tonnes. The total decline of the falling items is 1,979.8 million tonnes. The rise in transport takes back part of that; the net fall is 1,849.7 million tonnes. The eight items together match the total line in the Eurostat table, so no part of the decomposition is left unaccounted for.
 
-## Energy industries: the widest share of the total fall
+## Energy Industries: The Widest Share of the Total Fall
 
 Energy industries emitted 1,441.8 million tonnes in 1990. In 2024 the figure was 642.4 million tonnes, a fall of 55.4%. The share of the item in total emissions also dropped, from 29.6% to 21.3%. Within the item, plants that supply the public with electricity and heat dominate: this sub-item went from 1,232.1 million tonnes to 520.3 million tonnes, a fall of 57.8%. The share of the sub-item within energy industries was 85.5% in 1990 and 81.0% in 2024. The rest consists of refineries and similar plants.
 
@@ -40,7 +40,7 @@ Nor is the decline linear. Emissions from energy industries were 1,304.0 million
 
 One subtlety matters when reading this item: it counts the emissions of the plants that generate electricity, not the emissions of those who use it. The emissions linked to the electricity a household or a factory consumes are booked where the electricity is produced, not to the household's or the factory's own item. A change in electricity use therefore shows in this item rather than in the sector that uses the power; the table only says where the emission is released.
 
-## Why does transport stand apart?
+## Why Does Transport Stand Apart?
 
 Transport emitted 674.7 million tonnes in 1990. In 2024 the figure was 804.8 million tonnes, a rise of 19.3%. The share of the item in total emissions went from 13.9% to 26.7%. Two effects combine in that rise: the growth of transport itself and the shrinking of the total. Set against the total of the year 1990, the transport emissions of the year 2024 would be a share of 16.5%; the rest of the rise comes from the shrinking denominator. Road transport is the main part of the item: road emissions were 620.6 million tonnes in 1990. In 2024 the figure rose to 767.0 million tonnes, a rise of 23.6%, and in the year 2024 it accounted for 95.3% of transport emissions.
 
@@ -55,7 +55,7 @@ Transport does not follow a straight rise either. The value of the item was 864.
 
 A note: in the Eurostat table, international aviation and international shipping are not part of the totals; they sit in separate memo lines. Together they were 154.8 million tonnes in 1990. In 2024 the figure was 257.0 million tonnes. These two items are not included in the transport figure above; their total in 2024 is equivalent to 31.9% of the transport item.
 
-## Industry, buildings and agriculture: a slower but long decline
+## Industry, Buildings and Agriculture: A Slower but Long Decline
 
 Across the remaining items the direction is the same and the story is quieter. Emissions from fuel burned in manufacturing fell from 720.8 million tonnes to 351.6 million tonnes (51.2%). Industrial processes and product use, meaning the emissions that come from production and from the use of products rather than from burning fuel, fell from 449.9 million tonnes to 259.9 million tonnes (42.2%). The item other fuel combustion fell by 39.5%; within it, household fuel dropped from 450.1 million tonnes to 263.4 million tonnes (41.5%). Household fuel makes 61.2% of this item in the year 2024.
 
@@ -68,14 +68,14 @@ Percentages and million tonnes give different orders. Fugitive emissions fell mo
 
 There is also an exception hidden inside the item industrial processes and product use. The emissions of the gases used in place of substances that harm the ozone layer (in cooling, air conditioning, foams and similar uses) were 0.0 million tonnes in 1990. They reached 90.2 million tonnes in 2014 and dropped to 54.1 million tonnes in 2024; measured against the value of the year 2014, that is a fall of 40.0%. In other words, inside the 42.2% fall of this item, a part that was negligible in the year 1990 also grew. The item-level table does not show this. Process emissions from iron and steel production fell from 103.9 million tonnes to 53.6 million tonnes (48.4%).
 
-## How are the totals distributed in 2024?
+## How Are the Totals Distributed in 2024?
 
 ![Share chart: Transport is the largest part of emissions: Share: Energy industries: 21.3%, Industry: 20.3%, Transport: 26.7%, Other fuel combustion: 14.5%, Agriculture: 11.9%, Waste and other: 5.4%.](/grafik/ab-sera-gazi-bilesenleri/graf-8.svg)
 *Share of each sector in total emissions in 2024, per cent. Source: Eurostat.*
 
 In the latest year transport makes 26.7% of the total and is the largest item. Energy industries are 21.3%, industry (manufacturing fuel and processes) 20.3%, other fuel combustion 14.5% and agriculture 11.9%. Waste, fugitive emissions and indirect carbon dioxide together are 5.4%. In 1990 the largest item was energy industries, at 29.6% of the total.
 
-## In which years did the decline pick up?
+## In Which Years Did the Decline Pick Up?
 
 Divided into periods, the total shows that the decline did not proceed at an even speed. The total fell by only 6.8% in 1990–2005, from 4,866.9 million tonnes to 4,537.1 million tonnes. In the next period, 2005–2019, the fall was 21.2% and the total reached 3,574.5 million tonnes. Emissions fell by 8.2% in 2019–2020; then they rose by 5.2% in 2020–2021. The total fell by 15.6% in 2019–2024.
 
@@ -83,7 +83,7 @@ Last year's total is also 8.0% lower than the value of the pandemic-period year 
 
 Base year matters too. Using the year 2005 as the base, the total fell by 33.5%; using the year 1990 as the base, it fell by 38.0%. Both come from the same data; the difference arises because the decline was slow in 1990–2005. The choice of base year can make the same path look faster or slower.
 
-## Counter-reading: net emissions and forests
+## Counter-Reading: Net Emissions and Forests
 
 So far the total has been read as gross: the amount released into the atmosphere. The same table also gives an item for land use, land-use change and forestry. It counts emissions and sinks together, that is, the carbon held by forests and soil; when the value is negative, the item holds carbon on balance.
 
@@ -91,7 +91,7 @@ That item was at minus 258.4 million tonnes in 1990. In the year 2005 it reached
 
 Gross and net declines are close but not the same. The gap depends on the yearly change in natural sinks such as forests. In 2005–2024 gross emissions fell by 1,519.9 million tonnes; the 151.7 million tonne weakening of the sink took back part of that fall in the net account.
 
-## What does the inventory not count?
+## What Does the Inventory Not Count?
 
 First, this is a production-based inventory: an emission is counted where it occurs. The emissions created elsewhere while imported goods were made are not in this table; the data are not a consumption-based measure.
 
@@ -105,7 +105,7 @@ Fifth, the table is the EU total. Differences between member countries are outsi
 
 What the table says is limited but clear: among the eight main items emissions rose only in transport (the international transport and land use items lie outside these eight items and were treated separately); the widest fall occurred in energy industries, while transport moved the other way. The figures show where and by how much emissions changed. They do not show why, and this article does not claim to.
 
-## How we calculated
+## How We Calculated
 
 - From the Eurostat table Greenhouse gas emissions by source sector (env_air_gge), for today's member countries of the European Union taken together, we took the greenhouse gas total in million tonnes, excluding land use and forestry and international aviation and shipping.
 - For each sector we took the values of the year 1990 and the year 2024. Change is the last value minus the first; percentage change is that difference divided by the first value.

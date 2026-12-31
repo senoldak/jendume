@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPT-6 Astra diğer yapay zekâ modellerini doğrudan yeniden programlıyor"
+title: "GPT-6 Astra Diğer Yapay Zekâ Modellerini Doğrudan Yeniden Programlıyor"
 description: "MIT araştırmacıları, GPT-6 Astra'nın diğer modellerin içsel sayısal değerlerini analiz ederek onları geleneksel eğitime ihtiyaç duymadan iyileştirebildiğini kanıtladı."
 category: yapay-zeka
 date: 2026-11-04T15:50:49.438Z

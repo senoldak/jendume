@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dinamik kısa konvolüsyon yöntemi yapay zekâ eğitim maliyetini düşürüyor"
+title: "Dinamik Kısa Konvolüsyon Yöntemi Yapay Zekâ Eğitim Maliyetini Düşürüyor"
 description: "Araştırmacılar, yapay zekâ dil modellerinin eğitiminde gereken işlem gücünü %37'ye kadar azaltabilen yeni bir yöntem geliştirdi."
 category: bilim
 date: 2026-12-07T17:50:55.792Z

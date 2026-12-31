@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "KRICT researchers develop conversational AI for self-driving labs"
+title: "KRICT Researchers Develop Conversational AI for Self-Driving Labs"
 description: "Korean researchers have developed an AI framework that translates natural language expert knowledge into autonomous experimental planning for self-driving laboratories."
 category: bilim
 date: 2026-10-21T11:50:54.930Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI veri merkezi yatırımlarını sürdüreceğini açıkladı"
+title: "OpenAI Veri Merkezi Yatırımlarını Sürdüreceğini Açıkladı"
 description: "OpenAI Mali İşler Müdürü Sarah Friar, seçimlerdeki yerel kısıtlamalara rağmen yapay zekâ altyapı yatırımlarına devam edeceklerini belirtti."
 category: ekonomi
 date: 2026-11-06T17:50:53.223Z

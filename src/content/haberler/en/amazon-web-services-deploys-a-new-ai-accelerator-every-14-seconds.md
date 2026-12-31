@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Web Services deploys a new AI accelerator every 14 seconds"
+title: "Amazon Web Services Deploys a New AI Accelerator Every 14 Seconds"
 description: "Amazon Web Services is rapidly expanding its infrastructure to meet soaring artificial intelligence demand by installing a new AI accelerator every 14 seconds."
 category: teknoloji
 date: 2026-10-30T07:51:38.387Z

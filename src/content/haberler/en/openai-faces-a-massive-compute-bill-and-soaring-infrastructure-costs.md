@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI faces a massive compute bill and soaring infrastructure costs"
+title: "OpenAI Faces a Massive Compute Bill and Soaring Infrastructure Costs"
 description: "OpenAI's computing costs could scale dramatically in the coming years, pushing the company to explore new funding options and a potential public listing."
 category: ekonomi
 date: 2026-12-24T15:50:55.482Z

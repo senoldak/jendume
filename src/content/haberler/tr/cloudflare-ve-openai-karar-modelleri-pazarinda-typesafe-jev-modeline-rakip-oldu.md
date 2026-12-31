@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare ve OpenAI, karar modelleri pazarında TypeSafe Jev modeline rakip oldu"
+title: "Cloudflare ve OpenAI, Karar Modelleri Pazarında TypeSafe Jev Modeline Rakip Oldu"
 description: "TypeSafe firmasının eylül ayında duyurduğu Jev karar modeline karşı kısa sürede Cloudflare, OpenAI ve Perplexity gibi devlerin aralarında bulunduğu yirmiden fazla alternatif geliştirildi."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

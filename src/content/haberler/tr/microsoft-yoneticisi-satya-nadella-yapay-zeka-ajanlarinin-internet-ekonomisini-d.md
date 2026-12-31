@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft Yöneticisi Satya Nadella yapay zekâ ajanlarının internet ekonomisini değiştireceğini öngördü"
+title: "Microsoft Yöneticisi Satya Nadella Yapay Zekâ Ajanlarının İnternet Ekonomisini Değiştireceğini Öngördü"
 description: "Microsoft CEO'su Satya Nadella, yapay zekâ ajanlarının internet trafiğini ve dijital reklam modellerini yeniden şekillendireceğini belirtti."
 category: ekonomi
 date: 2026-11-19T03:50:54.087Z

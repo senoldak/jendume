@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Getty Images files for bankruptcy and goes private"
+title: "Getty Images Files for Bankruptcy and Goes Private"
 description: "The rise of AI-generated media tools has severely impacted traditional stock photography. Getty Images has filed for bankruptcy and is restructuring."
 category: ekonomi
 date: 2026-10-23T17:51:01.150Z

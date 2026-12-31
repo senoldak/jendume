@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Z.ai GLM-5.3 modeli siber güvenlik testlerinde açık ağırlıklı sistemler arasında zirveye yerleşti"
+title: "Z.ai GLM-5.3 Modeli Siber Güvenlik Testlerinde Açık Ağırlıklı Sistemler Arasında Zirveye Yerleşti"
 description: "Epoch AI tarafından yayımlanan Cyber ECI verilerine göre açık ağırlıklı yapay zekâ modelleri, siber güvenlik yetenekleri açısından kapalı modellerin altı ila yedi ay gerisinde yer alıyor."
 category: yapay-zeka
 date: 2026-10-17T03:50:54.401Z

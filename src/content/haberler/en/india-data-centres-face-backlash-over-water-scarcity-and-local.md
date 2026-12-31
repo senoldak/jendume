@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "India data centres face backlash over water scarcity and local protests"
+title: "India Data Centres Face Backlash over Water Scarcity and Local Protests"
 description: "The rapid expansion of AI infrastructure in India is hitting a wall as residents and experts raise alarms over the massive water consumption of data centres."
 category: ekonomi
 date: 2026-12-20T15:51:07.117Z

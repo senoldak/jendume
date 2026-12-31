@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teslimat robotları ve yapay zeka ajan mimarileri üzerine yeni tartışmalar · 25 Ekim, öğle"
+title: "Teslimat Robotları ve Yapay Zeka Ajan Mimarileri Üzerine Yeni Tartışmalar · 25 Ekim, Öğle"
 description: "Teslimat robotlarının veri toplama iddialarıyla davalık olması ve Anthropic'in tekli ajan mimarisini önermesi gündemde."
 category: teknoloji
 date: 2026-10-25T15:50:59.806Z

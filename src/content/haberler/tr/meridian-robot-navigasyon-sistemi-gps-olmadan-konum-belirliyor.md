@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meridian robot navigasyon sistemi GPS olmadan konum belirliyor"
+title: "Meridian Robot Navigasyon Sistemi GPS Olmadan Konum Belirliyor"
 description: "Yeni geliştirilen yapay zekâ tabanlı Meridian sistemi, robotların uydu sinyallerine ihtiyaç duymadan çevresini analiz ederek konumunu bulmasını sağlıyor."
 category: teknoloji
 date: 2026-12-29T19:50:58.530Z

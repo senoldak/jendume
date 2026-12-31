@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia unveils Scale-In architecture to secure agentic AI factories"
+title: "Nvidia Unveils Scale-In Architecture to Secure Agentic AI Factories"
 description: "Nvidia has introduced Scale-In, a new infrastructure pillar designed to secure and manage agentic AI factories."
 category: teknoloji
 date: 2026-11-13T03:50:51.222Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity metric emerges as a potential speed limit for AI development"
+title: "Perplexity Metric Emerges as a Potential Speed Limit for AI Development"
 description: "Leading AI labs are exploring the use of 'perplexity' as a standardized metric to pace development and improve safety across the industry."
 category: yapay-zeka
 date: 2026-12-21T17:50:58.881Z

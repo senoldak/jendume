@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude platformuna elektronik tablo ve video asistanı ekliyor"
+title: "Anthropic, Claude Platformuna Elektronik Tablo ve Video Asistanı Ekliyor"
 description: "Anthropic, Claude modelini bir sohbet botundan kapsamlı bir çalışma platformuna dönüştürmek için yeni ofis araçlarını kullanıma sunuyor."
 category: teknoloji
 date: 2026-11-10T17:50:51.161Z

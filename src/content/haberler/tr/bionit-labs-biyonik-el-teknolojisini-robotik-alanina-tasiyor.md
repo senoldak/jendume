@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "BionIT Labs biyonik el teknolojisini robotik alanına taşıyor"
+title: "BionIT Labs Biyonik el Teknolojisini Robotik Alanına Taşıyor"
 description: "İtalyan girişim BionIT Labs, protez teknolojisini insansı robotlara uyarlamak için 6,7 milyon euro yatırım aldı."
 category: teknoloji
 date: 2026-12-23T13:50:58.790Z

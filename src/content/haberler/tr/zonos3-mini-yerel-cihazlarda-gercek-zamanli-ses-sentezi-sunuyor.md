@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ZONOS3-Mini yerel cihazlarda gerçek zamanlı ses sentezi sunuyor"
+title: "ZONOS3-Mini Yerel Cihazlarda Gerçek Zamanlı Ses Sentezi Sunuyor"
 description: "Zyphra, düşük aktif parametre sayısıyla hem tarayıcıda hem de kişisel cihazlarda çalışabilen açık kaynaklı metin-ses dönüştürme modelini kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-10T17:50:51.161Z

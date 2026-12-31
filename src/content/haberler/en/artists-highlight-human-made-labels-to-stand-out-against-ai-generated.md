@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Artists highlight human made labels to stand out against AI generated videos"
+title: "Artists Highlight Human Made Labels to Stand Out Against AI Generated Videos"
 description: "The rise of AI generated background music and videos is prompting artists to emphasize human craftsmanship in their work."
 category: perspektif
 date: 2026-12-27T11:50:56.597Z

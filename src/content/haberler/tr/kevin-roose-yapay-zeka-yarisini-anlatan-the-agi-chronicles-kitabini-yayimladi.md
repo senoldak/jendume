@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kevin Roose, yapay zekâ yarışını anlatan The AGI Chronicles kitabını yayımladı"
+title: "Kevin Roose, Yapay Zekâ Yarışını Anlatan The AGI Chronicles Kitabını Yayımladı"
 description: "Gazeteci Kevin Roose, yapay zekâ endüstrisinin dönüşümünü ve AGI arayışındaki şirketlerin kültürünü incelediği yeni kitabını ve podcast projesini anlatıyor."
 category: perspektif
 date: 2026-10-26T15:51:37.096Z

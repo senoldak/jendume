@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AMD runs 300 GB DeepSeek model on computer with 192 GB memory"
+title: "AMD Runs 300 GB DeepSeek Model on Computer with 192 GB Memory"
 description: "AMD tested a new optimization method to run a massive AI model on a system with lower memory capacity."
 category: teknoloji
 date: 2026-12-20T17:50:58.202Z

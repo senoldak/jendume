@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft araştırmacıları yapay zekâ modellerine arka kapı yerleştiren Lazarus tekniğini geliştirdi"
+title: "Microsoft Araştırmacıları Yapay Zekâ Modellerine Arka Kapı Yerleştiren Lazarus Tekniğini Geliştirdi"
 description: "Microsoft araştırmacıları, büyük dil modellerinde ondan az uyku halindeki nöronun değiştirilmesiyle yapay zekâ ajanlarına gizli arka kapı eklenebileceğini gösterdi."
 category: teknoloji
 date: 2026-11-11T09:50:52.300Z

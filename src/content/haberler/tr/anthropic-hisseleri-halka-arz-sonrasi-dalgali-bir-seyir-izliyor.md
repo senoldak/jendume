@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic hisseleri halka arz sonrası dalgalı bir seyir izliyor"
+title: "Anthropic Hisseleri Halka Arz Sonrası Dalgalı Bir Seyir İzliyor"
 description: "Yapay zekâ odaklı ilk şirket olarak halka arz edilen Anthropic, piyasalarda yoğun ilgi ve finansal endişelerle karşılaştı."
 category: ekonomi
 date: 2026-11-20T19:51:02.484Z

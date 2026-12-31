@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Data Agent Kit becomes generally available"
+title: "Google Data Agent Kit Becomes Generally Available"
 description: "Google has moved its Data Agent Kit out of preview, making the open-source tool generally available for AI coding agents."
 category: teknoloji
 date: 2026-10-24T09:51:02.608Z

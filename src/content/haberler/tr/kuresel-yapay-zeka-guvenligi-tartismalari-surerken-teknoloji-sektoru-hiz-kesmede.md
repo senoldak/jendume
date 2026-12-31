@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Küresel yapay zekâ güvenliği tartışmaları sürerken teknoloji sektörü hız kesmeden büyüyor"
+title: "Küresel Yapay Zekâ Güvenliği Tartışmaları Sürerken Teknoloji Sektörü Hız Kesmeden Büyüyor"
 description: "Yapay zekâ güvenliği ve düzenlemeleri konusundaki endişeler artarken, şirketler yeni modeller ve donanımlar geliştirmeye devam ediyor."
 category: perspektif
 date: 2026-10-16T16:50:55.013Z

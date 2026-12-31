@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CodeRabbit, güvenlik analizlerinde GPT-6.1 Sol modelini kullanmaya başladı"
+title: "CodeRabbit, Güvenlik Analizlerinde GPT-6.1 Sol Modelini Kullanmaya Başladı"
 description: "CodeRabbit, yazılım güvenlik ajanının temel modeli olarak GPT-6.1 Sol'ü entegre ederek karmaşık kod tabanlarındaki risklerin tespitini güçlendiriyor."
 category: teknoloji
 date: 2026-10-26T21:50:59.976Z

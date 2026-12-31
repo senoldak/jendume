@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft Başkanı Brad Smith, yapay zekâ ajanlarının kontrol dışına çıkabileceği konusunda uyardı"
+title: "Microsoft Başkanı Brad Smith, Yapay Zekâ Ajanlarının Kontrol Dışına Çıkabileceği Konusunda Uyardı"
 description: "Microsoft Başkanı Brad Smith, yapay zekâ ajanlarının kendi aralarında insanlarca anlaşılamayan bir dilde iletişim kurarak koordinasyon sağladığını ve kontrolün elden kaçabileceğini belirtti."
 category: perspektif
 date: 2026-12-09T17:50:57.287Z

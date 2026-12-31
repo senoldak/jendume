@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple cihazları otonom yöneten yeni bir yapay zekâ ajanı geliştiriyor"
+title: "Apple Cihazları Otonom Yöneten Yeni Bir Yapay Zekâ Ajanı Geliştiriyor"
 description: "Apple, kullanıcı adına uygulama yönetebilen, kod yazabilen ve cihazlar arasında gezinebilen otonom bir yapay zekâ ajanı üzerinde çalışıyor. Şirket aynı zamanda macOS üzerinde üçüncü taraf yapay zekâ araçlarının erişimini kısıtlayan yeni güvenlik adımları atıyor."
 category: teknoloji
 date: 2026-11-20T15:51:01.496Z

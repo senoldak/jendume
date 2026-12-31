@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic chief executive Dario Amodei earned person of the year"
+title: "Anthropic Chief Executive Dario Amodei Earned Person of the Year"
 description: "Time magazine has named Anthropic CEO and founder Dario Amodei as its 2026 Person of the Year for his historic role in artificial intelligence development."
 category: yapay-zeka
 date: 2026-12-10T17:50:54.840Z

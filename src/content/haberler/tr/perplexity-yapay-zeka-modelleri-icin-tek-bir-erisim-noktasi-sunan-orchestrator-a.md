@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity, yapay zekâ modelleri için tek bir erişim noktası sunan Orchestrator API'yi başlattı"
+title: "Perplexity, Yapay Zekâ Modelleri İçin Tek Bir Erişim Noktası Sunan Orchestrator API'yi Başlattı"
 description: "Geliştiriciler artık OpenAI, Anthropic ve Google gibi farklı sağlayıcıların modellerine tek bir arayüz üzerinden erişebilecek."
 category: teknoloji
 date: 2026-11-19T21:51:00.183Z

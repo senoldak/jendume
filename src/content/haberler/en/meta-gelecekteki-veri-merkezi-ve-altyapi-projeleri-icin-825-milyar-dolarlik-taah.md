@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta commits to 825 billion dollars in future leases and contracts for infrastructure"
+title: "Meta Commits to 825 Billion Dollars in Future Leases and Contracts for Infrastructure"
 description: "Meta has signed up to approximately 825 billion dollars in future leases and contracts, largely driven by its artificial intelligence infrastructure push."
 category: ekonomi
 date: 2026-10-22T15:51:01.964Z

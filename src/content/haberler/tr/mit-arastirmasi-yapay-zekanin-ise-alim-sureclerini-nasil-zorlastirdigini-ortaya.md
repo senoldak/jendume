@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırması yapay zekânın işe alım süreçlerini nasıl zorlaştırdığını ortaya koydu"
+title: "MIT Araştırması Yapay Zekânın İşe Alım Süreçlerini Nasıl Zorlaştırdığını Ortaya Koydu"
 description: "Yapay zekâ araçlarının yaygınlaşması, şirketlerin işe alım süreçlerinde daha temkinli davranmasına ve çevrimiçi başvuruların başarı oranının düşmesine neden oluyor."
 category: ekonomi
 date: 2026-12-09T19:51:04.273Z

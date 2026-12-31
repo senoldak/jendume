@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Duplex teknolojisini Gemini ile birleştirerek otonom arama yeteneklerini geliştirdi"
+title: "Google, Duplex Teknolojisini Gemini ile Birleştirerek Otonom Arama Yeteneklerini Geliştirdi"
 description: "Google, 2018 yılında başlattığı Duplex teknolojisini Gemini modeliyle güncelleyerek, telefon görüşmelerini çok daha yetenekli ve otonom hale getirdi."
 category: yapay-zeka
 date: 2026-11-21T03:50:51.800Z

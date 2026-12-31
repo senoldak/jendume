@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia startup investment portfolio hits $65B but future remains uncertain"
+title: "Nvidia Startup Investment Portfolio Hits $65B but Future Remains Uncertain"
 description: "Nvidia's equity in private companies has surged to $65.5 billion, but leadership changes have cast doubt on the future of its aggressive investment strategy."
 category: ekonomi
 date: 2026-11-18T03:50:52.651Z

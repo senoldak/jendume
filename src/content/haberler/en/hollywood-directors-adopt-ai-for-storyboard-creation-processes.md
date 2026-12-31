@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hollywood directors adopt AI for storyboard creation processes"
+title: "Hollywood Directors Adopt AI for Storyboard Creation Processes"
 description: "Major filmmakers including James Cameron, Martin Scorsese, and Steven Soderbergh are integrating AI tools to map out their cinematic visions."
 category: perspektif
 date: 2026-11-10T13:50:53.026Z

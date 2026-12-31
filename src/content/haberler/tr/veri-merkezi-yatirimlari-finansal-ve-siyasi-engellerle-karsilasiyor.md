@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezi yatırımları finansal ve siyasi engellerle karşılaşıyor"
+title: "Veri Merkezi Yatırımları Finansal ve Siyasi Engellerle Karşılaşıyor"
 description: "Yapay zekâ patlamasını desteklemek için kurulan devasa veri merkezi projeleri, yüksek maliyetler, yerel tepkiler ve finansal zorluklar nedeniyle yavaşlıyor."
 category: ekonomi
 date: 2026-10-22T17:19:55.152Z

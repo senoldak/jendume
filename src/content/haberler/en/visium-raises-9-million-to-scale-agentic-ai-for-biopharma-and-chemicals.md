@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Visium raises $9 million to scale agentic AI for biopharma and chemicals"
+title: "Visium Raises $9 Million to Scale Agentic AI for Biopharma and Chemicals"
 description: "Swiss artificial intelligence startup Visium has secured its first outside funding to expand its autonomous agent platform for regulated industries."
 category: ekonomi
 date: 2026-12-01T07:50:52.558Z

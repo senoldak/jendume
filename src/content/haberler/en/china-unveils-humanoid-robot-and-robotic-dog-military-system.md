@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China unveils humanoid robot and robotic dog military system"
+title: "China Unveils Humanoid Robot and Robotic Dog Military System"
 description: "China presented a humanoid robot capable of mimicking human movements alongside coordinated robotic dogs at the 16th Airshow China."
 category: teknoloji
 date: 2026-12-03T21:50:54.475Z

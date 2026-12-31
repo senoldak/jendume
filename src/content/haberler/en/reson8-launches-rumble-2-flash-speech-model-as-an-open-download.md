@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reson8 launches Rumble-2-Flash speech model as an open download"
+title: "Reson8 Launches Rumble-2-Flash Speech Model as an Open Download"
 description: "Amsterdam-based startup Reson8 has published its transcription model as a free download with open weights, supporting more than forty languages."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

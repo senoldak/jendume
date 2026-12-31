@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Audit processes see AI agents digging deeper than human teams in recent trials"
+title: "Audit Processes See AI Agents Digging Deeper than Human Teams in Recent Trials"
 description: "KPMG conducted a parallel audit of a FTSE 250 company using over 100 AI agents to test the technology's effectiveness in complex financial reviews."
 category: ekonomi
 date: 2026-11-18T19:50:53.615Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cursor extension store hit by fake Claude Code plugin affecting 5,000 users"
+title: "Cursor Extension Store Hit by Fake Claude Code Plugin Affecting 5,000 Users"
 description: "A fake Claude Code plugin on the Cursor extension store was downloaded by 5,000 users over roughly 11 hours."
 category: teknoloji
 date: 2026-10-30T15:51:54.513Z

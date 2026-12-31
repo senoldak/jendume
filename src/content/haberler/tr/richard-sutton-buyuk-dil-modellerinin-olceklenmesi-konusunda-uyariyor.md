@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Richard Sutton, büyük dil modellerinin ölçeklenmesi konusunda uyarıyor"
+title: "Richard Sutton, Büyük Dil Modellerinin Ölçeklenmesi Konusunda Uyarıyor"
 description: "Turing Ödülü sahibi Richard Sutton, sadece ham hesaplama gücünün yapay zekâ için yeterli olmadığını belirtirken, sektörün önde gelen isimleri bu görüşe karşı çıkıyor."
 category: perspektif
 date: 2026-11-08T11:50:50.079Z

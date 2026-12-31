@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic provides US government buyers a 40 percent discount on Claude"
+title: "Anthropic Provides US Government Buyers a 40 Percent Discount on Claude"
 description: "Anthropic announced a 40 percent discount on Claude for US government buyers under an expanded agreement with the General Services Administration."
 category: ekonomi
 date: 2026-10-28T19:51:35.120Z

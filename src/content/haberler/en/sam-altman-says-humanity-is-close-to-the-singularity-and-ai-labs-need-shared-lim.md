@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sam Altman says humanity is close to the singularity and AI labs need shared limits"
+title: "Sam Altman Says Humanity Is Close to the Singularity and AI Labs Need Shared Limits"
 description: "OpenAI CEO Sam Altman stated that humanity is nearing the singularity and called for AI labs to agree on shared limits for model improvement."
 category: yapay-zeka
 date: 2026-12-07T13:50:51.944Z

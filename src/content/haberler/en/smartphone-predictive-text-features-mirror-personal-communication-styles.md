@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Smartphone predictive text features mirror personal communication styles"
+title: "Smartphone Predictive Text Features Mirror Personal Communication Styles"
 description: "AI-powered response suggestions on modern smartphones have evolved to mimic individual communication styles and private nicknames with high precision."
 category: yapay-zeka
 date: 2026-11-22T17:50:58.115Z

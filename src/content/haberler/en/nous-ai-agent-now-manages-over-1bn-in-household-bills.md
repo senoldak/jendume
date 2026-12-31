@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nous AI agent now manages over $1bn in household bills"
+title: "Nous AI Agent Now Manages over $1bn in Household Bills"
 description: "London-built AI agent Nous announces it now manages more than $1 billion in routine household spending and bills."
 category: yapay-zeka
 date: 2026-11-25T05:50:52.498Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Les Éditions du Boréal yazar Thélyson Orélien ile ilişkisini kesti"
+title: "Les Éditions Du Boréal Yazar Thélyson Orélien ile İlişkisini Kesti"
 description: "Kanadalı yayınevi Boréal, yazar Thélyson Orélien'in romanında yapay zekâ kullandığının doğrulanmasının ardından yazarla ilişkisini bitirdi."
 category: perspektif
 date: 2026-10-22T03:50:54.679Z

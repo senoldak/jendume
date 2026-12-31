@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI brings artificial intelligence models to Google cloud platform"
+title: "OpenAI Brings Artificial Intelligence Models to Google Cloud Platform"
 description: "OpenAI is making its artificial intelligence models available to developers through Google's cloud infrastructure. This move places the company's technology across all three major cloud providers."
 category: teknoloji
 date: 2026-10-21T13:50:57.835Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Coherence beyin implantlarıyla kanser tespiti için yatırım aldı"
+title: "Coherence Beyin İmplantlarıyla Kanser Tespiti İçin Yatırım Aldı"
 description: "Yapay zekâ şirketi Coherence, beyin verilerini analiz ederek kanser tespiti yapmayı amaçlayan teknolojisi için 45 milyon dolarlık yatırım turunda fon aldı."
 category: bilim
 date: 2026-10-21T11:50:54.930Z

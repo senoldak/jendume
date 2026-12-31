@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Stanford researchers introduce Next-Concept Modeling to accelerate text generation"
+title: "Stanford Researchers Introduce Next-Concept Modeling to Accelerate Text Generation"
 description: "Researchers at Stanford University have unveiled \"Next-Concept Modeling\" (NCM), a new approach that could fundamentally change how AI models generate text."
 category: teknoloji
 date: 2026-12-04T15:50:49.231Z

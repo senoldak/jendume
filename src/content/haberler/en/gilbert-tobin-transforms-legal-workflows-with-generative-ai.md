@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gilbert + Tobin transforms legal workflows with generative AI"
+title: "Gilbert + Tobin Transforms Legal Workflows with Generative AI"
 description: "Australian law firm Gilbert + Tobin is transforming legal workflows by integrating ChatGPT Enterprise and custom AI tools into daily operations."
 category: yapay-zeka
 date: 2026-11-11T03:50:50.939Z

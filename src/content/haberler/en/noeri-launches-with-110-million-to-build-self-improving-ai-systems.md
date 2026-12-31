@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Noeri launches with $110 million to build self-improving AI systems"
+title: "Noeri Launches with $110 Million to Build Self-Improving AI Systems"
 description: "Founded by Stanford professors, Noeri secured backing from Nvidia and Cisco to develop AI that continues to learn and optimize while performing tasks."
 category: ekonomi
 date: 2026-11-16T18:50:58.163Z

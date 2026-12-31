@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yöneticisi Lehane yapay zekânın 2028 seçimlerinin ana gündemi olacağını açıkladı"
+title: "OpenAI Yöneticisi Lehane Yapay Zekânın 2028 Seçimlerinin Ana Gündemi Olacağını Açıkladı"
 description: "OpenAI Küresel İlişkiler Yöneticisi Chris Lehane tarafından yayımlanan nota göre, yapay zekâ 2028 ABD başkanlık seçimlerinin en önemli konusu olacak."
 category: dunya
 date: 2026-11-02T15:51:02.238Z

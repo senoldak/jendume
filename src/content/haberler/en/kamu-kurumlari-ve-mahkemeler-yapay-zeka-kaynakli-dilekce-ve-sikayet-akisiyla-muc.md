@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Public bodies and courts face a wave of artificial intelligence-generated requests"
+title: "Public Bodies and Courts Face a Wave of Artificial Intelligence-Generated Requests"
 description: "While AI was expected to save time and public money, the flood of machine-generated complaints and legal drafts is slowing down official bodies."
 category: perspektif
 date: 2026-10-20T05:50:54.227Z

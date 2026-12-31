@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google gizlilik politikasını değiştirerek reklamlar için yeni bir dönem başlattı"
+title: "Google Gizlilik Politikasını Değiştirerek Reklamlar İçin Yeni Bir Dönem Başlattı"
 description: "Google, kullanıcıların Gmail, Drive ve Google Photos verilerini Gemini ve Arama gibi yapay zekâ araçlarıyla paylaşması durumunda bu içeriklerin kişiselleştirilmiş reklamlarda kullanılabileceğini duyurdu."
 category: teknoloji
 date: 2026-10-26T11:50:59.153Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude, Birleşik Krallık'taki yapay zekâ abonelik pazarında payını dört katına çıkardı"
+title: "Claude, Birleşik Krallık'taki Yapay Zekâ Abonelik Pazarında Payını Dört Katına Çıkardı"
 description: "Yeni bir ekonomik araştırma, tüketicilerin yapay zekâ abonelikleri için harcadığı toplam payın Claude modeline kaydığını ve pazarın hızla büyüdüğünü ortaya koyuyor."
 category: ekonomi
 date: 2026-11-05T13:50:50.475Z

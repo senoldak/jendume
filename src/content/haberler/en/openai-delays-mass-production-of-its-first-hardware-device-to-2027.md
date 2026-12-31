@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI delays mass production of its first hardware device to 2027"
+title: "OpenAI Delays Mass Production of Its First Hardware Device to 2027"
 description: "Mass production of OpenAI's first consumer device, believed to be a camera-equipped smart speaker, may be delayed until the second quarter of 2027."
 category: teknoloji
 date: 2026-12-15T19:50:54.813Z

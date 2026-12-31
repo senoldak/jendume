@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Block introduces Builderlab to bring AI agents into shared workspaces"
+title: "Block Introduces Builderlab to Bring AI Agents into Shared Workspaces"
 description: "Block Inc. has introduced Builderlab and its Buzz workspace, allowing AI agents to work alongside human team members as auditable colleagues."
 category: yapay-zeka
 date: 2026-11-12T21:50:50.960Z

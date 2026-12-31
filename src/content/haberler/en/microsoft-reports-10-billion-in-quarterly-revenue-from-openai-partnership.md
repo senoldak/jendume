@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft reports $10 billion in quarterly revenue from OpenAI partnership"
+title: "Microsoft Reports $10 Billion in Quarterly Revenue from OpenAI Partnership"
 description: "Microsoft disclosed its revenue from the OpenAI partnership for the first time, accounting for 11% of its total quarterly earnings."
 category: ekonomi
 date: 2026-10-29T19:51:47.673Z

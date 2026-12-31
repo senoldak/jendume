@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia yönetimi, CEO Jensen Huang'ın geleceğini tartışıyor"
+title: "Nvidia Yönetimi, CEO Jensen Huang'ın Geleceğini Tartışıyor"
 description: "Nvidia yönetim kurulu, CEO Jensen Huang'ın görevine devam edip etmeyeceğine karar vermek üzere toplandı. Şirketin yapay zekâ altyapısındaki merkezi rolü nedeniyle bu belirsizlik piyasalarda ciddi bir tedirginliğe yol açtı."
 category: ekonomi
 date: 2026-11-12T11:50:52.435Z

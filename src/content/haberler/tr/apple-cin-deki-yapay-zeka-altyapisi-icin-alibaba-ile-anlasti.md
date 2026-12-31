@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Çin'deki yapay zeka altyapısı için Alibaba ile anlaştı"
+title: "Apple Çin'deki Yapay Zeka Altyapısı İçin Alibaba ile Anlaştı"
 description: "Apple, Çin'deki yapay zeka özellikleri için Google Gemini yerine yerel şirket Alibaba'nın Qwen ve Tongyi Wanxiang modellerini kullanacak."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

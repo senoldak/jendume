@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere bankaları yapay zekâ ajanlarına müşteri hesap erişimini yasakladı"
+title: "İngiltere Bankaları Yapay Zekâ Ajanlarına Müşteri Hesap Erişimini Yasakladı"
 description: "İngiltere'nin en büyük bankaları, kontrolden çıkma riskleri ve sorumluluk belirsizliği nedeniyle yapay zekâ ajanlarının müşteri hesaplarına erişimini engelledi."
 category: ekonomi
 date: 2026-11-09T13:50:55.991Z

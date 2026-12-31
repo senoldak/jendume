@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australia copyright reform grants AI companies unrestricted data access"
+title: "Australia Copyright Reform Grants AI Companies Unrestricted Data Access"
 description: "Australia's proposed copyright reforms aimed at attracting tech giants threaten the creative sector and creator rights."
 category: perspektif
 date: 2026-10-27T03:50:58.522Z

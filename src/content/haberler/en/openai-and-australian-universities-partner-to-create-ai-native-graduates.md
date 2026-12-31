@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Australian universities partner to create AI-native graduates"
+title: "OpenAI and Australian Universities Partner to Create AI-Native Graduates"
 description: "Leading Australian universities are forging strategic collaborations with OpenAI to integrate ChatGPT Edu and frontier AI tools into their curriculum and research."
 category: yapay-zeka
 date: 2026-11-06T03:50:49.594Z

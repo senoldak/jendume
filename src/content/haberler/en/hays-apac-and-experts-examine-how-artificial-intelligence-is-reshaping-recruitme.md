@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hays APAC and experts examine how artificial intelligence is reshaping recruitment"
+title: "Hays APAC and Experts Examine How Artificial Intelligence Is Reshaping Recruitment"
 description: "The heavy use of artificial intelligence tools by both job seekers and recruiters is turning the hiring process into a complex cycle of automation."
 category: ekonomi
 date: 2026-12-04T15:50:49.231Z

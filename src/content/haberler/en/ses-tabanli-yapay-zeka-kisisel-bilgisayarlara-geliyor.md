@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Voice AI is Headed to Personal Laptops"
+title: "Voice AI Is Headed to Personal Laptops"
 description: "Deepgram aims to run its voice-based artificial intelligence models natively on laptops without requiring an internet connection."
 category: teknoloji
 date: 2026-10-13T08:50:26.774Z

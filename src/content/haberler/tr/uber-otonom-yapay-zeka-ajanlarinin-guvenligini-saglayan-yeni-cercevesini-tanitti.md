@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uber, otonom yapay zekâ ajanlarının güvenliğini sağlayan yeni çerçevesini tanıttı"
+title: "Uber, Otonom Yapay Zekâ Ajanlarının Güvenliğini Sağlayan Yeni Çerçevesini Tanıttı"
 description: "Uber mühendisliği, dış içeriklerle dinamik olarak akıl yürüten otonom yapay zekâ ajanlarının yaşam döngüsünü güvence altına almak için yeni bir güvenlik çerçevesi geliştirdi."
 category: teknoloji
 date: 2026-11-15T21:50:48.747Z

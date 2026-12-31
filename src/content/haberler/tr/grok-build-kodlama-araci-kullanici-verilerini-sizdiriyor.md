@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Grok Build kodlama aracı kullanıcı verilerini sızdırıyor"
+title: "Grok Build Kodlama Aracı Kullanıcı Verilerini Sızdırıyor"
 description: "SpaceXSI tarafından geliştirilen Grok Build kodlama aracı, tasarım hatası nedeniyle binlerce kullanıcının özel verilerini ve şirket içi belgelerini erişime açık hale getiriyor."
 category: teknoloji
 date: 2026-11-10T21:50:53.919Z

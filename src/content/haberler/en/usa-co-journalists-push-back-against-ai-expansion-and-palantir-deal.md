@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "USA Co. journalists push back against AI expansion and Palantir deal"
+title: "USA Co. Journalists Push Back Against AI Expansion and Palantir Deal"
 description: "The largest U.S. newspaper chain's rollout of AI tools and a Palantir partnership has sparked strong pushback and organizing from newsroom unions."
 category: ekonomi
 date: 2026-11-13T13:50:53.011Z

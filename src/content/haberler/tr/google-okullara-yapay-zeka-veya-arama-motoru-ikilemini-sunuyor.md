@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google okullara yapay zekâ veya arama motoru ikilemini sunuyor"
+title: "Google Okullara Yapay Zekâ veya Arama Motoru İkilemini Sunuyor"
 description: "Google, 2027 yılı başından itibaren okulların arama motorunu kullanabilmesi için yapay zekâ araçlarını da kabul etmesini zorunlu kılacak."
 category: teknoloji
 date: 2026-11-04T11:50:50.153Z

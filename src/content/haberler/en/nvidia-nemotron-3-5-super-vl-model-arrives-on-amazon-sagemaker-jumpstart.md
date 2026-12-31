@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA Nemotron 3.5 Super VL model arrives on Amazon SageMaker JumpStart"
+title: "NVIDIA Nemotron 3.5 Super VL Model Arrives on Amazon SageMaker JumpStart"
 description: "NVIDIA's new multimodal model, capable of processing text, images, and video, is now available for developers on Amazon SageMaker."
 category: yapay-zeka
 date: 2026-11-09T21:50:51.242Z

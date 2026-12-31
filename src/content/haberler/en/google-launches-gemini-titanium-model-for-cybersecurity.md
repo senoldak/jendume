@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Gemini Titanium model for cybersecurity"
+title: "Google Launches Gemini Titanium Model for Cybersecurity"
 description: "Google has introduced Gemini Titanium, an advanced AI model designed to identify software vulnerabilities and automatically generate security patches."
 category: teknoloji
 date: 2026-12-16T17:50:57.300Z

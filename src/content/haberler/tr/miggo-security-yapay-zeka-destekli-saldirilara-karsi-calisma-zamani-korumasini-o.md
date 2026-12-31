@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Miggo Security, yapay zekâ destekli saldırılara karşı çalışma zamanı korumasını öne çıkarıyor"
+title: "Miggo Security, Yapay Zekâ Destekli Saldırılara Karşı Çalışma Zamanı Korumasını Öne Çıkarıyor"
 description: "Yapay zekâ modellerinin yazılım açıklarını hızla istismara dönüştürmesi, geleneksel yama döngülerini zorluyor ve şirketleri sanal yamalara yöneltiyor."
 category: teknoloji
 date: 2026-12-01T19:50:59.932Z

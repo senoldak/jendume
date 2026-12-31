@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity introduces open-weight decision models Decider v1.3 and Flash v1.3"
+title: "Perplexity Introduces Open-Weight Decision Models Decider v1.3 and Flash v1.3"
 description: "Perplexity has launched Decider v1.3 and Flash v1.3, the latest open-weight decision models that return probabilities instead of generated text."
 category: yapay-zeka
 date: 2026-11-13T17:50:54.274Z

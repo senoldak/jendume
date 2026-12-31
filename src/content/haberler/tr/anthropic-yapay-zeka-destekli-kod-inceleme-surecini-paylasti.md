@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ destekli kod inceleme sürecini paylaştı"
+title: "Anthropic Yapay Zekâ Destekli Kod İnceleme Sürecini Paylaştı"
 description: "Anthropic, Claude Code ekibinin yapay zekâ ajanları tarafından üretilen kodlar için geliştirdiği çok katmanlı otomatik doğrulama ve inceleme sürecini paylaştı."
 category: yapay-zeka
 date: 2026-11-15T11:50:52.681Z

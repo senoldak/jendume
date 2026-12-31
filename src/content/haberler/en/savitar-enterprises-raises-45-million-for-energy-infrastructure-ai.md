@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Savitar Enterprises raises $45 million for energy infrastructure AI"
+title: "Savitar Enterprises Raises $45 Million for Energy Infrastructure AI"
 description: "Savitar Enterprises raises new funding to expand its AI-native operating system designed for energy and utility infrastructure management."
 category: ekonomi
 date: 2026-12-18T15:50:54.679Z

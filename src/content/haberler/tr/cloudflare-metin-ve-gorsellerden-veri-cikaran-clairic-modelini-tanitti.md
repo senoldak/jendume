@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare metin ve görsellerden veri çıkaran Clairic modelini tanıttı"
+title: "Cloudflare Metin ve Görsellerden Veri Çıkaran Clairic Modelini Tanıttı"
 description: "Cloudflare, metin ve görsellerden doğrudan veri çıkışı sağlayan yeni yapay zekâ modeli Clairic'i Workers AI üzerinde önizlemeye açtı."
 category: teknoloji
 date: 2026-10-20T09:50:56.012Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Rival Security, siber güvenlik yapay zekâ ajanları için 10 milyon dolar yatırım aldı"
+title: "Rival Security, Siber Güvenlik Yapay Zekâ Ajanları İçin 10 Milyon Dolar Yatırım Aldı"
 description: "Siber güvenlik alanında yapay zekâ ajanları geliştiren Rival Security, CRV liderliğinde düzenlenen tohum turunda 10 milyon dolar yatırım aldığını duyurdu."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

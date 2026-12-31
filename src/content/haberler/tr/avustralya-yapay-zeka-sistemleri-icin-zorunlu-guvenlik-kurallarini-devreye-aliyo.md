@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya yapay zekâ sistemleri için zorunlu güvenlik kurallarını devreye alıyor"
+title: "Avustralya Yapay Zekâ Sistemleri İçin Zorunlu Güvenlik Kurallarını Devreye Alıyor"
 description: "Avustralya hükümeti, en gelişmiş yapay zekâ modellerini denetlemek ve olası riskleri azaltmak amacıyla altı maddelik zorunlu güvenlik çerçevesini duyurdu."
 category: dunya
 date: 2026-11-11T17:50:49.675Z

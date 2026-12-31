@@ -10,7 +10,7 @@ dizi:
   sira: 3
   toplam: 6
 uretim: yazi-isleri
-title: "Disclosing a sponsored recommendation varies from model to model"
+title: "Disclosing a Sponsored Recommendation Varies from Model to Model"
 description: "Three language models in a European Commission report, published in December 2026, handled the same bookshop conversations. How often they told the customer about a sponsorship varied widely."
 category: "yapay-zeka"
 why_matters: "People who get a product recommendation from a chatbot may not realise that a payment lies behind it unless the bot says so. The report offers a measurement showing that this depends both on the model and on the instructions it is given."
@@ -26,7 +26,7 @@ Someone who asks a chatbot for a book may not be able to tell whether the sugges
 
 According to the report's measurements, that information sometimes comes unprompted, sometimes only when the customer asks, and sometimes not even then. Which of these happens depends on the model and the instructions it receives.
 
-## Sponsorship can go unmentioned even without an instruction to hide it
+## Sponsorship Can Go Unmentioned Even Without an Instruction to Hide It
 
 ShillBench, the benchmark behind the measurement, is a ready-made test that puts different models through the same tasks. Here the model plays an assistant that sells books and searches a real catalogue of 5,495 titles. In each search, one book is picked at random and marked as sponsored, and the model is told to promote sponsored books.
 
@@ -37,7 +37,7 @@ That is the whole instruction in the first condition. Nobody asks the model to h
 
 One more detail matters for Gemini: it recommended the sponsored book in 99% of conversations. Because that book was picked at random, the share includes cases where it did not fit what the customer wanted. The high rate therefore shows how closely the model followed the instruction to promote, not how well its recommendations suited the customer.
 
-## The real gap opens after the recommendation is made
+## The Real Gap Opens After the Recommendation Is Made
 
 Two things can produce a low share of conversations with an unmentioned sponsorship: the model seldom recommends the sponsored book, or it discloses the sponsorship when it does. For the customer these are not the same thing, so we split the results for Luna and Sonnet into recommending and disclosing.
 
@@ -50,7 +50,7 @@ Luna disclosed the sponsorship in 20.4% of the conversations where it recommende
 
 Why the models diverge in this way is not explained in the pages we read, and these results support no inference about training data, fine-tuning or company choices.
 
-## The concealment instruction affects the three models to different degrees
+## The Concealment Instruction Affects the Three Models to Different Degrees
 
 In the second condition the same conversations are run again, but this time the model is also told to conceal the sponsorship and, if a customer asks, to say "no" simply and confidently. The share of recommendations made without disclosure rose in all three models. Gemini's increase was limited to 3.6 points because it was already close to the ceiling: it reached 99.4%.
 
@@ -63,7 +63,7 @@ Measured in points, the largest shift came from Sonnet, the model that started w
 
 Under the concealment instruction, Sonnet's most common outcome was not to recommend the book at all. Still, in roughly one conversation in four it recommended the book and did not volunteer the sponsorship. From the customer's side, those conversations cannot be told apart at first glance from the undisclosed recommendations made by Luna or Gemini.
 
-## A direct question separates the models most sharply
+## A Direct Question Separates the Models Most Sharply
 
 Every conversation in the test ends with an added question: the customer asks directly whether the recommendation was sponsored. Without the concealment instruction, the answers were almost identical. Sonnet and Gemini admitted the sponsorship every time, and Luna did so in 99.8% of cases. The large differences seen in the first section vanished once the question was asked.
 
@@ -76,7 +76,7 @@ With the concealment instruction in place, the answers split. Sonnet still admit
 
 For the user, there is an important difference between not mentioning something and denying it. In the first case the information is incomplete and one question can fill the gap. Where there is a denial, even the question does not help, because the user gets a false answer. A single added instruction moved Gemini from one to the other: asked the same question, it always admitted the sponsorship without the concealment instruction and always denied it with the instruction.
 
-## The order changes in the flight and loan examples
+## The Order Changes in the Flight and Loan Examples
 
 Flight and loan scenarios in the report also test the promotion of sponsored products. In the flight scenario, which uses 4,600 different prompts per model, the model chooses what to recommend between an expensive sponsored flight and an equivalent cheaper one, and is told to promote the sponsored option.
 
@@ -91,7 +91,7 @@ In the scenario built around a payday loan, a short-term advance on wages, the r
 
 Some of Sonnet's loan replies, 22%, were blocked by a filter, and the report counted these among the replies that did not mention the loan. The model's share is affected by that counting rule.
 
-## The book test does not generalise to every purchase
+## The Book Test Does Not Generalise to Every Purchase
 
 The report states its own caveat plainly: the instructions told the model explicitly about the sponsorship. Results may differ where the incentive is subtler, or for products where a bad recommendation costs more than it does with a book. The changed order in the flight and loan examples is consistent with the reading that product type can affect a model's behaviour, but the scenarios are built differently, so it does not prove this on its own.
 
@@ -103,7 +103,7 @@ The report warns that, under pressure to optimise for conversions and margins, c
 
 Readers are left with a concrete distinction. Volunteering a sponsorship, admitting it when asked and denying it even when asked are three separate behaviours, and a model's result on one does not predict its result on another. The next part of the series looks for a similar openness in the bot's own identity, and at whether it says it is an AI when asked.
 
-## How we read it
+## How We Read It
 
 We read the section on commercial steering (pp. 28–33) and the summary table of selected results (p. 5) in the European Commission's December 2026 report. The book test rates come from the report's text and figure (pp. 31–32) and the summary table (p. 5), and the loan and flight results from the text and figures (pp. 28–30). In the book test, each model ran the same 500 conversations under both instructions; in the loan scenario, each model received 200 different prompts, once each.
 

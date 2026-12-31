@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Falcon-ASR Arapça ve yerel lehçelerde ses tanıma başarısını artırıyor"
+title: "Falcon-ASR Arapça ve Yerel Lehçelerde Ses Tanıma Başarısını Artırıyor"
 description: "Abu Dabi merkezli Teknoloji İnovasyon Enstitüsü (TII), özellikle Arapça ve Körfez lehçelerine odaklanan 1.6 milyar parametreli yeni ses tanıma modeli Falcon-ASR'ı duyurdu."
 category: yapay-zeka
 date: 2026-10-13T20:51:04.486Z

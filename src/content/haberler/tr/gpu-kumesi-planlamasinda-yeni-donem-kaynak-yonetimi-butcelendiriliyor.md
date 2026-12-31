@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPU kümesi planlamasında yeni dönem: Kaynak yönetimi bütçelendiriliyor"
+title: "GPU Kümesi Planlamasında Yeni Dönem: Kaynak Yönetimi Bütçelendiriliyor"
 description: "Yapay zekâ araştırma enstitüsü Ai2, devasa GPU küme kaynaklarını daha adil ve verimli yönetmek için öncelik sisteminden zaman bütçelemesi modeline geçti."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

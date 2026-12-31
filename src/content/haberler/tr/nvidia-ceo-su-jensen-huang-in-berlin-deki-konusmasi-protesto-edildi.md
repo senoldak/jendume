@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia CEO'su Jensen Huang'ın Berlin'deki konuşması protesto edildi"
+title: "Nvidia CEO'su Jensen Huang'ın Berlin'deki Konuşması Protesto Edildi"
 description: "Nvidia'nın Berlin'deki GTC konferansında konuşan Jensen Huang, Rus dronlarında Nvidia çiplerinin bulunması nedeniyle protestocular tarafından kesintiye uğratıldı."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

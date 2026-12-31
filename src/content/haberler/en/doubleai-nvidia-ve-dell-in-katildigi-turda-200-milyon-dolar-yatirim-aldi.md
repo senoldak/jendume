@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DoubleAI secures $200 million in funding led by Lightspeed and Bessemer"
+title: "DoubleAI Secures $200 Million in Funding Led by Lightspeed and Bessemer"
 description: "Artificial intelligence developer doubleAI has raised $200 million in a Series A funding round, pushing its valuation past $1 billion."
 category: ekonomi
 date: 2026-10-20T03:50:55.572Z

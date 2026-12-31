@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş dünyasında yapay zekâ adaptasyonunu zorlaştıran engeller ortaya çıktı"
+title: "İş Dünyasında Yapay Zekâ Adaptasyonunu Zorlaştıran Engeller Ortaya Çıktı"
 description: "Şirketlerin yapay zekâya geçiş sürecinde yaşadığı tıkanıklıklar, teknik sorunlardan ziyade kurum içi direnç ve operasyonel zorluklardan kaynaklanıyor."
 category: ekonomi
 date: 2026-11-25T13:50:54.850Z

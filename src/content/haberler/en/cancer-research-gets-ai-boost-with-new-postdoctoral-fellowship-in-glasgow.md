@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cancer research gets AI boost with new postdoctoral fellowship in Glasgow"
+title: "Cancer Research Gets AI Boost with New Postdoctoral Fellowship in Glasgow"
 description: "Google DeepMind is funding a three-year research fellowship in Glasgow to transform cancer data into AI-ready formats for better detection and treatment."
 category: bilim
 date: 2026-12-09T19:51:04.273Z

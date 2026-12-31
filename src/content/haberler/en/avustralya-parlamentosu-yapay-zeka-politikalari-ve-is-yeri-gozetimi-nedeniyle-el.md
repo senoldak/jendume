@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australian parliamentary AI policies face scrutiny over workplace surveillance concerns"
+title: "Australian Parliamentary AI Policies Face Scrutiny over Workplace Surveillance Concerns"
 description: "Major political parties in Australia are aligning on artificial intelligence policies while public trust declines and workplace surveillance tools raise concerns."
 category: perspektif
 date: 2026-10-20T19:50:57.434Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pangram yapay zekâ içeriklerini tespit eden yeni araçlarını tanıttı"
+title: "Pangram Yapay Zekâ İçeriklerini Tespit Eden Yeni Araçlarını Tanıttı"
 description: "Yapay zekâ metin tespitiyle tanınan Pangram, yapay zekâ ürünü görsel ve videoları ayırt edebilen yeni araçlarını kullanıma sundu."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

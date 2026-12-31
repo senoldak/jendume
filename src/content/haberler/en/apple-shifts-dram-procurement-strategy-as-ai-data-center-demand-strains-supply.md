@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple shifts DRAM procurement strategy as AI data center demand strains supply"
+title: "Apple Shifts DRAM Procurement Strategy as AI Data Center Demand Strains Supply"
 description: "The massive demand for AI infrastructure is forcing Apple to abandon its traditional procurement model in favor of long-term supply agreements."
 category: ekonomi
 date: 2026-11-18T09:50:52.538Z

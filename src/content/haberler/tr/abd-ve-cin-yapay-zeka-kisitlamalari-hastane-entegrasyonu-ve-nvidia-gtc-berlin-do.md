@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD ve Çin yapay zekâ kısıtlamaları, hastane entegrasyonu ve NVIDIA GTC Berlin donanımları · 21 Ekim, öğle"
+title: "ABD ve Çin Yapay Zekâ Kısıtlamaları, Hastane Entegrasyonu ve NVIDIA GTC Berlin Donanımları · 21 Ekim, Öğle"
 description: "ABD ile Çin arasındaki yapay zekâ kısıtlamaları, sağlık sektöründe yapay zekâ yönetimi ve NVIDIA'nın yeni yerel donanımları öne çıkıyor."
 category: dunya
 date: 2026-10-21T15:51:28.381Z

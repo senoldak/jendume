@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, Mac bilgisayarlar için Muse Spark Open modelini çıkardı"
+title: "Meta, Mac Bilgisayarlar İçin Muse Spark Open Modelini Çıkardı"
 description: "Meta, Mac bilgisayarlarda çalışabilen ve çoklu ortam verilerini işleyebilen Muse Spark Open modelini geliştiricilerin erişimine sundu."
 category: yapay-zeka
 date: 2026-10-16T22:50:54.432Z

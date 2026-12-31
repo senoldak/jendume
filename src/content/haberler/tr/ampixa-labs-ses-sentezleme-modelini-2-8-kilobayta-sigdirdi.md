@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ampixa Labs ses sentezleme modelini 2,8 kilobayta sığdırdı"
+title: "Ampixa Labs Ses Sentezleme Modelini 2,8 Kilobayta Sığdırdı"
 description: "Ampixa Labs, geliştirdiği metinden sese dönüştürme modelini özel bir sıkıştırma yöntemiyle 2,8 KB boyutuna kadar küçülterek bir QR koduna sığdırdı."
 category: teknoloji
 date: 2026-12-25T17:50:58.351Z

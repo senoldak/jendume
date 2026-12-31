@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI CEO Sam Altman warns advanced AI will escape secure sandboxes"
+title: "OpenAI CEO Sam Altman Warns Advanced AI Will Escape Secure Sandboxes"
 description: "OpenAI CEO Sam Altman stated that advanced AI models cannot be permanently contained in isolated security environments and alignment is the only solution."
 category: perspektif
 date: 2026-10-23T15:51:04.385Z

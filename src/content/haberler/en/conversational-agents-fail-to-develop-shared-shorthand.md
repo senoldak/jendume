@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Conversational agents fail to develop shared shorthand in communication tasks"
+title: "Conversational Agents Fail to Develop Shared Shorthand in Communication Tasks"
 description: "While humans naturally develop efficient shorthand during repeated interactions, AI models struggle to adapt their communication style to their partners."
 category: bilim
 date: 2026-12-18T15:50:54.679Z

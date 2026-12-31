@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TikTok rolls out global deepfake detection tool and public AI checker"
+title: "TikTok Rolls Out Global Deepfake Detection Tool and Public AI Checker"
 description: "TikTok has expanded its Likeness Detection tool worldwide and introduced a public checker to identify AI-generated videos."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

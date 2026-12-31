@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Freelance work landscape shifts as AI demand grows"
+title: "Freelance Work Landscape Shifts as AI Demand Grows"
 description: "Artificial intelligence is reshaping the scope and budgets of freelance projects as clients increasingly seek professionals who can combine multiple AI-driven skills."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

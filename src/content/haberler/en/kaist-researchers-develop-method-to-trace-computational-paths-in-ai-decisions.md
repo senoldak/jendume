@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "KAIST researchers develop method to trace computational paths in AI decisions"
+title: "KAIST Researchers Develop Method to Trace Computational Paths in AI Decisions"
 description: "Researchers have developed a method to identify the key computational paths through which AI models make decisions. The technique aims to improve error diagnosis and model efficiency."
 category: bilim
 date: 2026-12-08T21:50:53.808Z

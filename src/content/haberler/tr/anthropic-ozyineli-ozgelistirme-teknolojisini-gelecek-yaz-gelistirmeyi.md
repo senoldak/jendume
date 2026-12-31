@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic özyineli özgeliştirme teknolojisini gelecek yaz geliştirmeyi bekliyor"
+title: "Anthropic Özyineli Özgeliştirme Teknolojisini Gelecek Yaz Geliştirmeyi Bekliyor"
 description: "Anthropic mühendislik projeksiyonlarına göre şirket, özyineli özgeliştirme teknolojisini gelecek yaz hayata geçirmeyi hedefliyor"
 category: yapay-zeka
 date: 2026-12-22T21:50:57.277Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "METR proposes new transparency framework for frontier AI developers"
+title: "METR Proposes New Transparency Framework for Frontier AI Developers"
 description: "Research organization METR has released a concrete proposal for frontier AI developers to better inform the public about internal control and safety risks."
 category: perspektif
 date: 2026-10-17T03:50:54.401Z

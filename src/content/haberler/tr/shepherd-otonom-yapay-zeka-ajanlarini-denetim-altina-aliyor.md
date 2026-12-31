@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Shepherd, otonom yapay zekâ ajanlarını denetim altına alıyor"
+title: "Shepherd, Otonom Yapay Zekâ Ajanlarını Denetim Altına Alıyor"
 description: "Northeastern ve Stanford araştırmacıları, kontrolden çıkan yapay zekâ ajanlarını yönetmek ve hatalı eylemlerini engellemek için sürüm kontrolü mantığıyla çalışan bir sistem geliştirdi."
 category: yapay-zeka
 date: 2026-11-19T15:51:03.569Z

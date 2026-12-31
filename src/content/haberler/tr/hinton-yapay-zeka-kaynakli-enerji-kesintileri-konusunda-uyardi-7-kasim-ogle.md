@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hinton yapay zeka kaynaklı enerji kesintileri konusunda uyardı · 7 Kasım, öğle"
+title: "Hinton Yapay Zeka Kaynaklı Enerji Kesintileri Konusunda Uyardı · 7 Kasım, Öğle"
 description: "Nobel ödüllü bilim insanı Geoffrey Hinton, otonom sistemlerin enerji altyapısına yönelik siber saldırı risklerine dikkat çekiyor."
 category: perspektif
 date: 2026-11-07T15:50:48.226Z

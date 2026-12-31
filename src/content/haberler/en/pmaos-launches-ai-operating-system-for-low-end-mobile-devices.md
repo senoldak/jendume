@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PMAOS launches AI operating system for low-end mobile devices"
+title: "PMAOS Launches AI Operating System for Low-End Mobile Devices"
 description: "PMAOS has introduced a new AI operating system designed to run on low-end hardware, including 2G feature phones."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

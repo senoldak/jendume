@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Instagram yöneticisi Adam Mosseri yapay zekâ içerik hırsızlığına karşı zorlandıklarını açıkladı"
+title: "Instagram Yöneticisi Adam Mosseri Yapay Zekâ İçerik Hırsızlığına Karşı Zorlandıklarını Açıkladı"
 description: "Instagram başkanı Adam Mosseri, platformda hızla yayılan yapay zekâ ürünü kopya içerikler ve komedyenlerin çalınan şakaları konusunda net bir çözüm bulamadıklarını belirtti."
 category: perspektif
 date: 2026-10-22T15:51:01.964Z

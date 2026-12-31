@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Megaspeed and six companies added to US trade blacklist"
+title: "Megaspeed and Six Companies Added to US Trade Blacklist"
 description: "The US Department of Commerce added Singapore-based Megaspeed and six other Southeast Asian firms to its trade blacklist, citing national security concerns."
 category: teknoloji
 date: 2026-11-24T07:50:51.886Z

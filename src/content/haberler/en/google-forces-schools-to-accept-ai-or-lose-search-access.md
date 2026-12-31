@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google forces schools to accept AI or lose search access"
+title: "Google Forces Schools to Accept AI or Lose Search Access"
 description: "Starting in early 2027, Google will require schools to accept its AI tools if they want to keep using Google Search."
 category: teknoloji
 date: 2026-11-04T11:50:50.153Z

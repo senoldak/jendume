@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA, yapay zekâ ajanları için güvenli altyapı araçlarını tanıttı"
+title: "NVIDIA, Yapay Zekâ Ajanları İçin Güvenli Altyapı Araçlarını Tanıttı"
 description: "NVIDIA, Washington D.C.'deki GTC etkinliğinde yapay zekâ ajanlarının güvenli çalışmasını sağlayacak yeni altyapı araçlarını ve OpenShell yazılımını duyurdu."
 category: teknoloji
 date: 2026-12-02T03:51:01.226Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Senior SWE-bench tests capabilities of AI coding agents"
+title: "Senior SWE-Bench Tests Capabilities of AI Coding Agents"
 description: "The newly introduced Senior SWE-bench evaluates AI coding agents using realistic, terse instructions to measure their professional software development skills."
 category: yapay-zeka
 date: 2026-12-28T19:50:59.865Z

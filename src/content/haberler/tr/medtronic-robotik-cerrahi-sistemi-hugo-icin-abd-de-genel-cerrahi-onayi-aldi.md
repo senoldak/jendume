@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Medtronic, robotik cerrahi sistemi Hugo için ABD'de genel cerrahi onayı aldı"
+title: "Medtronic, Robotik Cerrahi Sistemi Hugo İçin ABD'de Genel Cerrahi Onayı Aldı"
 description: "FDA, Medtronic'in Hugo robot destekli cerrahi sistemini ABD'de genel cerrahi ameliyatları için onayladı."
 category: teknoloji
 date: 2026-11-21T09:50:55.275Z

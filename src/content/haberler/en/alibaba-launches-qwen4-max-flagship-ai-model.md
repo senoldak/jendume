@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba launches Qwen4-Max flagship AI model"
+title: "Alibaba Launches Qwen4-Max Flagship AI Model"
 description: "Alibaba has released Qwen4-Max, a 2.4-trillion parameter multimodal AI model featuring a 1-million token context window and lower API pricing."
 category: yapay-zeka
 date: 2026-11-16T09:50:55.722Z

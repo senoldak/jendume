@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Industrial AI startups secure billions in new funding rounds"
+title: "Industrial AI Startups Secure Billions in New Funding Rounds"
 description: "Companies like Nominal, Onodrim, and Shield AI are securing massive investments by adopting distinct strategies to integrate AI into manufacturing and engineering."
 category: ekonomi
 date: 2026-11-10T09:50:52.381Z

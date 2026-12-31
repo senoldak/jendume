@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teknoloji devleri yapay zekâ altyapı yatırımlarını finanse etmek için geleneksel iş kollarına güveniyor"
+title: "Teknoloji Devleri Yapay Zekâ Altyapı Yatırımlarını Finanse Etmek İçin Geleneksel İş Kollarına Güveniyor"
 description: "Büyük teknoloji şirketleri devasa yapay zekâ yatırımlarını finanse etmek için reklam, bulut ve e-ticaret gibi geleneksel gelir kaynaklarına dayanıyor, ancak bu durum mali tablolar üzerinde baskı oluşturuyor."
 category: ekonomi
 date: 2026-10-30T11:51:34.759Z

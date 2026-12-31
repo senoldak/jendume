@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data leakage risks threaten the AI supply chain"
+title: "Data Leakage Risks Threaten the AI Supply Chain"
 description: "Research reveals that AI middleware services, often used to route user prompts, pose security risks to sensitive data."
 category: perspektif
 date: 2026-11-20T21:50:51.541Z

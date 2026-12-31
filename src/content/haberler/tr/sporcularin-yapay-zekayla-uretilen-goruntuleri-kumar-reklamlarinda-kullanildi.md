@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sporcuların yapay zekâyla üretilen görüntüleri kumar reklamlarında kullanıldı"
+title: "Sporcuların Yapay Zekâyla Üretilen Görüntüleri Kumar Reklamlarında Kullanıldı"
 description: "Avustralya Futbol Ligi, resmi bahis ortağı Sportsbet'e sporcuların izinsiz yapay zekâ videolarını kaldırma ve bu uygulamaya son verme çağrısı yaptı."
 category: perspektif
 date: 2026-10-13T20:51:04.486Z

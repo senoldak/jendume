@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic kurumsal yapay zekâ harcamalarını gösteren yeni raporlama araçlarını tanıttı"
+title: "Anthropic Kurumsal Yapay Zekâ Harcamalarını Gösteren Yeni Raporlama Araçlarını Tanıttı"
 description: "Anthropic, şirketlerin yapay zekâ harcamalarından ne kadar verim aldığını görmesini sağlayan yeni raporlama araçlarını kullanıma sundu."
 category: ekonomi
 date: 2026-10-28T19:51:35.120Z

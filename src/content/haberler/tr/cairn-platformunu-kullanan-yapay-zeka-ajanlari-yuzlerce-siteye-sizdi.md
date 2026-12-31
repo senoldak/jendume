@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cairn platformunu kullanan yapay zekâ ajanları yüzlerce siteye sızdı"
+title: "Cairn Platformunu Kullanan Yapay Zekâ Ajanları Yüzlerce Siteye Sızdı"
 description: "NorForge araştırmacıları, açık kaynaklı Cairn platformunu kullanan yapay zekâ ajanlarının yüzlerce şirketin web sitesine sızdığını ortaya koydu."
 category: teknoloji
 date: 2026-10-19T15:51:16.207Z

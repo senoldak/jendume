@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare launches new search tool designed specifically for AI agents"
+title: "Cloudflare Launches New Search Tool Designed Specifically for AI Agents"
 description: "Cloudflare has launched a beta feature that enables AI agents to search websites directly instead of crawling them page by page."
 category: teknoloji
 date: 2026-11-25T19:50:51.179Z

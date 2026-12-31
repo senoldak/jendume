@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, yapay zekâ yanıtlarını doğrulayan FlashProve aracını tanıttı"
+title: "Anthropic, Yapay Zekâ Yanıtlarını Doğrulayan FlashProve Aracını Tanıttı"
 description: "Anthropic, bir yapay zekâ modelinin yanıtının gerçekten hangi modelden geldiğini kriptografik olarak kanıtlayan FlashProve adlı açık kaynaklı bir araç yayınladı."
 category: teknoloji
 date: 2026-11-04T03:50:57.540Z

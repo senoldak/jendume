@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Salary structures are transforming through artificial intelligence skills"
+title: "Salary Structures Are Transforming Through Artificial Intelligence Skills"
 description: "Data from Kolay İK and PwC indicate that positions requiring artificial intelligence skills offer significantly higher compensation."
 category: ekonomi
 date: 2026-10-15T08:50:57.022Z

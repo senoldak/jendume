@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "York Üniversitesi araştırması yapay zekânın insan beyninden farklı çalıştığını kanıtladı"
+title: "York Üniversitesi Araştırması Yapay Zekânın İnsan Beyninden Farklı Çalıştığını Kanıtladı"
 description: "Bilim insanları, yapay sinir ağlarının beynin görsel işleme süreçlerini taklit etse de aslında çok farklı iç mekanizmalar kullandığını ortaya koydu."
 category: bilim
 date: 2026-11-21T15:50:54.464Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, PerturbAI ve Scripps Research fare beyin hücrelerini incelemek için yapay zekâ ajanları kullandı"
+title: "OpenAI, PerturbAI ve Scripps Research Fare Beyin Hücrelerini İncelemek İçin Yapay Zekâ Ajanları Kullandı"
 description: "OpenAI, PerturbAI ve Scripps Research, milyonlarca fare beyin hücresi verisini analiz etmek için binlerce yapay zekâ ajanını paralel olarak devreye soktu ve biyolojik bağlantıları 32 dakikada ortaya çıkardı."
 category: bilim
 date: 2026-10-21T15:51:28.381Z

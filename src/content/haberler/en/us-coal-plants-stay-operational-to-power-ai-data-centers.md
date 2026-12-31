@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US coal plants stay operational to power AI data centers"
+title: "US Coal Plants Stay Operational to Power AI Data Centers"
 description: "The US Energy Department has extended the operation of coal plants slated for closure to meet the surging energy demands of AI data centers."
 category: ekonomi
 date: 2026-12-31T03:51:00.458Z

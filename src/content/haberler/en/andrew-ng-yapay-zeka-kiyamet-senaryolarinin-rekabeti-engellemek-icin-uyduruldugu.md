@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Andrew Ng says AI apocalypse scenarios are used to restrict market competition"
+title: "Andrew Ng Says AI Apocalypse Scenarios Are Used to Restrict Market Competition"
 description: "AI pioneer Andrew Ng argued that doomsday scenarios about artificial intelligence are exaggerated and used by major tech companies to limit competition and sideline open-source alternatives."
 category: perspektif
 date: 2026-10-17T11:50:53.524Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ten technology companies sign safety declaration for advanced artificial intelligence models"
+title: "Ten Technology Companies Sign Safety Declaration for Advanced Artificial Intelligence Models"
 description: "Ten technology companies and six countries have signed a joint declaration to enhance the safety of advanced AI models and manage associated risks."
 category: dunya
 date: 2026-11-10T21:50:53.919Z

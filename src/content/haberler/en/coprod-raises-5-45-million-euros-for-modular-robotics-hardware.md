@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Coprod raises 5.45 million euros for modular robotics hardware"
+title: "Coprod Raises 5.45 Million Euros for Modular Robotics Hardware"
 description: "Swiss robotics startup coprod has secured pre-seed funding to develop modular hardware solutions that accelerate the integration of robotic components."
 category: teknoloji
 date: 2026-11-23T09:50:55.288Z

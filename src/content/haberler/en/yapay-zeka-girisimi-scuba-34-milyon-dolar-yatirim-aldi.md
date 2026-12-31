@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI startup Scuba secures 34 million dollars in funding"
+title: "AI Startup Scuba Secures 34 Million Dollars in Funding"
 description: "Scuba, an AI platform that centralizes internal company knowledge, has raised 34 million dollars in seed and pre-seed funding led by Accel and IVP."
 category: ekonomi
 date: 2026-10-14T14:51:01.970Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepSeek yeni modeli siber saldırı testinde rakiplerini geride bıraktı"
+title: "DeepSeek Yeni Modeli Siber Saldırı Testinde Rakiplerini Geride Bıraktı"
 description: "DeepSeek V4.1 Flash, siber güvenlik odaklı yeni bir test platformunda en yüksek saldırı başarısını gösterirken, ABD merkezli modeller saldırı görevlerini reddetti."
 category: yapay-zeka
 date: 2026-12-22T17:51:01.881Z

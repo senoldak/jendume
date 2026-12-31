@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic report reveals radical shifts in workforce and operations"
+title: "Anthropic Report Reveals Radical Shifts in Workforce and Operations"
 description: "A comprehensive report published by Anthropic reveals radical changes in the company's employee profile and ways of working."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

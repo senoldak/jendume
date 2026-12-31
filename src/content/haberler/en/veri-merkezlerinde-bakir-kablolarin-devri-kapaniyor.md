@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data centers transition from copper to optical cables"
+title: "Data Centers Transition from Copper to Optical Cables"
 description: "Cisco is leading the shift toward light-based optical interconnects in artificial intelligence data centers to overcome physical speed limits."
 category: teknoloji
 date: 2026-10-14T14:51:01.970Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini web arayüzünde sohbet ve görev modlarını birleştiriyor"
+title: "Google Gemini Web Arayüzünde Sohbet ve Görev Modlarını Birleştiriyor"
 description: "Google, Gemini'ın web sürümündeki sohbet ve görev modlarını tek bir metin kutusunda birleştirerek kullanıcıların elle mod seçimi yapma zorunluluğunu kaldırıyor."
 category: yapay-zeka
 date: 2026-12-22T13:51:10.281Z

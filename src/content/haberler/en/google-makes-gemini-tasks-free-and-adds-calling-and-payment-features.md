@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google makes Gemini Tasks free and adds calling and payment features"
+title: "Google Makes Gemini Tasks Free and Adds Calling and Payment Features"
 description: "Google is rebranding its Spark AI agent to Tasks, making it free and powered by the new Gemini 4 Hydrogen model."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

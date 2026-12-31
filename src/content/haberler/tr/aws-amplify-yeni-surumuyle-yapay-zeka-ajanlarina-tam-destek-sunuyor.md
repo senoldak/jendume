@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS Amplify yeni sürümüyle yapay zekâ ajanlarına tam destek sunuyor"
+title: "AWS Amplify Yeni Sürümüyle Yapay Zekâ Ajanlarına Tam Destek Sunuyor"
 description: "AWS, uygulama geliştirme platformu Amplify'ı yapay zekâ kodlama ajanlarının hata yapmadan çalışabileceği şekilde baştan aşağı yeniledi."
 category: teknoloji
 date: 2026-12-07T09:50:54.506Z

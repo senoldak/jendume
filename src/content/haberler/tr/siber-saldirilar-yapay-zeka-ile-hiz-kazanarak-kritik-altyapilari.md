@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber saldırılar yapay zekâ ile hız kazanarak kritik altyapıları tehdit ediyor"
+title: "Siber Saldırılar Yapay Zekâ ile Hız Kazanarak Kritik Altyapıları Tehdit Ediyor"
 description: "Yapay zekâ destekli siber saldırılar, operasyonel hız ve maliyet avantajıyla kritik altyapıları ve günlük yaşamı hedef alıyor."
 category: teknoloji
 date: 2026-12-24T07:50:55.123Z

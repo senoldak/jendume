@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon, yapay zekâ girişimi Instinct ile alışveriş ortaklığı kurdu"
+title: "Amazon, Yapay Zekâ Girişimi Instinct ile Alışveriş Ortaklığı Kurdu"
 description: "Amazon, dışarıdan yapay zekâ ajanlarına getirdiği kısıtlamaları esneterek Instinct ile iş birliğine gittiğini duyurdu."
 category: teknoloji
 date: 2026-12-21T15:51:01.417Z

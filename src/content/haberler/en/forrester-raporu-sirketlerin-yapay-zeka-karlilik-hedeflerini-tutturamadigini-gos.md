@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Forrester research reveals most companies miss financial targets on artificial intelligence"
+title: "Forrester Research Reveals Most Companies Miss Financial Targets on Artificial Intelligence"
 description: "A new industry study shows that over half of enterprise leaders expect their artificial intelligence investments to fall short of projected returns."
 category: ekonomi
 date: 2026-10-22T12:36:58.580Z

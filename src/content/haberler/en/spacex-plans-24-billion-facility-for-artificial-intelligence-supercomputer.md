@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX plans $24 billion facility for artificial intelligence supercomputer"
+title: "SpaceX Plans $24 Billion Facility for Artificial Intelligence Supercomputer"
 description: "Elon Musk's SpaceX is set to build a massive data center and its own power plant in Texas to support its growing artificial intelligence infrastructure."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

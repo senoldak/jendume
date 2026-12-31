@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bladder cancer detection is now possible years earlier with AI"
+title: "Bladder Cancer Detection Is Now Possible Years Earlier with AI"
 description: "Researchers at the University of Plymouth have developed an AI model that analyzes electronic health records to identify bladder cancer risks years before a formal diagnosis."
 category: bilim
 date: 2026-11-23T03:50:50.467Z

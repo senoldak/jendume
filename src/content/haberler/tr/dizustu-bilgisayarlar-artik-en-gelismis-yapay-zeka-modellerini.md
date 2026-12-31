@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dizüstü bilgisayarlar artık en gelişmiş yapay zekâ modellerini çalıştırabiliyor"
+title: "Dizüstü Bilgisayarlar Artık En Gelişmiş Yapay Zekâ Modellerini Çalıştırabiliyor"
 description: "Kişisel bilgisayarlar, bulut tabanlı dev modellerin performansına ulaşan açık ağırlıklı yapay zekâ modellerini yerel olarak çalıştırabiliyor."
 category: teknoloji
 date: 2026-12-22T21:50:57.277Z

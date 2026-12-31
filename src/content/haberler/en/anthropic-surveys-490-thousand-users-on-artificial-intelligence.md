@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic surveys 490 thousand users on artificial intelligence expectations"
+title: "Anthropic Surveys 490 Thousand Users on Artificial Intelligence Expectations"
 description: "Anthropic released the results of a comprehensive study examining Claude users' expectations from artificial intelligence and its effects on their daily lives."
 category: perspektif
 date: 2026-12-14T11:50:52.777Z

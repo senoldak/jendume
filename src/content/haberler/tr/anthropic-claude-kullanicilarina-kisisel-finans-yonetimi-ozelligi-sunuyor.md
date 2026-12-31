@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude kullanıcılarına kişisel finans yönetimi özelliği sunuyor"
+title: "Anthropic, Claude Kullanıcılarına Kişisel Finans Yönetimi Özelliği Sunuyor"
 description: "Anthropic, Claude modeline banka hesaplarını bağlayarak harcamaları analiz etmeyi sağlayan yeni bir kişisel finans özelliğini ABD'de kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-05T19:50:51.809Z

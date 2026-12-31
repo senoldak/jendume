@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arzı öncesinde güvenlik tartışmalarıyla karşı karşıya"
+title: "Anthropic Halka Arzı Öncesinde Güvenlik Tartışmalarıyla Karşı Karşıya"
 description: "Nobel ödüllü bilim insanları ve teknoloji dünyasından önemli isimler, Anthropic'i güvenlik politikaları nedeniyle eleştiren bir bildiri yayımladı."
 category: perspektif
 date: 2026-11-19T13:50:53.683Z

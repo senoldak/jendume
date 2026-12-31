@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal yapay zekâ sistemlerinde yönetim ve denetim dönemi"
+title: "Kurumsal Yapay Zekâ Sistemlerinde Yönetim ve Denetim Dönemi"
 description: "IBM, şirketlerin yapay zekâ ajanlarını ve verilerini güvenli bir şekilde yönetebilmesi için yeni işletim modelini ve uyumluluk altyapısını öne çıkarıyor."
 category: ekonomi
 date: 2026-10-13T22:51:05.691Z

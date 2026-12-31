@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Küresel yapay zekâ güvenliği ve düzenlemeler için uluslararası iş birliği çağrısı"
+title: "Küresel Yapay Zekâ Güvenliği ve Düzenlemeler İçin Uluslararası İş Birliği Çağrısı"
 description: "Yapay zekâ teknolojilerinin güvenlik riskleri artarken, uzmanlar ve liderler küresel düzenlemelerin önemine dikkat çekiyor."
 category: dunya
 date: 2026-10-22T17:51:05.042Z

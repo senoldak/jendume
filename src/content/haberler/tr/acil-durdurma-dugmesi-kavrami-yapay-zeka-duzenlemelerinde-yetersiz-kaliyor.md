@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Acil durdurma düğmesi kavramı yapay zekâ düzenlemelerinde yetersiz kalıyor"
+title: "Acil Durdurma Düğmesi Kavramı Yapay Zekâ Düzenlemelerinde Yetersiz Kalıyor"
 description: "Yapay zekâ sistemlerini acil durumda kapatmayı öngören acil durdurma düğmesi kavramı, altyapının karmaşık yapısını ve insan sorumluluğunu gizliyor."
 category: perspektif
 date: 2026-10-21T09:50:57.022Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Belge okuma sistemlerini test eden yeni açık kaynaklı kıyaslama aracı yayınlandı"
+title: "Belge Okuma Sistemlerini Test Eden Yeni Açık Kaynaklı Kıyaslama Aracı Yayınlandı"
 description: "Datalab, yapay zekâ belge ayrıştırıcılarını 16 binden fazla testle tarafsız bir şekilde değerlendiren açık kaynaklı bir kıyaslama aracı geliştirdi."
 category: yapay-zeka
 date: 2026-10-15T00:51:10.349Z

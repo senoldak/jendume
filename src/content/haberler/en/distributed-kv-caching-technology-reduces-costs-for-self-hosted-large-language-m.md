@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Distributed KV caching technology reduces costs for self-hosted large language models"
+title: "Distributed KV Caching Technology Reduces Costs for Self-Hosted Large Language Models"
 description: "A new technology for companies self-hosting AI models reduces operational costs by up to 40% while significantly accelerating response times."
 category: teknoloji
 date: 2026-11-21T03:50:51.800Z

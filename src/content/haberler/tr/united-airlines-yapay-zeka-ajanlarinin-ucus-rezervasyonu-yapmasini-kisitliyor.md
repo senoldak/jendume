@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "United Airlines yapay zekâ ajanlarının uçuş rezervasyonu yapmasını kısıtlıyor"
+title: "United Airlines Yapay Zekâ Ajanlarının Uçuş Rezervasyonu Yapmasını Kısıtlıyor"
 description: "Havayolu şirketi, güvenlik riskleri ve düzenlemeler nedeniyle yapay zekâ ajanlarının web sitesi üzerinden bilet almasını engelliyor."
 category: teknoloji
 date: 2026-11-11T21:50:56.696Z

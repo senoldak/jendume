@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Barclays cuts 5,000 jobs amid AI-driven restructuring program"
+title: "Barclays Cuts 5,000 Jobs amid AI-Driven Restructuring Program"
 description: "London-based bank Barclays is laying off 5,000 employees as part of an AI-driven restructuring and digital transformation strategy."
 category: ekonomi
 date: 2026-10-23T03:50:56.832Z

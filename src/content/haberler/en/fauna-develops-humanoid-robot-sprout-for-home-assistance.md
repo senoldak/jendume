@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fauna develops humanoid robot Sprout for home assistance"
+title: "Fauna Develops Humanoid Robot Sprout for Home Assistance"
 description: "Amazon-acquired robotics startup Fauna is developing its new humanoid robot Sprout to assist with daily household chores."
 category: teknoloji
 date: 2026-12-12T13:50:55.455Z

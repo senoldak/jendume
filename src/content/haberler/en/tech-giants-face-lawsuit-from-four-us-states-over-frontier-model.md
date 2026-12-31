@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tech giants face lawsuit from four US states over frontier model safety"
+title: "Tech Giants Face Lawsuit from Four US States over Frontier Model Safety"
 description: "Attorneys general from four US states have launched a legal challenge against AI companies, comparing frontier models to nuclear hazards."
 category: dunya
 date: 2026-12-16T21:50:56.795Z

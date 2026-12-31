@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Subquadratic releases Savant AI model with 4-million-token context window"
+title: "Subquadratic Releases Savant AI Model with 4-Million-Token Context Window"
 description: "Subquadratic Inc. has launched Savant, a new AI model combining a 4-million-token context window with powerful reasoning capabilities for agents."
 category: teknoloji
 date: 2026-12-02T17:50:59.325Z

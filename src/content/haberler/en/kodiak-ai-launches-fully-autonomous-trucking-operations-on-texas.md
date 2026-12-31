@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kodiak AI launches fully autonomous trucking operations on Texas highways"
+title: "Kodiak AI Launches Fully Autonomous Trucking Operations on Texas Highways"
 description: "Kodiak AI has begun fully autonomous commercial trucking in Texas with no safety operators in the cabs. The company is now operating driverless routes for Ikea between Dallas and Houston."
 category: teknoloji
 date: 2026-12-18T21:50:50.163Z

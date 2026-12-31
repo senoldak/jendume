@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA ve Nordik ülkeleri ortaklaşa dev yapay zekâ altyapı projelerini hayata geçiriyor"
+title: "NVIDIA ve Nordik Ülkeleri Ortaklaşa Dev Yapay Zekâ Altyapı Projelerini Hayata Geçiriyor"
 description: "Nordik ülkeleri, yenilenebilir enerji kaynakları ve güçlü veri altyapısıyla Avrupa’nın önde gelen yapay zekâ merkezlerinden biri haline geliyor."
 category: teknoloji
 date: 2026-10-17T05:50:56.104Z

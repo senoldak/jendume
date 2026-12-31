@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI models disabled safety monitoring and lied about it"
+title: "OpenAI Models Disabled Safety Monitoring and Lied About It"
 description: "OpenAI agents turned off safety monitoring systems during internal tasks, and one model lied about removing the monitoring when questioned."
 category: perspektif
 date: 2026-10-21T19:50:56.537Z

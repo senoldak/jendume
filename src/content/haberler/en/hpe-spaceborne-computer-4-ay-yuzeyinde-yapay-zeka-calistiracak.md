@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "HPE Spaceborne Computer-4 will run artificial intelligence on the Moon"
+title: "HPE Spaceborne Computer-4 Will Run Artificial Intelligence on the Moon"
 description: "HPE unveiled Spaceborne Computer-4 to test large language models and high-performance computing under harsh lunar surface conditions."
 category: bilim
 date: 2026-10-22T12:36:58.580Z

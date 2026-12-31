@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları robotların hafızasındaki hataları düzelten yeni bir sistem geliştirdi"
+title: "MIT Araştırmacıları Robotların Hafızasındaki Hataları Düzelten Yeni Bir Sistem Geliştirdi"
 description: "Robotların çevresindeki nesneleri yanlış tanımlamasını engelleyen UQ-DAAAM sistemi, gerçek zamanlı düzeltme yaparak fiziksel dünyadaki hata payını düşürüyor."
 category: teknoloji
 date: 2026-11-05T05:50:51.118Z

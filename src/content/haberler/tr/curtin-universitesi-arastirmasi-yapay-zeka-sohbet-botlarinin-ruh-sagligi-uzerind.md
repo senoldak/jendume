@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Curtin Üniversitesi araştırması yapay zekâ sohbet botlarının ruh sağlığı üzerindeki risklerine dikkat çekti"
+title: "Curtin Üniversitesi Araştırması Yapay Zekâ Sohbet Botlarının Ruh Sağlığı Üzerindeki Risklerine Dikkat Çekti"
 description: "Yapay zekâ sohbet botlarının ruh sağlığına destek olabileceği ancak aynı zamanda zararlı düşünceleri pekiştirebileceği belirtildi."
 category: bilim
 date: 2026-10-19T11:50:54.213Z

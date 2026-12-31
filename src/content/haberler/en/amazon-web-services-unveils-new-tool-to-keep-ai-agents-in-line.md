@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Web Services unveils new tool to keep AI agents in line"
+title: "Amazon Web Services Unveils New Tool to Keep AI Agents in Line"
 description: "Amazon Web Services has introduced a new tool called Greenlight to ensure AI agents adhere to mathematically verifiable rules."
 category: teknoloji
 date: 2026-12-01T17:51:05.276Z

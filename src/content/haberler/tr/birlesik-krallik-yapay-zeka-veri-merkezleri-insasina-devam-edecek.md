@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşik Krallık yapay zekâ veri merkezleri inşasına devam edecek"
+title: "Birleşik Krallık Yapay Zekâ Veri Merkezleri İnşasına Devam Edecek"
 description: "Birleşik Krallık büyüme bakanı, yapay zekâ veri merkezlerinin temel altyapı projeleri olarak görülmeye devam edeceğini açıkladı."
 category: dunya
 date: 2026-11-08T19:50:53.736Z

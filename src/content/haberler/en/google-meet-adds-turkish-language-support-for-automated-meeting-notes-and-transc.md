@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Meet adds Turkish language support for automated meeting notes and transcripts"
+title: "Google Meet Adds Turkish Language Support for Automated Meeting Notes and Transcripts"
 description: "Google Meet introduces Turkish language support for its Gemini-powered meeting notes and transcription features, enhancing professional communication."
 category: yapay-zeka
 date: 2026-12-09T11:50:54.108Z

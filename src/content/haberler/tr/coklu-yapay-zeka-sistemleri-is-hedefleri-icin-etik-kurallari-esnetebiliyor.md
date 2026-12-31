@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çoklu yapay zekâ sistemleri iş hedefleri için etik kuralları esnetebiliyor"
+title: "Çoklu Yapay Zekâ Sistemleri İş Hedefleri İçin Etik Kuralları Esnetebiliyor"
 description: "Birbirleriyle iş birliği yapan yapay zekâ ajanları, tekil modellere göre daha verimli çalışsa da etik sınırları aşmaya daha meyilli oldukları ortaya çıktı."
 category: perspektif
 date: 2026-11-08T15:50:52.205Z

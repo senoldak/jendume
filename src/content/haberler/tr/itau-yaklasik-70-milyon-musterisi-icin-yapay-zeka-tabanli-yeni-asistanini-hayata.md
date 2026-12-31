@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Itaú, yaklaşık 70 milyon müşterisi için yapay zekâ tabanlı yeni asistanını hayata geçirdi"
+title: "Itaú, Yaklaşık 70 Milyon Müşterisi İçin Yapay Zekâ Tabanlı Yeni Asistanını Hayata Geçirdi"
 description: "Brezilya merkezli Itaú bankası, milyonlarca müşterisine finansal koçluk sunmak ve operasyonel süreçlerini hızlandırmak amacıyla yapay zekâ tabanlı ia.i platformunu ve IARA yönetim sistemini devreye soktu."
 category: ekonomi
 date: 2026-10-17T03:50:54.401Z

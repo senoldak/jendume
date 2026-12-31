@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Software developer earns college degree using AI agent"
+title: "Software Developer Earns College Degree Using AI Agent"
 description: "A software developer successfully completed a degree program by using an AI agent to handle all coursework and exams."
 category: yapay-zeka
 date: 2026-12-15T11:50:54.824Z

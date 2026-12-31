@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "KAIST araştırmacıları yapay zekâ kararlarının izini süren bir yöntem geliştirdi"
+title: "KAIST Araştırmacıları Yapay Zekâ Kararlarının İzini Süren Bir Yöntem Geliştirdi"
 description: "Bilim insanları, yapay zekâ modellerinin kararlarına ulaşırken izlediği hesaplama yollarını tespit eden yeni bir teknik geliştirdi. Causal Path Tracing adı verilen yöntem, hata teşhisini ve model doğruluğunu artırmayı hedefliyor."
 category: bilim
 date: 2026-12-08T21:50:53.808Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave borç yükü ve yapay zekâ altyapı harcamalarıyla mercek altında"
+title: "CoreWeave Borç Yükü ve Yapay Zekâ Altyapı Harcamalarıyla Mercek Altında"
 description: "Yapay zekâ odaklı bulut bilişim devi CoreWeave, devasa veri merkezi yatırımlarını finanse etmek için kullandığı yüksek borç seviyeleri nedeniyle yatırımcıların yakın takibine girdi."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Silikon Vadisi'nde yapay zekâ korkusu dini ritüellere dönüşüyor"
+title: "Silikon Vadisi'nde Yapay Zekâ Korkusu Dini Ritüellere Dönüşüyor"
 description: "Teknoloji dünyasında yapay zekânın geleceğine dair duyulan varoluşsal kaygı, mühendisleri ve geliştiricileri alışılmadık inanç sistemlerine yöneltiyor."
 category: perspektif
 date: 2026-11-21T17:50:54.453Z

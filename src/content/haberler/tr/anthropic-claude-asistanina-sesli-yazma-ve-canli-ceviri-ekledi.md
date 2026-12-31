@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Claude asistanına sesli yazma ve canlı çeviri ekledi"
+title: "Anthropic Claude Asistanına Sesli Yazma ve Canlı Çeviri Ekledi"
 description: "Anthropic, yapay zekâ asistanı Claude için bilgisayar genelinde çalışan Quick Write sesli yazma aracını ve canlı çeviri özelliğini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-18T07:50:53.835Z

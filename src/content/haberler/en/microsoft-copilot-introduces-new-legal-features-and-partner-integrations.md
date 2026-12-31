@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft Copilot introduces new legal features and partner integrations"
+title: "Microsoft Copilot Introduces New Legal Features and Partner Integrations"
 description: "Microsoft has launched over 20 new features for Copilot, designed to assist legal professionals with contract drafting, document review, and case management."
 category: teknoloji
 date: 2026-10-26T11:50:59.153Z

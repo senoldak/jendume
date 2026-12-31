@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple Watch models introduce Live Rewind and Siri Recap features"
+title: "Apple Watch Models Introduce Live Rewind and Siri Recap Features"
 description: "Apple has announced new audio and artificial intelligence features designed for its smartwatches."
 category: teknoloji
 date: 2026-11-04T13:50:51.290Z

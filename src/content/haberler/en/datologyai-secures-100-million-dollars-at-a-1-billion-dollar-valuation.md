@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DatologyAI secures 100 million dollars at a 1 billion dollar valuation"
+title: "DatologyAI Secures 100 Million Dollars at a 1 Billion Dollar Valuation"
 description: "DatologyAI, a startup providing training data for artificial intelligence models, has raised 100 million dollars in Series B funding, reaching a 1 billion dollar valuation."
 category: ekonomi
 date: 2026-12-07T21:50:59.741Z

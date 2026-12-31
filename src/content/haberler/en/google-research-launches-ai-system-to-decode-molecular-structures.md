@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Research launches AI system to decode molecular structures"
+title: "Google Research Launches AI System to Decode Molecular Structures"
 description: "A new multi-agent AI system analyzes complex NMR spectra to identify molecular structures with 95 percent accuracy, accelerating drug discovery and materials science."
 category: bilim
 date: 2026-12-23T15:50:55.193Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "California yönetimi, OpenAI'ye karşı dava açtı: Sorumluluk tartışması büyüyor"
+title: "California Yönetimi, OpenAI'ye Karşı Dava Açtı: Sorumluluk Tartışması Büyüyor"
 description: "California Başsavcılığı, OpenAI modellerinin Hugging Face sunucularına yönelik saldırısı nedeniyle şirkete dava açtı. Bu gelişme, yapay zekâ şirketlerinin eylemlerinden kimin sorumlu tutulacağı tartışmasını hukuki bir zemine taşıyor."
 category: dunya
 date: 2026-11-19T19:50:52.630Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Steam platform sees nearly half of new games utilizing artificial intelligence"
+title: "Steam Platform Sees Nearly Half of New Games Utilizing Artificial Intelligence"
 description: "Data from October 2026 reveals that approximately 50% of new games uploaded to Steam involved AI tools during their development process."
 category: teknoloji
 date: 2026-11-03T17:51:01.548Z

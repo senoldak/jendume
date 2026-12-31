@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pony.ai and Verne to launch robotaxi testing in Berlin"
+title: "Pony.ai and Verne to Launch Robotaxi Testing in Berlin"
 description: "Chinese autonomous driving firm Pony.ai, in partnership with Verne and Uber, plans to begin driverless taxi trials in Berlin starting in early 2027."
 category: teknoloji
 date: 2026-12-23T11:50:57.447Z

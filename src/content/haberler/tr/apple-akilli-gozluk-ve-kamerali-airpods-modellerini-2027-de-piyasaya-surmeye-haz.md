@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple akıllı gözlük ve kameralı AirPods modellerini 2027'de piyasaya sürmeye hazırlanıyor"
+title: "Apple Akıllı Gözlük ve Kameralı AirPods Modellerini 2027'de Piyasaya Sürmeye Hazırlanıyor"
 description: "Apple, yapay zekâ destekli yeni giyilebilir cihazları üzerinde çalışıyor; kameralı AirPods ve akıllı gözlükler 2027'de geliyor."
 category: teknoloji
 date: 2026-11-12T09:50:49.333Z

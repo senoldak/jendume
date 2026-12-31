@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic study links intentional Claude use to user wellbeing"
+title: "Anthropic Study Links Intentional Claude Use to User Wellbeing"
 description: "A study by Anthropic shows that deliberate and intentional use of AI is more closely linked to user wellbeing than the total time spent on the platform."
 category: perspektif
 date: 2026-12-02T19:50:58.025Z

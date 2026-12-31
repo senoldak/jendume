@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ modeli matematik dünyasının eski problemini çözdü"
+title: "Anthropic Yapay Zekâ Modeli Matematik Dünyasının Eski Problemini Çözdü"
 description: "Anthropic tarafından geliştirilen bir yapay zekâ modeli, on yıllardır çözülemeyen matematiksel \"değişmez alt uzay\" problemini çözdü."
 category: bilim
 date: 2026-12-14T17:50:54.497Z

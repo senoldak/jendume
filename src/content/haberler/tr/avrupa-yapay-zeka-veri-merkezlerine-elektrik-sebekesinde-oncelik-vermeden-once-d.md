@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa, yapay zekâ veri merkezlerine elektrik şebekesinde öncelik vermeden önce değer kanıtı istemeli"
+title: "Avrupa, Yapay Zekâ Veri Merkezlerine Elektrik Şebekesinde Öncelik Vermeden Önce Değer Kanıtı İstemeli"
 description: "Avrupa'da veri merkezlerinin ve yapay zekâ projelerinin elektrik şebekesindeki artan yükü tartışma yaratıyor. Uzmanlar, yapay zekânın şebeke önceliği almadan önce somut ekonomik değer ve finansal taahhüt göstermesi gerektiğini savunuyor."
 category: ekonomi
 date: 2026-10-28T17:51:38.873Z

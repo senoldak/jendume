@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Lokomotif AI yapay zekâ ajanı platformu Makinist'i kullanıma sundu"
+title: "Lokomotif AI Yapay Zekâ Ajanı Platformu Makinist'i Kullanıma Sundu"
 description: "Lokomotif AI tarafından geliştirilen ve Slack üzerinden çalışan Makinist platformu, kurumların tekrarlayan görevlerini otomatize ediyor."
 category: yapay-zeka
 date: 2026-12-21T07:50:57.558Z

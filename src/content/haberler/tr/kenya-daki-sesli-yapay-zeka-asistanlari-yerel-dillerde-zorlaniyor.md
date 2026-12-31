@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kenya'daki sesli yapay zekâ asistanları yerel dillerde zorlanıyor"
+title: "Kenya'daki Sesli Yapay Zekâ Asistanları Yerel Dillerde Zorlanıyor"
 description: "Yapay zekâ modelleri Swahili dilinde başarılı sonuçlar verse de, Kenya'daki günlük konuşmalar, argo kullanımları ve diller arası geçişler ses tanıma sistemlerini zorluyor."
 category: yapay-zeka
 date: 2026-11-25T05:50:52.498Z

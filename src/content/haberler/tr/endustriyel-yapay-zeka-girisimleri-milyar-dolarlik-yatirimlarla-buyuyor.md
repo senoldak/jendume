@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Endüstriyel yapay zekâ girişimleri milyar dolarlık yatırımlarla büyüyor"
+title: "Endüstriyel Yapay Zekâ Girişimleri Milyar Dolarlık Yatırımlarla Büyüyor"
 description: "Nominal, Onodrim ve Shield AI gibi şirketler, yapay zekâyı üretim ve mühendislik süreçlerine entegre etmek için farklı stratejilerle büyük yatırımlar alıyor."
 category: ekonomi
 date: 2026-11-10T09:50:52.381Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini, Chrome tarayıcısında kayıtlı becerileri otomatik uyguluyor"
+title: "Google Gemini, Chrome Tarayıcısında Kayıtlı Becerileri Otomatik Uyguluyor"
 description: "Google, tarayıcı içi yapay zekâ asistanı Gemini'a üç yeni özellik ekledi. Artık kullanıcılar becerileri sohbet ederek oluşturabiliyor ve tarayıcı bunları bağlama göre otomatik devreye alabiliyor."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

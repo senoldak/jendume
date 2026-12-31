@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia in early talks to acquire or invest further in Reflection AI"
+title: "Nvidia in Early Talks to Acquire or Invest Further in Reflection AI"
 description: "Chip giant Nvidia is in early discussions to acquire open-weight AI model developer Reflection AI or deepen its investment in the startup."
 category: ekonomi
 date: 2026-10-13T16:56:53.981Z

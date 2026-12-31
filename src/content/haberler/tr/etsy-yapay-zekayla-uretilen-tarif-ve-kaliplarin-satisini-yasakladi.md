@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Etsy yapay zekâyla üretilen tarif ve kalıpların satışını yasakladı"
+title: "Etsy Yapay Zekâyla Üretilen Tarif ve Kalıpların Satışını Yasakladı"
 description: "Etsy, yapay zekâ tarafından hazırlanan tarif, kalıp ve kullanım talimatlarının satışını yasaklarken ilanlarda gerçek fotoğraf zorunluluğu getirdi."
 category: ekonomi
 date: 2026-10-23T05:50:59.570Z

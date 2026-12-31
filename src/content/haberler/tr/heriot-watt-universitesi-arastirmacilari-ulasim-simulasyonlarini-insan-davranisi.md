@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Heriot-Watt Üniversitesi araştırmacıları ulaşım simülasyonlarını insan davranışına göre eğitiyor"
+title: "Heriot-Watt Üniversitesi Araştırmacıları Ulaşım Simülasyonlarını İnsan Davranışına Göre Eğitiyor"
 description: "Araştırmacılar, büyük dil modellerini kullanarak ulaşım tercihlerini daha gerçekçi simüle eden yeni bir yöntem geliştirdi."
 category: bilim
 date: 2026-12-04T15:50:49.231Z

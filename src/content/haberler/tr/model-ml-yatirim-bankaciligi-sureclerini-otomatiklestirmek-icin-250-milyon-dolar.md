@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Model ML, yatırım bankacılığı süreçlerini otomatikleştirmek için 250 milyon dolar yatırım aldı"
+title: "Model ML, Yatırım Bankacılığı Süreçlerini Otomatikleştirmek İçin 250 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli girişim, finansal modelleme ve raporlama gibi rutin işleri yapay zekâ ile hızlandırarak bankacıların yükünü hafifletmeyi hedefliyor."
 category: ekonomi
 date: 2026-11-17T19:50:54.012Z

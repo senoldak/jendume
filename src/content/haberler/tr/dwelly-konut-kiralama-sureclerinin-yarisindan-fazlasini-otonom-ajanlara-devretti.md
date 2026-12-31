@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dwelly konut kiralama süreçlerinin yarısından fazlasını otonom ajanlara devretti"
+title: "Dwelly Konut Kiralama Süreçlerinin Yarısından Fazlasını Otonom Ajanlara Devretti"
 description: "İngiltere merkezli emlak girişimi Dwelly, yapay zekâ ajanları sayesinde kiralama işlemlerindeki manuel adımları %55 oranında azalttığını duyurdu."
 category: teknoloji
 date: 2026-11-23T09:50:55.288Z

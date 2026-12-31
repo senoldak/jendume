@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD eyaletleri yapay Zekâ Güvenliği için federal hükümeti beklemeden yasalar çıkarıyor"
+title: "ABD Eyaletleri Yapay Zekâ Güvenliği İçin Federal Hükümeti Beklemeden Yasalar Çıkarıyor"
 description: "ABD'de federal düzeyde kapsayıcı bir yapay zekâ yasası bulunmazken, California ve New York gibi eyaletler geliştirdikleri sert kurallarla sektöre fiilen ulusal standartlar getiriyor."
 category: dunya
 date: 2026-12-04T13:51:00.051Z

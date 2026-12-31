@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic'in yapay zekâya karar yetkisi devretme vizyonu Silikon Vadisi'ni ikiye böldü"
+title: "Anthropic'in Yapay Zekâya Karar Yetkisi Devretme Vizyonu Silikon Vadisi'ni İkiye Böldü"
 description: "Anthropic CEO'su Dario Amodei, yapay zekânın belirli alanlarda insanlardan daha iyi karar verebileceğini savunurken, sektörün diğer devleri bu fikre karşı çıkıyor."
 category: perspektif
 date: 2026-11-25T21:50:52.366Z

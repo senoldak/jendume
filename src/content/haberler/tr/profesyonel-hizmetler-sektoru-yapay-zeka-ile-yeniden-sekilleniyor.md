@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Profesyonel hizmetler sektörü yapay zekâ ile yeniden şekilleniyor"
+title: "Profesyonel Hizmetler Sektörü Yapay Zekâ ile Yeniden Şekilleniyor"
 description: "Yapay zekânın rutin işleri devralmasıyla birlikte profesyonel hizmetler firmaları iş süreçlerini, insan muhakemesini ve operasyonel modellerini yeniden tasarlıyor."
 category: ekonomi
 date: 2026-10-13T22:51:05.691Z

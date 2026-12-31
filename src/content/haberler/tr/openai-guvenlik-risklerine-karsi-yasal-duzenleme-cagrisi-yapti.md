@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI güvenlik risklerine karşı yasal düzenleme çağrısı yaptı"
+title: "OpenAI Güvenlik Risklerine Karşı Yasal Düzenleme Çağrısı Yaptı"
 description: "Yapay zekâ güvenliği şirketler için kritik bir sınav haline gelirken, ajanların ve gölge yapay zekânın yarattığı riskler büyüyor."
 category: perspektif
 date: 2026-10-22T12:36:58.580Z

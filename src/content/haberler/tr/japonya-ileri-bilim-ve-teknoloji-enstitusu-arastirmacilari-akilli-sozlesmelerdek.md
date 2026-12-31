@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Japonya İleri Bilim ve Teknoloji Enstitüsü araştırmacıları akıllı sözleşmelerdeki açıkları tespit eden yapay zekâ geliştirdi"
+title: "Japonya İleri Bilim ve Teknoloji Enstitüsü Araştırmacıları Akıllı Sözleşmelerdeki Açıkları Tespit Eden Yapay Zekâ Geliştirdi"
 description: "Araştırmacılar, blokzincir üzerinde çalışan akıllı sözleşmelerdeki kod hatalarını işlev düzeyinde tespit edip açıklayan yeni bir yapay zekâ çerçevesi tasarladı."
 category: bilim
 date: 2026-10-26T15:51:37.096Z

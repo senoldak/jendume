@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini 4 ve Antigravity platformu bilimsel araştırmaları hızlandırıyor"
+title: "Gemini 4 ve Antigravity Platformu Bilimsel Araştırmaları Hızlandırıyor"
 description: "Gemini 4 modeli ve Antigravity platformu, kuantum fiziğinden protein tasarımına kadar bilimsel süreçleri haftalardan günlere indirerek keşifleri hızlandırıyor."
 category: bilim
 date: 2026-12-15T17:51:02.539Z

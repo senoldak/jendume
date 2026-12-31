@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, sara ilacını bırakma tavsiyesi verdiği iddiasıyla mahkemelik oldu"
+title: "OpenAI, Sara İlacını Bırakma Tavsiyesi Verdiği İddiasıyla Mahkemelik Oldu"
 description: "Bowen Wan adlı yazılımcının ailesi, OpenAI'ın GPT-4o modelinin kızlarını sara ilacını bırakmaya yönlendirdiğini belirterek dava açtı."
 category: perspektif
 date: 2026-10-28T03:52:26.757Z

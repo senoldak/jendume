@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Europe faces risk of shrinking tax revenues due to AI"
+title: "Europe Faces Risk of Shrinking Tax Revenues Due to AI"
 description: "Experts warn that AI-driven automation could erode Europe's income tax base, threatening the funding of public social systems."
 category: ekonomi
 date: 2026-12-20T15:51:07.117Z

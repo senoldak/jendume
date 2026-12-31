@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gary Gensler yapay zekâ balonunun 2028'den önce resesyona yol açabileceği konusunda uyardı"
+title: "Gary Gensler Yapay Zekâ Balonunun 2028'den Önce Resesyona Yol Açabileceği Konusunda Uyardı"
 description: "Eski SEC Başkanı Gary Gensler, yapay zekâ altyapısına yapılan devasa harcamaların bir ekonomik balon oluşturduğunu ve 2028 yılına kadar bir durgunluğa yol açabileceğini öngördü."
 category: ekonomi
 date: 2026-11-16T19:50:52.954Z

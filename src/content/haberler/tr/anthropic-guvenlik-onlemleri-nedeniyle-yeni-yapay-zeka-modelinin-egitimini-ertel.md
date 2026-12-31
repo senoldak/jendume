@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic güvenlik önlemleri nedeniyle yeni yapay zekâ modelinin eğitimini erteledi"
+title: "Anthropic Güvenlik Önlemleri Nedeniyle Yeni Yapay Zekâ Modelinin Eğitimini Erteledi"
 description: "Yapay zekâ şirketi Anthropic, model ağırlıklarının güvenliğini artırmak amacıyla yeni modelinin ön eğitimini en az altı hafta ertelediğini duyurdu."
 category: perspektif
 date: 2026-11-30T17:50:52.705Z

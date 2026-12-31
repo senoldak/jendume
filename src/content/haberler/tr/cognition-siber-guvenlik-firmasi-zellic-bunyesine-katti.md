@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cognition, siber güvenlik firması Zellic'i bünyesine kattı"
+title: "Cognition, Siber Güvenlik Firması Zellic'i Bünyesine Kattı"
 description: "Yapay zekâ kodlama ajanı Devin'in geliştiricisi Cognition, siber güvenlik şirketi Zellic'i satın alarak otonom saldırılara karşı savunma kapasitesini artırıyor."
 category: yapay-zeka
 date: 2026-12-16T19:50:53.223Z

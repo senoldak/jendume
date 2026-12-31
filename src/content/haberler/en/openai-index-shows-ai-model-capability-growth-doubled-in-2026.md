@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI index shows AI model capability growth doubled in 2026"
+title: "OpenAI Index Shows AI Model Capability Growth Doubled in 2026"
 description: "OpenAI published updated capability index data showing its model progress accelerated more than twice as fast in 2026 compared to 2025."
 category: yapay-zeka
 date: 2026-12-24T15:50:55.482Z

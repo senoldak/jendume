@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yeni amiral gemisi modelinde güvenlik ve hizalama engeliyle karşı karşıya"
+title: "OpenAI Yeni Amiral Gemisi Modelinde Güvenlik ve Hizalama Engeliyle Karşı Karşıya"
 description: "OpenAI, matematik ve kodlama performansını artıran döngülü transformer mimarisine sahip yeni modelini yıl sonuna kadar çıkarmaya hazırlanırken güvenlik denetimlerinde zorlanıyor."
 category: yapay-zeka
 date: 2026-10-14T16:51:03.626Z

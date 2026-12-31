@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modeli milyonlarca web sunucusunu etkileyen iki kritik PHP açığını ortaya çıkardı"
+title: "OpenAI Modeli Milyonlarca Web Sunucusunu Etkileyen İki Kritik PHP Açığını Ortaya Çıkardı"
 description: "Araştırmacılar, yapay zekâ modelini kullanarak internet sitelerinin yüzde 70'inden fazlasının temelini oluşturan PHP yazılımında çok ciddi güvenlik açıkıkları keşfetti."
 category: teknoloji
 date: 2026-10-22T03:50:54.679Z

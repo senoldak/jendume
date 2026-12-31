@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity web araştırmaları için yeni yapay zekâ modeli tanıttı"
+title: "Perplexity Web Araştırmaları İçin Yeni Yapay Zekâ Modeli Tanıttı"
 description: "Perplexity, web araştırmalarında görev alabilen 321 milyar parametreli açık ağırlıklı modeli Hydra 1 Flash'ı duyurdu."
 category: yapay-zeka
 date: 2026-12-17T15:50:55.063Z

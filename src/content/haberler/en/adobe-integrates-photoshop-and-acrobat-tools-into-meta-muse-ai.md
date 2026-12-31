@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Adobe integrates Photoshop and Acrobat tools into Meta Muse AI"
+title: "Adobe Integrates Photoshop and Acrobat Tools into Meta Muse AI"
 description: "Adobe brings its core creative and document tools to Meta's Muse assistant, allowing users to edit photos and PDFs directly within the chat interface."
 category: teknoloji
 date: 2026-12-11T09:51:02.943Z

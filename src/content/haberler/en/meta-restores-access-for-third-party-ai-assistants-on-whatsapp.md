@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta restores access for third-party AI assistants on WhatsApp"
+title: "Meta Restores Access for Third-Party AI Assistants on WhatsApp"
 description: "Meta has restored access for third-party AI assistants on WhatsApp in Turkey, following an interim measure by the Competition Authority."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

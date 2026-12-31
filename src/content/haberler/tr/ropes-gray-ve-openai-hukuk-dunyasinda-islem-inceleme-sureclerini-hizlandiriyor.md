@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ropes & Gray ve OpenAI hukuk dünyasında işlem inceleme süreçlerini hızlandırıyor"
+title: "Ropes & Gray ve OpenAI Hukuk Dünyasında İşlem İnceleme Süreçlerini Hızlandırıyor"
 description: "Küresel hukuk firması Ropes & Gray, OpenAI ile iş birliği yaparak karmaşık satın alma ve birleşme süreçlerindeki belge incelemelerini otomatize eden yeni bir yapay zekâ aracı geliştirdi."
 category: ekonomi
 date: 2026-10-29T17:52:11.586Z

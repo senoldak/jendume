@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Blacklight Science yapay zekâ ile 500 bilimsel makaledeki sahte verileri buldu"
+title: "Blacklight Science Yapay Zekâ ile 500 Bilimsel Makaledeki Sahte Verileri Buldu"
 description: "Blacklight Science, rastgele sayı üreteçleriyle oluşturulmuş verileri gerçek ölçüm gibi sunan 500 bilimsel makaleyi yapay zekâ yardımıyla tespit etti."
 category: bilim
 date: 2026-12-16T15:50:55.660Z

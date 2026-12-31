@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apollo Global Management analysis shows companies outside big tech see no AI benefits yet"
+title: "Apollo Global Management Analysis Shows Companies Outside Big Tech See No AI Benefits Yet"
 description: "A new analysis by investment firm Apollo Global Management reveals that corporate America outside of the largest technology giants has not yet seen financial payoffs from artificial intelligence investments."
 category: ekonomi
 date: 2026-10-26T03:50:58.450Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sam Altman expresses deep concern over rapid AI progress"
+title: "Sam Altman Expresses Deep Concern over Rapid AI Progress"
 description: "OpenAI CEO Sam Altman warns that artificial intelligence is progressing too fast and stresses the need for human control."
 category: perspektif
 date: 2026-12-01T19:50:59.932Z

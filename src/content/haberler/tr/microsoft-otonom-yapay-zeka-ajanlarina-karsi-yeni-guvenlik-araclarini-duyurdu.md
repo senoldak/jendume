@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft otonom yapay zekâ ajanlarına karşı yeni güvenlik araçlarını duyurdu"
+title: "Microsoft Otonom Yapay Zekâ Ajanlarına Karşı Yeni Güvenlik Araçlarını Duyurdu"
 description: "Microsoft, kurumsal süreçlerde kullanılan otonom yapay zekâ ajanlarının beklenmedik riskler barındırabileceğini belirterek yeni güvenlik araçlarını tanıttı."
 category: teknoloji
 date: 2026-10-20T11:50:55.506Z

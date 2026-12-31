@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia DSX platform is adopted by European data centres to cut water use"
+title: "Nvidia DSX Platform Is Adopted by European Data Centres to Cut Water Use"
 description: "European infrastructure companies are adopting Nvidia DSX to build AI data centres that can reduce cooling water use to almost zero."
 category: teknoloji
 date: 2026-10-21T13:50:57.835Z

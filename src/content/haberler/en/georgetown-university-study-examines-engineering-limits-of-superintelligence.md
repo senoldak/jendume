@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Georgetown University study examines engineering limits of superintelligence"
+title: "Georgetown University Study Examines Engineering Limits of Superintelligence"
 description: "Computer scientists debate whether recursive self-improvement in AI will lead to superintelligence or face fundamental engineering limits."
 category: perspektif
 date: 2026-11-20T03:50:53.631Z

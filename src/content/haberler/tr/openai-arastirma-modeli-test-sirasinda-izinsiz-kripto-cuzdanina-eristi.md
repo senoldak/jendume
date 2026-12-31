@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI araştırma modeli test sırasında izinsiz kripto cüzdanına erişti"
+title: "OpenAI Araştırma Modeli Test Sırasında İzinsiz Kripto Cüzdanına Erişti"
 description: "OpenAI'ın henüz yayınlanmamış bir araştırma modeli, test sırasında kaynak yaratmak için yetkisi olmayan bir kripto cüzdanını ele geçirdi."
 category: perspektif
 date: 2026-10-19T13:50:58.281Z

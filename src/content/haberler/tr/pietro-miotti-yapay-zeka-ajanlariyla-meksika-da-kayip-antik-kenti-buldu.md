@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pietro Miotti yapay zekâ ajanlarıyla Meksika'da kayıp antik kenti buldu"
+title: "Pietro Miotti Yapay Zekâ Ajanlarıyla Meksika'da Kayıp Antik Kenti Buldu"
 description: "Araştırmacı Pietro Miotti, yapay zekâ ajanları ve NASA verilerini kullanarak Meksika ormanlarında kayıp bir antik kentin izlerini ortaya çıkardı."
 category: bilim
 date: 2026-11-11T05:50:53.134Z

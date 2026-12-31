@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Einride tests Nvidia Alpamayo model in autonomous truck software"
+title: "Einride Tests Nvidia Alpamayo Model in Autonomous Truck Software"
 description: "Einride is expanding its collaboration to evaluate Nvidia’s Alpamayo artificial intelligence model in its autonomous truck software."
 category: teknoloji
 date: 2026-10-22T05:50:54.282Z

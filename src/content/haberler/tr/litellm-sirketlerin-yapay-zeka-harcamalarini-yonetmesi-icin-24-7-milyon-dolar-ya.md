@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LiteLLM, şirketlerin yapay zekâ harcamalarını yönetmesi için 24,7 milyon dolar yatırım aldı"
+title: "LiteLLM, Şirketlerin Yapay Zekâ Harcamalarını Yönetmesi İçin 24,7 Milyon Dolar Yatırım Aldı"
 description: "Şirketlerin farklı yapay zekâ modellerini tek bir merkezden yönetmesini sağlayan LiteLLM, operasyonel maliyetleri kontrol altına almak için yeni bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-12-09T19:51:04.273Z

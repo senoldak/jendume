@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Permit-ready blueprints, generated in minutes"
+title: "Permit-Ready Blueprints, Generated in Minutes"
 description: "Blueprints AI has unveiled the second generation of its software, capable of producing code-compliant architectural construction blueprints from 2D sketches or PDFs in minutes."
 category: teknoloji
 date: 2026-10-13T08:50:26.774Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New scheduling approach for GPU clusters shifts focus to time budgeting"
+title: "New Scheduling Approach for GPU Clusters Shifts Focus to Time Budgeting"
 description: "AI research institute Ai2 has replaced traditional priority scheduling with a time-budgeting model to manage vast GPU cluster resources more efficiently."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

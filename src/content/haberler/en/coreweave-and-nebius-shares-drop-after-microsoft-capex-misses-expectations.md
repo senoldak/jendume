@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave and Nebius shares drop after Microsoft capex misses expectations"
+title: "CoreWeave and Nebius Shares Drop After Microsoft Capex Misses Expectations"
 description: "Microsoft reported capital expenditures below analyst estimates, triggering a drop in shares of AI cloud providers like CoreWeave and Nebius."
 category: ekonomi
 date: 2026-10-28T21:51:45.739Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Superintelligence 1 modeli 72,9 milyon parametreyle kullanıma sunuldu"
+title: "Superintelligence 1 Modeli 72,9 Milyon Parametreyle Kullanıma Sunuldu"
 description: "CyberTofue tarafından geliştirilen yeni akıl yürütme modeli, açık kaynaklı yapısı ve küçük boyutuyla geliştiriciler için bir eğitim aracı sunuyor."
 category: yapay-zeka
 date: 2026-12-27T11:50:56.597Z

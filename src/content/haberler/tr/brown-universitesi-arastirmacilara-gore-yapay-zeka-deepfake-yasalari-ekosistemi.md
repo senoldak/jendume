@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Brown Üniversitesi araştırmacılara göre yapay zekâ deepfake yasaları ekosistemi ıskalıyor"
+title: "Brown Üniversitesi Araştırmacılara Göre Yapay Zekâ Deepfake Yasaları Ekosistemi Iskalıyor"
 description: "Brown Üniversitesi araştırmacıları, mevcut federal ve eyalet düzeyindeki deepfake yasalarının sadece bireysel içerik üreticilerini hedef aldığını ve geniş dijital ekosistemi göz ardı ettiğini ortaya koydu."
 category: perspektif
 date: 2026-11-09T21:50:51.242Z

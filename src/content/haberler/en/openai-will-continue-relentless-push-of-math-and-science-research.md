@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI will continue relentless push of math and science research"
+title: "OpenAI Will Continue Relentless Push of Math and Science Research"
 description: "OpenAI CEO Sam Altman stated that the company will keep accelerating AI-driven scientific discoveries and holds more unpublished breakthroughs."
 category: bilim
 date: 2026-10-31T03:51:33.047Z

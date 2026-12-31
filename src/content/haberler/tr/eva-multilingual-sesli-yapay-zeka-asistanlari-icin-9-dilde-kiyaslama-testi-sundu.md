@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "EVA-Multilingual sesli yapay zekâ asistanları için 9 dilde kıyaslama testi sundu"
+title: "EVA-Multilingual Sesli Yapay Zekâ Asistanları İçin 9 Dilde Kıyaslama Testi Sundu"
 description: "Araştırmacılar, sesli yapay zekâ asistanlarının farklı dillerdeki performansını ve karşılaştığı zorlukları ölçen EVA-Multilingual sistemini tanıttı."
 category: yapay-zeka
 date: 2026-12-02T15:50:55.981Z

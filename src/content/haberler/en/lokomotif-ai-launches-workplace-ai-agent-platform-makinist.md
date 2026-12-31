@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Lokomotif AI launches workplace AI agent platform Makinist"
+title: "Lokomotif AI Launches Workplace AI Agent Platform Makinist"
 description: "Developed by Lokomotif AI and operating via Slack, the Makinist platform automates repetitive tasks for corporate teams."
 category: yapay-zeka
 date: 2026-12-21T07:50:57.558Z

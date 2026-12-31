@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Güney Kore'de vergi sınavında yapay zekâ ile kopya skandalı"
+title: "Güney Kore'de Vergi Sınavında Yapay Zekâ ile Kopya Skandalı"
 description: "Güney Kore'de bir aday, vergi muhasebeciliği sınavında yapay zekâ kullanarak birinci olduğunu itiraf etti. Bu olay, yaklaşan üniversite giriş sınavları öncesinde güvenlik endişelerini artırdı."
 category: perspektif
 date: 2026-11-15T09:50:51.108Z

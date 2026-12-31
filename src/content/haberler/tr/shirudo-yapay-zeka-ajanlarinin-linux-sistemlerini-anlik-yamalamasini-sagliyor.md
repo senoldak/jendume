@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Shirudo, yapay zekâ ajanlarının Linux sistemlerini anlık yamalamasını sağlıyor"
+title: "Shirudo, Yapay Zekâ Ajanlarının Linux Sistemlerini Anlık Yamalamasını Sağlıyor"
 description: "OpenAI ve Cisco, yapay zekâ ajanlarının sistem kesintisi olmadan güvenlik açıkları için kalkanlar oluşturmasına olanak tanıyan açık kaynaklı Shirudo aracını duyurdu."
 category: teknoloji
 date: 2026-11-24T19:50:52.484Z

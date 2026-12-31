@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezleri seçim gündeminin merkezine yerleşti"
+title: "Veri Merkezleri Seçim Gündeminin Merkezine Yerleşti"
 description: "Yapay zekâ altyapısının temelini oluşturan veri merkezleri, toplumsal muhalefet ve çevresel kaygılar nedeniyle siyasi bir tartışma konusu haline geldi."
 category: dunya
 date: 2026-11-02T19:51:01.794Z

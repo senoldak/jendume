@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta releases Muse Realtime Voice model for developers"
+title: "Meta Releases Muse Realtime Voice Model for Developers"
 description: "Meta has launched its new speech-to-speech model, enabling natural communication for AI-powered voice assistants."
 category: yapay-zeka
 date: 2026-12-18T11:51:13.031Z

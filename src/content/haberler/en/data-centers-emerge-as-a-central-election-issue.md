@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data centers emerge as a central election issue"
+title: "Data Centers Emerge as a Central Election Issue"
 description: "Data centers, the physical backbone of AI, have become a contentious political issue due to public opposition and environmental concerns."
 category: dunya
 date: 2026-11-02T19:51:01.794Z

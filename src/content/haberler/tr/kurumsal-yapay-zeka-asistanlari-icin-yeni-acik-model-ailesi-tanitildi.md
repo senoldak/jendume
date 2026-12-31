@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal yapay zekâ asistanları için yeni açık model ailesi tanıtıldı"
+title: "Kurumsal Yapay Zekâ Asistanları İçin Yeni Açık Model Ailesi Tanıtıldı"
 description: "Şirketlerin kendi sunucularında kesintisiz çalışabilmesi amacıyla geliştirilen açık multimodal yapay zekâ modeli ve yerel cihazlar için tasarlanan iki kompakt sürüm duyuruldu."
 category: teknoloji
 date: 2026-10-15T16:51:04.644Z

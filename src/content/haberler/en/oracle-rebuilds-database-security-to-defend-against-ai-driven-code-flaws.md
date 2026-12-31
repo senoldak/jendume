@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle rebuilds database security to defend against AI-driven code flaws"
+title: "Oracle Rebuilds Database Security to Defend Against AI-Driven Code Flaws"
 description: "Frontier AI models uncovering software flaws by the hundreds are forcing Oracle to overhaul its database security and patch cycles."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

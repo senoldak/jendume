@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Palantir and London mayor drop legal battle over police AI contract"
+title: "Palantir and London Mayor Drop Legal Battle over Police AI Contract"
 description: "Palantir and London Mayor Sadiq Khan have withdrawn their legal dispute regarding a cancelled police intelligence AI software deal."
 category: dunya
 date: 2026-10-14T16:51:03.626Z

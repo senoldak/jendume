@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Neuralwatt veri merkezlerinin enerji verimliliğini iki katına çıkarıyor"
+title: "Neuralwatt Veri Merkezlerinin Enerji Verimliliğini İki Katına Çıkarıyor"
 description: "Yapay zekâ altyapısındaki enerji krizine çözüm arayan Neuralwatt, mevcut donanımların kapasitesini artırarak güç tüketimini düşüren yeni yazılımını tanıttı."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

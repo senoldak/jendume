@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI başkanı Greg Brockman yapay zekâ kurallarını desteklerken bağışlarıyla dikkat çekti"
+title: "OpenAI Başkanı Greg Brockman Yapay Zekâ Kurallarını Desteklerken Bağışlarıyla Dikkat Çekti"
 description: "OpenAI başkanı Greg Brockman, ABD'de yapay zekâ güvenlik kurallarını desteklerken eşiyle birlikte sıkı kurallara karşı çıkan siyasi gruplara milyonlarca dolar bağış yaptı."
 category: perspektif
 date: 2026-10-21T11:50:54.930Z

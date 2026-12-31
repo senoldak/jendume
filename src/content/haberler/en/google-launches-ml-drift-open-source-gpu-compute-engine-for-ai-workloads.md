@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches ML Drift open-source GPU compute engine for AI workloads"
+title: "Google Launches ML Drift Open-Source GPU Compute Engine for AI Workloads"
 description: "Google has launched ML Drift, an open-source cross-platform GPU compute engine designed to accelerate on-device artificial intelligence and machine learning workloads."
 category: teknoloji
 date: 2026-10-25T17:50:59.053Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT marketing plugin integrates with Canva and HubSpot"
+title: "ChatGPT Marketing Plugin Integrates with Canva and HubSpot"
 description: "OpenAI has launched the ChatGPT for Marketing plugin, designed to centralize and streamline marketing workflows for professional teams."
 category: yapay-zeka
 date: 2026-12-19T19:50:58.614Z

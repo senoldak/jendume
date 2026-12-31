@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arzıyla rekor kırarak borsaya giriş yaptı"
+title: "Anthropic Halka Arzıyla Rekor Kırarak Borsaya Giriş Yaptı"
 description: "Yapay zekâ şirketi Anthropic, zorlu piyasa koşullarına rağmen tarihinin en büyük halka arzlarından birini gerçekleştirerek Nasdaq borsasında işlem görmeye başladı."
 category: ekonomi
 date: 2026-11-20T11:50:51.570Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI akıllı telefonu için Foxconn ile masaya oturdu"
+title: "OpenAI Akıllı Telefonu İçin Foxconn ile Masaya Oturdu"
 description: "Yapay zekâ odaklı ilk akıllı telefon projesi için üretim ortaklığı arayışında olan OpenAI, Foxconn ile görüşmelerini sürdürüyor."
 category: teknoloji
 date: 2026-11-20T13:50:56.879Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sequel, webinarları yöneten yapay zekâ ajanları için 15 milyon dolar yatırım aldı"
+title: "Sequel, Webinarları Yöneten Yapay Zekâ Ajanları İçin 15 Milyon Dolar Yatırım Aldı"
 description: "Şirketlerin kendi siteleri üzerinden webinar düzenlemesini sağlayan Sequel, yapay zekâ ajanlarını platformuna entegre etmek için 15 milyon dolarlık yeni bir yatırım turunu tamamladı."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

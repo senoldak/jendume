@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fortytwo launches Laser Blue to boost AI model efficiency and reasoning"
+title: "Fortytwo Launches Laser Blue to Boost AI Model Efficiency and Reasoning"
 description: "Fortytwo has introduced Laser Blue, a new general-purpose AI model capable of real-time self-correction and up to 10 times greater token efficiency."
 category: yapay-zeka
 date: 2026-12-23T17:51:01.984Z

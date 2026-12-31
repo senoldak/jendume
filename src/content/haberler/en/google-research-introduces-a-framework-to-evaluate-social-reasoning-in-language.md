@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Research introduces a framework to evaluate social reasoning in language models"
+title: "Google Research Introduces a Framework to Evaluate Social Reasoning in Language Models"
 description: "Google Research has unveiled a new evaluation framework based on multi-agent simulations to measure how effectively AI assistants comprehend social situations from users' subjective narratives."
 category: yapay-zeka
 date: 2026-11-25T19:50:51.179Z

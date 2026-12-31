@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hebrew University araştırması üretken yapay zekânın sanat üzerindeki etkisini inceliyor"
+title: "Hebrew University Araştırması Üretken Yapay Zekânın Sanat Üzerindeki Etkisini İnceliyor"
 description: "Yeni bir akademik makale, üretken yapay zekânın sanat üretimini hızlandırmasına rağmen insan yaratıcılığının değerinin deneyim ve kişisel gelişimde yattığını savunuyor."
 category: perspektif
 date: 2026-10-20T19:50:57.434Z

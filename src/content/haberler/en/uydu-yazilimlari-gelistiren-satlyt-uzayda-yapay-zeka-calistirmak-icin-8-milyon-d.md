@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Satlyt secures $8M to run AI software on satellites in orbit"
+title: "Satlyt Secures $8M to Run AI Software on Satellites in Orbit"
 description: "Founded by former Google and SpaceX engineers, Satlyt has raised an $8 million seed round to build software that operates AI models directly on satellites."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

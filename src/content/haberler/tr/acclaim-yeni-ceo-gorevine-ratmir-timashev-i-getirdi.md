@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Acclaim yeni CEO görevine Ratmir Timashev'i getirdi"
+title: "Acclaim Yeni CEO Görevine Ratmir Timashev'i Getirdi"
 description: "Ses tabanlı yapay zekâ şirketi Acclaim, ABD pazarındaki büyümesini hızlandırmak için tepe yönetimine deneyimli isimleri getirdi."
 category: teknoloji
 date: 2026-11-19T09:50:58.427Z

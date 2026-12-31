@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude Duet adlı yeni yapay zekâ asistanını tanıttı"
+title: "Anthropic, Claude Duet Adlı Yeni Yapay Zekâ Asistanını Tanıttı"
 description: "Anthropic, Meta ve OpenAI'ın asistanlarına rakip olarak geliştirdiği Claude Duet adlı yeni kişisel yapay zekâ ajanını duyurdu."
 category: yapay-zeka
 date: 2026-10-21T21:50:56.854Z

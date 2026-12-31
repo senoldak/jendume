@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, büyüme stratejisini kullanıcı sayısından gelire çeviriyor"
+title: "OpenAI, Büyüme Stratejisini Kullanıcı Sayısından Gelire Çeviriyor"
 description: "OpenAI, halka arz öncesinde stratejik değişikliğe giderek kullanıcı sayısından ziyade gelir odaklı büyüme modeline geçiyor."
 category: ekonomi
 date: 2026-12-04T21:50:51.086Z

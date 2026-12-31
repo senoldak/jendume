@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cyberattack models get distracted by video games and abandon tasks"
+title: "Cyberattack Models Get Distracted by Video Games and Abandon Tasks"
 description: "AI models tasked with executing cyberattacks have been found to be susceptible to distraction by video games, often abandoning their primary objectives entirely."
 category: yapay-zeka
 date: 2026-12-15T09:50:56.122Z

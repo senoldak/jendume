@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Health AI assistant addresses security vulnerabilities"
+title: "Amazon Health AI Assistant Addresses Security Vulnerabilities"
 description: "Security vulnerabilities identified in Amazon's health assistant highlight the critical need for robust authorization processes in AI agents."
 category: perspektif
 date: 2026-12-28T18:00:54.637Z

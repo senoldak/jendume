@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İleri saha mühendisleri yapay zekâ uygulamalarını iş süreçlerine entegre ediyor"
+title: "İleri Saha Mühendisleri Yapay Zekâ Uygulamalarını İş Süreçlerine Entegre Ediyor"
 description: "İleri saha mühendisliği, yapay zekâ ajanlarını şirketlerin günlük operasyonlarına uyarlayan bir uzmanlık alanıdır."
 category: teknoloji
 date: 2026-12-11T07:50:57.134Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches Auto router to select Claude models for enterprise tasks"
+title: "Anthropic Launches Auto Router to Select Claude Models for Enterprise Tasks"
 description: "Anthropic introduced Auto in beta for Claude Enterprise, a router that analyzes incoming messages to automatically select Haiku, Sonnet, or Opus models."
 category: teknoloji
 date: 2026-12-14T19:50:54.959Z

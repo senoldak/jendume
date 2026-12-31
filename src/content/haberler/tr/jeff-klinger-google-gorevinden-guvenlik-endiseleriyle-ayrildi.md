@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Jeff Klinger Google'daki görevinden güvenlik endişeleriyle ayrıldı"
+title: "Jeff Klinger Google'daki Görevinden Güvenlik Endişeleriyle Ayrıldı"
 description: "On dört yıllık Google mühendisi Jeff Klinger, yapay zekâ güvenliği endişeleri ve şirketin otonom silah politikaları nedeniyle görevinden ayrıldı."
 category: perspektif
 date: 2026-12-10T21:50:56.718Z

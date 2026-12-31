@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ulusal Güvenlik Ajansı şifrelemeyi güncellemeye çağırdı"
+title: "Ulusal Güvenlik Ajansı Şifrelemeyi Güncellemeye Çağırdı"
 description: "ABD Ulusal Güvenlik Ajansı ile Standartlar ve Teknoloji Enstitüsü yapay zekânın kırmaya en yatkın olduğu şifreleme standartlarını açıkladı."
 category: dunya
 date: 2026-12-31T11:51:05.523Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sarvam AI, Hindistan merkezli açık ağırlıklı modeller için Token Factory'yi kullanıma açtı"
+title: "Sarvam AI, Hindistan Merkezli Açık Ağırlıklı Modeller İçin Token Factory'yi Kullanıma Açtı"
 description: "Sarvam AI, kendi modelleri ile üçüncü taraf açık ağırlıklı yapay zekâ modellerini Hindistan'daki grafik işlemci kümesinden sunan Token Factory platformunu duyurdu."
 category: teknoloji
 date: 2026-11-17T11:51:04.290Z

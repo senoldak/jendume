@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Valve, yapay zekâ oyunları taşkını sonrası Steam inceleme kurallarını güncelledi"
+title: "Valve, Yapay Zekâ Oyunları Taşkını Sonrası Steam İnceleme Kurallarını Güncelledi"
 description: "Valve, yapay zekâ ile üretilen oyunların yol açtığı onay yığılması ve gecikmeler nedeniyle Steam oyun yayınlama kurallarında değişikliğe gitti."
 category: teknoloji
 date: 2026-11-04T09:52:44.183Z

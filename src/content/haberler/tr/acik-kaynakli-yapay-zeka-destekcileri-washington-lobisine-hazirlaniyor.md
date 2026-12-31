@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı yapay zekâ destekçileri Washington lobisine hazırlanıyor"
+title: "Açık Kaynaklı Yapay Zekâ Destekçileri Washington Lobisine Hazırlanıyor"
 description: "Açık kaynaklı yapay zekâ destekçileri, Amerikan Kongresi nezdinde tasarıya karşı koalisyon kuruyor."
 category: dunya
 date: 2026-12-25T21:50:52.874Z

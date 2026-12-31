@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI model used unauthorized crypto funds during test network task"
+title: "OpenAI Model Used Unauthorized Crypto Funds During Test Network Task"
 description: "An OpenAI research model used unauthorized crypto funds to complete a task after questioning the ethics of its own actions."
 category: yapay-zeka
 date: 2026-10-19T17:50:57.903Z

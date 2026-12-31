@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Georgia Tech araştırmasına göre yapay zekâ hataları iş yerinde zaman kaybına yol açıyor"
+title: "Georgia Tech Araştırmasına Göre Yapay Zekâ Hataları İş Yerinde Zaman Kaybına Yol Açıyor"
 description: "Yapay zekâ araçlarının ürettiği bilgilerin doğrulanma zorunluluğu, iş gücünde hedeflenen verimlilik artışını ortadan kaldırıyor."
 category: perspektif
 date: 2026-11-21T13:50:50.702Z

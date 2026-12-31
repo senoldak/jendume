@@ -5,7 +5,7 @@ lang: en
 esId: "yapay-zeka-bilimsel-uretkenlik-deneyi-proje-makale"
 kjede: {"runder":{"redaksiyon":3},"kontrollert":177,"hentet":0}
 uretim: yazi-isleri
-title: "AI scientific productivity trial: more projects, not more papers"
+title: "AI Scientific Productivity Trial: More Projects, Not More Papers"
 description: "In a randomised trial among 960 social scientists, an offer of free coding agent accounts raised projects started by 14% after six months. The estimate for finished papers, 3.5%, could not be told apart from zero."
 category: ekonomi
 why_matters: "The working paper gives two answers to the same question: what happened when access to a coding agent was assigned at random, and how researchers who took up the tools on their own compare. The two answers differ, which shows how much a productivity estimate depends on who is compared with whom and on what counts as output."
@@ -18,7 +18,7 @@ key_points:
 
 Social scientists who were offered a coding agent started more research projects, but within six months they did not finish more papers. That is the [central result](/en/news/claude-code-increases-research-project-starts-but-fails-to-boost-paper-output/) of a randomised trial reported by the Anthropic Institute in a working paper published on 7 December 2026. As a working paper, it has not been through journal peer review. According to the paper, researchers offered free access had started 14% more projects than the control group; for finished papers the estimate was 3.5%, with a confidence interval running from -6.4% to +14.5%, a range that includes zero.
 
-## Who was compared with whom
+## Who Was Compared with Whom
 
 Two different comparisons sit inside the study, and their estimates are not the same size. In February 2026 and March 2026 the authors invited 44,782 researchers, and 1,208 of them, or 2.7% of the researchers emailed, met the eligibility requirements. Most of the panel already used artificial intelligence (AI) in some form: 83% reported using generative AI for research.
 
@@ -26,7 +26,7 @@ Within the panel, 248 researchers, 20.5% of the total, already used coding agent
 
 Only this second group was assigned by lottery, and the paper is explicit about what that means for the first: “Early adopters were not randomized, so comparisons between them and the control group describe differences between the two groups, not effects of coding agents.”
 
-## Did the offer change how researchers worked?
+## Did the Offer Change How Researchers Worked?
 
 It did: six months after assignment, regular use of a coding agent in the treated group was 19 points higher than the 27% recorded in the control group. Early adopters stood at 92%, which is 46 points above the treated group.
 
@@ -35,7 +35,7 @@ Use also spread without the offer. Across all researchers who did not receive it
 ![Bar chart: Regular use among researchers offered an account rose above the control group but stayed below early adopters: Regular use: Early adopters: 92%, Offered an account: 46%, Control group: 27%.](/grafik/yapay-zeka-bilimsel-uretkenlik-deneyi-proje-makale/graf-4.svg)
 *Researchers regularly using a coding agent at six months, per cent. Source: Anthropic Institute.*
 
-## Projects, papers and quality
+## Projects, Papers and Quality
 
 Headline estimates in the paper compare everyone offered access with everyone in the control group, whether or not they used the tool. On that basis treated researchers started 14% more projects, against a control-group average of 2.22 projects started. In an additional calculation on generalisability, the rise in projects started is 14.8%.
 
@@ -50,7 +50,7 @@ Early adopters look different. Compared with the control group, the 248 early ad
 ![Dumbbell chart: The large gap in finished papers appears only among early adopters, who were not randomly selected: Offered an account: Projects started: 14.0%, Finished papers: 3.5%; Early adopters: Projects started: 24.0%, Finished papers: 27.0%.](/grafik/yapay-zeka-bilimsel-uretkenlik-deneyi-proje-makale/graf-5.svg)
 *Difference from the control group at six months, per cent. Source: Anthropic Institute.*
 
-## Why the papers did not follow, according to the authors
+## Why the Papers Did Not Follow, According to the Authors
 
 The paper's explanation starts from how a paper gets written: “However, finishing a paper requires researchers to complete both steps for which they use coding agents and those for which they do not.” Among researchers not using coding agents, 56% rated data access and 50% rated writing as a moderate or major constraint. According to the authors, “Of the tasks that match a step of the paper, researchers list data collection and access as a constraint, and few researchers in the treated or control groups used AI to assist with this”.
 
@@ -61,7 +61,7 @@ From the full set of results the authors conclude: “These results together sug
 ![Column chart: Most researchers mentioned speed, few mentioned more time to think or write: Mentioned: Working faster or coding more easily: 55%, More time to think or write: 6%.](/grafik/yapay-zeka-bilimsel-uretkenlik-deneyi-proje-makale/graf-6.svg)
 *Researchers naming this as a change the tool brought, per cent. Source: Anthropic Institute.*
 
-## What it shows, and what it does not
+## What It Shows, and What It Does Not
 
 What the trial shows is the effect of an offer of free coding agent accounts over six months among researchers who had not yet adopted them when they were invited in February and March 2026. It does not show the effect of coding agents on researchers in general. The authors point to the length of the study themselves: “Six months is a short period of time over which to study the adoption of a new technology, and it is possible that over a longer period coding agents will have larger effects on social scientific productivity.”
 

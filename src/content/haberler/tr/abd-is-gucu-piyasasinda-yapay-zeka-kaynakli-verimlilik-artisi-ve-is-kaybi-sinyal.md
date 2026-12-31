@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD iş gücü piyasasında yapay zekâ kaynaklı verimlilik artışı ve iş kaybı sinyalleri"
+title: "ABD İş Gücü Piyasasında Yapay Zekâ Kaynaklı Verimlilik Artışı ve İş Kaybı Sinyalleri"
 description: "Yeni analizler, yapay zekânın özellikle finans ve profesyonel hizmetler gibi sektörlerde verimliliği artırırken istihdamı daralttığını gösteriyor."
 category: ekonomi
 date: 2026-11-03T15:50:53.072Z

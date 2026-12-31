@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hukuk bürosu Sullivan & Cromwell, OpenAI ortaklığıyla yapay zekâ tabanlı sözleşme analiz aracı geliştirdi"
+title: "Hukuk Bürosu Sullivan & Cromwell, OpenAI Ortaklığıyla Yapay Zekâ Tabanlı Sözleşme Analiz Aracı Geliştirdi"
 description: "Sullivan & Cromwell ve OpenAI, karmaşık hukuki sözleşmelerdeki riskleri ve piyasa uyumsuzluklarını tespit eden Agreement Analyzer adlı yapay zekâ aracını tanıttı."
 category: teknoloji
 date: 2026-10-16T00:51:14.401Z

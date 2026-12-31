@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Frontier Model Forum adds Nvidia and SpaceX to safety group"
+title: "Frontier Model Forum Adds Nvidia and SpaceX to Safety Group"
 description: "The Frontier Model Forum, established by major tech companies to set safety standards, has expanded its membership to eight."
 category: dunya
 date: 2026-12-25T13:50:54.491Z

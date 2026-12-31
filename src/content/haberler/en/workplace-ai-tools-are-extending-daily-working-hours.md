@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workplace AI tools are extending daily working hours"
+title: "Workplace AI Tools Are Extending Daily Working Hours"
 description: "White-collar workers who heavily utilize AI tools are working up to 90 minutes longer each day compared to their peers who do not."
 category: ekonomi
 date: 2026-11-08T15:50:52.205Z

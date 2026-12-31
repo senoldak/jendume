@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elon Musk and AI billionaires face political backlash over election spending"
+title: "Elon Musk and AI Billionaires Face Political Backlash over Election Spending"
 description: "AI billionaires pouring billions into US elections are facing a backlash as voters harbor deeply negative feelings toward the technology industry."
 category: perspektif
 date: 2026-10-24T13:51:01.006Z

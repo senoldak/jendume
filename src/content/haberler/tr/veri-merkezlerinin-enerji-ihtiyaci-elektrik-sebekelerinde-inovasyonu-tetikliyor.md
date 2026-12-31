@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerinin enerji ihtiyacı elektrik şebekelerinde inovasyonu tetikliyor"
+title: "Veri Merkezlerinin Enerji İhtiyacı Elektrik Şebekelerinde İnovasyonu Tetikliyor"
 description: "Yapay zekâ altyapısı için artan enerji talebi, ABD elektrik şebekesinin modernizasyonu ve verimlilik teknolojileri için yeni fırsatlar yaratıyor."
 category: teknoloji
 date: 2026-10-28T03:52:26.757Z

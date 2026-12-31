@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Verizon signs two billion dollar AI deal with Amazon Web Services"
+title: "Verizon Signs Two Billion Dollar AI Deal with Amazon Web Services"
 description: "Verizon announced a deal worth more than two billion dollars with Amazon Web Services to support generative and agentic AI workloads."
 category: ekonomi
 date: 2026-10-26T13:51:04.362Z

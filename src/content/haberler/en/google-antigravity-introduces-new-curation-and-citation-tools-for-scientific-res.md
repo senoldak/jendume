@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Antigravity introduces new curation and citation tools for scientific research"
+title: "Google Antigravity Introduces New Curation and Citation Tools for Scientific Research"
 description: "Google DeepMind has added new capabilities to its Antigravity platform to help researchers structure scientific data and verify citations."
 category: bilim
 date: 2026-12-01T17:51:05.276Z

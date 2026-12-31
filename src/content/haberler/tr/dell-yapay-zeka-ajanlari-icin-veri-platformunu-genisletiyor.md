@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dell yapay zekâ ajanları için veri platformunu genişletiyor"
+title: "Dell Yapay Zekâ Ajanları İçin Veri Platformunu Genişletiyor"
 description: "Dell Technologies, yapay zekâ ajanlarının kurumsal verilere güvenli ve hızlı erişimini sağlamak amacıyla veri platformunu ve altyapısını güncelliyor."
 category: teknoloji
 date: 2026-12-03T03:50:50.559Z

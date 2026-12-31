@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Samsung Galaxy telefonlar sesli komutla ChatGPT'yi doğrudan çalıştıracak"
+title: "Samsung Galaxy Telefonlar Sesli Komutla ChatGPT'yi Doğrudan Çalıştıracak"
 description: "OpenAI, Samsung cihazlarda uygulamayı açmaya gerek kalmadan ChatGPT'yi sesli komutla başlatacak bir özellik üzerinde çalışıyor."
 category: teknoloji
 date: 2026-12-21T15:51:01.417Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT teknik destek arayan kullanıcıları gazetecilere yönlendiriyor"
+title: "ChatGPT Teknik Destek Arayan Kullanıcıları Gazetecilere Yönlendiriyor"
 description: "Yapay zekâ sohbet botlarının teknik sorun yaşayan kullanıcılara gazetecilerle iletişim kurmalarını tavsiye etmesi haber odalarında yoğunluğa neden oluyor."
 category: perspektif
 date: 2026-10-27T09:50:59.615Z

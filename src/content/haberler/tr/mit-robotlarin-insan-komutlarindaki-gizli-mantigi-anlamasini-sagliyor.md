@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT robotların insan komutlarındaki gizli mantığı anlamasını sağlıyor"
+title: "MIT Robotların İnsan Komutlarındaki Gizli Mantığı Anlamasını Sağlıyor"
 description: "MIT ve NYU araştırmacıları tarafından geliştirilen FLEX platformu, büyük dil modellerini robotik hareket planlamasına entegre ederek robotların söylenmeyen mantıksal bağlantıları kurmasını sağladı."
 category: teknoloji
 date: 2026-11-09T05:50:51.673Z

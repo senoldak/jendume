@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nexos.ai survey finds 59 percent of employees use unapproved tools"
+title: "Nexos.ai Survey Finds 59 Percent of Employees Use Unapproved Tools"
 description: "A new survey by Nexos.ai reveals that a majority of US employees use unapproved artificial intelligence tools at work."
 category: ekonomi
 date: 2026-12-16T17:50:57.300Z

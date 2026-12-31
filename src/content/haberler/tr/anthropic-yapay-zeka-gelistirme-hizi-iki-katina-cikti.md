@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ geliştirme hızı iki katına çıktı"
+title: "Anthropic Yapay Zekâ Geliştirme Hızı İki Katına Çıktı"
 description: "Bağımsız araştırma kuruluşu METR, Anthropic'in yapay zekâ geliştirme hızının iki katına çıktığını ve bu artışın büyük ölçüde yapay zekânın kendi araştırmalarında kullanılmasından kaynaklandığını açıkladı."
 category: yapay-zeka
 date: 2026-11-06T13:50:56.034Z

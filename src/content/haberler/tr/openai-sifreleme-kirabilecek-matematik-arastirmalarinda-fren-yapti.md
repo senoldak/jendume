@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI şifreleme kırabilecek matematik araştırmalarında fren yaptı"
+title: "OpenAI Şifreleme Kırabilecek Matematik Araştırmalarında Fren Yaptı"
 description: "OpenAI, internet güvenliğini tehlikeye atabilecek şifreleme matematiği araştırmalarında modellerin kullanılmamasını isterken, Anthropic ise post-kuantum şifreleme üzerine teorik saldırı makaleleri yayımladı."
 category: perspektif
 date: 2026-12-01T19:50:59.932Z

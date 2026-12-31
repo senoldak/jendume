@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kuramsal fizik problemlerinin yüzde 98'i yapay zekâ tarafından çözüldü"
+title: "Kuramsal Fizik Problemlerinin Yüzde 98'i Yapay Zekâ Tarafından Çözüldü"
 description: "Otuz beş araştırmacının hazırladığı yeni bir test, en gelişmiş yapay zekâ ajanlarının kuantum fiziğinden kozmolojiye kadar uzman düzeyindeki 50 kuramsal fizik probleminden 49'unu çözebildiğini gösterdi."
 category: bilim
 date: 2026-10-15T16:51:04.644Z

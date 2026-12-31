@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tech leaders to testify before Congress on AI regulation"
+title: "Tech Leaders to Testify Before Congress on AI Regulation"
 description: "US Congress summons top AI industry leaders to testify in February regarding upcoming regulatory frameworks."
 category: dunya
 date: 2026-12-29T17:50:57.454Z

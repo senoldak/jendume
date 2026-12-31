@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google akıllı gözlük satışını başlatarak pazar payı arıyor"
+title: "Google Akıllı Gözlük Satışını Başlatarak Pazar Payı Arıyor"
 description: "Google, Gemini yapay zekâ asistanı entegre edilmiş yeni akıllı gözlüklerini satışa sundu."
 category: teknoloji
 date: 2026-12-10T15:50:55.381Z

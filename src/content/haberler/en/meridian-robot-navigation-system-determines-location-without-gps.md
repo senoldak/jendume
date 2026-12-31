@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meridian robot navigation system determines location without GPS"
+title: "Meridian Robot Navigation System Determines Location Without GPS"
 description: "A newly developed AI-based system called Meridian enables robots to determine their location by analyzing their surroundings without relying on satellite signals."
 category: teknoloji
 date: 2026-12-29T19:50:58.530Z

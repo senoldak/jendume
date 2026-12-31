@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta extends confidential computing architecture to AI wearable glasses"
+title: "Meta Extends Confidential Computing Architecture to AI Wearable Glasses"
 description: "Meta has introduced a private processing architecture utilizing confidential virtual machines to protect user data on AI glasses."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

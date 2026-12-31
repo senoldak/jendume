@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Danışmanlık sektörü yapay zekâ ile köklü bir dönüşüm yaşıyor"
+title: "Danışmanlık Sektörü Yapay Zekâ ile Köklü Bir Dönüşüm Yaşıyor"
 description: "Yapay zekâ, danışmanlık firmalarının geleneksel saatlik ücretlendirme ve işe alım modellerini temelden sarsıyor."
 category: ekonomi
 date: 2026-11-12T09:50:49.333Z

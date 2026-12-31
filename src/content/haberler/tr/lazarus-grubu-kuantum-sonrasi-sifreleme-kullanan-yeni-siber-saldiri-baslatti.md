@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Lazarus grubu kuantum sonrası şifreleme kullanan yeni siber saldırı başlattı"
+title: "Lazarus Grubu Kuantum Sonrası Şifreleme Kullanan Yeni Siber Saldırı Başlattı"
 description: "Lazarus siber casusluk grubu, yapay zekâ destekli sahte siteler ve kuantum sonrası şifreleme mekanizmaları içeren yeni bir saldırı dalgası başlattı."
 category: teknoloji
 date: 2026-10-23T11:51:02.167Z

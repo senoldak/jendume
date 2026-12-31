@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MiniMax open-sources MCode Stack with agent skills for developers"
+title: "MiniMax Open-Sources MCode Stack with Agent Skills for Developers"
 description: "MiniMax has released its internal coding workflows and agent skills as an open-source repository under the MIT license."
 category: teknoloji
 date: 2026-10-28T17:51:38.873Z

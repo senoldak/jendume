@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dyssonance, yapay zekânın anlama ve akıl yürütme kapasitesini geliştirmeyi hedefliyor"
+title: "Dyssonance, Yapay Zekânın Anlama ve Akıl Yürütme Kapasitesini Geliştirmeyi Hedefliyor"
 description: "Google DeepMind'ın eski bir araştırmacısı tarafından kurulan Dyssonance, yapay zekânın sadece bilgi depolamak yerine çelişkili durumları çözebilen bir sağduyu motoru geliştirmeyi amaçlıyor."
 category: yapay-zeka
 date: 2026-11-16T13:50:53.047Z

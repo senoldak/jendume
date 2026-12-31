@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle introduces Fusion Companion to automate enterprise workflows"
+title: "Oracle Introduces Fusion Companion to Automate Enterprise Workflows"
 description: "Oracle has launched Fusion Companion, a new orchestration layer allowing employees to trigger enterprise tasks via external AI assistants."
 category: teknoloji
 date: 2026-10-27T13:51:00.538Z

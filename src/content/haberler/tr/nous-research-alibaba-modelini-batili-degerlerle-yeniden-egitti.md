@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nous Research Alibaba modelini Batılı değerlerle yeniden eğitti"
+title: "Nous Research Alibaba Modelini Batılı Değerlerle Yeniden Eğitti"
 description: "Nous Research, Alibaba'nın Qwen modelini temel alarak Batılı değerleri güçlendirmeyi amaçlayan Arete-27B modelini duyurdu."
 category: yapay-zeka
 date: 2026-11-09T15:50:50.985Z

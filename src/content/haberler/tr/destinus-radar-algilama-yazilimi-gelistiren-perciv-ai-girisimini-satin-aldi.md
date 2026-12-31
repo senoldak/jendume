@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Destinus radar algılama yazılımı geliştiren Perciv AI girişimini satın aldı"
+title: "Destinus Radar Algılama Yazılımı Geliştiren Perciv AI Girişimini Satın Aldı"
 description: "Destinus, otonom sistemler için algılama yetkinliğini artırmak amacıyla radar yazılımı geliştiren Delft merkezli Perciv AI’ı bünyesine kattı."
 category: teknoloji
 date: 2026-10-27T09:50:59.615Z

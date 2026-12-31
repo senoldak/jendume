@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia DSX platformu Avrupa veri merkezlerinde su tüketimini azaltıyor"
+title: "Nvidia DSX Platformu Avrupa Veri Merkezlerinde Su Tüketimini Azaltıyor"
 description: "Avrupalı altyapı şirketleri, yapay zekâ veri merkezlerinde su kullanımını neredeyse sıfıra indiren Nvidia DSX referans tasarımını benimsemeye başladı."
 category: teknoloji
 date: 2026-10-21T13:50:57.835Z

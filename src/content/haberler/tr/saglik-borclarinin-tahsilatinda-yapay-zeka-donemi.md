@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sağlık borçlarının tahsilatında yapay zekâ dönemi"
+title: "Sağlık Borçlarının Tahsilatında Yapay Zekâ Dönemi"
 description: "ABD'de artan sağlık borçları ve yeni politikalar, hastane faturalama ve borç tahsilat süreçlerinde yapay zekâ kullanımını hızlandırıyor."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

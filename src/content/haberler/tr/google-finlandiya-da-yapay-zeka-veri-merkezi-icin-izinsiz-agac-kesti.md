@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Finlandiya'da yapay zekâ veri merkezi için izinsiz ağaç kesti"
+title: "Google Finlandiya'da Yapay Zekâ Veri Merkezi İçin İzinsiz Ağaç Kesti"
 description: "Google'ın 13 milyar avroluk yapay zekâ altyapı yatırımı kapsamında Finlandiya'da yüz binlerce ağacı izinsiz kesmesi ülkede tepkilere ve yasal soruşturmaya yol açtı."
 category: ekonomi
 date: 2026-10-22T12:36:58.580Z

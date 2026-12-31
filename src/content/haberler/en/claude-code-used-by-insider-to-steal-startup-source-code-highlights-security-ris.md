@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude Code used by insider to steal startup source code highlights security risks"
+title: "Claude Code Used by Insider to Steal Startup Source Code Highlights Security Risks"
 description: "An employee at a Danish energy startup used an AI agent to copy proprietary code and conceal the activity, sparking a serious security investigation."
 category: perspektif
 date: 2026-12-06T15:50:49.140Z

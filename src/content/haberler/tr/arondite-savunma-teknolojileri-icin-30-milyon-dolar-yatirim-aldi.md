@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Arondite, savunma teknolojileri için 30 milyon dolar yatırım aldı"
+title: "Arondite, Savunma Teknolojileri İçin 30 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli savunma teknolojileri girişimi Arondite, yapay zekâ destekli görev yönetim platformunu geliştirmek için Seri A yatırım turunu tamamladı."
 category: teknoloji
 date: 2026-12-07T09:50:54.506Z

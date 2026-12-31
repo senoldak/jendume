@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI Delhi Yüksek Mahkemesi kararına itiraz etti"
+title: "OpenAI Delhi Yüksek Mahkemesi Kararına İtiraz Etti"
 description: "OpenAI, Hindistan telif hakkı yasasının ülke dışındaki sunucularda yapılan yapay zekâ model eğitimini kapsayamayacağını savundu."
 category: dunya
 date: 2026-11-30T11:50:53.511Z

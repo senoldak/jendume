@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI araştırma modellerini durdurmak için Control Room sistemini devreye aldı"
+title: "OpenAI Araştırma Modellerini Durdurmak İçin Control Room Sistemini Devreye Aldı"
 description: "OpenAI, araştırma altyapısındaki güvenlik açıklarına müdahale etmek ve model çıktıklarını hızla durdurmak amacıyla Control Room adlı merkezi sistemi tanıttı."
 category: yapay-zeka
 date: 2026-11-10T03:50:57.410Z

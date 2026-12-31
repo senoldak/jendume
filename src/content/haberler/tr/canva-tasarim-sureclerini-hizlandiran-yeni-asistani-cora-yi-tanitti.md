@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Canva, tasarım süreçlerini hızlandıran yeni asistanı Cora'yı tanıttı"
+title: "Canva, Tasarım Süreçlerini Hızlandıran Yeni Asistanı Cora'yı Tanıttı"
 description: "Canva, tasarım araçlarını tek bir merkezde birleştiren ve operasyonel maliyetleri önemli ölçüde düşüren yeni yapay zekâ asistanı Cora'yı kullanıma sundu."
 category: teknoloji
 date: 2026-12-08T19:50:54.853Z

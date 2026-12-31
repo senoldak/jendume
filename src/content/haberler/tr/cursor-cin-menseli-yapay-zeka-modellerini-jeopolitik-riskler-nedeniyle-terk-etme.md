@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cursor, Çin menşeli yapay zekâ modellerini jeopolitik riskler nedeniyle terk etmeyi planlıyor"
+title: "Cursor, Çin Menşeli Yapay Zekâ Modellerini Jeopolitik Riskler Nedeniyle Terk Etmeyi Planlıyor"
 description: "ABD Temsilciler Meclisi'nin raporuna göre, yazılım geliştirme platformu Cursor, güvenlik endişeleri nedeniyle Çin merkezli yapay zekâ modellerini sisteminden çıkarmayı değerlendiriyor."
 category: dunya
 date: 2026-11-21T17:50:54.453Z

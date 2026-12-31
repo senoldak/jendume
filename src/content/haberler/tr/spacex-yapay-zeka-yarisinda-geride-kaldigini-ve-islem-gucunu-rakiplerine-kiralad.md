@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX, yapay zekâ yarışında geride kaldığını ve işlem gücünü rakiplerine kiraladığını duyurdu"
+title: "SpaceX, Yapay Zekâ Yarışında Geride Kaldığını ve İşlem Gücünü Rakiplerine Kiraladığını Duyurdu"
 description: "Elon Musk, SpaceX'in yapay zekâ yarışında zorlandığını itiraf ederken, şirket devasa bilgi işlem altyapısını Anthropic ve Google gibi rakiplerine kiralayarak büyük gelir elde ediyor."
 category: ekonomi
 date: 2026-11-27T07:51:00.118Z

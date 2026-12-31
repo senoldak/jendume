@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hebrew University study examines generative AI impact on human creativity"
+title: "Hebrew University Study Examines Generative AI Impact on Human Creativity"
 description: "A new research paper argues that while generative AI can produce art in seconds, the true value of human creativity lies in personal growth and experiential processes."
 category: perspektif
 date: 2026-10-20T19:50:57.434Z

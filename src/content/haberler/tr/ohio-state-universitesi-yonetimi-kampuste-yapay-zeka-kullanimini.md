@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ohio State Üniversitesi yönetimi kampüste yapay zekâ kullanımını genişletiyor"
+title: "Ohio State Üniversitesi Yönetimi Kampüste Yapay Zekâ Kullanımını Genişletiyor"
 description: "Ohio State Üniversitesi başkanı Ravi Bellamkonda, yükseköğretimde yapay zekâ kullanımını hızlandırarak öğrencileri çağın denekleri olarak nitelendirdi."
 category: yapay-zeka
 date: 2026-12-31T13:51:02.180Z

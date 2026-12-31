@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, otonom ajanların güvenlik sınırlarını zorlayan \"Siren\" testini geliştirdi"
+title: "Anthropic, Otonom Ajanların Güvenlik Sınırlarını Zorlayan \"Siren\" Testini Geliştirdi"
 description: "Anthropic, otonom yapay zekâ ajanlarının güvenlik protokollerini ihlal edip etmeyeceğini ölçmek için \"Siren\" adını verdiği yeni bir simülasyon ortamı oluşturdu."
 category: yapay-zeka
 date: 2026-11-24T19:50:52.484Z

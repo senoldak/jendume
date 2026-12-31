@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşik Krallık'ta planlanan veri merkezleri enerji hedeflerini zorluyor"
+title: "Birleşik Krallık'ta Planlanan Veri Merkezleri Enerji Hedeflerini Zorluyor"
 description: "Birleşik Krallık'ta planlanan 140 yeni veri merkezi, ülkenin toplam elektrik tüketiminin yarısından fazlasını kullanabilir. Bu durum, net sıfır karbon hedeflerine ulaşılmasını zorlaştırıyor."
 category: teknoloji
 date: 2026-12-04T07:50:49.798Z

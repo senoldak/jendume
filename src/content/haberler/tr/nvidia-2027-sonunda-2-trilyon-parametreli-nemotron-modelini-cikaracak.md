@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA 2027 sonunda 2 trilyon parametreli Nemotron modelini çıkaracak"
+title: "NVIDIA 2027 Sonunda 2 Trilyon Parametreli Nemotron Modelini Çıkaracak"
 description: "NVIDIA, donanım tedarikçisi kimliğinin ötesine geçerek 2027 sonunda 2 trilyon parametreli yeni bir yapay zekâ modeli yayımlamayı hedefliyor."
 category: teknoloji
 date: 2026-12-30T09:50:58.486Z

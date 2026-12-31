@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "F-22 Raptor pilot issues tactical commands to unmanned YFQ-44A aircraft"
+title: "F-22 Raptor Pilot Issues Tactical Commands to Unmanned YFQ-44A Aircraft"
 description: "The US Air Force announced that an F-22 Raptor pilot transmitted tactical instructions to an unmanned YFQ-44A combat aircraft during flight."
 category: teknoloji
 date: 2026-10-20T21:50:54.756Z

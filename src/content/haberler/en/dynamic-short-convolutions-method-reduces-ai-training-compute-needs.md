@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dynamic short convolutions method reduces AI training compute needs"
+title: "Dynamic Short Convolutions Method Reduces AI Training Compute Needs"
 description: "Researchers have introduced a new method that can reduce the computing power required to train AI language models by up to 37 percent."
 category: bilim
 date: 2026-12-07T17:50:55.792Z

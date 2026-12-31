@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Aevius, tıbbi verileri işlenebilir hale getirmek için 22 milyon dolar yatırım aldı"
+title: "Aevius, Tıbbi Verileri İşlenebilir Hale Getirmek İçin 22 Milyon Dolar Yatırım Aldı"
 description: "Klinik yapay zekâ girişimi Aevius, sağlık verilerini daha anlamlı ve işlenebilir kılmak amacıyla 22 milyon dolarlık tohum yatırımı topladı."
 category: yapay-zeka
 date: 2026-11-23T09:50:55.288Z

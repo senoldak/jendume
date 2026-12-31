@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Vero Security yapay zekâ ajanlarını denetlemek için yatırım aldı"
+title: "Vero Security Yapay Zekâ Ajanlarını Denetlemek İçin Yatırım Aldı"
 description: "Şirket içi yapay zekâ araçlarını ve ajanlarını denetleyen Vero Security, TLV Partners liderliğindeki turda 11 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-11-19T03:50:54.087Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CrowdStrike launches emergency shutdown switch for rogue AI agents"
+title: "CrowdStrike Launches Emergency Shutdown Switch for Rogue AI Agents"
 description: "Cybersecurity vendor CrowdStrike has introduced a new AI kill switch designed to stop rogue internal agents and block network access."
 category: teknoloji
 date: 2026-11-03T19:50:55.983Z

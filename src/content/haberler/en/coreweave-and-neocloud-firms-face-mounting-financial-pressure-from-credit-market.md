@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave and neocloud firms face mounting financial pressure from credit markets"
+title: "CoreWeave and Neocloud Firms Face Mounting Financial Pressure from Credit Markets"
 description: "Companies providing AI infrastructure are facing increased investor skepticism due to heavy debt loads and shifting market conditions."
 category: ekonomi
 date: 2026-11-09T13:50:55.991Z

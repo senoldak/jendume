@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Micro1, otonom ajan platformu OpenHands'i 100 milyon doların üzerinde satın aldı"
+title: "Micro1, Otonom Ajan Platformu OpenHands'i 100 Milyon Doların Üzerinde Satın Aldı"
 description: "Yapay zekâ eğitim verisi sağlayıcısı Micro1, otonom ajan yönetimi platformu OpenHands'i 100 milyon doları aşan bir bedelle bünyesine kattı."
 category: ekonomi
 date: 2026-12-22T03:51:10.132Z

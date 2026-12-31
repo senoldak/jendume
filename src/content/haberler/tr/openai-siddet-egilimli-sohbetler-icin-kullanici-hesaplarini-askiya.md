@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI şiddet eğilimli sohbetler için kullanıcı hesaplarını askıya alacak"
+title: "OpenAI Şiddet Eğilimli Sohbetler İçin Kullanıcı Hesaplarını Askıya Alacak"
 description: "OpenAI, kullanıcıların şiddet konularına aşırı odaklanması durumunda uyarı verecek, sohbetleri sonlandıracak ve hesapları geçici olarak askıya alacak yeni önlemleri devreye sokuyor."
 category: yapay-zeka
 date: 2026-12-10T21:50:56.718Z

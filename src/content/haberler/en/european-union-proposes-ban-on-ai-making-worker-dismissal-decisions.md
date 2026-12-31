@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European Union proposes ban on AI making worker dismissal decisions"
+title: "European Union Proposes Ban on AI Making Worker Dismissal Decisions"
 description: "The European Union has proposed new rules to bar artificial intelligence from firing workers and to establish a bloc-wide right to disconnect."
 category: dunya
 date: 2026-12-15T19:50:54.813Z

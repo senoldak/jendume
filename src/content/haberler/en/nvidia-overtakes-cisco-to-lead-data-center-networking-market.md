@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia overtakes Cisco to lead data center networking market"
+title: "Nvidia Overtakes Cisco to Lead Data Center Networking Market"
 description: "Transforming into an artificial intelligence powerhouse, Nvidia has captured global leadership in the data center networking market."
 category: teknoloji
 date: 2026-10-31T09:51:46.959Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Diraq secures 38 million dollar US award for silicon quantum chips"
+title: "Diraq Secures 38 Million Dollar US Award for Silicon Quantum Chips"
 description: "Quantum computing company Diraq has finalized its award of up to 38 million dollars from the US Commerce Department under the CHIPS program."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

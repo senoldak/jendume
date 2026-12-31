@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "G20 leaders urge tech CEOs to deliver cyber-attack solutions"
+title: "G20 Leaders Urge Tech CEOs to Deliver Cyber-Attack Solutions"
 description: "World leaders met with top tech executives ahead of the G20 summit in Miami to demand solutions against AI-supercharged cyber-attacks."
 category: dunya
 date: 2026-12-14T03:50:52.618Z

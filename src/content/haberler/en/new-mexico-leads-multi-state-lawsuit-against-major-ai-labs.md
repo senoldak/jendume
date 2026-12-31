@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New Mexico leads multi-state lawsuit against major AI labs"
+title: "New Mexico Leads Multi-State Lawsuit Against Major AI Labs"
 description: "Attorneys general from New Mexico, Rhode Island, Kentucky, and New Hampshire filed a lawsuit against leading AI companies over public safety risks."
 category: dunya
 date: 2026-12-16T21:50:56.795Z

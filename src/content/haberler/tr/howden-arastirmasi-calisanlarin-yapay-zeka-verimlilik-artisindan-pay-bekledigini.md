@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Howden araştırması çalışanların yapay zekâ verimlilik artışından pay beklediğini ortaya koydu"
+title: "Howden Araştırması Çalışanların Yapay Zekâ Verimlilik Artışından Pay Beklediğini Ortaya Koydu"
 description: "İngiltere'deki çalışanlar, yapay zekâ sayesinde elde edilen verimlilik kazançlarının kendileriyle paylaşılması durumunda bu teknolojiyi kullanmaya sıcak bakıyor."
 category: ekonomi
 date: 2026-11-13T11:50:51.330Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alphabet discloses multi-billion dollar commitments for data centers and energy infrastructure"
+title: "Alphabet Discloses Multi-Billion Dollar Commitments for Data Centers and Energy Infrastructure"
 description: "Alphabet has detailed long-term investment plans for data centers and AI infrastructure. The company also issued a formal warning regarding the potential for autonomous agents to act outside their intended scope."
 category: ekonomi
 date: 2026-10-29T17:52:11.586Z

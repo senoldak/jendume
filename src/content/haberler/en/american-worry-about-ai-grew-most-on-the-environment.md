@@ -10,7 +10,7 @@ dizi:
   sira: 1
   toplam: 4
 uretim: yazi-isleri
-title: "American worry about AI grew most on the environment"
+title: "American Worry About AI Grew Most on the Environment"
 description: "The share of Americans who think AI will harm the environment rose from 25% to 52% in two years, according to Pew Research Center's December 2026 report."
 category: "yapay-zeka"
 why_matters: "Negative expectations rose in nearly every area, but not by the same amount. Going area by area shows where worry picked up speed, where it was already high and where positive expectations still outweigh negative ones."
@@ -29,7 +29,7 @@ That makes it hard to speak of a single worry about AI: the same technology rais
 ![Scatter chart: Negative expectations rose most on the environment: Starting negative share: Environment: 25%, School education: 34%, Arts: 39%, Economy: 31%, Relationships: 47%, Jobs: 36%, Medical care: 19%, News: 51%; Rise in points: Environment: 27 percentage points, School education: 17 percentage points, Arts: 13 percentage points, Economy: 13 percentage points, Relationships: 9 percentage points, Jobs: 8 percentage points, Medical care: 6 percentage points, News: 3 percentage points.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-6.svg)
 *Share of US adults expecting a negative impact (%) and its rise, 2024–2026 (points). Source: Pew Research Center.*
 
-## The environment climbed from near the bottom of the list
+## The Environment Climbed from near the Bottom of the List
 
 Medical care was the only area seen less negatively than the environment in 2024. More people expected a negative impact on the economy, school education and the way people do their jobs than on the environment. By October 2026 the economy and jobs had fallen behind the environment. School education, at 51%, is very close to it, and arts and entertainment is level with it.
 
@@ -40,7 +40,7 @@ Among the areas covered here, news had the highest negative share in 2024, at 51
 ![Rank chart: The environment moved up the ranking of negative expectations: Relationships: 47% in 2024, 56% in 2026; News: 51% in 2024, 54% in 2026; Environment: 25% in 2024, 52% in 2026; School education: 34% in 2024, 51% in 2026; Economy: 31% in 2024, 44% in 2026; Medical care: 19% in 2024, 25% in 2026.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-7.svg)
 *Rank among the areas shown, by share of US adults expecting a negative impact. Source: Pew Research Center.*
 
-## Most of the rise on the environment came from very negative answers
+## Most of the Rise on the Environment Came from Very Negative Answers
 
 Pew's negative share combines the very negative and somewhat negative answers. On the environment, the real movement is in the first. The share expecting a very negative impact was 11% in 2024 and 32% in 2026. In none of the areas in the survey did more people give this answer in 2026 than on the environment; even for personal relationships, where the total negative share is highest, the figure is 27%.
 
@@ -51,7 +51,7 @@ Published shares do not show who moved from which answer to which, so it cannot 
 ![Table: Negative expectations on the environment passed half of all answers: in 2024: Negative: 25%, Equal: 25%, Positive: 20%, Not sure: 30%; in 2026: Negative: 52%, Equal: 17%, Positive: 13%, Not sure: 17%.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-8.svg)
 *Answers from US adults on the impact of AI on the environment, percent. Source: Pew Research Center.*
 
-## Negative views of school education also reached the halfway mark
+## Negative Views of School Education Also Reached the Halfway Mark
 
 School education, from kindergarten to the end of high school, saw the second-largest rise: the share expecting a negative impact was 34% in 2024 and reached 51% in 2026. As on the environment, the harsher answer gained ground, with the very negative share up 11 points. The two areas are moving in the same direction, but both the total negative share and the harshest answer grew faster on the environment.
 
@@ -63,7 +63,7 @@ Harsh and moderate answers are more evenly spread on the economy question. The v
 
 How people do their jobs has the same negative share in 2026 as the economy, 44%, but the rise is smaller: 8 points. This is also the area where people are least undecided, with only 8% not sure. Pew's question measures expectations about how work will be done; matters such as [youth employment](/en/news/ai-and-youth-jobs-the-share-can-fall-while-the-headcount-holds/), which concern who will have the work, fall outside it.
 
-## Worry about relationships and news was high from the start
+## Worry About Relationships and News Was High from the Start
 
 Personal relationships have the highest negative share, while the environment has the largest rise. The share who think AI will negatively affect relationships between people was 47% in 2024 and 56% in 2026. Only 7% expect a positive impact, and no area in the survey has a lower figure. The not sure share, at 16%, is close to the one for the environment.
 
@@ -72,7 +72,7 @@ For the news people get, the picture is steadier. The share expecting a negative
 ![Heat map: The very negative answer drew its largest share on the environment: Environment: Positive: 13%, Very negative: 32%, Not sure: 17%; Relationships: Positive: 7%, Very negative: 27%, Not sure: 16%; News: Positive: 10%, Very negative: 29%, Not sure: 12%; School education: Positive: 17%, Very negative: 27%, Not sure: 12%; Medical care: Positive: 40%, Very negative: 12%, Not sure: 10%.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-9.svg)
 *Answer shares among US adults in the areas shown, 2026, percent. Source: Pew Research Center.*
 
-## Positive expectations still lead in medical care
+## Positive Expectations Still Lead in Medical Care
 
 People expecting a positive impact on medical care are 15 points ahead of those expecting a negative one in 2026. Some 40% of adults think AI will have a positive impact in this area, and 25% a negative one. In no other area in the survey do positive answers exceed negative ones; even for jobs, which have the second-highest positive share, the figure is 21%.
 
@@ -85,7 +85,7 @@ Medical care is therefore not outside the general trend, but it stands at a diff
 ![Slope chart: Positive expectations still outnumber negative ones on medical care: in 2024: Positive: 44%, Negative: 19%; in 2026: Positive: 40%, Negative: 25%.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-10.svg)
 *US adults expecting AI to have a positive or negative impact on medical care, percent. Source: Pew Research Center.*
 
-## A data center survey points the same way but does not show why
+## A Data Center Survey Points the Same Way but Does Not Show Why
 
 Pew's report does not explain why worry about the environment rose. It says only where the rise is concentrated: according to Pew, young adults are driving the increase in environmental and education concerns.
 
@@ -93,7 +93,7 @@ Another Pew study, carried out in 2026, looked at data centers. The share saying
 
 These two results can be set side by side, but they cannot be added together. The questions differ, the surveys are separate and the comparisons cover different lengths of time: the data center comparison stays within a single year, while the AI comparison goes back to 2024. The data center survey completed in August 2026 had 10,548 respondents, and the AI survey's sample is smaller. Nor is there any finding that views of data centers changed views of AI.
 
-## Answers about expectations are not evidence of harm
+## Answers About Expectations Are Not Evidence of Harm
 
 A larger share expecting a negative impact on the environment does not show that the harm AI does to the environment grew by the same amount. The survey takes no environmental measurement; it asks people what they expect over the next twenty years. What counts as a “negative impact” is also left to the respondent.
 
@@ -101,7 +101,7 @@ Small differences between areas should not be given too much meaning. Personal r
 
 Two surveys give a starting point and an end point; they do not show whether views shifted steadily or in jumps during the months between. The rise on the environment is large despite that uncertainty, but only asking the same question again can show how much of it lasts. How differently younger and older people see the impact of AI is the subject of the next chapter.
 
-## How we read it
+## How We Read It
 
 Our source is the report on how Americans view AI that Pew Research Center published in December 2026. The main finding comes from p. 3, the survey method from p. 15 and the detailed breakdown of answers from the tables on pp. 24–25. We took the shares for each area in 2024 and in 2026 from the chart on the web page of the report. Two of the areas in the report are left out of the text and charts because they fall outside the site's topic guidelines; Pew does not find the change in one of them statistically significant. Our comparisons across the areas in the survey also hold when these two are counted.
 

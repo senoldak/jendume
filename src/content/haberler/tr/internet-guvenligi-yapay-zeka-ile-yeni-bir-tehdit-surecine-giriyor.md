@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İnternet güvenliği yapay zekâ ile yeni bir tehdit sürecine giriyor"
+title: "İnternet Güvenliği Yapay Zekâ ile Yeni Bir Tehdit Sürecine Giriyor"
 description: "Yapay zekâ, yazılımlardaki gizli açıkları hızla keşfederek dijital altyapıyı zorluyor; ABD Ulusal Güvenlik Ajansı (NSA) ise kurumları savunmalarını güçlendirmeye çağırıyor."
 category: teknoloji
 date: 2026-12-04T17:51:03.442Z

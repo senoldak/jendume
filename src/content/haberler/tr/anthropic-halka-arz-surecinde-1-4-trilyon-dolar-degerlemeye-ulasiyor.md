@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz sürecinde 1,4 trilyon dolar değerlemeye ulaşıyor"
+title: "Anthropic Halka Arz Sürecinde 1,4 Trilyon Dolar Değerlemeye Ulaşıyor"
 description: "Yapay zekâ şirketi Anthropic, halka arz ile piyasaya giriş yapmaya hazırlanıyor. Şirket, 1,4 trilyon dolarlık değerleme hedefiyle yatırımcıların karşısına çıkıyor."
 category: ekonomi
 date: 2026-11-18T11:50:50.424Z

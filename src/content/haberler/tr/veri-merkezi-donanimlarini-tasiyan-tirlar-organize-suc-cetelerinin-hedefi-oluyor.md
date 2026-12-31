@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezi donanımlarını taşıyan tırlar organize suç çetelerinin hedefi oluyor"
+title: "Veri Merkezi Donanımlarını Taşıyan Tırlar Organize Suç Çetelerinin Hedefi Oluyor"
 description: "Yapay zekâ veri merkezlerinin inşasında kullanılan milyonlarca dolar değerindeki sunucu ve donanım sevkiyatları organize suç çetelerinin hedefi oluyor."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

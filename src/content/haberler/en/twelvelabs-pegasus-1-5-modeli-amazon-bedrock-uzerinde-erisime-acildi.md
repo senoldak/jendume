@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TwelveLabs Pegasus 1.5 model is now available on Amazon Bedrock"
+title: "TwelveLabs Pegasus 1.5 Model Is Now Available on Amazon Bedrock"
 description: "TwelveLabs has released its video language model, Pegasus 1.5, on the Amazon Bedrock platform to enhance long-form video analysis and structured data extraction."
 category: teknoloji
 date: 2026-10-19T17:50:57.903Z

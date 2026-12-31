@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Güneş paneli temizleme robotları yapay zekâ ile daha iyi yön buluyor"
+title: "Güneş Paneli Temizleme Robotları Yapay Zekâ ile Daha İyi Yön Buluyor"
 description: "Araştırmacılar, kirli güneş panellerinde kameralarla yön bulan robotların yapay zekâ modellerini geliştirmek için yeni bir veri seti oluşturdu."
 category: teknoloji
 date: 2026-10-17T09:50:58.218Z

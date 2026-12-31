@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Llama.cpp and ggml v1.0.0 introduce API stability rules for local AI tools"
+title: "Llama.cpp and Ggml v1.0.0 Introduce API Stability Rules for Local AI Tools"
 description: "The local AI inference project llama.cpp and the ggml tensor library have reached v1.0.0, establishing a formal compatibility contract for downstream developers across various hardware platforms."
 category: teknoloji
 date: 2026-11-13T15:50:53.241Z

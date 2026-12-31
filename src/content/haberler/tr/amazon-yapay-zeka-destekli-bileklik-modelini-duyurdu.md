@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon yapay zekâ destekli bileklik modelini duyurdu"
+title: "Amazon Yapay Zekâ Destekli Bileklik Modelini Duyurdu"
 description: "Amazon ve diğer teknoloji şirketleri, konuşmaları kaydeden ve özetleyen yapay zekâ destekli giyilebilir cihazlar geliştiriyor. Bu durum mahremiyet endişelerini ve toplumsal alışkanlıkların nasıl değişeceği sorusunu beraberinde getiriyor."
 category: teknoloji
 date: 2026-11-03T11:50:58.091Z

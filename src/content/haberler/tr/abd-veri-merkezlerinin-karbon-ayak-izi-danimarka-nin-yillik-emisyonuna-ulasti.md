@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD veri merkezlerinin karbon ayak izi Danimarka'nın yıllık emisyonuna ulaştı"
+title: "ABD Veri Merkezlerinin Karbon Ayak İzi Danimarka'nın Yıllık Emisyonuna Ulaştı"
 description: "Harvard öncülüğünde yapılan yeni bir araştırma, ABD'deki büyük veri merkezlerinin enerji tüketiminin ve karbon salınımının çevresel maliyetini gözler önüne seriyor."
 category: perspektif
 date: 2026-11-17T07:50:49.574Z

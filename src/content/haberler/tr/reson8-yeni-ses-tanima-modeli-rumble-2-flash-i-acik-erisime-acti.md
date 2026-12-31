@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Reson8 yeni ses tanıma modeli Rumble-2-Flash'ı açık erişime açtı"
+title: "Reson8 Yeni Ses Tanıma Modeli Rumble-2-Flash'ı Açık Erişime Açtı"
 description: "Amsterdam merkezli girişim Reson8, 40'tan fazla dili destekleyen yeni ses tanıma modelini açık ağırlıklarla ücretsiz olarak kullanıma sundu."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

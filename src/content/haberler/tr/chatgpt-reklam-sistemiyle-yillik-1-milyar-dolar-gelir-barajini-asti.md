@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT reklam sistemiyle yıllık 1 milyar dolar gelir barajını aştı"
+title: "ChatGPT Reklam Sistemiyle Yıllık 1 Milyar Dolar Gelir Barajını Aştı"
 description: "OpenAI, sohbet tabanlı reklamcılık altyapısını devreye alarak kısa sürede büyük bir ticari başarıya ulaştı."
 category: ekonomi
 date: 2026-12-07T19:50:54.691Z

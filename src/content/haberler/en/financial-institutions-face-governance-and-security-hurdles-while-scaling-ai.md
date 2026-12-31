@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Financial institutions face governance and security hurdles while scaling AI"
+title: "Financial Institutions Face Governance and Security Hurdles While Scaling AI"
 description: "Banks and insurance firms are moving AI from pilot phases to production, but struggle to meet strict security and compliance standards."
 category: ekonomi
 date: 2026-11-11T03:50:50.939Z

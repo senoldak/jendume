@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşmiş Milletler konferansında otonom silahlar için yasal kurallar engelleniyor"
+title: "Birleşmiş Milletler Konferansında Otonom Silahlar İçin Yasal Kurallar Engelleniyor"
 description: "Rusya ve ABD, Cenevre'de düzenlenecek Birleşmiş Milletler konferansında yapay zekâ destekli otonom silahlar için bağlayıcı kuralların müzakere edilmesini engellemeye hazırlanıyor."
 category: dunya
 date: 2026-11-06T11:50:53.114Z

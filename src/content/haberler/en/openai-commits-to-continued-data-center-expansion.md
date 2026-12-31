@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI commits to continued data center expansion"
+title: "OpenAI Commits to Continued Data Center Expansion"
 description: "OpenAI has reaffirmed its commitment to expanding data center infrastructure despite clear signals from elections that voters oppose such projects."
 category: dunya
 date: 2026-11-07T17:50:51.988Z

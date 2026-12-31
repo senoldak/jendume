@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX yapay zekâ çipleri için 40 milyar dolarlık finansman sağladı · 26 Ekim, öğle"
+title: "SpaceX Yapay Zekâ Çipleri İçin 40 Milyar Dolarlık Finansman Sağladı · 26 Ekim, Öğle"
 description: "Elon Musk'ın SpaceX için sağladığı devasa finansman ve Tsinghua Üniversitesi'nin yeni önbellek sistemi yapay zekâ dünyasında dengeleri değiştiriyor."
 category: ekonomi
 date: 2026-10-26T15:51:37.096Z

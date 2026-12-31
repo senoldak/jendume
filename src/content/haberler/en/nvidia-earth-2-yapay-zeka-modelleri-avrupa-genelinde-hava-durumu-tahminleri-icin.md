@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA Earth-2 open AI models deployed across Europe for advanced weather and climate prediction"
+title: "NVIDIA Earth-2 Open AI Models Deployed Across Europe for Advanced Weather and Climate Prediction"
 description: "Organizations and researchers across Europe are deploying NVIDIA Earth-2 open AI models to power real-time weather forecasts and regional climate predictions."
 category: bilim
 date: 2026-10-22T05:50:54.282Z

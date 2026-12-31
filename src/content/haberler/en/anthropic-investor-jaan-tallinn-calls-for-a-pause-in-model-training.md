@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic investor Jaan Tallinn calls for a pause in model training"
+title: "Anthropic Investor Jaan Tallinn Calls for a Pause in Model Training"
 description: "Early Anthropic investor Jaan Tallinn warns of existential risks, urging a halt to training, while the company prepares to join the Nasdaq-100 index."
 category: yapay-zeka
 date: 2026-12-06T15:50:49.140Z

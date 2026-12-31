@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Leopold Aschenbrenner fonunda %65 kayıp yaşandığını duyurdu"
+title: "Leopold Aschenbrenner Fonunda %65 Kayıp Yaşandığını Duyurdu"
 description: "Situational Awareness fonunun kurucusu Leopold Aschenbrenner, üçüncü çeyrekte %65 kayıp yaşadıklarını ancak yıla genelinde artışta olduklarını açıkladı."
 category: ekonomi
 date: 2026-11-30T21:50:50.425Z

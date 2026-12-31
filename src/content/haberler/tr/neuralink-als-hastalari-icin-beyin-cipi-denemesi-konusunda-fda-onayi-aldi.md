@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Neuralink ALS hastaları için beyin çipi denemesi konusunda FDA onayı aldı"
+title: "Neuralink ALS Hastaları İçin Beyin Çipi Denemesi Konusunda FDA Onayı Aldı"
 description: "Neuralink, felçli hastaların dijital cihazları yalnızca düşünce gücüyle kontrol etmesini sağlayan LINK sistemi için ABD Gıda ve İlaç Dairesi'nden onay aldı."
 category: bilim
 date: 2026-11-26T07:50:49.479Z

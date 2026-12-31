@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal yapay zekâ ajanları için yeni yönetim katmanı"
+title: "Kurumsal Yapay Zekâ Ajanları İçin Yeni Yönetim Katmanı"
 description: "Deliverance AI ve HPE iş birliği, şirketlerin otonom ajanları kendi veri merkezlerinde güvenle yönetmesini sağlayan yeni bir sistem sunuyor."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Palo Alto Networks acquires cybersecurity startup Terra Security"
+title: "Palo Alto Networks Acquires Cybersecurity Startup Terra Security"
 description: "Cybersecurity giant Palo Alto Networks is acquiring Israeli startup Terra Security to bolster defenses against AI-powered cyber threats."
 category: teknoloji
 date: 2026-12-24T03:51:08.407Z

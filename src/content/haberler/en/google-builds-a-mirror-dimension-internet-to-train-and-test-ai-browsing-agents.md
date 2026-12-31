@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google builds a Mirror Dimension internet to train and test AI browsing agents"
+title: "Google Builds a Mirror Dimension Internet to Train and Test AI Browsing Agents"
 description: "Google has developed a massive, controlled simulation environment to safely train and test AI browsing agents operating within the Chrome browser."
 category: teknoloji
 date: 2026-11-19T17:50:54.109Z

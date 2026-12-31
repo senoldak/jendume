@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere veri merkezi yatırımlarında yerel kalkınma şartı arıyor"
+title: "İngiltere Veri Merkezi Yatırımlarında Yerel Kalkınma Şartı Arıyor"
 description: "İngiltere hükümeti, yapay zekâ altyapısı için kritik olan veri merkezlerinin inşasını desteklerken, bu tesislerin yerel ekonomiye somut katkı sağlamasını zorunlu kılıyor."
 category: ekonomi
 date: 2026-11-09T11:50:51.003Z

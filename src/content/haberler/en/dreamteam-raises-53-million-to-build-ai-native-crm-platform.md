@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dreamteam raises $53 million to build AI-native CRM platform"
+title: "Dreamteam Raises $53 Million to Build AI-Native CRM Platform"
 description: "Founded by former Freshworks executives, Dreamteam secured $53 million in funding to replace traditional manual CRM data entry with autonomous AI teammates."
 category: ekonomi
 date: 2026-11-16T18:50:58.163Z

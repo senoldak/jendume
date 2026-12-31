@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Spotify positions itself as the music service of choice for AI agents"
+title: "Spotify Positions Itself as the Music Service of Choice for AI Agents"
 description: "Spotify reported reaching 788 million monthly active users in the third quarter while outlining its strategy to thrive in the era of AI agents by integrating with conversational assistants."
 category: teknoloji
 date: 2026-10-22T15:51:01.964Z

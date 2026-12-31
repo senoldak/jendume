@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta introduces Muse personal artificial intelligence agent for daily tasks"
+title: "Meta Introduces Muse Personal Artificial Intelligence Agent for Daily Tasks"
 description: "Meta has launched a new personal AI agent named Muse to handle daily tasks, while psychologists warn that over-reliance on artificial intelligence can lead to cognitive offloading and mental atrophy."
 category: perspektif
 date: 2026-10-31T09:51:46.959Z

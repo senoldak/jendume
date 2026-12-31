@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SuperDial raises $38.5 million to automate healthcare administrative workflows"
+title: "SuperDial Raises $38.5 Million to Automate Healthcare Administrative Workflows"
 description: "The AI startup, focused on streamlining communication between healthcare providers and insurers, has secured new funding to scale its agentic platform."
 category: yapay-zeka
 date: 2026-12-16T13:50:52.356Z

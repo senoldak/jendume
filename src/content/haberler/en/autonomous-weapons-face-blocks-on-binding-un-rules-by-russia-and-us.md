@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous weapons face blocks on binding UN rules by Russia and US"
+title: "Autonomous Weapons Face Blocks on Binding UN Rules by Russia and US"
 description: "Russia and the US are moving to block proposals for legally binding rules on AI-powered autonomous weapons ahead of a United Nations review conference in Geneva."
 category: dunya
 date: 2026-11-06T11:50:53.114Z

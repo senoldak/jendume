@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Salesforce yapay zekâ ajanları için kimlik ve ortak hafıza sistemini duyurdu"
+title: "Salesforce Yapay Zekâ Ajanları İçin Kimlik ve Ortak Hafıza Sistemini Duyurdu"
 description: "Salesforce, kurumsal yapay zekâ altyapısını güçlendirmek amacıyla ajanlara özel kimlik ve ortak hafıza özellikleri getirdiğini açıkladı."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

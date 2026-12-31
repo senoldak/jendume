@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS introduces new open-source tools for AI agent development"
+title: "AWS Introduces New Open-Source Tools for AI Agent Development"
 description: "Amazon Web Services has launched Strands Decider 2B and Strands Box, two open-source projects designed to improve decision-making and execution control for AI agents."
 category: yapay-zeka
 date: 2026-10-17T03:50:54.401Z

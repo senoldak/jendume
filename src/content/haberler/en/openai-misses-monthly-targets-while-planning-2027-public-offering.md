@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI misses monthly targets while planning 2027 public offering"
+title: "OpenAI Misses Monthly Targets While Planning 2027 Public Offering"
 description: "OpenAI missed most of its revenue targets in November while maintaining plans for an initial public offering in the first half of 2027."
 category: ekonomi
 date: 2026-12-12T11:50:51.232Z

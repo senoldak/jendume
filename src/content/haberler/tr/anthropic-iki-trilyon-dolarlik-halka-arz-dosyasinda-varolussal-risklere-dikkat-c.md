@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic iki trilyon dolarlık halka arz dosyasında varoluşsal risklere dikkat çekti"
+title: "Anthropic İki Trilyon Dolarlık Halka Arz Dosyasında Varoluşsal Risklere Dikkat Çekti"
 description: "Yapay zekâ girişimi Anthropic, devasa halka arz dosyasında yapay zekânın insanlık için varoluşsal riskler barındırabileceğini belirtirken, Çin'deki yapay zekâ balonunun patladığı bildiriliyor."
 category: ekonomi
 date: 2026-10-27T17:51:02.057Z

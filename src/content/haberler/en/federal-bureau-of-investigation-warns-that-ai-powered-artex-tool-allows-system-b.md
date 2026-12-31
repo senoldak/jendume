@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Federal Bureau of Investigation warns that AI-powered ARTEX tool allows system breaches in hours"
+title: "Federal Bureau of Investigation Warns That AI-Powered ARTEX Tool Allows System Breaches in Hours"
 description: "The Federal Bureau of Investigation and major tech companies report that the ARTEX AI tool is being used to automate cyberattacks and breach systems in a matter of hours."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Deepgram, sesli yapay zekâ altyapısı Pipecat'in geliştiricisi Daily'yi satın aldı"
+title: "Deepgram, Sesli Yapay Zekâ Altyapısı Pipecat'in Geliştiricisi Daily'yi Satın Aldı"
 description: "Deepgram, açık kaynaklı sesli ajan çerçevesi Pipecat'in geliştiricisi Daily'yi bünyesine katarak sesli yapay zekâ altyapısını güçlendiriyor."
 category: yapay-zeka
 date: 2026-10-29T13:51:56.560Z

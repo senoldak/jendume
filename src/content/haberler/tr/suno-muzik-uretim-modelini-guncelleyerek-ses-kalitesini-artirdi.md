@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Suno, müzik üretim modelini güncelleyerek ses kalitesini artırdı"
+title: "Suno, Müzik Üretim Modelini Güncelleyerek Ses Kalitesini Artırdı"
 description: "Suno, v6.1 modeliyle müzik üretiminde yaşanan boğuk ses sorunlarını giderirken, daha net ses ve gelişmiş düzenleme seçenekleri sunuyor."
 category: yapay-zeka
 date: 2026-12-14T17:50:54.497Z

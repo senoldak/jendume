@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alışveriş ajanları Black Friday döneminde beklenen ilgiyi görmedi"
+title: "Alışveriş Ajanları Black Friday Döneminde Beklenen İlgiyi Görmedi"
 description: "Yapay zekâ destekli alışveriş ajanları, yılın en yoğun alışveriş döneminde toplam işlem hacminin çok küçük bir kısmını oluşturarak beklentilerin altında kaldı."
 category: yapay-zeka
 date: 2026-12-03T21:50:54.475Z

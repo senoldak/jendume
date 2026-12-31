@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı uzman yapay zekâ modelleri ses tanıma ve belgede büyük sistemleri geçiyor"
+title: "Açık Kaynaklı Uzman Yapay Zekâ Modelleri Ses Tanıma ve Belgede Büyük Sistemleri Geçiyor"
 description: "On milyar parametrenin altındaki yedi açık kaynaklı uzman yapay zekâ modeli, ses tanıma ve belge işleme gibi özel görevlerde çok daha büyük sistemlerle rekabet ediyor."
 category: teknoloji
 date: 2026-11-04T13:50:51.290Z

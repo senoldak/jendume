@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google AI Mode reklamlarını genişletirken Alphabet hisseleri düştü"
+title: "Google AI Mode Reklamlarını Genişletirken Alphabet Hisseleri Düştü"
 description: "Google, yapay zekâ tabanlı arama deneyimi AI Mode için reklamları küresel ölçekte genişletiyor; ancak üçüncü çeyrek sonuçlarının beklentileri karşılamaması ve düşük gelir endişeleri Alphabet hisselerinde sert bir düşüşe yol açtı."
 category: ekonomi
 date: 2026-10-30T07:51:38.387Z

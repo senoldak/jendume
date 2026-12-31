@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US Intelligence Director Clayton warns of foreign espionage risks in AI race"
+title: "US Intelligence Director Clayton Warns of Foreign Espionage Risks in AI Race"
 description: "US Director of National Intelligence Jay Clayton stated that both the private sector and the government must remain vigilant against foreign espionage attempts amid the artificial intelligence race."
 category: dunya
 date: 2026-10-16T23:20:56.430Z

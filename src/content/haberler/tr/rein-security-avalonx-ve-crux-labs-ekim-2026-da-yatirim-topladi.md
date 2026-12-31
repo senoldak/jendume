@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Rein Security, AvalonX ve Crux Labs Ekim 2026'da yatırım topladı"
+title: "Rein Security, AvalonX ve Crux Labs Ekim 2026'da Yatırım Topladı"
 description: "Yapay zekâ ajanlarının güvenliğini sağlamak amacıyla kurulan üç girişim, Ekim 2026'da toplam 41 milyon dolara kadar yatırım duyurdu."
 category: ekonomi
 date: 2026-11-02T07:50:58.393Z

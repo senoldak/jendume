@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "nufus-projeksiyon-yelpazesi"
 uretim: yazi-isleri
-title: "UN population projections put the low and high scenarios 7.41 billion people apart in 2100"
+title: "UN Population Projections Put the Low and High Scenarios 7.41 Billion People Apart in 2100"
 description: "In the medium scenario world population is 10.18 billion in 2100; the low scenario shows 6.99 billion and the high scenario 14.40 billion. The same gap was 1.45 billion in 2050."
 category: dunya
 why_matters: "Population projections usually travel as a single number. Looking at the range the institution itself publishes shows how firm or how loose that number is."
@@ -21,7 +21,7 @@ That usually travels as a single number: in the medium scenario world population
 
 This article follows that gap through time. It begins in 2023, reaches the middle of the century, passes the peak in 2084 and ends in 2100. We make no population forecast of our own. We place the three UN scenarios and one probability interval from the institution side by side, and we calculate how wide the range is, where it opens up and how it changes once we look at individual countries.
 
-## One starting point, three paths
+## One Starting Point, Three Paths
 
 Each country and region gets three main scenarios from the UN: low, medium and high. In the data file, values until 2023 are the institution's estimates and values since 2024 are projections. For the world the estimate is 8.09 billion people in 2023. In 2024 the projection shows 8.16 billion. After this point the three paths part.
 
@@ -29,7 +29,7 @@ Assumptions behind the scenarios are not covered here, and no judgement is passe
 
 Separation starts slowly. In 2030 the low scenario shows 8.46 billion people and the high scenario 8.68 billion. In 2040 the figures are 8.78 billion and 9.57 billion. The band between the two scenarios is widening, but against the size of the numbers it is still narrow; both lie above the estimate in 2023, which is 8.09 billion.
 
-## At mid-century the range opens by more than a billion
+## At Mid-Century the Range Opens by More than a Billion
 
 At mid-century, in 2050 the low scenario shows 8.94 billion people, the medium scenario 9.66 billion and the high scenario 10.40 billion. The gap between low and high is 1.45 billion people. The medium scenario corresponds to a rise of 19.4% on the estimate in 2023.
 
@@ -40,7 +40,7 @@ A turning point shows in the low scenario. In 2050 the value is 8.94 billion; in
 
 Separation continues in the decades that follow. In 2070 the low scenario is at 8.60 billion people and the high scenario at 11.98 billion. In 2080 the figures are 8.18 billion and 12.77 billion. In 2090 the figures are 7.63 billion and 13.57 billion. The low scenario sinks a little further each decade; the high scenario climbs a little further.
 
-## The peak and the end of the century
+## The Peak and the End of the Century
 
 Medium-scenario world population reaches its highest value, 10.29 billion people, in 2084. In 2100 it eases to 10.18 billion; the medium-scenario value at the end of the century thus stays 25.8% above the estimate in 2023.
 
@@ -53,7 +53,7 @@ Altogether, in 2100 the gap is 7.41 billion people. That is 5.1 times the 1.45 b
 ![Key figure: World population in 2100: the medium scenario lies between the low and the high scenario: Medium scenario: Medium scenario: 10.2 billion people; Comparison: Medium scenario: 10.2 billion people, Low scenario: 7.0 billion people, High scenario: 14.4 billion people.](/grafik/nufus-projeksiyon-yelpazesi/graf-6.svg)
 *World population, UN projection, in 2100. Source: United Nations, Department of Economic and Social Affairs, Population Division.*
 
-## The gap as a share of the medium scenario, by country
+## The Gap as a Share of the Medium Scenario, by Country
 
 Worldwide the gap of 7.41 billion equals 72.8% of the medium-scenario population. For individual countries the ratio changes.
 
@@ -66,7 +66,7 @@ Among the countries shown the absolute gap has its highest value in India, and t
 ![Column chart: Among the countries shown, the scenario gap relative to the medium scenario is largest in China and smallest in the United States: Gap / medium: China: 86.6%, South Korea: 84.5%, Türkiye: 81.2%, India: 80.1%, World: 72.8%, Nigeria: 68.1%, France: 64.8%, United States: 61.5%.](/grafik/nufus-projeksiyon-yelpazesi/graf-7.svg)
 *High minus low scenario in 2100 as a share of the medium-scenario population, per cent. Source: United Nations, Department of Economic and Social Affairs, Population Division.*
 
-## Countries where the direction depends on the scenario
+## Countries Where the Direction Depends on the Scenario
 
 If we read the three scenarios against the estimate in 2023, in some countries even the sign of the change varies from scenario to scenario. In France the low scenario shows a 26.2% decrease, the medium scenario a 3.1% increase and the high scenario a 40.6% increase. In India the figures are a 31.1% decrease, a 4.7% increase and a 52.8% increase. In the United States they are a 10.5% decrease, a 22.7% increase and a 64.9% increase.
 
@@ -76,7 +76,7 @@ Elsewhere all three scenarios point the same way. In Japan all three show a decr
 
 This comparison shows in which countries the question of direction stays inside the range. It does not say which scenario will come about.
 
-## Three paths for Türkiye
+## Three Paths for Türkiye
 
 Türkiye's estimate is 87.27 million people in 2023. In the UN projection of July 2024 the medium scenario rises to 91.26 million in 2050, falls to 88.86 million in 2060 and shows 65.34 million in 2100.
 
@@ -91,7 +91,7 @@ On the chart of the UN projection the three lines start close together in 2030: 
 
 From this data we cannot say what the population of Türkiye will be; we can only show which range the UN publishes.
 
-## A counter-reading: scenario range or probability interval?
+## A Counter-Reading: Scenario Range or Probability Interval?
 
 World totals have a second UN product: a probability interval. In the same data file the 80% interval in 2100 has a lower bound of 9.41 billion and an upper bound of 11.03 billion people. The difference is 1.63 billion. The gap of 7.41 billion between the low and high scenarios is 4.5 times the width of this interval.
 
@@ -99,7 +99,7 @@ The two products differ: one is published as scenarios, the other as a probabili
 
 Only the medium scenario has its peak in 2084. The institution puts the probability of a peak within this century at 80%.
 
-## Uncertainty and measurement limits
+## Uncertainty and Measurement Limits
 
 Projections can also be compared with an earlier projection. The UN's summary states that the population expected in 2100 is 6%, or about 700 million people, smaller than in the projections published in 2013. The line between estimate and projection is not sharp either: values up to the year 2023 can also change from one revision to the next, and the estimates here are those of the revision published in July 2024. The range itself shifts over time; today's medium scenario need not be the medium scenario of the next revision.
 
@@ -109,7 +109,7 @@ Low and high scenarios are scenarios published by the UN; this article does not 
 
 Comparisons in this article keep three distinctions apart: estimate versus projection, scenario versus probability interval, and absolute gap versus ratio. Mixing the three can produce sentences that seem to contradict one another from the same data file.
 
-## How we calculated
+## How We Calculated
 
 Our source is the total-population table (WPP2024_TotalPopulationBySex) in the World Population Prospects data file that the UN Population Division published in July 2024. The file is public and downloadable; its address is in the sources section. For every country, region and scenario the table gives annual total population in thousands of people. We took the low, medium and high scenarios, and the lower and upper bounds of the 80% probability interval for the world.
 

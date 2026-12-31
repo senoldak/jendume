@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US state attorneys general sue major AI companies"
+title: "US State Attorneys General Sue Major AI Companies"
 description: "Attorneys general from four states have filed a lawsuit against major tech firms, arguing that existing laws are sufficient to regulate AI development."
 category: dunya
 date: 2026-12-16T21:50:56.795Z

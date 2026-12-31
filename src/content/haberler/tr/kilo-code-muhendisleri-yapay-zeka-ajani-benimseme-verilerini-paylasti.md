@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kilo Code mühendisleri yapay zekâ ajanı benimseme verilerini paylaştı"
+title: "Kilo Code Mühendisleri Yapay Zekâ Ajanı Benimseme Verilerini Paylaştı"
 description: "Kilo Code ekibinden Brendan O'Leary, milyonlarca tokenlik gerçek kullanım verilerine dayanarak geliştiricilerin yapay zekâ ajanlarını nasıl benimsediğini ve güven faktörünün önemini açıkladı."
 category: teknoloji
 date: 2026-10-17T05:50:56.104Z

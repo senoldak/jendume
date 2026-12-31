@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SWI Compute Birleşik Krallık'ta yeni Nvidia yapay zekâ fabrikası kuruyor"
+title: "SWI Compute Birleşik Krallık'ta Yeni Nvidia Yapay Zekâ Fabrikası Kuruyor"
 description: "SWI Compute, Avrupa'da Nvidia tabanlı yapay zekâ fabrikaları kurmak için yaklaşık 1 milyar dolarlık sipariş verdi ve ilk büyük tesisini Birleşik Krallık'ta hayata geçiriyor."
 category: teknoloji
 date: 2026-10-26T19:51:00.942Z

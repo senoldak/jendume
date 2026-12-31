@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "You.com açık ağırlıklı yapay zekâ modelleri için sunucu yönlendiricisi başlattı"
+title: "You.com Açık Ağırlıklı Yapay Zekâ Modelleri İçin Sunucu Yönlendiricisi Başlattı"
 description: "You.com, şirketlerin açık ağırlıklı yapay zekâ modellerini güvenli ve kolay bir şekilde çalıştırmasını sağlayan yeni bir API hizmeti tanıttı."
 category: teknoloji
 date: 2026-10-23T07:51:01.084Z

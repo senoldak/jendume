@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Enterprise AI projects create organizational clutter instead of efficiency"
+title: "Enterprise AI Projects Create Organizational Clutter Instead of Efficiency"
 description: "Corporate AI experiments are often creating an image of activity rather than fundamentally transforming business workflows."
 category: perspektif
 date: 2026-11-19T07:50:52.701Z

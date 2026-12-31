@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI karbon salımları ve iklim etkisi nedeniyle BM'ye şikâyet edildi"
+title: "OpenAI Karbon Salımları ve İklim Etkisi Nedeniyle BM'ye Şikâyet Edildi"
 description: "İki kuruluş, OpenAI'ın yapay zekâ geliştirme sürecindeki karbon salımları ve iklim değişikliğine etkisi nedeniyle Birleşmiş Milletler'e insan hakları şikâyetinde bulundu."
 category: perspektif
 date: 2026-12-03T03:50:50.559Z

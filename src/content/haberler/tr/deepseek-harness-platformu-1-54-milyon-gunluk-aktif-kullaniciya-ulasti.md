@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepSeek Harness platformu 1,54 milyon günlük aktif kullanıcıya ulaştı"
+title: "DeepSeek Harness Platformu 1,54 Milyon Günlük Aktif Kullanıcıya Ulaştı"
 description: "DeepSeek'in otonom ajan platformu Harness, 13 Ağustos'taki lansmanından kısa süre sonra kullanıcı sayısını beş katından fazla artırdı."
 category: yapay-zeka
 date: 2026-11-09T11:50:51.003Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI challenges Delhi High Court ruling on AI training"
+title: "OpenAI Challenges Delhi High Court Ruling on AI Training"
 description: "OpenAI has asked the Delhi High Court to rule that Indian copyright law cannot reach artificial intelligence model training carried out on servers abroad."
 category: dunya
 date: 2026-11-30T11:50:53.511Z

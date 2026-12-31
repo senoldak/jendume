@@ -23,8 +23,8 @@ const okunmadi = insanOkumadi(veri);
 const t = (tr: string, en: string) => (lang === 'en' ? en : tr);
 const zaman = (d: Date) =>
   new Intl.DateTimeFormat(SITE.localeTag[lang], { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Istanbul' }).format(d);
-const baslik = uretimTuru(veri) === 'bot-resmi' || uretimTuru(veri) === 'bot-medya' ? t('Bu haber nasıl hazırlandı', 'How this story was made') : t('Bu yazı nasıl hazırlandı', 'How this piece was made');
-const baslikOteki = uretimTuru(veri) === 'bot-resmi' || uretimTuru(veri) === 'bot-medya' ? t('How this story was made', 'Bu haber nasıl hazırlandı') : t('How this piece was made', 'Bu yazı nasıl hazırlandı');
+const baslik = uretimTuru(veri) === 'bot-resmi' || uretimTuru(veri) === 'bot-medya' ? t('Bu Haber Nasıl Hazırlandı', 'How This Story Was Made') : t('Bu Yazı Nasıl Hazırlandı', 'How this piece was made');
+const baslikOteki = uretimTuru(veri) === 'bot-resmi' || uretimTuru(veri) === 'bot-medya' ? t('How This Story Was Made', 'Bu Haber Nasıl Hazırlandı') : t('How this piece was made', 'Bu Yazı Nasıl Hazırlandı');
 const oteki = lang === 'en' ? 'tr' : 'en';
 ---
 

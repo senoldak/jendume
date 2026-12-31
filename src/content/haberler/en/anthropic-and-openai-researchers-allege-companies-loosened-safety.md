@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic and OpenAI researchers allege companies loosened safety protocols"
+title: "Anthropic and OpenAI Researchers Allege Companies Loosened Safety Protocols"
 description: "Sworn statements from former OpenAI and Anthropic researchers allege both artificial intelligence companies compromised safety standards to maintain a competitive edge."
 category: perspektif
 date: 2026-12-17T03:50:51.271Z

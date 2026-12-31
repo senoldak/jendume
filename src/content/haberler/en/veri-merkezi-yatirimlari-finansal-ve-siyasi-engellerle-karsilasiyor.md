@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center investments face serious financial and political hurdles"
+title: "Data Center Investments Face Serious Financial and Political Hurdles"
 description: "Massive data center projects built to power the AI boom are slowing down due to high costs, local opposition, and growing financial challenges."
 category: ekonomi
 date: 2026-10-22T17:19:55.152Z

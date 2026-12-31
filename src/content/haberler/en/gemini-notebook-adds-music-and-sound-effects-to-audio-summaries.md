@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini Notebook adds music and sound effects to audio summaries"
+title: "Gemini Notebook Adds Music and Sound Effects to Audio Summaries"
 description: "Google introduces Immersive Audio Overviews for Gemini Notebook, turning user notes into dynamic audio shows with music and sound effects."
 category: yapay-zeka
 date: 2026-12-16T21:50:56.795Z

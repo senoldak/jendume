@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX, satın aldığı Cursor kodlama aracını Grok Build olarak yeniden adlandırdı"
+title: "SpaceX, Satın Aldığı Cursor Kodlama Aracını Grok Build Olarak Yeniden Adlandırdı"
 description: "SpaceX, ağustos ayında bünyesine kattığı Cursor yapay zekâ kodlama aracını Grok Build adıyla yeniden yapılandırdı. Uygulama yeni adıyla yoluna devam ederken, kullanıcıların sevdiği ajan altyapısını ve model seçeneklerini koruyor."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "the-gap-between-the-low-and-high-ends-of-life-expectancy-narrowed-from-26-9-to"
 uretim: yazi-isleri
-title: "Yaşam beklentisinde alt ve üst uçlar arasındaki fark 2000–2023 arasında 26,9 yıldan 19,3 yıla indi"
+title: "Yaşam Beklentisinde Alt ve Üst Uçlar Arasındaki Fark 2000–2023 Arasında 26,9 Yıldan 19,3 Yıla İndi"
 description: "Ortanca ülkede doğumda yaşam beklentisi 70,5 yıldan 74,6 yıla çıktı; en düşük onda birin sınırı ise 51,4 yıldan 63,7 yıla yükseldi."
 category: bilim
 why_matters: "Ortalama tek başına dağılımı saklar: ortadaki değer yavaş artarken alt uçtaki değer daha hızlı yükseldi. Bu, sağlık göstergelerinde uçlara ve orta noktaya ayrı ayrı bakmanın gerekçesini gösterir."
@@ -24,7 +24,7 @@ Bu daralma iki yoldan gelebilirdi: alt uç yukarı çıkmış olabilir, üst uç
 ![Halter grafik: Alt uçtaki sınır, üst uçtakinden daha fazla yükseldi: 2000 yılında: Alt onda birin sınırı: 51,4, Dörtte birin sınırı: 61,8, Ortanca: 70,5, Dörtte üçün sınırı: 74,8, Üst onda birin sınırı: 78,3, Türkiye: 71,9, Dünya: 67,7; 2023 yılında: Alt onda birin sınırı: 63,7, Dörtte birin sınırı: 68,5, Ortanca: 74,6, Dörtte üçün sınırı: 79,6, Üst onda birin sınırı: 83,0, Türkiye: 77,2, Dünya: 73,3.](/grafik/yasam-beklentisinin-uclari/graf-1.svg)
 *Doğumda yaşam beklentisi, yıl; ülke ve ekonomi dağılımının sınırları. Kaynak: World Bank.*
 
-## İlk ipucu: ortalama ne saklıyor?
+## İlk İpucu: Ortalama Ne Saklıyor?
 
 Dünya geneli için tek bir sayı vermek kolaydır. Dünya Bankası'nın nüfusa göre ağırlıklandırılmış dünya serisi 2000'de 67,7 yıldı, 2023'te 73,3 yıl oldu. Dünya ölçeğinde kazanç 5,6 yıl. Ama bu tek sayı, kazancın nerede biriktiğini söylemez. Aynı kazanç, herkesin biraz ilerlediği bir dünyada da çıkar, yalnızca bir kesimin hızla ilerlediği bir dünyada da.
 
@@ -32,7 +32,7 @@ Uçlara ayrı bakmanın nedeni budur. Bir dağılımın ortası ile kuyrukları 
 
 Önce ortadaki ülkeye baktık. Ortanca ülke, sıralamanın tam ortasındaki ülkedir. Onun değeri 2000'de 70,5 yıldı, 2023'te 74,6 yıl oldu. Kazanç 4,1 yıl. Bu sakin bir tablo: iki on yılı aşan bir sürede dört yıldan biraz fazla. Ama ortanca, dağılımın ortasının tarifidir; uçlar hakkında bir şey söylemez.
 
-## İkinci ipucu: alt uçtaki sınır en çok yol aldı
+## İkinci İpucu: Alt Uçtaki Sınır En Çok Yol Aldı
 
 Alttan onda birlik dilimin sınırı 2000'de 51,4 yıldı, 2023'te 63,7 yıl oldu. Kazanç 12,3 yıl. Alttan dörtte birin sınırı 61,8 yıldan 68,5 yıla çıktı, kazanç 6,7 yıl.
 
@@ -43,7 +43,7 @@ Alttan onda birlik dilimin sınırı 2000'de 51,4 yıldı, 2023'te 63,7 yıl old
 
 Çubukların sırası bir şey söylüyor: kazanç alttan ortancaya doğru azalıyor. Ortancada kazanç 4,1 yıl, yani en düşük nokta. Üst uçtaki kazanç ortancadan biraz fazla. Dağılımın üst yarısında ilerleme, alt yarısına göre daha düzgün.
 
-## Üçüncü ipucu: kazanç hangi yıllarda birikti?
+## Üçüncü İpucu: Kazanç Hangi Yıllarda Birikti?
 
 Yıllara ayırınca alt onda birin sınırı, 2000–2019 arasındaki her gözlem noktasında bir öncekinden yüksek çıkıyor. 2000'de 51,4 yıl olan sınır 2005'te 54,0, 2010'da 57,2, 2015'te 60,1 ve 2019'da 62,2 yıl oldu. Üst onda birin sınırı da aynı noktalarda yükseliyor: 78,3, 80,0, 81,1, 82,0 ve 82,7 yıl.
 
@@ -51,7 +51,7 @@ Yıllara ayırınca alt onda birin sınırı, 2000–2019 arasındaki her gözle
 
 Adımlar aynı zamanda alt sınırın kazancının 2005–2010 arasında en hızlı olduğunu gösteriyor. Sonrasında adımlar küçülüyor. Üst sınırda küçülme daha erken başlıyor ve daha düzgün.
 
-## Ortadaki bant neden daha az daraldı?
+## Ortadaki Bant Neden Daha Az Daraldı?
 
 Kuyrukların daralması, dağılımın bütününün daraldığı anlamına gelmez. Bunu sınamak için bir ölçüt daha hesapladık: dörtte bir ile dörtte üçün sınırları arasındaki orta bant. 2000'de bu bant 13,0 yıl genişliğindeydi, 2023'te 11,1 yıl oldu. Daralma 1,9 yıl. Uçlardaki daralma ise 7,6 yıl. Yani uçlar arasındaki mesafe, orta banttan çok daha fazla daraldı.
 
@@ -64,7 +64,7 @@ Kuyruk yaklaşımının neden gerekli olduğu buradan anlaşılıyor. Yalnızca 
 
 Çizgiler 2000–2023 arasında genel olarak aşağı doğru gidiyor ve iki seri arasındaki aralık kapanıyor. Uçlar arası fark 2005'te 26,0 yıldı, 2010'da 23,9, 2015'te 21,9, 2019'da 20,5 yıl oldu. Dikkat çekici nokta 2021 yılı: o yıl fark 21,1 yıla çıktı.
 
-## Türkiye bu dağılımın neresinde?
+## Türkiye Bu Dağılımın Neresinde?
 
 Türkçe okur için bir sorunun daha yanıtı gerekiyor: Türkiye'nin değeri bu dağılımda nerede duruyor? Yanıtı yalnızca ölçü olarak veriyoruz. Türkiye'nin yaşam beklentisi 2000'de 71,9 yıldı, 2023'te 77,2 yıl oldu. Kazanç 5,3 yıl.
 
@@ -72,7 +72,7 @@ Aynı yıllarda ortanca değer 70,5 yıldan 74,6 yıla çıktı. Türkiye'nin de
 
 Türkiye'nin 2023 yılı değeri 77,2 yıl, dünya değeri 73,3 yıl. Konum ile hız ayrı şeylerdir: Türkiye'nin kazancı ortancanın kazancından büyük ama alt onda birin sınırının kazancından küçük. Burada bir uyarı gerekli: dünya serisi nüfus ağırlıklıdır, ülke dağılımı ise her ülkeye eşit ağırlık verir. İki seri bu yüzden birbirinin yerine kullanılamaz.
 
-## 2019–2021: dağılıma ne oldu?
+## 2019–2021: Dağılıma Ne Oldu?
 
 Düzgün azalan bir çizgi beklenirdi. Ama seri 2019–2021 arasında geriye gidiyor. Pandemi dönemini kapsayan bu iki yıl içinde ortanca değer 74,2 yıldan 72,3 yıla indi: 1,9 yıllık bir düşüş. Alt onda birin sınırı 62,2 yıldan 61,2 yıla indi, düşüş 1,0 yıl. Üst onda birin sınırı ise 82,7 yıldan 82,3 yıla indi, düşüş 0,4 yıl.
 
@@ -85,7 +85,7 @@ Rakamlar bir şeyi gösteriyor: düşüş dağılımın her yerinde var, ama eş
 
 Seri düşüşün nedenini söylemiyor. Yalnızca düzeyi ve değişimi gösteriyor; nedensellik iddiası taşımıyoruz.
 
-## Karşı okuma: bu daralma tek başına iyi haber mi?
+## Karşı Okuma: Bu Daralma Tek Başına İyi Haber mi?
 
 Daralmayı iyi haber ya da kötü haber diye etiketlemiyoruz; ölçüyü okuyoruz. Ama verinin başka nasıl okunabileceğini söylemek gerekir.
 
@@ -97,7 +97,7 @@ Birincisi, yüzdelikler ülkeler arası bir sıralamadan çıkıyor ve sıralama
 
 Dördüncüsü, yaşam beklentisi tek boyutlu bir ölçü. Doğumda beklenen süreyi söyler; bir ömrün nasıl geçtiğini, hangi yaşta hangi koşulda sürdüğünü söylemez. Aynı ortalama süre, çok farklı yaşam yollarından çıkabilir.
 
-## Veri neyi ölçüyor, neyi ölçemiyor?
+## Veri Neyi Ölçüyor, Neyi Ölçemiyor?
 
 Veriye gelince: Dünya Bankası'nın serisi, Birleşmiş Milletler (BM) Nüfus Bölümü'nün Dünya Nüfus Beklentileri çalışmasına, ulusal istatistik ofislerinin yayınlarına ve Avrupa Birliği İstatistik Ofisi'nin (Eurostat) yayınlarına dayanıyor. Dünya Bankası'nın kendi notuna göre, BM serisinden gelen yıllık veriler beş yıllık dönem verilerinin aradeğerlemesiyle üretiliyor ve bu yüzden gerçek olayları gözlenmiş veri kadar yansıtmayabilir.
 
@@ -107,7 +107,7 @@ Dünya Bankası'nın notundaki sınır bizim için önemli. Yıllar arasındaki 
 
 Sınırlar her yıl o yılın değerlerinden yeniden hesaplanıyor; sabit bir ülke listesine bağlı değiller. Üçüncü sınır, ülke listesi. 217 ülke ve ekonominin içinde küçük ekonomiler de var. Listenin kapsamı Dünya Bankası'nın ülke tanımına göre belirleniyor; biz toplulaştırılmış bölgeleri hariç tuttuk.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 - Dünya Bankası'nın Dünya Gelişme Göstergeleri veri tabanından doğumda yaşam beklentisi, toplam (yıl) serisini çektik. Seri BM Nüfus Bölümü'nün Dünya Nüfus Beklentileri çalışmasına dayanıyor.
 - Toplulaştırılmış bölgeleri (gelir grupları, coğrafi bölgeler gibi) hariç tuttuk. Geriye 217 ülke ve ekonomi kaldı.

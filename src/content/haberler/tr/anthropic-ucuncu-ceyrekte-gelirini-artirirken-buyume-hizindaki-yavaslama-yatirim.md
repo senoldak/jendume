@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic üçüncü çeyrekte gelirini artırırken büyüme hızındaki yavaşlama yatırımcıları endişelendiriyor"
+title: "Anthropic Üçüncü Çeyrekte Gelirini Artırırken Büyüme Hızındaki Yavaşlama Yatırımcıları Endişelendiriyor"
 description: "Yapay zekâ şirketlerinin gelirleri hızla artmasına rağmen büyüme oranındaki yavaşlama ve artan maliyetler yatırımcıların geleceğe yönelik beklentilerini gözden geçirmesine neden oluyor."
 category: ekonomi
 date: 2026-10-19T19:50:59.833Z

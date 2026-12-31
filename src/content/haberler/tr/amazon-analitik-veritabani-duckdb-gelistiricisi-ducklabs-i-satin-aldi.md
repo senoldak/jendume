@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon, analitik veritabanı DuckDB geliştiricisi DuckLabs'i satın aldı"
+title: "Amazon, Analitik Veritabanı DuckDB Geliştiricisi DuckLabs'i Satın Aldı"
 description: "Amazon, analitik veritabanı DuckDB'nin arkasındaki DuckLabs şirketini satın aldığını ve teknolojiyi Amazon Aurora PostgreSQL sistemine entegre ettiğini duyurdu."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Max Planck Institute researchers develop fast robotic leg"
+title: "Max Planck Institute Researchers Develop Fast Robotic Leg"
 description: "Researchers in Germany have developed a robotic leg powered by artificial muscles that reacts a thousand times faster than human reflexes."
 category: teknoloji
 date: 2026-12-19T13:51:14.248Z

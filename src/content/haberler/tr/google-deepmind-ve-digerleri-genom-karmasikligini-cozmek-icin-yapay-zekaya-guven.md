@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind ve diğerleri genom karmaşıklığını çözmek için yapay zekâya güveniyor"
+title: "Google DeepMind ve Diğerleri Genom Karmaşıklığını Çözmek İçin Yapay Zekâya Güveniyor"
 description: "Genomik temel modeller, DNA dizilimlerinin biyolojik süreçleri nasıl etkilediğini tahmin etmek için eğitiliyor ancak insan genomunun karmaşık yapısı yapay zekâ için büyük bir meydan okuma oluşturuyor."
 category: bilim
 date: 2026-10-17T09:50:58.218Z

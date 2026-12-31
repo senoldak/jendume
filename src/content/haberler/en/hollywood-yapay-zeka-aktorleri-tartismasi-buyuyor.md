@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hollywood debate grows over AI generated actors"
+title: "Hollywood Debate Grows over AI Generated Actors"
 description: "The rise of AI-generated virtual actors and feature films sparks intense debate in the film industry, while experts argue that the technology still falls short of capturing genuine human emotion."
 category: yapay-zeka
 date: 2026-10-20T07:50:56.746Z

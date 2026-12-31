@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI, IBM and Google announce major artificial intelligence updates · 20 October, closing"
+title: "OpenAI, IBM and Google Announce Major Artificial Intelligence Updates · 20 October, Closing"
 description: "OpenAI acquires a biotech startup, IBM improves customer service agents, and Google releases open-source TorchTPU software."
 category: bilim
 date: 2026-10-21T03:50:56.510Z

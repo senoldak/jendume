@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Steam platformuna yüklenen her iki oyundan birinde yapay zekâ imzası var"
+title: "Steam Platformuna Yüklenen Her İki Oyundan Birinde Yapay Zekâ İmzası Var"
 description: "Ekim 2026 verileri, Steam'e eklenen yeni oyunların yaklaşık yüzde 50'sinin geliştirme sürecinde yapay zekâ araçlarından yararlandığını ortaya koyuyor."
 category: teknoloji
 date: 2026-11-03T17:51:01.548Z

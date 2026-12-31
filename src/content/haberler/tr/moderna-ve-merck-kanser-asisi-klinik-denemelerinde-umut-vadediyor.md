@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Moderna ve Merck kanser aşısı klinik denemelerinde umut vadediyor"
+title: "Moderna ve Merck Kanser Aşısı Klinik Denemelerinde Umut Vadediyor"
 description: "Yapay zekâ, kanser tedavisinde genetik verileri analiz ederek kişiye özel yöntemlerin geliştirilmesini hızlandırıyor."
 category: bilim
 date: 2026-11-10T09:50:52.381Z

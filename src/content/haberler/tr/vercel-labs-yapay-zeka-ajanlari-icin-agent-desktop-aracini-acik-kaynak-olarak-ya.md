@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Vercel Labs yapay zekâ ajanları için agent-desktop aracını açık kaynak olarak yayımladı"
+title: "Vercel Labs Yapay Zekâ Ajanları İçin Agent-Desktop Aracını Açık Kaynak Olarak Yayımladı"
 description: "Vercel Labs, yapay zekâ ajanlarının ekran görüntüsü yerine işletim sisteminin erişilebilirlik katmanını kullanarak masaüstü uygulamalarını yönetmesini sağlayan agent-desktop aracını açık kaynaklı olarak kullanıma sundu."
 category: teknoloji
 date: 2026-10-31T11:51:55.401Z

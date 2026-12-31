@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ArXiv limits monthly submissions amid a surge of AI-generated papers"
+title: "ArXiv Limits Monthly Submissions amid a Surge of AI-Generated Papers"
 description: "A massive influx of research papers produced by generative AI tools is overwhelming academic repositories and volunteer moderators."
 category: perspektif
 date: 2026-11-30T11:50:53.511Z

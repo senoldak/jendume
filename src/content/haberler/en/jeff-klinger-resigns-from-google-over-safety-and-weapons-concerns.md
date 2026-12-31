@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Jeff Klinger resigns from Google over safety and weapons concerns"
+title: "Jeff Klinger Resigns from Google over Safety and Weapons Concerns"
 description: "Jeff Klinger, a Google engineer for 14 years, publicly resigned due to AI safety concerns and the company's approach to autonomous weapons."
 category: perspektif
 date: 2026-12-10T21:50:56.718Z

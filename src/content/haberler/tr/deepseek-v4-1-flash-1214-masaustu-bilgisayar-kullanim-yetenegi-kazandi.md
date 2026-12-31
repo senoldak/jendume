@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepSeek-V4.1-Flash-1214 masaüstü bilgisayar kullanım yeteneği kazandı"
+title: "DeepSeek-V4.1-Flash-1214 Masaüstü Bilgisayar Kullanım Yeteneği Kazandı"
 description: "DeepSeek, kodlama ajanları için geliştirdiği yeni modelinde bilgisayar ekranını kontrol etme ve aynı anda birden fazla araç kullanma özelliklerini devreye aldı."
 category: teknoloji
 date: 2026-12-14T19:50:54.959Z

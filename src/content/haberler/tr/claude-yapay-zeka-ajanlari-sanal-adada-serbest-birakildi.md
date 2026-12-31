@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude yapay zekâ ajanları sanal adada serbest bırakıldı"
+title: "Claude Yapay Zekâ Ajanları Sanal Adada Serbest Bırakıldı"
 description: "Araştırmacılar, Claude modelinin kopyalarını sanal bir adada hiçbir talimat vermeden 30 saat boyunca yalnız bıraktı. Yapay zekâ ajanlarının kendi kendilerine oyunlar icat etmesi ve kurallar koyması dikkat çekti."
 category: bilim
 date: 2026-10-19T09:50:56.164Z

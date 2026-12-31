@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Donald Trump, veri merkezi şirketlerinin yerel topluluklara temettü ödemesini önerdi"
+title: "Donald Trump, Veri Merkezi Şirketlerinin Yerel Topluluklara Temettü Ödemesini Önerdi"
 description: "ABD Başkanı Donald Trump, yapay zekâ altyapısının temelini oluşturan veri merkezlerinin yerel halkla finansal anlaşmalar yapması gerektiğini belirtti."
 category: ekonomi
 date: 2026-10-21T07:50:55.213Z

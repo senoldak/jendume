@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "iFood scales code management across 15,000 repositories with agentic platform"
+title: "iFood Scales Code Management Across 15,000 Repositories with Agentic Platform"
 description: "iFood has launched a new infrastructure to automate routine engineering tasks across more than 15,000 code repositories, boosting developer efficiency."
 category: teknoloji
 date: 2026-11-24T19:50:52.484Z

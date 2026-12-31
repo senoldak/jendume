@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dwelly automates over half of UK home letting steps using AI agents"
+title: "Dwelly Automates over Half of UK Home Letting Steps Using AI Agents"
 description: "UK-based proptech firm Dwelly has reached a milestone where AI agents now complete 55% of the steps required to let a home without human intervention."
 category: teknoloji
 date: 2026-11-23T09:50:55.288Z

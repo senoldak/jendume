@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers develop method using synthetic data to accelerate climate modeling"
+title: "MIT Researchers Develop Method Using Synthetic Data to Accelerate Climate Modeling"
 description: "Researchers at MIT, ETH Zurich, and Imperial College London have created a method that trains climate prediction models faster and cheaper using extreme synthetic data."
 category: bilim
 date: 2026-11-25T11:50:54.976Z

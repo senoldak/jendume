@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI faces scrutiny from mathematicians over Navier-Stokes proof"
+title: "OpenAI Faces Scrutiny from Mathematicians over Navier-Stokes Proof"
 description: "Mathematicians challenge OpenAI's 166-page potential solution to the Navier-Stokes problem, arguing that the approach differs significantly from claimed methods."
 category: bilim
 date: 2026-10-17T09:50:58.218Z

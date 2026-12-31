@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Research leader James Manyika highlights the underappreciated impact of scientific AI"
+title: "Google Research Leader James Manyika Highlights the Underappreciated Impact of Scientific AI"
 description: "Google Research senior leader James Manyika discusses how artificial intelligence is driving monumental scientific progress beyond everyday consumer applications."
 category: bilim
 date: 2026-10-16T23:20:56.430Z

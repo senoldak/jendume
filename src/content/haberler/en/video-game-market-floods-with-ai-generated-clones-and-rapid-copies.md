@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Video game market floods with AI-generated clones and rapid copies"
+title: "Video Game Market Floods with AI-Generated Clones and Rapid Copies"
 description: "Generative AI tools enable rapid cloning of video games from preview clips, leaving independent developers hesitant to share early projects."
 category: yapay-zeka
 date: 2026-12-17T15:50:55.063Z

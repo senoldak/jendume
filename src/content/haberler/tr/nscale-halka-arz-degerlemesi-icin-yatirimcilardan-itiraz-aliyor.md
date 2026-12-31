@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nscale halka arz değerlemesi için yatırımcılardan itiraz alıyor"
+title: "Nscale Halka Arz Değerlemesi İçin Yatırımcılardan İtiraz Alıyor"
 description: "İngiltere merkezli yapay zekâ bulut şirketi Nscale, planlanan New York halka arzı için hedeflediği 30 milyar dolarlık değerlemede yatırımcı direnişiyle karşılaşıyor."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

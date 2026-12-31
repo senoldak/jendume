@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic hisseleri halka arz fiyatının altına geriledi"
+title: "Anthropic Hisseleri Halka Arz Fiyatının Altına Geriledi"
 description: "Yapay zekâ girişimleri için bir gösterge olarak kabul edilen Anthropic, borsadaki ilk haftasında halka arz fiyatının altına düşerek sektör genelinde değerleme endişelerini artırdı."
 category: ekonomi
 date: 2026-11-25T09:51:01.441Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workplace AI adoption reveals growing productivity gaps"
+title: "Workplace AI Adoption Reveals Growing Productivity Gaps"
 description: "A new study shows that the productivity benefits of AI in the workplace are unevenly distributed, with formal training acting as a key differentiator."
 category: ekonomi
 date: 2026-12-09T13:50:54.221Z

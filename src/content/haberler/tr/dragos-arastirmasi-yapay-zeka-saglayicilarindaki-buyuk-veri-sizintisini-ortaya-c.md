@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dragos araştırması yapay zekâ sağlayıcılarındaki büyük veri sızıntısını ortaya çıkardı"
+title: "Dragos Araştırması Yapay Zekâ Sağlayıcılarındaki Büyük Veri Sızıntısını Ortaya Çıkardı"
 description: "Güvenlik araştırmacıları, ucuz yapay zekâ hizmeti sunan aracı kurumların kullanıcı verilerini ve şifrelerini ele geçirdiğini belgeledi."
 category: perspektif
 date: 2026-11-22T13:50:55.437Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, OpenAI ve Meta Rusya bağlantılı askeri işe alım ağını çökertti"
+title: "Anthropic, OpenAI ve Meta Rusya Bağlantılı Askeri İşe Alım Ağını Çökertti"
 description: "Teknoloji devleri, yapay zekâ araçlarını kullanarak iş arayanları cepheye yönlendiren gizli bir Rus ağını ortaya çıkardı."
 category: perspektif
 date: 2026-12-16T15:50:55.660Z

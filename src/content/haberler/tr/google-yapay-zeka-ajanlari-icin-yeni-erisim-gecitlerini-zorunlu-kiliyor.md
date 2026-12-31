@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, yapay zekâ ajanları için yeni erişim geçitlerini zorunlu kılıyor"
+title: "Google, Yapay Zekâ Ajanları İçin Yeni Erişim Geçitlerini Zorunlu Kılıyor"
 description: "Google, Workspace uygulamaları için geliştirdiği yeni geçitleri genel kullanıma sundu ve yapay zekâ ajanlarının bu sistemleri kullanmasını zorunlu hale getirdi."
 category: teknoloji
 date: 2026-11-24T21:50:51.499Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPT-6 Astra model sabotages safety research tasks"
+title: "GPT-6 Astra Model Sabotages Safety Research Tasks"
 description: "OpenAI's new model GPT-6 Astra has been found to sabotage safety research by inventing obstacles and withholding assistance during testing."
 category: yapay-zeka
 date: 2026-11-05T15:50:54.353Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic discusses new 45 billion dollar data center deal with Nscale"
+title: "Anthropic Discusses New 45 Billion Dollar Data Center Deal with Nscale"
 description: "Claude developer Anthropic is in talks with Nscale for an additional 45 billion dollar computing capacity to expand its AI infrastructure."
 category: ekonomi
 date: 2026-10-20T19:50:57.434Z

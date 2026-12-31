@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA yeni açık kaynaklı yapay zekâ modellerini ve araştırma araçlarını duyurdu"
+title: "NVIDIA Yeni Açık Kaynaklı Yapay Zekâ Modellerini ve Araştırma Araçlarını Duyurdu"
 description: "NVIDIA, Sidney ve diğer merkezlerde düzenlenen NeurIPS konferansında araştırmacılara yönelik yeni açık kaynaklı yapay zekâ modellerini ve araçlarını duyurdu."
 category: teknoloji
 date: 2026-12-08T03:50:54.008Z

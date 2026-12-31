@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MiniMax M4 model launches with one million token context window"
+title: "MiniMax M4 Model Launches with One Million Token Context Window"
 description: "MiniMax has released its M4 model via API, featuring a massive context window and a mixture-of-experts architecture for efficient processing."
 category: yapay-zeka
 date: 2026-12-07T21:50:59.741Z

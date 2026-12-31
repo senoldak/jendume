@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Former OpenAI engineer calls for indefinite pause on AI development"
+title: "Former OpenAI Engineer Calls for Indefinite Pause on AI Development"
 description: "Jasmine Wang, a former OpenAI engineer, has submitted a formal request to pause AI development for years due to safety concerns."
 category: perspektif
 date: 2026-12-22T15:51:06.328Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arzı 81 milyar dolar gelirle tarihe geçti"
+title: "Anthropic Halka Arzı 81 Milyar Dolar Gelirle Tarihe Geçti"
 description: "Anthropic, gerçekleştirdiği halka arz ile 81 milyar dolar toplayarak 1,5 trilyon dolarlık piyasa değerine ulaştı ve sektörde büyük bir finansal hareketlilik yarattı."
 category: ekonomi
 date: 2026-11-24T11:50:52.477Z

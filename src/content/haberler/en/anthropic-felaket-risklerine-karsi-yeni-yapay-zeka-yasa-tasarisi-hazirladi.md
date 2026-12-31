@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic proposes new AI safety bill targeting catastrophic risks"
+title: "Anthropic Proposes New AI Safety Bill Targeting Catastrophic Risks"
 description: "Anthropic has circulated a draft AI safety bill that could block the release of models posing catastrophic risks such as mass casualties or major property damage."
 category: dunya
 date: 2026-10-21T03:50:56.510Z

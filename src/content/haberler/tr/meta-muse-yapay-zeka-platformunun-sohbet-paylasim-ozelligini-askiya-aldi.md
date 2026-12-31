@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta Muse yapay zekâ platformunun sohbet paylaşım özelliğini askıya aldı"
+title: "Meta Muse Yapay Zekâ Platformunun Sohbet Paylaşım Özelliğini Askıya Aldı"
 description: "Meta, yeni tanıttığı Muse ajan yapay zekâ platformunun sohbet paylaşım özelliğini, özel bilgilerin açıkta kalmasına yol açan bir güvenlik açığı nedeniyle durdurdu."
 category: yapay-zeka
 date: 2026-10-20T21:50:54.756Z

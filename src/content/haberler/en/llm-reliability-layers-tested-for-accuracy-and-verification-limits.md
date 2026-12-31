@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LLM reliability layers tested for accuracy and verification limits"
+title: "LLM Reliability Layers Tested for Accuracy and Verification Limits"
 description: "New research evaluating reliability layers in large language models reveals that verification checks sort answers by trustworthiness but correct almost none of the errors."
 category: yapay-zeka
 date: 2026-11-10T09:50:52.381Z

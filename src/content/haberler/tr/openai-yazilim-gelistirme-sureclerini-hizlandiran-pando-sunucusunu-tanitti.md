@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yazılım geliştirme süreçlerini hızlandıran Pando sunucusunu tanıttı"
+title: "OpenAI Yazılım Geliştirme Süreçlerini Hızlandıran Pando Sunucusunu Tanıttı"
 description: "OpenAI, yapay zekâ kodlama ajanlarının yoğun çalışmasını desteklemek için geliştirdiği yeni Git sunucusu Pando'yu duyurdu. Sistem, veri aktarım hızını artırarak gecikmeyi büyük oranda düşürüyor."
 category: teknoloji
 date: 2026-11-03T07:51:00.640Z

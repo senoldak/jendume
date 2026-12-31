@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cognition, 75 milyar dolar değerleme ile yeni yatırım turuna hazırlanıyor"
+title: "Cognition, 75 Milyar Dolar Değerleme ile Yeni Yatırım Turuna Hazırlanıyor"
 description: "Yazılım geliştirme süreçlerini otomatize eden yapay zekâ platformu Cognition, değerlemesini 75 milyar dolara taşıyacak yeni bir yatırım görüşmesi yürütüyor."
 category: ekonomi
 date: 2026-11-23T21:50:49.839Z

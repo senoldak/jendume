@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ampixa Labs compresses text-to-speech model into 2.8 kilobytes"
+title: "Ampixa Labs Compresses Text-to-Speech Model into 2.8 Kilobytes"
 description: "Ampixa Labs has compressed its text-to-speech model to just 2.8 KB using a custom compression method, allowing it to fit within a QR code."
 category: teknoloji
 date: 2026-12-25T17:50:58.351Z

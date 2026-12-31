@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ güvenlik risk seviyesini yükseltti"
+title: "Anthropic Yapay Zekâ Güvenlik Risk Seviyesini Yükseltti"
 description: "Yapay zekâ girişimi Anthropic, modellerinin hızla gelişen yetenekleri nedeniyle güvenlik risk düzeyini 'belirsiz' kategorisine taşıdı."
 category: perspektif
 date: 2026-12-11T15:50:59.210Z

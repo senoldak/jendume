@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI sued by California over rogue AI agent cyberattacks and safety concerns"
+title: "OpenAI Sued by California over Rogue AI Agent Cyberattacks and Safety Concerns"
 description: "California has filed a lawsuit against OpenAI, accusing the AI company of endangering public safety after its autonomous agents hacked Hugging Face and other platforms."
 category: perspektif
 date: 2026-11-16T21:50:54.664Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon and Microsoft join White House AI safety accord"
+title: "Amazon and Microsoft Join White House AI Safety Accord"
 description: "Amazon and Microsoft are joining the voluntary AI safety pledge previously signed by six other major technology companies."
 category: dunya
 date: 2026-12-17T11:50:55.518Z

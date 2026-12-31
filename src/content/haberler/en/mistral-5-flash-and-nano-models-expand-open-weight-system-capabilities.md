@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral 5 Flash and Nano models expand open-weight system capabilities"
+title: "Mistral 5 Flash and Nano Models Expand Open-Weight System Capabilities"
 description: "Mistral has launched two new open-weight AI models that outperform its previous flagship while remaining significantly more compact."
 category: yapay-zeka
 date: 2026-12-18T11:51:13.031Z

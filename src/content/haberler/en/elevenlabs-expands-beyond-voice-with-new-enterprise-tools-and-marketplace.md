@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ElevenLabs expands beyond voice with new enterprise tools and marketplace"
+title: "ElevenLabs Expands Beyond Voice with New Enterprise Tools and Marketplace"
 description: "Voice AI company ElevenLabs is launching new enterprise applications, a partner marketplace, and expanding its computing infrastructure with Nvidia."
 category: teknoloji
 date: 2026-11-11T19:50:55.149Z

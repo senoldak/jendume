@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini Decisions API analyzes multimodal data in milliseconds without generating text"
+title: "Gemini Decisions API Analyzes Multimodal Data in Milliseconds Without Generating Text"
 description: "Google DeepMind has launched the Gemini Decisions API and the Gemini Decision 1 model, designed to streamline decision-making processes by bypassing traditional text generation."
 category: teknoloji
 date: 2026-12-08T21:50:53.808Z

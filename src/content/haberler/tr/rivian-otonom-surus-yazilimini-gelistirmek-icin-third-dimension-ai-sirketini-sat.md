@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Rivian otonom sürüş yazılımını geliştirmek için Third Dimension AI şirketini satın aldı"
+title: "Rivian Otonom Sürüş Yazılımını Geliştirmek İçin Third Dimension AI Şirketini Satın Aldı"
 description: "Rivian, gerçek dünya kamera görüntülerinden 3D sahneler üreten Third Dimension AI girişimini bünyesine kattı. Bu hamle, şirketin otonom sürüş ve yapay zekâ test süreçlerini hızlandırmayı amaçlıyor."
 category: teknoloji
 date: 2026-10-23T11:51:02.167Z

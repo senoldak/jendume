@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Asian nations prioritize stability and economic growth in AI governance"
+title: "Asian Nations Prioritize Stability and Economic Growth in AI Governance"
 description: "China, Taiwan, and Cambodia focus on economic growth and government stability in their AI policies, contrasting with Western privacy-centric approaches."
 category: dunya
 date: 2026-12-09T17:50:57.287Z

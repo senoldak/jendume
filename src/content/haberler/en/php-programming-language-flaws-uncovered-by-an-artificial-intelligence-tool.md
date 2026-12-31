@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PHP programming language flaws uncovered by an artificial intelligence tool"
+title: "PHP Programming Language Flaws Uncovered by an Artificial Intelligence Tool"
 description: "Obscure bugs within the PHP programming language source code have been successfully uncovered by an artificial intelligence code-checking tool."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

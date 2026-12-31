@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Metis Reasoning, büyük dil modellerinin mantık yürütme zaafını çözmek için kuruldu"
+title: "Metis Reasoning, Büyük Dil Modellerinin Mantık Yürütme Zaafını Çözmek İçin Kuruldu"
 description: "Google DeepMind’ın AlphaGo ekibinden Thore Graepel ve ortakları, büyük dil modellerinin güvenilir mantık yürütemediği iddiasıyla Londra merkezli Metis Reasoning girişimini kurdu."
 category: yapay-zeka
 date: 2026-10-21T03:50:56.510Z

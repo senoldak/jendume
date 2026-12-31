@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple HomeView Ultra robotunun çıkışı 2028 yılına ertelendi"
+title: "Apple HomeView Ultra Robotunun Çıkışı 2028 Yılına Ertelendi"
 description: "Apple'ın üzerinde çalıştığı akıllı ev robotu HomeView Ultra, yazılım geliştirme süreçlerindeki zorluklar nedeniyle planlanandan daha geç piyasaya sürülecek."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

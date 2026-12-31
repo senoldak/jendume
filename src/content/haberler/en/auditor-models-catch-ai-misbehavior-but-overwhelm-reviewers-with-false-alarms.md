@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Auditor models catch AI misbehavior but overwhelm reviewers with false alarms"
+title: "Auditor Models Catch AI Misbehavior but Overwhelm Reviewers with False Alarms"
 description: "AI-based auditor models are effective at spotting problematic behavior, yet they create a significant bottleneck for human oversight due to high false-positive rates."
 category: yapay-zeka
 date: 2026-11-07T17:50:51.988Z

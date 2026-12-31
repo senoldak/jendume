@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Gemini 4 Live and Gemini 4 Live Translate audio models"
+title: "Google Launches Gemini 4 Live and Gemini 4 Live Translate Audio Models"
 description: "Google has announced Gemini 4 Live and Gemini 4 Live Translate, delivering major speed boosts and real-time translation across dozens of languages."
 category: yapay-zeka
 date: 2026-12-02T19:50:58.025Z

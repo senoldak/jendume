@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI expects to burn 45 billion dollars in cash in 2026"
+title: "OpenAI Expects to Burn 45 Billion Dollars in Cash in 2026"
 description: "OpenAI is projected to burn 45 billion dollars in cash in 2026 due to soaring infrastructure costs. Despite growing revenues, heavy computing expenses continue to pressure the company's financials."
 category: ekonomi
 date: 2026-12-03T19:50:53.303Z

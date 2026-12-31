@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alice & Bob, kuantum bilgisayarları süper bilgisayarlarla birleştirmek için HPE ile anlaştı"
+title: "Alice & Bob, Kuantum Bilgisayarları Süper Bilgisayarlarla Birleştirmek İçin HPE ile Anlaştı"
 description: "Hata düzeltme odaklı kuantum girişimi Alice & Bob, süper bilgisayarlar ve yapay zekâ altyapısını kuantum sistemleriyle entegre etmek için HPE'nin kurduğu ittifaka katıldı."
 category: teknoloji
 date: 2026-12-03T09:50:56.018Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Block introduces Dessa, a new voice model with eerily human expressions"
+title: "Block Introduces Dessa, a New Voice Model with Eerily Human Expressions"
 description: "Jack Dorsey’s Block has released Dessa, a locally running voice model capable of human-like expressions such as laughs, pauses, and cries."
 category: teknoloji
 date: 2026-10-24T17:51:00.859Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Conduct yeni yatırım turunda 100 milyon dolar finansman sağladı"
+title: "Conduct Yeni Yatırım Turunda 100 Milyon Dolar Finansman Sağladı"
 description: "Eski Palantir yöneticileri tarafından kurulan yapay zekâ girişimi Conduct, yeni yatırım turunda 100 milyon dolar toplayarak değerlemesini 1,35 milyar dolara çıkardı."
 category: ekonomi
 date: 2026-12-10T13:50:52.129Z

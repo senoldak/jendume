@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Imperial ilçesinde planlanan dev yapay zekâ veri merkezi yerel halkın direnişiyle karşılaştı"
+title: "Imperial İlçesinde Planlanan Dev Yapay Zekâ Veri Merkezi Yerel Halkın Direnişiyle Karşılaştı"
 description: "Bir girişimci tarafından Kaliforniya'nın Imperial bölgesinde kurulması planlanan dev yapay zekâ veri merkezi projesi, çevresel kaygılar ve yerel direniş nedeniyle yargıya taşındı."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft reinvents its AI strategy by unifying its Copilot applications into a single app"
+title: "Microsoft Reinvents Its AI Strategy by Unifying Its Copilot Applications into a Single App"
 description: "Microsoft is reshaping its artificial intelligence strategy by bringing its various Copilot experiences together under a single unified super app."
 category: teknoloji
 date: 2026-10-28T09:51:33.510Z

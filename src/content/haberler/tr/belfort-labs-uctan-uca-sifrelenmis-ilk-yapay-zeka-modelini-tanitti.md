@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Belfort Labs uçtan uca şifrelenmiş ilk yapay zekâ modelini tanıttı"
+title: "Belfort Labs Uçtan Uca Şifrelenmiş İlk Yapay Zekâ Modelini Tanıttı"
 description: "Belçika merkezli girişim Belfort Labs, tamamen homomorfik şifreleme kullanan ilk yapay zekâ sohbet botu Bel-0'ın araştırma önizlemesini duyurdu."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

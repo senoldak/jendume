@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mercedes-Benz and Meta partner to enhance in-car audio with smart glasses"
+title: "Mercedes-Benz and Meta Partner to Enhance In-Car Audio with Smart Glasses"
 description: "Mercedes-Benz has announced a strategic partnership with Meta to integrate smart glasses with in-vehicle infotainment systems."
 category: teknoloji
 date: 2026-12-02T07:50:58.595Z

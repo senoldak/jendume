@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İrlanda yapay zekâ yarışında rekabeti artırmak için yeni adımlar atıyor"
+title: "İrlanda Yapay Zekâ Yarışında Rekabeti Artırmak İçin Yeni Adımlar Atıyor"
 description: "İrlanda, yapay zekâ yarışında geride kalmamak ve ekonomik büyümeyi desteklemek amacıyla yeni stratejiler ve eğitim fonları hayata geçiriyor."
 category: dunya
 date: 2026-10-22T09:51:00.926Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DoorDash slashes AI search costs by 98% with a new gateway architecture"
+title: "DoorDash Slashes AI Search Costs by 98% with a New Gateway Architecture"
 description: "DoorDash engineers have developed a new architecture that reduces the cost of web searches performed by large language models by over 98%."
 category: teknoloji
 date: 2026-12-01T09:51:04.218Z

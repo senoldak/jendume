@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Graphon Labs yapay zekâ ajanlarına kalıcı hafıza kazandırmak için 35 milyon dolar yatırım aldı"
+title: "Graphon Labs Yapay Zekâ Ajanlarına Kalıcı Hafıza Kazandırmak İçin 35 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ajanlarının geçmiş verileri ve bağlamı hatırlamasını sağlayan Graphon Labs, yeni yatırım turuyla büyümesini hızlandırıyor."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

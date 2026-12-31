@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları yapay zekânın kaotik sistem tahminlerini fizik kurallarına bağladı"
+title: "MIT Araştırmacıları Yapay Zekânın Kaotik Sistem Tahminlerini Fizik Kurallarına Bağladı"
 description: "Araştırmacılar, yapay zekâ modellerinin iklim, hava olayları ve türbülans gibi kaotik süreçlerde gerçek dışı tahminler üretmesini önleyen yeni bir yöntem geliştirdi."
 category: bilim
 date: 2026-11-20T21:50:51.541Z

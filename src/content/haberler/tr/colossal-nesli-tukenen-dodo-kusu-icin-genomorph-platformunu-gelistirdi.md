@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Colossal, nesli tükenen dodo kuşu için GenoMorph platformunu geliştirdi"
+title: "Colossal, Nesli Tükenen Dodo Kuşu İçin GenoMorph Platformunu Geliştirdi"
 description: "Colossal Biosciences, sınırlı genom verisine sahip nesli tükenmiş türleri yeniden hayata döndürme sürecini hızlandırmak amacıyla GenoMorph adlı yapay zeka platformunu tanıttı."
 category: bilim
 date: 2026-10-15T12:50:59.336Z

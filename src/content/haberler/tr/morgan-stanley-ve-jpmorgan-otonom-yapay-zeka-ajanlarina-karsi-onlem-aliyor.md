@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Morgan Stanley ve JPMorgan otonom yapay zekâ ajanlarına karşı önlem alıyor"
+title: "Morgan Stanley ve JPMorgan Otonom Yapay Zekâ Ajanlarına Karşı Önlem Alıyor"
 description: "ABD'nin büyük bankaları, kullanıcılarının hesaplarına erişen otonom yapay zekâ ajanlarının finansal sistemde yaratabileceği risklere karşı acil durum planları hazırlıyor."
 category: ekonomi
 date: 2026-10-24T15:50:58.846Z

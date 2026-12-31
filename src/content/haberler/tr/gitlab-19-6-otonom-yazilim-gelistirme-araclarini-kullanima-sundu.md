@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GitLab 19.6, otonom yazılım geliştirme araçlarını kullanıma sundu"
+title: "GitLab 19.6, Otonom Yazılım Geliştirme Araçlarını Kullanıma Sundu"
 description: "GitLab, yazılım geliştirme süreçlerinde yapay zekâ ajanlarının yetkilerini ve güvenlik denetimlerini artıran 19.6 sürümünü yayınladı."
 category: teknoloji
 date: 2026-12-11T13:50:51.998Z

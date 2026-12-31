@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI 2026 yılında 45 milyar dolar nakit yakmayı bekliyor"
+title: "OpenAI 2026 Yılında 45 Milyar Dolar Nakit Yakmayı Bekliyor"
 description: "OpenAI'ın artan altyapı maliyetleri nedeniyle 2026 yılında 45 milyar dolar nakit yakması bekleniyor. Şirketin gelirleri artsa da donanım ve işlem gücü harcamaları mali tabloları zorluyor."
 category: ekonomi
 date: 2026-12-03T19:50:53.303Z

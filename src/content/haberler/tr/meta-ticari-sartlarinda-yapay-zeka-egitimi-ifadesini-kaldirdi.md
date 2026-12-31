@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta ticari şartlarında yapay zekâ eğitimi ifadesini kaldırdı"
+title: "Meta Ticari Şartlarında Yapay Zekâ Eğitimi İfadesini Kaldırdı"
 description: "Meta, işletme hesapları için planladığı yeni ticari şartlarındaki yapay zekâ eğitimi ibaresini gelen tepkiler üzerine çıkardı. Ancak medya kuruluşları ve uzmanlar veri kazıma yetkilerinin genişletildiğini belirtiyor."
 category: perspektif
 date: 2026-10-20T03:50:55.572Z

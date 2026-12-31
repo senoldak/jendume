@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Voxel51 3.0 fiziksel yapay zekâ projeleri için yeni veri platformunu duyurdu"
+title: "Voxel51 3.0 Fiziksel Yapay Zekâ Projeleri İçin Yeni Veri Platformunu Duyurdu"
 description: "Voxel51, arama, düzenleme ve etiketleme işlemlerini tek bir sistemde toplayan 3.0 sürümünü tanıttı."
 category: teknoloji
 date: 2026-10-18T05:50:53.743Z

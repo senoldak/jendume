@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Whoop yeni yapay zekâ asistanıyla sağlık takibini geliştiriyor"
+title: "Whoop Yeni Yapay Zekâ Asistanıyla Sağlık Takibini Geliştiriyor"
 description: "Fitness bilekliği üreticisi Whoop, kullanıcıların sağlık verilerini analiz eden ve gelecekte doktorlarla iletişim kurabilecek gelişmiş yapay zekâ asistanları üzerine yatırım yapıyor."
 category: teknoloji
 date: 2026-12-23T17:51:01.984Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google researchers release EnvHarness framework for adaptive agent training"
+title: "Google Researchers Release EnvHarness Framework for Adaptive Agent Training"
 description: "Google has open-sourced EnvHarness, a framework that dynamically adapts training environments to artificial intelligence agents' weaknesses without altering their core logic."
 category: yapay-zeka
 date: 2026-10-16T23:20:56.430Z

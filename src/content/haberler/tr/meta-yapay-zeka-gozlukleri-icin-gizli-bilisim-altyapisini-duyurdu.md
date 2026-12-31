@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yapay zekâ gözlükleri için gizli bilişim altyapısını duyurdu"
+title: "Meta Yapay Zekâ Gözlükleri İçin Gizli Bilişim Altyapısını Duyurdu"
 description: "Meta, yapay zekâ gözlüklerindeki kişisel verileri korumak amacıyla bulut tabanlı gizli bilişim mimarisini tanıttı."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nous Research launches mobile application for Hermes AI agent"
+title: "Nous Research Launches Mobile Application for Hermes AI Agent"
 description: "The open-source AI agent Hermes is now available on mobile devices through an official application, which integrates with desktop and web versions."
 category: teknoloji
 date: 2026-12-18T11:51:13.031Z

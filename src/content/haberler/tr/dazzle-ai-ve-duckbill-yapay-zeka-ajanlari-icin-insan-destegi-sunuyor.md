@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dazzle AI ve Duckbill yapay zekâ ajanları için insan desteği sunuyor"
+title: "Dazzle AI ve Duckbill Yapay Zekâ Ajanları İçin İnsan Desteği Sunuyor"
 description: "Gelişmiş yapay zekâ ajanları internet aramalarında başarılı olsa da telefon görüşmeleri ve karmaşık görevler için hâlâ insan desteğine ihtiyaç duyuyor."
 category: yapay-zeka
 date: 2026-10-31T13:52:04.963Z

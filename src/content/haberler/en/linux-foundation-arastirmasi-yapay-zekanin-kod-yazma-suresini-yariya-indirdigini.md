@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Linux Foundation study reveals generative AI cuts coding time but strains reviewers"
+title: "Linux Foundation Study Reveals Generative AI Cuts Coding Time but Strains Reviewers"
 description: "AI systems help programmers halve their coding time, but the resulting surge of pull requests creates severe bottlenecks and burnout risks for project maintainers."
 category: teknoloji
 date: 2026-10-22T13:51:02.891Z

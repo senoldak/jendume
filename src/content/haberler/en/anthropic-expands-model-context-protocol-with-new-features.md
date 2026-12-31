@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic expands Model Context Protocol with new features"
+title: "Anthropic Expands Model Context Protocol with New Features"
 description: "The protocol enabling AI assistants to interact with external tools has received updates for task management and data processing."
 category: yapay-zeka
 date: 2026-11-24T19:50:52.484Z

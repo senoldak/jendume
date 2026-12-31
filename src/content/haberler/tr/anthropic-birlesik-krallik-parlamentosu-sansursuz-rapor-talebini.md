@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Birleşik Krallık Parlamentosu'nun sansürsüz rapor talebini reddediyor"
+title: "Anthropic, Birleşik Krallık Parlamentosu'nun Sansürsüz Rapor Talebini Reddediyor"
 description: "Birleşik Krallık Parlamentosu, Anthropic'in yapay zekâ geliştirme hızına dair sansürlediği güvenlik raporunun tamamını incelemek üzere şirketi yeniden ifadeye çağırdı."
 category: dunya
 date: 2026-12-18T15:50:54.679Z

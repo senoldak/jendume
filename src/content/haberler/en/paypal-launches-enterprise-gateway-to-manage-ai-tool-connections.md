@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PayPal launches enterprise gateway to manage AI tool connections"
+title: "PayPal Launches Enterprise Gateway to Manage AI Tool Connections"
 description: "The company has developed a new protocol that centralizes nearly 200 servers and thousands of tools to streamline internal AI system operations."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Qualcomm Adreno driver update restores AI performance levels"
+title: "Qualcomm Adreno Driver Update Restores AI Performance Levels"
 description: "Qualcomm has released updates for its Adreno graphics driver and GenieX software to optimize the execution speed of local AI models."
 category: teknoloji
 date: 2026-12-23T09:51:09.085Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral, Asya-Pasifik merkezini Singapur'da açarak yerel yapay zekâ çözümlerini genişletiyor"
+title: "Mistral, Asya-Pasifik Merkezini Singapur'da Açarak Yerel Yapay Zekâ Çözümlerini Genişletiyor"
 description: "Avrupa merkezli yapay zekâ şirketi, Singapur'da yeni bir bölgesel merkez kurarak kamu hizmetleri ve robotik alanında yerel çözümler geliştirmeyi hedefliyor."
 category: dunya
 date: 2026-11-20T19:51:02.484Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Paris manifesto proposes principles against extreme wealth accumulation in the AI age"
+title: "Paris Manifesto Proposes Principles Against Extreme Wealth Accumulation in the AI Age"
 description: "An international group of academics and writers has published the Paris Manifesto to address extreme wealth accumulation and oligarchic threats in the age of artificial intelligence."
 category: perspektif
 date: 2026-11-25T11:50:54.976Z

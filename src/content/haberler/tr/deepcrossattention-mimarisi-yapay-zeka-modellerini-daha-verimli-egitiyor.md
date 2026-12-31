@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepCrossAttention mimarisi yapay zekâ modellerini daha verimli eğitiyor"
+title: "DeepCrossAttention Mimarisi Yapay Zekâ Modellerini Daha Verimli Eğitiyor"
 description: "Araştırmacılar, yapay zekâ modellerindeki bilgi kaybını önleyen ve eğitim sürecini hızlandıran yeni bir mimari geliştirdi."
 category: yapay-zeka
 date: 2026-11-24T03:50:48.950Z

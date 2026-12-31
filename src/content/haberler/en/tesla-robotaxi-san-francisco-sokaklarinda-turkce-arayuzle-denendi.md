@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla Robotaxi tested in San Francisco with a Turkish interface"
+title: "Tesla Robotaxi Tested in San Francisco with a Turkish Interface"
 description: "Tesla's Robotaxi service, powered by its autonomous driving software, was tested in San Francisco. The 13 dollar ride highlights current advancements in autonomous urban transportation."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

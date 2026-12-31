@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and artificial intelligence data centers deepen global RAM shortage"
+title: "OpenAI and Artificial Intelligence Data Centers Deepen Global RAM Shortage"
 description: "As AI data center memory demands exceed production capacity, a global RAM shortage deepens while personal computer memory usage sparks debate."
 category: teknoloji
 date: 2026-11-01T09:51:00.812Z

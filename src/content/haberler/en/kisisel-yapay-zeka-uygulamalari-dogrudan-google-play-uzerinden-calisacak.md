@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Personal AI-built apps can now run directly through Google Play"
+title: "Personal AI-Built Apps Can Now Run Directly Through Google Play"
 description: "Google announced a new feature allowing users to run and privately share custom apps built with AI tools directly on their Android devices without publishing them to the public store."
 category: teknoloji
 date: 2026-10-13T18:52:55.320Z

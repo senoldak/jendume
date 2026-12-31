@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta kamerasız Ray-Ban Meta Audio gözlüklerini duyurdu"
+title: "Meta Kamerasız Ray-Ban Meta Audio Gözlüklerini Duyurdu"
 description: "Meta, dahili yapay zekâ asistanı ve ses özellikleriyle öne çıkan yeni kamerasız Ray-Ban Meta Audio gözlüklerini kullanıcıların beğenisine sundu."
 category: teknoloji
 date: 2026-10-18T11:50:54.743Z

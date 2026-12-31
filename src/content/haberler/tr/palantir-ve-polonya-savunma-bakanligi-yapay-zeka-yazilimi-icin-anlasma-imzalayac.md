@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Palantir ve Polonya Savunma Bakanlığı yapay zekâ yazılımı için anlaşma imzalayacak"
+title: "Palantir ve Polonya Savunma Bakanlığı Yapay Zekâ Yazılımı İçin Anlaşma İmzalayacak"
 description: "Polonya Savunma Bakanlığı, silahlı kuvvetlerin karar alma süreçlerine destek olacak yapay zekâ yazılımı için Palantir Technologies ile bir sözleşme imzalayacak."
 category: dunya
 date: 2026-11-26T17:50:53.913Z

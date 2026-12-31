@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPT-4o proves effective in changing false beliefs"
+title: "GPT-4o Proves Effective in Changing False Beliefs"
 description: "A five-minute conversation with an AI chatbot convinced nearly one in 3 participants to abandon a false belief."
 category: bilim
 date: 2026-12-24T17:51:08.684Z

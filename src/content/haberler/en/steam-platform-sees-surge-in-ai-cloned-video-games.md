@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Steam platform sees surge in AI cloned video games"
+title: "Steam Platform Sees Surge in AI Cloned Video Games"
 description: "Artificial intelligence coding tools are enabling rapid cloning of video games, sparking concerns among independent and major developers over originality."
 category: teknoloji
 date: 2026-12-19T17:50:52.305Z

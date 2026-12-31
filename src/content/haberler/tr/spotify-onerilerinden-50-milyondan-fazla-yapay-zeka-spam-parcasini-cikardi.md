@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Spotify önerilerinden 50 milyondan fazla yapay zekâ spam parçasını çıkardı"
+title: "Spotify Önerilerinden 50 Milyondan Fazla Yapay Zekâ Spam Parçasını Çıkardı"
 description: "Spotify, düşük nitelikli ve yapay zekâ üretimi spam parçaları kişiselleştirilmiş önerilerden uzaklaştırdığını açıkladı."
 category: teknoloji
 date: 2026-10-20T17:50:55.962Z

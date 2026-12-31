@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Brown University study reveals deepfake laws fail to address the wider digital ecosystem"
+title: "Brown University Study Reveals Deepfake Laws Fail to Address the Wider Digital Ecosystem"
 description: "Researchers at Brown University found that current federal and state deepfake laws focus solely on individual creators while ignoring the sprawling digital ecosystem enabling AI abuse."
 category: perspektif
 date: 2026-11-09T21:50:51.242Z

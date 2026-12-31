@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Netflix yazılım geliştirme süreçlerini yapay zekâ kodlama ajanlarına uyarladı"
+title: "Netflix Yazılım Geliştirme Süreçlerini Yapay Zekâ Kodlama Ajanlarına Uyarladı"
 description: "Netflix mühendisleri, Claude Code gibi yapay zekâ kodlama ajanlarının güvenle görev yapabilmesi için yazılım geliştirme yaşam döngüsünü yeniden düzenledi."
 category: teknoloji
 date: 2026-11-23T19:50:53.758Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, yapay zekâ için yasal güvenlik sınırları talep ediyor"
+title: "Microsoft, Yapay Zekâ İçin Yasal Güvenlik Sınırları Talep Ediyor"
 description: "Microsoft, yapay zekâ sistemlerinin kontrolsüz gelişimine karşı ABD Kongresi'nden 2027 yılına kadar kapsamlı bir güvenlik yasası çıkarılmasını istedi."
 category: dunya
 date: 2026-12-09T11:50:54.108Z

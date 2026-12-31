@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Faraday Future completes sale of robotics unit"
+title: "Faraday Future Completes Sale of Robotics Unit"
 description: "Faraday Future has finalized the transfer of its robotics division to FF EAI Robotics Ecosystem through an all-share agreement valued at approximately $200 million."
 category: teknoloji
 date: 2026-10-26T17:51:09.812Z

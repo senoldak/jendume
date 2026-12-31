@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX secures $40B debt for AI chips · 26 October, midday"
+title: "SpaceX Secures $40B Debt for AI Chips · 26 October, Midday"
 description: "Elon Musk's massive financing for SpaceX and Tsinghua University's new cache system are reshaping the economic and technical landscape of AI."
 category: ekonomi
 date: 2026-10-26T15:51:37.096Z

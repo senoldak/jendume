@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mindmax raises funding to build an AI-powered personal tutor for professional exams"
+title: "Mindmax Raises Funding to Build an AI-Powered Personal Tutor for Professional Exams"
 description: "Founded by the team behind Memrise, Mindmax is building an AI-powered tutor designed to help users master professional exams and acquire new skills through real-time conversation."
 category: yapay-zeka
 date: 2026-11-05T11:50:53.328Z

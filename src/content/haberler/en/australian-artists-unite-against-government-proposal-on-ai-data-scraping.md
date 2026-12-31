@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australian artists unite against government proposal on AI data scraping"
+title: "Australian Artists Unite Against Government Proposal on AI Data Scraping"
 description: "The Australian government's consideration of allowing AI companies to scrape online content by default has sparked significant backlash from the creative community."
 category: dunya
 date: 2026-10-31T19:51:49.435Z

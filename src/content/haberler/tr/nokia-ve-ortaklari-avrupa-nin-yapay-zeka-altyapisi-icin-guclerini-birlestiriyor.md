@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nokia ve ortakları Avrupa'nın yapay zekâ altyapısı için güçlerini birleştiriyor"
+title: "Nokia ve Ortakları Avrupa'nın Yapay Zekâ Altyapısı İçin Güçlerini Birleştiriyor"
 description: "Nokia, Nscale, Skeleton, Telia ve Verda, Avrupa Birliği'nin planladığı yapay zekâ fabrikaları ihalesine katılmak için \"AI Gigafactory Northern\" adıyla bir konsorsiyum kurdu."
 category: dunya
 date: 2026-11-16T18:50:58.163Z

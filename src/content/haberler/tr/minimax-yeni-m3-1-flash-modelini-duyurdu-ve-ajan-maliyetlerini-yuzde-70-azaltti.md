@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MiniMax yeni M3.1 Flash modelini duyurdu ve ajan maliyetlerini yüzde 70 azalttı"
+title: "MiniMax Yeni M3.1 Flash Modelini Duyurdu ve Ajan Maliyetlerini Yüzde 70 Azalttı"
 description: "Çin merkezli yapay zekâ geliştiricisi MiniMax, ajan görevlerinde maliyetleri yüzde 70 düşüren yeni modeli M3.1 Flash'ı kullanıma sundu."
 category: teknoloji
 date: 2026-10-20T03:50:55.572Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Magenta RealTime 3 müzisyenlerle gerçek zamanlı doğaçlama yapıyor"
+title: "Magenta RealTime 3 Müzisyenlerle Gerçek Zamanlı Doğaçlama Yapıyor"
 description: "Google tarafından geliştirilen açık ağırlıklı model Magenta RealTime 3, canlı ses akışlarını dinleyerek müzisyenlere anında eşlik ediyor."
 category: yapay-zeka
 date: 2026-12-13T21:50:51.136Z

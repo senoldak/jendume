@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PRISM benchmark brings deeper reliability to AI-driven software testing"
+title: "PRISM Benchmark Brings Deeper Reliability to AI-Driven Software Testing"
 description: "A new evaluation framework called PRISM moves beyond simple pass/fail rates to measure the reliability, perception, and intent of AI agents in software testing."
 category: teknoloji
 date: 2026-12-03T09:50:56.018Z

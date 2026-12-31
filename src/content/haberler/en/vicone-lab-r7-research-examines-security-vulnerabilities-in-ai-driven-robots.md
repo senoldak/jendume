@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "VicOne LAB R7 research examines security vulnerabilities in AI-driven robots"
+title: "VicOne LAB R7 Research Examines Security Vulnerabilities in AI-Driven Robots"
 description: "Researchers revealed how manipulated visual and auditory inputs can alter the behaviors of autonomous robots and artificial intelligence models."
 category: teknoloji
 date: 2026-10-27T17:51:02.057Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Salesforce introduces dedicated identities and shared memory for AI agents"
+title: "Salesforce Introduces Dedicated Identities and Shared Memory for AI Agents"
 description: "Salesforce announced two new core updates, Agent Identity and Agent Memory, to enhance enterprise control over artificial intelligence agents."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

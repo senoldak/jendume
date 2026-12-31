@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hack The Box study reveals rapid rise of AI in cybersecurity projects"
+title: "Hack the Box Study Reveals Rapid Rise of AI in Cybersecurity Projects"
 description: "A new analysis shows that more than half of popular cybersecurity projects now incorporate artificial intelligence technologies."
 category: teknoloji
 date: 2026-12-09T17:50:57.287Z

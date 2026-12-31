@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Companies scale back AI spending as hardware market faces major shifts"
+title: "Companies Scale Back AI Spending as Hardware Market Faces Major Shifts"
 description: "Massive investments in AI infrastructure are failing to deliver expected productivity, forcing tech giants to tighten budgets and rethink strategies."
 category: ekonomi
 date: 2026-10-30T13:51:58.733Z

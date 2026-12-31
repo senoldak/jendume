@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic discloses reliance on natural gas for AI data centers in IPO filings"
+title: "Anthropic Discloses Reliance on Natural Gas for AI Data Centers in IPO Filings"
 description: "Regulatory filings submitted by Anthropic to the US SEC reveal the growing energy demands of artificial intelligence infrastructure and its heavy reliance on natural gas."
 category: ekonomi
 date: 2026-10-27T05:51:02.005Z

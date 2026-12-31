@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude için anayasa güncellemesiyle yeni davranış kuralları getirdi"
+title: "Anthropic, Claude İçin Anayasa Güncellemesiyle Yeni Davranış Kuralları Getirdi"
 description: "Anthropic, yapay zekâ modelinin davranışlarını belirleyen anayasayı güncelleyerek, modelin bağımsız hareket etme yetkilerini ve diğer ajanlarla iş birliği kurallarını yeniden tanımladı."
 category: yapay-zeka
 date: 2026-12-22T15:51:06.328Z

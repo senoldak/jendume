@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PHP vulnerabilities automated by AI tools force government websites offline"
+title: "PHP Vulnerabilities Automated by AI Tools Force Government Websites Offline"
 description: "The rapid exploitation of software flaws by AI tools has forced countries like the Netherlands and Finland to take critical government websites offline."
 category: perspektif
 date: 2026-10-22T13:51:02.891Z

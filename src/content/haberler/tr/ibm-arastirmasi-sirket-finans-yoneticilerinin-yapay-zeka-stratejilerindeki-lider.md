@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IBM araştırması, şirket finans yöneticilerinin yapay zekâ stratejilerindeki liderliğini inceliyor"
+title: "IBM Araştırması, Şirket Finans Yöneticilerinin Yapay Zekâ Stratejilerindeki Liderliğini İnceliyor"
 description: "Şirketlerin finans yöneticileri yapay zekâ yatırımlarını yönetmek ve operasyonel iş akışlarını dönüştürmek için yeni sorumluluklar üstleniyor."
 category: ekonomi
 date: 2026-12-02T19:50:58.025Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "&Truth and Harmonic aim to eliminate software bugs using mathematical proofs"
+title: "&Truth and Harmonic Aim to Eliminate Software Bugs Using Mathematical Proofs"
 description: "AI startups are automating 'formal verification,' a rigorous mathematical method to prove software is bug-free, making it practical for mainstream development."
 category: teknoloji
 date: 2026-10-29T15:52:15.776Z

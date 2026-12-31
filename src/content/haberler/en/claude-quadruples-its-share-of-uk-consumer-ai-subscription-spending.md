@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude quadruples its share of UK consumer AI subscription spending"
+title: "Claude Quadruples Its Share of UK Consumer AI Subscription Spending"
 description: "A new economic study reveals that consumer spending on AI subscriptions is shifting toward Claude, highlighting rapid market growth and changing user preferences."
 category: ekonomi
 date: 2026-11-05T13:50:50.475Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, iCloud e-posta ve takvim desteğini ChatGPT'ye ekledi"
+title: "OpenAI, iCloud E-Posta ve Takvim Desteğini ChatGPT'ye Ekledi"
 description: "OpenAI, kullanıcıların Apple e-posta ve takvim hizmetlerini ChatGPT ile doğrudan entegre etmesini sağlayan yeni eklentileri duyurdu."
 category: teknoloji
 date: 2026-10-27T21:50:59.920Z

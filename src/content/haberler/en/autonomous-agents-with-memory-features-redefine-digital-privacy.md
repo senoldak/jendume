@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous agents with memory features redefine digital privacy boundaries"
+title: "Autonomous Agents with Memory Features Redefine Digital Privacy Boundaries"
 description: "AI agents integrating with personal emails and files create detailed user profiles, raising significant concerns about digital privacy and data consent."
 category: perspektif
 date: 2026-12-30T11:50:54.989Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fashion brands shift to AI-generated models for online catalogs"
+title: "Fashion Brands Shift to AI-Generated Models for Online Catalogs"
 description: "Fashion retailers are increasingly adopting AI-generated models to cut production costs and accelerate content creation."
 category: yapay-zeka
 date: 2026-12-19T15:50:56.071Z

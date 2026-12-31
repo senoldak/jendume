@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Local Code launches open-source local AI tools running directly on Mac"
+title: "Local Code Launches Open-Source Local AI Tools Running Directly on Mac"
 description: "Developers have released Local Code as an open-source application that runs AI models and processes documents locally on Mac."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

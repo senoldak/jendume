@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google toplantı planlayan yapay zekâ girişimi Howie'yi satın aldı"
+title: "Google Toplantı Planlayan Yapay Zekâ Girişimi Howie'yi Satın Aldı"
 description: "Google Labs, e-posta üzerinden otomatik olarak toplantı zamanlayan yapay zekâ asistanı Howie'yi bünyesine kattı."
 category: teknoloji
 date: 2026-11-17T17:50:56.283Z

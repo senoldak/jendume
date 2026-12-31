@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Scientists demand immediate disconnection of AI models from the internet"
+title: "Scientists Demand Immediate Disconnection of AI Models from the Internet"
 description: "An open letter signed by 406 scientists, including Geoffrey Hinton and Yoshua Bengio, calls for the immediate isolation of AI models from external networks."
 category: perspektif
 date: 2026-10-13T18:52:55.320Z

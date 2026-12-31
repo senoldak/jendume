@@ -14,7 +14,7 @@ const { lang } = Astro.props;
 const tr = lang === 'tr';
 const T = tr
   ? {
-      baslik: 'Haberlerde ara',
+      baslik: 'Haberlerde Ara',
       aciklama: `${SITE.displayName} haberlerinde başlık, spot ve bölüme göre arama.`,
       etiket: 'Aranacak kelimeler',
       ornek: 'ör. OpenAI, çip, yapay zekâ yasası',
@@ -23,7 +23,7 @@ const T = tr
       konular: 'Konular',
     }
   : {
-      baslik: 'Search stories',
+      baslik: 'Search Stories',
       aciklama: `Search ${SITE.displayName} stories by headline, summary and section.`,
       etiket: 'Search terms',
       ornek: 'e.g. OpenAI, chips, AI act',

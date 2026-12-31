@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Matt Husk exposes AI model weaknesses through viral comedy"
+title: "Matt Husk Exposes AI Model Weaknesses Through Viral Comedy"
 description: "Content creator Matt Husk challenges the \"can do anything\" narrative of AI companies by testing models with everyday tasks and highlighting their failures."
 category: perspektif
 date: 2026-11-05T11:50:53.328Z

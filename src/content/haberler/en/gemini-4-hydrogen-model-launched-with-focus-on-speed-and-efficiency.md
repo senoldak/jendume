@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini 4 Hydrogen model launched with focus on speed and efficiency"
+title: "Gemini 4 Hydrogen Model Launched with Focus on Speed and Efficiency"
 description: "Google has introduced the Gemini 4 Hydrogen model, prioritizing speed and autonomous workflows. It operates 2.5 times faster than its predecessor, the Flash series."
 category: yapay-zeka
 date: 2026-11-13T07:50:54.786Z

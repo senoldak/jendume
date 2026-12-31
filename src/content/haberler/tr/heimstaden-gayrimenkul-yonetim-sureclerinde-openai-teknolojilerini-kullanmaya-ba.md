@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Heimstaden, gayrimenkul yönetim süreçlerinde OpenAI teknolojilerini kullanmaya başladı"
+title: "Heimstaden, Gayrimenkul Yönetim Süreçlerinde OpenAI Teknolojilerini Kullanmaya Başladı"
 description: "Avrupalı konut gayrimenkul işletmecisi Heimstaden, ev kiralama süreçlerini ve çevresel risk analizlerini OpenAI araçlarıyla yeniden yapılandırıyor."
 category: teknoloji
 date: 2026-11-03T11:50:58.091Z

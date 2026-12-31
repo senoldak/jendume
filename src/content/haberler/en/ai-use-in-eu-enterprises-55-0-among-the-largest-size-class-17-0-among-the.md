@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "yapay-zeka-buyuk-sirket-efsanesi"
 uretim: yazi-isleri
-title: "AI use in EU enterprises: 55.0% among the largest size class, 17.0% among the smallest"
+title: "AI Use in EU Enterprises: 55.0% Among the Largest Size Class, 17.0% Among the Smallest"
 description: "In the Eurostat data the share rose in all three size classes in two years; nearly half of even the largest class does not use AI, and among the countries listed the gap within one size class is of the same order as the gap between classes."
 category: yapay-zeka
 why_matters: "The spread of AI in business is often told through the split between large and small firms. An official survey shows in numbers what that split confirms and what it does not."
@@ -23,7 +23,7 @@ When Eurostat counts use, it means that an enterprise uses at least one of eight
 
 This article asks how robust the size gap is. We first set the three classes side by side, then look at the change over 2023–2025, at the technologies and at the countries. After that we read the data from the other direction: 44.84% of even the largest class uses none of these technologies, and among the countries listed the gap within one size class is of the same order as the gap between classes.
 
-## Three classes, three different pictures
+## Three Classes, Three Different Pictures
 
 Enterprises are grouped by employment: those with 10–49 employees are small, those with 50–249 are medium, and those with 250 or more are large. The survey population is enterprises with at least 10 employees. Micro enterprises (0–9 employees) are covered on an optional basis, and this series carries no published value for them.
 
@@ -34,7 +34,7 @@ Use rises with size: 17.0% in the small class, 30.4% in the medium class, 55.0% 
 
 Eurostat's methodological note reports that of the 1.53 million enterprises in the population, about 83% are small, 14% medium and 3% large. The survey covered a sample of 157,000 enterprises. The classes differ in weight; this article does not turn those weights into numbers of users, and compares only the share within each class.
 
-## How far did each class rise in two years?
+## How Far Did Each Class Rise in Two Years?
 
 Back in 2023 the share was 6.41% in the small class, 13.07% in the medium class and 30.48% in the large class. In 2025 the values were 17.0%, 30.36% and 55.03%.
 
@@ -49,7 +49,7 @@ Eurostat also publishes the series for the year 2021. That year the share was 6.
 
 A caution applies here. Eurostat states that changes in definitions, made so that the survey can follow the development of information and communication technology, limit comparison over time. A value for the technology of picture, video and audio generation is published only for the year 2025: 8.1% among enterprises with 10–49 employees and 27.92% in the large class. Because that technology is part of the definition of using at least one technology, the values for the year 2025 may not be built from exactly the same question as earlier ones. For that reason we read the change over 2023–2025 as an ordering of the classes relative to each other, not as a precise measure.
 
-## Where is the gap widest among technologies?
+## Where Is the Gap Widest Among Technologies?
 
 Across all eight technologies the large-class share is higher than the small-class share. The size of the gap differs by technology.
 
@@ -66,7 +66,7 @@ Purposes of use show a similar split. For marketing and sales, the share of smal
 
 There is also the breadth of use. Of the AI-using enterprises with 10–49 employees, 62.2% use at least two technologies together. In the large class the share is 79.9%. Among users, the share of those content with a single technology is higher in the small class than in the large one.
 
-## Same size, different country
+## Same Size, Different Country
 
 Beside the gap between classes there is a gap between countries. Among enterprises with 10–49 employees, the share using AI in 2025 was 37.45% in Denmark, 33.51% in Finland, 28.76% in the Netherlands, 23.06% in Germany, 17.0% in the EU overall, 15.04% in France, 14.23% in Italy, 6.55% in Türkiye, 5.79% in Poland and 4.13% in Romania.
 
@@ -81,7 +81,7 @@ Ratios between the classes also vary by country. In Denmark the small-class shar
 
 Over 2023–2025 the small-class share rose in every country in the table. The change is 32.3% in Türkiye, 138.2% in Germany, 157.3% in Poland, 191.9% in Finland, 202.7% in Denmark, 226.4% in Italy and 286.0% in Romania. When the starting value is low, a percentage change grows quickly; the share in Romania was 1.07% in 2023.
 
-## The half of the large class that does not use AI
+## The Half of the Large Class That Does Not Use AI
 
 Many enterprises that do not use AI are found among the large ones too. Of enterprises with 250 or more employees, 55.03% use at least one technology and 44.84% use none.
 
@@ -91,7 +91,7 @@ Among large enterprises a lack of expertise stands at 10.32% and cost at 5.51%. 
 
 Our reading of these lines is limited to measurement. The Eurostat table's unit is the percentage of enterprises in the class. From the survey table it cannot be told which enterprises were asked for reasons or whether respondents could mark several; for that reason we do not compare reason rates with the share of non-users, and only compare the answers of the two classes with each other.
 
-## Counter-reading: size or sector?
+## Counter-Reading: Size or Sector?
 
 Size may not be the only explanation of the size gap. If enterprises are spread across sectors unequally between classes, part of the visible class gap may come from sector differences.
 
@@ -99,7 +99,7 @@ Sector figures cover all enterprises with at least 10 employees together. In 202
 
 Placing these two results side by side, we cannot say how much size and sector each determine separately. In the tables Eurostat publishes, sector and size do not cross: there is no cell for large enterprises in information and communication. So part of the class gap may come from the sector mix. This article can neither confirm nor rule that out.
 
-## What does this data not measure?
+## What Does This Data Not Measure?
 
 First comes coverage. The series includes all activities except agriculture, forestry, fishing, mining and quarrying, and the financial sector. Enterprises with fewer than 10 employees are outside it. That leaves out the smallest part of the enterprise population.
 
@@ -111,7 +111,7 @@ Fourth, sampling. The survey is a sample survey; yearly values can change, espec
 
 Fifth, self-reporting. The survey rests on what enterprises report themselves. What is measured is not use as such but an enterprise saying that it uses.
 
-## How we calculated
+## How We Calculated
 
 We pulled all values from Eurostat's dataset on AI by size class of enterprise (isoc_eb_ai), and sector values from its dataset on AI by activity (isoc_eb_ain2). The measure is the percentage of enterprises in the given class that use AI technologies. The classes are enterprises with 10–49, 50–249 and 250 or more employees; coverage is non-financial activities; the EU total is the aggregate with Eurostat's current membership. Class weights and sample size come from Eurostat's methodological note. We pulled the values through Eurostat's data interface in October 2026, each with its own query; the dataset was last updated in June 2026.
 

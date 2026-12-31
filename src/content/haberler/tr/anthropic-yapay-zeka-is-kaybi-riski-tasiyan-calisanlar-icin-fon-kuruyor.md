@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ iş kaybı riski taşıyan çalışanlar için fon kuruyor"
+title: "Anthropic Yapay Zekâ İş Kaybı Riski Taşıyan Çalışanlar İçin Fon Kuruyor"
 description: "Anthropic, hızlı yapay zekâ gelişimi nedeniyle işini kaybetme riski taşıyan çalışanlara doğrudan ödeme yapmayı değerlendirdiği yeni bir halk yararı fonu kurduğunu duyurdu."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA, GTC Washington etkinliğinde yeni açık kaynaklı yapay zekâ modellerini tanıttı"
+title: "NVIDIA, GTC Washington Etkinliğinde Yeni Açık Kaynaklı Yapay Zekâ Modellerini Tanıttı"
 description: "NVIDIA yöneticisi Kari Briski, GTC Washington, D.C. etkinliğinde yazılım geliştirmede köklü bir değişim yaşandığını belirterek yeni açık kaynaklı model ve araçlarını duyurdu."
 category: teknoloji
 date: 2026-12-02T03:51:01.226Z

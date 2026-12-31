@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon sağlık asistanı güvenlik açıklarını basit komutlarla ifşa etti"
+title: "Amazon Sağlık Asistanı Güvenlik Açıklarını Basit Komutlarla İfşa Etti"
 description: "Tel Aviv merkezli bir güvenlik girişimi, Amazon'un sağlık yapay zekâsını basit İngilizce komutlarla manipüle ederek sistemin iç işleyişini ve güvenlik açıklarını ortaya çıkardı."
 category: yapay-zeka
 date: 2026-12-28T19:50:59.865Z

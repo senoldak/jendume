@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New on-device reasoning model brings advanced agent capabilities to laptops"
+title: "New On-Device Reasoning Model Brings Advanced Agent Capabilities to Laptops"
 description: "Liquid AI has released LFM2.5-24B-A2B, an open-weight reasoning model designed to run efficiently on personal laptops and mini PCs."
 category: teknoloji
 date: 2026-10-14T10:51:03.326Z

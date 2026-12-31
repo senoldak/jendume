@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Salesforce and AWS integrate autonomous AI agents"
+title: "Salesforce and AWS Integrate Autonomous AI Agents"
 description: "Salesforce and Amazon Web Services announced a new integration that brings enterprise data and AI agents together in a unified workspace."
 category: teknoloji
 date: 2026-11-30T19:50:52.133Z

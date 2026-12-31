@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple Intelligence begins developer testing in China on November 4"
+title: "Apple Intelligence Begins Developer Testing in China on November 4"
 description: "Apple is launching developer testing for Apple Intelligence features in China on November 4, aiming for a general rollout with iOS 27.3 in December."
 category: teknoloji
 date: 2026-10-31T07:51:56.336Z

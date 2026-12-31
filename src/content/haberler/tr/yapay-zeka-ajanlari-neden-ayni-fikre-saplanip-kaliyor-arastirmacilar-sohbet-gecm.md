@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft Research: Ajanlar sohbet geçmişine takılınca yeni fikir üretemiyor"
+title: "Microsoft Research: Ajanlar Sohbet Geçmişine Takılınca Yeni Fikir Üretemiyor"
 description: "Microsoft Research araştırmacıları, uzun süre çalışan yapay zekâ ajanlarının eski sohbet geçmişine bağlı kaldığında yeni çözümler üretemediğini ortaya koydu."
 category: bilim
 date: 2026-10-12T11:40:00Z
@@ -15,7 +15,7 @@ Microsoft Research bünyesindeki araştırmacılar, kendi kendine hipotez kurup 
 
 Araştırma ekibi, aynı görev üzerinde çalışan bir yapay zekâ ajanını 8 bağımsız denemede gözlemledi. Aynı hesaplama gücü verilmesine rağmen denemelerin nihai başarı puanları 68,3 ile 100,0 arasında büyük farklılıklar gösterdi ve ek işlem gücü verilmesi bu farkı kapatmadı.
 
-## “Fikir havzası” tuzağından çıkış
+## “Fikir Havzası” Tuzağından Çıkış
 
 Üretilen tüm çözümleri iki boyutlu bir harita üzerinde inceleyen bilim insanları, tek bir denemedeki ajanın neredeyse her zaman ilk bulduğu çözümün etrafındaki dar bir “fikir havzası” içinde kaldığını tespit etti. Ajan, kalan tüm enerjisini daha iyi bir yol aramak yerine mevcut ortalama fikri cilalamaya harcıyor.
 

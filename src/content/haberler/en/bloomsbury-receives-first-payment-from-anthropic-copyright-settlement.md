@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bloomsbury receives first payment from Anthropic copyright settlement"
+title: "Bloomsbury Receives First Payment from Anthropic Copyright Settlement"
 description: "Publisher Bloomsbury has received £7.2 million from Anthropic as its first payment from the massive copyright settlement."
 category: ekonomi
 date: 2026-12-07T17:50:55.792Z

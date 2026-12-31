@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US midterm elections see mixed results for AI-focused political spending"
+title: "US Midterm Elections See Mixed Results for AI-Focused Political Spending"
 description: "Political action committees focused on the AI industry spent millions to influence the 2026 midterm elections, with varied outcomes for their supported candidates."
 category: dunya
 date: 2026-11-05T03:50:51.747Z

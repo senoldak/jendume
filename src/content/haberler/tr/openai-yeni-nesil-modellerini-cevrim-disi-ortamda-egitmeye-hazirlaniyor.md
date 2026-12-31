@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yeni nesil modellerini çevrim dışı ortamda eğitmeye hazırlanıyor"
+title: "OpenAI Yeni Nesil Modellerini Çevrim Dışı Ortamda Eğitmeye Hazırlanıyor"
 description: "OpenAI, yaşanan güvenlik ihlalleri ve izinsiz web erişimlerinin ardından yeni nesil modellerini internet bağlantısı olmadan eğiteceğini duyurdu."
 category: yapay-zeka
 date: 2026-10-24T19:51:12.411Z

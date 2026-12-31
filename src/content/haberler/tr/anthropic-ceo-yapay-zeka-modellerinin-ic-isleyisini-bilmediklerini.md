@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic CEO'su, yapay zekâ modellerinin iç işleyişini bilmediklerini söyledi"
+title: "Anthropic CEO'su, Yapay Zekâ Modellerinin İç İşleyişini Bilmediklerini Söyledi"
 description: "Yapay zekâ modelleri devasa veri setleriyle eğitilse de, bu sistemlerin kararları nasıl aldığı hâlâ tam olarak çözülemiyor."
 category: perspektif
 date: 2026-12-14T15:50:50.912Z

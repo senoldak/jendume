@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic Mythos model uncovers vulnerabilities while accelerating cyberattacks"
+title: "Anthropic Mythos Model Uncovers Vulnerabilities While Accelerating Cyberattacks"
 description: "Anthropic's Mythos model helps security teams identify software vulnerabilities faster while simultaneously enabling attackers to exploit them with increased speed."
 category: teknoloji
 date: 2026-12-23T11:50:57.447Z

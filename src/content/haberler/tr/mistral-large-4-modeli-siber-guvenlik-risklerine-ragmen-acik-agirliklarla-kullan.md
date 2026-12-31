@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral Large 4 modeli siber güvenlik risklerine rağmen açık ağırlıklarla kullanıma sunuldu"
+title: "Mistral Large 4 Modeli Siber Güvenlik Risklerine Rağmen Açık Ağırlıklarla Kullanıma Sunuldu"
 description: "Mistral AI, trilyon parametreli yeni modeli Mistral Large 4'ü siber saldırı risklerine dair uyarılara rağmen açık ağırlıklarla kullanıma sundu."
 category: yapay-zeka
 date: 2026-10-30T13:51:58.733Z

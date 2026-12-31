@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Vera işlemcisi yapay zekâ ajanları için hız ve verimlilik standartlarını belirliyor"
+title: "NVIDIA Vera İşlemcisi Yapay Zekâ Ajanları İçin Hız ve Verimlilik Standartlarını Belirliyor"
 description: "NVIDIA'nın yeni Vera işlemcisi, yapay zekâ ajanlarının çalışma süreçlerinde geleneksel x86 mimarilerine kıyasla çok daha yüksek hız ve enerji verimliliği sunuyor."
 category: teknoloji
 date: 2026-11-05T21:50:50.749Z

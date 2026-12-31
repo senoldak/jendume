@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nükleer santraller yapay zekâ veri merkezlerinin enerji ihtiyacı için yeniden açılıyor"
+title: "Nükleer Santraller Yapay Zekâ Veri Merkezlerinin Enerji İhtiyacı İçin Yeniden Açılıyor"
 description: "Yapay zekâ veri merkezlerinin artan enerji talebini karşılamak amacıyla ABD'de yıllar önce kapatılmış üç nükleer santralin yeniden faaliyete geçirilmesi planlanıyor."
 category: teknoloji
 date: 2026-10-21T15:51:28.381Z

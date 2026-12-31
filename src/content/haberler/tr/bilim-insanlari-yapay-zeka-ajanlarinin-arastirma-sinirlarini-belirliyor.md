@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bilim insanları yapay zekâ ajanlarının araştırma sınırlarını belirliyor"
+title: "Bilim İnsanları Yapay Zekâ Ajanlarının Araştırma Sınırlarını Belirliyor"
 description: "Araştırma görevlerini yerine getiren otonom yapay zekâ sistemlerinin bilimsel çalışmalarda güvenle kullanılabilmesi için yeni denetim ve etik ilkeler belirleniyor."
 category: bilim
 date: 2026-11-25T19:50:51.179Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Diamond Foundry yapay zekâ çiplerini soğutmak için elmas yonga geliştirdi"
+title: "Diamond Foundry Yapay Zekâ Çiplerini Soğutmak İçin Elmas Yonga Geliştirdi"
 description: "Diamond Foundry, yapay zekâ işlemcilerinin aşırı ısınma sorununa çözüm olarak 200 mm çapında tek kristal elmas yonga plakası geliştirdi."
 category: teknoloji
 date: 2026-11-09T13:50:55.991Z

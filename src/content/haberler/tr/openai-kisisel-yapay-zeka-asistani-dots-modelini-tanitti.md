@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI kişisel yapay zekâ asistanı dots modelini tanıttı"
+title: "OpenAI Kişisel Yapay Zekâ Asistanı Dots Modelini Tanıttı"
 description: "OpenAI, arka planda sürekli çalışarak kullanıcıların işlerini organize eden yeni yapay zekâ asistanı dots'u duyurdu."
 category: yapay-zeka
 date: 2026-10-27T03:50:58.522Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Shutterstock launches new platform for AI developers to access training data"
+title: "Shutterstock Launches New Platform for AI Developers to Access Training Data"
 description: "The company has launched a new platform to simplify access to the massive datasets required for training artificial intelligence models."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

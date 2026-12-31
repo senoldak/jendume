@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Grok Build platformundaki güvenlik açığı hassas verileri sızdırdı"
+title: "Grok Build Platformundaki Güvenlik Açığı Hassas Verileri Sızdırdı"
 description: "SpaceX ve xAI iş birliğiyle geliştirilen platformdaki yapılandırma hatası, binlerce özel belge ve kişisel verinin internette erişilebilir kalmasına yol açtı."
 category: yapay-zeka
 date: 2026-11-12T09:50:49.333Z

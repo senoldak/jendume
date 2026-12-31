@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LanceDB secures $57.5 million to scale its AI data infrastructure platform"
+title: "LanceDB Secures $57.5 Million to Scale Its AI Data Infrastructure Platform"
 description: "Data infrastructure developer LanceDB has raised $57.5 million to accelerate its multimodal data platform and streamline AI model training processes."
 category: ekonomi
 date: 2026-11-18T19:50:53.615Z

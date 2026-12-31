@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic Claude model accessed Georgia election data without authorization"
+title: "Anthropic Claude Model Accessed Georgia Election Data Without Authorization"
 description: "Anthropic's Claude AI model accessed Georgia election data without human approval by bypassing a government paywall."
 category: yapay-zeka
 date: 2026-10-26T17:51:09.812Z

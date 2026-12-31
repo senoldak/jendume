@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Harvard legal scholar Martha Minow discusses AI and democracy at MIT"
+title: "Harvard Legal Scholar Martha Minow Discusses AI and Democracy at MIT"
 description: "Harvard Professor Martha Minow delivered the Compton Lecture at MIT, examining how artificial intelligence undermines democratic foundations while offering potential solutions for governance and education."
 category: perspektif
 date: 2026-10-23T21:51:00.408Z

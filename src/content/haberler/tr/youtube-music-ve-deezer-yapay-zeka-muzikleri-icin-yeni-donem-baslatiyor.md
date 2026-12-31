@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "YouTube Music ve Deezer yapay zekâ müzikleri için yeni dönem başlatıyor"
+title: "YouTube Music ve Deezer Yapay Zekâ Müzikleri İçin Yeni Dönem Başlatıyor"
 description: "YouTube Music yapay zekâ ürünü şarkıları etiketlemeye hazırlanırken, Deezer kullanıcıların bu tür içerikleri akışlarından tamamen çıkarabilmesini sağlayacak bir düğme sunacağını açıkladı."
 category: teknoloji
 date: 2026-10-17T03:50:54.401Z

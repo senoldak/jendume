@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude yapay zekâ modeli Kurt Gödel'in gizli matematik teoremlerini gün yüzüne çıkardı"
+title: "Claude Yapay Zekâ Modeli Kurt Gödel'in Gizli Matematik Teoremlerini Gün Yüzüne Çıkardı"
 description: "Yapay zekâ, ünlü matematikçi Kurt Gödel'in on yıllardır çözülemeyen el yazması notlarını analiz ederek yüzlerce kanıtlanmış teoremi ortaya çıkardı."
 category: bilim
 date: 2026-11-13T17:50:54.274Z

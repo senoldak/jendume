@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NoTraffic system causes traffic gridlock in Saint-Jerome"
+title: "NoTraffic System Causes Traffic Gridlock in Saint-Jerome"
 description: "AI-powered traffic lights in Saint-Jerome, Canada, malfunctioned during the holiday shopping rush, causing significant traffic congestion."
 category: teknoloji
 date: 2026-12-29T15:50:58.076Z

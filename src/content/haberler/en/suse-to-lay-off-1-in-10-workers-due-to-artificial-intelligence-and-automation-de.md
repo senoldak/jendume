@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SUSE to lay off 1 in 10 workers due to artificial intelligence and automation developments"
+title: "SUSE to Lay Off 1 in 10 Workers Due to Artificial Intelligence and Automation Developments"
 description: "Enterprise Linux provider SUSE announced it will lay off 10 percent of its workforce, citing automation and artificial intelligence."
 category: ekonomi
 date: 2026-11-03T19:50:55.983Z

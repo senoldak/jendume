@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA bulut ortakları Avrupa genelinde altyapıyı büyütüyor"
+title: "NVIDIA Bulut Ortakları Avrupa Genelinde Altyapıyı Büyütüyor"
 description: "Avrupa'daki yapay zekâ bulut ortakları, bölgesel bilgi işlem kapasitesini artırarak güvenli ve açık yapay zekâ altyapıları kuruyor."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

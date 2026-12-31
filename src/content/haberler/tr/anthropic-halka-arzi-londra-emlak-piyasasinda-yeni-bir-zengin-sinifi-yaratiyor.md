@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arzı Londra emlak piyasasında yeni bir zengin sınıfı yaratıyor"
+title: "Anthropic Halka Arzı Londra Emlak Piyasasında Yeni Bir Zengin Sınıfı Yaratıyor"
 description: "Anthropic'in beklenen halka arzı, binlerce çalışanı milyoner yaparak Londra'nın lüks konut piyasasında büyük bir hareketliliğe neden oluyor."
 category: ekonomi
 date: 2026-11-17T07:50:49.574Z

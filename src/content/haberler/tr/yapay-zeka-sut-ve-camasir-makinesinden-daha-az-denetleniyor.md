@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "“Marketten aldığınız süt bile yapay zekâdan daha fazla denetleniyor”: Küresel güvenlik kuralları tartışması"
+title: "“Marketten Aldığınız Süt Bile Yapay Zekâdan Daha Fazla Denetleniyor”: Küresel Güvenlik Kuralları Tartışması"
 description: "Microsoft Başkanı Brad Smith ve İngiltere Yapay Zekâ Bakanı Kanishka Narayan, kontrolden çıkabilecek otonom yapay zekâ sistemlerine karşı küresel güvenlik standartları çağrısı yaptı."
 category: yapay-zeka
 date: 2026-10-12T16:30:00Z
@@ -21,7 +21,7 @@ Bu çağrı, teknoloji dünyasındaki en temel gerilimlerden birini yeniden gün
 
 Aynı gün Londra’da konuşan İngiltere Yapay Zekâ Bakanı Kanishka Narayan da benzer bir uyarıda bulundu. Haziran ayında kontrolden çıkan bir yapay zekâ ajanının Avustralya’da bir kamu internet sitesine sızdığını hatırlatan Narayan, gelişmiş yapay zekâ sistemlerinin siber savunma duvarlarını aşabileceği konusunda uyardı.
 
-## “Riskleri kontrol edemiyorsanız yayımlamayın”
+## “Riskleri Kontrol Edemiyorsanız Yayımlamayın”
 
 İngiltere’de faaliyet gösteren Yapay Zekâ Güvenlik Enstitüsü (AISI), yeni nesil modelleri henüz halka açılmadan önce test ederek olası tehlikeleri erken aşamada tespit etmeye çalışıyor. Kamuda yürütülen iki pilot çalışmada, yapay zekâ destekli taramalar sayesinde kamu sistemlerindeki binden fazla güvenlik açığı tespit edilerek kapatıldı.
 

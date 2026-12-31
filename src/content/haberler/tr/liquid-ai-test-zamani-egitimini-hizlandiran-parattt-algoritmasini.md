@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Liquid AI, test zamanı eğitimini hızlandıran ParaTTT algoritmasını geliştirdi"
+title: "Liquid AI, Test Zamanı Eğitimini Hızlandıran ParaTTT Algoritmasını Geliştirdi"
 description: "Liquid AI, yapay zekâ modellerinin öğrenme sürecini hızlandıran yeni bir yöntem olan ParaTTT'yi tanıttı. Bu teknoloji, modellerin daha hızlı eğitilmesini sağlarken bellek performansını artırıyor."
 category: yapay-zeka
 date: 2026-12-19T09:50:58.424Z

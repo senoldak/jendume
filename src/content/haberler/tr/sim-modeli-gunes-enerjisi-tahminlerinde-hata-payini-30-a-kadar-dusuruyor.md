@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SIM modeli güneş enerjisi tahminlerinde hata payını %30'a kadar düşürüyor"
+title: "SIM Modeli Güneş Enerjisi Tahminlerinde Hata Payını %30'a Kadar Düşürüyor"
 description: "Atina ve Hindistan'daki araştırmacılar, geçmiş hava durumu verilerini analiz ederek güneş enerjisi üretimini daha isabetli öngören yeni bir yapay zekâ modeli geliştirdi."
 category: bilim
 date: 2026-12-09T21:50:49.330Z

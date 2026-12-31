@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Genç kuşak yapay zekâ içeriklerine karşı mesafesini koruyor"
+title: "Genç Kuşak Yapay Zekâ İçeriklerine Karşı Mesafesini Koruyor"
 description: "Bain & Co araştırmasına göre, özellikle 18-24 yaş arası gençler yapay zekâ ile üretilen içeriklere karşı tepkilerini artırıyor."
 category: perspektif
 date: 2026-12-23T17:51:01.984Z

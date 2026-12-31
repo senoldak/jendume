@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic biyolojik keşifler için bilim insanlarına fon sağlıyor"
+title: "Anthropic Biyolojik Keşifler İçin Bilim İnsanlarına Fon Sağlıyor"
 description: "Anthropic, yapay zekâ modeli Claude ile ürettiği binlerce biyolojik hipotezi test etmeleri için araştırmacılara hibe desteği sunuyor."
 category: bilim
 date: 2026-12-17T17:51:01.720Z

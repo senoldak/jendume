@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "APEC ülkeleri güvenli yapay zekâ kullanımı için ortak uzlaşıya vardı"
+title: "APEC Ülkeleri Güvenli Yapay Zekâ Kullanımı İçin Ortak Uzlaşıya Vardı"
 description: "Asya-Pasifik Ekonomik İşbirliği üyesi 21 ülke, yapay zekânın güvenli ve sorumlu kullanımı konusunda mutabakata vardıklarını açıkladı."
 category: dunya
 date: 2026-11-19T09:50:58.427Z

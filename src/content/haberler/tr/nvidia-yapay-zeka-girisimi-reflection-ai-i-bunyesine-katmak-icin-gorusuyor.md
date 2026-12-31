@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, yapay zekâ girişimi Reflection AI'ı bünyesine katmak için görüşüyor"
+title: "Nvidia, Yapay Zekâ Girişimi Reflection AI'ı Bünyesine Katmak İçin Görüşüyor"
 description: "Çip devi Nvidia, açık ağırlıklı yapay zekâ modelleri geliştiren Reflection AI'ı satın almak veya yatırımlarını artırmak için erken aşamada görüşmeler yürütüyor."
 category: ekonomi
 date: 2026-10-13T16:56:53.981Z

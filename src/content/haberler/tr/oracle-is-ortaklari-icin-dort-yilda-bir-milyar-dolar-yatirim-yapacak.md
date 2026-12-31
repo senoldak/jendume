@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle iş ortakları için dört yılda bir milyar dolar yatırım yapacak"
+title: "Oracle İş Ortakları İçin Dört Yılda Bir Milyar Dolar Yatırım Yapacak"
 description: "Oracle, yapay zekâ araçlarını satan ve kuran iş ortaklarına dört yıl içinde bir milyar dolar destek sağlayacağını duyurdu."
 category: ekonomi
 date: 2026-10-23T15:51:04.385Z

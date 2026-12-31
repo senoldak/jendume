@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sierra yeni yatırım turunda 1,75 milyar dolar toplayarak değerlemesini 30 milyar dolara çıkardı"
+title: "Sierra Yeni Yatırım Turunda 1,75 Milyar Dolar Toplayarak Değerlemesini 30 Milyar Dolara Çıkardı"
 description: "Bret Taylor ve Clay Bavor tarafından kurulan Sierra, değerlemesini 30 milyar dolara çıkararak yeni bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-11-24T03:50:48.950Z

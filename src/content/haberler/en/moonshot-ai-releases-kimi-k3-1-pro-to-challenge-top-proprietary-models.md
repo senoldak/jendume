@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Moonshot AI releases Kimi K3.1 Pro to challenge top proprietary models"
+title: "Moonshot AI Releases Kimi K3.1 Pro to Challenge Top Proprietary Models"
 description: "Moonshot AI has introduced Kimi K3.1 Pro, a new reasoning model that climbs to fourth place on the Artificial Analysis Intelligence Index."
 category: yapay-zeka
 date: 2026-10-23T19:51:05.283Z

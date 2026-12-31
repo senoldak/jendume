@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Suno yapay zekâ müziklerinde insan katkısını gösterecek yeni etiket hazırlıyor"
+title: "Suno Yapay Zekâ Müziklerinde İnsan Katkısını Gösterecek Yeni Etiket Hazırlıyor"
 description: "Müzik platformlarının yapay zekâ içeriklerine karşı aldığı sert kararların ardından Suno, insan katılımını ayırt edecek yeni bir etiket sistemi duyurdu."
 category: yapay-zeka
 date: 2026-12-07T21:50:59.741Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic joins Nasdaq 100 index"
+title: "Anthropic Joins Nasdaq 100 Index"
 description: "AI firm Anthropic joins the Nasdaq 100 in the yearly reshuffle taking effect ahead of market opening on 21 December."
 category: ekonomi
 date: 2026-12-12T11:50:51.232Z

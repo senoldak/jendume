@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Moderna and Merck advance personalized cancer vaccine trials"
+title: "Moderna and Merck Advance Personalized Cancer Vaccine Trials"
 description: "Artificial intelligence is accelerating personalized cancer treatments by analyzing complex genetic data and protein structures."
 category: bilim
 date: 2026-11-10T09:50:52.381Z

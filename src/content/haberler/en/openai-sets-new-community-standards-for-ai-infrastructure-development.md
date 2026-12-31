@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI sets new community standards for AI infrastructure development"
+title: "OpenAI Sets New Community Standards for AI Infrastructure Development"
 description: "OpenAI has published a new community compact and policy blueprint to protect local interests and share economic benefits in regions where it builds AI infrastructure."
 category: dunya
 date: 2026-11-05T11:50:53.328Z

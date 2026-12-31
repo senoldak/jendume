@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral expands into Asia-Pacific with new Singapore headquarters for sovereign AI"
+title: "Mistral Expands into Asia-Pacific with New Singapore Headquarters for Sovereign AI"
 description: "The European AI company is establishing a regional hub in Singapore to develop tailored AI models for public services and robotics."
 category: dunya
 date: 2026-11-20T19:51:02.484Z

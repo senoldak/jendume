@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Lazarus group launches new cyber attack using post quantum encryption"
+title: "Lazarus Group Launches New Cyber Attack Using Post Quantum Encryption"
 description: "The Lazarus cyber espionage group has launched a new wave of attacks featuring AI generated fake sites and post quantum encryption mechanisms."
 category: teknoloji
 date: 2026-10-23T11:51:02.167Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Physicl secures 10 million dollars in seed funding for physical AI training"
+title: "Physicl Secures 10 Million Dollars in Seed Funding for Physical AI Training"
 description: "Physicl has raised 10 million dollars in seed funding led by Inovia Capital to launch Studio, a platform generating synthetic training data for physical AI and robots."
 category: teknoloji
 date: 2026-11-06T13:50:56.034Z

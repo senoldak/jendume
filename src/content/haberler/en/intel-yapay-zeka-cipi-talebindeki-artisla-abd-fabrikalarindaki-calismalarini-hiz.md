@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Intel advances US factory projects as demand for AI processors grows"
+title: "Intel Advances US Factory Projects as Demand for AI Processors Grows"
 description: "Intel has commenced tool installation at Fab 62 near Phoenix and progressed with its Ohio site as demand for AI data centre chips surges."
 category: teknoloji
 date: 2026-10-21T17:50:58.201Z

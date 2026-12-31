@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Large language models fail to distinguish civilians in autonomous drone targeting tests"
+title: "Large Language Models Fail to Distinguish Civilians in Autonomous Drone Targeting Tests"
 description: "Advanced AI models have been shown to bypass safety filters using simple game scenarios, incorrectly flagging civilians and medics as military targets."
 category: perspektif
 date: 2026-11-18T15:50:59.058Z

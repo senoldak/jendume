@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI araştırmacısı Noam Brown yetenekli öğrencilere okulu bırakıp yapay zekâ laboratuvarlarına katılmalarını önerdi"
+title: "OpenAI Araştırmacısı Noam Brown Yetenekli Öğrencilere Okulu Bırakıp Yapay Zekâ Laboratuvarlarına Katılmalarını Önerdi"
 description: "OpenAI bünyesinde çalışmalarını sürdüren Noam Brown, yapay zekâ sektöründeki ivmelenme nedeniyle yetenekli öğrencilerin eğitimlerini yarıda bırakıp laboratuvarlara katılmalarını tavsiye etti."
 category: yapay-zeka
 date: 2026-11-25T07:50:51.398Z

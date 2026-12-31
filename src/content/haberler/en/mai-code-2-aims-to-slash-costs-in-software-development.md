@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MAI Code 2 aims to slash costs in software development"
+title: "MAI Code 2 Aims to Slash Costs in Software Development"
 description: "The new generation of coding models offers high performance while significantly reducing operational costs for enterprise AI applications."
 category: teknoloji
 date: 2026-11-19T19:50:52.630Z

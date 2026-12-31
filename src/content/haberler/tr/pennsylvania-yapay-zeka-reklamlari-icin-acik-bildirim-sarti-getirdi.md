@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pennsylvania yapay zekâ reklamları için açık bildirim şartı getirdi"
+title: "Pennsylvania Yapay Zekâ Reklamları İçin Açık Bildirim Şartı Getirdi"
 description: "ABD’nin Pennsylvania eyaletinde imzalanan yeni yasa, tüketicide yanlış algı oluşturan yapay zekâ reklamlarında açık bildirim zorunluluğu getiriyor."
 category: dunya
 date: 2026-10-25T07:50:58.565Z

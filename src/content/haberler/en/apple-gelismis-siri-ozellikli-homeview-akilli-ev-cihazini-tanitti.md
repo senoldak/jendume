@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple unveils HomeView smart home hub featuring upgraded Siri"
+title: "Apple Unveils HomeView Smart Home Hub Featuring Upgraded Siri"
 description: "Apple has introduced HomeView, a wall-mountable smart home control center powered by an enhanced, conversational version of Siri."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

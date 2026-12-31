@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare signs 8.6 billion dollar infrastructure deal with AI firm"
+title: "Cloudflare Signs 8.6 Billion Dollar Infrastructure Deal with AI Firm"
 description: "Cloudflare has signed a seven-year agreement worth more than 8.6 billion dollars with an unnamed artificial intelligence company."
 category: ekonomi
 date: 2026-12-15T03:50:50.997Z

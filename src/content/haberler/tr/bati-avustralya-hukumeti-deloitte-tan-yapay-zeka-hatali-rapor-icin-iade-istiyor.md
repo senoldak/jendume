@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Batı Avustralya hükümeti Deloitte'tan yapay zekâ hatalı rapor için iade istiyor"
+title: "Batı Avustralya Hükümeti Deloitte'tan Yapay Zekâ Hatalı Rapor İçin İade İstiyor"
 description: "Batı Avustralya hükümeti, yapay zekâ kaynaklı hayali referanslar ve büyük maliyet çelişkileri içeren üniversite birleşme raporu için Deloitte'tan ücret iadesi talep ediyor."
 category: perspektif
 date: 2026-10-25T14:56:57.695Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA DLSS 5 Neural Rendering modeli oyunlarda yüzde kırk performans artışı sağlıyor"
+title: "NVIDIA DLSS 5 Neural Rendering Modeli Oyunlarda Yüzde Kırk Performans Artışı Sağlıyor"
 description: "NVIDIA tarafından geliştirilen yeni DLSS 5 Neural Rendering modeli, modlama topluluğu tarafından desteklenmeyen oyunlara uyarlanarak kare hızlarında önemli bir sıçrama yarattı."
 category: teknoloji
 date: 2026-10-17T09:50:58.218Z

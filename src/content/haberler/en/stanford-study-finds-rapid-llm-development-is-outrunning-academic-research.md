@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Stanford study finds rapid LLM development is outrunning academic research"
+title: "Stanford Study Finds Rapid LLM Development Is Outrunning Academic Research"
 description: "Stanford researchers Owen Queen and James Zou found that 44 percent of widely cited claims about large language models have already expired."
 category: perspektif
 date: 2026-11-03T19:50:55.983Z

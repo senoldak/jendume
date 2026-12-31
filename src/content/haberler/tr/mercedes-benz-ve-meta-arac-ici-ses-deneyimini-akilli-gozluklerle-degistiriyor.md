@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mercedes-Benz ve Meta araç içi ses deneyimini akıllı gözlüklerle değiştiriyor"
+title: "Mercedes-Benz ve Meta Araç İçi Ses Deneyimini Akıllı Gözlüklerle Değiştiriyor"
 description: "Mercedes-Benz, akıllı gözlüklerin otomobil içi bilgi ve eğlence sistemleriyle uyumlu çalışması için Meta ile iş birliği yaptı."
 category: teknoloji
 date: 2026-12-02T07:50:58.595Z

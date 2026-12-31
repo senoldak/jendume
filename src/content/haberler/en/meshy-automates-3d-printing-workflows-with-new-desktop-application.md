@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meshy automates 3D printing workflows with new desktop application"
+title: "Meshy Automates 3D Printing Workflows with New Desktop Application"
 description: "Meshy has launched a new desktop application that turns text prompts into 3D models with moving parts and fully automates the printing preparation process."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

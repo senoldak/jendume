@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Warp secures 215 million dollars in funding for AI-driven drug discovery"
+title: "Warp Secures 215 Million Dollars in Funding for AI-Driven Drug Discovery"
 description: "AI-powered drug discovery startup Warp has raised a significant funding round to automate laboratory processes using robotics."
 category: ekonomi
 date: 2026-10-23T11:51:02.167Z

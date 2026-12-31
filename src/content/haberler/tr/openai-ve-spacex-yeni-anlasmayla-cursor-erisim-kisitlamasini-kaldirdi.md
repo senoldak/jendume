@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve SpaceX yeni anlaşmayla Cursor erişim kısıtlamasını kaldırdı"
+title: "OpenAI ve SpaceX Yeni Anlaşmayla Cursor Erişim Kısıtlamasını Kaldırdı"
 description: "OpenAI, SpaceX ile varılan yeni anlaşmanın ardından popüler kodlama aracı Cursor için planlanan erişim kısıtlamasından vazgeçti."
 category: ekonomi
 date: 2026-12-03T03:50:50.559Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı yapay zekâ modelleri ticari sistemlerle arayı kapatıyor"
+title: "Açık Kaynaklı Yapay Zekâ Modelleri Ticari Sistemlerle Arayı Kapatıyor"
 description: "Yeni bir sektör raporu, açık kaynaklı modellerin kodlama ve robotik alanında hızla gelişerek ticari rakiplerine yaklaştığını ortaya koyuyor."
 category: teknoloji
 date: 2026-12-04T17:51:03.442Z

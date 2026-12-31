@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ACE Music v1 müzik üretim testlerinde Suno v6'yı geride bıraktı"
+title: "ACE Music v1 Müzik Üretim Testlerinde Suno v6'yı Geride Bıraktı"
 description: "Kör dinleme testlerinde 1160 Elo puanına ulaşan ACE Music v1, müzik üretim modelleri arasında liderliğe yerleşti."
 category: yapay-zeka
 date: 2026-11-23T19:50:53.758Z

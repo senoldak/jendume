@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA introduces cuPlasma library to accelerate nuclear fusion research"
+title: "NVIDIA Introduces cuPlasma Library to Accelerate Nuclear Fusion Research"
 description: "NVIDIA has announced cuPlasma, a new software library designed to simulate how plasma responds to magnetic fields and radiation. This advancement aims to drastically reduce computation times in nuclear fusion research, a key frontier for clean energy."
 category: bilim
 date: 2026-12-01T11:50:54.374Z

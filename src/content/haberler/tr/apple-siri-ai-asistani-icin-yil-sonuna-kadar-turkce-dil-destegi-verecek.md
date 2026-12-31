@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Siri AI asistanı için yıl sonuna kadar Türkçe dil desteği verecek"
+title: "Apple Siri AI Asistanı İçin Yıl Sonuna Kadar Türkçe Dil Desteği Verecek"
 description: "Apple, yapay zekâ tabanlı asistanı Siri AI'ın yıl sonuna kadar Türkçe dil desteği kazanacağını duyurdu. Güncelleme ile birlikte geleneksel Çince, Norveççe ve Vietnamca da desteklenen dillere katılacak."
 category: teknoloji
 date: 2026-10-27T07:50:56.978Z

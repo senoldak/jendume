@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude Code creator Boris Cherny stops reading every single code change"
+title: "Claude Code Creator Boris Cherny Stops Reading Every Single Code Change"
 description: "Boris Cherny, creator of Anthropic's coding tool Claude Code, shared tips on giving AI larger tasks with fewer instructions."
 category: yapay-zeka
 date: 2026-12-27T21:50:54.519Z

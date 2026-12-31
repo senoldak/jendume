@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Xpeng insansı robotlar için Hong Kong'da yeni bir araştırma merkezi açtı"
+title: "Xpeng İnsansı Robotlar İçin Hong Kong'da Yeni Bir Araştırma Merkezi Açtı"
 description: "Xpeng, fiziksel yapay zekâ laboratuvarını Hong Kong'a taşıyarak insansı robotik ve genel amaçlı yapay zekâ çalışmalarını bu merkezde yoğunlaştırıyor."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

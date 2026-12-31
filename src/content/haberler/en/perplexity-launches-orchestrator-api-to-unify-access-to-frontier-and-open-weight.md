@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity launches Orchestrator API to unify access to frontier and open-weight models"
+title: "Perplexity Launches Orchestrator API to Unify Access to Frontier and Open-Weight Models"
 description: "Developers can now access models from OpenAI, Anthropic, and Google through a single interface with automatic failover."
 category: teknoloji
 date: 2026-11-19T21:51:00.183Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon ekibi mühendislik görevleri için açık kaynaklı yapay zekâ ajanları yayınladı"
+title: "Amazon Ekibi Mühendislik Görevleri İçin Açık Kaynaklı Yapay Zekâ Ajanları Yayınladı"
 description: "Amazon ekibi, günlük yazılım mühendisliği işlerini özerk bir şekilde yürüten Strands Factory adlı açık kaynaklı yapay zekâ mimarisini duyurdu."
 category: teknoloji
 date: 2026-12-01T21:50:52.612Z

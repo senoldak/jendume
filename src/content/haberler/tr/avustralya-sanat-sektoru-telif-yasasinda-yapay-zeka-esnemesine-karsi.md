@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya sanat sektörü telif yasasında yapay zekâ esnemesine karşı çıktı"
+title: "Avustralya Sanat Sektörü Telif Yasasında Yapay Zekâ Esnemesine Karşı Çıktı"
 description: "Avustralya Başsavcısı Michelle Rowland'ın kapalı toplantıda açıkladığı yapay zekâ telif planları, ülkedeki sanatçılar ve meslek örgütleri tarafından tepkiyle karşılandı."
 category: dunya
 date: 2026-12-30T15:50:58.643Z

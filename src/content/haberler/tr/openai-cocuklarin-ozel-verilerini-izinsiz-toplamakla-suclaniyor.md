@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI çocukların özel verilerini izinsiz toplamakla suçlanıyor"
+title: "OpenAI Çocukların Özel Verilerini İzinsiz Toplamakla Suçlanıyor"
 description: "San Francisco federal mahkemesinde açılan yeni bir toplu dava, OpenAI'ı reşit olmayan kullanıcıların hassas verilerini ebeveyn onayı olmadan toplamak ve modellerini eğitmekle suçluyor."
 category: perspektif
 date: 2026-10-16T22:50:54.432Z

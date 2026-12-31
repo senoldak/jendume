@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Europe should make AI prove its value before granting grid priority"
+title: "Europe Should Make AI Prove Its Value Before Granting Grid Priority"
 description: "The rapid growth of AI data centers and their massive electricity demand spark debates in Europe. Experts argue that AI projects must demonstrate measurable value and financial backing before receiving priority access to power grids."
 category: ekonomi
 date: 2026-10-28T17:51:38.873Z

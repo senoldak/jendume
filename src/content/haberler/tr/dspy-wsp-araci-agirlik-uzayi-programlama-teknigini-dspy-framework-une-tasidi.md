@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "dspy-wsp aracı ağırlık uzayı programlama tekniğini DSPy framework'üne taşıdı"
+title: "Dspy-Wsp Aracı Ağırlık Uzayı Programlama Tekniğini DSPy Framework'üne Taşıdı"
 description: "Gelişmiş dil modellerinin diğer yapay zekâ modellerinin ağırlıklarını doğrudan düzenlemesine olanak tanıyan dspy-wsp aracı tanıtıldı."
 category: yapay-zeka
 date: 2026-11-14T19:50:50.670Z

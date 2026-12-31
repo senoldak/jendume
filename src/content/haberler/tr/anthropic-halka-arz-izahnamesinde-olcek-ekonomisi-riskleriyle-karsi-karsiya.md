@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz izahnamesinde ölçek ekonomisi riskleriyle karşı karşıya"
+title: "Anthropic Halka Arz İzahnamesinde Ölçek Ekonomisi Riskleriyle Karşı Karşıya"
 description: "Anthropic firmasının olası halka arz izahnamesinde yer alan risk faktörleri, yapay zekâ sektörünün maliyet yapısına dair önemli soruları gündeme getiriyor."
 category: ekonomi
 date: 2026-10-30T15:51:54.513Z

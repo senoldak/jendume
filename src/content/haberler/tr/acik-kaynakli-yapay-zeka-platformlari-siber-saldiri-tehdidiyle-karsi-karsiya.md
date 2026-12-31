@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı yapay zekâ platformları siber saldırı tehdidiyle karşı karşıya"
+title: "Açık Kaynaklı Yapay Zekâ Platformları Siber Saldırı Tehdidiyle Karşı Karşıya"
 description: "Yapay zekâ ekosistemindeki açık kaynaklı platformlar, artan siber saldırılar nedeniyle güvenlik ve erişilebilirlik arasında zorlu bir denge kurmaya çalışıyor."
 category: teknoloji
 date: 2026-11-10T13:50:53.026Z

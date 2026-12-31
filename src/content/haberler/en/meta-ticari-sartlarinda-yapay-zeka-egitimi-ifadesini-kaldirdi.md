@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta removes AI training reference from business terms"
+title: "Meta Removes AI Training Reference from Business Terms"
 description: "Meta has removed an AI training reference from its updated commercial terms following backlash from publishers, though concerns remain over its web scraping permissions."
 category: perspektif
 date: 2026-10-20T03:50:55.572Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ciena CEO Gary Smith yapay zekâ altyapı patlamasının telekom krizinden farklı olduğunu belirtiyor"
+title: "Ciena CEO Gary Smith Yapay Zekâ Altyapı Patlamasının Telekom Krizinden Farklı Olduğunu Belirtiyor"
 description: "Ciena CEO'su Gary Smith, mevcut yapay zekâ yatırımlarının geçmişteki telekom çöküşünden farklı olduğunu ve altyapı talebinin sürdüğünü ifade ediyor."
 category: ekonomi
 date: 2026-10-26T17:51:09.812Z

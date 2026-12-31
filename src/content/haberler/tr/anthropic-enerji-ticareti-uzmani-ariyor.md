@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic enerji ticareti uzmanı arıyor"
+title: "Anthropic Enerji Ticareti Uzmanı Arıyor"
 description: "Yapay zekâ şirketleri veri merkezlerinin elektrik ihtiyacını karşılamak için enerji ticareti uzmanları ve mühendisler işe alıyor."
 category: ekonomi
 date: 2026-12-21T13:50:56.192Z

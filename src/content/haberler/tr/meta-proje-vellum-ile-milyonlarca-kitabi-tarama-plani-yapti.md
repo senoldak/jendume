@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta Proje Vellum ile milyonlarca kitabı tarama planı yaptı"
+title: "Meta Proje Vellum ile Milyonlarca Kitabı Tarama Planı Yaptı"
 description: "Mahkeme belgeleri, Meta'nın yapay zekâ modellerini eğitmek amacıyla yasal yollarla milyonlarca kitap satın alıp tarama planları yaptığını ortaya koydu."
 category: perspektif
 date: 2026-12-14T21:50:51.557Z

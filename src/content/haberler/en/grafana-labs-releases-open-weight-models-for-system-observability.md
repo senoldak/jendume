@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Grafana Labs releases open-weight models for system observability and evaluation"
+title: "Grafana Labs Releases Open-Weight Models for System Observability and Evaluation"
 description: "Grafana Labs has launched two new open-weight model families designed to analyze system telemetry and evaluate the performance of AI agents."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

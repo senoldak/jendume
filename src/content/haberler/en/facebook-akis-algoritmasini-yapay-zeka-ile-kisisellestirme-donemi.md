@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Facebook feed algorithm customization launched with AI tools"
+title: "Facebook Feed Algorithm Customization Launched with AI Tools"
 description: "Meta is rolling out a new feature that lets users directly shape their Facebook feeds and Reels using customized topic controls."
 category: teknoloji
 date: 2026-10-13T18:52:55.320Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "The Era of Writing Code is Ending: Software Development Moves to AI"
+title: "The Era of Writing Code Is Ending: Software Development Moves to AI"
 description: "AI coding agents like Cursor are replacing traditional coding practices, transforming software developers into high-level architects."
 category: teknoloji
 date: 2026-10-13T06:50:27.543Z

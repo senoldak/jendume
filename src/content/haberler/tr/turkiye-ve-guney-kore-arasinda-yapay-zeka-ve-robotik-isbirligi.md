@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Türkiye ve Güney Kore arasında yapay zeka ve robotik işbirliği"
+title: "Türkiye ve Güney Kore Arasında Yapay Zeka ve Robotik İşbirliği"
 description: "Seul ziyareti öncesinde Türkiye ve Güney Kore arasında yapay zeka, yarı iletken ve robotik alanlarında teknoloji işbirliği öne çıktı."
 category: ekonomi
 date: 2026-11-04T19:50:54.161Z

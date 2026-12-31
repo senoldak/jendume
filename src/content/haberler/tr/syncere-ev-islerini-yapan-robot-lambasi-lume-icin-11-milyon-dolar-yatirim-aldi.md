@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Syncere, ev işlerini yapan robot lambası Lume için 11 milyon dolar yatırım aldı"
+title: "Syncere, Ev İşlerini Yapan Robot Lambası Lume İçin 11 Milyon Dolar Yatırım Aldı"
 description: "Palo Alto merkezli girişim Syncere, hem şık bir lamba hem de çamaşır katlayan ve oda toplayan bir ev robotu olan Lume'u piyasaya sürmeye hazırlanıyor."
 category: teknoloji
 date: 2026-11-03T15:50:53.072Z

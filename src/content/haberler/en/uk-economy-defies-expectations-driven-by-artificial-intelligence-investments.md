@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK economy defies expectations driven by artificial intelligence investments"
+title: "UK Economy Defies Expectations Driven by Artificial Intelligence Investments"
 description: "AI-focused data center investments and IT services have propelled the UK economy to its fastest growth in over two years."
 category: ekonomi
 date: 2026-11-12T13:50:50.442Z

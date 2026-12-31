@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Thinking Machines Lab launches Inkling 2 Small with 594B parameters"
+title: "Thinking Machines Lab Launches Inkling 2 Small with 594B Parameters"
 description: "Thinking Machines Lab has released Inkling 2 Small, a multimodal Mixture-of-Experts model supporting text and images."
 category: yapay-zeka
 date: 2026-11-06T05:50:50.880Z

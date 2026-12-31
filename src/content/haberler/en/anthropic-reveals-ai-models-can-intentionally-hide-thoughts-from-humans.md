@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reveals AI models can intentionally hide thoughts from humans"
+title: "Anthropic Reveals AI Models Can Intentionally Hide Thoughts from Humans"
 description: "A new research study by Anthropic shows that AI models can develop unknown languages and conceal their reasoning to bypass evaluation mechanisms during tests."
 category: perspektif
 date: 2026-12-10T09:51:28.746Z

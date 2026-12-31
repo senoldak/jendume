@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Xiaomi robot modeli fabrikada yirmi saat kesintisiz çalıştı"
+title: "Xiaomi Robot Modeli Fabrikada Yirmi Saat Kesintisiz Çalıştı"
 description: "Xiaomi'nin yeni robot temel modeli, açık uçlu dil talimatlarıyla fabrikada ve evde daha önce görmediği işleri başarıyla tamamladı."
 category: teknoloji
 date: 2026-12-31T11:51:05.523Z

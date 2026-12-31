@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Abu Dhabi yerel yapay zekâ altyapısı için milyar dolarlık hamleler yapıyor"
+title: "Abu Dhabi Yerel Yapay Zekâ Altyapısı İçin Milyar Dolarlık Hamleler Yapıyor"
 description: "Abu Dhabi yönetimi ve küresel yapay zekâ şirketleri, yerel bulut sistemleri ve veri merkezleri kurmak için büyük anlaşmalara imza atıyor."
 category: ekonomi
 date: 2026-12-22T03:51:10.132Z

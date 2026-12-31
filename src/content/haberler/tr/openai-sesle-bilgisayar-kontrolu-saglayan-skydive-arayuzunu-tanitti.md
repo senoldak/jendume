@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI sesle bilgisayar kontrolü sağlayan Skydive arayüzünü tanıttı"
+title: "OpenAI Sesle Bilgisayar Kontrolü Sağlayan Skydive Arayüzünü Tanıttı"
 description: "OpenAI, kullanıcıların konuşarak bilgisayarları kontrol etmesini, ekranı görmesini ve uygulamalar arasında gezinmesini sağlayan Skydive adlı yeni arayüzünü duyurdu."
 category: yapay-zeka
 date: 2026-12-14T21:50:51.557Z

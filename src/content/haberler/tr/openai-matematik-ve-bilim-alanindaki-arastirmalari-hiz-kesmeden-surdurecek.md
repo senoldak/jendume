@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI matematik ve bilim alanındaki araştırmaları hız kesmeden sürdürecek"
+title: "OpenAI Matematik ve Bilim Alanındaki Araştırmaları Hız Kesmeden Sürdürecek"
 description: "OpenAI yöneticisi Sam Altman, yapay zekâ destekli bilimsel keşiflerin hız kesmeyeceğini ve ellerinde daha pek çok yayımlanmamış buluş olduğunu açıkladı."
 category: bilim
 date: 2026-10-31T03:51:33.047Z

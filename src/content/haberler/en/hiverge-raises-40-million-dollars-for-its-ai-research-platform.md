@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hiverge raises 40 million dollars for its AI research platform"
+title: "Hiverge Raises 40 Million Dollars for Its AI Research Platform"
 description: "Founded by former DeepMind researchers, artificial intelligence startup Hiverge has secured 40 million dollars in a funding round led by Plural."
 category: ekonomi
 date: 2026-12-03T15:50:54.967Z

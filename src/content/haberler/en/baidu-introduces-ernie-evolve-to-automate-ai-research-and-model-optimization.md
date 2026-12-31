@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Baidu introduces ERNIE Evolve to automate AI research and model optimization"
+title: "Baidu Introduces ERNIE Evolve to Automate AI Research and Model Optimization"
 description: "Baidu has launched ERNIE Evolve, an automated research system designed to streamline AI model development and code optimization."
 category: yapay-zeka
 date: 2026-11-09T19:50:52.824Z

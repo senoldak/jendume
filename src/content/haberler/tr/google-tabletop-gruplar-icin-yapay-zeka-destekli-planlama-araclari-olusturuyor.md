@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Tabletop, gruplar için yapay zekâ destekli planlama araçları oluşturuyor"
+title: "Google Tabletop, Gruplar İçin Yapay Zekâ Destekli Planlama Araçları Oluşturuyor"
 description: "Google, arkadaş gruplarının ve ekiplerin ortak planlama araçları geliştirmesine olanak tanıyan yeni bir yapay zekâ deneyini kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-11T19:50:55.149Z

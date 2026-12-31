@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Gemini Tasks aracını ücretsiz kullanıma sundu ve yeni özellikler ekledi"
+title: "Google, Gemini Tasks Aracını Ücretsiz Kullanıma Sundu ve Yeni Özellikler Ekledi"
 description: "Google, yapay zekâ asistanı Gemini içindeki Tasks modülünü tamamen ücretsiz hale getirdi ve yeni modelini duyurdu."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

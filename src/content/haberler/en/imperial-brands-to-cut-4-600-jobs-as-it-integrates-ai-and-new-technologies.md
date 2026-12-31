@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Imperial Brands to cut 4,600 jobs as it integrates AI and new technologies"
+title: "Imperial Brands to Cut 4,600 Jobs as It Integrates AI and New Technologies"
 description: "Tobacco giant Imperial Brands is reducing its workforce by thousands as it adopts artificial intelligence and new technologies to drive operational efficiency."
 category: ekonomi
 date: 2026-11-17T09:50:57.632Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Web Services modelleri şirket verileriyle buluşturuyor"
+title: "Amazon Web Services Modelleri Şirket Verileriyle Buluşturuyor"
 description: "Amazon Web Services, yapay zekâ modellerinin şirket verileriyle aynı katalogda saklanmasını ve kodlama asistanları tarafından taranabilmesini sağlayan yeni sistemini duyurdu."
 category: teknoloji
 date: 2026-12-10T21:50:56.718Z

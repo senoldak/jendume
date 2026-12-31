@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Allen Institute develops new Olmo model using Google Cloud infrastructure"
+title: "Allen Institute Develops New Olmo Model Using Google Cloud Infrastructure"
 description: "Allen Institute for AI is training its next open-source language model in collaboration with Google Cloud, focusing on transparency and efficiency."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

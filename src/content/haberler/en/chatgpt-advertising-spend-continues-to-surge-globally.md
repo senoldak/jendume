@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT advertising spend continues to surge globally"
+title: "ChatGPT Advertising Spend Continues to Surge Globally"
 description: "Advertising investment in AI platforms has seen a 127% increase since April, with the US market leading the trend."
 category: ekonomi
 date: 2026-11-20T03:50:53.631Z

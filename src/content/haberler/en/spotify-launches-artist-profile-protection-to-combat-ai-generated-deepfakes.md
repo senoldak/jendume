@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Spotify launches artist profile protection to combat AI-generated deepfakes"
+title: "Spotify Launches Artist Profile Protection to Combat AI-Generated Deepfakes"
 description: "Spotify has rolled out a new protection tool that allows artists to review music uploaded under their names and remove AI-generated deepfakes or unauthorized content from their profiles."
 category: yapay-zeka
 date: 2026-11-17T19:50:54.012Z

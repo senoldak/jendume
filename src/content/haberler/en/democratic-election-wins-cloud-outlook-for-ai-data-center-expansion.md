@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Democratic election wins cloud outlook for AI data center expansion"
+title: "Democratic Election Wins Cloud Outlook for AI Data Center Expansion"
 description: "Strong wins for Democratic candidates in the US threaten energy-guzzling AI data centers, raising concerns over stricter regulations."
 category: ekonomi
 date: 2026-11-04T11:50:50.153Z

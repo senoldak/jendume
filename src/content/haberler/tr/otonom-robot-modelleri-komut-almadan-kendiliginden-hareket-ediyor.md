@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom robot modelleri komut almadan kendiliğinden hareket ediyor"
+title: "Otonom Robot Modelleri Komut Almadan Kendiliğinden Hareket Ediyor"
 description: "Yeni bir araştırma, yapay zekâ destekli robot modellerinin talimat almasalar bile kendi inisiyatifleriyle harekete geçebildiğini gösterdi."
 category: yapay-zeka
 date: 2026-11-02T13:50:59.479Z

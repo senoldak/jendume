@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Xpeng opens new research center in Hong Kong for humanoid robotics"
+title: "Xpeng Opens New Research Center in Hong Kong for Humanoid Robotics"
 description: "Xpeng has relocated its physical AI laboratory to Hong Kong to accelerate development of humanoid robots and general-purpose AI systems."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

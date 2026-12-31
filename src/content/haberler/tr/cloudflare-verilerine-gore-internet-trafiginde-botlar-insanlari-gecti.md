@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare verilerine göre internet trafiğinde botlar insanları geçti"
+title: "Cloudflare Verilerine Göre İnternet Trafiğinde Botlar İnsanları Geçti"
 description: "Cloudflare yıllık incelemesine göre web isteklerinin beşte üçünü botlar oluştururken yapay zekâ eğitim tarayıcıları hızla artıyor."
 category: teknoloji
 date: 2026-12-16T15:50:55.660Z

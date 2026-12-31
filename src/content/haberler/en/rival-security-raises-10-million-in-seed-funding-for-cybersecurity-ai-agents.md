@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Rival Security raises $10 million in seed funding for cybersecurity AI agents"
+title: "Rival Security Raises $10 Million in Seed Funding for Cybersecurity AI Agents"
 description: "Cybersecurity startup Rival Security has emerged from stealth with a $10 million seed round led by CRV to develop specialized AI agents."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

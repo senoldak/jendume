@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Clover Security araştırması büyük yapay zekâ modellerinin güvenlik açıklarını kaçırdığını saptadı"
+title: "Clover Security Araştırması Büyük Yapay Zekâ Modellerinin Güvenlik Açıklarını Kaçırdığını Saptadı"
 description: "Yeni bir araştırma, yazılım kodlarını denetleyen en gelişmiş yapay zekâ modellerinin, küçük modellere kıyasla 15 kat daha pahalı olmasına rağmen güvenlik açıklarını bulmada daha başarısız olduğunu ortaya koydu."
 category: teknoloji
 date: 2026-12-07T11:50:52.732Z

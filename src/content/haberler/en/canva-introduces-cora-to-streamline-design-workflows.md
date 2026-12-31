@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Canva introduces Cora to streamline design workflows"
+title: "Canva Introduces Cora to Streamline Design Workflows"
 description: "Canva has launched Cora, a new AI assistant designed to unify its creative tools and significantly reduce operational costs."
 category: teknoloji
 date: 2026-12-08T19:50:54.853Z

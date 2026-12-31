@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple yeni Siri stratejisiyle yapay zekâ yarışında farklı bir yol izliyor"
+title: "Apple Yeni Siri Stratejisiyle Yapay Zekâ Yarışında Farklı Bir Yol İzliyor"
 description: "Apple, en akıllı sohbet botunu üretmek yerine kullanıcının telefonundaki kişisel verilerle çalışan yeni Siri stratejisini hayata geçiriyor."
 category: yapay-zeka
 date: 2026-10-17T03:50:54.401Z

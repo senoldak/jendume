@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, Dot yapay zekâ ajanlarına e-posta adresi atama özelliğini kullanıma sundu"
+title: "OpenAI, Dot Yapay Zekâ Ajanlarına E-Posta Adresi Atama Özelliğini Kullanıma Sundu"
 description: "ChatGPT içindeki Dot ajanları artık kendi e-posta adreslerine sahip olabiliyor; kullanıcılar doğrudan e-posta üzerinden görev atayabiliyor."
 category: yapay-zeka
 date: 2026-12-09T17:50:57.287Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Direct Preference Optimization offers a new way to train AI models"
+title: "Direct Preference Optimization Offers a New Way to Train AI Models"
 description: "Direct Preference Optimization (DPO) provides a simplified alternative to traditional AI training methods, aiming for more efficient results."
 category: yapay-zeka
 date: 2026-11-05T13:50:50.475Z

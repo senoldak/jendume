@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Phaze yapay zekâ ajanlarına uzaktan masaüstü sağlamak için yatırım aldı"
+title: "Phaze Yapay Zekâ Ajanlarına Uzaktan Masaüstü Sağlamak İçin Yatırım Aldı"
 description: "Parsec kurucuları tarafından kurulan Phaze, yapay zekâ ajanlarına ve çalışanlara güçlü uzaktan bilgisayarlar sağlamak amacıyla a16z liderliğinde yatırım topladı."
 category: teknoloji
 date: 2026-11-04T19:50:54.161Z

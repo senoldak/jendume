@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic updates Claude usage policy to crack down on abusive users and persistent insults"
+title: "Anthropic Updates Claude Usage Policy to Crack Down on Abusive Users and Persistent Insults"
 description: "Anthropic has implemented a new usage policy prohibiting sustained and needless abusive behavior toward its Claude AI model. Research shows that one in three American users has sworn at AI chatbots."
 category: yapay-zeka
 date: 2026-11-19T07:50:52.701Z

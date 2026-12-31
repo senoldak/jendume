@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic has doubled its AI development speed"
+title: "Anthropic Has Doubled Its AI Development Speed"
 description: "An analysis by an independent research group reveals that Anthropic has doubled the speed at which it develops its AI models compared to last year."
 category: yapay-zeka
 date: 2026-11-05T19:50:51.809Z

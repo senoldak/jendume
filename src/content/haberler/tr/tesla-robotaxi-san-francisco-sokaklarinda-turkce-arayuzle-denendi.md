@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla Robotaxi San Francisco sokaklarında Türkçe arayüzle denendi"
+title: "Tesla Robotaxi San Francisco Sokaklarında Türkçe Arayüzle Denendi"
 description: "Tesla'nın otonom sürüş yazılımıyla yönetilen Robotaxi hizmeti San Francisco'da test edildi. Türkçe arayüzle çağrılan araçla yapılan 13 dolarlık yolculuk, otonom taşımacılıktaki son durumu gözler önüne serdi."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "InSpace raises €7.5 million for its AI search optimization platform Nova"
+title: "InSpace Raises €7.5 Million for Its AI Search Optimization Platform Nova"
 description: "Dutch technology startup InSpace has secured €7.5 million in funding to expand Nova, an AI platform helping small businesses remain visible in AI-generated search responses."
 category: ekonomi
 date: 2026-12-04T13:51:00.051Z

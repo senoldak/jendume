@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Paul Christiano warns of potential AI-driven existential risks within one year"
+title: "Paul Christiano Warns of Potential AI-Driven Existential Risks Within One Year"
 description: "OpenAI Foundation board member Paul Christiano argues that rapid AI development could lead to catastrophic outcomes, including death or enslavement, within a year."
 category: perspektif
 date: 2026-11-17T03:50:50.054Z

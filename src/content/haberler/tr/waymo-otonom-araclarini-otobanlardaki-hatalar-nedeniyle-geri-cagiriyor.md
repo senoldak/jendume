@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Waymo otonom araçlarını otobanlardaki hatalar nedeniyle geri çağırıyor"
+title: "Waymo Otonom Araçlarını Otobanlardaki Hatalar Nedeniyle Geri Çağırıyor"
 description: "Google'ın otonom araç şirketi Waymo, kapalı şeritlere girmesi ve trafik güvenliği sorunları yaşanması üzerine 4.400'den fazla aracını geri çağırdı."
 category: teknoloji
 date: 2026-11-28T15:50:49.336Z

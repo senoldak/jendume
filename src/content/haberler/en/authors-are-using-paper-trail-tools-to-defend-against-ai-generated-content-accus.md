@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Authors are using \"paper trail\" tools to defend against AI-generated content accusations"
+title: "Authors Are Using \"Paper Trail\" Tools to Defend Against AI-Generated Content Accusations"
 description: "Facing unfair accusations that their work is AI-generated, authors are turning to new digital tracking tools to prove their human creativity in the publishing industry."
 category: perspektif
 date: 2026-11-09T11:50:51.003Z

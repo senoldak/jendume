@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stanford araştırmacıları metin üretiminde hızı 31 kata kadar artıran yeni bir yöntem geliştirdi"
+title: "Stanford Araştırmacıları Metin Üretiminde Hızı 31 Kata Kadar Artıran Yeni Bir Yöntem Geliştirdi"
 description: "Stanford Üniversitesi'nden araştırmacılar, yapay zekâ modellerinin metin oluşturma biçimini kökten değiştirebilecek \"Next-Concept Modeling\" (NCM) adlı yeni bir yaklaşım tanıttı."
 category: teknoloji
 date: 2026-12-04T15:50:49.231Z

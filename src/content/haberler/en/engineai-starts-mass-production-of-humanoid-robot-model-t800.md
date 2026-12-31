@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "EngineAI starts mass production of humanoid robot model T800"
+title: "EngineAI Starts Mass Production of Humanoid Robot Model T800"
 description: "Chinese robotics startup EngineAI has officially started mass production of its T800 humanoid robot on December 16, 2026."
 category: teknoloji
 date: 2026-12-20T11:50:54.223Z

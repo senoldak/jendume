@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle aims to move autonomous AI agents from demo mode to production"
+title: "Oracle Aims to Move Autonomous AI Agents from Demo Mode to Production"
 description: "Oracle has announced new infrastructure solutions to help companies move AI agents stuck in the demo phase into real business processes securely and without interruption."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

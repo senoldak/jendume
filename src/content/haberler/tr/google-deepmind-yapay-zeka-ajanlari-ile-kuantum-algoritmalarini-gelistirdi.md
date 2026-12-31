@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind yapay zekâ ajanları ile kuantum algoritmalarını geliştirdi"
+title: "Google DeepMind Yapay Zekâ Ajanları ile Kuantum Algoritmalarını Geliştirdi"
 description: "Google DeepMind ve Google Quantum AI, Gemini 4 ajanlarını kullanarak füzyon, kimya ve ilaç tasarımı için daha verimli kuantum algoritmaları geliştirdi ve kanıtladı."
 category: bilim
 date: 2026-11-24T03:50:48.950Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Character.AI iflas sürecinde kullanıcı verilerinin satışı için harekete geçti"
+title: "Character.AI İflas Sürecinde Kullanıcı Verilerinin Satışı İçin Harekete Geçti"
 description: "İflas eden sohbet robotu girişimi Character.AI, kullanıcı verilerini satmaya hazırlanırken çocukların gizliliği konusunda başsavcıların sert tepkisiyle karşılaşıyor."
 category: ekonomi
 date: 2026-11-27T15:50:49.872Z

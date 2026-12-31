@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tıbbi yapay zekâ asistanları hastaların faturalarını kabartıyor"
+title: "Tıbbi Yapay Zekâ Asistanları Hastaların Faturalarını Kabartıyor"
 description: "Doktor-hasta görüşmelerini kaydeden yapay zekâ araçları, basit ifadelerin tıbbi işlem sanılmasıyla hastalara hatalı faturalar çıkarıyor."
 category: yapay-zeka
 date: 2026-12-28T15:50:56.093Z

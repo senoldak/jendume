@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon releases Ergo, a 1.1T open-weight model for agentic coding"
+title: "Amazon Releases Ergo, a 1.1T Open-Weight Model for Agentic Coding"
 description: "Amazon Frontier Model Research has released Amazon Ergo, a 1.1 trillion-parameter mixture-of-experts model designed for software engineering and agentic workflows."
 category: yapay-zeka
 date: 2026-12-02T07:50:58.595Z

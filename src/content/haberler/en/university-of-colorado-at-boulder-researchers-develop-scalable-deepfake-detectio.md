@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "University of Colorado at Boulder researchers develop scalable deepfake detection method"
+title: "University of Colorado at Boulder Researchers Develop Scalable Deepfake Detection Method"
 description: "Researchers have created a new system that detects AI-generated deepfakes in video conferences using significantly less computing power than existing models."
 category: bilim
 date: 2026-10-23T17:51:01.150Z

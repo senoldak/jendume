@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic piyasa değeri ilk kez 2 trilyon dolar barajını aştı"
+title: "Anthropic Piyasa Değeri İlk Kez 2 Trilyon Dolar Barajını Aştı"
 description: "Yapay zekâ şirketi Anthropic, hisselerindeki %12'lik artışla piyasa değerini 2 trilyon doların üzerine taşıdı."
 category: ekonomi
 date: 2026-12-19T03:50:54.265Z

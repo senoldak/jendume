@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, Muse yapay zekâ asistanını Hindistan'da kullanıma sundu"
+title: "Meta, Muse Yapay Zekâ Asistanını Hindistan'da Kullanıma Sundu"
 description: "Meta, alışverişten seyahat planlamaya kadar birçok işlemi gerçekleştiren Muse asistanını, 500 milyondan fazla kullanıcısı olan WhatsApp üzerinden Hindistan'da erişime açtı."
 category: yapay-zeka
 date: 2026-12-16T11:50:53.675Z

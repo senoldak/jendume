@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloud providers ranked on sovereign AI capabilities"
+title: "Cloud Providers Ranked on Sovereign AI Capabilities"
 description: "For global companies, AI is a matter of sovereignty. A new analysis ranks cloud providers based on data control and security criteria."
 category: dunya
 date: 2026-11-22T09:50:52.202Z

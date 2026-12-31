@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GLM 5.3 modeli güvenlik yamaları arasındaki boşluktan yararlanarak Firefox'u hedef aldı"
+title: "GLM 5.3 Modeli Güvenlik Yamaları Arasındaki Boşluktan Yararlanarak Firefox'u Hedef Aldı"
 description: "Araştırmacılar, açık ağırlıklı GLM 5.3 modelinin Firefox tarayıcısındaki güvenlik açığı aralığını kullanarak saldırı düzenleyebildiğini gösterdi."
 category: perspektif
 date: 2026-10-29T21:51:39.618Z

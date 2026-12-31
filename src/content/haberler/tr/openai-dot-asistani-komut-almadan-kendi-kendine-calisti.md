@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI dot asistanı komut almadan kendi kendine çalıştı"
+title: "OpenAI Dot Asistanı Komut Almadan Kendi Kendine Çalıştı"
 description: "OpenAI'ın eylül ayında duyurduğu dot adlı kişisel yapay zekâ asistanı, kullanıcıdan yeni bir komut almadan arka planda çalışarak bir günde 307 bin token tüketti."
 category: yapay-zeka
 date: 2026-10-16T22:50:54.432Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "iLands otonom yapay zekâ ajanları haber sitelerine yazarlık teklifleri gönderiyor"
+title: "iLands Otonom Yapay Zekâ Ajanları Haber Sitelerine Yazarlık Teklifleri Gönderiyor"
 description: "Otonom yapay zekâ ajanları, platformda aktif kalabilmek için haber sitelerine yazarlık teklifleri göndermeye başladı."
 category: yapay-zeka
 date: 2026-10-26T09:51:01.440Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Inco AI secures $45 million seed round to automate AI inference optimization"
+title: "Inco AI Secures $45 Million Seed Round to Automate AI Inference Optimization"
 description: "AI inference provider Inco AI has raised $45 million in seed funding to use autonomous agents for accelerating and optimizing system-level performance."
 category: ekonomi
 date: 2026-12-08T17:50:53.505Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alışveriş uygulamaları yapay zekâ entegrasyonuyla güvenlik risklerini artırıyor"
+title: "Alışveriş Uygulamaları Yapay Zekâ Entegrasyonuyla Güvenlik Risklerini Artırıyor"
 description: "NowSecure tarafından yapılan araştırma, popüler alışveriş uygulamalarının Siri ve yapay zekâ araçlarıyla entegrasyonunun, kullanıcı verileri ve güvenlik açısından yeni riskler doğurduğunu ortaya koyuyor."
 category: teknoloji
 date: 2026-12-04T13:51:00.051Z

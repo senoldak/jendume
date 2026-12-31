@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Stoa AI hardware platform secures investment from 212"
+title: "Stoa AI Hardware Platform Secures Investment from 212"
 description: "San Francisco-based AI hardware platform Stoa has announced receiving an investment from 212."
 category: ekonomi
 date: 2026-11-04T09:52:44.183Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Batı ve Doğu kültürlerinin yapay zekâ algısı arasındaki farklar"
+title: "Batı ve Doğu Kültürlerinin Yapay Zekâ Algısı Arasındaki Farklar"
 description: "Yapay zekâya yaklaşımda Batı dünyası kıyamet senaryoları ve teolojik korkularla odaklanırken, Çin toplumu teknolojiyi yeni bir sanayi devrimi ve iş birliği aracı olarak görüyor."
 category: perspektif
 date: 2026-10-20T09:50:56.012Z

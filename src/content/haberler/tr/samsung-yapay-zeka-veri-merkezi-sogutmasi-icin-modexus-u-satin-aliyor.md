@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Samsung, yapay zekâ veri merkezi soğutması için Modexus'u satın alıyor"
+title: "Samsung, Yapay Zekâ Veri Merkezi Soğutması İçin Modexus'u Satın Alıyor"
 description: "Samsung Electronics, yapay zekâ veri merkezi soğutma pazarındaki varlığını genişletmek amacıyla ABD merkezli Modexus Solutions'ı yaklaşık 14,5 milyar dolara satın alacağını duyurdu."
 category: ekonomi
 date: 2026-12-09T03:50:55.608Z

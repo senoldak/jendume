@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft Copilot hukuk ekipleri için yeni yeteneklerle güncellendi"
+title: "Microsoft Copilot Hukuk Ekipleri İçin Yeni Yeteneklerle Güncellendi"
 description: "Microsoft, hukuk profesyonellerinin sözleşme hazırlama ve belge inceleme süreçlerini hızlandırmak için Copilot’a 20’den fazla yeni özellik ve eklenti ekledi."
 category: teknoloji
 date: 2026-10-26T11:50:59.153Z

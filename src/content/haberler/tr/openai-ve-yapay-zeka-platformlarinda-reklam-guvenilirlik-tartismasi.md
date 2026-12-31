@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve yapay zekâ platformlarında reklam güvenilirlik tartışması"
+title: "OpenAI ve Yapay Zekâ Platformlarında Reklam Güvenilirlik Tartışması"
 description: "Tüketiciler arama ve alışveriş için yapay zekâya güvenirken, yanıtların tarafsızlığı ve ticari ortaklıkların nasıl etiketleneceği tartışılıyor."
 category: perspektif
 date: 2026-11-13T17:50:54.274Z

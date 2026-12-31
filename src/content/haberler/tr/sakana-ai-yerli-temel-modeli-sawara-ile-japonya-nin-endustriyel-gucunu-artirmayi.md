@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sakana AI yerli temel modeli Sawara ile Japonya'nın endüstriyel gücünü artırmayı hedefliyor"
+title: "Sakana AI Yerli Temel Modeli Sawara ile Japonya'nın Endüstriyel Gücünü Artırmayı Hedefliyor"
 description: "Japon yapay zekâ girişimi Sakana AI, ülkenin sanayi, imalat ve siber güvenlik ihtiyaçlarını karşılamak üzere kendi yerli temel modeli Sawara'yı geliştirmeye hazırlanıyor."
 category: yapay-zeka
 date: 2026-11-28T15:50:49.336Z

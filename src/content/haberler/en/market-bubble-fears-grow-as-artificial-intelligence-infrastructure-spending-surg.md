@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Market bubble fears grow as artificial intelligence infrastructure spending surges"
+title: "Market Bubble Fears Grow as Artificial Intelligence Infrastructure Spending Surges"
 description: "Former SEC Chair Gary Gensler warns that the massive capital flowing into AI infrastructure has created a bubble that could trigger a recession before November 2028."
 category: ekonomi
 date: 2026-11-16T19:50:52.954Z

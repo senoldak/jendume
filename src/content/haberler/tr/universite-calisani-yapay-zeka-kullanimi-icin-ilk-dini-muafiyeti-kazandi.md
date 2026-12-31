@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Üniversite çalışanı yapay zekâ kullanımı için ilk dini muafiyeti kazandı"
+title: "Üniversite Çalışanı Yapay Zekâ Kullanımı İçin İlk Dini Muafiyeti Kazandı"
 description: "Kentucky Üniversitesi çalışanı, insan düşüncesini makineye devretmenin insani değerlerine aykırı olduğunu savunarak iş yerinde yapay zekâ araçlarını kullanmama konusunda ilk türünün örneği olan bir muafiyet elde etti."
 category: perspektif
 date: 2026-10-30T17:51:49.117Z

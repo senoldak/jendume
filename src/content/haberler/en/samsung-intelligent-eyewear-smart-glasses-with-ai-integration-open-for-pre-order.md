@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Samsung Intelligent Eyewear smart glasses with AI integration open for pre-order"
+title: "Samsung Intelligent Eyewear Smart Glasses with AI Integration Open for Pre-Order"
 description: "Developed in collaboration with Google and Qualcomm, these AI-powered smart glasses integrate digital assistants directly into the user's field of view."
 category: teknoloji
 date: 2026-11-13T15:50:53.241Z

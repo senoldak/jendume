@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic OSS Scanner patches 21,000 vulnerabilities in open source projects"
+title: "Anthropic OSS Scanner Patches 21,000 Vulnerabilities in Open Source Projects"
 description: "Anthropic's AI-powered security tool has successfully identified and helped developers patch thousands of vulnerabilities in open source codebases."
 category: yapay-zeka
 date: 2026-12-24T07:50:55.123Z

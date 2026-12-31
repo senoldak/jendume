@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Aries Global 500 milyon dolar yatırım aldı · 1 Aralık, öğle"
+title: "Aries Global 500 Milyon Dolar Yatırım Aldı · 1 Aralık, Öğle"
 description: "Yapay zekâ dünyasında güvenlik, otonom yazılım süreçleri, büyük yatırımlar ve sosyal sinyal analizi öne çıkıyor."
 category: teknoloji
 date: 2026-12-01T15:51:08.780Z

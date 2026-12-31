@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ulusal güvenlik modernizasyonu için Dan Driscoll'u kadrosuna kattı"
+title: "OpenAI Ulusal Güvenlik Modernizasyonu İçin Dan Driscoll'u Kadrosuna Kattı"
 description: "Eski ABD Ordu Sekreteri Dan Driscoll, OpenAI bünyesinde ulusal güvenlik ve siber savunma stratejilerinden sorumlu kıdemli danışman olarak göreve başladı."
 category: dunya
 date: 2026-11-03T15:50:53.072Z

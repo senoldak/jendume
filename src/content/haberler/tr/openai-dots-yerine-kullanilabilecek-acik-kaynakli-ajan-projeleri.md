@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI Dots yerine kullanılabilecek açık kaynaklı ajan projeleri"
+title: "OpenAI Dots Yerine Kullanılabilecek Açık Kaynaklı Ajan Projeleri"
 description: "OpenAI Dots'un sunduğu sürekli çalışan yapay zekâ asistanı deneyimini kendi sunucularında kurmak isteyenler için beş açık kaynaklı alternatif bulunuyor."
 category: yapay-zeka
 date: 2026-11-26T13:50:51.299Z

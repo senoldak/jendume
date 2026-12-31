@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Turo introduces dedicated labeling for FSD-equipped Tesla rentals"
+title: "Turo Introduces Dedicated Labeling for FSD-Equipped Tesla Rentals"
 description: "Vehicle rental platform Turo is rolling out a new feature to clearly identify FSD-enabled Tesla vehicles in its listings."
 category: teknoloji
 date: 2026-10-27T09:50:59.615Z

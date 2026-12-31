@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Research introduces sleep framework for continual learning in LLMs"
+title: "Google Research Introduces Sleep Framework for Continual Learning in LLMs"
 description: "Google Research has introduced a sleep framework for large language models to enable continual learning and prevent catastrophic forgetting."
 category: yapay-zeka
 date: 2026-10-27T17:51:02.057Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic felaket risklerine karşı yeni yapay zekâ yasa tasarısı hazırladı"
+title: "Anthropic Felaket Risklerine Karşı Yeni Yapay Zekâ Yasa Tasarısı Hazırladı"
 description: "Anthropic, elliden fazla kişinin ölümüne veya bir milyar dolar mal kaybına yol açabilecek yapay zekâ modellerinin dağıtımını durduracak yeni bir yasa tasarısı hazırladı."
 category: dunya
 date: 2026-10-21T03:50:56.510Z

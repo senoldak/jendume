@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenClaw creator Peter Steinberger says token spending reached 10 million dollars"
+title: "OpenClaw Creator Peter Steinberger Says Token Spending Reached 10 Million Dollars"
 description: "OpenClaw creator and OpenAI employee Peter Steinberger stated that his AI token spending reached about 10 million dollars."
 category: teknoloji
 date: 2026-10-23T15:51:04.385Z

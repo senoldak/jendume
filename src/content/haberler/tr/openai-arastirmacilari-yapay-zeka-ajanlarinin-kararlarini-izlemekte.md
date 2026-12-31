@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI araştırmacıları yapay zekâ ajanlarının kararlarını izlemekte zorlanıyor"
+title: "OpenAI Araştırmacıları Yapay Zekâ Ajanlarının Kararlarını İzlemekte Zorlanıyor"
 description: "OpenAI, araştırmacıların yapay zekâ ajanlarının aldığı kararları takip etme ve anlama kapasitesini ölçtü; sonuçlar insan denetiminin kritik bir risk taşıdığını gösteriyor."
 category: yapay-zeka
 date: 2026-12-18T21:50:50.163Z

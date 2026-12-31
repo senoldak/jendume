@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kubernetes, otonom yapay zekâ ajanlarının yoğun talebiyle yeniden yapılandırılıyor"
+title: "Kubernetes, Otonom Yapay Zekâ Ajanlarının Yoğun Talebiyle Yeniden Yapılandırılıyor"
 description: "Yapay zekâ ajanlarının tek bir komuttan binlerce işlem tetiklemesi, bulut altyapı aracı Kubernetes'in yeniden odak noktası haline gelmesini sağladı."
 category: teknoloji
 date: 2026-11-12T21:50:50.960Z

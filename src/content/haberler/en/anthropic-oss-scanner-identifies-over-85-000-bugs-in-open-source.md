@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic OSS Scanner identifies over 85,000 bugs in open-source projects"
+title: "Anthropic OSS Scanner Identifies over 85,000 Bugs in Open-Source Projects"
 description: "The AI-powered code scanning tool is identifying security vulnerabilities in open-source projects, helping developers secure their codebases."
 category: teknoloji
 date: 2026-12-25T17:50:58.351Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "David Linthicum, Bill Gates'in yapay zekâ felaket senaryolarını değerlendirdi"
+title: "David Linthicum, Bill Gates'in Yapay Zekâ Felaket Senaryolarını Değerlendirdi"
 description: "Bilişim ve siber güvenlik uzmanı David Linthicum, Bill Gates'in milyarlarca ölüm senaryosunu ve yapay zekâ tehditlerinin gerçekçi boyutlarını ele aldı."
 category: perspektif
 date: 2026-10-19T11:50:54.213Z

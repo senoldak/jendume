@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta Muse hits 5 million downloads in its first month"
+title: "Meta Muse Hits 5 Million Downloads in Its First Month"
 description: "The rapid rise of personal AI agents is transforming web traffic, prompting platform blocks and raising questions about the future of the internet."
 category: yapay-zeka
 date: 2026-10-19T19:50:59.833Z

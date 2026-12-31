@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom tırlar yollarda insanla iş birliği yapacak"
+title: "Otonom Tırlar Yollarda İnsanla İş Birliği Yapacak"
 description: "Sürücüsüz tır teknolojileri, karmaşık yol koşulları nedeniyle tamamen otonom olmaktan ziyade insan-makine iş birliğine odaklanıyor."
 category: teknoloji
 date: 2026-11-01T09:51:00.812Z

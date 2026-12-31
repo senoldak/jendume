@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI model claims to have disproved the Exponential Time Hypothesis"
+title: "OpenAI Model Claims to Have Disproved the Exponential Time Hypothesis"
 description: "An internal OpenAI model has reportedly refuted the Exponential Time Hypothesis, challenging hundreds of computer science papers."
 category: bilim
 date: 2026-10-27T03:50:58.522Z

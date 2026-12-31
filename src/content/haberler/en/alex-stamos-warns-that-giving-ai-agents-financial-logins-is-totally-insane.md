@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alex Stamos warns that giving AI agents financial logins is totally insane"
+title: "Alex Stamos Warns That Giving AI Agents Financial Logins Is Totally Insane"
 description: "Meta's former chief security officer Alex Stamos warns users against handing financial passwords and vaults over to AI agents."
 category: perspektif
 date: 2026-11-04T11:50:50.153Z

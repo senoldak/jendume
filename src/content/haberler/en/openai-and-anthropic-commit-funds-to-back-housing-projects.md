@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Anthropic commit funds to back housing projects"
+title: "OpenAI and Anthropic Commit Funds to Back Housing Projects"
 description: "OpenAI and Anthropic each committed funds to help build homes and ease housing shortages in San Francisco."
 category: ekonomi
 date: 2026-12-10T21:50:56.718Z

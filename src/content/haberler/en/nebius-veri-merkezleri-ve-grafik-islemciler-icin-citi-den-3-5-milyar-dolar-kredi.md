@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nebius secures $3.5 billion loan from Citi to expand AI data centres and GPU fleet"
+title: "Nebius Secures $3.5 Billion Loan from Citi to Expand AI Data Centres and GPU Fleet"
 description: "Amsterdam-based AI cloud provider Nebius has signed a $3.5 billion secured loan facility with Citi to build data centres and purchase new graphics processors."
 category: ekonomi
 date: 2026-10-22T12:36:58.580Z

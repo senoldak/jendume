@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PrismML shrinks 54 GB AI model to 5.9 GB, enabling high performance on consumer devices"
+title: "PrismML Shrinks 54 GB AI Model to 5.9 GB, Enabling High Performance on Consumer Devices"
 description: "PrismML has introduced a new compression technique that allows massive AI models to run efficiently on smartphones and personal computers."
 category: teknoloji
 date: 2026-11-25T13:50:54.850Z

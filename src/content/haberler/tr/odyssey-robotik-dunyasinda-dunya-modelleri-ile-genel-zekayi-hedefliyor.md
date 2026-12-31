@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Odyssey, robotik dünyasında \"dünya modelleri\" ile genel zekâyı hedefliyor"
+title: "Odyssey, Robotik Dünyasında \"Dünya Modelleri\" ile Genel Zekâyı Hedefliyor"
 description: "Odyssey CEO'su Oliver Cameron, robotların sadece belirli görevleri değil, dünyayı anlayarak her türlü fiziksel işi yapabilmesini sağlayan yeni nesil modelleri anlatıyor."
 category: yapay-zeka
 date: 2026-12-05T15:50:54.053Z

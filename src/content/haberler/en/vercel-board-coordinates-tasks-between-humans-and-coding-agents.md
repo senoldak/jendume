@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Vercel Board coordinates tasks between humans and coding agents"
+title: "Vercel Board Coordinates Tasks Between Humans and Coding Agents"
 description: "Vercel has launched a new experimental platform that allows humans and AI coding agents to collaborate and manage tasks within a shared workspace."
 category: teknoloji
 date: 2026-11-25T21:50:52.366Z

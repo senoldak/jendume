@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "G20 liderleri yapay zekâ güvenliği için küresel uzlaşı arıyor"
+title: "G20 Liderleri Yapay Zekâ Güvenliği İçin Küresel Uzlaşı Arıyor"
 description: "G20 zirvesinde bir araya gelen dünya liderleri, yapay zekâ teknolojilerinin güvenli gelişimi için uluslararası bir iş birliği zemini oluşturmaya çalışıyor."
 category: dunya
 date: 2026-12-15T15:50:53.045Z

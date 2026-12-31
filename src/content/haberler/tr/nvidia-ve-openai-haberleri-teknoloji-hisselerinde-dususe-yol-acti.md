@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia ve OpenAI haberleri teknoloji hisselerinde düşüşe yol açtı"
+title: "Nvidia ve OpenAI Haberleri Teknoloji Hisselerinde Düşüşe Yol Açtı"
 description: "Nvidia'nın yasal bildirim gecikmesi ve OpenAI'ın büyüme hedeflerindeki revizyon, teknoloji borsalarında geniş çaplı bir satış dalgasını tetikledi."
 category: ekonomi
 date: 2026-12-04T21:50:51.086Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alliance for Secure AI ve sivil toplum kuruluşları beş teknoloji devine dava açtı"
+title: "Alliance for Secure AI ve Sivil Toplum Kuruluşları Beş Teknoloji Devine Dava Açtı"
 description: "Alliance for Secure AI öncülüğündeki kuruluşlar, Anthropic, Google, Meta, OpenAI ve SpaceX Super Intelligence şirketlerine karşı dava açarak daha güçlü model çalışmalarının durdurulmasını talep etti."
 category: perspektif
 date: 2026-11-13T11:50:51.330Z

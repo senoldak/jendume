@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PrismML, 54 GB'lık yapay zekâ modelini 5,9 GB'a sıkıştırarak telefonlarda çalışır hale getirdi"
+title: "PrismML, 54 GB'lık Yapay Zekâ Modelini 5,9 GB'a Sıkıştırarak Telefonlarda Çalışır Hale Getirdi"
 description: "PrismML, geliştirdiği yeni sıkıştırma tekniğiyle devasa yapay zekâ modellerini akıllı telefonlar ve kişisel bilgisayarlar gibi sınırlı donanımlarda çalışabilir kılıyor."
 category: teknoloji
 date: 2026-11-25T13:50:54.850Z

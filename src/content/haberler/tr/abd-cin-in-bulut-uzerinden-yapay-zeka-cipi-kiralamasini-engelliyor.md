@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD, Çin'in bulut üzerinden yapay zekâ çipi kiralamasını engelliyor"
+title: "ABD, Çin'in Bulut Üzerinden Yapay Zekâ Çipi Kiralamasını Engelliyor"
 description: "ABD Ticaret Bakanlığı, Çinli şirketlerin üçüncü ülkelerdeki veri merkezleri üzerinden Nvidia çiplerine erişmesini engelleyecek yeni kuralları duyurdu."
 category: dunya
 date: 2026-11-17T17:50:56.283Z

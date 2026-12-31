@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "X users generate AI-powered fake celebrity gossip to monetize engagement"
+title: "X Users Generate AI-Powered Fake Celebrity Gossip to Monetize Engagement"
 description: "Social media users are leveraging generative AI to create fake celebrity gossip, aiming to manipulate engagement algorithms and secure platform payouts."
 category: yapay-zeka
 date: 2026-12-17T11:50:55.518Z

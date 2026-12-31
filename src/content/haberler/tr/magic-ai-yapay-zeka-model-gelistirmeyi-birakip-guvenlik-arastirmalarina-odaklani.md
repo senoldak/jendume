@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Magic AI yapay zekâ model geliştirmeyi bırakıp güvenlik araştırmalarına odaklanıyor"
+title: "Magic AI Yapay Zekâ Model Geliştirmeyi Bırakıp Güvenlik Araştırmalarına Odaklanıyor"
 description: "Yapay zekâ girişimi Magic, model geliştirme faaliyetlerini sonlandırarak güvenlik ve hizalama araştırmalarına yöneldiğini duyurdu. Şirket bu kapsamda çalışanlarının yaklaşık üçte birini işten çıkardı."
 category: perspektif
 date: 2026-12-10T05:50:50.623Z

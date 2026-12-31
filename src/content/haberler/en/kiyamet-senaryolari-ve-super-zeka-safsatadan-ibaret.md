@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI doom rhetoric is grand moralizing performance"
+title: "AI Doom Rhetoric Is Grand Moralizing Performance"
 description: "Machine learning pioneer Michael I. Jordan dismisses existential AI threats and superintelligence warnings as science fiction and theatrical moralizing."
 category: perspektif
 date: 2026-10-13T18:52:55.320Z

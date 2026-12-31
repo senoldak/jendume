@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fiziksel yapay zekâ sistemleri gerçek dünya öncesi simülasyonlarla test ediliyor"
+title: "Fiziksel Yapay Zekâ Sistemleri Gerçek Dünya Öncesi Simülasyonlarla Test Ediliyor"
 description: "Michigan Üniversitesi kökenli Laplace Intelligence, otonom araçlar ve robotların güvenliğini artırmak için yapay zekâ tabanlı otomatik stres testi çözümleri geliştiriyor."
 category: teknoloji
 date: 2026-10-13T18:52:55.320Z

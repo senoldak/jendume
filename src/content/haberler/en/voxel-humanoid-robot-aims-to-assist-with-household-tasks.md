@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Voxel humanoid robot aims to assist with household tasks"
+title: "Voxel Humanoid Robot Aims to Assist with Household Tasks"
 description: "Tuesday Labs has unveiled Voxel, a humanoid robot designed for home assistance. The company is prioritizing emotional connection and personality over raw technical utility."
 category: yapay-zeka
 date: 2026-12-15T21:50:49.977Z

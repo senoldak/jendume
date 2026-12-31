@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Turkcell yazılım geliştirme platformu Saka ile kod üretimini hızlandırıyor"
+title: "Turkcell Yazılım Geliştirme Platformu Saka ile Kod Üretimini Hızlandırıyor"
 description: "Turkcell, kurum içi geliştirdiği Saka platformu sayesinde canlıya alınan kodların %92'sini yapay zekâ destekli süreçlerle üretiyor."
 category: teknoloji
 date: 2026-12-21T09:51:00.381Z

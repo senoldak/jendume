@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Publishers and AI companies see slowdown in content licensing deals"
+title: "Publishers and AI Companies See Slowdown in Content Licensing Deals"
 description: "Licensing deals between AI companies and publishers are slowing down, pushing the media industry toward usage-based pricing models."
 category: ekonomi
 date: 2026-10-23T17:51:01.150Z

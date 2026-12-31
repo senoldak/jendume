@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare yeni karar modeli Clef 2 sürümünü yayınladı"
+title: "Cloudflare Yeni Karar Modeli Clef 2 Sürümünü Yayınladı"
 description: "Cloudflare, açık ağırlıklı ikinci nesil karar modeli Clef 2 sürümünü Workers AI üzerinde kullanıma sundu."
 category: teknoloji
 date: 2026-12-13T03:50:53.661Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Antigravity, bilimsel araştırmalar için veri düzenleme araçlarını tanıttı"
+title: "Google Antigravity, Bilimsel Araştırmalar İçin Veri Düzenleme Araçlarını Tanıttı"
 description: "Google DeepMind, bilimsel literatürdeki verileri yapılandırmak ve kaynak doğrulaması yapmak için Antigravity platformuna yeni yetenekler ekledi."
 category: bilim
 date: 2026-12-01T17:51:05.276Z

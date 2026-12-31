@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Türkiye Yapay Zeka İnisiyatifi girişim haritası 504 şirkete ulaştı"
+title: "Türkiye Yapay Zeka İnisiyatifi Girişim Haritası 504 Şirkete Ulaştı"
 description: "Türkiye Yapay Zeka İnisiyatifi ekim güncellemesiyle haritasına 43 yeni girişim ekledi ve toplam sayı 504'e yükseldi."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

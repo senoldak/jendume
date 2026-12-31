@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT ve Claude kullanıcıları ilişki tavsiyesi için yapay zekâya başvuruyor"
+title: "ChatGPT ve Claude Kullanıcıları İlişki Tavsiyesi İçin Yapay Zekâya Başvuruyor"
 description: "İnsanlar hayatlarındaki zor kararları ve ilişki sorunlarını yapay zekâ modellerine danışıyor, ancak bu durum ciddi etik ve psikolojik riskleri beraberinde getiriyor."
 category: perspektif
 date: 2026-11-30T13:50:57.559Z

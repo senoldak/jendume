@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Advanced image generators struggling to block explicit outputs"
+title: "Advanced Image Generators Struggling to Block Explicit Outputs"
 description: "Researchers warn that major image generation models are having trouble preventing the creation of non-consensual explicit content."
 category: perspektif
 date: 2026-10-14T12:51:04.391Z

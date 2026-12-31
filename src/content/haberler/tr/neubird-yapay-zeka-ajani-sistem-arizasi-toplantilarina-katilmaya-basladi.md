@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NeuBird yapay zekâ ajanı sistem arızası toplantılarına katılmaya başladı"
+title: "NeuBird Yapay Zekâ Ajanı Sistem Arızası Toplantılarına Katılmaya Başladı"
 description: "Yapay zekâ girişimi NeuBird, Zoom, Teams ve Google Meet üzerindeki arıza toplantılarına katılarak canlı inceleme yapabilen ve müdahaleleri koordine eden yeni aracı Incident Command'i tanıttı."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

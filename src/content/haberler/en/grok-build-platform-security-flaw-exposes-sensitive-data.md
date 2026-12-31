@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Grok Build platform security flaw exposes sensitive data"
+title: "Grok Build Platform Security Flaw Exposes Sensitive Data"
 description: "A configuration error in the platform developed by SpaceX and xAI left thousands of private documents and personal data accessible on the internet."
 category: yapay-zeka
 date: 2026-11-12T09:50:49.333Z

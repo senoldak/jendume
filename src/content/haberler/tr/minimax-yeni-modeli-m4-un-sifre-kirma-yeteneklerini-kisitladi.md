@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MiniMax yeni modeli M4'ün şifre kırma yeteneklerini kısıtladı"
+title: "MiniMax Yeni Modeli M4'ün Şifre Kırma Yeteneklerini Kısıtladı"
 description: "Şanghay merkezli yapay zekâ laboratuvarı MiniMax, beklenmedik şekilde güçlü kriptografi yetenekleri sergileyen M4 modelinin tam sürümünü yalnızca onaylı kurumlara açma kararı aldı."
 category: teknoloji
 date: 2026-12-11T15:50:59.210Z

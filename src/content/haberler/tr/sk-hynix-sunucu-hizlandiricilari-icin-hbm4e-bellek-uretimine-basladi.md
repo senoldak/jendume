@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SK hynix sunucu hızlandırıcıları için HBM4E bellek üretimine başladı"
+title: "SK Hynix Sunucu Hızlandırıcıları İçin HBM4E Bellek Üretimine Başladı"
 description: "Güney Koreli yarı iletken üreticisi SK hynix, yapay zekâ sunucularında kullanılacak 32 GB kapasiteli yeni nesil HBM4E belleklerinin seri üretimine geçti."
 category: teknoloji
 date: 2026-12-28T09:50:58.993Z

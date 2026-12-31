@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD kamu kurumları siber güvenlik açıklarını yapay zekâ ile tarayacak"
+title: "ABD Kamu Kurumları Siber Güvenlik Açıklarını Yapay Zekâ ile Tarayacak"
 description: "ABD yönetimi, sivil kamu kurumlarının ağlarındaki güvenlik açıklarını tespit etmek için yapay zekâ kullanımını zorunlu kılan bir direktif yayımladı."
 category: dunya
 date: 2026-12-13T13:50:52.055Z

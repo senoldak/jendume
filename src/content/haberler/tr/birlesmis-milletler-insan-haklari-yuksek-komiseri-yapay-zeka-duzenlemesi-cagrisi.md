@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşmiş Milletler İnsan Hakları Yüksek Komiseri yapay zekâ düzenlemesi çağrısını yineledi"
+title: "Birleşmiş Milletler İnsan Hakları Yüksek Komiseri Yapay Zekâ Düzenlemesi Çağrısını Yineledi"
 description: "BM İnsan Hakları Yüksek Komiseri Volker Türk, yapay zekâ sistemlerinin tasarımı, geliştirilmesi ve kullanımı için bağlayıcı insan hakları kuralları getirilmesi gerektiğini vurguladı."
 category: dunya
 date: 2026-12-09T13:50:54.221Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Whoop develops advanced AI health assistant to connect with doctors"
+title: "Whoop Develops Advanced AI Health Assistant to Connect with Doctors"
 description: "Fitness band maker Whoop is investing in advanced AI health agents designed to monitor user data and potentially communicate with doctors on their behalf."
 category: teknoloji
 date: 2026-12-23T17:51:01.984Z

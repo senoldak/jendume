@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Beyin yapısını taklit eden çipler 2027 yılında tüketici cihazlarına giriyor"
+title: "Beyin Yapısını Taklit Eden Çipler 2027 Yılında Tüketici Cihazlarına Giriyor"
 description: "İnsan beyninin çalışma prensibinden esinlenen nöromorfik çipler, düşük enerji tüketimiyle günlük cihazlarda yapay zekâ kullanımını yaygınlaştırıyor."
 category: teknoloji
 date: 2026-12-28T15:50:56.093Z

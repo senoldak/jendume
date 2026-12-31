@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Town, yapay zekâ asistanı geliştirmek için 108 milyon dolar yatırım aldı"
+title: "Town, Yapay Zekâ Asistanı Geliştirmek İçin 108 Milyon Dolar Yatırım Aldı"
 description: "San Francisco merkezli yapay zekâ girişimi Town, küçük ve orta ölçekli işletmeler için hazırladığı asistan yazılımı için 108 milyon dolarlık yatırım aldığını açıkladı."
 category: ekonomi
 date: 2026-10-25T09:50:58.211Z

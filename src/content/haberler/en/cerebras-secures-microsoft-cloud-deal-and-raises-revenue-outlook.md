@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cerebras secures Microsoft cloud deal and raises revenue outlook"
+title: "Cerebras Secures Microsoft Cloud Deal and Raises Revenue Outlook"
 description: "AI chipmaker Cerebras exceeded third-quarter analyst estimates and confirmed Microsoft as its newest cloud customer while boosting its annual forecast."
 category: ekonomi
 date: 2026-11-13T15:50:53.241Z

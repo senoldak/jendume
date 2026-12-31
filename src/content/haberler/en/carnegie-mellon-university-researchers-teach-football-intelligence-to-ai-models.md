@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Carnegie Mellon University researchers teach football intelligence to AI models"
+title: "Carnegie Mellon University Researchers Teach Football Intelligence to AI Models"
 description: "In a unique partnership with the NFL, researchers are using massive video and tracking datasets to build foundation models that understand and predict complex game strategies."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

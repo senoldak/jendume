@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralyalı sanatçılar yapay zekâ şirketlerinin telif muafiyetine karşı birleşti"
+title: "Avustralyalı Sanatçılar Yapay Zekâ Şirketlerinin Telif Muafiyetine Karşı Birleşti"
 description: "Avustralyalı sanatçılar, yazarlar ve gazeteciler, hükümetin yapay zekâ şirketlerine telif muafiyeti sağlamasına karşı uyarıda bulunarak telif haklarının korunmasını istiyor."
 category: perspektif
 date: 2026-11-20T03:50:53.631Z

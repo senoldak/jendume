@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AlphaGenome 2 launches to decode how DNA variants drive disease"
+title: "AlphaGenome 2 Launches to Decode How DNA Variants Drive Disease"
 description: "Google DeepMind has released a new model that predicts how DNA sequence variations impact specific human cell types."
 category: bilim
 date: 2026-11-11T15:50:50.732Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Proton, yapay zekâ kullanımı nedeniyle mühendislerini yeniden mülakata alacak"
+title: "Proton, Yapay Zekâ Kullanımı Nedeniyle Mühendislerini Yeniden Mülakata Alacak"
 description: "Proton, çalışanların iş süreçlerinde yapay zekâ kullanımını değerlendirmek üzere mülakat süreci başlatırken, sonuçların istihdam durumunu etkileyebileceği belirtiliyor."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

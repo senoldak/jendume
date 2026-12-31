@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dauphin Highlands golf course to be replaced by AI data center"
+title: "Dauphin Highlands Golf Course to Be Replaced by AI Data Center"
 description: "A public golf course in Pennsylvania has been sold for ten times its asking price to make way for a massive AI data center, highlighting the physical footprint of the AI boom."
 category: ekonomi
 date: 2026-11-30T19:50:52.133Z

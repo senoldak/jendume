@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic grants third-party auditors employee-like access for safety evaluations"
+title: "Anthropic Grants Third-Party Auditors Employee-like Access for Safety Evaluations"
 description: "Anthropic announced it will provide researchers from the non-profit evaluation group METR with extensive, employee-like access to test its frontier artificial intelligence models."
 category: perspektif
 date: 2026-10-16T23:20:56.430Z

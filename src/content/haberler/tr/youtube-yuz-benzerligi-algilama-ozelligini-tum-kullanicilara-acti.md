@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "YouTube yüz benzerliği algılama özelliğini tüm kullanıcılara açtı"
+title: "YouTube Yüz Benzerliği Algılama Özelliğini Tüm Kullanıcılara Açtı"
 description: "YouTube, yapay zekâ ile üretilen sahte yüzleri tespit eden özelliğini tüm hesap sahiplerine ve mobil uygulamalara genişletti."
 category: teknoloji
 date: 2026-12-09T07:50:53.347Z

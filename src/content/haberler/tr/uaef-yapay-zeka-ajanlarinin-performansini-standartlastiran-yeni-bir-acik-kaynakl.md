@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "UAEF, yapay zekâ ajanlarının performansını standartlaştıran yeni bir açık kaynaklı araç olarak sunuldu"
+title: "UAEF, Yapay Zekâ Ajanlarının Performansını Standartlaştıran Yeni Bir Açık Kaynaklı Araç Olarak Sunuldu"
 description: "Amazon Web Services, farklı yazılım çerçeveleriyle geliştirilen yapay zekâ ajanlarının performansını tutarlı bir şekilde ölçmeyi sağlayan açık kaynaklı bir değerlendirme sistemi yayımladı."
 category: teknoloji
 date: 2026-11-11T17:50:49.675Z

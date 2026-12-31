@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic updates Claude constitution to refine agent behavior and safety rules"
+title: "Anthropic Updates Claude Constitution to Refine Agent Behavior and Safety Rules"
 description: "Anthropic has released the second version of its constitution for Claude, introducing new restrictions on independent actions and establishing protocols for multi-agent collaboration."
 category: yapay-zeka
 date: 2026-12-22T15:51:06.328Z

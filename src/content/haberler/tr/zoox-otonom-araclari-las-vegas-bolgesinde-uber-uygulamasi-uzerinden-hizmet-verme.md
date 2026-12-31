@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zoox otonom araçları Las Vegas bölgesinde Uber uygulaması üzerinden hizmet vermeye başladı"
+title: "Zoox Otonom Araçları Las Vegas Bölgesinde Uber Uygulaması Üzerinden Hizmet Vermeye Başladı"
 description: "Amazon çatısı altında faaliyet gösteren Zoox, direksiyonsuz otonom robot taksilerini ilk kez başka bir platform olan Uber ağına entegre etti."
 category: teknoloji
 date: 2026-11-16T18:50:58.163Z

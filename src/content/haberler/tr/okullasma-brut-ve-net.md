@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "primary-enrolment-can-top-one-hundred-per-cent-in-2017-the-world-s-gross-rate"
 uretim: yazi-isleri
-title: "İlkokul kayıt oranı yüzü aşabiliyor: 2017 yılında dünyada brüt oran %101,8, net oran %89,3"
+title: "İlkokul Kayıt Oranı Yüzü Aşabiliyor: 2017 Yılında Dünyada Brüt Oran %101,8, Net Oran %89,3"
 description: "Aynı okullaşma verisinin iki ölçüsü arasındaki fark ilkokulda dünya genelinde 12,5 puan; ortaöğretimde Belçika'da 63,8 puana çıkıyor."
 category: dunya
 why_matters: "Okullaşma oranı tek bir sayı gibi okunur, oysa brüt ve net oran farklı şeyleri sayar. Hangisine baktığını bilmek, bir ülkenin ya da bölgenin tabloda nerede durduğunu doğru okumanın ilk adımıdır."
@@ -21,7 +21,7 @@ Bir okulun kayıt defterini düşünelim; resmî olarak o sınıfa gitmesi gerek
 
 Bu yazı o farkı iki sorunun peşinden izliyor. Birincisi, fark ne kadar büyük ve ülkeden ülkeye ne kadar değişiyor. İkincisi, farkın büyüklüğü bize neyi söylüyor, neyi söylemiyor. Veriyi Dünya Bankası'nın Dünya Kalkınma Göstergeleri (WDI) derlemesinden aldık; bu serilerin asıl derleyicisi Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü'nün (UNESCO) İstatistik Enstitüsü (UIS). Karşılaştırmayı 2017 yılı üzerinden yapıyoruz; nedenini aşağıda anlatıyoruz.
 
-## İki oran, iki ayrı pay
+## İki Oran, İki Ayrı Pay
 
 Brüt kayıt oranı, o eğitim düzeyine kayıtlı bütün öğrencilerin sayısını, yaşlarına bakmadan, o düzeyin resmî yaş grubundaki nüfusa böler. Net kayıt oranı ise yalnızca resmî yaş grubundaki kayıtlı öğrencileri alır ve aynı nüfusa böler. Payda aynıdır; fark paydadadır.
 
@@ -33,7 +33,7 @@ Dünya Bankası'nın gösterge notu bunu kendi cümleleriyle söylüyor: brüt o
 
 Ölçünün kendisi de bu yüzden bir tercih. Hangi oranı kullandığınız, bir ülkenin tabloda nerede durduğunu değiştirebilir.
 
-## İlkokulda yüzü aşan ülkeler
+## İlkokulda Yüzü Aşan Ülkeler
 
 Önce ilkokula bakalım. 2017 yılında net oranı da yayımlanan ülkeler arasında ilkokul brüt oranı en yüksek ülke Ruanda: %139,3. Net oranı ise %96,9. Nepal'de brüt oran %135,3, net oran %96,3; Seyşeller'de %132,2 ve %92,0. Namibya'da %125,9 ve %97,3, İsveç'te %122,9 ve %99,2.
 
@@ -46,7 +46,7 @@ Kıyas için iki grup değeri ve Türkiye'yi de koyduk. OECD üyeleri için hesa
 
 Türkiye'nin ilkokul net oranı, OECD üyelerinin ağırlıklı ortalamasından 7,7 puan düşük. Bu iki değeri yan yana koymak ölçüyü okumaya yeter; nedenini bu veriden çıkaramayız.
 
-## Fark ne kadar geniş?
+## Fark Ne Kadar Geniş?
 
 Her ülkede brüt oranın net orandan kaç puan yüksek olduğunu doğrudan hesaplarsak, tablo biraz değişiyor. Fark, brüt oranın yüksekliğiyle birebir gitmiyor.
 
@@ -57,7 +57,7 @@ Ruanda'da fark 42,4 puan; Nepal'de 39,0 puan, Seyşeller'de 40,2 puan, Namibya'd
 
 Fark küçük olunca yüksek bir okullaşma anlamına gelmiyor; yalnızca iki ölçünün birbirine yakın olduğunu gösteriyor. Türkiye'nin 9,6 puanlık farkı da brüt oranı yüzün altında kalan bir durumda iki ölçünün yakın durduğunu anlatıyor; okullaşmanın yüksekliğini anlatmıyor.
 
-## Ortaöğretimde fark büyüyor
+## Ortaöğretimde Fark Büyüyor
 
 Ortaöğretimde fark, bazı ülkelerde ilkokula göre çok daha büyük.
 
@@ -72,7 +72,7 @@ Türkiye'de ortaöğretim brüt oranı %113,0, net oranı %87,2; fark 25,8 puan.
 
 Hiçbir rakam bir ülkeyi ötekinden daha iyi ya da daha kötü kılmıyor. Farkın büyük olması, ortaöğretim düzeyinde resmî yaş grubunun dışında çok sayıda kaydın bulunduğunu söylüyor; bunun nedenini bu seri vermiyor.
 
-## On yedi yılda fark nasıl değişti?
+## On Yedi Yılda Fark Nasıl Değişti?
 
 İki oran arasındaki farkı 2000 yılında ve 2017 yılında karşılaştırdık. WDI'de her iki yıl için dört değeri de bulunan çok sayıda ülke ve grup var; biz bunlar arasından yedi grup ve ülke seçtik.
 
@@ -85,7 +85,7 @@ Latin Amerika ve Karayipler'de fark 21,5 puandan 13,4 puana, Avrupa Birliği'nde
 
 Aynı iki ölçü, aynı dönemde bazı gruplarda birbirine yaklaştı, bazılarında uzaklaştı. Güney Asya'da ilkokul brüt oranı %98,6'dan %117,0'a çıktı; fark da bu yükselişle birlikte genişledi.
 
-## Tanım ve kaynak farkı
+## Tanım ve Kaynak Farkı
 
 Verinin sınırı da burada görünüyor. Tanımlara göre net oran brüt oranı aşmamalı: ikisinin paydası aynı, net oranın payı brüt oranın payının bir parçası. Dünya Bankası'nın kaynak notlarına göre iki seri farklı yayım kanallarından geliyor; ikisinde de nüfus verisi Birleşmiş Milletler Nüfus Bölümü'nden alınıyor.
 
@@ -93,7 +93,7 @@ Dolayısıyla iki oranı satır satır karşılaştırırken kaynak ve yayım fa
 
 Başka bir sınır, net oranın zaman kapsamı. Net kayıt oranı serisi 2017 yılına kadar geniş bir ülke sayısını kapsıyor; sonraki yıllarda ülke sayısı belirgin biçimde azalıyor. 2017 yılını bu yüzden seçtik. Daha yakın bir yıl için iki ölçüyü yan yana koyamıyoruz.
 
-## Karşı okuma: yüksek brüt oran neyi söyler?
+## Karşı Okuma: Yüksek Brüt Oran Neyi Söyler?
 
 Yazının bulgularına karşı çıkan bir okuma var: brüt oranın yüksekliği kimi okurlar için bir kapsama göstergesi. Sistemin kapasitesini yansıtan bir ölçü olarak bu yanlış değil; Dünya Bankası'nın notu brüt oranı bu amaçla tarif ediyor.
 
@@ -101,7 +101,7 @@ Ama notun uyarısı da aynı yerde duruyor: yüksek bir oran, tekrar ya da geç 
 
 Bir başka karşı okuma, yaş sınırlarının ülkeden ülkeye farklı olması. Eğitimin uzunluğu ve başlangıç yaşı ülkeye göre değişiyor; Uluslararası Standart Eğitim Sınıflaması (ISCED) bu farkı en aza indirmeyi amaçlıyor, ama tümüyle ortadan kaldırmıyor. Bu yüzden ülkeler arasındaki bir fark, tanım farkı da taşıyabilir.
 
-## Belirsizlik ve ölçüm sınırları
+## Belirsizlik ve Ölçüm Sınırları
 
 Yazı iki yılı, 2000 yılını ve 2017 yılını, gösteriyor; bir de kesit sunuyor. Aradaki yıllarda farkın düz mü yoksa dalgalı mı gittiğini görmüyoruz; ülkelerin kendi içindeki yıl yıl hareketi de bu yazının kapsamı dışında.
 
@@ -109,7 +109,7 @@ Kayıt oranları yıllık okul anketlerine dayanıyor ve Dünya Bankası'nın no
 
 Bu yazıda grup değerleri (dünya, OECD üyeleri, Avrupa Birliği, bölgeler) Dünya Bankası'nın ağırlıklı ortalamalarıdır. Bir ülke bir grubun içinde yer aldığında grup değeri o ülkenin değerinden bağımsız okunmamalı. Gösterdiğimiz satırlar bir örneklem: ilkokulda brüt oranı yüzün çok üstünde olan beş ülke ile Türkiye ve gruplar; ortaöğretimde brüt oranı en yüksek üç ülke ile Türkiye, Almanya, Amerika Birleşik Devletleri ve gruplar. Başka ülkeler de seçilebilirdi.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Dört seriyi Dünya Bankası'nın WDI veri tabanından, her ülke ve yıl için ayrı sorguyla çektik: ilkokul brüt (SE.PRM.ENRR), ilkokul net (SE.PRM.NENR), ortaöğretim brüt (SE.SEC.ENRR) ve ortaöğretim net (SE.SEC.NENR). Dört seri de Creative Commons Atıf (CC BY) lisanslı; asıl derleyici UNESCO İstatistik Enstitüsü.
 

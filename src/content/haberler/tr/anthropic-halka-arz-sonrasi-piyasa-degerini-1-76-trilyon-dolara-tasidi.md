@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz sonrası piyasa değerini 1,76 trilyon dolara taşıdı"
+title: "Anthropic Halka Arz Sonrası Piyasa Değerini 1,76 Trilyon Dolara Taşıdı"
 description: "Yapay zekâ şirketi Anthropic, borsaya girişinin ardından büyük bir değerlemeye ulaşırken, kurucularının dile getirdiği varoluşsal risk uyarıları yatırımcılar ve kamuoyu arasında tartışma yaratıyor."
 category: ekonomi
 date: 2026-11-28T09:50:53.725Z

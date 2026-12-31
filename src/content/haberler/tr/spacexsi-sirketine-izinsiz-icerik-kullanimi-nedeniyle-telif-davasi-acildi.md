@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceXSI şirketine izinsiz içerik kullanımı nedeniyle telif davası açıldı"
+title: "SpaceXSI Şirketine İzinsiz İçerik Kullanımı Nedeniyle Telif Davası Açıldı"
 description: "Elon Musk'ın yapay zekâ şirketi SpaceXSI, milyonlarca makalenin Grok'un eğitiminde izin alınmadan kullanıldığı gerekçesiyle milyarlarca dolarlık tazminat davasıyla karşı karşıya kaldı."
 category: perspektif
 date: 2026-12-08T13:51:00.487Z

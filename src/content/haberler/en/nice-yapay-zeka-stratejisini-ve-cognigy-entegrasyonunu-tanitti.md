@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NiCE showcases AI transformation and Cognigy integration strategy"
+title: "NiCE Showcases AI Transformation and Cognigy Integration Strategy"
 description: "NiCE Ltd. detailed its AI-first platform transition and growth strategy following the Cognigy acquisition during its annual analyst summit."
 category: ekonomi
 date: 2026-10-19T19:50:59.833Z

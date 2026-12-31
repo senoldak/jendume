@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepSeek model outperforms rivals on new cyberattack benchmark"
+title: "DeepSeek Model Outperforms Rivals on New Cyberattack Benchmark"
 description: "DeepSeek V4.1 Flash achieved the highest attack success on a new cybersecurity benchmark, while US-based models declined to participate in offensive tasks."
 category: yapay-zeka
 date: 2026-12-22T17:51:01.881Z

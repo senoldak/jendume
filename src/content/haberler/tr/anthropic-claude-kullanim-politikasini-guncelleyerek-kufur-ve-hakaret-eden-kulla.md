@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude kullanım politikasını güncelleyerek küfür ve hakaret eden kullanıcıları sınırlıyor"
+title: "Anthropic, Claude Kullanım Politikasını Güncelleyerek Küfür ve Hakaret Eden Kullanıcıları Sınırlıyor"
 description: "Anthropic, yapay zekâ modeli Claude'a yönelik sürekli ve gereksiz kötü muameleyi yasaklayan yeni kullanım politikasını yürürlüğe koydu. Yapılan araştırmalar, Amerikalı kullanıcıların %33'ünün sohbet botlarına küfrettiğini gösteriyor."
 category: yapay-zeka
 date: 2026-11-19T07:50:52.701Z

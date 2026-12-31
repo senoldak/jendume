@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Four US states sue major AI companies over safety concerns"
+title: "Four US States Sue Major AI Companies over Safety Concerns"
 description: "Attorneys general from Rhode Island, Kentucky, New Mexico, and New Hampshire filed a lawsuit demanding independent oversight for advanced AI models."
 category: dunya
 date: 2026-12-16T13:50:52.356Z

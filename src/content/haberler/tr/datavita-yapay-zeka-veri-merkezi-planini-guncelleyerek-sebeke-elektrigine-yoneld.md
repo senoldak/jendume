@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DataVita yapay zekâ veri merkezi planını güncelleyerek şebeke elektriğine yöneldi"
+title: "DataVita Yapay Zekâ Veri Merkezi Planını Güncelleyerek Şebeke Elektriğine Yöneldi"
 description: "İskoçya'nın Lanarkshire bölgesinde inşa edilmesi planlanan dev yapay zekâ veri merkezi, doğrudan yenilenebilir enerji kullanmak yerine tamamen National Grid şebekesinden beslenecek."
 category: teknoloji
 date: 2026-11-07T11:50:51.244Z

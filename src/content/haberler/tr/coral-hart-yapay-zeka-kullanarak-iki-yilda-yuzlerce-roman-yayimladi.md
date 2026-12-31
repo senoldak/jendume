@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Coral Hart, yapay zekâ kullanarak iki yılda yüzlerce roman yayımladı"
+title: "Coral Hart, Yapay Zekâ Kullanarak İki Yılda Yüzlerce Roman Yayımladı"
 description: "Güney Afrikalı bir yazar, farklı yapay zekâ modellerini birleştirerek 1,75 günde bir kitap olacak şekilde yüzlerce roman üretti."
 category: yapay-zeka
 date: 2026-11-15T15:50:49.624Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS cloud capacity is largely sold out through 2027"
+title: "AWS Cloud Capacity Is Largely Sold Out Through 2027"
 description: "Amazon's cloud division has announced that most of its capacity through 2027 is already reserved due to intense demand for AI model training."
 category: ekonomi
 date: 2026-11-01T09:51:00.812Z

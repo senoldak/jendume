@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ubisoft, oyun geliştirme süreçlerini üretken yapay zekâ ile dönüştürmek için yeni stüdyo kurdu"
+title: "Ubisoft, Oyun Geliştirme Süreçlerini Üretken Yapay Zekâ ile Dönüştürmek İçin Yeni Stüdyo Kurdu"
 description: "Oyun dünyasının devlerinden Ubisoft, üretken yapay zekâ teknolojilerine odaklanan Motherbrain adlı yeni bir yan kuruluş kurduğunu duyurdu."
 category: teknoloji
 date: 2026-11-20T17:50:53.802Z

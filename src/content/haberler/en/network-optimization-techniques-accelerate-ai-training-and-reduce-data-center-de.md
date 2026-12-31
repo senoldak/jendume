@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Network optimization techniques accelerate AI training and reduce data center delays"
+title: "Network Optimization Techniques Accelerate AI Training and Reduce Data Center Delays"
 description: "Researchers at Seoul National University have developed two new networking technologies to overcome data center bottlenecks that slow down AI model training."
 category: teknoloji
 date: 2026-12-08T21:50:53.808Z

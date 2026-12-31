@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ay Yapım, Prime Video için ilk yapay zekâ dizisi Castle Walls'u yayına aldı"
+title: "Ay Yapım, Prime Video İçin İlk Yapay Zekâ Dizisi Castle Walls'u Yayına Aldı"
 description: "Prime Video platformunda yayımlanan ilk uçtan uca yapay zekâ üretimi dizi Castle Walls, yapım dünyasında tartışma yarattı."
 category: yapay-zeka
 date: 2026-10-28T15:52:39.784Z

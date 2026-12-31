@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla, otonom sürüşlü Cybercab modelini bireysel satışa çıkarıyor"
+title: "Tesla, Otonom Sürüşlü Cybercab Modelini Bireysel Satışa Çıkarıyor"
 description: "Tesla, direksiyon ve pedalları bulunmayan tamamen otonom Cybercab modelini seçili müşteriler için siparişe açtı."
 category: teknoloji
 date: 2026-11-14T15:50:52.197Z

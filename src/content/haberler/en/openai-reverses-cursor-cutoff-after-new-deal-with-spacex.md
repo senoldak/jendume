@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI reverses Cursor cutoff after new deal with SpaceX"
+title: "OpenAI Reverses Cursor Cutoff After New Deal with SpaceX"
 description: "OpenAI has reversed its decision to cut off access to the coding tool Cursor following a new agreement with SpaceX."
 category: ekonomi
 date: 2026-12-03T03:50:50.559Z

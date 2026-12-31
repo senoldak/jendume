@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İlişki terapistleri yapay zekâyı seanslarda yardımcı araç olarak kullanıyor"
+title: "İlişki Terapistleri Yapay Zekâyı Seanslarda Yardımcı Araç Olarak Kullanıyor"
 description: "Terapistler, hastalarının duygusal süreçlerini desteklemek ve seans dışı çalışmalara rehberlik etmek için yapay zekâ araçlarını profesyonel uygulamalarına dahil ediyor."
 category: yapay-zeka
 date: 2026-12-17T11:50:55.518Z

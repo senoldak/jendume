@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kioxia and Nvidia introduce 1 petabyte storage system for artificial intelligence"
+title: "Kioxia and Nvidia Introduce 1 Petabyte Storage System for Artificial Intelligence"
 description: "Kioxia and Nvidia unveiled a concept system integrating multiple high-capacity drives to deliver over 1 petabyte of raw storage for AI infrastructures."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

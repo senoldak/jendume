@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Drax santrali sahasına İngiltere'nin en büyük yapay zekâ veri merkezi kuruluyor"
+title: "Drax Santrali Sahasına İngiltere'nin En Büyük Yapay Zekâ Veri Merkezi Kuruluyor"
 description: "İngiltere'nin en büyük kömür ve biyokütle santrallerinden Drax sahasında, 20 milyar sterlinlik dev bir anlaşmayla ülkenin en büyük yapay zekâ veri merkezi inşa edilecek."
 category: teknoloji
 date: 2026-11-03T13:50:48.538Z

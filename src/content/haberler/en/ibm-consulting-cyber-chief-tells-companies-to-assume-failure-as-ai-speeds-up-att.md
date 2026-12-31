@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IBM Consulting cyber chief tells companies to assume failure as AI speeds up attacks"
+title: "IBM Consulting Cyber Chief Tells Companies to Assume Failure as AI Speeds Up Attacks"
 description: "IBM Consulting cybersecurity leader Mark Hughes warns that AI is accelerating cyber attacks to machine speed while companies remediate at human speed."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

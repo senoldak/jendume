@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, yapay zekâ geliştirme hızını iki katına çıkardı"
+title: "Anthropic, Yapay Zekâ Geliştirme Hızını İki Katına Çıkardı"
 description: "Bağımsız bir araştırma grubunun analizine göre Anthropic, yapay zekâ modellerini geliştirme hızını geçtiğimiz yıla oranla iki katına çıkardı."
 category: yapay-zeka
 date: 2026-11-05T19:50:51.809Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom silah yasağı Cenevre'deki BM konferansında engellenme riskiyle karşı karşıya"
+title: "Otonom Silah Yasağı Cenevre'deki BM Konferansında Engellenme Riskiyle Karşı Karşıya"
 description: "Cenevre'de düzenlenen BM konferansında otonom silah sistemlerinin yasaklanması tartışılırken büyük askeri güçlerin süreci engellemesi bekleniyor."
 category: dunya
 date: 2026-11-20T17:50:53.802Z

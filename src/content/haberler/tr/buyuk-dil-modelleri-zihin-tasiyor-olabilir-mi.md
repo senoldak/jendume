@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük dil modelleri zihin taşıyor olabilir mi?"
+title: "Büyük Dil Modelleri Zihin Taşıyor Olabilir mi?"
 description: "Bilim insanları, yapay zekâ modellerinin bilinçli veya zihin benzeri varlıklar olup olmadığını tartışıyor."
 category: perspektif
 date: 2026-11-25T09:51:01.441Z

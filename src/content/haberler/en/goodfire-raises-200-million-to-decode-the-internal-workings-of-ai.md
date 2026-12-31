@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Goodfire raises $200 million to decode the internal workings of AI models"
+title: "Goodfire Raises $200 Million to Decode the Internal Workings of AI Models"
 description: "Goodfire, a startup dedicated to decoding the inner thoughts of AI models, has reached a valuation of $2.1 billion."
 category: yapay-zeka
 date: 2026-12-15T19:50:54.813Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otter.ai kurumsal büyüme için General Catalyst'ten yatırım aldı"
+title: "Otter.ai Kurumsal Büyüme İçin General Catalyst'ten Yatırım Aldı"
 description: "Yapay zekâ tabanlı toplantı asistanı Otter.ai, kurumsal büyüme ve uluslararası genişleme amacıyla büyük bir finansman turunu tamamladı."
 category: ekonomi
 date: 2026-10-20T17:50:55.962Z

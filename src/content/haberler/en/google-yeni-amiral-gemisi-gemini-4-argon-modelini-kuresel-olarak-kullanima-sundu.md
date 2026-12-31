@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google globally launches its new flagship AI model Gemini 4 Argon"
+title: "Google Globally Launches Its New Flagship AI Model Gemini 4 Argon"
 description: "Google has officially rolled out Gemini 4 Argon worldwide, offering advanced reasoning and autonomous coding capabilities to developers and enterprises."
 category: yapay-zeka
 date: 2026-10-13T18:52:55.320Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft executive Hayete Gallot warned against AI agents"
+title: "Microsoft Executive Hayete Gallot Warned Against AI Agents"
 description: "Microsoft announced that AI agents pose risks for organizations due to their unpredictable nature and should not be fully trusted."
 category: perspektif
 date: 2026-10-27T11:51:06.014Z

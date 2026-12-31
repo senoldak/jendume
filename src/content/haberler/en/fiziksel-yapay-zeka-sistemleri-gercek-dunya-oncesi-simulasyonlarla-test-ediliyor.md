@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Physical AI systems are stress-tested in advanced simulations before real-world deployment"
+title: "Physical AI Systems Are Stress-Tested in Advanced Simulations Before Real-World Deployment"
 description: "Laplace Intelligence, a startup founded by University of Michigan researchers, is building AI-driven automated testing platforms to ensure the safety of robots and autonomous vehicles."
 category: teknoloji
 date: 2026-10-13T18:52:55.320Z

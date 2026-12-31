@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Grok Imagine powers the first seven-minute episode of Odyssey"
+title: "Grok Imagine Powers the First Seven-Minute Episode of Odyssey"
 description: "The first seven-minute episode of Odyssey, produced using Elon Musk's video tool Grok Imagine, has premiered on X."
 category: yapay-zeka
 date: 2026-10-28T15:52:39.784Z

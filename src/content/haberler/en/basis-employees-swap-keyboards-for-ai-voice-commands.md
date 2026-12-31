@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Basis employees swap keyboards for AI voice commands"
+title: "Basis Employees Swap Keyboards for AI Voice Commands"
 description: "Tech workers in the US are increasingly adopting AI voice dictation to provide richer context and streamline complex tasks without typing."
 category: yapay-zeka
 date: 2026-12-15T11:50:54.824Z

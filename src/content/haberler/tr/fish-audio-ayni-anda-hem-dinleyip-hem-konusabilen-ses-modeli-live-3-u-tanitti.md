@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fish Audio, aynı anda hem dinleyip hem konuşabilen ses modeli Live 3'ü tanıttı"
+title: "Fish Audio, Aynı Anda Hem Dinleyip Hem Konuşabilen Ses Modeli Live 3'ü Tanıttı"
 description: "Fish Audio tarafından geliştirilen Live 3, gerçek zamanlı sesli asistanlar için eş zamanlı dinleme ve konuşma yeteneği sunuyor."
 category: teknoloji
 date: 2026-11-11T05:50:53.134Z

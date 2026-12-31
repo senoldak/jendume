@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gelecek tahminleri raporu yapay zekâ gelişimini büyük oranda doğru bildi"
+title: "Gelecek Tahminleri Raporu Yapay Zekâ Gelişimini Büyük Oranda Doğru Bildi"
 description: "2025 yılında yayımlanan kapsamlı bir gelecek raporu, yapay zekâ dünyasının gelişimine dair tahminlerin büyük kısmının gerçekleştiğini gösteriyor."
 category: perspektif
 date: 2026-12-09T15:51:06.574Z

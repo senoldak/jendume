@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hindistan veri merkezleri su krizi ve halkın tepkisiyle karşılaşıyor"
+title: "Hindistan Veri Merkezleri Su Krizi ve Halkın Tepkisiyle Karşılaşıyor"
 description: "Yapay zekâ altyapısı için kurulan dev veri merkezleri, Hindistan'ın kısıtlı su kaynakları üzerinde baskı oluştururken yerel halkın protestolarına neden oluyor."
 category: ekonomi
 date: 2026-12-20T15:51:07.117Z

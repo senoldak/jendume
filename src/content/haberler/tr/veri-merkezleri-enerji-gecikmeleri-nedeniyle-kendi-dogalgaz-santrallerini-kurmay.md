@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezleri enerji gecikmeleri nedeniyle kendi doğalgaz santrallerini kurmayı planlıyor"
+title: "Veri Merkezleri Enerji Gecikmeleri Nedeniyle Kendi Doğalgaz Santrallerini Kurmayı Planlıyor"
 description: "Araştırmalara göre ABD, İngiltere ve Avrupa'da yapay zekâ veri merkezleri ulusal şebekelere bağlanamadıkları için devasa ölçekte yerinde doğalgaz santralleri kurmayı planlıyor."
 category: teknoloji
 date: 2026-11-11T13:50:51.103Z

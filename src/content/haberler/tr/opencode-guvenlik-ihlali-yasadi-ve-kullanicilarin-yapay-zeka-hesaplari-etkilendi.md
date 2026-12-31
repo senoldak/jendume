@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenCode güvenlik ihlali yaşadı ve kullanıcıların yapay zekâ hesapları etkilendi"
+title: "OpenCode Güvenlik İhlali Yaşadı ve Kullanıcıların Yapay Zekâ Hesapları Etkilendi"
 description: "Açık kaynaklı yapay zekâ kodlama aracı OpenCode, eski bir sistemine düzenlenen saldırı sonucunda platform kullanıcılarının etkilendiğini açıkladı."
 category: teknoloji
 date: 2026-10-19T19:50:59.833Z

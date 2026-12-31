@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Volvo adopts Nvidia artificial intelligence infrastructure for autonomous driving"
+title: "Volvo Adopts Nvidia Artificial Intelligence Infrastructure for Autonomous Driving"
 description: "Volvo announced it will integrate Nvidia's artificial intelligence and processing platforms into its vehicles for advanced autonomous driving systems."
 category: teknoloji
 date: 2026-10-16T22:50:54.432Z

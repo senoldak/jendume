@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Shutterstock, yapay zekâ geliştiricileri için veri platformunu kullanıma sundu"
+title: "Shutterstock, Yapay Zekâ Geliştiricileri İçin Veri Platformunu Kullanıma Sundu"
 description: "Şirket, yapay zekâ modellerini eğitmek için ihtiyaç duyulan veri setlerine erişimi kolaylaştıran platformunu kullanıma açtı."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

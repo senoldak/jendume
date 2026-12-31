@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Xint.io research reveals AI models can detect software vulnerabilities in minutes"
+title: "Xint.io Research Reveals AI Models Can Detect Software Vulnerabilities in Minutes"
 description: "New generation AI models are now capable of identifying critical software vulnerabilities quickly and at a fraction of the previous cost."
 category: teknoloji
 date: 2026-11-16T13:50:53.047Z

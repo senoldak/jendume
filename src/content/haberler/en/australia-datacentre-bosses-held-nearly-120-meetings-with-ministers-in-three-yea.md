@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australia datacentre bosses held nearly 120 meetings with ministers in three years"
+title: "Australia Datacentre Bosses Held Nearly 120 Meetings with Ministers in Three Years"
 description: "A new analysis shows that datacentre executives secured nearly 120 meetings with Australian state premiers and ministers over a three-year period, alongside a surge in political donations."
 category: ekonomi
 date: 2026-11-22T19:50:51.297Z

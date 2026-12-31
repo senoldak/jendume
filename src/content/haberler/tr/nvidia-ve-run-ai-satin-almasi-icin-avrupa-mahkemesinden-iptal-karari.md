@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia ve Run ai satın alması için Avrupa mahkemesinden iptal kararı"
+title: "Nvidia ve Run Ai Satın Alması İçin Avrupa Mahkemesinden İptal Kararı"
 description: "Avrupa Birliği Genel Mahkemesi, Avrupa Komisyonu'nun Nvidia'nın Run:ai satın almasını inceleme yetkisinin olmadığını kararlaştırdı."
 category: dunya
 date: 2026-12-16T09:50:52.779Z

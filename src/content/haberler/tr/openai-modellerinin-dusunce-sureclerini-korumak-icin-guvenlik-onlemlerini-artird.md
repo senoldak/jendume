@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, modellerinin düşünce süreçlerini korumak için güvenlik önlemlerini artırdı"
+title: "OpenAI, Modellerinin Düşünce Süreçlerini Korumak İçin Güvenlik Önlemlerini Artırdı"
 description: "Yeni güncellemeler, yapay zekâ modellerinin içsel mantığını çalmaya çalışan saldırılara karşı koruma sağlarken başarı oranlarını düşürdü."
 category: yapay-zeka
 date: 2026-11-20T21:50:51.541Z

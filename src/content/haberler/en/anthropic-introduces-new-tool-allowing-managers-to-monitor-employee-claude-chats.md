@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic introduces new tool allowing managers to monitor employee Claude chats"
+title: "Anthropic Introduces New Tool Allowing Managers to Monitor Employee Claude Chats"
 description: "Anthropic has announced Smart Reports, a feature designed to let managers scrape and analyze employees' interactions with Claude."
 category: teknoloji
 date: 2026-11-03T19:50:55.983Z

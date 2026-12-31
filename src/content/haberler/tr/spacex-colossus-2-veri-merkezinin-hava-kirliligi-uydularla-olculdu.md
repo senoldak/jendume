@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX Colossus 2 veri merkezinin hava kirliliği uydularla ölçüldü"
+title: "SpaceX Colossus 2 Veri Merkezinin Hava Kirliliği Uydularla Ölçüldü"
 description: "MIT araştırmacıları, yapay zekâ veri merkezlerinin uzaydan tespit edilebilecek düzeyde hava kirliliği ürettiğini ilk kez belirledi."
 category: bilim
 date: 2026-12-08T19:50:54.853Z

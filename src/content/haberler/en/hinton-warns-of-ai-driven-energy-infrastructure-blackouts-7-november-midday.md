@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hinton warns of AI-driven energy infrastructure blackouts · 7 November, midday"
+title: "Hinton Warns of AI-Driven Energy Infrastructure Blackouts · 7 November, Midday"
 description: "Nobel laureate Geoffrey Hinton warns of potential cyberattacks on energy infrastructure by autonomous AI systems."
 category: perspektif
 date: 2026-11-07T15:50:48.226Z

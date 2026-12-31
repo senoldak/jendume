@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa Komisyonu işten çıkarma kararlarında yapay zekayı yasaklıyor · 10 Aralık, öğle"
+title: "Avrupa Komisyonu İşten Çıkarma Kararlarında Yapay Zekayı Yasaklıyor · 10 Aralık, Öğle"
 description: "Avrupa Komisyonu, iş yerinde etik dışı yapay zekâ kullanımını önlemek ve şirketlerin çalışanları algoritmik sistemlerle işten çıkarmasını yasaklamak için hazırlık yapıyor."
 category: dunya
 date: 2026-12-10T17:50:54.840Z

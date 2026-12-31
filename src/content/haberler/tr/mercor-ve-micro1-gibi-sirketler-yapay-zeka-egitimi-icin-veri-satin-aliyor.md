@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mercor ve Micro1 gibi şirketler yapay zekâ eğitimi için veri satın alıyor"
+title: "Mercor ve Micro1 Gibi Şirketler Yapay Zekâ Eğitimi İçin Veri Satın Alıyor"
 description: "Yapay zekâ laboratuvarları ve girişimler, daha gelişmiş modeller geliştirmek amacıyla şirketlerin e-postalarını, belgelerini ve iş akışı verilerini milyarlarca dolarlık bütçelerle satın alıyor."
 category: ekonomi
 date: 2026-11-06T17:50:53.223Z

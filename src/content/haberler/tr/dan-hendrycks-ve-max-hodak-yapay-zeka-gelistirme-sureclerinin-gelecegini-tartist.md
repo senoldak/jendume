@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dan Hendrycks ve Max Hodak yapay zekâ geliştirme süreçlerinin geleceğini tartıştı"
+title: "Dan Hendrycks ve Max Hodak Yapay Zekâ Geliştirme Süreçlerinin Geleceğini Tartıştı"
 description: "Yapay zekâ güvenliği üzerine çalışan uzmanlar, teknolojinin sınırlarını zorlayan modellerin eğitimi konusunda iki farklı görüşü savundu."
 category: perspektif
 date: 2026-11-21T19:50:50.132Z

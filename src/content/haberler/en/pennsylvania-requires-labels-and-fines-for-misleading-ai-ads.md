@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pennsylvania requires labels and fines for misleading AI ads"
+title: "Pennsylvania Requires Labels and Fines for Misleading AI Ads"
 description: "Pennsylvania Governor Josh Shapiro approved a new law requiring clear disclosures and establishing fines for misleading AI-generated advertisements."
 category: dunya
 date: 2026-10-26T17:51:09.812Z

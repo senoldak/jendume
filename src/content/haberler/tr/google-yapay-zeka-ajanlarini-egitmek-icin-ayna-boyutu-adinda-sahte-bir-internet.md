@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ ajanlarını eğitmek için Ayna Boyutu adında sahte bir internet kurdu"
+title: "Google Yapay Zekâ Ajanlarını Eğitmek İçin Ayna Boyutu Adında Sahte Bir İnternet Kurdu"
 description: "Google, Chrome üzerinde çalışan yapay zekâ ajanlarını güvenli bir şekilde eğitmek için dış dünyadan izole edilmiş, tamamen kontrol altında tutulan devasa bir simülasyon ağı geliştirdi."
 category: teknoloji
 date: 2026-11-19T17:50:54.109Z

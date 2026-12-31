@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Akıllı telefonların önerdiği yanıtlar kişisel iletişim tarzımızı kopyalıyor"
+title: "Akıllı Telefonların Önerdiği Yanıtlar Kişisel İletişim Tarzımızı Kopyalıyor"
 description: "Modern akıllı telefonlardaki yapay zekâ destekli yanıt önerileri, kullanıcıların özel iletişim tarzlarını ve hitap şekillerini taklit edebilecek kadar gelişti."
 category: yapay-zeka
 date: 2026-11-22T17:50:58.115Z

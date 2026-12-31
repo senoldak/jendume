@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PhaSER Biomedical secures grant for infectious disease drug discovery"
+title: "PhaSER Biomedical Secures Grant for Infectious Disease Drug Discovery"
 description: "Scottish biotech company PhaSER Biomedical has received a $2.7M grant from the Gates Foundation to help discover new treatments for diseases such as tuberculosis and malaria."
 category: bilim
 date: 2026-11-09T09:50:49.271Z

@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "yasam-beklentisinin-uclari"
 uretim: yazi-isleri
-title: "The gap between the low and high ends of life expectancy narrowed from 26.9 to 19.3 years over 2000–2023"
+title: "The Gap Between the Low and High Ends of Life Expectancy Narrowed from 26.9 to 19.3 Years over 2000–2023"
 description: "Life expectancy at birth in the median country rose from 70.5 to 74.6 years, while the lower-tenth boundary rose from 51.4 to 63.7 years."
 category: bilim
 why_matters: "A single average hides the distribution: the middle value moved slowly while the lower end rose faster. That is the reason to read the ends and the middle of a health indicator separately."
@@ -24,7 +24,7 @@ That shrinking could have come from two places: the lower end could have moved u
 ![Dumbbell chart: The lower boundary rose by more than the upper boundary: in 2000: Lower-tenth boundary: 51.4, Quarter boundary: 61.8, Median: 70.5, Three-quarter boundary: 74.8, Upper-tenth boundary: 78.3, Türkiye: 71.9, World: 67.7; in 2023: Lower-tenth boundary: 63.7, Quarter boundary: 68.5, Median: 74.6, Three-quarter boundary: 79.6, Upper-tenth boundary: 83.0, Türkiye: 77.2, World: 73.3.](/grafik/yasam-beklentisinin-uclari/graf-5.svg)
 *Life expectancy at birth, years; boundaries of the distribution of countries and economies. Source: World Bank.*
 
-## The first clue: what does the average hide?
+## The First Clue: What Does the Average Hide?
 
 One number for the whole world is easy to give. The World Bank's population-weighted world series was 67.7 years in 2000, and 73.3 years in 2023. That is a gain of 5.6 years at world level. But a single number does not say where the gain piled up. The same gain can arise in a world where everyone moved a little, or in a world where only one segment moved fast.
 
@@ -32,7 +32,7 @@ That is why we look at the ends separately. A distribution's middle and its tail
 
 We looked at the country in the middle first. The median country is the one in the exact middle of the ranking. Its value was 70.5 years in 2000, and 74.6 years in 2023. The gain is 4.1 years. This is a calm picture: a little over four years across two decades. But the median describes the middle of the distribution; it says nothing about the ends.
 
-## The second clue: the lower boundary moved the most
+## The Second Clue: The Lower Boundary Moved the Most
 
 Start at the bottom: the boundary of the bottom tenth was 51.4 years in 2000, and 63.7 years in 2023. The gain is 12.3 years. The boundary of the bottom quarter rose from 61.8 to 68.5 years, a gain of 6.7 years.
 
@@ -45,7 +45,7 @@ Put side by side, the difference is plain: the lower-tenth boundary rose 12.3 ye
 
 Bar order says something: the gain falls as you go from the bottom toward the median. At the median the gain is 4.1 years, the lowest point. The gain at the top end is slightly above the median's. In the upper half of the distribution, progress is steadier than in the lower half.
 
-## The third clue: in which years did the gain build up?
+## The Third Clue: In Which Years Did the Gain Build Up?
 
 Split by year, the lower-tenth boundary is higher at every observation over 2000–2019 than at the one before. It was 51.4 years in 2000 and reached 54.0 in 2005, 57.2 in 2010, 60.1 in 2015 and 62.2 in 2019. The upper-tenth boundary also rises at the same points: 78.3, 80.0, 81.1, 82.0 and 82.7 years.
 
@@ -53,7 +53,7 @@ Steps in the two series are not the same size. The lower boundary rose 2.6 years
 
 Steps also show that the lower boundary's gain was fastest over 2005–2010. After that the steps get smaller. At the upper boundary the shrinking starts earlier and is steadier.
 
-## Why did the middle band narrow less?
+## Why Did the Middle Band Narrow Less?
 
 Narrowing tails does not mean the whole distribution narrowed. To test this we computed one more measure: the middle band between the quarter and three-quarter boundaries. In 2000 the band was 13.0 years wide. In 2023 it was 11.1 years. The decrease is 1.9 years. The decrease between the ends is 7.6 years. So the distance between the ends shrank far more than the middle band did.
 
@@ -66,7 +66,7 @@ This shows why the tail approach is needed. Had we looked only at the middle ban
 
 Over 2000–2023 both lines run downward overall, and the space between the two series closes. The gap between the ends was 26.0 years in 2005, 23.9 years in 2010, 21.9 years in 2015, and 20.5 years in 2019. One point stands out: in 2021 the gap rose to 21.1 years.
 
-## Where does Türkiye stand in this distribution?
+## Where Does Türkiye Stand in This Distribution?
 
 For readers in Türkiye, one more question needs an answer: where does Türkiye's value sit in this distribution? We answer it as a measure only. Türkiye's life expectancy was 71.9 years in 2000, and 77.2 years in 2023. The gain is 5.3 years.
 
@@ -74,7 +74,7 @@ Over the same years the median rose from 70.5 to 74.6 years. Türkiye's value wa
 
 Against the world series: in 2023, Türkiye's value is 77.2 years and the world value is 73.3 years. Position and speed are separate things: Türkiye's gain is larger than the median's gain but smaller than the gain of the lower-tenth boundary. The world series is population weighted, while the country distribution gives every country equal weight. The two series therefore cannot stand in for each other.
 
-## 2019–2021: what happened to the distribution?
+## 2019–2021: What Happened to the Distribution?
 
 A steadily falling line would have been the natural expectation. But the series moves backward over 2019–2021. Across these two years, which cover the pandemic period, the median fell by 1.9 years, from 74.2 to 72.3 years. The lower-tenth boundary fell by 1.0 year, from 62.2 to 61.2 years. The upper-tenth boundary fell by 0.4 years, from 82.7 to 82.3 years.
 
@@ -87,7 +87,7 @@ These figures show one thing: the fall is present across the whole distribution,
 
 Why the fall happened is not something the series tells us. It shows level and change only. We make no causal claim.
 
-## A counter-reading: is this narrowing good news by itself?
+## A Counter-Reading: Is This Narrowing Good News by Itself?
 
 Labelling the narrowing as good or bad news is not our aim; we read the measure. But the other ways of reading the data should be stated.
 
@@ -99,7 +99,7 @@ Third, whether we read the gain in years or in per cent. In years the lower boun
 
 Fourth, life expectancy is a one-dimensional measure. It tells you the expected length at birth; it does not tell you how a life is lived or under what conditions at each age.
 
-## What does the data measure, and what can it not?
+## What Does the Data Measure, and What Can It Not?
 
 On sources: the World Bank series draws on the World Population Prospects work of the United Nations (UN) Population Division and on releases from national statistical offices and from Eurostat, the statistical office of the European Union. By the World Bank's own note, the annual values taken from the UN series are interpolated from five-year period data, and so may not reflect real events as well as observed data do.
 
@@ -109,7 +109,7 @@ Another limit is the volatility of single-country values. Individual values at t
 
 Boundaries are recomputed each year from that year's values; they are not tied to a fixed list of countries. A third limit is the country list. The 217 countries and economies include small economies. The list's coverage follows the World Bank's country definitions; we excluded aggregated regions.
 
-## How we calculated
+## How We Calculated
 
 - We pulled the series life expectancy at birth, total (years) from the World Bank's World Development Indicators database. The series draws on the UN Population Division's World Population Prospects.
 - We excluded aggregated regions (income groups and geographic regions, for example). That left 217 countries and economies.

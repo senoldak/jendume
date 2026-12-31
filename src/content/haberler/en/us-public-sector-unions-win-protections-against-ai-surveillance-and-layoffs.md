@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US public sector unions win protections against AI surveillance and layoffs"
+title: "US Public Sector Unions Win Protections Against AI Surveillance and Layoffs"
 description: "With nearly 70 percent of US government agencies adopting generative AI, labor unions are securing guardrails against automated firings and workforce displacement."
 category: dunya
 date: 2026-11-13T17:50:54.274Z

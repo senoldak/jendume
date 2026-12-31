@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elon Musk yapay zekâ şirketlerinin 2027 yılına kadar nakit krizine girebileceğini söyledi"
+title: "Elon Musk Yapay Zekâ Şirketlerinin 2027 Yılına Kadar Nakit Krizine Girebileceğini Söyledi"
 description: "Elon Musk, devasa veri merkezi yatırımları ile gelir elde etme arasındaki zaman farkı nedeniyle sektörde nakit sıkıntısı yaşanabileceğini belirtti."
 category: ekonomi
 date: 2026-11-23T09:50:55.288Z

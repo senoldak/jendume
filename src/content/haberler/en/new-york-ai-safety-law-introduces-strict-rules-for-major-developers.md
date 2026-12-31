@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New York AI safety law introduces strict rules for major developers"
+title: "New York AI Safety Law Introduces Strict Rules for Major Developers"
 description: "New York's new AI safety law takes effect, requiring major AI developers to register, publish safety plans, and report serious incidents."
 category: dunya
 date: 2026-12-31T13:51:02.180Z

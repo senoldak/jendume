@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New techniques neutralize hidden backdoor attacks in AI models without performance loss"
+title: "New Techniques Neutralize Hidden Backdoor Attacks in AI Models Without Performance Loss"
 description: "Researchers have introduced three methods to remove malicious triggers from AI models, enhancing security without compromising system performance."
 category: teknoloji
 date: 2026-11-06T19:50:51.853Z

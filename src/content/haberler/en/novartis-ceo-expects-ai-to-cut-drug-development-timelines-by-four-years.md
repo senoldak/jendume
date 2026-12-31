@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Novartis CEO expects AI to cut drug development timelines by four years"
+title: "Novartis CEO Expects AI to Cut Drug Development Timelines by Four Years"
 description: "Novartis CEO Vas Narasimhan offers a cautious perspective on AI in healthcare, projecting that the technology could reduce drug development timelines from 12 to 8 years."
 category: bilim
 date: 2026-11-24T21:50:51.499Z

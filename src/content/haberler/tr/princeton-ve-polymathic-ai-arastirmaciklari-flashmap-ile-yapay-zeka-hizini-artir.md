@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Princeton ve Polymathic AI araştırmacıkları FlashMap ile yapay zekâ hızını artırıyor"
+title: "Princeton ve Polymathic AI Araştırmacıkları FlashMap ile Yapay Zekâ Hızını Artırıyor"
 description: "Princeton Üniversitesi ve Polymathic AI araştırmacıları, dil modellerinin işlem hızını 6,14 kata kadar çıkaran FlashMap adlı yeni bir yöntemi tanıttı."
 category: teknoloji
 date: 2026-10-28T09:51:33.510Z

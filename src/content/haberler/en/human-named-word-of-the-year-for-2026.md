@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Human named word of the year for 2026"
+title: "Human Named Word of the Year for 2026"
 description: "Cambridge Dictionary has selected the word 'human' as its word of the year for 2026, reflecting the cultural impact of AI on our definition of humanity."
 category: perspektif
 date: 2026-11-18T09:50:52.538Z

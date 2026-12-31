@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Foxconn yapay zekâ sunucusu pazar payını artırmayı hedefliyor"
+title: "Foxconn Yapay Zekâ Sunucusu Pazar Payını Artırmayı Hedefliyor"
 description: "Foxconn Yönetim Kurulu Başkanı Young Liu, şirketin küresel yapay zekâ sunucusu pazarındaki payının önümüzdeki yıllarda yüzde 50 seviyesine ulaşabileceğini belirtti."
 category: ekonomi
 date: 2026-10-30T07:51:38.387Z

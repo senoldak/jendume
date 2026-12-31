@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Personal AI and intelligent wearables are going mainstream globally"
+title: "Personal AI and Intelligent Wearables Are Going Mainstream Globally"
 description: "A new report commissioned by Qualcomm Technologies reveals that consumer interest in personalized AI assistants and intelligent wearables is rapidly growing worldwide."
 category: teknoloji
 date: 2026-10-30T11:51:34.759Z

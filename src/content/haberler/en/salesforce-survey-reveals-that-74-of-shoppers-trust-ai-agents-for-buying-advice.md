@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Salesforce survey reveals that 74% of shoppers trust AI agents for buying advice"
+title: "Salesforce Survey Reveals That 74% of Shoppers Trust AI Agents for Buying Advice"
 description: "A new Salesforce survey reveals that 20 percent of holiday shoppers use AI agents for advice, though most remain hesitant to let them handle checkouts."
 category: ekonomi
 date: 2026-11-19T07:50:52.701Z

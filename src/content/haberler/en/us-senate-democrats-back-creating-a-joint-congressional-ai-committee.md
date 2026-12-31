@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US Senate Democrats back creating a joint congressional AI committee"
+title: "US Senate Democrats Back Creating a Joint Congressional AI Committee"
 description: "US Senate Democrats voted to establish a joint congressional committee on AI with the power to draft legislation."
 category: dunya
 date: 2026-12-11T15:50:59.210Z

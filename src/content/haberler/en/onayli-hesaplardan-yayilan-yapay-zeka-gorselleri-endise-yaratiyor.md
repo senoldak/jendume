@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fake AI-generated images spread by verified accounts spark concern"
+title: "Fake AI-Generated Images Spread by Verified Accounts Spark Concern"
 description: "Actress Mia Goth has called it incomprehensible that an AI-generated image of her spread widely from a verified Instagram account."
 category: perspektif
 date: 2026-10-13T18:52:55.320Z

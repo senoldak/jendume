@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NovaAtom-Lite antikor-antijen testlerinde AlphaFold 3'ü geride bıraktı"
+title: "NovaAtom-Lite Antikor-Antijen Testlerinde AlphaFold 3'ü Geride Bıraktı"
 description: "Geodesic Intelligence tarafından geliştirilen yapay zekâ modeli NovaAtom-Lite, biyomoleküler yapı tahminlerinde ve antikor-antijen testlerinde AlphaFold 3'ü geride bırakarak ilaç geliştirme süreçlerine yeni bir soluk getiriyor."
 category: bilim
 date: 2026-11-23T09:50:55.288Z

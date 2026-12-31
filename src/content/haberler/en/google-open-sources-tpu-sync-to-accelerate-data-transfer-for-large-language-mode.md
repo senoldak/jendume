@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google open-sources TPU Sync to accelerate data transfer for large language models"
+title: "Google Open-Sources TPU Sync to Accelerate Data Transfer for Large Language Models"
 description: "Google has released its TPU Sync library as open-source, aiming to overcome data processing bottlenecks in AI models. This development significantly improves data transfer speeds, particularly for long-context models."
 category: teknoloji
 date: 2026-11-12T11:50:52.435Z

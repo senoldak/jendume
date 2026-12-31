@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European activists protest against massive datacenter expansion"
+title: "European Activists Protest Against Massive Datacenter Expansion"
 description: "More than 100 groups across 15 European countries have launched protests to highlight the environmental and social costs of AI infrastructure."
 category: perspektif
 date: 2026-11-05T09:50:52.830Z

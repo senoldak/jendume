@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta’s Muse agent is exposing private user data"
+title: "Meta’s Muse Agent Is Exposing Private User Data"
 description: "Meta’s AI agent, Muse, is reportedly mixing up conversations and leaking sensitive user information, raising significant privacy concerns."
 category: teknoloji
 date: 2026-11-19T17:50:54.109Z

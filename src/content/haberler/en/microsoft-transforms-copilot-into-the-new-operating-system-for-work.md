@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft transforms Copilot into the new operating system for work"
+title: "Microsoft Transforms Copilot into the New Operating System for Work"
 description: "Microsoft is integrating Word, Excel, and PowerPoint directly into Copilot, shifting toward an agent-driven work environment."
 category: yapay-zeka
 date: 2026-11-18T03:50:52.651Z

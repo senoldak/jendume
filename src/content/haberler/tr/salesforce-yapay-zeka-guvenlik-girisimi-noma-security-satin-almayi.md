@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Salesforce, yapay zekâ güvenlik girişimi Noma Security'yi satın almayı görüşüyor"
+title: "Salesforce, Yapay Zekâ Güvenlik Girişimi Noma Security'yi Satın Almayı Görüşüyor"
 description: "Salesforce, kurumsal yapay zekâ sistemlerini ve otonom ajanları korumaya odaklanan Noma Security'yi satın almak için görüşmelere başladı."
 category: ekonomi
 date: 2026-12-11T13:50:51.998Z

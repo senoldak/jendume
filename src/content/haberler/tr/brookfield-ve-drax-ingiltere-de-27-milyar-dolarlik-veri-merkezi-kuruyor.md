@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Brookfield ve Drax İngiltere'de 27 milyar dolarlık veri merkezi kuruyor"
+title: "Brookfield ve Drax İngiltere'de 27 Milyar Dolarlık Veri Merkezi Kuruyor"
 description: "Brookfield ve enerji şirketi Drax, İngiltere'nin Kuzey Yorkshire bölgesinde dev bir yapay zekâ veri merkezi inşa etmek için anlaştı."
 category: ekonomi
 date: 2026-11-03T09:50:57.338Z

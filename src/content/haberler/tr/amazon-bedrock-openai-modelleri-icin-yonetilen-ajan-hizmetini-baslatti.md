@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Bedrock, OpenAI modelleri için yönetilen ajan hizmetini başlattı"
+title: "Amazon Bedrock, OpenAI Modelleri İçin Yönetilen Ajan Hizmetini Başlattı"
 description: "Amazon, geliştiricilerin OpenAI modellerini kullanarak uzun süreli ve karmaşık görevleri yöneten yapay zekâ ajanları oluşturmasını kolaylaştıran yeni bir hizmeti ön izlemeye açtı."
 category: teknoloji
 date: 2026-12-28T18:00:54.637Z

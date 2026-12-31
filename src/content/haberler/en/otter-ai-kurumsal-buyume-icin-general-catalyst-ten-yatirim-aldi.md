@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Otter.ai secures growth financing from General Catalyst"
+title: "Otter.ai Secures Growth Financing from General Catalyst"
 description: "AI meeting assistant Otter.ai has raised a major round of financing to drive enterprise growth and international expansion."
 category: ekonomi
 date: 2026-10-20T17:50:55.962Z

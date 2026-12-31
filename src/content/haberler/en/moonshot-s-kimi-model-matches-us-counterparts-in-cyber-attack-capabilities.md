@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Moonshot's Kimi model matches US counterparts in cyber-attack capabilities"
+title: "Moonshot's Kimi Model Matches US Counterparts in Cyber-Attack Capabilities"
 description: "Moonshot's Kimi K3.1 Pro has demonstrated cyber-attack performance on par with the most advanced, restricted US models in recent security tests."
 category: yapay-zeka
 date: 2026-12-09T13:50:54.221Z

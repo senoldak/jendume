@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS, PyTorch modellerini Trainium çiplerinde çalıştırmayı kolaylaştıran TorchNeuron'u duyurdu"
+title: "AWS, PyTorch Modellerini Trainium Çiplerinde Çalıştırmayı Kolaylaştıran TorchNeuron'u Duyurdu"
 description: "Amazon, geliştiricilerin PyTorch modellerini kod değişikliği yapmadan AWS Trainium çiplerine taşımasını sağlayan yeni bir yazılım katmanı geliştirdi."
 category: teknoloji
 date: 2026-11-09T11:50:51.003Z

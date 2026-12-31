@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ARTEX yapay zekâ çerçevesi siber saldırıları otomatize ederek hızlandırıyor"
+title: "ARTEX Yapay Zekâ Çerçevesi Siber Saldırıları Otomatize Ederek Hızlandırıyor"
 description: "Devlet destekli grupların kullandığı ARTEX adlı yapay zekâ sistemi, siber saldırı süreçlerini insan müdahalesi olmadan makine hızında gerçekleştiriyor."
 category: teknoloji
 date: 2026-11-26T11:50:50.466Z

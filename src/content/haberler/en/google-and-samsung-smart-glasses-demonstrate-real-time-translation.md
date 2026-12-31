@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google and Samsung smart glasses demonstrate real-time translation"
+title: "Google and Samsung Smart Glasses Demonstrate Real-Time Translation"
 description: "Google and Samsung used their Gemini-powered smart glasses to conduct a 45-minute interview in Seoul with continuous real-time translation."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

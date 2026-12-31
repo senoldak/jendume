@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Türkiye yapay zekâ girişimleri haritasında sayı 500 sınırını aştı"
+title: "Türkiye Yapay Zekâ Girişimleri Haritasında Sayı 500 Sınırını Aştı"
 description: "Türkiye Yapay Zekâ İnisiyatifi Ekim 2026 haritasına göre ülkedeki girişim sayısı 504'e ulaştı."
 category: ekonomi
 date: 2026-10-17T11:50:53.524Z

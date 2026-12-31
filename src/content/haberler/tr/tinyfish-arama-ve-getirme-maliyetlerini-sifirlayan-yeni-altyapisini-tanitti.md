@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TinyFish arama ve getirme maliyetlerini sıfırlayan yeni altyapısını tanıttı"
+title: "TinyFish Arama ve Getirme Maliyetlerini Sıfırlayan Yeni Altyapısını Tanıttı"
 description: "Yapay zekâ altyapı şirketi TinyFish, web tabanlı ajanlar için arama ve getirme işlemlerini belirli limitler dahilinde ücretsiz hale getirdi."
 category: teknoloji
 date: 2026-10-18T19:50:59.763Z

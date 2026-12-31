@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT 6.2 Astra, Kanada'daki sömürge dönemine ait bir skecin gizemli sanatçısını 20 dakikada buldu"
+title: "ChatGPT 6.2 Astra, Kanada'daki Sömürge Dönemine Ait Bir Skecin Gizemli Sanatçısını 20 Dakikada Buldu"
 description: "OpenAI'ın yeni modeli, tarih arşivlerini tarayarak sömürge dönemi Kanada'sına ait bir skecin arkasındaki bilinmeyen sanatçıyı 20 dakikada tespit etti."
 category: bilim
 date: 2026-11-30T21:50:50.425Z

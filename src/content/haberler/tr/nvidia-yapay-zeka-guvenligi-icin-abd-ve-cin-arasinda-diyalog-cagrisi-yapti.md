@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, yapay zekâ güvenliği için ABD ve Çin arasında diyalog çağrısı yaptı"
+title: "Nvidia, Yapay Zekâ Güvenliği İçin ABD ve Çin Arasında Diyalog Çağrısı Yaptı"
 description: "Nvidia yöneticisi Jensen Huang, potansiyel risklerin güvenli bir şekilde yönetilmesi için Çinli yapay zekâ şirketleriyle iş birliği yapılması gerektiğini belirtti."
 category: dunya
 date: 2026-10-16T22:50:54.432Z

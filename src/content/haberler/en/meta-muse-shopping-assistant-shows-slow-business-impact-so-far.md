@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta Muse shopping assistant shows slow business impact so far"
+title: "Meta Muse Shopping Assistant Shows Slow Business Impact So Far"
 description: "Although Meta's new AI shopping assistant Muse has reached millions of users, retail and service executives report that sales and cancellations remain very low."
 category: ekonomi
 date: 2026-10-31T11:51:55.401Z

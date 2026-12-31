@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sandisk yapay zekâ token üretiminin 2030 yılına kadar saniyede 317 milyara ulaşabileceğini duyurdu"
+title: "Sandisk Yapay Zekâ Token Üretiminin 2030 Yılına Kadar Saniyede 317 Milyara Ulaşabileceğini Duyurdu"
 description: "Sandisk tarafından paylaşılan Tokenomics 2030 raporu, yapay zekâ ekosisteminde veri işleme ve token üretim kapasitesinin gelecekte ulaşacağı muazzam boyutu ortaya koyuyor."
 category: teknoloji
 date: 2026-11-24T11:50:52.477Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, okulların arama sonuçlarındaki yapay zekâ özetlerini kapatmasına izin vermeyecek"
+title: "Google, Okulların Arama Sonuçlarındaki Yapay Zekâ Özetlerini Kapatmasına İzin Vermeyecek"
 description: "Google, okulların arama sonuçlarındaki yapay zekâ özetlerini devre dışı bırakmasına yönelik bir seçenek sunmayacağını açıkladı."
 category: yapay-zeka
 date: 2026-11-04T21:50:51.597Z

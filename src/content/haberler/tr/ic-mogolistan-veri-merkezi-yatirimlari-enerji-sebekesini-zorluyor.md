@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İç Moğolistan veri merkezi yatırımları enerji şebekesini zorluyor"
+title: "İç Moğolistan Veri Merkezi Yatırımları Enerji Şebekesini Zorluyor"
 description: "Çin'in yapay zekâ üssü haline getirmeyi planladığı İç Moğolistan, artan veri merkezi talebiyle birlikte enerji arzı sorunlarıyla karşı karşıya."
 category: ekonomi
 date: 2026-12-25T07:50:55.827Z

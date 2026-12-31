@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US governors push for state-level authority in federal AI regulation"
+title: "US Governors Push for State-Level Authority in Federal AI Regulation"
 description: "The National Governors Association has released new principles arguing that while the federal government should manage national risks, states must retain the power to protect their residents."
 category: dunya
 date: 2026-11-23T11:50:50.061Z

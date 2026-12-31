@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yöneticisi yapay zekâ destekli siber saldırılar konusunda uyardı"
+title: "Microsoft Yöneticisi Yapay Zekâ Destekli Siber Saldırılar Konusunda Uyardı"
 description: "Microsoft yöneticisi Satya Nadella, yapay zekânın siber saldırıları hızlandırdığını ve şirketlerin savunma maliyetlerini kalıcı olarak artırdığını belirtti."
 category: perspektif
 date: 2026-12-21T11:50:56.615Z

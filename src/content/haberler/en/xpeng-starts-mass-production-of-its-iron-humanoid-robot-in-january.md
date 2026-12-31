@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Xpeng starts mass production of its Iron humanoid robot in January"
+title: "Xpeng Starts Mass Production of Its Iron Humanoid Robot in January"
 description: "Chinese EV maker Xpeng is preparing to start mass-producing its AI-powered Iron humanoid robot in January, initially training it as a store assistant."
 category: teknoloji
 date: 2026-11-27T17:50:53.335Z

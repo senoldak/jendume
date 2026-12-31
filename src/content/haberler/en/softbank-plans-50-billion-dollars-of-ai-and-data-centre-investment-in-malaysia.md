@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SoftBank plans 50 billion dollars of AI and data centre investment in Malaysia"
+title: "SoftBank Plans 50 Billion Dollars of AI and Data Centre Investment in Malaysia"
 description: "SoftBank founder Masayoshi Son plans to invest 50 billion dollars in AI, new technology, and data centres in Malaysia, according to Prime Minister Anwar Ibrahim."
 category: ekonomi
 date: 2026-10-26T19:51:00.942Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle pledges one billion dollars over four years for partners"
+title: "Oracle Pledges One Billion Dollars over Four Years for Partners"
 description: "Oracle announced a one billion dollar, four-year commitment to support partners selling and building its AI tools."
 category: ekonomi
 date: 2026-10-23T15:51:04.385Z

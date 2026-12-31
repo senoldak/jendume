@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workforce reduced by 25 percent as artificial intelligence disrupts web traffic"
+title: "Workforce Reduced by 25 Percent as Artificial Intelligence Disrupts Web Traffic"
 description: "Plans have been announced to cut approximately 25% of the workforce amid decreased site traffic and the disruption caused by artificial intelligence."
 category: ekonomi
 date: 2026-12-02T21:50:54.189Z

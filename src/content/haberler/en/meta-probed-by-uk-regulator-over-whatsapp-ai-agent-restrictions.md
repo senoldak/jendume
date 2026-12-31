@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta probed by UK regulator over WhatsApp AI agent restrictions"
+title: "Meta Probed by UK Regulator over WhatsApp AI Agent Restrictions"
 description: "The UK competition regulator launched an investigation into Meta over the removal of rival AI agents from the WhatsApp messaging platform."
 category: dunya
 date: 2026-12-10T13:50:52.129Z

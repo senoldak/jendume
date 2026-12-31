@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UAEF launches as an open-source framework to standardize AI agent evaluation"
+title: "UAEF Launches as an Open-Source Framework to Standardize AI Agent Evaluation"
 description: "Amazon Web Services has released an open-source evaluation system that allows developers to consistently measure the performance of AI agents built across different software frameworks."
 category: teknoloji
 date: 2026-11-11T17:50:49.675Z

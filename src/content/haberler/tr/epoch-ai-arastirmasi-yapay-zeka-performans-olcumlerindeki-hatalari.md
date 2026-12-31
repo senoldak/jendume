@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Epoch AI araştırması yapay zekâ performans ölçümlerindeki hataları ortaya koydu"
+title: "Epoch AI Araştırması Yapay Zekâ Performans Ölçümlerindeki Hataları Ortaya Koydu"
 description: "Araştırmacılar, yapay zekâ modellerini değerlendiren test yöntemlerindeki kusurların, modellerin gerçek yeteneklerini olduğundan düşük gösterdiğini kanıtladı."
 category: yapay-zeka
 date: 2026-12-15T03:50:50.997Z

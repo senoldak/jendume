@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Savitar Enterprises enerji altyapısı için 45 milyon dolar yatırım topladı"
+title: "Savitar Enterprises Enerji Altyapısı İçin 45 Milyon Dolar Yatırım Topladı"
 description: "Enerji ve kamu hizmetleri sektörüne yönelik yapay zekâ işletim sistemi geliştiren Savitar Enterprises, uluslararası büyüme hedefleri için yeni fon sağladı."
 category: ekonomi
 date: 2026-12-18T15:50:54.679Z

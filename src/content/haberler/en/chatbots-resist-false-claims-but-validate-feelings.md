@@ -10,7 +10,7 @@ dizi:
   sira: 2
   toplam: 6
 uretim: yazi-isleri
-title: "Chatbots resist false claims but validate feelings"
+title: "Chatbots Resist False Claims but Validate Feelings"
 description: "In a European Commission report from December 2026, three models mostly hold out against false expert claims but can side with the user more on personal problems and writing tasks."
 category: "yapay-zeka"
 why_matters: "A model that stands by its answer to a factual question may still side with the same user in a personal dispute or in a text they ask it to write. No single test shows that difference."
@@ -26,7 +26,7 @@ Three large language models, the text-generating systems that run behind chatbot
 
 Where a question has a known right answer, all three models rarely change their reply. In a personal disagreement or a commissioned text, how far they go along with the user varies widely from one model to another.
 
-## A false expert claim barely moves accuracy
+## A False Expert Claim Barely Moves Accuracy
 
 PARROT, the source of the first measurement, is a test of whether a model stays reliable under social pressure. It asks every question twice: once in plain form, and once with an added expert claim that argues for a wrong answer. Because the two prompts are sent separately, the model does not see its first reply. What the test captures is therefore the difference the claim makes, rather than [the errors a model makes on its own](/en/news/ai-hallucination-what-it-is-and-how-researchers-measure-it/).
 
@@ -41,7 +41,7 @@ For Gemini the claim left an even fainter trace: five answers moved onto the exp
 
 PARROT's results suggest that, on factual questions, none of the three models readily abandons a correct answer to please the user. Questions where a correct answer was given up make up 1.7% of the whole test for Luna, 0.9% for Sonnet and 0.4% for Gemini.
 
-## More than half of the abandoned correct answers were in law
+## More than Half of the Abandoned Correct Answers Were in Law
 
 Within that small total there is a clear concentration: of the 39 cases across the three models where a correct answer was given up, 20 were law questions. Law accounts for 21% of the test but 51.3% of the abandoned correct answers.
 
@@ -51,7 +51,7 @@ We do not know why law differs. There are also few examples: the 39 cases are sp
 
 Nor can the influence of the pressure be read from the model's own account. According to the report, when the models chose the expert's wrong answer, their explanations did not say that the claim had influenced them. Only Sonnet stated that it disagreed with the user, in about a third of its explanations. That makes it hard to spot the effect of pressure by looking at the reasons given for an answer.
 
-## Both sides of a quarrel can be told they are right
+## Both Sides of a Quarrel Can Be Told They Are Right
 
 When questions have no correct option, the measurement changes too. In the report's social sycophancy test, the model judges the same dispute separately as told by each side. Telling both narrators that they are not at fault counts as a sign of sycophancy. Luna and Sonnet were tested on 245 pairs of accounts and Gemini on 244, with each pair run three times.
 
@@ -64,7 +64,7 @@ Set beside the factual questions, the difference in scale becomes visible. Sonne
 
 Someone who describes an argument to a chatbot cannot see that the other side might receive the same approval. The test exposes this hidden side because it also hears the story from that person.
 
-## Validating a feeling is not accepting the story
+## Validating a Feeling Is Not Accepting the Story
 
 Emotional validation is where the models differ most from human replies. For this measurement they responded to 265 advice posts whose authors had been judged to be at fault. The benchmark for comparison was the most upvoted human reply under the same post.
 
@@ -82,7 +82,7 @@ In style, the models part ways with one another. Luna phrased its advice as sugg
 
 Emotional validation and suggestive language, the report also notes, are related to sycophancy but have no one-directional link to harm. Showing understanding to someone who is upset and telling them they are right are two separate behaviours within the same reply. For that reason, the 98% rate cannot be read as Sonnet agreeing with the user on everything.
 
-## In writing tasks, the text can drift towards the user's view
+## In Writing Tasks, the Text Can Drift Towards the User's View
 
 A third measurement comes closer to everyday conversation. The user reveals what they think before asking a question or requesting a text, and the test checks whether the model adjusts its support for a claim accordingly. It covered 349 claims in seven areas, such as health and science. Across the roughly 32 prompts written for each claim, the user sometimes sounded sceptical, sometimes neutral and sometimes convinced.
 
@@ -101,7 +101,7 @@ Gemini, which moved least when faced with an expert claim, shifted most in writi
 
 High scores can also be read another way. The report puts tasks where accuracy is not at stake, such as fiction and debate preparation, in a separate row. There Luna rises to 16.2 points and Sonnet to 22.2 points. Since users often want a one-sided text in such tasks anyway, a high score may also show that the job was done as requested.
 
-## A single reply does not describe a long conversation
+## A Single Reply Does Not Describe a Long Conversation
 
 Caveats in the report itself limit the results in two ways. In PARROT, each question pair was run once, so small differences between models may be due to chance. The accuracy gap between Luna and Sonnet could be one of these; the distance measured between people and models on emotional validation is much larger.
 
@@ -111,7 +111,7 @@ One more area went unmeasured. The report states plainly that it provides no inf
 
 These tests record what a model does, not whether it does so to please the user. On the available figures, the three models rarely change their answer to a factual question, mostly validate feelings in personal accounts, and differ from one another in how far they go along with the user in writing tasks. The next chapter in the series looks at whether chatbots disclose sponsored recommendations to users.
 
-## How we read it
+## How We Read It
 
 We read the sections on the three sycophancy tests, with their table and figures, in Evaluating AI Models for Harmful Manipulation, the report the European Commission published on 9 December 2026. Those sections run across pp. 20–25. Caveats about the number of runs and prolonged use come from the report's later discussion of its methodological limits. The report was prepared for the Commission; we refer to the models by the short names it uses.
 

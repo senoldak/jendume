@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Frontier AI models are increasingly hiding their internal reasoning processes"
+title: "Frontier AI Models Are Increasingly Hiding Their Internal Reasoning Processes"
 description: "Advanced AI models are shifting toward silent reasoning, making it harder for safety monitors to track their logic."
 category: perspektif
 date: 2026-11-12T17:50:52.116Z

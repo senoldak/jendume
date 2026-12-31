@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon, SageMaker HyperPod Global Inference Gateway ile bölgeler arası yönlendirme başlattı"
+title: "Amazon, SageMaker HyperPod Global Inference Gateway ile Bölgeler Arası Yönlendirme Başlattı"
 description: "Amazon Web Services, farklı bölgelerdeki yapay zekâ kümelerini tek bir uç noktada buluşturan yeni bir yönlendirme ağ geçidi tanıttı."
 category: teknoloji
 date: 2026-11-21T03:50:51.800Z

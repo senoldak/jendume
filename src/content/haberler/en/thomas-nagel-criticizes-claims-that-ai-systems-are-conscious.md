@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Thomas Nagel criticizes claims that AI systems are conscious"
+title: "Thomas Nagel Criticizes Claims That AI Systems Are Conscious"
 description: "Renowned philosopher Thomas Nagel dismissed the notion that large language models could possess consciousness, criticizing companies for mimicking it."
 category: perspektif
 date: 2026-11-19T03:50:54.087Z

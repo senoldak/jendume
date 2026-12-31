@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tata Communications builds AI fibre network across India"
+title: "Tata Communications Builds AI Fibre Network Across India"
 description: "Tata Communications plans to spend nearly $450 million on a new fibre network connecting AI data-centre hubs across India."
 category: teknoloji
 date: 2026-10-26T09:51:01.440Z

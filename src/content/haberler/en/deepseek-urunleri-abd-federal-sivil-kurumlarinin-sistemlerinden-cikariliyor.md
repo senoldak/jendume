@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepSeek products are being removed from US federal agency systems"
+title: "DeepSeek Products Are Being Removed from US Federal Agency Systems"
 description: "The U.S. Department of Homeland Security has published an official notice barring federal civilian agencies from using DeepSeek artificial intelligence products and third-party software built on its technology."
 category: dunya
 date: 2026-10-20T17:50:55.962Z

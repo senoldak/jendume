@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA local AI systems bring private and secure model execution to personal devices"
+title: "NVIDIA Local AI Systems Bring Private and Secure Model Execution to Personal Devices"
 description: "New hardware and security tools enable AI agents to run directly on local devices instead of the cloud, enhancing privacy and control."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

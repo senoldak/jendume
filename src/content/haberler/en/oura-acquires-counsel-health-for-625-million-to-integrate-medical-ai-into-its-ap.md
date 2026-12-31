@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oura acquires Counsel Health for $625 million to integrate medical AI into its app"
+title: "Oura Acquires Counsel Health for $625 Million to Integrate Medical AI into Its App"
 description: "Wearable tech company Oura is acquiring AI-native primary care provider Counsel Health for $625 million to bridge the gap between health data and clinical care."
 category: teknoloji
 date: 2026-11-10T17:50:51.161Z

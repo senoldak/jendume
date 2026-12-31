@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cybersecurity teams are reshaping roles rather than cutting staff due to AI"
+title: "Cybersecurity Teams Are Reshaping Roles Rather than Cutting Staff Due to AI"
 description: "Artificial intelligence is shifting the nature of cybersecurity work, prioritizing role adaptation and output verification over simple headcount reduction."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

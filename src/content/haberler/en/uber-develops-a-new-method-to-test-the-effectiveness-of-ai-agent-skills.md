@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Uber develops a new method to test the effectiveness of AI agent skills"
+title: "Uber Develops a New Method to Test the Effectiveness of AI Agent Skills"
 description: "The company is measuring the efficiency of AI agents by testing their skills in isolated environments to ensure task success."
 category: teknoloji
 date: 2026-12-09T11:50:54.108Z

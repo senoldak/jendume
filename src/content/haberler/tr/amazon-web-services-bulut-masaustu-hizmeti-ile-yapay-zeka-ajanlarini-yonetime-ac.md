@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Web Services bulut masaüstü hizmeti ile yapay zekâ ajanlarını yönetime açıyor"
+title: "Amazon Web Services Bulut Masaüstü Hizmeti ile Yapay Zekâ Ajanlarını Yönetime Açıyor"
 description: "Amazon Web Services, yapay zekâ ajanlarının şirket içinde güvenli ve denetimli çalışabilmesi için bulut masaüstü hizmeti WorkSpaces üzerinde yeni özellikler duyurdu."
 category: teknoloji
 date: 2026-11-30T21:50:50.425Z

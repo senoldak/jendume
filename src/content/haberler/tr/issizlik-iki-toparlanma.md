@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "in-september-2017-unemployment-regained-its-level-of-april-2008-in-december-2021"
 uretim: yazi-isleri
-title: "OECD'de işsizlik, Nisan 2008 düzeyine Eylül 2017'de, Şubat 2020 düzeyine Aralık 2021'de döndü"
+title: "OECD'de İşsizlik, Nisan 2008 Düzeyine Eylül 2017'de, Şubat 2020 Düzeyine Aralık 2021'de Döndü"
 description: "İşsizlik oranı ilk dönemde 2,9 puan artıp zirveden sonra yıllarca yüksek kaldı; ikinci dönemde 3,6 puan artıp iki yıl içinde başlangıç düzeyinin altına indi."
 category: ekonomi
 why_matters: "Aynı toplam oran, iki ayrı sarsıntıdan sonra çok farklı hızlarda eski düzeyine döndü. Bu, işsizlikte yalnızca zirvenin yüksekliğine değil, zirveden sonraki yola bakmanın gerekçesini gösterir."
@@ -24,7 +24,7 @@ key_points:
 
 Grafikte iki çizgi de zirveden başlıyor. Zirveden iki yıl sonra birinci çizgi %8,0'da, ikinci çizgi %5,0'da. Beş yıl sonra birincisi %7,1'de, ikincisi %4,9'da.
 
-## Karşılaştırmayı nasıl kurduk?
+## Karşılaştırmayı Nasıl Kurduk?
 
 Dönemleri karşılaştırmak için üç şeye karar vermek gerekiyordu: nereden başlanacağına, zirvenin ne olduğuna ve eski düzeyin ne anlama geldiğine.
 
@@ -34,7 +34,7 @@ Zirvenin yüksekliğini değil de başlangıç düzeyini ölçü almamızın ned
 
 Eski düzeye dönüş için zirveden sonra oranın referans değere eşit ya da daha düşük olduğu ilk ayı aradık. Oranlar bir ondalığa yuvarlanmış değerlerle karşılaştırıldı. Birinci dönemde bu ay Eylül 2017, ondan önceki ay Ağustos 2017'de oran %5,9'du. İkinci dönemde ay Aralık 2021; bir önceki ay, Kasım 2021'de oran %5,5 idi.
 
-## Birinci dönem: kısa bir tırmanış, uzun bir iniş
+## Birinci Dönem: Kısa Bir Tırmanış, Uzun Bir İniş
 
 Oran Nisan 2008'de %5,8 iken Ocak 2010'da %8,7'ye çıktı. Yükseliş yirmi bir ay sürdü ve toplamda 2,9 puan tuttu.
 
@@ -49,7 +49,7 @@ Ocak 2014'te oran %7,7'ye, Ocak 2015'te %7,1'e indi. Yani zirveden beş yıl son
 
 Sütunlar zirvede en yüksek ve zirveden sonra yavaş azalıyor. Ocak 2013 sütunu bir öncekinden yüksek: iniş orada kesintiye uğruyor. Aynı toplamın içinde ülkelerin farklı zamanlarda farklı hareket etmesi bunu açıklayabilir; aşağıda toplamın içine bakıyoruz.
 
-## İkinci dönem: iki ayda sıçrama, yirmi ayda dönüş
+## İkinci Dönem: İki Ayda Sıçrama, Yirmi Ayda Dönüş
 
 Şubat 2020'de OECD toplamında oran %5,3'tü. Nisan 2020'de %8,9'a çıktı. Artış 3,6 puan ve yalnızca iki ayda oldu. Birinci dönemin 2,9 puanlık artışı yirmi bir ayda gerçekleşmişti.
 
@@ -64,7 +64,7 @@ Ağustos 2026'da oran %5,0. Bu, Şubat 2020'deki %5,3'ün 0,3 puan altı.
 ![Çubuk grafik: Ağustos 2026'da bazı ülkeler Şubat 2020 düzeyinin üstünde, bazıları altında: Fark: OECD toplamı: −0,3, ABD: 0,6, Kanada: 0,6, Japonya: 0,1, Fransa: 0,3, Kore: −0,7, Avustralya: −0,4, Türkiye: −4,8.](/grafik/issizlik-iki-toparlanma/graf-3.svg)
 *Ağustos 2026 işsizlik oranının Şubat 2020 oranından farkı, puan. Kaynak: OECD.*
 
-## Aynı toplam, farklı ülkeler
+## Aynı Toplam, Farklı Ülkeler
 
 Toplam rakam bir ortalama gibi okunmamalı; ülkelerin kendi hareketlerinin birleşimidir. Sekiz satırlık bir tablo bunu gösteriyor. Her ülke için referans aydan, dönemin pencere içindeki en yüksek aylık değerine artışı hesapladık. Birinci dönem penceresi Mayıs 2008–Aralık 2011, ikinci dönem penceresi Mart 2020–Aralık 2021.
 
@@ -76,7 +76,7 @@ Artışın büyüklüğü ile oranın düzeyi ayrı şeyler. Fransa'da oran ikin
 
 Toplamın 2,9 ve 3,6 puanlık artışları, bu ülkelerin hareketlerinin bir bileşkesi. Toplamdaki fark, yani ikinci dönemin daha yüksek zirvesi, bu tabloda ABD ve Kanada'nın büyük artışlarıyla uyumlu; ama yalnızca iki ülkeden gelmiyor ve biz toplamı ülkelere ayrıştırmadık.
 
-## Ağustos 2026'da ülkeler referansın neresinde?
+## Ağustos 2026'da Ülkeler Referansın Neresinde?
 
 Son soru: serinin son ortak ayında oranlar, ikinci dönemin referansı olan Şubat 2020 düzeyine göre nerede? Seçtiğimiz sekiz satırın hepsinde veri Ağustos 2026'ya kadar uzanıyor; yanıtı o ayla veriyoruz.
 
@@ -89,7 +89,7 @@ Türkiye'de oran Şubat 2020'deki %12,6'dan Ağustos 2026'da %7,8'e geriledi: 4,
 ![Sütun grafik: Birinci dönemde oran, zirveden beş yıl sonra bile başlangıç düzeyinin üstündeydi: Fark: Zirve: 2,9, Altı ay: 2,7, Bir yıl: 2,4, On sekiz ay: 2,3, İki yıl: 2,2, Otuz ay: 2,3, Üç yıl: 2,5, Dört yıl: 1,9, Beş yıl: 1,3.](/grafik/issizlik-iki-toparlanma/graf-4.svg)
 *OECD toplamında oranın Nisan 2008 düzeyine göre farkı, puan; zirve ayından sonraki süre. Kaynak: OECD.*
 
-## Karşı okuma: OECD toplamı neyi saklıyor?
+## Karşı Okuma: OECD Toplamı Neyi Saklıyor?
 
 Toplamın başka ülke gruplarıyla aynı zamanda zirveye çıkması gerekmiyor. Bunun bir örneği, OECD'nin ayrıca yayımladığı Avro Bölgesi (EA) toplamı. Bu toplamda oran Nisan 2008'de %7,4'tü ve Mayıs 2008–Aralık 2014 aralığındaki en yüksek değerine Şubat 2013'te, %12,3'e ulaştı. Artış 4,9 puan. OECD toplamının zirvesi ise Ocak 2010'daydı. Yani iki toplamın zirve zamanı üç yılı aşkın bir süre arayla ayrışıyor.
 
@@ -101,7 +101,7 @@ Toplamın başka ülke gruplarıyla aynı zamanda zirveye çıkması gerekmiyor.
 
 Dördüncü okuma pencerelere dair. Zirveyi dönemin en yüksek aylık değeri olarak aldık. Pencerenin sonuna yakın zirve yapan ülkeler olabilir; pencereyi uzatsak bazı ülkelerin artışı büyürdü. Avro Bölgesi örneği bunu gösteriyor.
 
-## Ölçüm sınırları: aylık, düzeltilmiş ve tahmini
+## Ölçüm Sınırları: Aylık, Düzeltilmiş ve Tahmini
 
 Kullandığımız seri, OECD'nin aylık işsizlik oranı seti. Oran 15 yaş ve üzeri nüfus için hesaplanıyor ve mevsim ile takvim etkilerinden arındırılmış. OECD, toplam serisinin gözlemlerini tahmini değer olarak işaretliyor.
 
@@ -113,7 +113,7 @@ Ulusal istatistik kurumlarının kendi yayınları, bu OECD serisinden farklı d
 
 İki dönem yan yana konunca görünen şey şu: toplam rakam aynı düzeye dönse de yol çok farklı olabiliyor. Birinci dönemde oran başlangıç düzeyine dönmek için zirveden yedi yıl sekiz ay bekledi, ikinci dönemde yirmi ay. Bu karşılaştırma iki dönemin izlediği yolu betimliyor; hangi dönemin daha iyi ya da daha kötü olduğunu söylemiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 - OECD'nin aylık işsizlik oranları veri akışından aylık işsizlik oranı serisini çektik: oran işgücünün içindeki işsiz payı, 15 yaş ve üzeri, kadın ve erkekler birlikte, mevsim ve takvim etkilerinden arındırılmış. Ülke ve OECD toplamı için aynı sorguyu kullandık.
 - Birinci dönem için referans ay Nisan 2008, ikinci dönem için Şubat 2020. Değerleri bir ondalığa yuvarladık.

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "KAIST, cihaz içi yapay zekâ yanıtlarını hızlandıran MemLLM teknolojisini geliştirdi"
+title: "KAIST, Cihaz İçi Yapay Zekâ Yanıtlarını Hızlandıran MemLLM Teknolojisini Geliştirdi"
 description: "KAIST araştırmacıları, kişisel cihazlarda çalışan yapay zekâ asistanlarının hassas verileri buluta göndermeden hızlıca analiz etmesini sağlayan yeni bir depolama teknolojisi geliştirdi."
 category: teknoloji
 date: 2026-11-30T21:50:50.425Z

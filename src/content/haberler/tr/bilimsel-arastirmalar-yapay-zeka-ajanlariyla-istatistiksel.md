@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bilimsel araştırmalar yapay zekâ ajanlarıyla istatistiksel standartlara dönüyor"
+title: "Bilimsel Araştırmalar Yapay Zekâ Ajanlarıyla İstatistiksel Standartlara Dönüyor"
 description: "Yapay zekâ ajanları bilimsel makalelerde istatistiksel yöntemleri standartlaştırırken, araştırmaların doğrulanabilirliği konusunda yeni riskler ortaya çıkarıyor."
 category: bilim
 date: 2026-12-28T11:50:57.099Z

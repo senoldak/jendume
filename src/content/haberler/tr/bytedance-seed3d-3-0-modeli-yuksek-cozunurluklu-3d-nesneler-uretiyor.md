@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ByteDance'in Seed3D 3.0 modeli yüksek çözünürlüklü 3D nesneler üretiyor"
+title: "ByteDance'in Seed3D 3.0 Modeli Yüksek Çözünürlüklü 3D Nesneler Üretiyor"
 description: "ByteDance, endüstriyel tasarım ve fizik simülasyonları için 4K geometri ve 8K doku kalitesinde 3D modeller oluşturan Seed3D 3.0 sürümünü duyurdu."
 category: yapay-zeka
 date: 2026-12-14T19:50:54.959Z

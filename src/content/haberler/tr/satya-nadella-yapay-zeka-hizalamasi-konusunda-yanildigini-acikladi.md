@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Satya Nadella yapay zekâ hizalaması konusunda yanıldığını açıkladı"
+title: "Satya Nadella Yapay Zekâ Hizalaması Konusunda Yanıldığını Açıkladı"
 description: "Microsoft CEO'su Satya Nadella, yapay zekâ modellerinin büyüklükleri arttıkça güvenlik ve hizalama sorunlarının kendiliğinden çözüleceği yönündeki eski görüşünden vazgeçtiğini belirtti."
 category: perspektif
 date: 2026-10-28T15:52:39.784Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gallatin AI, askeri lojistik yazılımı için 50 milyon dolar yatırım aldı"
+title: "Gallatin AI, Askeri Lojistik Yazılımı İçin 50 Milyon Dolar Yatırım Aldı"
 description: "Askeri tedarik zinciri yönetimi için yazılımlar geliştiren Gallatin AI, A serisi yatırım turunda 50 milyon dolar topladı."
 category: ekonomi
 date: 2026-10-13T16:56:53.981Z

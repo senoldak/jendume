@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Blaise Metreweli warns of catastrophic AI risks and urges global cooperation"
+title: "Blaise Metreweli Warns of Catastrophic AI Risks and Urges Global Cooperation"
 description: "Head of Britain's MI6 intelligence agency Blaise Metreweli warned against the catastrophic risks of AI and cognitive warfare."
 category: dunya
 date: 2026-12-05T11:50:51.015Z

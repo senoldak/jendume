@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "YouTube Music introduces labels for AI-generated songs"
+title: "YouTube Music Introduces Labels for AI-Generated Songs"
 description: "YouTube has launched new labels on YouTube Music to help listeners easily identify songs created or assisted by generative artificial intelligence."
 category: yapay-zeka
 date: 2026-10-15T10:50:53.347Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Honeyjar aims to streamline PR and communications work"
+title: "Honeyjar Aims to Streamline PR and Communications Work"
 description: "Founded by veteran communications professionals, Honeyjar introduces AI tools designed to automate and improve strategic PR workflows for companies and founders."
 category: teknoloji
 date: 2026-10-13T08:50:26.774Z

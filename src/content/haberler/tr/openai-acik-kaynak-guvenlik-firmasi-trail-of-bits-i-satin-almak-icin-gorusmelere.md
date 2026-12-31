@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, açık kaynak güvenlik firması Trail of Bits'i satın almak için görüşmelere başladı"
+title: "OpenAI, Açık Kaynak Güvenlik Firması Trail of Bits'i Satın Almak İçin Görüşmelere Başladı"
 description: "OpenAI, açık kaynaklı yazılımlardaki güvenlik açıklarını bulan ve düzelten güvenlik araştırma firması Trail of Bits'i bünyesine katmak için erken aşama görüşmeler yürütüyor."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

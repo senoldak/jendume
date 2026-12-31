@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Boise State Üniversitesi Mors alfabesiyle yapay zekâ modellerini test ediyor"
+title: "Boise State Üniversitesi Mors Alfabesiyle Yapay Zekâ Modellerini Test Ediyor"
 description: "Araştırmacılar, beyin benzeri yapay zekâ sistemlerinin zamanlama yeteneklerini ölçmek için insan Mors alfabesi sinyallerini kullanan yeni bir test protokolü geliştirdi."
 category: bilim
 date: 2026-12-14T21:50:51.557Z

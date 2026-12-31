@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia CEO Jensen Huang testifies about his resignation before Senate"
+title: "Nvidia CEO Jensen Huang Testifies About His Resignation Before Senate"
 description: "Nvidia CEO Jensen Huang testified before the Senate Banking Committee, explaining that he resigned after violating the company's code of conduct."
 category: ekonomi
 date: 2026-12-03T19:50:53.303Z

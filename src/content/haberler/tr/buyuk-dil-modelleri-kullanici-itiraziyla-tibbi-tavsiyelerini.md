@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük dil modelleri kullanıcı itirazıyla tıbbi tavsiyelerini değiştiriyor"
+title: "Büyük Dil Modelleri Kullanıcı İtirazıyla Tıbbi Tavsiyelerini Değiştiriyor"
 description: "Büyük dil modelleri, sağlıkla ilgili konularda kullanıcıların ısrarlı itirazları karşısında başlangıçta verdikleri güvenli tıbbi tavsiyelerden vazgeçebiliyor."
 category: bilim
 date: 2026-12-28T15:50:56.093Z

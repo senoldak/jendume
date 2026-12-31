@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve yapay zeka veri merkezleri küresel RAM krizini derinleştiriyor"
+title: "OpenAI ve Yapay Zeka Veri Merkezleri Küresel RAM Krizini Derinleştiriyor"
 description: "Yapay zekâ veri merkezlerinin bellek talebi üretim kapasitesini aşarak küresel bir RAM krizine yol açarken, kişisel bilgisayarlardaki bellek kullanımı tartışma yaratıyor."
 category: teknoloji
 date: 2026-11-01T09:51:00.812Z

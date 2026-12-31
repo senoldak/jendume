@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Homebase introduces an AI helper to fill shifts and manage small business payroll"
+title: "Homebase Introduces an AI Helper to Fill Shifts and Manage Small Business Payroll"
 description: "Workforce management provider Homebase has introduced an AI helper that replaces absent employees on the roster and automates everyday operational tasks."
 category: teknoloji
 date: 2026-10-20T17:50:55.962Z

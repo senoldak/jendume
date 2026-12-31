@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI workplace surveillance: How bosses are tracking employees"
+title: "AI Workplace Surveillance: How Bosses Are Tracking Employees"
 description: "AI-powered surveillance software is transforming workplace monitoring, tracking employee activities and productivity on a minute-by-minute basis."
 category: perspektif
 date: 2026-10-15T12:50:59.336Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australian government releases best practice guide for AI in the workplace"
+title: "Australian Government Releases Best Practice Guide for AI in the Workplace"
 description: "The government has introduced a new guide to ensure companies protect worker rights and maintain transparent communication during AI adoption."
 category: ekonomi
 date: 2026-11-12T07:50:52.101Z

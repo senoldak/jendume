@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "University of Illinois engineers develop smartphone-based 3D measurement model"
+title: "University of Illinois Engineers Develop Smartphone-Based 3D Measurement Model"
 description: "Engineers at the University of Illinois have developed an AI model that reconstructs 3D measurements of manufacturing parts using smartphone photos in under 10 seconds."
 category: bilim
 date: 2026-12-15T19:50:54.813Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reaches $1.76 trillion valuation following public offering"
+title: "Anthropic Reaches $1.76 Trillion Valuation Following Public Offering"
 description: "AI developer Anthropic has achieved a massive market valuation after going public, sparking debate over the contradiction between its financial success and its own warnings about existential risks."
 category: ekonomi
 date: 2026-11-28T09:50:53.725Z

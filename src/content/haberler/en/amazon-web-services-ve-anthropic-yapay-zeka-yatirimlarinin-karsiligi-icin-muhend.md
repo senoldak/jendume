@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Web Services and Anthropic deploy specialized engineers to prove AI investment value"
+title: "Amazon Web Services and Anthropic Deploy Specialized Engineers to Prove AI Investment Value"
 description: "Major technology companies and consultancies are investing billions to deploy specialized engineers who help corporate clients integrate artificial intelligence into their operations."
 category: ekonomi
 date: 2026-10-16T23:20:56.430Z

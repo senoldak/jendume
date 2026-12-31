@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft AI system achieves higher diagnostic accuracy than doctors"
+title: "Microsoft AI System Achieves Higher Diagnostic Accuracy than Doctors"
 description: "Microsoft has developed an AI system called Diagnostic Orchestrator that outperformed doctors in medical scenario tests, achieving significantly higher diagnostic accuracy."
 category: bilim
 date: 2026-10-23T13:51:03.338Z

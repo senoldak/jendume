@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "VERA AI agent accelerates humanitarian research in conflict zones"
+title: "VERA AI Agent Accelerates Humanitarian Research in Conflict Zones"
 description: "Humanitarian organizations are deploying a multi-agent AI system named VERA to shorten research cycles in crisis-affected regions."
 category: yapay-zeka
 date: 2026-10-30T13:51:58.733Z

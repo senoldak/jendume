@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple brings Turkish language support to Siri AI by the end of the year"
+title: "Apple Brings Turkish Language Support to Siri AI by the End of the Year"
 description: "Apple announced that its AI-powered assistant Siri AI will gain Turkish language support by the end of the year. Traditional Chinese, Norwegian, and Vietnamese will also be added to the supported languages."
 category: teknoloji
 date: 2026-10-27T07:50:56.978Z

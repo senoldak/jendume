@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LogicMonitor acquires Openlayer to monitor AI agent behavior in production"
+title: "LogicMonitor Acquires Openlayer to Monitor AI Agent Behavior in Production"
 description: "LogicMonitor has acquired Openlayer to integrate AI behavior evaluation and governance into its infrastructure monitoring platform."
 category: teknoloji
 date: 2026-12-09T17:50:57.287Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic includes AI sentience possibility in IPO risk factors"
+title: "Anthropic Includes AI Sentience Possibility in IPO Risk Factors"
 description: "Anthropic flagged the possibility of AI sentience as an investor risk in its IPO prospectus, drawing sharp criticism from philosopher Thomas Nagel."
 category: perspektif
 date: 2026-11-24T05:50:52.582Z

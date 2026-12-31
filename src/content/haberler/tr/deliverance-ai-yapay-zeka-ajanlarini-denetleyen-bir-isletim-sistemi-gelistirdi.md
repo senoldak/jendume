@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Deliverance AI, yapay zekâ ajanlarını denetleyen bir işletim sistemi geliştirdi"
+title: "Deliverance AI, Yapay Zekâ Ajanlarını Denetleyen Bir İşletim Sistemi Geliştirdi"
 description: "Şirketler için yapay zekâ ajanlarını güvenli hale getirmeyi amaçlayan Deliverance AI, ajanların yetkilerini sınırlayan ve her işlemi kayıt altına alan bir platform sunuyor."
 category: teknoloji
 date: 2026-12-02T09:50:59.395Z

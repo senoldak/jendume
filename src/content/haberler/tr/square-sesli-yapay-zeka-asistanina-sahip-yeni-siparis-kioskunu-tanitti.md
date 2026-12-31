@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Square, sesli yapay zekâ asistanına sahip yeni sipariş kioskunu tanıttı"
+title: "Square, Sesli Yapay Zekâ Asistanına Sahip Yeni Sipariş Kioskunu Tanıttı"
 description: "Square, müşterilerin sesli olarak sipariş vermesini ve menü hakkında anında yanıt almasını sağlayan yapay zekâ destekli yeni bir dokunmatik ekranlı kiosk geliştirdi."
 category: teknoloji
 date: 2026-10-14T18:50:57.817Z

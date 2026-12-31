@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Akıllı gözlükler günlük reçeteli gözlüklerin yerini alabilir mi?"
+title: "Akıllı Gözlükler Günlük Reçeteli Gözlüklerin Yerini Alabilir mi?"
 description: "Yapay zekâ destekli akıllı gözlükler reçeteli lenslerle alınabilse de ağırlık, pil ömrü ve gizlilik endişeleri günlük kullanımda bazı zorluklar yaratıyor."
 category: teknoloji
 date: 2026-11-02T03:51:00.046Z

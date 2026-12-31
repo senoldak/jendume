@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "ai-use-in-eu-enterprises-55-0-among-the-largest-size-class-17-0-among-the"
 uretim: yazi-isleri
-title: "AB'de yapay zekâ kullanan işletme payı büyük sınıfta %55,0, küçük sınıfta %17,0"
+title: "AB'de Yapay Zekâ Kullanan İşletme Payı Büyük Sınıfta %55,0, Küçük Sınıfta %17,0"
 description: "Eurostat verisinde üç büyüklük sınıfında da pay iki yılda yükseldi; en büyük sınıfın bile yarısına yakını kullanmıyor ve listelenen ülkeler arasında aynı sınıftaki fark, sınıflar arası farkla aynı mertebede."
 category: yapay-zeka
 why_matters: "Yapay zekânın işletmelerde nasıl yayıldığı çoğu kez büyük ve küçük şirket ayrımıyla anlatılır. Resmî anket bu ayrımın neyi doğruladığını ve neyi doğrulamadığını sayıyla gösteriyor."
@@ -23,7 +23,7 @@ Eurostat kullanım derken, işletmenin sekiz teknolojiden en az birini kullanmas
 
 Bu yazı sınıf farkının ne kadar sağlam olduğunu soruyor. Önce üç sınıfı yan yana koyuyoruz, sonra 2023–2025 arasındaki değişime, teknolojilere ve ülkelere bakıyoruz. Sonra ters yönden okuyoruz: En büyük sınıfın bile %44,84'ü bu teknolojilerin hiçbirini kullanmıyor. Listelenen ülkeler arasında ise aynı büyüklükteki işletmelerde ülkeden ülkeye fark, sınıflar arası farkla aynı mertebede.
 
-## Üç sınıf, üç ayrı tablo
+## Üç Sınıf, Üç Ayrı Tablo
 
 İşletmeler çalışan sayısına göre sınıflandırılıyor: 10–49 çalışanlılar küçük, 50–249 çalışanlılar orta, 250 ve daha çok çalışanlılar büyük işletme sayılıyor. Anketin ana nüfusu en az 10 çalışanı olan işletmeler. Mikro işletmeler (0–9 çalışanlı) isteğe bağlı olarak kapsanıyor ve bu seride onlar için yayımlanmış değer yok.
 
@@ -34,7 +34,7 @@ Sınıf büyüdükçe pay yükseliyor: küçükte %17,0, ortada %30,4, büyükte
 
 Yöntem notu, 1,53 milyon işletmeyi kapsayan nüfusun yaklaşık %83'ünün küçük, %14'ünün orta, %3'ünün büyük sınıfta olduğunu bildiriyor. Anket bu nüfustan 157 bin işletmeyi kapsadı. Sınıfların ağırlığı eşit değil; bu yazıda bu ağırlıkları kullanıcı sayısına çevirmedik, yalnız her sınıfın kendi içindeki payını karşılaştırıyoruz.
 
-## İki yılda hangi sınıf ne kadar yükseldi?
+## İki Yılda Hangi Sınıf Ne Kadar Yükseldi?
 
 2023'te küçük sınıfta %6,41, orta sınıfta %13,07, büyük sınıfta %30,48 vardı. 2025'te bu değerler %17,0, %30,36 ve %55,03 oldu.
 
@@ -49,7 +49,7 @@ Seri 2021 yılı için de yayımlanıyor. O yıl küçük sınıfta %6,12, büy�
 
 Burada bir uyarı gerekiyor. Eurostat, bilgi ve iletişim teknolojileri kullanım anketinde teknolojideki gelişmeyi ölçebilmek için tanımların değiştirilmesinin zaman içindeki karşılaştırmayı sınırladığını belirtiyor. Görsel, video ve ses üretimi teknolojisi için yayımlanmış değer yalnız 2025 yılında var: 10–49 çalışanlılarda %8,1, büyük sınıfta %27,92. Bu teknoloji, en az bir teknolojiyi kullanma tanımına dahil olduğundan, 2025 yılı değerleri öncekilerle birebir aynı soru üzerinden hesaplanmamış olabilir. Bu yüzden 2023–2025 değişimini kesin bir ölçü değil, sınıfların birbirine göre konumunu gösteren bir sıralama olarak okuyoruz.
 
-## Hangi teknolojide fark en büyük?
+## Hangi Teknolojide Fark En Büyük?
 
 Sekiz teknolojinin her birinde büyük sınıfın payı küçük sınıfınkinden yüksek. Fark, teknolojiye göre değişiyor.
 
@@ -66,7 +66,7 @@ Kullanım amaçlarında da benzer bir ayrım var. Pazarlama ve satışta yapay z
 
 Bir de kullanımın genişliği var. Yapay zekâ kullanan 10–49 çalışanlı işletmelerin %62,2'si en az iki teknolojiyi birlikte kullanıyor. Büyük sınıfta bu pay %79,9. Kullanıcılar arasında tek teknolojiyle yetinenlerin payı küçük sınıfta büyük sınıftan yüksek.
 
-## Aynı büyüklük, farklı ülke
+## Aynı Büyüklük, Farklı Ülke
 
 Sınıf farkının yanında ülke farkı var. 10–49 çalışanlı işletmelerde 2025 yılında yapay zekâ kullanım payı Danimarka'da %37,45, Finlandiya'da %33,51, Hollanda'da %28,76, Almanya'da %23,06, AB genelinde %17,0, Fransa'da %15,04, İtalya'da %14,23, Türkiye'de %6,55, Polonya'da %5,79, Romanya'da %4,13.
 
@@ -81,7 +81,7 @@ Sınıflar arasındaki oran da ülkeye göre değişiyor. Danimarka'da küçük 
 
 2023–2025 arasında küçük sınıfın payı, tabloda yer alan her ülkede yükseldi. Değişim Türkiye'de %32,3, Almanya'da %138,2, Polonya'da %157,3, Finlandiya'da %191,9, Danimarka'da %202,7, İtalya'da %226,4, Romanya'da %286,0. Değerler küçük olduğunda yüzde değişim çabuk büyüyor; Romanya'nın payı 2023'te %1,07'ydi.
 
-## Büyük sınıfın kullanmayan yarısı
+## Büyük Sınıfın Kullanmayan Yarısı
 
 Büyük işletmeler arasında da kullanmayan çok var. 250 ve daha çok çalışanı olan işletmelerin %55,03'ü en az bir teknoloji kullanıyor, %44,84'ü hiçbirini kullanmıyor.
 
@@ -91,7 +91,7 @@ Büyük sınıfta uzmanlık eksikliği %10,32, maliyet %5,51. Teknolojinin yarar
 
 Satırları yalnız ölçüm olarak okuyoruz. Eurostat tablosunun birimi, sınıftaki işletmelerin yüzdesi. Anket tablosundan gerekçe sorularının hangi işletmelere sorulduğu ve yanıtların birden çok seçilip seçilemediği anlaşılmıyor; bu yüzden gerekçe oranlarını kullanmayanların payıyla kıyaslamıyor, yalnız iki sınıfın yanıtlarını birbiriyle karşılaştırıyoruz.
 
-## Karşı okuma: büyüklük mü, sektör mü?
+## Karşı Okuma: Büyüklük mü, Sektör mü?
 
 Büyüklük farkının tek açıklaması büyüklük olmayabilir. İşletmelerin sektörlere dağılımı sınıflara göre eşit değilse, görünen sınıf farkının bir kısmı sektör farkından gelebilir.
 
@@ -99,7 +99,7 @@ Sektörlere göre yayımlanan tabloda en az 10 çalışanlı bütün işletmeler
 
 Bu iki sonuç yan yana geldiğinde, büyüklüğün ve sektörün ayrı ayrı ne kadar belirleyici olduğunu söylemek mümkün değil. Eurostat'ın yayımladığı tablolarda sektör ile büyüklük kesişmiyor: bilgi ve iletişim sektöründeki büyük işletmeler gibi bir hücre yok. Yani sınıf farkının bir kısmı sektör dağılımından gelebilir. Bu yazı bunu ne doğrulayabiliyor ne dışlayabiliyor.
 
-## Bu veri neyi ölçmüyor?
+## Bu Veri Neyi Ölçmüyor?
 
 Birinci sınır kapsam. Seri, tarım, ormancılık, balıkçılık, madencilik ve taşocakçılığı ile finans sektörü dışında kalan bütün faaliyetleri içeriyor. Çalışan sayısı 10'dan az olan işletmeler dışarıda. Bu da seriyi, işletmelerin en küçük kesiminden yoksun bırakıyor.
 
@@ -111,7 +111,7 @@ Dördüncü sınır örneklem. Anket bir örneklem anketi; özellikle küçük s
 
 Beşinci sınır beyan. Anket, işletmelerin kendi bildirimine dayanıyor. Ölçülen şey kullanımın kendisi değil, işletmenin kullandığını söylemesi.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Bütün değerleri Eurostat'ın işletme büyüklük sınıfına göre yapay zekâ veri setinden (isoc_eb_ai), sektör değerlerini faaliyet koluna göre yapay zekâ veri setinden (isoc_eb_ain2) çektik. Ölçü: yapay zekâ teknolojisi kullanan işletmelerin, ilgili sınıftaki işletmelere yüzdesi. Sınıflar 10–49, 50–249 ve 250 ve daha çok çalışanlı işletmeler; kapsam finans dışı faaliyetler; AB için Eurostat'ın güncel üye kapsamıyla toplam kullanıldı. Sınıf ağırlıkları ve örneklem büyüklüğü Eurostat'ın yöntem notundan alındı. Değerleri Ekim 2026'da Eurostat'ın veri arayüzünden, her biri için ayrı bir sorguyla çektik; veri setinin son güncelleme tarihi Haziran 2026.
 

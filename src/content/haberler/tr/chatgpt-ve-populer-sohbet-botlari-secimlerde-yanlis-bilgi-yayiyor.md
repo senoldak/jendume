@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT ve popüler sohbet botları seçimlerde yanlış bilgi yayıyor"
+title: "ChatGPT ve Popüler Sohbet Botları Seçimlerde Yanlış Bilgi Yayıyor"
 description: "ABD ara seçimleri öncesinde yapılan bir araştırma, yapay zekâ araçlarının seçmenlere hatalı aday listeleri ve yanlış seçim bölgeleri sunduğunu ortaya koydu."
 category: perspektif
 date: 2026-11-02T17:51:00.306Z

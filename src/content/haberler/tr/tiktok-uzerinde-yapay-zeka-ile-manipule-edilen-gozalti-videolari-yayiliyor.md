@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TikTok üzerinde yapay zekâ ile manipüle edilen gözaltı videoları yayılıyor"
+title: "TikTok Üzerinde Yapay Zekâ ile Manipüle Edilen Gözaltı Videoları Yayılıyor"
 description: "Araştırmacılar, TikTok'ta gerçek gözaltı videolarının yapay zekâ ile değiştirilerek cinsel içerikli sahte görüntülere dönüştürüldüğünü ortaya çıkardı."
 category: perspektif
 date: 2026-10-21T13:50:57.835Z

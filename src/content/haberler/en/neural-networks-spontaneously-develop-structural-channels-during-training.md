@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Neural networks spontaneously develop structural channels during training"
+title: "Neural Networks Spontaneously Develop Structural Channels During Training"
 description: "Researchers at Ludwig Maximilian University have discovered that neural networks spontaneously organize into complex, network-spanning structures during training, independent of input data."
 category: bilim
 date: 2026-12-09T21:50:49.330Z

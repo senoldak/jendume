@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA GeoNeMo ile uydu verilerini yapay zekâ ajanları analiz edecek"
+title: "NVIDIA GeoNeMo ile Uydu Verilerini Yapay Zekâ Ajanları Analiz Edecek"
 description: "NVIDIA, uydu verilerini hızla işleyerek afet yönetimi ve tarımsal izleme gibi alanlarda kullanılmasını sağlayan yeni GeoNeMo araç setini tanıttı."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

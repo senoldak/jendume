@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude Code'a Code Mode özelliğini ekledi"
+title: "Anthropic, Claude Code'a Code Mode Özelliğini Ekledi"
 description: "Anthropic, Claude Code aracına JavaScript kullanarak çoklu araç çağrılarını tek adımda zincirleme imkânı tanıyan deneysel Code Mode özelliğini getirdi."
 category: teknoloji
 date: 2026-11-18T07:51:00.288Z

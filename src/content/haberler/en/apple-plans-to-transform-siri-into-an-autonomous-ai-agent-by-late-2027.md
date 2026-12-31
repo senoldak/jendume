@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple plans to transform Siri into an autonomous AI agent by late 2027"
+title: "Apple Plans to Transform Siri into an Autonomous AI Agent by Late 2027"
 description: "Apple is working on upgrading Siri from a simple Q and A assistant into an autonomous digital worker capable of navigating screens and executing complex tasks."
 category: teknoloji
 date: 2026-11-20T07:51:02.465Z

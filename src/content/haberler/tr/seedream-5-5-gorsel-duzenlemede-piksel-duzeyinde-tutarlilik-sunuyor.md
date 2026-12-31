@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Seedream 5.5 görsel düzenlemede piksel düzeyinde tutarlılık sunuyor"
+title: "Seedream 5.5 Görsel Düzenlemede Piksel Düzeyinde Tutarlılık Sunuyor"
 description: "ByteDance'in yeni modeli, görsel üretiminde ardışık düzenlemeler sırasında yaşanan kalite kaybı sorununu çözerek profesyonel tasarım süreçlerini kolaylaştırıyor."
 category: teknoloji
 date: 2026-11-23T21:50:49.839Z

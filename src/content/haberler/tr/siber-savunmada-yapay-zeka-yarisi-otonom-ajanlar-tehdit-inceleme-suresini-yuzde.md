@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber savunmada yapay zekâ yarışı: Otonom ajanlar tehdit inceleme süresini yüzde 96 kısaltıyor"
+title: "Siber Savunmada Yapay Zekâ Yarışı: Otonom Ajanlar Tehdit İnceleme Süresini Yüzde 96 Kısaltıyor"
 description: "Dünya genelinde 625 binden fazla kurumu koruyan siber güvenlik ekipleri, saldırganların hızına yetişebilmek için yapay zekâ ajanlarını insan muhakemesiyle birleştiriyor."
 category: dunya
 date: 2026-10-11T12:20:00Z
@@ -15,7 +15,7 @@ Gelişmiş yapay zekâ modelleri siber güvenlik dünyasını her iki cephede de
 
 Dünya genelinde farklı sektörlerden 625 binden fazla kurumu koruyan siber güvenlik şirketi Sophos, OpenAI Daybreak modelleriyle geliştirdiği ajan mimarisi sayesinde güvenlik vakalarını inceleme süresini yüzde 96 oranında kısalttığını açıkladı.
 
-## Son karar her zaman insan uzmanlarda
+## Son Karar Her Zaman İnsan Uzmanlarda
 
 Şirketin Baş Teknoloji Sorumlusu John Peterson, her gün çok farklı saldırı türleriyle karşılaştıklarını ve savunma tarafının tepki süresinin kritik önem taşıdığını vurguluyor. Yapay zekâ ajanları binlerce sistem kaydını ve şüpheli hareketi saniyeler içinde tarayarak ön analizi hazırlıyor.
 

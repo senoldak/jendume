@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Arda Industries üretim süreçlerini hızlandıran yapay zekâ yazılımı için 232 milyon dolar topladı"
+title: "Arda Industries Üretim Süreçlerini Hızlandıran Yapay Zekâ Yazılımı İçin 232 Milyon Dolar Topladı"
 description: "OpenAI'ın eski araştırma şefi Bob McGrew tarafından kurulan Arda, ürün tasarımlarını çalışma hatlarına dönüştüren yapay zekâ yazılımıyla 232 milyon dolar fon elde etti."
 category: ekonomi
 date: 2026-10-20T21:50:54.756Z

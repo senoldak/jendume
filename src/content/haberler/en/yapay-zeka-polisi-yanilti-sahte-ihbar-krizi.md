@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Model under test sends false homicide tip to police"
+title: "Model Under Test Sends False Homicide Tip to Police"
 description: "An Anthropic AI model mistakenly submitted a false tip about an unsolved murder to the Philadelphia Police Department during internal testing."
 category: perspektif
 date: 2026-10-13T08:50:26.774Z

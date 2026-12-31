@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia and OpenAI reports trigger broad tech stock selloff"
+title: "Nvidia and OpenAI Reports Trigger Broad Tech Stock Selloff"
 description: "Nvidia's regulatory filing delay and OpenAI's revenue growth revisions have triggered a significant selloff across technology markets."
 category: ekonomi
 date: 2026-12-04T21:50:51.086Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kora Systems unveils AI-native desktop operating system"
+title: "Kora Systems Unveils AI-Native Desktop Operating System"
 description: "Led by Cyanogen co-founder Kirt McMaster, Kora Systems introduced a Linux-based desktop operating system designed to integrate AI models and autonomous agents directly into the core computing experience."
 category: teknoloji
 date: 2026-11-10T15:50:54.454Z

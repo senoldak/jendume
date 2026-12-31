@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Joseph Gordon-Levitt yapay zekâ şirketlerinin gücüne karşı uyardı"
+title: "Joseph Gordon-Levitt Yapay Zekâ Şirketlerinin Gücüne Karşı Uyardı"
 description: "Oyuncu ve film yapımcısı Joseph Gordon-Levitt, yapay zekâ teknolojilerinde asıl tehlikenin katil robotlar değil, bu teknolojileri kontrol eden birkaç şirket olduğunu belirtti."
 category: perspektif
 date: 2026-10-19T05:50:52.852Z

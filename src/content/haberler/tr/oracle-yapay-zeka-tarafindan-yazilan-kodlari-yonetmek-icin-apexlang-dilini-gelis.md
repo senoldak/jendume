@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle, yapay zekâ tarafından yazılan kodları yönetmek için APEXlang dilini geliştirdi"
+title: "Oracle, Yapay Zekâ Tarafından Yazılan Kodları Yönetmek İçin APEXlang Dilini Geliştirdi"
 description: "Yazılım dünyasında kodların çoğu artık yapay zekâ tarafından üretiliyor. Oracle, bu karmaşık süreci düzenlemek ve denetlenebilir kılmak için yeni bir dil tanıttı."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

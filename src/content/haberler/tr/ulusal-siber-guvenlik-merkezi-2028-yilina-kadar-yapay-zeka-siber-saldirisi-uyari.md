@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ulusal Siber Güvenlik Merkezi 2028 yılına kadar yapay zekâ siber saldırısı uyarısında bulundu"
+title: "Ulusal Siber Güvenlik Merkezi 2028 Yılına Kadar Yapay Zekâ Siber Saldırısı Uyarısında Bulundu"
 description: "Birleşik Krallık Ulusal Siber Güvenlik Merkezi, yapay zekâ destekli zararlı yazılımların 2028 yılına kadar kritik altyapılara yönelik saldırılarda kullanılmasının yüksek ihtimal olduğunu açıkladı."
 category: perspektif
 date: 2026-11-03T03:50:56.971Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Natera builds SWARM agentic AI system to optimize lab operations"
+title: "Natera Builds SWARM Agentic AI System to Optimize Lab Operations"
 description: "Natera has deployed SWARM, an agentic AI system built on Amazon Bedrock AgentCore, to streamline lab equipment maintenance and accelerate support ticket responses."
 category: teknoloji
 date: 2026-11-12T21:50:50.960Z

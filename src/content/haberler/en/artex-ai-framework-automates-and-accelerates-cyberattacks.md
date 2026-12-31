@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ARTEX AI framework automates and accelerates cyberattacks"
+title: "ARTEX AI Framework Automates and Accelerates Cyberattacks"
 description: "The ARTEX AI framework, used by state-backed groups, enables cyberattacks to be executed at machine speed without human intervention."
 category: teknoloji
 date: 2026-11-26T11:50:50.466Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI tarafından hazırlanan Navier-Stokes çözümüne matematikçilerden itiraz"
+title: "OpenAI Tarafından Hazırlanan Navier-Stokes Çözümüne Matematikçilerden İtiraz"
 description: "Matematikçiler, OpenAI'ın Navier-Stokes problemi için sunduğu 166 sayfalık çözümün iddia edildiği gibi İspanyol matematikçilerin yaklaşımını izlemediğini belirtiyor."
 category: bilim
 date: 2026-10-17T09:50:58.218Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple yapay zekâ tabanlı sağlık araçları için yeni bir araştırma başlattı"
+title: "Apple Yapay Zekâ Tabanlı Sağlık Araçları İçin Yeni Bir Araştırma Başlattı"
 description: "Apple, kullanıcıların yapay zekâ destekli sağlık araçlarını nasıl kullandığını incelemek üzere yeni bir araştırma ve uygulama duyurdu."
 category: bilim
 date: 2026-11-16T07:51:02.348Z

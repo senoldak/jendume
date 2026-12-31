@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "FoodMarble, sindirim sağlığını kişiselleştirmek için yapay zekâ yatırımı aldı"
+title: "FoodMarble, Sindirim Sağlığını Kişiselleştirmek İçin Yapay Zekâ Yatırımı Aldı"
 description: "Sindirim sağlığı girişimi FoodMarble, nefes testi cihazlarını ve yapay zekâ destekli analiz platformunu geliştirmek için 8,9 milyon dolar yatırım topladı."
 category: bilim
 date: 2026-12-01T15:51:08.780Z

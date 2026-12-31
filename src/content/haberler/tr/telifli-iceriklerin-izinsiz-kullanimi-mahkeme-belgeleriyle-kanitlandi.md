@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Telifli içeriklerin izinsiz kullanımı mahkeme belgeleriyle kanıtlandı"
+title: "Telifli İçeriklerin İzinsiz Kullanımı Mahkeme Belgeleriyle Kanıtlandı"
 description: "Microsoft ve OpenAI'a karşı açılan telif hakkı davasında ortaya çıkan şirket içi yazışmalar, yapay zekâ modellerini eğitmek için izinsiz veri kullanımının bilerek yapıldığını ortaya koydu."
 category: perspektif
 date: 2026-10-14T14:51:01.970Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic researcher predicts AI will make humans permanently unemployable"
+title: "Anthropic Researcher Predicts AI Will Make Humans Permanently Unemployable"
 description: "Anthropic safety researcher Tao Lin claims that AI will soon surpass human capabilities, leading to a global wave of permanent unemployment."
 category: perspektif
 date: 2026-11-19T17:50:54.109Z

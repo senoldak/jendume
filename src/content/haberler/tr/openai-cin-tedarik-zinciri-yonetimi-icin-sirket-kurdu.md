@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI Çin'de tedarik zinciri yönetimi için şirket kurdu"
+title: "OpenAI Çin'de Tedarik Zinciri Yönetimi İçin Şirket Kurdu"
 description: "OpenAI, donanım projelerini desteklemek amacıyla Şanghay'da yeni bir tedarik zinciri yönetim şirketi kurarak bölgedeki varlığını resmileştirdi."
 category: ekonomi
 date: 2026-12-11T13:50:51.998Z

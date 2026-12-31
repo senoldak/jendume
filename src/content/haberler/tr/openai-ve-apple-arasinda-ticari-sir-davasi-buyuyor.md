@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Apple arasında ticari sır davası büyüyor"
+title: "OpenAI ve Apple Arasında Ticari Sır Davası Büyüyor"
 description: "OpenAI, Apple'a karşı ticari sır hırsızlığı ve tedarikçilere baskı yapıldığı iddiasıyla karşı dava açtı."
 category: ekonomi
 date: 2026-11-27T19:50:59.677Z

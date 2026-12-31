@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic hisseleri kuantum şifreleme araştırması sonrası yükseldi"
+title: "Anthropic Hisseleri Kuantum Şifreleme Araştırması Sonrası Yükseldi"
 description: "Anthropic'in kuantum sonrası şifreleme standartlarının sınırlılıklarına dair yayımladığı makaleler piyasada yankı uyandırdı ve şirketin hisseleri değer kazandı."
 category: teknoloji
 date: 2026-12-01T15:51:08.780Z

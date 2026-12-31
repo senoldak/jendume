@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya parlamentosu yapay zekâ düzenlemeleri için kritik raporunu açıklıyor"
+title: "Avustralya Parlamentosu Yapay Zekâ Düzenlemeleri İçin Kritik Raporunu Açıklıyor"
 description: "Avustralya hükümeti, yapay zekâ teknolojilerinin enerji kullanımı, veri merkezleri ve telif hakları üzerindeki etkilerini düzenlemek için hazırlanan kapsamlı raporu kamuoyuna sunmaya hazırlanıyor."
 category: dunya
 date: 2026-11-22T15:50:51.019Z

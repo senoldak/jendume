@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI rolls out iMessage and RCS support for Dot agents"
+title: "OpenAI Rolls Out iMessage and RCS Support for Dot Agents"
 description: "OpenAI has introduced a new texting feature for its Dot AI agents, allowing US Pro users to interact via iMessage and RCS using text, photos, and voice memos."
 category: teknoloji
 date: 2026-10-28T19:51:35.120Z

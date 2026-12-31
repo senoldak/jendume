@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Into the Unknown benchmark exposes limitations of AI agents in autonomous scientific research"
+title: "Into the Unknown Benchmark Exposes Limitations of AI Agents in Autonomous Scientific Research"
 description: "A new benchmark developed by Carnegie Mellon University and US national labs tested nine AI agents on unsolved research questions, revealing that none met expert standards."
 category: bilim
 date: 2026-11-07T11:50:51.244Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft ve Alphabet altyapı engeline takıldı ~ Teknoloji Gündemi · 29 Ekim, öğle"
+title: "Microsoft ve Alphabet Altyapı Engeline Takıldı ~ Teknoloji Gündemi · 29 Ekim, Öğle"
 description: "Teknoloji devleri yapay zekâ altyapı yatırımlarında tedarik gecikmeleriyle karşılaşırken, AssemblyAI sesli asistanlar için yeni bir model tanıttı."
 category: ekonomi
 date: 2026-10-29T15:52:15.776Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin Ulusal Veri İdaresi, yapay zekâ token kullanımı için standartlar getiriyor"
+title: "Çin Ulusal Veri İdaresi, Yapay Zekâ Token Kullanımı İçin Standartlar Getiriyor"
 description: "Çin, yapay zekâ modellerinin temel birimi olan tokenların ölçülmesi ve fiyatlandırılması için yeni kalite standartları hazırlıyor."
 category: ekonomi
 date: 2026-11-21T15:50:54.464Z

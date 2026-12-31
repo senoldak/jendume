@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kişisel yapay zekâ cihazı Bee serisine iki yeni model eklendi"
+title: "Kişisel Yapay Zekâ Cihazı Bee Serisine İki Yeni Model Eklendi"
 description: "Günlük konuşmaları not edip özetleyen giyilebilir yapay zekâ cihazlarının yeni modelleri Bee Frontier ve Bee Eclipse tanıtıldı."
 category: teknoloji
 date: 2026-10-15T12:50:59.336Z

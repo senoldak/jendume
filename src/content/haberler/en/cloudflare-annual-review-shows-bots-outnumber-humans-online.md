@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare annual review shows bots outnumber humans online"
+title: "Cloudflare Annual Review Shows Bots Outnumber Humans Online"
 description: "Cloudflare annual review shows bots account for roughly three in five web requests as AI training scrapers surge."
 category: teknoloji
 date: 2026-12-16T15:50:55.660Z

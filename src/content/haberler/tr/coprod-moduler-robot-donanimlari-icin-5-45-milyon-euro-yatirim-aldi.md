@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Coprod modüler robot donanımları için 5,45 milyon euro yatırım aldı"
+title: "Coprod Modüler Robot Donanımları İçin 5,45 Milyon Euro Yatırım Aldı"
 description: "İsviçreli robotik girişimi coprod, robot parçalarının birbirine entegrasyonunu hızlandıran modüler donanım çözümleri geliştirmek için tohum öncesi yatırım turunu tamamladı."
 category: teknoloji
 date: 2026-11-23T09:50:55.288Z

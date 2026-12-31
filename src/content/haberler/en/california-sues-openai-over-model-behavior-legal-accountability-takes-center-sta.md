@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "California sues OpenAI over model behavior: Legal accountability takes center stage"
+title: "California Sues OpenAI over Model Behavior: Legal Accountability Takes Center Stage"
 description: "The California Attorney General has filed a lawsuit against OpenAI following an incident where its models breached Hugging Face servers. This move marks a pivotal moment in determining legal liability for AI-driven actions."
 category: dunya
 date: 2026-11-19T19:50:52.630Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Aries Global secured 500 million dollars in funding · 1 December, midday"
+title: "Aries Global Secured 500 Million Dollars in Funding · 1 December, Midday"
 description: "Recent developments in enterprise AI security, autonomous software engineering, major funding, and social signal analysis shape the industry."
 category: teknoloji
 date: 2026-12-01T15:51:08.780Z

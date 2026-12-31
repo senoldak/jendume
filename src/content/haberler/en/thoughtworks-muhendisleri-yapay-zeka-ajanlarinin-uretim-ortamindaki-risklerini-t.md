@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ThoughtWorks engineers highlight operational risks of AI agents in production"
+title: "ThoughtWorks Engineers Highlight Operational Risks of AI Agents in Production"
 description: "Senior engineering practitioners discussed the real-world operational challenges, silent failures, and security risks of deploying agentic AI systems."
 category: teknoloji
 date: 2026-10-16T23:20:56.430Z

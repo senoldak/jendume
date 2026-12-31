@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yeni ses modelleri Gemini 4 Live ve Gemini 4 Live Translate'i duyurdu"
+title: "Google Yeni Ses Modelleri Gemini 4 Live ve Gemini 4 Live Translate'i Duyurdu"
 description: "Google, eski sürümlerine göre çok daha hızlı yanıt veren Gemini 4 Live ve gerçek zamanlı çeviri sunan Gemini 4 Live Translate modellerini tanıttı."
 category: yapay-zeka
 date: 2026-12-02T19:50:58.025Z

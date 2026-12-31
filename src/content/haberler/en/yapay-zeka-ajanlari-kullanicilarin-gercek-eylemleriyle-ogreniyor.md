@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI agents learn directly from real user actions in products"
+title: "AI Agents Learn Directly from Real User Actions in Products"
 description: "CopilotKit has launched CLiF in early access, a platform that enables AI agents to learn continually from user interactions and product trajectories."
 category: yapay-zeka
 date: 2026-10-15T16:51:04.644Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI surveillance software in workplaces increases pressure on employees"
+title: "AI Surveillance Software in Workplaces Increases Pressure on Employees"
 description: "AI-powered monitoring systems are tracking minute-by-minute employee activities in workplaces, raising concerns over intense stress and burnout."
 category: perspektif
 date: 2026-10-15T06:50:52.295Z

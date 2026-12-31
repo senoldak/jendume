@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Intuit, yapay zekâ çağında muhasebe eğitimini yeniden şekillendiriyor"
+title: "Intuit, Yapay Zekâ Çağında Muhasebe Eğitimini Yeniden Şekillendiriyor"
 description: "Yapay zekâ rutin muhasebe işlerini devralırken, Intuit yeni mezunları müşteri danışmanlığına hazırlamak için Accounting Futures programını başlattı."
 category: ekonomi
 date: 2026-10-28T07:51:31.580Z

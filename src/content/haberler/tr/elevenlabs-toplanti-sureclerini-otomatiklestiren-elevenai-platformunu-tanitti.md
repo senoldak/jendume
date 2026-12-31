@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ElevenLabs, toplantı süreçlerini otomatikleştiren ElevenAI platformunu tanıttı"
+title: "ElevenLabs, Toplantı Süreçlerini Otomatikleştiren ElevenAI Platformunu Tanıttı"
 description: "Ses teknolojileri şirketi ElevenLabs, toplantı notlarını, sesli dikteyi ve yapay zekâ ajanlarını tek bir platformda birleştiren yeni uygulaması ElevenAI'ı duyurdu."
 category: yapay-zeka
 date: 2026-11-16T13:50:53.047Z

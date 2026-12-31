@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft canlı video ve konuşmaları eş zamanlı değiştiren patent aldı"
+title: "Microsoft Canlı Video ve Konuşmaları Eş Zamanlı Değiştiren Patent Aldı"
 description: "Microsoft, canlı video yayınlarında konuşmacıların sözlerini ve yüz ifadelerini yapay zekâ ile eş zamanlı olarak değiştirebilecek bir patent başvurusunda bulundu."
 category: teknoloji
 date: 2026-11-01T17:50:58.361Z

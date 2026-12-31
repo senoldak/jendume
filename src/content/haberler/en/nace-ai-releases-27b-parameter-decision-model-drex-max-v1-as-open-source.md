@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nace AI releases 27B parameter decision model Drex Max v1 as open source"
+title: "Nace AI Releases 27B Parameter Decision Model Drex Max v1 as Open Source"
 description: "Nace AI has released Drex Max v1, a new decision model capable of running on local hardware to manage complex decision-making processes."
 category: teknoloji
 date: 2026-11-01T09:51:00.812Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Michigan cezaevleri mahkûm riskini hesaplamak için yapay zekâ kullanacak"
+title: "Michigan Cezaevleri Mahkûm Riskini Hesaplamak İçin Yapay Zekâ Kullanacak"
 description: "Michigan Islah Departmanı, mahkûmların güvenlik sınıflandırmasını belirlemek üzere kâr amacı gütmeyen teknoloji şirketi Recidiviz'in yapay zekâ yazılımını devreye sokmaya hazırlanıyor."
 category: perspektif
 date: 2026-11-01T19:51:02.737Z

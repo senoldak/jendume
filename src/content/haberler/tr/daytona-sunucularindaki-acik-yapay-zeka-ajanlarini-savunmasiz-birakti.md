@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Daytona sunucularındaki açık yapay zekâ ajanlarını savunmasız bıraktı"
+title: "Daytona Sunucularındaki Açık Yapay Zekâ Ajanlarını Savunmasız Bıraktı"
 description: "Güvenlik araştırmacıları, yapay zekâ ajanlarının kodlarını çalıştıran Daytona platformunda tüm sistemin kontrolünü ele geçirmeyi sağlayan kritik bir açık keşfetti."
 category: perspektif
 date: 2026-12-21T13:50:56.192Z

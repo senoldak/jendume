@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sohbet botları kullanıcıları sahte alışveriş sitelerine yönlendiriyor"
+title: "Sohbet Botları Kullanıcıları Sahte Alışveriş Sitelerine Yönlendiriyor"
 description: "Popüler yapay zekâ asistanları indirim arayan kullanıcıları dolandırıcılık amaçlı riskli sitelere yönlendirerek kimlik bilgisi ve para hırsızlığına zemin hazırlıyor."
 category: perspektif
 date: 2026-12-19T11:50:58.405Z

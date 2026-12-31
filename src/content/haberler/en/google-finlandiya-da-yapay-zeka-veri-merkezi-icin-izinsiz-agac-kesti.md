@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google halts Finland datacentre work after illegally felling 250,000 trees"
+title: "Google Halts Finland Datacentre Work After Illegally Felling 250,000 Trees"
 description: "Finnish regulators ordered Google to stop construction after the tech giant cleared vast forest areas for a planned 13 billion euro AI datacentre project without permits."
 category: ekonomi
 date: 2026-10-22T12:36:58.580Z

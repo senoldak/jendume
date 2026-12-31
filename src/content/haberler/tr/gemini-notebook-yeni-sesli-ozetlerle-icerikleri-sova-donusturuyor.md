@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini Notebook yeni sesli özetlerle içerikleri şova dönüştürüyor"
+title: "Gemini Notebook Yeni Sesli Özetlerle İçerikleri Şova Dönüştürüyor"
 description: "Google, Gemini Notebook platformuna eklediği yeni özellikle kullanıcıların notlarını müzik ve ses efektleriyle desteklenen birer radyo programına dönüştürüyor."
 category: yapay-zeka
 date: 2026-12-16T21:50:56.795Z

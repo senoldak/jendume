@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX Starmind veri merkezi için devasa yakıt hücresi sistemi planlıyor"
+title: "SpaceX Starmind Veri Merkezi İçin Devasa Yakıt Hücresi Sistemi Planlıyor"
 description: "SpaceX, Teksas'taki Starmind yapay zekâ veri merkezine güç sağlamak amacıyla 4,3 gigavatlık Bloom Energy yakıt hücresi kurulumu için hava izni başvurusunda bulundu."
 category: teknoloji
 date: 2026-12-01T21:50:52.612Z

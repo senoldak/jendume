@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Itaú launches new conversational AI platform for its nearly 70 million customers"
+title: "Itaú Launches New Conversational AI Platform for Its Nearly 70 Million Customers"
 description: "Brazilian bank Itaú has introduced its ia.i conversational platform and IARA governance system to deliver personalized financial guidance and streamline operations for millions of customers."
 category: ekonomi
 date: 2026-10-17T03:50:54.401Z

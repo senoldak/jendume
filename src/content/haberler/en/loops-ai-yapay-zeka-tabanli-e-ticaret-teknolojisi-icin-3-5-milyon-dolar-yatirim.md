@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Loops AI secures 3.5 million dollars to expand its conversational commerce platform globally"
+title: "Loops AI Secures 3.5 Million Dollars to Expand Its Conversational Commerce Platform Globally"
 description: "Turkish AI startup Loops AI has raised 3.5 million dollars to scale its conversational e-commerce technology internationally, starting with Japan."
 category: ekonomi
 date: 2026-10-17T09:50:58.218Z

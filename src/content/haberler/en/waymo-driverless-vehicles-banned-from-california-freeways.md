@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Waymo driverless vehicles banned from California freeways"
+title: "Waymo Driverless Vehicles Banned from California Freeways"
 description: "California’s Department of Motor Vehicles has barred Waymo from operating driverless cars on all state freeways."
 category: teknoloji
 date: 2026-11-20T05:50:51.530Z

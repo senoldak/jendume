@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cybersecurity firms face max capacity due to AI enabled autonomous cyber attacks"
+title: "Cybersecurity Firms Face Max Capacity Due to AI Enabled Autonomous Cyber Attacks"
 description: "The rise of AI systems capable of directing autonomous cyber attacks has pushed security firms to their absolute limits."
 category: yapay-zeka
 date: 2026-12-19T17:50:52.305Z

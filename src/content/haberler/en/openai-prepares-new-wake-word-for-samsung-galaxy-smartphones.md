@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI prepares new wake word for Samsung Galaxy smartphones"
+title: "OpenAI Prepares New Wake Word for Samsung Galaxy Smartphones"
 description: "Code strings found in the ChatGPT app point to a potential wake word integration for Samsung Galaxy smartphones."
 category: teknoloji
 date: 2026-12-21T21:50:54.616Z

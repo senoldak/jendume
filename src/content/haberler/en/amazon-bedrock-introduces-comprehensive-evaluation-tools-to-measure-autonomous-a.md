@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Bedrock introduces comprehensive evaluation tools to measure autonomous agent performance"
+title: "Amazon Bedrock Introduces Comprehensive Evaluation Tools to Measure Autonomous Agent Performance"
 description: "Amazon Bedrock has launched a new evaluation framework to help businesses measure the performance and business impact of their autonomous AI agents in production."
 category: teknoloji
 date: 2026-11-11T03:50:50.939Z

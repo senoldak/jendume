@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modelleri bankaların eski COBOL sistemlerini modern dillere taşıyor"
+title: "OpenAI Modelleri Bankaların Eski COBOL Sistemlerini Modern Dillere Taşıyor"
 description: "OpenAI, yapay zekâ modellerinin COBOL ve Fortran gibi eski programlama dillerini anlamada ve modern dillere dönüştürmede önemli ölçüde geliştiğini duyurdu."
 category: yapay-zeka
 date: 2026-10-20T13:50:57.703Z

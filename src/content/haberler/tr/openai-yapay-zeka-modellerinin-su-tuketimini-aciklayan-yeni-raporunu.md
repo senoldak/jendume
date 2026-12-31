@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yapay zekâ modellerinin su tüketimini açıklayan yeni raporunu yayımladı"
+title: "OpenAI Yapay Zekâ Modellerinin Su Tüketimini Açıklayan Yeni Raporunu Yayımladı"
 description: "OpenAI, yapay zekâ modellerinin su tüketimine ilişkin bugüne kadarki en detaylı verileri içeren yeni raporunu paylaştı."
 category: teknoloji
 date: 2026-12-12T19:50:52.580Z

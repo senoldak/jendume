@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI faces ChatGPT excerpt disclosures in Tumbler Ridge lawsuit"
+title: "OpenAI Faces ChatGPT Excerpt Disclosures in Tumbler Ridge Lawsuit"
 description: "An updated petition containing excerpts from ChatGPT conversations has been made public in a lawsuit following a school attack in Canada."
 category: perspektif
 date: 2026-12-10T07:50:51.561Z

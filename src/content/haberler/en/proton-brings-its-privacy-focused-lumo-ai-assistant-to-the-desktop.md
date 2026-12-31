@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Proton brings its privacy-focused Lumo AI assistant to the desktop"
+title: "Proton Brings Its Privacy-Focused Lumo AI Assistant to the Desktop"
 description: "Proton has launched its privacy-focused AI assistant, Lumo, as a desktop application for Windows, macOS, and Linux."
 category: yapay-zeka
 date: 2026-11-17T19:50:54.012Z

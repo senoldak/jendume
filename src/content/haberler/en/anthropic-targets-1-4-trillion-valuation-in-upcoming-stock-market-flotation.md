@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic targets $1.4 trillion valuation in upcoming stock market flotation"
+title: "Anthropic Targets $1.4 Trillion Valuation in Upcoming Stock Market Flotation"
 description: "Claude chatbot developer Anthropic is aiming for a valuation of up to $1.4 trillion in its IPO. The company adjusted its expectations amid investor concerns regarding the sustainability of the AI boom."
 category: ekonomi
 date: 2026-11-10T17:50:51.161Z

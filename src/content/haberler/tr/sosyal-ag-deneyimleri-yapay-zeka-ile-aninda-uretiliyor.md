@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sosyal ağ deneyimleri yapay zekâ ile anında üretiliyor"
+title: "Sosyal Ağ Deneyimleri Yapay Zekâ ile Anında Üretiliyor"
 description: "Bluesky, Attie adlı yapay zekâ destekli aracını genişleterek kullanıcıların oyun, anket ve web siteleri oluşturmasına olanak tanıyor."
 category: yapay-zeka
 date: 2026-10-15T20:51:00.086Z

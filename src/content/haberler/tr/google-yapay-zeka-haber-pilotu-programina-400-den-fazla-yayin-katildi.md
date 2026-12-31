@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ haber pilotu programına 400'den fazla yayın katıldı"
+title: "Google Yapay Zekâ Haber Pilotu Programına 400'den Fazla Yayın Katıldı"
 description: "Google'ın yapay zekâ özellikleri için içerik lisanslayan pilot programına yeni yayınlar dahil oldu."
 category: teknoloji
 date: 2026-10-17T19:50:54.767Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT Slides profesyonel sunumlar hazırlamak için kullanıma sunuldu"
+title: "ChatGPT Slides Profesyonel Sunumlar Hazırlamak İçin Kullanıma Sunuldu"
 description: "OpenAI, sohbet geçmişini ve dosyaları profesyonel sunumlara dönüştüren ChatGPT Slides özelliğini erişime açtı."
 category: teknoloji
 date: 2026-10-20T11:50:55.506Z

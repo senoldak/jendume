@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Databricks raises $4 billion to expand enterprise AI agent capabilities"
+title: "Databricks Raises $4 Billion to Expand Enterprise AI Agent Capabilities"
 description: "Data platform Databricks has closed a major funding round to accelerate the development of its enterprise AI agents and data context systems."
 category: ekonomi
 date: 2026-12-16T15:50:55.660Z

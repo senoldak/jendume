@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle yeni Autonomous AI Lakehouse platformunu duyurdu"
+title: "Oracle Yeni Autonomous AI Lakehouse Platformunu Duyurdu"
 description: "Oracle, yapay zekâ ajanlarının kurumsal verilere anında erişebilmesi için yeni lakehouse yaklaşımını tanıttı."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon rebrands Kindle Unlimited to Kindle+ with AI audiobooks"
+title: "Amazon Rebrands Kindle Unlimited to Kindle+ with AI Audiobooks"
 description: "Amazon has rebranded its Kindle Unlimited subscription to Kindle+, introducing AI-narrated audiobooks into its expanded reading catalog."
 category: teknoloji
 date: 2026-10-22T17:19:55.152Z

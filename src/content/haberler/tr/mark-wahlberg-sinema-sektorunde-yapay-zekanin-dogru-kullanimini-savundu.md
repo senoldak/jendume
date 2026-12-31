@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mark Wahlberg sinema sektöründe yapay zekânın doğru kullanımını savundu"
+title: "Mark Wahlberg Sinema Sektöründe Yapay Zekânın Doğru Kullanımını Savundu"
 description: "Oyuncu ve yönetmen Mark Wahlberg, yapay zekânın film yapımında hikâye anlatımının yerine geçmemesi gerektiğini, ancak stadyum gibi görsel arka planları zenginleştirmek için kullanılabileceğini belirtti."
 category: teknoloji
 date: 2026-10-16T14:50:56.066Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla ilk Cybercab aracını müşterisine teslim etti"
+title: "Tesla İlk Cybercab Aracını Müşterisine Teslim Etti"
 description: "Tesla, direksiyonu ve pedalları bulunmayan otonom aracı Cybercab'in ilk teslimatını Teksas'ta gerçekleştirdi."
 category: teknoloji
 date: 2026-12-23T19:50:58.513Z

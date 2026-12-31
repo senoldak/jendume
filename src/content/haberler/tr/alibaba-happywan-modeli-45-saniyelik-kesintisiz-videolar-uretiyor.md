@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba HappyWan modeli 45 saniyelik kesintisiz videolar üretiyor"
+title: "Alibaba HappyWan Modeli 45 Saniyelik Kesintisiz Videolar Üretiyor"
 description: "Alibaba'nın yeni modeli HappyWan, tek seferde 45 saniyeye kadar kesintisiz video üretimi ve gelişmiş düzenleme özellikleriyle dikkat çekiyor."
 category: yapay-zeka
 date: 2026-12-14T17:50:54.497Z

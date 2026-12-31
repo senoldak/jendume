@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dyania Health, Synapsis AI ile klinik verileri analiz ederek hasta bakımını iyileştiriyor"
+title: "Dyania Health, Synapsis AI ile Klinik Verileri Analiz Ederek Hasta Bakımını İyileştiriyor"
 description: "Klinik akıl yürütme motoru Synapsis AI, hastanelerdeki yıllara yayılan hasta kayıtlarını saniyeler içinde işleyerek doktorların üzerindeki idari yükü hafifletiyor."
 category: teknoloji
 date: 2026-11-13T13:50:53.011Z

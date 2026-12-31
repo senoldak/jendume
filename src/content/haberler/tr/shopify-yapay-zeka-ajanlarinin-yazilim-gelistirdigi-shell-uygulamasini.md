@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Shopify yapay zekâ ajanlarının yazılım geliştirdiği Shell uygulamasını tanıttı"
+title: "Shopify Yapay Zekâ Ajanlarının Yazılım Geliştirdiği Shell Uygulamasını Tanıttı"
 description: "Shopify, satıcıların özel uygulamalar ve otomasyonlar oluşturmasını sağlayan deneysel Shell uygulamasını kullanıma sundu."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

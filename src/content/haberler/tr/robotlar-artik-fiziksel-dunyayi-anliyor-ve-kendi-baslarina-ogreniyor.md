@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robotlar artık fiziksel dünyayı anlıyor ve kendi başlarına öğreniyor"
+title: "Robotlar Artık Fiziksel Dünyayı Anlıyor ve Kendi Başlarına Öğreniyor"
 description: "Yeni nesil fiziksel akıl yürütme modeli, robotların üç boyutlu mekanları anlamasını, kod üretmesini ve karmaşık fiziksel görevleri yerine getirmesini sağlıyor."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

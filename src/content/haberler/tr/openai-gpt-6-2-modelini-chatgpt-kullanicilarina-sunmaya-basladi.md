@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, GPT-6.2 modelini ChatGPT kullanıcılarına sunmaya başladı"
+title: "OpenAI, GPT-6.2 Modelini ChatGPT Kullanıcılarına Sunmaya Başladı"
 description: "OpenAI, GPT-6.2 Sol tabanlı yeni modeli ChatGPT sohbet sekmesinde kademeli olarak kullanıma açıyor."
 category: yapay-zeka
 date: 2026-11-24T05:50:52.582Z

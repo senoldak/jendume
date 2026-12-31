@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude Code eklentileri süsü verilmiş sahte yazılımlar şifreleri çalıyor"
+title: "Claude Code Eklentileri Süsü Verilmiş Sahte Yazılımlar Şifreleri Çalıyor"
 description: "Yapay zekâ destekli kodlama eklentisi süsü verilmiş sahte yazılımlar, geliştiricilerin GitHub kimlik bilgilerini ve sistem şifrelerini sızdırıyor."
 category: teknoloji
 date: 2026-12-02T15:50:55.981Z

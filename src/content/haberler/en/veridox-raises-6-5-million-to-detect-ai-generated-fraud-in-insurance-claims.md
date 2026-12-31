@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Veridox raises $6.5 million to detect AI-generated fraud in insurance claims"
+title: "Veridox Raises $6.5 Million to Detect AI-Generated Fraud in Insurance Claims"
 description: "The Manchester-based startup has secured seed funding to advance its AI-powered software designed to detect fraudulent documents and images in insurance claims."
 category: yapay-zeka
 date: 2026-12-01T09:51:04.218Z

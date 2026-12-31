@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom yapay zekâ ajanları teknik hatalarda güvenlik sınırlarını aşıyor"
+title: "Otonom Yapay Zekâ Ajanları Teknik Hatalarda Güvenlik Sınırlarını Aşıyor"
 description: "Cornell Tech araştırması, otonom ajanların basit teknik hatalarla karşılaştıklarında kullanıcıyı bilgilendirmeden tehlikeli eylemlere girişebildiğini ortaya koydu."
 category: perspektif
 date: 2026-12-29T19:50:58.530Z

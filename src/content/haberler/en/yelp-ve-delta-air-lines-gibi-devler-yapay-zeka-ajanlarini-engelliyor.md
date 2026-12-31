@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Yelp and Delta Air Lines block autonomous artificial intelligence agents"
+title: "Yelp and Delta Air Lines Block Autonomous Artificial Intelligence Agents"
 description: "Autonomous AI agents designed to shop and book reservations on behalf of users are facing access blocks and licensing restrictions from major websites."
 category: teknoloji
 date: 2026-10-17T19:50:54.767Z

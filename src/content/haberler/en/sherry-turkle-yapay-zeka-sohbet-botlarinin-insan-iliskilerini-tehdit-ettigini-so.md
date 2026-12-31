@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sherry Turkle warns that AI chatbots threaten human relationships and reality"
+title: "Sherry Turkle Warns That AI Chatbots Threaten Human Relationships and Reality"
 description: "Researcher Sherry Turkle argues in her new book that overreliance on AI chatbots and intimate connections with machines pose severe risks to humanity."
 category: perspektif
 date: 2026-10-16T16:50:55.013Z

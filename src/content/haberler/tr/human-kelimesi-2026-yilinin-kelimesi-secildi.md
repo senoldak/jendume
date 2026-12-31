@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Human kelimesi 2026 yılının kelimesi seçildi"
+title: "Human Kelimesi 2026 Yılının Kelimesi Seçildi"
 description: "Cambridge Sözlüğü, yapay zekânın yükselişiyle birlikte insan olmanın tanımının yeniden önem kazanması üzerine 2026 yılının kelimesini belirledi."
 category: perspektif
 date: 2026-11-18T09:50:52.538Z

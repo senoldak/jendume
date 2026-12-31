@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "istihdamin-sektor-kaymasi"
 uretim: yazi-isleri
-title: "According to ILO estimates, agriculture's share of world employment fell 17.1 points in 1991–2025"
+title: "According to ILO Estimates, Agriculture's Share of World Employment Fell 17.1 Points in 1991–2025"
 description: "The share of services rose 15.2 points and that of industry 1.9 points over the same period; the fall in agriculture's share was 4.02 points in 2010–2015 and 1.35 points in 2015–2020."
 category: ekonomi
 why_matters: "Where jobs are concentrated reflects a country's income level and the shape of its labor market. According to ILO modeled estimates, in 2025, agriculture accounted for 2.9% of employment in high-income countries and 59.4% in low-income countries."
@@ -24,7 +24,7 @@ Here a “share” means how many of every hundred workers are employed in a giv
 ![Share chart: More than half of the world’s workers are in services: Share: Agriculture: 25.8%, Industry: 23.7%, Services: 50.6%.](/grafik/istihdamin-sektor-kaymasi/graf-5.svg)
 *Distribution of employment by sector, world, in 2025, ILO modeled estimate, percent. Source: World Bank.*
 
-## In 1991, agriculture was the largest source of jobs
+## In 1991, Agriculture Was the Largest Source of Jobs
 
 Start with the baseline. In 1991, 42.8% of the world's workers were in agriculture, 35.4% in services and 21.8% in industry. The three shares add up to one hundred percent every year: when one rises, the other two must fall by the same amount in total.
 
@@ -32,7 +32,7 @@ This is how the World Bank draws the three sectors. Agriculture covers crop and 
 
 A single world figure averages very different regions. In the same year, 63.15% of workers in South Asia and 60.23% in Sub-Saharan Africa were in agriculture, while in North America the share was 2.99%. By income group, the share was 66.74% in low-income countries and 8.19% in high-income countries. The world average sits between these extremes and does not describe daily life in any single region.
 
-## Services have been ahead of agriculture since 2001
+## Services Have Been Ahead of Agriculture Since 2001
 
 Through the nineties the share of services rose gradually: it reached 38.0% in 1995 and 39.3% in 2000. Over the same years the share of agriculture went from 40.57% to 39.35%. In 1999, services were ahead, 39.58% against 39.50%; in 2000, agriculture was 0.06 points ahead of services, so the two shares were almost equal. In 2001, services moved ahead for good: 40.2% against 39.0%, a gap of 1.2 points, and since 2001, services have been ahead in every year.
 
@@ -41,7 +41,7 @@ After that the gap widened. In 2010, services stood at 44.6% and agriculture at 
 ![Dot chart: The services share of employment overtook agriculture and the gap widened: Services: 35.4% in 1991, 38.0% in 1995, 39.3% in 2000, 42.3% in 2005, 44.6% in 2010, 48.1% in 2015, 49.5% in 2020, 50.6% in 2025; Agriculture: 42.8% in 1991, 40.6% in 1995, 39.4% in 2000, 36.3% in 2005, 32.6% in 2010, 28.5% in 2015, 27.2% in 2020, 25.8% in 2025.](/grafik/istihdamin-sektor-kaymasi/graf-6.svg)
 *Share of total employment, world, ILO modeled estimate, percent. Source: World Bank.*
 
-## Five-year windows show an uneven pace
+## Five-Year Windows Show an Uneven Pace
 
 A single figure for the whole fall can mislead, because the shift did not follow a straight line. Splitting the fall in agriculture into five-year windows shows three periods.
 
@@ -61,7 +61,7 @@ During the first half of the nineties the fall was 2.25 points, and in the secon
 
 One detail in 2019–2020 sits inside this slowdown. In 2019, agriculture's share was 26.3%; in 2020, it rose to 27.2%, an increase of 0.9 points. In the same year, the share of services fell by 0.7 points. This coincides with the pandemic period (2020–2021); we cannot say from this series why it happened, only that two things occurred in the same year. In 2015–2019 the fall was 2.26 points, and in 2019–2025 only 0.52 points.
 
-## Where did the shift concentrate?
+## Where Did the Shift Concentrate?
 
 Regions and income groups are mixed inside the world average. Below we look at six World Bank regional aggregates; the results cover only these six regions. In all six regions the agricultural share fell over 1991–2025, but at very different speeds.
 
@@ -83,7 +83,7 @@ East Asia and Pacific saw the share fall from 52.79% to 21.65%. In South Asia it
 
 In East Asia and Pacific, the fall is smaller in each window than in the one before. In South Asia, the share rose by 0.2 points in 2015–2020 and then fell by 2.44 points. In Latin America and the Caribbean the share also rose in 2015–2020, by 0.78 points. In Europe and Central Asia the fall is slightly larger in each window: 0.78, 1.02 and 1.2 points. In North America the share is so low that the movements stay small. In Sub-Saharan Africa the 2020–2025 fall (2.79 points) is close to the 2010–2015 fall (2.75 points). In East Asia and Pacific and in South Asia, the 2020–2025 fall is less than half of the 2010–2015 fall. These series do not give the weight of each region in world employment, so we cannot separate how much of the slowdown in the world average comes from slower change inside regions and how much from changes in the weights of the regions.
 
-## How were the shares lost and gained spread across income groups?
+## How Were the Shares Lost and Gained Spread Across Income Groups?
 
 By income group there are three different stories. Over 1991–2025, agriculture's share fell from 49.82% to 19.84% in upper-middle-income countries, a fall of 29.98 points. In lower-middle-income countries it fell from 58.66% to 39.77%, a fall of 18.89 points. In low-income countries it fell from 66.74% to 59.37%, only 7.37 points. In high-income countries the starting point was already low: from 8.19% to 2.89%, a fall of 5.3 points. The fall is largest in the middle-income groups and smallest in the low-income and high-income groups.
 
@@ -103,13 +103,13 @@ How the shares changed hands differs from group to group.
 
 Across the two middle-income groups, both industry and services gained share: industry 7.3 and 6.6 points, services 11.6 and 23.4 points. In the high-income group agriculture was already small; there, industry's share fell by 9.6 points and services gained 14.9 points. In the low-income group, agriculture's share fell by 7.4 points and industry's by 1.7 points, while the share of services rose by 9.0 points. Behind the small 1.9-point rise in industry's world share lie movements in opposite directions across the groups. We do not offer reasons from these data; we only see that the pattern is not the same across groups.
 
-## Türkiye's value on this measure
+## Türkiye's Value on This Measure
 
 Türkiye's series comes from the same source. On this measure, Türkiye's value was 46.06% in 1991 and 14.22% in 2025, a fall of 31.84 points. The world value in 2025 was 25.76%. Over the same period the share of services in Türkiye rose from 31.13% to 58.49%, by 27.4 points, and the share of industry from 22.81% to 27.29%, by 4.5 points. In 2025, the share of services in Türkiye is 7.9 points above the world value and the share of industry 3.6 points above it; the share of agriculture is 11.5 points below.
 
 These numbers are not used here to rank countries, so Türkiye is not in the income-group chart either. The database's own notes say that missing observations are completed by a model, and that such completed observations should not be used for country comparisons or rankings. For that reason we set Türkiye's value only beside the world value and the income groups, on the same measure, and did not include any other single country.
 
-## A counter-reading: what a share cannot tell us
+## A Counter-Reading: What a Share Cannot Tell Us
 
 Agriculture's falling share does not mean the number of people in agriculture fell. If total employment grows fast, agriculture's share falls even when the number of workers stays constant or rises a little. The series in this article give shares, not head counts; so it is more accurate to say agriculture's share fell than that people left agriculture.
 
@@ -119,7 +119,7 @@ Third come definitions. The database notes that countries define and measure emp
 
 Fourth come the income groups. Which countries belong to which group depends on the World Bank's classification, and countries can move from one group to another over time. That movement may play a part in how the group figures read; we cannot separate it with these data.
 
-## How reliable are the model-based years?
+## How Reliable Are the Model-Based Years?
 
 The World Bank labels these series ILO modeled estimates, and that is not a detail. According to the database's notes, the series combines observations reported by countries with model-completed observations for countries that lack data; the aim is to capture regional and global trends with consistent country coverage. The same notes say that the models are used for projections as well as for filling gaps, and that completed observations carry high uncertainty. The World Bank database was updated on 8 October 2026; the figures for the latest years may change in later releases.
 
@@ -127,7 +127,7 @@ From these series we cannot tell which years are observations and which are mode
 
 For this reason we do not read the slowdown of the last ten years as a certain break. The estimates show a slower exit from agriculture since 2015; whether that is lasting, or whether later revisions will change it, we cannot say from these data.
 
-## How we calculated
+## How We Calculated
 
 Our three series come from the World Bank database: employment in agriculture, in industry and in services as a share of total employment (SL.AGR.EMPL.ZS, SL.IND.EMPL.ZS, SL.SRV.EMPL.ZS). All three are compiled from ILO modeled estimates. The “World” and regional values are the World Bank's own weighted-average aggregates; the income groups follow the World Bank's classification.
 

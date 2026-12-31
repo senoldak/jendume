@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google researchers advance AI-assisted ultrasound for frontline maternal care"
+title: "Google Researchers Advance AI-Assisted Ultrasound for Frontline Maternal Care"
 description: "A new study demonstrates how AI-based ultrasound assessment enables non-specialist health workers to accurately determine gestational age in low-resource settings."
 category: bilim
 date: 2026-10-21T17:50:58.201Z

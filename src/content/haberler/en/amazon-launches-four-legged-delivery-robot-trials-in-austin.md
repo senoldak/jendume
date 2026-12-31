@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon launches four-legged delivery robot trials in Austin"
+title: "Amazon Launches Four-Legged Delivery Robot Trials in Austin"
 description: "Amazon started field tests with four-legged delivery robots developed by Rivr, a Swiss robotics firm acquired in March."
 category: teknoloji
 date: 2026-12-13T09:50:51.262Z

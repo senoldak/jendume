@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Canva opens its design tools to AI agents and developers"
+title: "Canva Opens Its Design Tools to AI Agents and Developers"
 description: "Canva has made its Model Context Protocol server broadly accessible and introduced new APIs, allowing design functionalities to operate within third-party software."
 category: teknoloji
 date: 2026-11-24T11:50:52.477Z

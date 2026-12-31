@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Linux Foundation araştırması yapay zekânın kod yazma süresini yarıya indirdiğini gösteriyor"
+title: "Linux Foundation Araştırması Yapay Zekânın Kod Yazma Süresini Yarıya İndirdiğini Gösteriyor"
 description: "Yapay zekâ araçları geliştiricilerin kod yazım süresini yarı yarıya düşürürken, açık kaynak projelerini yöneten ekiplerin inceleme yükünü belirgin biçimde artırıyor."
 category: teknoloji
 date: 2026-10-22T13:51:02.891Z

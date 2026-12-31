@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Shield, BT hizmetlerinde GPT-6 Astra tabanlı otonom ajanları kullanıma sundu"
+title: "Shield, BT Hizmetlerinde GPT-6 Astra Tabanlı Otonom Ajanları Kullanıma Sundu"
 description: "Shield, BT hizmet sağlayıcıları için geliştirdiği Forge platformunda OpenAI'ın GPT-6 Astra modelini kullanarak eski web portallarındaki iş süreçlerini otonom hâle getirdi."
 category: teknoloji
 date: 2026-11-14T03:50:52.888Z

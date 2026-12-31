@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Neel Nanda güvenlik endişeleriyle Google DeepMind'dan ayrıldı"
+title: "Neel Nanda Güvenlik Endişeleriyle Google DeepMind'dan Ayrıldı"
 description: "Google DeepMind araştırmacısı Neel Nanda, yapay zekâ geliştirme hızının güvenlik önlemlerinin önüne geçtiğini belirterek görevinden ayrıldı."
 category: perspektif
 date: 2026-12-21T19:50:59.825Z

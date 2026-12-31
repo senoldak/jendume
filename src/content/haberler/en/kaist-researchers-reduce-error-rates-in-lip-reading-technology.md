@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "KAIST researchers reduce error rates in lip-reading technology"
+title: "KAIST Researchers Reduce Error Rates in Lip-Reading Technology"
 description: "A newly developed diffusion-based model significantly decreases error rates while analyzing lip movements in videos."
 category: bilim
 date: 2026-11-29T17:50:54.910Z

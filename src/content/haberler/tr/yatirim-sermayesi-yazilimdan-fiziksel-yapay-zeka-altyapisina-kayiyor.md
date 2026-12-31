@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yatırım sermayesi yazılımdan fiziksel yapay zekâ altyapısına kayıyor"
+title: "Yatırım Sermayesi Yazılımdan Fiziksel Yapay Zekâ Altyapısına Kayıyor"
 description: "Kasım ayının ilk iş gününde açıklanan yatırım turları, sermayenin yapay zekânın uydu, robot ve veri merkezi gibi fiziksel altyapılarına yöneldiğini ortaya koydu."
 category: ekonomi
 date: 2026-11-03T09:50:57.338Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Runlayer yeni yatırım turunda 90 milyon dolar topladı"
+title: "Runlayer Yeni Yatırım Turunda 90 Milyon Dolar Topladı"
 description: "Kurumsal yapay zekâ güvenliği şirketi Runlayer, B serisi yatırım turunda 90 milyon dolar alarak değerlemesini 850 milyon dolara yükseltti."
 category: ekonomi
 date: 2026-12-11T11:51:00.938Z

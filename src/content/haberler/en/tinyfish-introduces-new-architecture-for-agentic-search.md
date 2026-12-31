@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TinyFish introduces new architecture for agentic search"
+title: "TinyFish Introduces New Architecture for Agentic Search"
 description: "TinyFish has published a new technical guide and search architecture to help AI search agents overcome reliability and cost challenges in production."
 category: teknoloji
 date: 2026-10-23T09:50:57.526Z

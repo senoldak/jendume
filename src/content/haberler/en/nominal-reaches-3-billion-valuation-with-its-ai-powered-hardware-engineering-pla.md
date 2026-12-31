@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nominal reaches $3 billion valuation with its AI-powered hardware engineering platform"
+title: "Nominal Reaches $3 Billion Valuation with Its AI-Powered Hardware Engineering Platform"
 description: "Nominal, which provides AI-powered analysis for hardware engineering, has tripled its valuation to $3 billion in a new funding round."
 category: ekonomi
 date: 2026-11-09T19:50:52.824Z

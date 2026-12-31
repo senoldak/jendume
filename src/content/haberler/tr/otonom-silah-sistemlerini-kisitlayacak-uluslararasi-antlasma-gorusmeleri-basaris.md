@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom silah sistemlerini kısıtlayacak uluslararası antlaşma görüşmeleri başarısız oldu"
+title: "Otonom Silah Sistemlerini Kısıtlayacak Uluslararası Antlaşma Görüşmeleri Başarısız Oldu"
 description: "Cenevre'de düzenlenen BM konferansında, yapay zekâ destekli otonom silahların kullanımını kısıtlayacak yasal bağlayıcılığa sahip bir çerçeve oluşturma çabaları engellendi."
 category: dunya
 date: 2026-11-21T13:50:50.702Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CLARA software accelerates bioreactor simulations by 10,000 times"
+title: "CLARA Software Accelerates Bioreactor Simulations by 10,000 Times"
 description: "Researchers at Graz University of Technology have developed CLARA, an AI-powered tool that simulates industrial bioreactor processes up to 10,000 times faster."
 category: bilim
 date: 2026-11-11T17:50:49.675Z

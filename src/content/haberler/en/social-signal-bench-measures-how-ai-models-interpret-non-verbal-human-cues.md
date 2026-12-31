@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Social Signal Bench measures how AI models interpret non-verbal human cues"
+title: "Social Signal Bench Measures How AI Models Interpret Non-Verbal Human Cues"
 description: "Interhuman AI's new benchmark tool evaluates how well multimodal AI models interpret non-verbal signals in audio and video, moving beyond simple transcripts."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

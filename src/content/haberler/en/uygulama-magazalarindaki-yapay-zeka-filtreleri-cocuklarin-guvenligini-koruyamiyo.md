@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Parental controls fail to block AI nudity apps from teens"
+title: "Parental Controls Fail to Block AI Nudity Apps from Teens"
 description: "A new report by the Tech Transparency Project reveals that parental controls on Apple and Google app stores fail to prevent minors from accessing AI-powered nonconsensual content apps."
 category: perspektif
 date: 2026-10-19T11:50:54.213Z

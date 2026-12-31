@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Neura prepares humanoid robots for the physical world at a Munich facility"
+title: "Neura Prepares Humanoid Robots for the Physical World at a Munich Facility"
 description: "German robotics startup Neura is training humanoid robots at a dedicated Munich facility to help them navigate the physical world."
 category: teknoloji
 date: 2026-10-31T15:52:17.400Z

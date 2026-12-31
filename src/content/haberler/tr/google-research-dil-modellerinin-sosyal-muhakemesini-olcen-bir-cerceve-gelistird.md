@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Research, dil modellerinin sosyal muhakemesini ölçen bir çerçeve geliştirdi"
+title: "Google Research, Dil Modellerinin Sosyal Muhakemesini Ölçen Bir Çerçeve Geliştirdi"
 description: "Google Research, yapay zekâ asistanlarının kullanıcıların öznel anlatımlarından sosyal durumları ve gizli niyetleri ne kadar iyi anlayabildiğini ölçen yeni bir değerlendirme çerçevesi tanıttı."
 category: yapay-zeka
 date: 2026-11-25T19:50:51.179Z

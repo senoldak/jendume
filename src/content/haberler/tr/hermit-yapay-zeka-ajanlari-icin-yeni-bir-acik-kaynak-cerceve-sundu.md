@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hermit, yapay zekâ ajanları için yeni bir açık kaynak çerçeve sundu"
+title: "Hermit, Yapay Zekâ Ajanları İçin Yeni Bir Açık Kaynak Çerçeve Sundu"
 description: "Infini-AI-Lab, yapay zekâ ajanlarının modellerini değiştirmeden yeni görevlere uyarlanmasını sağlayan açık kaynaklı Hermit çerçevesini yayımladı."
 category: yapay-zeka
 date: 2026-10-29T09:51:34.726Z

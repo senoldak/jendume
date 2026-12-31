@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DesignVerse research examines how AI coding agents utilize internal company code"
+title: "DesignVerse Research Examines How AI Coding Agents Utilize Internal Company Code"
 description: "A new report from enterprise AI startup DesignVerse reveals that coding agents lacking company context frequently invent components instead of using approved internal code."
 category: teknoloji
 date: 2026-11-24T05:50:52.582Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere Kraliyet Hava Kuvvetleri yapay zekâ destekli dronelar kullanacak"
+title: "İngiltere Kraliyet Hava Kuvvetleri Yapay Zekâ Destekli Dronelar Kullanacak"
 description: "İngiltere Kraliyet Hava Kuvvetleri, insanlı uçakların yanında yapay zekâ destekli droneların kullanılacağı yeni bir strateji açıkladı."
 category: dunya
 date: 2026-10-26T19:51:00.942Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SafeWorld and Nvidia launch safety benchmark for AI-powered robots"
+title: "SafeWorld and Nvidia Launch Safety Benchmark for AI-Powered Robots"
 description: "SafeWorld and Nvidia have introduced a new safety benchmark that allows robots to be tested in virtual environments before interacting with humans."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

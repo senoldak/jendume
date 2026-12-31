@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yelp ve Delta Air Lines gibi devler yapay zekâ ajanlarını engelliyor"
+title: "Yelp ve Delta Air Lines Gibi Devler Yapay Zekâ Ajanlarını Engelliyor"
 description: "Kullanıcılar adına işlem yapmayı vadeden yapay zekâ ajanları, perakende, seyahat ve finans sitelerinin güvenlik ve lisans engelleriyle karşılaşıyor."
 category: teknoloji
 date: 2026-10-17T19:50:54.767Z

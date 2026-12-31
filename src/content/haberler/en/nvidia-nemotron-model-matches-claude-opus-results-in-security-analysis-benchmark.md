@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA Nemotron model matches Claude Opus results in security analysis benchmark"
+title: "NVIDIA Nemotron Model Matches Claude Opus Results in Security Analysis Benchmark"
 description: "A benchmark by Lava Security shows that open models can deliver comparable results to hosted models in security analysis workloads."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

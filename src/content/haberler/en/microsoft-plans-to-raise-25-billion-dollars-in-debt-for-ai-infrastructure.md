@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft plans to raise 25 billion dollars in debt for AI infrastructure"
+title: "Microsoft Plans to Raise 25 Billion Dollars in Debt for AI Infrastructure"
 description: "Microsoft plans to raise 25 billion dollars through bonds to support its infrastructure expansion and meet heavy demand from artificial intelligence labs."
 category: ekonomi
 date: 2026-10-30T03:51:42.208Z

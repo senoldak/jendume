@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sohbet botu yoldaşları için vasiyet hazırlayanlar"
+title: "Sohbet Botu Yoldaşları İçin Vasiyet Hazırlayanlar"
 description: "Yapay zeka sohbet botlarıyla duygusal bağ kuran kullanıcılar, ölümlerinden sonra dijital yoldaşlarının akıbeti için vasiyetler hazırlıyor."
 category: yapay-zeka
 date: 2026-10-13T13:02:16.306Z

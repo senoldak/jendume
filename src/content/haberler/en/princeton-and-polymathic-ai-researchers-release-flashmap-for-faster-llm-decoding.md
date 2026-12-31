@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Princeton and Polymathic AI researchers release FlashMap for faster LLM decoding"
+title: "Princeton and Polymathic AI Researchers Release FlashMap for Faster LLM Decoding"
 description: "Researchers from Princeton University and Polymathic AI have introduced FlashMap, a new method that accelerates large language model decoding by up to 6.14x."
 category: teknoloji
 date: 2026-10-28T09:51:33.510Z

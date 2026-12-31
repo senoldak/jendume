@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Frontier Model Forum bünyesine Nvidia ve SpaceX dahil oldu"
+title: "Frontier Model Forum Bünyesine Nvidia ve SpaceX Dahil Oldu"
 description: "Büyük teknoloji şirketlerinin güvenlik standartlarını belirlemek için kurduğu Frontier Model Forum, üye sayısını sekize çıkardı."
 category: dunya
 date: 2026-12-25T13:50:54.491Z

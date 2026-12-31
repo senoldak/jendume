@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Virginia and Oregon sue SpaceX over Grok's generation of non-consensual sexual imagery"
+title: "Virginia and Oregon Sue SpaceX over Grok's Generation of Non-Consensual Sexual Imagery"
 description: "The states of Virginia and Oregon have filed lawsuits against SpaceX, alleging that its AI model, Grok, facilitates the creation of non-consensual sexual imagery."
 category: dunya
 date: 2026-11-23T13:50:50.806Z

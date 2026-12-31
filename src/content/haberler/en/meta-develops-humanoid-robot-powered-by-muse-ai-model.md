@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta develops humanoid robot powered by Muse AI model"
+title: "Meta Develops Humanoid Robot Powered by Muse AI Model"
 description: "Leaked details reveal Meta's new humanoid robot designed to assist with household chores and mimic human facial expressions."
 category: teknoloji
 date: 2026-11-03T15:50:53.072Z

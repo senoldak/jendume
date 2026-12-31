@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Federal Yapay Zekâ Düzenleyicisi tasarısı modeller için lisans şartı getiriyor"
+title: "Federal Yapay Zekâ Düzenleyicisi Tasarısı Modeller İçin Lisans Şartı Getiriyor"
 description: "ABD Temsilciler Meclisi'ne sunulan yeni tasarı, yapay zekâ modellerini denetlemek için gıda ve ilaç sektöründekine benzer bağımsız bir federal kurum kurulmasını öneriyor."
 category: teknoloji
 date: 2026-12-16T13:50:52.356Z

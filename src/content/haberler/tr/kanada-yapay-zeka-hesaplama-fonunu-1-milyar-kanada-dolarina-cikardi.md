@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kanada yapay zekâ hesaplama fonunu 1 milyar Kanada dolarına çıkardı"
+title: "Kanada Yapay Zekâ Hesaplama Fonunu 1 Milyar Kanada Dolarına Çıkardı"
 description: "Kanada hükümeti, yapay zekâ hesaplama fonuna 700 milyon Kanada doları ekleyerek toplam tutarı 1 milyar Kanada dolarına yükseltti."
 category: dunya
 date: 2026-11-26T21:50:49.901Z

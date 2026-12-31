@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic shares surge in Nasdaq debut to briefly hit two trillion dollar valuation"
+title: "Anthropic Shares Surge in Nasdaq Debut to Briefly Hit Two Trillion Dollar Valuation"
 description: "AI giant Anthropic made its historic Wall Street debut, raising a record amount and briefly touching a massive market valuation."
 category: ekonomi
 date: 2026-11-19T19:50:52.630Z

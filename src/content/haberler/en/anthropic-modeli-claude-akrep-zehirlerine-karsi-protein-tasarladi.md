@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic model Claude designs protein binders against scorpion stings"
+title: "Anthropic Model Claude Designs Protein Binders Against Scorpion Stings"
 description: "Anthropic researchers used the Claude AI model to independently design protein binders targeting deadly scorpion neurotoxins."
 category: bilim
 date: 2026-10-21T09:50:57.022Z

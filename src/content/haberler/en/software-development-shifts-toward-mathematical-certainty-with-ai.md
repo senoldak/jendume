@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Software development shifts toward mathematical certainty with AI verification"
+title: "Software Development Shifts Toward Mathematical Certainty with AI Verification"
 description: "AI models are automating formal verification, a process that mathematically proves code correctness and security."
 category: yapay-zeka
 date: 2026-12-16T17:50:57.300Z

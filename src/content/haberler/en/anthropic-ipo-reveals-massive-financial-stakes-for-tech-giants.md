@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic IPO reveals massive financial stakes for tech giants"
+title: "Anthropic IPO Reveals Massive Financial Stakes for Tech Giants"
 description: "Anthropic's IPO filing highlights its $965 billion valuation and the significant financial windfall awaiting major tech partners like Amazon and Google."
 category: ekonomi
 date: 2026-10-28T03:52:26.757Z

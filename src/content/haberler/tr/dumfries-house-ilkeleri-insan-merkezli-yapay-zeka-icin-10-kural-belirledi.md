@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dumfries House İlkeleri insan merkezli yapay zekâ için 10 kural belirledi"
+title: "Dumfries House İlkeleri İnsan Merkezli Yapay Zekâ İçin 10 Kural Belirledi"
 description: "Kral 3. Charles'ın Eylül ayındaki özel zirvesinin ardından hazırlanan 10 maddelik rehber, teknolojinin insan kontrolünde kalmasını ve adil kullanılmasını amaçlıyor."
 category: dunya
 date: 2026-12-04T13:51:00.051Z

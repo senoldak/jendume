@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Accenture integrates AI agents into recruitment and onboarding processes"
+title: "Accenture Integrates AI Agents into Recruitment and Onboarding Processes"
 description: "The company has begun using AI agents to accelerate recruitment and employee onboarding processes."
 category: yapay-zeka
 date: 2026-10-30T13:51:58.733Z

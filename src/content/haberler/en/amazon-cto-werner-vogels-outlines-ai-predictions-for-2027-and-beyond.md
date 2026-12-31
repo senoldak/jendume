@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon CTO Werner Vogels outlines AI predictions for 2027 and beyond"
+title: "Amazon CTO Werner Vogels Outlines AI Predictions for 2027 and Beyond"
 description: "Amazon Chief Technology Officer Werner Vogels shared his technology predictions for 2027 and beyond, discussing the growing human advantage and future AI infrastructure trends."
 category: teknoloji
 date: 2026-11-28T19:50:50.884Z

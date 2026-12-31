@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "china-s-and-india-s-shares-of-world-journal-articles-rose-over-2000-2023-the-us"
 uretim: yazi-isleri
-title: "Makale toplamında Çin ve Hindistan'ın payı 2000–2023 arasında arttı, ABD'nin ve Japonya'nın payı azaldı"
+title: "Makale Toplamında Çin ve Hindistan'ın Payı 2000–2023 Arasında Arttı, ABD'nin ve Japonya'nın Payı Azaldı"
 description: "Dünya Bankası'nın Ulusal Bilim Vakfı verisinden aktardığı seride toplam makale sayısı %205,5 arttı; ülkelerin payları ise çok farklı yönlerde hareket etti."
 category: bilim
 why_matters: "Bilimsel üretimin ülkelere dağılımı on üç ülkede yirmi üç yılda belirgin biçimde kaydı. Kaymanın büyüklüğünü ve ölçümün sınırlarını birlikte görmek, sıralama tablolarını doğru okumanın ön koşulu."
@@ -21,7 +21,7 @@ Bu yazıda tek bir soruya bakıyoruz: ülkelerin bu toplamdaki payı nasıl kayd
 
 Veri, Dünya Bankası'nın Dünya Kalkınma Göstergeleri tablosundaki bilimsel ve teknik dergi makaleleri serisinden geliyor. Seriyi Dünya Bankası üretmiyor; Amerika Birleşik Devletleri Ulusal Bilim Vakfı'nın (NSF) Bilim ve Mühendislik Göstergeleri çalışmasından alıyor. Dünya Bankası seriyi Creative Commons Atıf (CC BY) lisansıyla yayımlıyor.
 
-## Makale sayısı nasıl sayılıyor?
+## Makale Sayısı Nasıl Sayılıyor?
 
 NSF, makaleleri kendi izlediği bir bibliyografik veri tabanındaki kayıtlardan sayıyor. Sayıma bilimsel dergilerdeki ve bazı konferans bildirilerindeki makaleler giriyor. Alanlar NSF'nin kendi sınıflamasına göre belirleniyor: tarım bilimleri, biyoloji ve biyomedikal bilimler, kimya, bilgisayar bilimleri, mühendislik, yer bilimleri, sağlık bilimleri, malzeme bilimi, matematik ve istatistik, fizik, psikoloji ve sosyal bilimler bunların arasında.
 
@@ -29,7 +29,7 @@ Sayımın bir özelliği var: kesirli sayım. Bir makaleyi farklı ülkelerdeki 
 
 İki uyarı ilk baştan söylenmeli. NSF, veri tabanının sürekli güncellendiğini, her baskıda ise sabit bir kopyayla çalışıldığını bildiriyor; bu yüzden farklı baskılardaki tam sayıların karşılaştırılmasını önermiyor, eğilimlerin karşılaştırılabilir olduğunu söylüyor. NSF ayrıca 2000–2002 verilerinin eski baskılardan geldiğini ve 2003–2022 verisiyle tam karşılaştırılabilir olmayabileceğini yazıyor. Bu yazı 2000–2023 dönemini aldığı için ikinci uyarı bizi doğrudan ilgilendiriyor; karşı okuma bölümünde başlangıcı 2003 yılına alıp sonucu yeniden sınadık.
 
-## On üç ülkede pay nasıl kaydı?
+## On Üç Ülkede Pay Nasıl Kaydı?
 
 Yazı için on üç ülkelik bir liste derledik. Listede ABD, Çin, Hindistan, Almanya, Birleşik Krallık, Japonya, Fransa, İtalya, Güney Kore, Brezilya, Türkiye, Kanada ve Avustralya var. Bu liste dünyadaki bütün ülkelerin sıralaması değildir; dışarıda bıraktığımız ülkeler vardır. Aşağıdaki sıralar yalnız bu on üç ülke arasındaki sıralardır.
 
@@ -58,7 +58,7 @@ Yazı için on üç ülkelik bir liste derledik. Listede ABD, Çin, Hindistan, A
 
 Sıralara bakınca benzer bir resim görülüyor. 2000 yılında on üç ülke arasında ABD birinci, Japonya ikinci, Birleşik Krallık üçüncü, Almanya dördüncü, Çin beşinci, Fransa altıncı ve Hindistan onuncu sıradaydı. 2023 yılında Çin birinci, ABD ikinci, Hindistan üçüncü, Almanya dördüncü, Birleşik Krallık beşinci ve Japonya altıncı sırada. Çin'in sırası 2000 yılında beşinci, 2023 yılında birinci; Hindistan'ın sırası onuncu ve üçüncü; Japonya'nın sırası ikinci ve altıncı. Almanya'nın sırası iki yılda da dördüncü.
 
-## Çin ve ABD'nin makale sayıları yıllar içinde nasıl seyretti?
+## Çin ve ABD'nin Makale Sayıları Yıllar İçinde Nasıl Seyretti?
 
 Bu iki ülkenin yıllık serisine bakmak, değişimin ne zaman olduğunu gösteriyor. Çin'in sayısı 2005 yılında Japonya'nınkinden fazlaydı: 165.262'ye karşı 111.936. 2010 yılında Çin'in sayısı 307.848, ABD'ninki 407.406 idi. Çin'in sayısı 2015 yılında 401.136, 2020 yılında 671.731 oldu; ABD'ninki 2015 yılında 429.258, 2020 yılında 453.890 idi. 2000 yılında ABD'nin makale sayısı 306.473, Çin'inki 53.285 idi. Çin'in sayısının ABD'ninkine oranı 0,17'ydi. 2023 yılında Çin'in sayısı 932.712, ABD'ninki 430.843 oldu ve oran 2,16'ya çıktı.
 
@@ -69,7 +69,7 @@ Bu iki ülkenin yıllık serisine bakmak, değişimin ne zaman olduğunu göster
 
 Seride bir başka ayrıntı var. ABD'nin makale sayısı 2021 yılında 471.378 ile 2000–2023 arasındaki en yüksek değerine ulaştı; 2023 yılında 430.843 oldu, yani %8,6 azaldı. Aynı iki yılda Çin'in sayısı 756.203'ten 932.712'ye çıktı. Bu iki hareketin aynı dönemde görüldüğünü söylüyoruz; birinin ötekine ya da başka bir şeye bağlı olduğunu verinin kendisi göstermiyor.
 
-## Dünya toplamındaki artış nereden geldi?
+## Dünya Toplamındaki Artış Nereden Geldi?
 
 Dünya toplamı 2000–2023 arasında 2.200.329 makale arttı. Bu artışın 879.427'si Çin'e, 206.765'i Hindistan'a, 124.370'i ABD'ye atfediliyor. Başka bir deyişle artışın %40,0'ı Çin'den, %9,4'ü Hindistan'dan, %5,7'si ABD'den geliyor. Çin ve Hindistan 2023 yılında birlikte 1.160.886 makale yazdı; bu, dünya toplamının %35,5'i.
 
@@ -78,7 +78,7 @@ Dünya toplamı 2000–2023 arasında 2.200.329 makale arttı. Bu artışın 879
 
 Dünya toplamı her dönemde arttı: 2000–2010 arasında %78,3, 2010–2020 arasında %50,2, 2020–2023 arasında %14,1. Dönemlerin uzunluğu aynı değil; son dönem yalnız üç yılı kapsıyor. Artışın bu kadar yoğun olması, paylardaki kaymayı da açıklıyor. Toplam üç katından fazla büyüdü; bu orandan daha yavaş artan her ülkenin payı düştü. Pay bir oran olduğu için hem pay hem payda hareket ediyor: ABD'nin sayısı %40,6 arttı, ama dünya toplamı %205,5 arttığı için payı küçüldü.
 
-## Ortadaki ülkelerde ne oldu?
+## Ortadaki Ülkelerde Ne Oldu?
 
 ![Küçük çoklu grafik: Çin, Hindistan ve Türkiye'nin payı arttı; ABD'nin, Japonya'nın ve Almanya'nın payı azaldı: Çin: 2000 yılında %4,98, 2005 yılında %11,13, 2010 yılında %16,12, 2015 yılında %17,81, 2020 yılında %23,42, 2023 yılında %28,51; ABD: 2000 yılında %28,62, 2005 yılında %25,94, 2010 yılında %21,34, 2015 yılında %19,06, 2020 yılında %15,83, 2023 yılında %13,17; Hindistan: 2000 yılında %2,00, 2005 yılında %2,17, 2010 yılında %3,05, 2015 yılında %4,21, 2020 yılında %5,08, 2023 yılında %6,98; Japonya: 2000 yılında %9,02, 2005 yılında %7,54, 2010 yılında %5,61, 2015 yılında %4,47, 2020 yılında %3,50, 2023 yılında %2,95; Almanya: 2000 yılında %6,51, 2005 yılında %5,64, 2010 yılında %5,03, 2015 yılında %4,74, 2020 yılında %3,81, 2023 yılında %3,33; Türkiye: 2000 yılında %0,64, 2005 yılında %1,18, 2010 yılında %1,33, 2015 yılında %1,39, 2020 yılında %1,42, 2023 yılında %1,53.](/grafik/bilimsel-yayin-sira-degisimi/graf-4.svg)
 *Ülkenin makale sayısının dünya toplamına oranı, yüzde. Kaynak: World Bank.*
@@ -97,7 +97,7 @@ Türkiye'nin sayısı 6.815'ten 50.180'e çıktı; bu, 2000 yılı değerinin 7,
 
 Kanada, Fransa, İtalya, Brezilya ve Avustralya'da paylar 2023 yılında %1,7 ile %2,5 arasında. 2000 yılında bu beş ülkenin payları %1,2 ile %4,7 arasındaydı. Brezilya'nın payı arttı; Kanada, Fransa, İtalya ve Avustralya'nınki azaldı.
 
-## Aynı veri başka nasıl okunabilir?
+## Aynı Veri Başka Nasıl Okunabilir?
 
 Birinci karşı okuma, payla sayı arasındaki farktan geliyor. Payı azalan ülkelerin çoğunda sayı azalmadı. Almanya, Birleşik Krallık ve ABD'de makale sayısı 2000–2023 arasında arttı. Bir pay tablosu azalan bir şeyi gösterir gibi okunabilir; oysa burada sayı azalmadı, yalnız toplam daha hızlı büyüdü. Bu nedenle sayıyı ve payı yan yana veriyoruz.
 
@@ -105,7 +105,7 @@ Birinci karşı okuma, payla sayı arasındaki farktan geliyor. Payı azalan ül
 
 Üçüncü karşı okuma, sayımın kesirli olmasıyla ilgili. Birlikte yazılan makalelerin kredisi bölündüğü için, uluslararası ortak çalışması çok olan bir ülkenin sayısı, tam sayımda göreceğimizden küçük çıkabilir. Tam sayım serisi bu tabloda yok, bu yüzden iki yöntemin farkını ölçemiyoruz. Yalnız kesirli sayımın sonuçlarını aktarıyoruz.
 
-## Bu rakamlar neyi söylemiyor?
+## Bu Rakamlar Neyi Söylemiyor?
 
 Makale sayısı üretimin hacmini ölçer. Bir makalenin kalitesini, etkisini ya da özgünlüğünü ölçmez. İki ülke aynı sayıda makale yayımlamış olabilir; bunlar çok farklı biçimde kullanılmış olabilir. Bu veri bunu göstermiyor.
 
@@ -115,7 +115,7 @@ Veri nedenleri de anlatmıyor. Bir ülkenin payının neden arttığını ya da 
 
 Son olarak, Dünya Bankası, bu seri için toplama yönteminin boşlukları doldurulmuş toplam olduğunu bildiriyor. Biz yalnız tabloda yayımlanan değerleri kullandık, kendi tamamlamamızı yapmadık.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Her adımı tek tek açıyoruz. Bütün değerler Dünya Bankası'nın Dünya Kalkınma Göstergeleri API'sinden tek ülke ve tek yıl sorgusuyla çekildi.
 

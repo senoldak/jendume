@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yapay zekâ veri toplama planını askıya aldı"
+title: "Meta Yapay Zekâ Veri Toplama Planını Askıya Aldı"
 description: "Meta, yayıncıların itirazları ve Avrupa'daki hukuki baskılar nedeniyle internet sitelerini kapsayan yeni yapay zekâ veri toplama planını askıya aldı."
 category: dunya
 date: 2026-11-10T03:50:57.410Z

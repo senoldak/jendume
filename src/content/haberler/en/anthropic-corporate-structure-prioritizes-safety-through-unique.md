@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic corporate structure prioritizes safety through unique governance"
+title: "Anthropic Corporate Structure Prioritizes Safety Through Unique Governance"
 description: "Anthropic utilizes a unique governance structure, including a Long-Term Benefit Trust, to protect its safety mission against profit-driven pressures."
 category: perspektif
 date: 2026-12-10T19:50:54.121Z

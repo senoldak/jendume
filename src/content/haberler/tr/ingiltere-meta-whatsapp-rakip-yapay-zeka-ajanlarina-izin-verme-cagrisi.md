@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere'den Meta'ya WhatsApp'ta rakip yapay zekâ ajanlarına izin verme çağrısı"
+title: "İngiltere'den Meta'ya WhatsApp'ta Rakip Yapay Zekâ Ajanlarına İzin Verme Çağrısı"
 description: "İngiltere rekabet kurumu Meta'ya WhatsApp üzerinde rakip yapay zekâ ajanlarının engellenmemesi yönünde talimat verdi."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

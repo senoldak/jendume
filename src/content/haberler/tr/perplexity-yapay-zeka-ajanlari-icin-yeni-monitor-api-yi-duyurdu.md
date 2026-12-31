@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity, yapay zekâ ajanları için yeni Monitor API'yi duyurdu"
+title: "Perplexity, Yapay Zekâ Ajanları İçin Yeni Monitor API'yi Duyurdu"
 description: "Perplexity, webi sürekli tarayarak ajanları yalnızca önemli değişikliklerde uyandıran yeni Monitor API hizmetini kullanıma sundu."
 category: teknoloji
 date: 2026-11-22T15:50:51.019Z

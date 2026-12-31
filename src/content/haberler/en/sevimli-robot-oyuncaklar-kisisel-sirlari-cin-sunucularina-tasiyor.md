@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cute AI robot toys are quietly uploading secrets to Chinese servers"
+title: "Cute AI Robot Toys Are Quietly Uploading Secrets to Chinese Servers"
 description: "The AI-powered desktop companion Eiliko stores private user conversations on Chinese servers, raising serious cybersecurity and privacy concerns."
 category: perspektif
 date: 2026-10-15T12:50:59.336Z

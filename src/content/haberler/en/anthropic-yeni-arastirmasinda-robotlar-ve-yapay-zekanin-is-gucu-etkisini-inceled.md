@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic study shows robots and AI could handle 80 percent of work"
+title: "Anthropic Study Shows Robots and AI Could Handle 80 Percent of Work"
 description: "A new research study by Anthropic reveals that robots and AI models together could take on about 80 percent of the work done by American workers."
 category: ekonomi
 date: 2026-10-17T19:50:54.767Z

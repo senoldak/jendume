@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robots master tactile sensing and rapid learning"
+title: "Robots Master Tactile Sensing and Rapid Learning"
 description: "Two new advancements enable robots to perceive touch and learn complex tasks significantly faster."
 category: yapay-zeka
 date: 2026-11-24T19:50:52.484Z

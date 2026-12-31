@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS yapay zekâ ajanları için yeni altyapı araçlarını tanıttı"
+title: "AWS Yapay Zekâ Ajanları İçin Yeni Altyapı Araçlarını Tanıttı"
 description: "Amazon Web Services, Las Vegas'taki etkinlikte otonom yapay zekâ ajanlarını desteklemek üzere tasarlanan yeni donanım ve yazılım mimarisini duyurdu."
 category: teknoloji
 date: 2026-12-02T03:51:01.226Z

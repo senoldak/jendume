@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sunucu pazarı yapay zekâ yatırımlarıyla rekor seviyeye ulaştı"
+title: "Sunucu Pazarı Yapay Zekâ Yatırımlarıyla Rekor Seviyeye Ulaştı"
 description: "Küresel sunucu gelirleri, yapay zekâ altyapısına olan yoğun talep nedeniyle yılın üçüncü çeyreğinde 227,6 milyar dolara ulaşarak tarihi bir rekor kırdı."
 category: teknoloji
 date: 2026-12-16T17:50:57.300Z

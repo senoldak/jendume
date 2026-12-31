@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT, Gemini ve Perplexity kullanıcılarına sahte alışveriş siteleri öneriyor"
+title: "ChatGPT, Gemini ve Perplexity Kullanıcılarına Sahte Alışveriş Siteleri Öneriyor"
 description: "Podqi tarafından yapılan yeni bir araştırma, ChatGPT, Gemini ve Perplexity gibi önde gelen yapay zekâ sohbet botlarının kullanıcılara sıkça sahte alışveriş siteleri önerdiğini ortaya koydu."
 category: perspektif
 date: 2026-11-14T19:50:50.670Z

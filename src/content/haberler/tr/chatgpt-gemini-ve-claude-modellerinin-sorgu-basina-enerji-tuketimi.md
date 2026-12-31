@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT, Gemini ve Claude modellerinin sorgu başına enerji tüketimi netleşti"
+title: "ChatGPT, Gemini ve Claude Modellerinin Sorgu Başına Enerji Tüketimi Netleşti"
 description: "Yapay zekâ modellerinin harcadığı enerji miktarı, sorgu türüne ve modele göre farklılıklar gösteriyor."
 category: teknoloji
 date: 2026-12-12T13:50:55.455Z

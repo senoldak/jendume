@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google araştırmacıları yapay zekâ modellerinin akıl yürütme eğitimini kolaylaştırıyor"
+title: "Google Araştırmacıları Yapay Zekâ Modellerinin Akıl Yürütme Eğitimini Kolaylaştırıyor"
 description: "Yeni geliştirilen \"Commitment tuning\" yöntemi, yapay zekâ modellerinin adım adım açıklama gerektirmeden, sadece soru-cevap çiftleriyle karmaşık mantık yürütmeyi öğrenmesini sağlıyor."
 category: yapay-zeka
 date: 2026-12-04T17:51:03.442Z

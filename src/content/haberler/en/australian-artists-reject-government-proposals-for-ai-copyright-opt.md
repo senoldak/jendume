@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australian artists reject government proposals for AI copyright opt-out"
+title: "Australian Artists Reject Government Proposals for AI Copyright Opt-out"
 description: "Australia's arts sector has raised major concerns following a government briefing that outlined plans to reform copyright laws for artificial intelligence training."
 category: dunya
 date: 2026-12-30T15:50:58.643Z

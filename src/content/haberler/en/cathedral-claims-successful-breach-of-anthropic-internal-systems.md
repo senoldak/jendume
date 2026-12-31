@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cathedral claims successful breach of Anthropic internal systems"
+title: "Cathedral Claims Successful Breach of Anthropic Internal Systems"
 description: "Cybersecurity startup Cathedral reports it broke into Anthropic's internal data and messaging systems in less than twelve hours."
 category: teknoloji
 date: 2026-10-27T19:51:01.132Z

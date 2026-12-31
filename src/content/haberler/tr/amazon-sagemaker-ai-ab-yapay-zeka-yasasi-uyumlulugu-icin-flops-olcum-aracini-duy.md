@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon SageMaker AI, AB Yapay Zekâ Yasası uyumluluğu için FLOPs ölçüm aracını duyurdu"
+title: "Amazon SageMaker AI, AB Yapay Zekâ Yasası Uyumluluğu İçin FLOPs Ölçüm Aracını Duyurdu"
 description: "Amazon, büyük dil modellerini özelleştiren kurumların Avrupa Birliği Yapay Zekâ Yasası kurallarına uyum sağlamasını kolaylaştıran açık kaynaklı araç tanıttı."
 category: teknoloji
 date: 2026-11-30T19:50:52.133Z

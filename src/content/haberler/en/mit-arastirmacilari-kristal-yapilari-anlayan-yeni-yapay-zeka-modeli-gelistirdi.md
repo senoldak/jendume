@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers develop new AI model to understand crystal structures"
+title: "MIT Researchers Develop New AI Model to Understand Crystal Structures"
 description: "Massachusetts Institute of Technology scientists have created a multimodal AI model that combines three-dimensional atomic structures with natural language descriptions."
 category: bilim
 date: 2026-10-18T05:50:53.743Z

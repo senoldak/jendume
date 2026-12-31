@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPT-6.2 Astra and Sol models provide shorter and more direct answers"
+title: "GPT-6.2 Astra and Sol Models Provide Shorter and More Direct Answers"
 description: "OpenAI's new models Astra and Sol have shifted to a communication style that prioritizes speed and directness over detailed structure."
 category: yapay-zeka
 date: 2026-11-22T09:50:52.202Z

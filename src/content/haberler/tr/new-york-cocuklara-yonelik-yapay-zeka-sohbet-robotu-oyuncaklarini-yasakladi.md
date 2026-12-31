@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "New York, çocuklara yönelik yapay zekâ sohbet robotu oyuncaklarını yasakladı"
+title: "New York, Çocuklara Yönelik Yapay Zekâ Sohbet Robotu Oyuncaklarını Yasakladı"
 description: "New York eyaleti, çocuklarla internet üzerinden sohbet eden yapay zekâ destekli oyuncakların satışını beş yıl süreyle yasaklayan yeni bir yasa çıkardı."
 category: dunya
 date: 2026-11-26T07:50:49.479Z

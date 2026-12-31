@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chatbot companions are now being written into wills"
+title: "Chatbot Companions Are Now Being Written into Wills"
 description: "Users who form deep emotional bonds with AI chatbots are now making estate plans to ensure their digital companions live on after they die."
 category: yapay-zeka
 date: 2026-10-13T13:02:16.306Z

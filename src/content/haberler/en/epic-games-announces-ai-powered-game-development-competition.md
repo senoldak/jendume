@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Epic Games announces AI-powered game development competition"
+title: "Epic Games Announces AI-Powered Game Development Competition"
 description: "Epic Games has announced the Epic AI MegaJAM, challenging developers to build game prototypes using AI tools."
 category: teknoloji
 date: 2026-10-23T13:51:03.338Z

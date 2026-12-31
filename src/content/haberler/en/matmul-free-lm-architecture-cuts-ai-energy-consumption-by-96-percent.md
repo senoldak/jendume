@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MatMul-free LM architecture cuts AI energy consumption by 96 percent"
+title: "MatMul-Free LM Architecture Cuts AI Energy Consumption by 96 Percent"
 description: "Researchers have developed a new language model architecture that eliminates matrix multiplication, reducing energy consumption by over 96 percent."
 category: bilim
 date: 2026-12-21T11:50:56.615Z

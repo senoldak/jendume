@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yapay zekâ sistemi doktorlardan daha yüksek teşhis başarısı gösterdi"
+title: "Microsoft Yapay Zekâ Sistemi Doktorlardan Daha Yüksek Teşhis Başarısı Gösterdi"
 description: "Microsoft tarafından geliştirilen Diagnostic Orchestrator adlı yapay zekâ sistemi, tıbbi vaka testlerinde doktorlardan daha doğru teşhis koyarak dikkat çekti."
 category: bilim
 date: 2026-10-23T13:51:03.338Z

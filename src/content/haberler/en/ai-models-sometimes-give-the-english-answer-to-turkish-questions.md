@@ -5,7 +5,7 @@ lang: en
 esId: "yapay-zeka-turkce-sorulara-ingilizcenin-yaniti"
 kjede: {"runder":{"ceviri":1},"kontrollert":213,"hentet":0}
 uretim: yazi-isleri
-title: "AI models sometimes give the English answer to Turkish questions"
+title: "AI Models Sometimes Give the English Answer to Turkish Questions"
 description: "On facts whose correct answer depends on the language, the share of Turkish questions that get the English answer falls from 24.3% to 9.9% when the question names the language. The mix-up is most common with film titles."
 category: yapay-zeka
 why_matters: "A fluent Turkish answer does not show that the information in it belongs to Turkish. The preprint's appendix tables make that gap measurable by separating answers that come from English from other mistakes."
@@ -20,7 +20,7 @@ Ask a large language model in Turkish about a fact whose correct answer depends 
 
 The authors compare 14 models on a benchmark, a shared test that puts the same questions to every model. It pairs German, French, Hindi and Turkish each with English, with 66 facts per language. For 52 of the Turkish facts, the language itself determines the correct answer, as with film titles, proverbs and animal sounds. The remaining 14 are standards that vary from country to country, such as units of measurement and calendars. Every question was put to every model 3 times, and the resulting 96,768 answers were scored automatically. On 239 answers labelled by hand, the automatic scoring agreed with the human judgement 95.8% of the time.
 
-## Naming the language cuts confusion more than it adds correct answers
+## Naming the Language Cuts Confusion More than It Adds Correct Answers
 
 Each answer falls into one of three groups in the paper: the correct answer, the other language's answer, or another error that matches neither. Giving the other language's answer is called language confusion. If a film's Turkish title differs from its English one, for example, and the model answers a Turkish question with the English title, the answer goes into this group.
 
@@ -33,7 +33,7 @@ Language confusion drops by 14.4 points when Turkish is named, while correct ans
 
 Behind these averages, the models also differ from one another: on Turkish questions that do not name the language, the confusion share ranges from 14.7% to 32.7% depending on the model. Of the 14 models tested, 9 come from the same company, OpenAI, so its models weigh heavily in the average. The authors tested the effect of this too. They report that the patterns hold both when each vendor is given equal weight and when only models from the other companies are considered.
 
-## Confusion is most common with film titles
+## Confusion Is Most Common with Film Titles
 
 How often models confuse the languages depends on the type of question, to a degree that a single average does not show. When the language is not named, models give the English answer to 71.2% of Turkish film questions; for animal sounds, the share is only 1.2%.
 
@@ -56,19 +56,19 @@ False friends are words that look alike in two languages but differ in meaning. 
 
 A further calculation by the authors leaves out film titles, false friends and medical terms. In this set, made up only of animal sounds, localised names and proverbs, language confusion is 9.8%. The accuracy gap between Turkish and English questions still does not close: 60.4% of answers are correct in Turkish and 86.5% in English.
 
-## The authors say local knowledge is often there, but English is the default
+## The Authors Say Local Knowledge Is Often There, but English Is the Default
 
 According to the paper's authors, models often hold local knowledge but fall back on an English-centred answer unless they are steered. Across the four languages combined, 40.2% of the cases in which the English answer was given turn correct when the language is named, while 36.9% stay with the English answer.
 
 When the answer that is correct for Turkish is explicitly requested, accuracy is 63.6% for Turkish questions and 62.3% for English ones. When the answer that is correct for English is requested, the same rates are 82.4% and 91.3%. Even when the language of the question changes, models find it harder to produce the answer that belongs to Turkish.
 
-## Units of measurement and calendars reverse the direction
+## Units of Measurement and Calendars Reverse the Direction
 
 For standards that vary by country, English questions are scored against the US standard, a method that makes Turkish questions look better. Asked in Turkish, 75.3% of answers are correct and language confusion is 1.2%. When the same facts are asked about in English without naming a country or language, 28.1% of answers match the US standard and 38.1% match the answer expected for Turkish. The authors interpret this less as factual error than as a leaning towards international measures, such as giving Celsius instead of Fahrenheit.
 
 If an English question explicitly names the language or the US, the share of answers matching the US standard rises to 68.9%, and the share matching the answer expected for Turkish falls to 2.9%. On these facts, being explicit makes more difference to English questions than to Turkish ones, where accuracy stays almost the same at 75.5%.
 
-## What it shows, and what it does not
+## What It Shows, and What It Does Not
 
 Only facts whose answer varies by language or country were included in the benchmark. The shares reported here therefore cannot be read as the probability that a random Turkish question will be answered wrongly. What is measured also differs from [how artificial intelligence (AI) hallucination is measured](/en/news/ai-hallucination-what-it-is-and-how-researchers-measure-it/) and from [how token counts vary by language](/en/news/what-a-token-is-the-same-text-token-count-varies-by-language/); the question here is which of the two languages the model's answer is correct for.
 

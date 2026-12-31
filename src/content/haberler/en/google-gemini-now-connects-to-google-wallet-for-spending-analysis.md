@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Gemini now connects to Google Wallet for spending analysis"
+title: "Google Gemini Now Connects to Google Wallet for Spending Analysis"
 description: "Google has integrated Google Wallet with its Gemini chatbot, allowing users to analyze their spending habits and manage budgets through AI-driven insights."
 category: yapay-zeka
 date: 2026-11-13T19:50:51.882Z

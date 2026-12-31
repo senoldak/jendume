@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Iowa ve Ohio seçmenleri yapay zekâ yarışından önce güvenliği önemsiyor"
+title: "Iowa ve Ohio Seçmenleri Yapay Zekâ Yarışından Önce Güvenliği Önemsiyor"
 description: "Yeni bir kamuoyu araştırması, seçmenlerin küresel yapay zekâ yarışında lider olmaktan ziyade güvenlik önlemlerine odaklanılmasını istediğini gösteriyor."
 category: dunya
 date: 2026-10-30T13:51:58.733Z

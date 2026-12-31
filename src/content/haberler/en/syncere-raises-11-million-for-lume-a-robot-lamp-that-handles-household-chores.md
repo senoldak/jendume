@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Syncere raises $11 million for Lume, a robot lamp that handles household chores"
+title: "Syncere Raises $11 Million for Lume, a Robot Lamp That Handles Household Chores"
 description: "Palo Alto startup Syncere secures pre-seed funding to bring its multifunctional robot lamp, capable of folding laundry and tidying rooms, to market."
 category: teknoloji
 date: 2026-11-03T15:50:53.072Z

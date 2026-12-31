@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Internet and Technology Addicts Anonymous support group sees rise in chatbot users"
+title: "Internet and Technology Addicts Anonymous Support Group Sees Rise in Chatbot Users"
 description: "Users struggling with artificial intelligence chatbot addiction are turning to support groups to regain control of their daily lives and recover from compulsive digital habits."
 category: perspektif
 date: 2026-11-30T07:50:50.046Z

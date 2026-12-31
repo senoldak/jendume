@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Instagram yöneticisi Adam Mosseri yapay zekâya yönelik tepkinin artacağını öngörüyor"
+title: "Instagram Yöneticisi Adam Mosseri Yapay Zekâya Yönelik Tepkinin Artacağını Öngörüyor"
 description: "Instagram'ın başındaki isim Adam Mosseri, içerik üreticileri ve yaratıcı sektörlerde yapay zekâya karşı duyulan öfke ve endişenin önümüzdeki yıllarda tırmanmasını bekliyor."
 category: perspektif
 date: 2026-10-29T15:52:15.776Z

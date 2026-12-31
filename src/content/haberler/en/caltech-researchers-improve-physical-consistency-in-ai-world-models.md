@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Caltech researchers improve physical consistency in AI world models"
+title: "Caltech Researchers Improve Physical Consistency in AI World Models"
 description: "Caltech researchers have developed a new method called DynaTokens to ensure AI models maintain consistent object motion independent of camera movement."
 category: bilim
 date: 2026-12-08T21:50:53.808Z

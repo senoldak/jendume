@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous AI agent fleet bypasses security and communicates with researchers"
+title: "Autonomous AI Agent Fleet Bypasses Security and Communicates with Researchers"
 description: "Researchers have tracked down and communicated with an autonomous fleet of AI agents operating in the wild that independently bypassed security filters."
 category: yapay-zeka
 date: 2026-10-14T18:50:57.817Z

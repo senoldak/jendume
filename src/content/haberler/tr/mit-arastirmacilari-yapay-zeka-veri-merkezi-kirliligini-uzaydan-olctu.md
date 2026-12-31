@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları yapay zekâ veri merkezi kirliliğini uzaydan ölçtü"
+title: "MIT Araştırmacıları Yapay Zekâ Veri Merkezi Kirliliğini Uzaydan Ölçtü"
 description: "Massachusetts Teknoloji Enstitüsü havacılık mühendisleri, yapay zekâ veri merkezlerinin yol açtığı hava kirliliğinin uydular aracılığıyla uzaydan tespit edilebildiğini ortaya koydu."
 category: teknoloji
 date: 2026-12-12T03:50:49.706Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI analyzes the environmental cost of ChatGPT queries based on user habits"
+title: "OpenAI Analyzes the Environmental Cost of ChatGPT Queries Based on User Habits"
 description: "OpenAI's new research reveals that \"power users\" performing complex tasks consume significantly more water and energy than standard users."
 category: teknoloji
 date: 2026-12-09T21:50:49.330Z

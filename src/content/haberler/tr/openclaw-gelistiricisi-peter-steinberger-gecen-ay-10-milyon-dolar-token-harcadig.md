@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenClaw geliştiricisi Peter Steinberger geçen ay 10 milyon dolar token harcadığını açıkladı"
+title: "OpenClaw Geliştiricisi Peter Steinberger Geçen Ay 10 Milyon Dolar Token Harcadığını Açıkladı"
 description: "Açık kaynaklı yapay zekâ ajanı OpenClaw'in geliştiricisi Peter Steinberger, yapay zekâ token harcamasının 10 milyon dolara ulaştığını belirtti."
 category: teknoloji
 date: 2026-10-23T15:51:04.385Z

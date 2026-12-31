@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla Cybercab üretim hattı modüler yöntemle verimliliği artırmayı hedefliyor"
+title: "Tesla Cybercab Üretim Hattı Modüler Yöntemle Verimliliği Artırmayı Hedefliyor"
 description: "Tesla, otonom Cybercab modelinin üretiminde parçaların ayrı modüller halinde hazırlandığı \"unboxed\" yöntemini kullanarak süreci hızlandırıyor."
 category: teknoloji
 date: 2026-10-31T19:51:49.435Z

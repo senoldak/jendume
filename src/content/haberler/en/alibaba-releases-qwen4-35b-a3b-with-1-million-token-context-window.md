@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba releases Qwen4-35B-A3B with 1 million token context window"
+title: "Alibaba Releases Qwen4-35B-A3B with 1 Million Token Context Window"
 description: "Alibaba has launched Qwen4-35B-A3B, a highly efficient, open-weight AI model capable of processing text, images, and video."
 category: yapay-zeka
 date: 2026-12-04T11:50:51.576Z

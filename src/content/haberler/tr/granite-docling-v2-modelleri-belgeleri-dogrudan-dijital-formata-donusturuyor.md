@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Granite Docling V2 modelleri belgeleri doğrudan dijital formata dönüştürüyor"
+title: "Granite Docling V2 Modelleri Belgeleri Doğrudan Dijital Formata Dönüştürüyor"
 description: "IBM, sayfa görüntülerini tek adımda yapılandırılmış belgelere dönüştüren 2B ve 500M boyutundaki açık kaynaklı Granite Docling V2 modellerini yayımladı."
 category: teknoloji
 date: 2026-12-02T13:50:51.924Z

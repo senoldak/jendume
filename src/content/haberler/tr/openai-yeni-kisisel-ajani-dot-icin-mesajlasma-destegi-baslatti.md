@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yeni kişisel ajanı Dot için mesajlaşma desteği başlattı"
+title: "OpenAI Yeni Kişisel Ajanı Dot İçin Mesajlaşma Desteği Başlattı"
 description: "OpenAI, kullanıcıların yapay zekâ ajanı Dot ile iMessage ve RCS üzerinden mesajlaşmasına olanak tanıyan yeni bir özellik duyurdu. Özellik ilk aşamada ABD'deki Pro kullanıcılara sunuluyor."
 category: teknoloji
 date: 2026-10-28T19:51:35.120Z

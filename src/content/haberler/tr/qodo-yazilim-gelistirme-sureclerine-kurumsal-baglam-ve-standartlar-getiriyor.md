@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Qodo, yazılım geliştirme süreçlerine kurumsal bağlam ve standartlar getiriyor"
+title: "Qodo, Yazılım Geliştirme Süreçlerine Kurumsal Bağlam ve Standartlar Getiriyor"
 description: "Qodo, OpenAI'ın Codex platformuna entegre ettiği yeni eklentisiyle yapay zekâ destekli kodlama süreçlerinde kurumsal kuralları ve kod tabanı bilgisini merkeze alıyor."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

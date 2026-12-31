@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OlmoEarth v1.3 uydu haritalama modeli tarayıcı tabanlı araçla erişime açıldı"
+title: "OlmoEarth v1.3 Uydu Haritalama Modeli Tarayıcı Tabanlı Araçla Erişime Açıldı"
 description: "Allen Institute for Artificial Intelligence, yeryüzü gözlemlerini sayısal parmak izlerine dönüştüren OlmoEarth v1.3 modelini ve tarayıcı tabanlı haritalama aracını duyurdu."
 category: bilim
 date: 2026-10-22T13:51:02.891Z

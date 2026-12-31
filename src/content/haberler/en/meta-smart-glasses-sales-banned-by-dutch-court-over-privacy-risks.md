@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta smart glasses sales banned by Dutch court over privacy risks"
+title: "Meta Smart Glasses Sales Banned by Dutch Court over Privacy Risks"
 description: "A court in the Netherlands has ordered Meta to immediately halt sales of its AI smart glasses and stop using local recordings for AI training."
 category: perspektif
 date: 2026-12-25T15:50:53.429Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic consults law firms to shape AI agent negotiation norms"
+title: "Anthropic Consults Law Firms to Shape AI Agent Negotiation Norms"
 description: "Anthropic is consulting with law firms to establish fair negotiation norms for AI agents that will haggle over prices and handle contracts."
 category: yapay-zeka
 date: 2026-10-18T09:50:55.409Z

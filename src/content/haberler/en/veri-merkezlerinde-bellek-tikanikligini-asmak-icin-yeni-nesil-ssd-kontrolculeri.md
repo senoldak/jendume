@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Next-gen SSD controllers are being developed to break the AI memory bottleneck"
+title: "Next-Gen SSD Controllers Are Being Developed to Break the AI Memory Bottleneck"
 description: "Storage systems struggling to keep pace with AI processing speeds are being redesigned using intelligent SSD controllers and new memory technologies."
 category: teknoloji
 date: 2026-10-14T12:51:04.391Z

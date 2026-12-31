@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Latin Amerika yapay zekâ altyapısı için kritik maden ve enerji merkezi oluyor"
+title: "Latin Amerika Yapay Zekâ Altyapısı İçin Kritik Maden ve Enerji Merkezi Oluyor"
 description: "Yapay zekâ veri merkezlerinin artan enerji ve hammadde ihtiyacı, Latin Amerika'nın bakır, nadir toprak elementleri ve yenilenebilir enerji kaynaklarını küresel bir odak noktası haline getiriyor."
 category: ekonomi
 date: 2026-11-26T09:50:50.635Z

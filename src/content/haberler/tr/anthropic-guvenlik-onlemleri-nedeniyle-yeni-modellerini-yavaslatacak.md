@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic güvenlik önlemleri nedeniyle yeni modellerini yavaşlatacak"
+title: "Anthropic Güvenlik Önlemleri Nedeniyle Yeni Modellerini Yavaşlatacak"
 description: "Anthropic CEO'su Dario Amodei, şirket güvenliğini en üst sıraya koyacaklarını ve gerekirse yeni model çalışmalarını erteleyeceklerini açıkladı."
 category: perspektif
 date: 2026-12-31T13:51:02.180Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral ilk açık kaynaklı çok modüllü gömme modeli Clipstral'ı duyurdu"
+title: "Mistral İlk Açık Kaynaklı Çok Modüllü Gömme Modeli Clipstral'ı Duyurdu"
 description: "Fransız yapay zekâ şirketi Mistral, görselleri, videoları ve metinleri ortak bir vektör uzayında buluşturan ilk açık kaynaklı çok modüllü gömme modelini yayımladı."
 category: yapay-zeka
 date: 2026-12-01T21:50:52.612Z

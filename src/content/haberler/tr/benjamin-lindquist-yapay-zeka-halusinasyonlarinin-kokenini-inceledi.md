@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Benjamin Lindquist, yapay zekâ halüsinasyonlarının kökenini inceledi"
+title: "Benjamin Lindquist, Yapay Zekâ Halüsinasyonlarının Kökenini İnceledi"
 description: "MIT araştırmacısı Benjamin Lindquist, erken dönem bilgisayar mühendislerinin yapay zekâya kasıtlı olarak rastgelelik eklediğini ve bugünkü halüsinasyonların temellerini attığını belirtti."
 category: perspektif
 date: 2026-10-23T05:50:59.570Z

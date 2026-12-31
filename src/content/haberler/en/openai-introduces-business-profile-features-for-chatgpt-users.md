@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI introduces business profile features for ChatGPT users"
+title: "OpenAI Introduces Business Profile Features for ChatGPT Users"
 description: "OpenAI has launched the beta version of Businesses in ChatGPT, enabling companies to create profiles and manage product feeds within the platform."
 category: teknoloji
 date: 2026-11-11T03:50:50.939Z

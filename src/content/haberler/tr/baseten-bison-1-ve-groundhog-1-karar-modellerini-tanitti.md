@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Baseten bison-1 ve groundhog-1 karar modellerini tanıttı"
+title: "Baseten Bison-1 ve Groundhog-1 Karar Modellerini Tanıttı"
 description: "Baseten, Google altyapısıyla geliştirilen ve metin üretmek yerine olasılık hesaplayan yeni karar modelleri bison-1 ve groundhog-1'i kullanıma sundu."
 category: teknoloji
 date: 2026-11-21T05:50:53.152Z

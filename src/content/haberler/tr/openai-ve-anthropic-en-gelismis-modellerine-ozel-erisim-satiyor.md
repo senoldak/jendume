@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Anthropic en gelişmiş modellerine özel erişim satıyor"
+title: "OpenAI ve Anthropic En Gelişmiş Modellerine Özel Erişim Satıyor"
 description: "OpenAI ve Anthropic, henüz piyasaya sürülmemiş en gelişmiş yapay zekâ modellerine yüksek ücretler karşılığında özel erişim sağlıyor."
 category: ekonomi
 date: 2026-12-22T03:51:10.132Z

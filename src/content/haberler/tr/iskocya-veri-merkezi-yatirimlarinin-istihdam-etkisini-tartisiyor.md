@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İskoçya veri merkezi yatırımlarının istihdam etkisini tartışıyor"
+title: "İskoçya Veri Merkezi Yatırımlarının İstihdam Etkisini Tartışıyor"
 description: "Yeni bir analiz, yapay zekâ altyapısı için planlanan milyarlarca sterlinlik yatırımların beklenen kalıcı istihdamı yaratamayabileceğini ortaya koyuyor."
 category: ekonomi
 date: 2026-12-09T07:50:53.347Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MoEngage, AgentCore Gateway ile 400 dahili API'yi yapay zekâ aracına dönüştürdü"
+title: "MoEngage, AgentCore Gateway ile 400 Dahili API'yi Yapay Zekâ Aracına Dönüştürdü"
 description: "Müşteri etkileşim platformu MoEngage, yüzlerce özel API'yi güvenli bir şekilde yapay zekâ ajanlarına açmak için Amazon Bedrock AgentCore Gateway teknolojisini kullanmaya başladı."
 category: teknoloji
 date: 2026-10-29T17:52:11.586Z

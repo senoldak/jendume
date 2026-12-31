@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google develops Mirror Dimension environment to test Chrome AI agents"
+title: "Google Develops Mirror Dimension Environment to Test Chrome AI Agents"
 description: "Google has created an isolated testing environment called Mirror Dimension to safely evaluate AI agents that navigate web pages on behalf of users in the Chrome browser."
 category: teknoloji
 date: 2026-11-24T03:50:48.950Z

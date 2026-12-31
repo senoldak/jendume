@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sequent, yazılım güvenliğini matematiksel kanıtlarla sağlamak için 2,2 milyon dolar yatırım aldı"
+title: "Sequent, Yazılım Güvenliğini Matematiksel Kanıtlarla Sağlamak İçin 2,2 Milyon Dolar Yatırım Aldı"
 description: "Londra merkezli girişim Sequent, yapay zekâ kullanarak yazılım kodlarının güvenliğini matematiksel olarak kanıtlayan Alan adlı aracını geliştirmek için yatırım topladı."
 category: teknoloji
 date: 2026-11-25T07:50:51.398Z

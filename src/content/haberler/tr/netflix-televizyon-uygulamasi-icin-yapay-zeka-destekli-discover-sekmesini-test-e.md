@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Netflix televizyon uygulaması için yapay zekâ destekli Discover sekmesini test ediyor"
+title: "Netflix Televizyon Uygulaması İçin Yapay Zekâ Destekli Discover Sekmesini Test Ediyor"
 description: "Netflix, kullanıcıların içerik ararken yaşadığı kararsızlığı azaltmak için yapay zekâ tabanlı yeni bir 'Discover' sekmesini kullanıma sunuyor."
 category: teknoloji
 date: 2026-11-03T21:50:55.215Z

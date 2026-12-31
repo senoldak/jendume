@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Grok Voice 3.0 sesli yapay zekâ testlerinde zirveye yerleşti"
+title: "Grok Voice 3.0 Sesli Yapay Zekâ Testlerinde Zirveye Yerleşti"
 description: "SpaceX bünyesindeki SpaceXSI tarafından geliştirilen yeni sesli yapay zekâ modeli Grok Voice 3.0, bağımsız testlerde OpenAI ve Google modellerini geride bıraktı."
 category: yapay-zeka
 date: 2026-10-14T22:51:09.586Z

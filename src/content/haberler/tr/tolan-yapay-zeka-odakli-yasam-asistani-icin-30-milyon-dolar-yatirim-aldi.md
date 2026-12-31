@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tolan yapay zekâ odaklı yaşam asistanı için 30 milyon dolar yatırım aldı"
+title: "Tolan Yapay Zekâ Odaklı Yaşam Asistanı İçin 30 Milyon Dolar Yatırım Aldı"
 description: "Günlük yaşamı organize etmeye ve duygusal destek sağlamaya odaklanan yapay zekâ asistanı Tolan, yeni yatırım turunda 30 milyon dolar topladı."
 category: ekonomi
 date: 2026-10-19T19:50:59.833Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MiniMax releases MFlashKV, an SSD-based cache engine for large models"
+title: "MiniMax Releases MFlashKV, an SSD-Based Cache Engine for Large Models"
 description: "MiniMax has released MFlashKV, an SSD-based KV cache engine designed to lower memory costs and maintain high processing speeds."
 category: teknoloji
 date: 2026-12-10T05:50:50.623Z

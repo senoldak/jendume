@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Andy Burnham launches push for global AI safety standards at G20"
+title: "Andy Burnham Launches Push for Global AI Safety Standards at G20"
 description: "UK Prime Minister Andy Burnham has begun discussions with G20 leaders to establish an international agreement for the safe use of artificial intelligence technologies."
 category: dunya
 date: 2026-12-14T17:50:54.497Z

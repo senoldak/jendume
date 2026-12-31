@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI, PerturbAI, and Scripps Research deployed thousands of AI agents to analyze brain cell data"
+title: "OpenAI, PerturbAI, and Scripps Research Deployed Thousands of AI Agents to Analyze Brain Cell Data"
 description: "OpenAI, PerturbAI, and Scripps Research used thousands of parallel AI agents to analyze data from millions of mouse brain cells, uncovering biological connections in just 32 minutes."
 category: bilim
 date: 2026-10-21T15:51:28.381Z

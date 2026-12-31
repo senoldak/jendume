@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Joseph Gordon-Levitt warns tech companies pose the real AI threat"
+title: "Joseph Gordon-Levitt Warns Tech Companies Pose the Real AI Threat"
 description: "Actor and filmmaker Joseph Gordon-Levitt warned that the real threat in artificial intelligence is not killer robots, but the few companies controlling the technology."
 category: perspektif
 date: 2026-10-19T05:50:52.852Z

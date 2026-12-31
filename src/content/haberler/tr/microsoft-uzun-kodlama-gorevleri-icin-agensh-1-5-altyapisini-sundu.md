@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft uzun kodlama görevleri için Agensh 1.5 altyapısını sundu"
+title: "Microsoft Uzun Kodlama Görevleri İçin Agensh 1.5 Altyapısını Sundu"
 description: "Microsoft Research, karmaşık yazılım projelerinde birden fazla kodlama ajanını lider bir yönetici olmadan koordine eden açık kaynaklı Agensh 1.5 altyapısını yayımladı."
 category: teknoloji
 date: 2026-12-24T15:50:55.482Z

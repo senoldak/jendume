@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mass General Brigham researchers develop AI tool to predict cancer survival from photographs"
+title: "Mass General Brigham Researchers Develop AI Tool to Predict Cancer Survival from Photographs"
 description: "Doctors have developed artificial intelligence tools that can estimate a cancer patient's biological age and predict survival chances from a single facial photograph."
 category: bilim
 date: 2026-10-20T03:50:55.572Z

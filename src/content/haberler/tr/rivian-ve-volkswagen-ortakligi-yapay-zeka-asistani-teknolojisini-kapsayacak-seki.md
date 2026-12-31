@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Rivian ve Volkswagen ortaklığı yapay zekâ asistanı teknolojisini kapsayacak şekilde genişliyor"
+title: "Rivian ve Volkswagen Ortaklığı Yapay Zekâ Asistanı Teknolojisini Kapsayacak Şekilde Genişliyor"
 description: "Rivian, Volkswagen ile yürüttüğü ortaklığı yapay zekâ sesli asistan teknolojisini içerecek şekilde büyütüyor."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

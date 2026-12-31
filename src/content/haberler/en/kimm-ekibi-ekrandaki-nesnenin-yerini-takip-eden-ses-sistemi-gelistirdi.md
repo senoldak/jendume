@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "KIMM researchers develop screen tracking sound sources"
+title: "KIMM Researchers Develop Screen Tracking Sound Sources"
 description: "Researchers in South Korea have developed a prototype screen that emits sound directly from the location of the object on display using artificial intelligence."
 category: teknoloji
 date: 2026-10-20T03:50:55.572Z

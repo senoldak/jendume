@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI publishes progress metrics to urge AI development slowdown"
+title: "OpenAI Publishes Progress Metrics to Urge AI Development Slowdown"
 description: "OpenAI has published internal progress metrics in an essay to encourage rival AI labs to agree on slowing down model development."
 category: perspektif
 date: 2026-11-24T11:50:52.477Z

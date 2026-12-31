@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Torus, yapay zekâ işlem gücünü fabrikalara taşıyan yeni sistem için 500 milyon dolar yatırım aldı"
+title: "Torus, Yapay Zekâ İşlem Gücünü Fabrikalara Taşıyan Yeni Sistem İçin 500 Milyon Dolar Yatırım Aldı"
 description: "Torus, mevcut enerji altyapısını kullanarak yapay zekâ modellerini yerinde çalıştırmayı sağlayan yeni sistemini duyurdu."
 category: teknoloji
 date: 2026-11-11T15:50:50.732Z

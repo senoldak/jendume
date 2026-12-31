@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic releases FlashProve to cryptographically verify AI responses"
+title: "Anthropic Releases FlashProve to Cryptographically Verify AI Responses"
 description: "Anthropic has released FlashProve, an open-source tool that provides cryptographic proofs to verify which AI model actually generated a response."
 category: teknoloji
 date: 2026-11-04T03:50:57.540Z

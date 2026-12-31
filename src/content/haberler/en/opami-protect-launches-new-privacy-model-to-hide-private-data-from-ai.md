@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Opami Protect launches new privacy model to hide private data from AI"
+title: "Opami Protect Launches New Privacy Model to Hide Private Data from AI"
 description: "Lisbon startup Opami has launched Opami Protect, a model designed to hide private data in text before it is read by an AI tool."
 category: teknoloji
 date: 2026-12-02T09:50:59.395Z

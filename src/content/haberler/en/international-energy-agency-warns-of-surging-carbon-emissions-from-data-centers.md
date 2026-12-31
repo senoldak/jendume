@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "International Energy Agency warns of surging carbon emissions from data centers"
+title: "International Energy Agency Warns of Surging Carbon Emissions from Data Centers"
 description: "A new International Energy Agency report warns that carbon emissions from data centers could surge by 70 percent by 2030 due to artificial intelligence investments."
 category: ekonomi
 date: 2026-11-20T05:50:51.530Z

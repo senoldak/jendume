@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Spotify removes millions of AI-generated tracks from recommendations"
+title: "Spotify Removes Millions of AI-Generated Tracks from Recommendations"
 description: "Spotify has removed millions of AI-generated tracks from its recommendations to protect real musicians and improve user experience."
 category: teknoloji
 date: 2026-10-21T03:50:56.510Z

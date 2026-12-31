@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers measure AI data center pollution from space"
+title: "MIT Researchers Measure AI Data Center Pollution from Space"
 description: "A new study by researchers at the Massachusetts Institute of Technology shows that air pollution from major AI data centers can be detected from orbit using satellites."
 category: teknoloji
 date: 2026-12-12T03:50:49.706Z

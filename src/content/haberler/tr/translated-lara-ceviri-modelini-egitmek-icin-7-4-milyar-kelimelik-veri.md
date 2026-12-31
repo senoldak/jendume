@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Translated, Lara çeviri modelini eğitmek için 7,4 milyar kelimelik veri aldı"
+title: "Translated, Lara Çeviri Modelini Eğitmek İçin 7,4 Milyar Kelimelik Veri Aldı"
 description: "İtalyan teknoloji şirketi Translated, yapay zekâ tabanlı çeviri sistemi Lara'yı geliştirmek amacıyla TAUS'un dil veri setini satın aldı."
 category: yapay-zeka
 date: 2026-12-30T17:51:00.811Z

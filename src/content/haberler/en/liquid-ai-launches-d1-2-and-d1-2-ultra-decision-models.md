@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Liquid AI launches d1.2 and d1.2-ultra decision models"
+title: "Liquid AI Launches d1.2 and d1.2-Ultra Decision Models"
 description: "New decision-focused models analyze text, images, and audio to provide probability-based answers with high accuracy."
 category: yapay-zeka
 date: 2026-11-17T09:50:57.632Z

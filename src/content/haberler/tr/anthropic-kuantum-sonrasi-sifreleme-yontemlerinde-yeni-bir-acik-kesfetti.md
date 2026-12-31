@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic kuantum sonrası şifreleme yöntemlerinde yeni bir açık keşfetti"
+title: "Anthropic Kuantum Sonrası Şifreleme Yöntemlerinde Yeni Bir Açık Keşfetti"
 description: "Yapay zekâ girişimi Anthropic, geleceğin kuantum bilgisayarlarına karşı geliştirilen güvenlik standartlarında teorik bir zayıflık bulduğunu açıkladı."
 category: perspektif
 date: 2026-12-01T11:50:54.374Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia introduces OpenShell hardware stack for secure AI agents"
+title: "Nvidia Introduces OpenShell Hardware Stack for Secure AI Agents"
 description: "Nvidia has launched the OpenShell Reference Architecture at its GTC Berlin conference, providing a complete hardware and software stack to run AI agents safely."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

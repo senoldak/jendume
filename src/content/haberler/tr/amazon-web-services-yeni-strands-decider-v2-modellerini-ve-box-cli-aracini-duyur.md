@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Web Services yeni Strands Decider v2 modellerini ve Box CLI aracını duyurdu"
+title: "Amazon Web Services Yeni Strands Decider v2 Modellerini ve Box CLI Aracını Duyurdu"
 description: "Amazon Web Services, yapay zekâ ajanlarının karar alma süreçlerini hızlandıran beş yeni açık ağırlıklı model ve kodlama ajanları için güvenli bir sanal alan sunan Box CLI aracını tanıttı."
 category: teknoloji
 date: 2026-11-24T03:50:48.950Z

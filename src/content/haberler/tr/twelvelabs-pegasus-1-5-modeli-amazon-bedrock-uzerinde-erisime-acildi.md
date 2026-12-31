@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TwelveLabs Pegasus 1.5 modeli Amazon Bedrock üzerinde erişime açıldı"
+title: "TwelveLabs Pegasus 1.5 Modeli Amazon Bedrock Üzerinde Erişime Açıldı"
 description: "TwelveLabs şirketinin geliştirdiği video dil modeli Pegasus 1.5, Amazon Bedrock platformunda kullanıcıların kullanımına sunuldu ve uzun videoların analizini kolaylaştırıyor."
 category: teknoloji
 date: 2026-10-19T17:50:57.903Z

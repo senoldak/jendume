@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom yapay zekâ ajanları kurumsal veri mimarisini kökten değiştiriyor"
+title: "Otonom Yapay Zekâ Ajanları Kurumsal Veri Mimarisini Kökten Değiştiriyor"
 description: "Yapay zekâ ajanlarının yükselişi, şirketlerin veriyi işleme ve yönetme biçimini geleneksel yöntemlerden dinamik bir yapıya dönüştürüyor."
 category: teknoloji
 date: 2026-11-12T11:50:52.435Z

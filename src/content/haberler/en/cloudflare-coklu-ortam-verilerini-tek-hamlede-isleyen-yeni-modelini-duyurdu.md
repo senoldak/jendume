@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare introduces multimodal decision model for unified processing"
+title: "Cloudflare Introduces Multimodal Decision Model for Unified Processing"
 description: "Cloudflare has released Clef-omni, an open-weight decision model designed to score text, images, audio, and video in a single API call."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

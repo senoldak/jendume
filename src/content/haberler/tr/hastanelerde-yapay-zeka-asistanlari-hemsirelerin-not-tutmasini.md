@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hastanelerde yapay zekâ asistanları hemşirelerin not tutmasını hızlandırıyor"
+title: "Hastanelerde Yapay Zekâ Asistanları Hemşirelerin Not Tutmasını Hızlandırıyor"
 description: "Yapay zekâ destekli not asistanları doktor muayenehanelerinden sonra hastane odalarına da giriyor ve hemşirelerin iş yükünü azaltmayı hedefliyor."
 category: yapay-zeka
 date: 2026-12-11T11:51:00.938Z

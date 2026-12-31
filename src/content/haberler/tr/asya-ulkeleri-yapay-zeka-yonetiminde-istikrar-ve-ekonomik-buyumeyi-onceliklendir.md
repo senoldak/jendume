@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Asya ülkeleri yapay zekâ yönetiminde istikrar ve ekonomik büyümeyi önceliklendiriyor"
+title: "Asya Ülkeleri Yapay Zekâ Yönetiminde İstikrar ve Ekonomik Büyümeyi Önceliklendiriyor"
 description: "Çin, Tayvan ve Kamboçya'nın yapay zekâ politikaları, Batı'nın mahremiyet odaklı yaklaşımından farklı olarak ekonomik büyüme ve kamu istikrarına odaklanıyor."
 category: dunya
 date: 2026-12-09T17:50:57.287Z

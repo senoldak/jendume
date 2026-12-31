@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SUSE yapay zekâ ve otomasyon gerekçesiyle çalışanlarının yüzde 10'unu işten çıkaracağını duyurdu"
+title: "SUSE Yapay Zekâ ve Otomasyon Gerekçesiyle Çalışanlarının Yüzde 10'unu İşten Çıkaracağını Duyurdu"
 description: "Kurumsal Linux sağlayıcısı SUSE, yapay zekâ ve otomasyon çalışmaları nedeniyle yaklaşık 2 bin kişilik iş gücünün onda birini işten çıkaracağını açıkladı."
 category: ekonomi
 date: 2026-11-03T19:50:55.983Z

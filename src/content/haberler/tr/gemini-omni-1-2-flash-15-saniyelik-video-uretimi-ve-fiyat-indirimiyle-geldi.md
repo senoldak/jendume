@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini Omni 1.2 Flash, 15 saniyelik video üretimi ve fiyat indirimiyle geldi"
+title: "Gemini Omni 1.2 Flash, 15 Saniyelik Video Üretimi ve Fiyat İndirimiyle Geldi"
 description: "Google, video üretim modelini güncelleyerek süreyi 15 saniyeye çıkardı ve maliyetleri yüzde 30 oranında düşürdü."
 category: teknoloji
 date: 2026-11-05T19:50:51.809Z

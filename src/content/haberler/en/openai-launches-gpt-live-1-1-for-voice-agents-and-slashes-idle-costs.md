@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI launches GPT-Live-1.1 for voice agents and slashes idle costs"
+title: "OpenAI Launches GPT-Live-1.1 for Voice Agents and Slashes Idle Costs"
 description: "OpenAI released its full-duplex speech model GPT-Live-1.1 in the API, introducing a standby state that cuts idle WebRTC billing to $0.02 per minute."
 category: yapay-zeka
 date: 2026-11-21T13:50:50.702Z

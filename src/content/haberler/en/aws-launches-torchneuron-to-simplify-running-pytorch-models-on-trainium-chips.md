@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS launches TorchNeuron to simplify running PyTorch models on Trainium chips"
+title: "AWS Launches TorchNeuron to Simplify Running PyTorch Models on Trainium Chips"
 description: "Amazon has introduced a new software layer that allows developers to port PyTorch models to AWS Trainium chips without requiring code modifications."
 category: teknoloji
 date: 2026-11-09T11:50:51.003Z

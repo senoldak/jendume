@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta used pirated book archives to train artificial intelligence models"
+title: "Meta Used Pirated Book Archives to Train Artificial Intelligence Models"
 description: "Meta reportedly downloaded hundreds of terabytes of data from pirated book archives to train its Llama models and shared that data across networks."
 category: perspektif
 date: 2026-12-22T09:50:58.546Z

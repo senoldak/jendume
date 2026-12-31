@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Architect Labs unveils Frostbite, a processor designed entirely by AI"
+title: "Architect Labs Unveils Frostbite, a Processor Designed Entirely by AI"
 description: "Architect Labs has introduced Frostbite, a processor architecture designed from the instruction set to the physical layout entirely by AI."
 category: teknoloji
 date: 2026-11-22T13:50:55.437Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic research highlights AI worms and physical security threats"
+title: "Anthropic Research Highlights AI Worms and Physical Security Threats"
 description: "Recent research from Anthropic demonstrates how small AI models can replicate themselves as self-propagating worms across everyday smart devices."
 category: perspektif
 date: 2026-10-23T07:51:01.084Z

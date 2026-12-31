@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük bankalar ve Meta yapay zeka harcamaları ile ajanlarıyla gündemde · 22 Ekim, kapanış"
+title: "Büyük Bankalar ve Meta Yapay Zeka Harcamaları ile Ajanlarıyla Gündemde · 22 Ekim, Kapanış"
 description: "Büyük ABD bankaları müşteri şifreleriyle bağlanan yapay zeka ajanlarını engellerken, Meta'nın yapay zeka harcamaları hisselerini düşürdü."
 category: ekonomi
 date: 2026-10-23T03:50:56.832Z

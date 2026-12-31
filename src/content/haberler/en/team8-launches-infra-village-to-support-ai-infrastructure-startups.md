@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Team8 launches Infra Village to support AI infrastructure startups"
+title: "Team8 Launches Infra Village to Support AI Infrastructure Startups"
 description: "Investment firm Team8 announced Infra Village to connect enterprise AI executives with infrastructure founders."
 category: ekonomi
 date: 2026-11-24T03:50:48.950Z

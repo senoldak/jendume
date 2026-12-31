@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Firmus'un halka arz planı beş günde nasıl çöktü?"
+title: "Firmus'un Halka Arz Planı Beş Günde Nasıl Çöktü?"
 description: "Avustralyalı yapay zekâ girişimi Firmus, devasa bir piyasa değeriyle borsaya açılmaya hazırlanırken ani bir kararla çöküş yaşadı."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

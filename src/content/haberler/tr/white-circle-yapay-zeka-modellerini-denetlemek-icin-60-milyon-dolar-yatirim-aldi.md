@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "White Circle, yapay zekâ modellerini denetlemek için 60 milyon dolar yatırım aldı"
+title: "White Circle, Yapay Zekâ Modellerini Denetlemek İçin 60 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ modelleri için bağımsız bir güvenlik ve denetim katmanı geliştiren White Circle, Seri A yatırım turunda 60 milyon dolar topladı."
 category: yapay-zeka
 date: 2026-12-08T09:50:52.742Z

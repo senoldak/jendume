@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LiquidCodec, ses verilerini daha hızlı ve verimli işlemek için geliştirildi"
+title: "LiquidCodec, Ses Verilerini Daha Hızlı ve Verimli İşlemek İçin Geliştirildi"
 description: "Liquid AI, ses verilerini dil modellerinin anlayabileceği biçime dönüştüren yeni codec teknolojisi LiquidCodec'i duyurdu. Bu teknoloji, özellikle gerçek zamanlı sesli etkileşimlerde hız ve kaliteyi artırmayı hedefliyor."
 category: teknoloji
 date: 2026-11-13T03:50:51.222Z

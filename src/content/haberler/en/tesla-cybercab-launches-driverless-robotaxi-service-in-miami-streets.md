@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla Cybercab launches driverless robotaxi service in Miami streets"
+title: "Tesla Cybercab Launches Driverless Robotaxi Service in Miami Streets"
 description: "The two-seat Cybercab, which lacks a steering wheel and pedals, has begun carrying passengers in Miami following its rollout in Austin and Dallas."
 category: teknoloji
 date: 2026-12-11T19:50:55.961Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robotlar dokunmayı ve hızlı öğrenmeyi keşfediyor"
+title: "Robotlar Dokunmayı ve Hızlı Öğrenmeyi Keşfediyor"
 description: "İki yeni geliştirme, robotların nesneleri hissetmesini ve karmaşık görevleri çok daha kısa sürede öğrenmesini sağlıyor."
 category: yapay-zeka
 date: 2026-11-24T19:50:52.484Z

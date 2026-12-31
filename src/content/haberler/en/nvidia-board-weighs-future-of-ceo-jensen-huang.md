@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia board weighs future of CEO Jensen Huang"
+title: "Nvidia Board Weighs Future of CEO Jensen Huang"
 description: "The board of directors at Nvidia has convened to decide the future of CEO Jensen Huang following reports regarding his personal conduct. This meeting has triggered significant market uncertainty due to the company's central role in AI infrastructure."
 category: ekonomi
 date: 2026-11-12T11:50:52.435Z

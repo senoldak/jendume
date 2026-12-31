@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Almanya ve Avrupa kendi yapay zekâ teknolojilerini geliştirmek için hızlanıyor"
+title: "Almanya ve Avrupa Kendi Yapay Zekâ Teknolojilerini Geliştirmek İçin Hızlanıyor"
 description: "Almanya Başbakanı Friedrich Merz, Avrupa'nın dışa bağımlılığını azaltmak için yerli yapay zekâ altyapısına odaklanılması gerektiğini belirtti."
 category: dunya
 date: 2026-11-02T19:51:01.794Z

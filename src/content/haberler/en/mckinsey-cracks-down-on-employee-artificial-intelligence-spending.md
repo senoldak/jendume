@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "McKinsey cracks down on employee artificial intelligence spending"
+title: "McKinsey Cracks Down on Employee Artificial Intelligence Spending"
 description: "Consulting giant McKinsey is reining in employee AI spending and monitoring token usage after experiencing a massive surge in costs."
 category: ekonomi
 date: 2026-12-26T17:50:56.706Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Android Auto gains Gemini Personal Intelligence feature"
+title: "Android Auto Gains Gemini Personal Intelligence Feature"
 description: "Google is rolling out the Gemini Personal Intelligence feature for Android Auto, bringing personalized AI assistance to drivers."
 category: teknoloji
 date: 2026-10-21T07:50:55.213Z

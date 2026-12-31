@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI is in early talks to acquire cybersecurity firm Trail of Bits"
+title: "OpenAI Is in Early Talks to Acquire Cybersecurity Firm Trail of Bits"
 description: "OpenAI is reportedly in early discussions to buy Trail of Bits, a prominent security research firm specializing in open-source software auditing and vulnerability patching."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Geoffrey Hinton: “Yabancı varlıklar yaratıyoruz”"
+title: "Geoffrey Hinton: “Yabancı Varlıklar Yaratıyoruz”"
 description: "Yapay zekanın öncülerinden Geoffrey Hinton, teknolojinin kontrol dışına çıkma riskine karşı uyararak insanlığın uyum sağlamak için sadece birkaç yılı olduğunu belirtti."
 category: perspektif
 date: 2026-10-13T10:50:39.807Z

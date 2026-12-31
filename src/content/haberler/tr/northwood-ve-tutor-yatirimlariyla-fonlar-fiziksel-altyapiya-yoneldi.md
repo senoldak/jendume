@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Northwood ve Tutor yatırımlarıyla fonlar fiziksel altyapıya yöneldi"
+title: "Northwood ve Tutor Yatırımlarıyla Fonlar Fiziksel Altyapıya Yöneldi"
 description: "Kasım 2026'nın ilk iş gününde açıklanan yatırım turları 466 milyon dolara ulaşırken, sermaye yazılımdan donanıma ve fiziksel altyapıya yöneldi."
 category: ekonomi
 date: 2026-11-04T19:50:54.161Z

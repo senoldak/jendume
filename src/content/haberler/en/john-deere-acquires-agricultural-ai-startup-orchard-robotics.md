@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "John Deere acquires agricultural AI startup Orchard Robotics"
+title: "John Deere Acquires Agricultural AI Startup Orchard Robotics"
 description: "Agricultural machinery giant John Deere has expanded its precision agriculture investments by acquiring Orchard Robotics, which uses AI for crop monitoring."
 category: ekonomi
 date: 2026-11-20T19:51:02.484Z

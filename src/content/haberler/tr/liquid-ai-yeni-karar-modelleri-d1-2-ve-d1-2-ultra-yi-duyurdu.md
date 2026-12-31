@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Liquid AI, yeni karar modelleri d1.2 ve d1.2-ultra'yı duyurdu"
+title: "Liquid AI, Yeni Karar Modelleri d1.2 ve d1.2-Ultra'yı Duyurdu"
 description: "Karar verme odaklı yeni modeller, metin, görsel ve ses verilerini analiz ederek yüksek doğrulukla olasılık tabanlı yanıtlar sunuyor."
 category: yapay-zeka
 date: 2026-11-17T09:50:57.632Z

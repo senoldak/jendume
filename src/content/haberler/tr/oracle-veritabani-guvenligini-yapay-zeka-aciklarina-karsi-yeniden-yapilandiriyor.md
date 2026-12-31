@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle veritabanı güvenliğini yapay zekâ açıklarına karşı yeniden yapılandırıyor"
+title: "Oracle Veritabanı Güvenliğini Yapay Zekâ Açıklarına Karşı Yeniden Yapılandırıyor"
 description: "Öncü yapay zekâ modellerinin yazılım açıklarını hızla ortaya çıkarması, Oracle'ı veritabanı güvenliği ve yama süreçlerini kökten değiştirmeye yöneltti."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

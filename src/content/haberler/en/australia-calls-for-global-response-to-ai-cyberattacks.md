@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australia calls for global response to AI cyberattacks"
+title: "Australia Calls for Global Response to AI Cyberattacks"
 description: "Australian Prime Minister Anthony Albanese urged international cooperation against a surge of advanced AI-driven cyber incidents hitting major firms."
 category: dunya
 date: 2026-12-10T17:50:54.840Z

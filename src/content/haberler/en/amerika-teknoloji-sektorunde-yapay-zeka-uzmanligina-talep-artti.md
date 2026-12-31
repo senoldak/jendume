@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US tech hiring surges as artificial intelligence expertise takes center stage"
+title: "US Tech Hiring Surges as Artificial Intelligence Expertise Takes Center Stage"
 description: "The tech job market in the United States grew by 17 percent, driven by a surging demand for artificial intelligence and machine learning specialists."
 category: ekonomi
 date: 2026-10-21T09:50:57.022Z

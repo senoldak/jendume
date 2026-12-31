@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Physics-guided AI improves 6G network training and user service"
+title: "Physics-Guided AI Improves 6G Network Training and User Service"
 description: "Researchers have developed a physics-guided transformer method that enables 6G wireless networks to serve users and train AI models simultaneously over the same airwaves."
 category: bilim
 date: 2026-12-01T03:50:52.856Z

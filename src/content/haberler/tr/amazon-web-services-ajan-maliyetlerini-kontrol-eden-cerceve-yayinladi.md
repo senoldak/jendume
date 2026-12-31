@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Web Services ajan maliyetlerini kontrol eden çerçeve yayınladı"
+title: "Amazon Web Services Ajan Maliyetlerini Kontrol Eden Çerçeve Yayınladı"
 description: "Amazon Web Services, çoklu yapay zekâ ajanlarının token maliyetlerini kontrol etmek için açık kaynaklı bir çerçeve yayınladı."
 category: teknoloji
 date: 2026-12-14T17:50:54.497Z

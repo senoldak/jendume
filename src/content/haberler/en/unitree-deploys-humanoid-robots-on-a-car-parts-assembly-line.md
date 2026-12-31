@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Unitree deploys humanoid robots on a car parts assembly line"
+title: "Unitree Deploys Humanoid Robots on a Car Parts Assembly Line"
 description: "Unitree Robotics announced that its G1-D dual-arm humanoid robots are undergoing preliminary trials at a car seat manufacturer's factory."
 category: teknoloji
 date: 2026-12-25T03:50:54.083Z

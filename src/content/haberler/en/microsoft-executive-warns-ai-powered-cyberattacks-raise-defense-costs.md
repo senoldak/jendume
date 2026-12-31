@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft executive warns AI powered cyberattacks raise defense costs"
+title: "Microsoft Executive Warns AI Powered Cyberattacks Raise Defense Costs"
 description: "Microsoft executive Satya Nadella warned that artificial intelligence is accelerating cyberattacks and imposing permanent defense costs on businesses."
 category: perspektif
 date: 2026-12-21T11:50:56.615Z

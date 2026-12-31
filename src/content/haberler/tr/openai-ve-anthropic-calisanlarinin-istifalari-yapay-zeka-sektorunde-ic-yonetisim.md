@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Anthropic çalışanlarının istifaları yapay zekâ sektöründe iç yönetişim krizini gözler önüne seriyor"
+title: "OpenAI ve Anthropic Çalışanlarının İstifaları Yapay Zekâ Sektöründe İç Yönetişim Krizini Gözler Önüne Seriyor"
 description: "Önde gelen yapay zekâ laboratuvarlarında çalışan güvenlik araştırmacılarının istifaları, şirket içindeki otokratik yapının güvenliği tehlikeye attığını gösteriyor."
 category: perspektif
 date: 2026-11-19T09:50:58.427Z

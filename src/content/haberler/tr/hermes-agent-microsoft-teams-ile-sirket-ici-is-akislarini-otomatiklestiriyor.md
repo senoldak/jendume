@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hermes Agent, Microsoft Teams ile şirket içi iş akışlarını otomatikleştiriyor"
+title: "Hermes Agent, Microsoft Teams ile Şirket İçi İş Akışlarını Otomatikleştiriyor"
 description: "Nous Research tarafından geliştirilen Hermes Agent, Microsoft Teams entegrasyonu ve Kolektif Bilgelik özelliği ile kurumsal iş akışlarını verimli hale getiriyor."
 category: teknoloji
 date: 2026-11-20T11:50:51.570Z

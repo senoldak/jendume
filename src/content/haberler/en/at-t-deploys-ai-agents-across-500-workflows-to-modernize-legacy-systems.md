@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AT&T deploys AI agents across 500 workflows to modernize legacy systems"
+title: "AT&T Deploys AI Agents Across 500 Workflows to Modernize Legacy Systems"
 description: "Telecommunications giant AT&T processes 45 billion AI tokens daily to automate legacy mainframe tasks and accelerate service delivery times."
 category: teknoloji
 date: 2026-11-15T13:50:52.152Z

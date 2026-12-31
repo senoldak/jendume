@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Waymo genişleme sürecinde yüksek operasyonel maliyetlerle karşılaşıyor"
+title: "Waymo Genişleme Sürecinde Yüksek Operasyonel Maliyetlerle Karşılaşıyor"
 description: "Alphabet bünyesindeki Waymo, küresel çapta büyümesini sürdürürken yüksek operasyonel maliyetler ve milyarlık yatırımlarla dikkat çekiyor."
 category: ekonomi
 date: 2026-10-29T03:51:57.158Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Müşteri hizmetlerinde yapay zekâ çalışanların iş yükünü ve tükenmişliğini artırıyor"
+title: "Müşteri Hizmetlerinde Yapay Zekâ Çalışanların İş Yükünü ve Tükenmişliğini Artırıyor"
 description: "Rutin işleri yapay zekânın devralması, çağrı merkezi çalışanlarını yalnızca karmaşık ve öfkeli müşterilerle baş başa bırakarak tükenmişlik riskini tetikliyor."
 category: ekonomi
 date: 2026-10-24T05:51:05.193Z

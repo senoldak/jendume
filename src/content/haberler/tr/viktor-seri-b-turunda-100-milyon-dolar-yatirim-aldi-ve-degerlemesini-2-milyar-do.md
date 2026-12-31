@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Viktor, Seri B turunda 100 milyon dolar yatırım aldı ve değerlemesini 2 milyar dolara taşıdı"
+title: "Viktor, Seri B Turunda 100 Milyon Dolar Yatırım Aldı ve Değerlemesini 2 Milyar Dolara Taşıdı"
 description: "Yapay zekâ çalışanı geliştiren girişim Viktor, kurulusundan bu yana geçen 10 ayda değerlemesini 2 milyar dolara çıkardı."
 category: ekonomi
 date: 2026-12-08T05:50:59.120Z

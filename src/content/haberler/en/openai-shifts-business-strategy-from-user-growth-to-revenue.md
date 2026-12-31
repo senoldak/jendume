@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI shifts business strategy from user growth to revenue"
+title: "OpenAI Shifts Business Strategy from User Growth to Revenue"
 description: "OpenAI is pivoting its business strategy ahead of a potential IPO, prioritizing revenue generation over raw user growth metrics."
 category: ekonomi
 date: 2026-12-04T21:50:51.086Z

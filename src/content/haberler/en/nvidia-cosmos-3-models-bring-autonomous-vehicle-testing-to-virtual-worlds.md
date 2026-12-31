@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA Cosmos 3 models bring autonomous vehicle testing to virtual worlds"
+title: "NVIDIA Cosmos 3 Models Bring Autonomous Vehicle Testing to Virtual Worlds"
 description: "NVIDIA has introduced four new open-weight AI models that create realistic testing environments for autonomous vehicles and robots."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

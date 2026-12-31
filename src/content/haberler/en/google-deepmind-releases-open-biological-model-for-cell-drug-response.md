@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind releases open biological model for cell drug response"
+title: "Google DeepMind Releases Open Biological Model for Cell Drug Response"
 description: "Google DeepMind has launched CellGemma, an open foundation model designed to predict how cells respond to drugs and genetic interventions."
 category: bilim
 date: 2026-12-02T07:50:58.595Z

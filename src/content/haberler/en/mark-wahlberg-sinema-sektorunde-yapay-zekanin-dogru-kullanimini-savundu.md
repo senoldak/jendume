@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mark Wahlberg discusses ethical use of AI in filmmaking and digital legacy"
+title: "Mark Wahlberg Discusses Ethical Use of AI in Filmmaking and Digital Legacy"
 description: "Actor and director Mark Wahlberg shared his perspective on AI in the film industry, stating it should enhance storytelling rather than replace human actors."
 category: teknoloji
 date: 2026-10-16T14:50:56.066Z

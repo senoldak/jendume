@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA, biyomedikal araştırmaları hızlandıran yeni yapay zekâ çözümlerini tanıttı"
+title: "NVIDIA, Biyomedikal Araştırmaları Hızlandıran Yeni Yapay Zekâ Çözümlerini Tanıttı"
 description: "NVIDIA, sağlık ve biyoteknoloji alanında ilaç keşfinden laboratuvar otomasyonuna kadar geniş bir yelpazede araştırmaları hızlandıran yeni yapay zekâ araçlarını duyurdu."
 category: bilim
 date: 2026-12-01T11:50:54.374Z

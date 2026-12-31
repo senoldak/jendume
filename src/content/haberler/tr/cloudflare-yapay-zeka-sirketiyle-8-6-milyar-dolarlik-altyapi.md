@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare yapay zekâ şirketiyle 8,6 milyar dolarlık altyapı sözleşmesi imzaladı"
+title: "Cloudflare Yapay Zekâ Şirketiyle 8,6 Milyar Dolarlık Altyapı Sözleşmesi İmzaladı"
 description: "Cloudflare, adını açıklamadığı bir yapay zekâ şirketiyle yedi yıllık dev bir altyapı anlaşması yaptı."
 category: ekonomi
 date: 2026-12-15T03:50:50.997Z

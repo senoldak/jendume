@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yeni GPT-6.2 modelini günlük sohbet sekmesine taşıdı"
+title: "OpenAI Yeni GPT-6.2 Modelini Günlük Sohbet Sekmesine Taşıdı"
 description: "OpenAI, gelişmiş kodlama ve araştırma yetenekleriyle öne çıkan yeni GPT-6.2 modelini standart sohbet sekmesine entegre etti."
 category: yapay-zeka
 date: 2026-11-25T05:50:52.498Z

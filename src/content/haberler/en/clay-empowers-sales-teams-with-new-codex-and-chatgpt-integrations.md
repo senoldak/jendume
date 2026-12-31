@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Clay empowers sales teams with new Codex and ChatGPT integrations"
+title: "Clay Empowers Sales Teams with New Codex and ChatGPT Integrations"
 description: "Clay introduces ChatGPT and Codex integrations to help sales teams research prospects and streamline go-to-market workflows."
 category: teknoloji
 date: 2026-11-25T09:51:01.441Z

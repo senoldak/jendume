@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Arondite secures $30 million Series A funding for defense AI platform"
+title: "Arondite Secures $30 Million Series A Funding for Defense AI Platform"
 description: "London-based defense tech startup Arondite has raised $30 million to accelerate the development of its AI-powered mission-orchestration platform."
 category: teknoloji
 date: 2026-12-07T09:50:54.506Z

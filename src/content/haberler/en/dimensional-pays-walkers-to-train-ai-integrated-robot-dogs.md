@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dimensional pays walkers to train AI-integrated robot dogs"
+title: "Dimensional Pays Walkers to Train AI-Integrated Robot Dogs"
 description: "San Francisco startup Dimensional is paying people hourly to walk four-legged robot dogs to gather training data for independent AI agent operating systems."
 category: teknoloji
 date: 2026-11-04T11:50:50.153Z

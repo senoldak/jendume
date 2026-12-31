@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Companies demand tangible ROI from AI investments over mere usage metrics"
+title: "Companies Demand Tangible ROI from AI Investments over Mere Usage Metrics"
 description: "Businesses are scrutinizing AI spending, shifting their focus from raw usage metrics to actual cost savings and operational efficiency."
 category: ekonomi
 date: 2026-11-20T11:50:51.570Z

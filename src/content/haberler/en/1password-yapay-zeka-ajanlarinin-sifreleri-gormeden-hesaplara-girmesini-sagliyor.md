@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "1Password lets AI agents sign in for users without revealing passwords"
+title: "1Password Lets AI Agents Sign in for Users Without Revealing Passwords"
 description: "1Password has launched a dedicated platform that allows autonomous AI agents to sign in to web accounts without ever viewing or storing passwords."
 category: teknoloji
 date: 2026-10-22T13:51:02.891Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Xage Security, yapay zekâ ajanlarının erişimini denetlemek için 65 milyon dolar yatırım aldı"
+title: "Xage Security, Yapay Zekâ Ajanlarının Erişimini Denetlemek İçin 65 Milyon Dolar Yatırım Aldı"
 description: "Xage Security, otonom yapay zekâ ajanlarının kritik sistemlere erişimini yöneten platformunu genişletmek için yeni bir yatırım turunu tamamladı."
 category: teknoloji
 date: 2026-12-09T17:50:57.287Z

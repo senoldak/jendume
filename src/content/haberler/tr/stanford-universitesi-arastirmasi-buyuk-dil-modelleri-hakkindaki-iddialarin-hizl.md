@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stanford Üniversitesi araştırması büyük dil modelleri hakkındaki iddiaların hızla eskidiğini gösteriyor"
+title: "Stanford Üniversitesi Araştırması Büyük Dil Modelleri Hakkındaki İddiaların Hızla Eskidiğini Gösteriyor"
 description: "Stanford araştırmacıları Owen Queen ve James Zou, büyük dil modelleri üzerine yapılan bilimsel iddiaların yüzde 44'ünün geçerliliğini yitirdiğini ortaya koydu."
 category: perspektif
 date: 2026-11-03T19:50:55.983Z

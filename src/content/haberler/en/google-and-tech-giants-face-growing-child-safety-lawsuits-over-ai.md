@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google and tech giants face growing child safety lawsuits over AI"
+title: "Google and Tech Giants Face Growing Child Safety Lawsuits over AI"
 description: "Tech giants face escalating lawsuits and settlements as products like AI chatbots and social media platforms raise child safety concerns."
 category: perspektif
 date: 2026-11-07T13:50:52.144Z

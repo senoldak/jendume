@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Palantir reported third-quarter revenue surging 96% to $2.31 billion"
+title: "Palantir Reported Third-Quarter Revenue Surging 96% to $2.31 Billion"
 description: "Palantir delivered its third-quarter earnings report, showing revenue growing 96% year over year to surpass the $2 billion mark for the first time."
 category: ekonomi
 date: 2026-11-03T21:50:55.215Z

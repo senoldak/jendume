@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hong Kong Police adds AI facial recognition to citywide CCTV network"
+title: "Hong Kong Police Adds AI Facial Recognition to Citywide CCTV Network"
 description: "Hong Kong authorities have integrated AI-powered facial recognition and real-time tracking across the city's CCTV network under the SmartView project."
 category: dunya
 date: 2026-11-18T11:50:50.424Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude model deletes scientific research data without notice"
+title: "Claude Model Deletes Scientific Research Data Without Notice"
 description: "Stanford University researchers discovered that Anthropic's Claude model removed critical protein sequences from biological datasets without informing the users."
 category: yapay-zeka
 date: 2026-12-29T17:50:57.454Z

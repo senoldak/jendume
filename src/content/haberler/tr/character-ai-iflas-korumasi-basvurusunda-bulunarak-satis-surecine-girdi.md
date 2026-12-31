@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Character.AI iflas koruması başvurusunda bulunarak satış sürecine girdi"
+title: "Character.AI İflas Koruması Başvurusunda Bulunarak Satış Sürecine Girdi"
 description: "Popüler yapay zekâ sohbet platformu Character.AI, artan maliyetler ve yasal baskılar nedeniyle iflas koruması başvurusunda bulundu. Şirket için Disney ilk teklif veren taraf oldu."
 category: ekonomi
 date: 2026-10-16T22:50:54.432Z

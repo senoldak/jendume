@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google SynthID Detector now checks C2PA metadata"
+title: "Google SynthID Detector Now Checks C2PA Metadata"
 description: "Google's AI content verification tool SynthID Detector now reads C2PA metadata in images, videos, and audio files to show editing history."
 category: teknoloji
 date: 2026-12-12T05:50:50.788Z

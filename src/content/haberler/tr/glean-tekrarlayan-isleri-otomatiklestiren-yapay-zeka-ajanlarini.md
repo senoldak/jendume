@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Glean, tekrarlayan işleri otomatikleştiren yapay zekâ ajanlarını kullanıma sundu"
+title: "Glean, Tekrarlayan İşleri Otomatikleştiren Yapay Zekâ Ajanlarını Kullanıma Sundu"
 description: "Kurumsal yapay zekâ asistanı Glean, çalışanların rutin görevlerini kendi kendine yönetebilen yeni ajanlar ile güncellendi."
 category: yapay-zeka
 date: 2026-12-17T17:51:01.720Z

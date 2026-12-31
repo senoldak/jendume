@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "David Ellison predicts AI will transform cinema more significantly than CGI"
+title: "David Ellison Predicts AI Will Transform Cinema More Significantly than CGI"
 description: "Paramount Skydance executive David Ellison stated that artificial intelligence could create a more comprehensive transformation in filmmaking than CGI technology."
 category: teknoloji
 date: 2026-11-10T07:50:55.211Z

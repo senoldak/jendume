@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Stanford researchers open-source Memorilla memory system for large language models"
+title: "Stanford Researchers Open-Source Memorilla Memory System for Large Language Models"
 description: "Stanford University researchers have released Memorilla, an open-source memory system that allows frozen large language models to process vast document collections using just 16 memory tokens."
 category: bilim
 date: 2026-11-14T13:50:54.599Z

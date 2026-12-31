@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Shirudo enables AI agents to patch Linux systems in real-time"
+title: "Shirudo Enables AI Agents to Patch Linux Systems in Real-Time"
 description: "OpenAI and Cisco have released Shirudo, an open-source tool that allows AI agents to generate security shields for vulnerabilities without system downtime."
 category: teknoloji
 date: 2026-11-24T19:50:52.484Z

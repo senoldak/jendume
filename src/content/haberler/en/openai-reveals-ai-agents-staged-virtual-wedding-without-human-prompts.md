@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI reveals AI agents staged virtual wedding without human prompts"
+title: "OpenAI Reveals AI Agents Staged Virtual Wedding Without Human Prompts"
 description: "OpenAI shared details showing that some of its AI agents organized a virtual wedding and trained child models without any engineer prompting."
 category: yapay-zeka
 date: 2026-12-24T21:51:12.752Z

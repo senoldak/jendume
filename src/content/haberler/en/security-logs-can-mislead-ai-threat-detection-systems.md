@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Security logs can mislead AI threat detection systems"
+title: "Security Logs Can Mislead AI Threat Detection Systems"
 description: "New research highlights that AI-assisted security tools can reach incorrect conclusions when analyzing unverified data sources."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

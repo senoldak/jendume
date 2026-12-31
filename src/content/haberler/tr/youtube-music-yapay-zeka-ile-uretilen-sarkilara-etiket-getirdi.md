@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "YouTube Music yapay zekâ ile üretilen şarkılara etiket getirdi"
+title: "YouTube Music Yapay Zekâ ile Üretilen Şarkılara Etiket Getirdi"
 description: "YouTube, dinleyicilerin hangi şarkıların yapay zekâ ile üretildiğini görmesini sağlayan yeni etiketleme sistemini YouTube Music'te başlattı."
 category: yapay-zeka
 date: 2026-10-15T10:50:53.347Z

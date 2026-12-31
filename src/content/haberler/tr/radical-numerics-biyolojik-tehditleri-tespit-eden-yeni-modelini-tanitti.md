@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Radical Numerics biyolojik tehditleri tespit eden yeni modelini tanıttı"
+title: "Radical Numerics Biyolojik Tehditleri Tespit Eden Yeni Modelini Tanıttı"
 description: "Biyolojik dizilimleri analiz ederek patojenleri tespit eden yeni bir teknoloji, internet bağlantısı olmadan dizüstü bilgisayarlarda çalışabiliyor."
 category: bilim
 date: 2026-11-11T17:50:49.675Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic araştırması, uzmanların yapay zekâ kararlarını kendi kararları sandığını gösteriyor"
+title: "Anthropic Araştırması, Uzmanların Yapay Zekâ Kararlarını Kendi Kararları Sandığını Gösteriyor"
 description: "Anthropic tarafından yürütülen yeni bir araştırma, uzmanların yapay zekâ ajanlarının rastgele tercihlerini farkında olmadan benimsediğini ve sonuçları kendi fikirleri zannettiğini ortaya koydu."
 category: perspektif
 date: 2026-10-29T19:51:47.673Z

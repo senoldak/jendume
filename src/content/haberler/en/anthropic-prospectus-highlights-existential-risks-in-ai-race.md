@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic prospectus highlights existential risks in AI race"
+title: "Anthropic Prospectus Highlights Existential Risks in AI Race"
 description: "Anthropic's S-1 filing outlines the severe existential risks posed by advanced artificial intelligence and the intense competitive pressures driving the industry."
 category: perspektif
 date: 2026-10-26T17:51:09.812Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New open model family launched for enterprise artificial intelligence agents"
+title: "New Open Model Family Launched for Enterprise Artificial Intelligence Agents"
 description: "A new open multimodal model designed for continuous enterprise tasks alongside two compact versions for local devices and personal computers has been released."
 category: teknoloji
 date: 2026-10-15T16:51:04.644Z

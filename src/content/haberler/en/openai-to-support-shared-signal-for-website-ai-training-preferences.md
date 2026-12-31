@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI to support shared signal for website AI training preferences"
+title: "OpenAI to Support Shared Signal for Website AI Training Preferences"
 description: "OpenAI announced it will honor a common signal allowing website operators to communicate their content preferences to multiple AI providers at once."
 category: teknoloji
 date: 2026-10-30T19:51:35.637Z

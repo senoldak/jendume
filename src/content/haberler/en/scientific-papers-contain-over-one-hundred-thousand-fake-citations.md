@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Scientific papers contain over one hundred thousand fake citations"
+title: "Scientific Papers Contain over One Hundred Thousand Fake Citations"
 description: "Generative AI is flooding academic literature with fabricated references, while peer review processes fail to catch nearly half of these errors."
 category: bilim
 date: 2026-12-26T11:50:58.744Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New AI tools developed to help find Mexico's missing children"
+title: "New AI Tools Developed to Help Find Mexico's Missing Children"
 description: "Two universities in Mexico have developed new artificial intelligence tools to assist in the search for more than 134,000 missing people."
 category: bilim
 date: 2026-10-17T03:50:54.401Z

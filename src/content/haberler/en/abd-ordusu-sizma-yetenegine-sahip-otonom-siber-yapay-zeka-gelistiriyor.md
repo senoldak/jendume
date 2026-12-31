@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US Army develops autonomous cyber artificial intelligence with intrusion capabilities"
+title: "US Army Develops Autonomous Cyber Artificial Intelligence with Intrusion Capabilities"
 description: "The US Army is developing autonomous cyber artificial intelligence agents capable of infiltrating enemy systems with minimal human intervention."
 category: dunya
 date: 2026-10-21T13:50:57.835Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tel Aviv and Stanford researchers develop AI that learns without external data"
+title: "Tel Aviv and Stanford Researchers Develop AI That Learns Without External Data"
 description: "Scientists have discovered a new training method where AI gains general learning capabilities using only self-generated mathematical sequences instead of real-world data."
 category: bilim
 date: 2026-11-05T17:50:52.539Z

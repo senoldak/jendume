@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta FAIR researchers enable AI agents to optimize their own memory management"
+title: "Meta FAIR Researchers Enable AI Agents to Optimize Their Own Memory Management"
 description: "AI agents can now autonomously discover and integrate memory instructions, reducing reliance on human-written prompts for complex tasks."
 category: yapay-zeka
 date: 2026-11-19T21:51:00.183Z

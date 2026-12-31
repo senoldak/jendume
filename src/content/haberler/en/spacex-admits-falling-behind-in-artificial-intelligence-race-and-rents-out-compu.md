@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX admits falling behind in artificial intelligence race and rents out compute power"
+title: "SpaceX Admits Falling Behind in Artificial Intelligence Race and Rents Out Compute Power"
 description: "Elon Musk has acknowledged SpaceX's struggles in the artificial intelligence sector, while the company generates massive revenue by leasing its computing infrastructure to rivals like Anthropic and Google."
 category: ekonomi
 date: 2026-11-27T07:51:00.118Z

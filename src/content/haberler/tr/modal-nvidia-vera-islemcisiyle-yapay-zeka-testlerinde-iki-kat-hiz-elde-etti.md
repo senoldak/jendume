@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Modal, Nvidia Vera işlemcisiyle yapay zekâ testlerinde iki kat hız elde etti"
+title: "Modal, Nvidia Vera İşlemcisiyle Yapay Zekâ Testlerinde İki Kat Hız Elde Etti"
 description: "Modal, yapay zekâ ajanları için geliştirdiği kum havuzu ürününü Nvidia'nın Arm tabanlı Vera işlemcisi üzerinde çalıştırmayı planlıyor."
 category: teknoloji
 date: 2026-10-19T19:50:59.833Z

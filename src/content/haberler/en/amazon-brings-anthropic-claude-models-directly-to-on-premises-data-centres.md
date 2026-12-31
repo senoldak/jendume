@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon brings Anthropic Claude models directly to on-premises data centres"
+title: "Amazon Brings Anthropic Claude Models Directly to On-Premises Data Centres"
 description: "Amazon announced at its re:Invent conference in Las Vegas that Anthropic models can now run inside customers' own data centres."
 category: teknoloji
 date: 2026-12-02T17:50:59.325Z

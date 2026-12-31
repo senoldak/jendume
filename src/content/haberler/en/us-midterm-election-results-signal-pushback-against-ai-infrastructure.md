@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US midterm election results signal pushback against AI infrastructure"
+title: "US Midterm Election Results Signal Pushback Against AI Infrastructure"
 description: "The recent US midterm elections reflect a growing public resistance to the unchecked expansion of data centers, marking a shift in the AI landscape."
 category: dunya
 date: 2026-11-08T13:50:49.374Z

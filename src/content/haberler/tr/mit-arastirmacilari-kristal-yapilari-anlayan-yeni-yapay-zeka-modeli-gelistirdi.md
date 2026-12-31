@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları kristal yapıları anlayan yeni yapay zekâ modeli geliştirdi"
+title: "MIT Araştırmacıları Kristal Yapıları Anlayan Yeni Yapay Zekâ Modeli Geliştirdi"
 description: "Massachusetts Teknoloji Enstitüsü bilim insanları, üç boyutlu atomik yapıları doğal dil açıklamalarıyla birleştiren yeni bir multimodal yapay zekâ modeli tasarladı."
 category: bilim
 date: 2026-10-18T05:50:53.743Z

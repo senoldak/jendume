@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "APEC economies reach consensus on safe and responsible AI deployment"
+title: "APEC Economies Reach Consensus on Safe and Responsible AI Deployment"
 description: "The 21 member economies of APEC have agreed on a shared framework for the safe and responsible deployment of artificial intelligence."
 category: dunya
 date: 2026-11-19T09:50:58.427Z

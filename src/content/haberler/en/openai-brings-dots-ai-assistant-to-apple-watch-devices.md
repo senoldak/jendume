@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI brings Dots AI assistant to Apple Watch devices"
+title: "OpenAI Brings Dots AI Assistant to Apple Watch Devices"
 description: "OpenAI expands its wearable presence by integrating the Dots AI agent into Apple Watch, enabling voice and text interaction on the go."
 category: teknoloji
 date: 2026-12-18T11:51:13.031Z

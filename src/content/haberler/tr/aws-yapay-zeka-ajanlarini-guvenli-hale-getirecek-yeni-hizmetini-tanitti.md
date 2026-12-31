@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS, yapay zekâ ajanlarını güvenli hale getirecek yeni hizmetini tanıttı"
+title: "AWS, Yapay Zekâ Ajanlarını Güvenli Hale Getirecek Yeni Hizmetini Tanıttı"
 description: "Bulut bilişim dünyasında geliştiricilerin yerini alan yapay zekâ ajanları, güvenlik ve kontrol sorunlarını da beraberinde getiriyor. AWS, bu ajanların sınırlarını matematiksel olarak belirleyen yeni bir çözümle kurumsal güveni sağlamayı hedefliyor."
 category: teknoloji
 date: 2026-12-05T03:50:49.798Z

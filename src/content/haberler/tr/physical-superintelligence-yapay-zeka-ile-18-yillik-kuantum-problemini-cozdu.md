@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Physical Superintelligence, yapay zekâ ile 18 yıllık kuantum problemini çözdü"
+title: "Physical Superintelligence, Yapay Zekâ ile 18 Yıllık Kuantum Problemini Çözdü"
 description: "Physical Superintelligence (PSI) araştırmacıları, gelişmiş bir yapay zekâ modeli kullanarak kuantum fiziğindeki 18 yıllık bir problemi çözmeyi başardı. Şirket, bu bilimsel yetkinliği veri merkezi optimizasyonu ile finanse ediyor."
 category: bilim
 date: 2026-11-10T19:50:55.357Z

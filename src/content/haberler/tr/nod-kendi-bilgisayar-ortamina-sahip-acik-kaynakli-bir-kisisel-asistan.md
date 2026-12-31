@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nod kendi bilgisayar ortamına sahip açık kaynaklı bir kişisel asistan oldu"
+title: "Nod Kendi Bilgisayar Ortamına Sahip Açık Kaynaklı Bir Kişisel Asistan Oldu"
 description: "n8n Labs tarafından geliştirilen Nod, kendi tarayıcısı ve Linux ortamı sayesinde uygulamalarınızla etkileşime girip karmaşık görevleri otonom olarak yönetebiliyor."
 category: yapay-zeka
 date: 2026-12-23T15:50:55.193Z

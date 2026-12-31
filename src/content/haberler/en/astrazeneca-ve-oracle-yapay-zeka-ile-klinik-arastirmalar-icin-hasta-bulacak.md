@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AstraZeneca and Oracle partner on artificial intelligence to find trial patients"
+title: "AstraZeneca and Oracle Partner on Artificial Intelligence to Find Trial Patients"
 description: "AstraZeneca and Oracle have teamed up to use artificial intelligence and patient data to accelerate the recruitment process for clinical drug trials."
 category: bilim
 date: 2026-10-20T11:50:55.506Z

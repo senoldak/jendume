@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MolmoWeb 2 introduces new open-source visual agents for web automation"
+title: "MolmoWeb 2 Introduces New Open-Source Visual Agents for Web Automation"
 description: "Ai2 has released a new family of open-source visual web agents capable of reading browser screens and executing actions autonomously."
 category: yapay-zeka
 date: 2026-12-03T07:50:52.467Z

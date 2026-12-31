@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Android Studio Rabbit 2 sürümü 40'tan fazla kodlama ajanına destek veriyor"
+title: "Android Studio Rabbit 2 Sürümü 40'tan Fazla Kodlama Ajanına Destek Veriyor"
 description: "Google, Android uygulama geliştirme ortamının yeni sürümünde geliştiricilere kendi yapay zekâ ajanlarını seçme ve entegre etme özgürlüğü tanıyor."
 category: teknoloji
 date: 2026-10-29T19:51:47.673Z

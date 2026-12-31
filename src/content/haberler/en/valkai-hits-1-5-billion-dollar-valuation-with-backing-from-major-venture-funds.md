@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Valkai hits 1.5 billion dollar valuation with backing from major venture funds"
+title: "Valkai Hits 1.5 Billion Dollar Valuation with Backing from Major Venture Funds"
 description: "AI-powered drug discovery startup Valkai has reached a 1.5 billion dollar valuation following a Series B funding round led by Index Ventures."
 category: ekonomi
 date: 2026-12-10T03:50:52.172Z

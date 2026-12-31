@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Global AI safety and regulation push faces international hurdles"
+title: "Global AI Safety and Regulation Push Faces International Hurdles"
 description: "As artificial intelligence security risks escalate, leaders and experts emphasize the urgent need for robust international regulation."
 category: dunya
 date: 2026-10-22T17:51:05.042Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI insansı robot projesi için 2027 yılında gösterim planlıyor"
+title: "OpenAI İnsansı Robot Projesi İçin 2027 Yılında Gösterim Planlıyor"
 description: "OpenAI CEO’su Sam Altman, şirketin insansı robot çalışmasında 2027 yılında bir gösterim hedeflediklerini açıkladı."
 category: teknoloji
 date: 2026-10-18T17:50:55.522Z

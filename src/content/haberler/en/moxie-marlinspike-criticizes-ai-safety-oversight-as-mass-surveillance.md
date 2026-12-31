@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Moxie Marlinspike criticizes AI safety oversight as mass surveillance"
+title: "Moxie Marlinspike Criticizes AI Safety Oversight as Mass Surveillance"
 description: "Signal creator Moxie Marlinspike warns that AI safety policing by tech companies is evolving into a massive surveillance apparatus."
 category: perspektif
 date: 2026-11-26T19:50:52.846Z

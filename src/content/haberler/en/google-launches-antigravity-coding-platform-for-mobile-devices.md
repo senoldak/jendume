@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Antigravity coding platform for mobile devices"
+title: "Google Launches Antigravity Coding Platform for Mobile Devices"
 description: "Google has released mobile apps for its Antigravity AI coding platform on Android and iOS, letting developers manage agents from their phones."
 category: teknoloji
 date: 2026-12-21T19:50:59.825Z

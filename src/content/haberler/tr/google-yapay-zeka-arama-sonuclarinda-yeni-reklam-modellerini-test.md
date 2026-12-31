@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ arama sonuçlarında yeni reklam modellerini test ediyor · 23 Aralık, açılış"
+title: "Google Yapay Zekâ Arama Sonuçlarında Yeni Reklam Modellerini Test Ediyor · 23 Aralık, Açılış"
 description: "Google, yapay zekâ destekli arama sonuçlarına ürün görselleri ve metin tabanlı teklifler ekleyerek reklam gelirlerini artırmayı hedefliyor."
 category: ekonomi
 date: 2026-12-23T09:51:09.085Z

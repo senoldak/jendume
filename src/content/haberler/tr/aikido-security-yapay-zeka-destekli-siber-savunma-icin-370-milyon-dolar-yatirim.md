@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Aikido Security, yapay zekâ destekli siber savunma için 370 milyon dolar yatırım aldı"
+title: "Aikido Security, Yapay Zekâ Destekli Siber Savunma İçin 370 Milyon Dolar Yatırım Aldı"
 description: "Avrupa merkezli siber güvenlik girişimi Aikido Security, yapay zekâ destekli otonom savunma teknolojilerini geliştirmek için 4 milyar dolar değerlemeye ulaştı."
 category: teknoloji
 date: 2026-12-03T09:50:56.018Z

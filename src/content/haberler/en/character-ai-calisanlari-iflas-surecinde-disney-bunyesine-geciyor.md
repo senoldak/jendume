@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Character.AI employees transition to Disney amid bankruptcy proceedings"
+title: "Character.AI Employees Transition to Disney amid Bankruptcy Proceedings"
 description: "Following bankruptcy protection filings, Disney has offered jobs to at least 60 Character.AI employees, with most accepting the offers."
 category: ekonomi
 date: 2026-10-19T13:50:58.281Z

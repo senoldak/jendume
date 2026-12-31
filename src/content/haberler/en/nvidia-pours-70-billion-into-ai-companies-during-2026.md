@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia pours $70 billion into AI companies during 2026"
+title: "Nvidia Pours $70 Billion into AI Companies During 2026"
 description: "The world's leading AI chipmaker has become the industry's central financier, investing $70 billion in startups and infrastructure throughout 2026."
 category: ekonomi
 date: 2026-12-23T15:50:55.193Z

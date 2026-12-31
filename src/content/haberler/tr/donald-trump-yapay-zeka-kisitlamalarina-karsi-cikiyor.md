@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Donald Trump yapay zekâ kısıtlamalarına karşı çıkıyor"
+title: "Donald Trump Yapay Zekâ Kısıtlamalarına Karşı Çıkıyor"
 description: "Amerika Birleşik Devletleri yapay zekâ alanında küresel kısıtlamaları reddederken, Birleşik Krallık G20 zirvesinde gönüllü güvenlik standartları için uluslararası uzlaşı arıyor."
 category: dunya
 date: 2026-12-15T21:50:49.977Z

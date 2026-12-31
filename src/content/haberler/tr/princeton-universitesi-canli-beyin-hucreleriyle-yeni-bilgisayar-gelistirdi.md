@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Princeton Üniversitesi canlı beyin hücreleriyle yeni bilgisayar geliştirdi"
+title: "Princeton Üniversitesi Canlı Beyin Hücreleriyle Yeni Bilgisayar Geliştirdi"
 description: "Princeton Üniversitesi araştırmacıları, canlı beyin hücrelerini gelişmiş elektroniklerle birleştiren üç boyutlu yeni bir bilgisayar sistemi geliştirdi."
 category: bilim
 date: 2026-12-01T03:50:52.856Z

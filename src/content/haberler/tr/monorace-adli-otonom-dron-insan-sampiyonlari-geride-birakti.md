@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MonoRace adlı otonom dron insan şampiyonları geride bıraktı"
+title: "MonoRace Adlı Otonom Dron İnsan Şampiyonları Geride Bıraktı"
 description: "Delft Teknoloji Üniversitesi'nin geliştirdiği yapay zekâ destekli dron MonoRace, insan dünya şampiyonlarını geride bıraktı."
 category: bilim
 date: 2026-10-21T15:51:28.381Z

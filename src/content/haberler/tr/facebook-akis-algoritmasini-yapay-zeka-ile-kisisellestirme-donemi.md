@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Facebook akış algoritmasını yapay zekâ ile kişiselleştirme dönemi"
+title: "Facebook Akış Algoritmasını Yapay Zekâ ile Kişiselleştirme Dönemi"
 description: "Meta, kullanıcıların Facebook akışlarını ve Reels videolarını doğrudan şekillendirmesini sağlayan yeni özelliğini hayata geçiriyor."
 category: teknoloji
 date: 2026-10-13T18:52:55.320Z

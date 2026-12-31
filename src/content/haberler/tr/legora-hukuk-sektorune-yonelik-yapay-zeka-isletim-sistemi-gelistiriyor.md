@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Legora hukuk sektörüne yönelik yapay zekâ işletim sistemi geliştiriyor"
+title: "Legora Hukuk Sektörüne Yönelik Yapay Zekâ İşletim Sistemi Geliştiriyor"
 description: "Stockholm merkezli girişim Legora, OpenAI modellerini kullanarak hukuk ekiplerinin iş akışlarını hızlandıran ve ajan tabanlı yapay zekâ çözümleri sunan bir platform geliştirdi."
 category: teknoloji
 date: 2026-10-28T17:51:38.873Z

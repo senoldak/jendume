@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI achieves 97.9 percent accuracy in COBOL testing"
+title: "OpenAI Achieves 97.9 Percent Accuracy in COBOL Testing"
 description: "OpenAI reported high accuracy in translating legacy COBOL code with its new model, though experts warn that human oversight remains essential for critical enterprise system transitions."
 category: teknoloji
 date: 2026-10-27T09:50:59.615Z

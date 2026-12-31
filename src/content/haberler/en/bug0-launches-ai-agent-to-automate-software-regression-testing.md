@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bug0 launches AI agent to automate software regression testing"
+title: "Bug0 Launches AI Agent to Automate Software Regression Testing"
 description: "Developed by Linearbytes, Bug0 QA Agent transforms natural language instructions into browser actions, streamlining the software testing process."
 category: teknoloji
 date: 2026-10-29T15:52:15.776Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US labor market shows signs of AI-driven productivity gains and job losses"
+title: "US Labor Market Shows Signs of AI-Driven Productivity Gains and Job Losses"
 description: "New data analyses indicate that AI adoption is boosting productivity while simultaneously reducing headcount in finance and professional services."
 category: ekonomi
 date: 2026-11-03T15:50:53.072Z

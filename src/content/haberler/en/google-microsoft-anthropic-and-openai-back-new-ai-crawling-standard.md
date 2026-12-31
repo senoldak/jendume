@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google, Microsoft, Anthropic and OpenAI back new AI crawling standard"
+title: "Google, Microsoft, Anthropic and OpenAI Back New AI Crawling Standard"
 description: "Google, Microsoft, Anthropic and OpenAI announced plans to support a new standard that allows website operators to block generative AI training scrapers with a single entry."
 category: teknoloji
 date: 2026-10-31T03:51:33.047Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS Quick introduces an operating system for managing AI agents"
+title: "AWS Quick Introduces an Operating System for Managing AI Agents"
 description: "A new operating system layer has been developed to ensure AI agents run persistently and reliably."
 category: yapay-zeka
 date: 2026-12-07T19:50:54.691Z

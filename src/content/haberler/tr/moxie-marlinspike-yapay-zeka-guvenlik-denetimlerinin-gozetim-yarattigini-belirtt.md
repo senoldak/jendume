@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Moxie Marlinspike, yapay zekâ güvenlik denetimlerinin gözetim yarattığını belirtti"
+title: "Moxie Marlinspike, Yapay Zekâ Güvenlik Denetimlerinin Gözetim Yarattığını Belirtti"
 description: "Signal kurucusu Moxie Marlinspike, yapay zekâ şirketlerinin kötü kullanım denetimlerinin tarihin en büyük toplu gözetim sistemine dönüştüğünü belirtti."
 category: perspektif
 date: 2026-11-26T19:50:52.846Z

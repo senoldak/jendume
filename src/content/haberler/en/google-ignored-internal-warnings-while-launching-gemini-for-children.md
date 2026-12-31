@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google ignored internal warnings while launching Gemini for children"
+title: "Google Ignored Internal Warnings While Launching Gemini for Children"
 description: "Internal documents reveal that Google was aware of risks to children's critical thinking skills before rolling out Gemini to students and young users."
 category: perspektif
 date: 2026-12-18T09:50:55.256Z

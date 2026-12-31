@@ -9,6 +9,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { bi, setDil } from '../../src/lib/graf/felles.mjs';
+import { baslikHarfleri } from '../bot/baslik-harf.mjs';
 
 const KOK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const ICERIK = path.join(KOK, 'src/content/haberler');
@@ -148,7 +149,7 @@ export function grafVerisi({ alt, baslik, dil, kaynak }) {
   const { tur, veri } = altBol(alt, baslik, dil);
   const bl = bloklar(veri, dil);
   const form = FORM[tur];
-  const taban = { dil, form, tittel: baslik, kilde: { navn: kaynak } };
+  const taban = { dil, form, tittel: baslikHarfleri(baslik, { dil }), kilde: { navn: kaynak } };
   const bir = () => {
     if (bl.length !== 1) throw new Error(`${tur}: tek seri bekleniyordu (${bl.length})`);
     return bl[0];

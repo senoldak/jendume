@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tencent, görsel akıl yürütme ve bilgisayar kontrolü yetenekli Hy4 modelini tanıttı"
+title: "Tencent, Görsel Akıl Yürütme ve Bilgisayar Kontrolü Yetenekli Hy4 Modelini Tanıttı"
 description: "Tencent, görsel verileri işleme ve bilgisayar arayüzlerini yönetme becerisine sahip yeni açık kaynaklı yapay zeka modeli Hy4'ü kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-05T21:50:50.749Z

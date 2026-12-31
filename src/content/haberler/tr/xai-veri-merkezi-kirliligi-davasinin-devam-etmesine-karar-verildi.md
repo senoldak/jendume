@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "xAI veri merkezi kirliliği davasının devam etmesine karar verildi"
+title: "xAI Veri Merkezi Kirliliği Davasının Devam Etmesine Karar Verildi"
 description: "Federal bir yargıç, xAI'ın Memphis yakınlarındaki Colossus veri merkezinde gerekli izinler olmadan gaz türbini çalıştırdığı iddiasıyla açılan davanın düşürülmesi talebini reddetti."
 category: teknoloji
 date: 2026-10-31T21:51:58.385Z

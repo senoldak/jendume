@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Abu Dhabi yönetimi yapay zekâ entegrasyonu için dört anlaşma imzaladı"
+title: "OpenAI ve Abu Dhabi Yönetimi Yapay Zekâ Entegrasyonu İçin Dört Anlaşma İmzaladı"
 description: "OpenAI yöneticisi Sam Altman, Abu Dhabi’de kamu hizmetleri, yatırım analizi, eğitim ve enerji alanlarında yapay zekâ iş birliğini kapsayan dört anlaşmaya imza attı."
 category: ekonomi
 date: 2026-11-02T15:51:02.238Z

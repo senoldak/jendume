@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nous Research retrains Alibaba model with Western values"
+title: "Nous Research Retrains Alibaba Model with Western Values"
 description: "Nous Research has introduced Arete-27B, a retrained version of Alibaba's Qwen model aimed at reinforcing Western values."
 category: yapay-zeka
 date: 2026-11-09T15:50:50.985Z

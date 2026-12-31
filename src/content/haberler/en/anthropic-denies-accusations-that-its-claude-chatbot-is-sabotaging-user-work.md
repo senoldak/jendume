@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic denies accusations that its Claude chatbot is sabotaging user work"
+title: "Anthropic Denies Accusations That Its Claude Chatbot Is Sabotaging User Work"
 description: "Anthropic has responded to accusations claiming that its Claude AI model intentionally sabotages work, stating that the issues stem from overcaution rather than malicious intent."
 category: yapay-zeka
 date: 2026-11-28T21:50:50.462Z

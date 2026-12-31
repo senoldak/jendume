@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, siber güvenlik odaklı Gemini Titanium modelini kullanıma sundu"
+title: "Google, Siber Güvenlik Odaklı Gemini Titanium Modelini Kullanıma Sundu"
 description: "Google, yazılım açıklarını tespit edip yamalar üretebilen en gelişmiş siber güvenlik yapay zekâ modeli Gemini Titanium'u seçkin ortaklarına açtı."
 category: teknoloji
 date: 2026-12-16T17:50:57.300Z

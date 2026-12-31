@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "JPMorgan and Amazon begin blocking personal artificial intelligence agents"
+title: "JPMorgan and Amazon Begin Blocking Personal Artificial Intelligence Agents"
 description: "Major banking and retail companies, including JPMorgan Chase and Amazon, are moving to block AI personal agents that operate on behalf of customers."
 category: teknoloji
 date: 2026-11-01T15:50:57.935Z

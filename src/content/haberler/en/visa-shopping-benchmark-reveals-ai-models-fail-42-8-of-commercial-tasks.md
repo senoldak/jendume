@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Visa shopping benchmark reveals AI models fail 42.8% of commercial tasks"
+title: "Visa Shopping Benchmark Reveals AI Models Fail 42.8% of Commercial Tasks"
 description: "A new study by Visa shows that AI models are not yet reliable enough for complex shopping tasks, failing nearly half of their test runs."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Neel Nanda yapay zekâ geliştirme hızına karşı Google DeepMind'dan istifa etti"
+title: "Neel Nanda Yapay Zekâ Geliştirme Hızına Karşı Google DeepMind'dan İstifa Etti"
 description: "Google DeepMind'ın yorumlanabilirlik ekibi lideri Neel Nanda, yapay zekâ geliştirme hızının güvenlik önlemlerini aştığını belirterek görevinden ayrıldı."
 category: perspektif
 date: 2026-12-18T19:51:19.476Z

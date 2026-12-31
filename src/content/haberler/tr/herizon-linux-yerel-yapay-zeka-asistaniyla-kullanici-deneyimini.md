@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Herizon Linux, yerel yapay zekâ asistanıyla kullanıcı deneyimini kolaylaştırıyor"
+title: "Herizon Linux, Yerel Yapay Zekâ Asistanıyla Kullanıcı Deneyimini Kolaylaştırıyor"
 description: "Debian tabanlı yeni işletim sistemi Herizon Linux, internet bağlantısı gerektirmeyen ve düşük donanımlarda çalışan yerleşik bir sohbet robotu sunuyor."
 category: teknoloji
 date: 2026-12-16T19:50:53.223Z

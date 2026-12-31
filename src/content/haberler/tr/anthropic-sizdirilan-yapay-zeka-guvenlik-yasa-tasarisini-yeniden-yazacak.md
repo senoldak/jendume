@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic sızdırılan yapay zekâ güvenlik yasa tasarısını yeniden yazacak"
+title: "Anthropic Sızdırılan Yapay Zekâ Güvenlik Yasa Tasarısını Yeniden Yazacak"
 description: "Anthropic, ABD Kongresine sunduğu taslak yapay zekâ güvenlik yasa tasarısının eleştiriler üzerine yeniden yazılacağını bildirdi."
 category: dunya
 date: 2026-10-20T15:50:57.745Z

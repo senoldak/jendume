@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ şirketleri yasal denetim çağrısında bulundu"
+title: "Yapay Zekâ Şirketleri Yasal Denetim Çağrısında Bulundu"
 description: "Büyük yapay zekâ geliştiricileri İngiltere parlamentosunda düzenlenen oturumda, gönüllü taahhütlerin yetersiz olduğunu belirterek bağlayıcı yasal kuralların getirilmesini istedi."
 category: dunya
 date: 2026-10-13T20:51:04.486Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Bedrock AgentCore introduces live web preview via session endpoints"
+title: "Amazon Bedrock AgentCore Introduces Live Web Preview via Session Endpoints"
 description: "Amazon has launched a new AgentCore runtime capability that allows developers to preview web applications built by AI coding agents in real-time."
 category: teknoloji
 date: 2026-10-30T21:52:07.228Z

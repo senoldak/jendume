@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ByteDance launches SeedWorld programmable world model for interactive 4D scenes"
+title: "ByteDance Launches SeedWorld Programmable World Model for Interactive 4D Scenes"
 description: "ByteDance unveiled SeedWorld 1.0 Preview, an interactive world model that simulates physics, generates audio, and boosts real-world robot success rates."
 category: teknoloji
 date: 2026-12-30T15:50:58.643Z

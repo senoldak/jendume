@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Baidu launches Unlimited OCR 2 for parsing hundred-page documents"
+title: "Baidu Launches Unlimited OCR 2 for Parsing Hundred-Page Documents"
 description: "Baidu has launched Unlimited OCR 2, an open-source vision-language model designed to parse books and long reports of hundreds of pages in a single request."
 category: teknoloji
 date: 2026-10-27T07:50:56.978Z

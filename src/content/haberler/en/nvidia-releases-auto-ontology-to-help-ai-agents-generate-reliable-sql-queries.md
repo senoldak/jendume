@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA releases Auto Ontology to help AI agents generate reliable SQL queries"
+title: "NVIDIA Releases Auto Ontology to Help AI Agents Generate Reliable SQL Queries"
 description: "NVIDIA has launched Auto Ontology, an open-source semantic layer designed to help AI agents accurately query enterprise databases."
 category: teknoloji
 date: 2026-11-02T09:51:00.411Z

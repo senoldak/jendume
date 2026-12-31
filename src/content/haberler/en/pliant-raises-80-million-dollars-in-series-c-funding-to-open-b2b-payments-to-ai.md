@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pliant raises 80 million dollars in Series C funding to open B2B payments to AI agents"
+title: "Pliant Raises 80 Million Dollars in Series C Funding to Open B2B Payments to AI Agents"
 description: "Berlin-based fintech Pliant has secured an 80 million dollar Series C funding round to integrate AI agents into its B2B payment infrastructure."
 category: ekonomi
 date: 2026-11-04T19:50:54.161Z

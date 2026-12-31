@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Coursemojo reading assistant improves student performance in classrooms"
+title: "Coursemojo Reading Assistant Improves Student Performance in Classrooms"
 description: "A study in Jackson schools reveals that an AI-powered reading tool positively impacts student assessment scores and learning outcomes."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

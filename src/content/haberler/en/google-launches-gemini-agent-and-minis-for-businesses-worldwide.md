@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Gemini agent and minis for businesses worldwide"
+title: "Google Launches Gemini Agent and Minis for Businesses Worldwide"
 description: "Google has rolled out its Gemini agent and minis for businesses globally, while Meta expands its AI assistant to Messenger."
 category: yapay-zeka
 date: 2026-12-10T09:51:28.746Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta suspends its new AI data collection plan"
+title: "Meta Suspends Its New AI Data Collection Plan"
 description: "Meta has suspended its new internet-wide AI data collection plan following publisher objections and legal pressures in Europe."
 category: dunya
 date: 2026-11-10T03:50:57.410Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Novarc and Valstad partner to bring AI welding software to ship fabrication"
+title: "Novarc and Valstad Partner to Bring AI Welding Software to Ship Fabrication"
 description: "Novarc has signed an agreement with Valstad to integrate its NovAI adaptive-welding software into robotic shipbuilding systems."
 category: teknoloji
 date: 2026-12-02T19:50:58.025Z

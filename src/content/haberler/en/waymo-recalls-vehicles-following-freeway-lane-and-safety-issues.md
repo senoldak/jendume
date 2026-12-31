@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Waymo recalls vehicles following freeway lane and safety issues"
+title: "Waymo Recalls Vehicles Following Freeway Lane and Safety Issues"
 description: "Google's autonomous vehicle subsidiary Waymo has recalled over 4,400 cars following incidents involving robotaxis entering closed highway lanes."
 category: teknoloji
 date: 2026-11-28T15:50:49.336Z

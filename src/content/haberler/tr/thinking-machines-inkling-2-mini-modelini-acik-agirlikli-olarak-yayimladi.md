@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Thinking Machines, Inkling 2 Mini modelini açık ağırlıklı olarak yayımladı"
+title: "Thinking Machines, Inkling 2 Mini Modelini Açık Ağırlıklı Olarak Yayımladı"
 description: "Thinking Machines, orta katmanlarını döngüsel olarak yeniden kullanarak 32 GB bellekli bilgisayarlarda yüksek kodlama performansı sunan Inkling 2 Mini modelini kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-21T13:50:50.702Z

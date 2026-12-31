@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Smart TV ads and trackers are being removed using AI coding tools"
+title: "Smart TV Ads and Trackers Are Being Removed Using AI Coding Tools"
 description: "Developers are utilizing artificial intelligence coding tools to quickly strip ads, tracking software, and bloatware from modern smart TVs."
 category: teknoloji
 date: 2026-10-21T03:50:56.510Z

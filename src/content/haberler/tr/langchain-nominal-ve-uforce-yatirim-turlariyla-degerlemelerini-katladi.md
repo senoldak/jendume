@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LangChain, Nominal ve UFORCE yatırım turlarıyla değerlemelerini katladı"
+title: "LangChain, Nominal ve UFORCE Yatırım Turlarıyla Değerlemelerini Katladı"
 description: "Beş yapay zekâ girişimi, kasım ayındaki yatırım turlarında toplam 1,44 milyar dolar toplarken değerlemelerinde hızlı bir artış yaşandı."
 category: ekonomi
 date: 2026-11-16T09:50:55.722Z

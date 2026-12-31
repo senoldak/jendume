@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Inner Mongolia data center investments strain local power grids"
+title: "Inner Mongolia Data Center Investments Strain Local Power Grids"
 description: "China's push to turn Inner Mongolia into an AI data center hub faces significant power grid constraints due to surging energy demand."
 category: ekonomi
 date: 2026-12-25T07:50:55.827Z

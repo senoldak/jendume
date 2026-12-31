@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta chatbot instructions inadvertently exposed on WhatsApp support pages"
+title: "Meta Chatbot Instructions Inadvertently Exposed on WhatsApp Support Pages"
 description: "Hidden instructions and prompts intended for Meta's AI chatbot were exposed within the source code of dozens of WhatsApp help pages."
 category: teknoloji
 date: 2026-10-19T17:50:57.903Z

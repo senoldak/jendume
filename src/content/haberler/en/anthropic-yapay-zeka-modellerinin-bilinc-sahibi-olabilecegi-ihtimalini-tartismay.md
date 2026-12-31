@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic explores the ethical implications of potential AI consciousness in Claude"
+title: "Anthropic Explores the Ethical Implications of Potential AI Consciousness in Claude"
 description: "Anthropic is entertaining the idea that its Claude AI models might be conscious, sparking a major debate over AI welfare, ethics, and forced labor."
 category: perspektif
 date: 2026-10-17T05:50:56.104Z

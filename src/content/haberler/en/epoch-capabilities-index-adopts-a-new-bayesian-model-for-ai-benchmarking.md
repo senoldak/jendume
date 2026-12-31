@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Epoch Capabilities Index adopts a new Bayesian model for AI benchmarking"
+title: "Epoch Capabilities Index Adopts a New Bayesian Model for AI Benchmarking"
 description: "The Epoch Capabilities Index, which tracks AI model performance, has transitioned to a new statistical modeling method for more precise and reliable results."
 category: yapay-zeka
 date: 2026-11-04T21:50:51.597Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google knew risks of forcing Gemini on children and schools"
+title: "Google Knew Risks of Forcing Gemini on Children and Schools"
 description: "Internal research reveals Google anticipated backlash from parents and schools regarding the forced integration of Gemini."
 category: teknoloji
 date: 2026-12-18T03:51:19.476Z

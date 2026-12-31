@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta Muse Realtime Voice modelini geliştiricilerin kullanımına açtı"
+title: "Meta Muse Realtime Voice Modelini Geliştiricilerin Kullanımına Açtı"
 description: "Meta, sesli asistanların daha doğal iletişim kurmasını sağlayan yeni konuşmadan konuşmaya (speech-to-speech) modelini erişime açtı."
 category: yapay-zeka
 date: 2026-12-18T11:51:13.031Z

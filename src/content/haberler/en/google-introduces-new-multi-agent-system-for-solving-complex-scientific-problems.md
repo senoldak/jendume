@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google introduces new multi-agent system for solving complex scientific problems"
+title: "Google Introduces New Multi-Agent System for Solving Complex Scientific Problems"
 description: "Google has unveiled a new multi-agent system designed to tackle long-standing challenges in fields like mathematics and software engineering."
 category: bilim
 date: 2026-11-13T21:50:54.301Z

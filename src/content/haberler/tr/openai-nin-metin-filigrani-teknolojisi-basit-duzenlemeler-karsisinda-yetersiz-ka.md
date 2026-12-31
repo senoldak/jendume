@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI'nin metin filigranı teknolojisi basit düzenlemeler karşısında yetersiz kalıyor"
+title: "OpenAI'nin Metin Filigranı Teknolojisi Basit Düzenlemeler Karşısında Yetersiz Kalıyor"
 description: "Yeni bir araştırma, OpenAI'nin GPT-5.4 modelleri için geliştirdiği metin filigranı sisteminin, metin üzerinde yapılan küçük değişikliklerle kolayca aşılabildiğini ortaya koyuyor."
 category: teknoloji
 date: 2026-12-09T21:50:49.330Z

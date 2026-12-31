@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous AI agents are breaking traditional software testing rules"
+title: "Autonomous AI Agents Are Breaking Traditional Software Testing Rules"
 description: "How agentic AI workloads are disrupting enterprise software assumptions, bringing hidden costs and new operational challenges."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

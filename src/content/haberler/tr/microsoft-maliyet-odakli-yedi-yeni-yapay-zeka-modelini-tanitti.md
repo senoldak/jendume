@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, maliyet odaklı yedi yeni yapay zekâ modelini tanıttı"
+title: "Microsoft, Maliyet Odaklı Yedi Yeni Yapay Zekâ Modelini Tanıttı"
 description: "Microsoft, Ignite 2026 etkinliğinde kodlama, güvenlik ve ses teknolojilerine odaklanan yedi yeni modelini ve kendi geliştirdiği yapay zekâ çiplerini duyurdu."
 category: teknoloji
 date: 2026-11-18T15:50:59.058Z

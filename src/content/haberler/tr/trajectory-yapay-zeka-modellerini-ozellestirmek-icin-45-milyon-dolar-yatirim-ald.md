@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Trajectory, yapay zekâ modellerini özelleştirmek için 45 milyon dolar yatırım aldı"
+title: "Trajectory, Yapay Zekâ Modellerini Özelleştirmek İçin 45 Milyon Dolar Yatırım Aldı"
 description: "ABD merkezli girişim Trajectory, şirketlerin genel amaçlı yapay zekâ modellerini hukuk ve finans gibi uzmanlık gerektiren alanlarda eğitebilmesini sağlayan platformu için fon topladı."
 category: ekonomi
 date: 2026-11-03T15:50:53.072Z

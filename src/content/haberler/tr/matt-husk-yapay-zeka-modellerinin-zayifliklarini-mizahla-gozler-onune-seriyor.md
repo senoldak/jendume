@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Matt Husk, yapay zekâ modellerinin zayıflıklarını mizahla gözler önüne seriyor"
+title: "Matt Husk, Yapay Zekâ Modellerinin Zayıflıklarını Mizahla Gözler Önüne Seriyor"
 description: "Yapay zekâ modellerini günlük görevlerde test eden içerik üreticisi Matt Husk, şirketlerin \"her şeyi yapabilir\" iddiasını mizahi videolarla sorguluyor."
 category: perspektif
 date: 2026-11-05T11:50:53.328Z

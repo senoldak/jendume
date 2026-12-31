@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches Claude Ship to automate software code reviews and approvals"
+title: "Anthropic Launches Claude Ship to Automate Software Code Reviews and Approvals"
 description: "Anthropic has released Claude Ship, a suite of artificial intelligence agents designed to automate code reviews, bug fixes, and pull request approvals on GitHub."
 category: teknoloji
 date: 2026-11-24T03:50:48.950Z

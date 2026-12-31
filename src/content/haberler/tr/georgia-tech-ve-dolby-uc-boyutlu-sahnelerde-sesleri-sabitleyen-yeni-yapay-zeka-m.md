@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Georgia Tech ve Dolby, üç boyutlu sahnelerde sesleri sabitleyen yeni yapay zekâ modelleri geliştirdi"
+title: "Georgia Tech ve Dolby, Üç Boyutlu Sahnelerde Sesleri Sabitleyen Yeni Yapay Zekâ Modelleri Geliştirdi"
 description: "Araştırmacılar, üç boyutlu ortamlarda ses kaynaklarını görsele değil gerçekçi konumlara sabitleyen ses odaklı yeni yapay zekâ modelleri tanıttı."
 category: bilim
 date: 2026-12-01T21:50:52.612Z

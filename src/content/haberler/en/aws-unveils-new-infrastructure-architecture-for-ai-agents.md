@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS unveils new infrastructure architecture for AI agents"
+title: "AWS Unveils New Infrastructure Architecture for AI Agents"
 description: "Amazon Web Services announced a comprehensive suite of tools and hardware designed to support autonomous AI agents as enterprise super users."
 category: teknoloji
 date: 2026-12-02T03:51:01.226Z

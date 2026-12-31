@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TDK, yapay zekâ veri merkezleri ve robotlar için 635 milyon dolar yatıracak"
+title: "TDK, Yapay Zekâ Veri Merkezleri ve Robotlar İçin 635 Milyon Dolar Yatıracak"
 description: "Japon teknoloji şirketi TDK, yapay zekâ veri merkezleri ve insansı robotlarda kullanılan TMR sensör üretimini artırmak için 635 milyon dolar yatırım yapacağını duyurdu."
 category: teknoloji
 date: 2026-11-26T21:50:49.901Z

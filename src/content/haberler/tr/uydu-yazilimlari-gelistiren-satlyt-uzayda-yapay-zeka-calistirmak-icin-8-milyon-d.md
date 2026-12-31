@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uydu yazılımları geliştiren Satlyt, uzayda yapay zekâ çalıştırmak için 8 milyon dolar yatırım aldı"
+title: "Uydu Yazılımları Geliştiren Satlyt, Uzayda Yapay Zekâ Çalıştırmak İçin 8 Milyon Dolar Yatırım Aldı"
 description: "Eski Google ve SpaceX çalışanları tarafından kurulan Satlyt, uydularda yapay zekâ modellerinin çalışmasını sağlayan yazılımı için 8 milyon dolarlık tohum yatırım topladı."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

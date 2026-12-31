@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave Florida'da eski bir çelik fabrikasını veri merkezine dönüştürüyor"
+title: "CoreWeave Florida'da Eski Bir Çelik Fabrikasını Veri Merkezine Dönüştürüyor"
 description: "CoreWeave, Florida'da atıl durumdaki bir endüstriyel araziyi yapay zekâ odaklı veri merkezine dönüştürmek için harekete geçti."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

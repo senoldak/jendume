@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Base Labs, Inkling 2 Small modelini daha verimli kılan Nibbling sürümünü çıkardı"
+title: "Base Labs, Inkling 2 Small Modelini Daha Verimli Kılan Nibbling Sürümünü Çıkardı"
 description: "Base Labs, Thinking Machines'in Inkling 2 Small modelini optimize ederek çıktı token sayısını %35 azaltan Nibbling sürümünü yayımladı."
 category: yapay-zeka
 date: 2026-12-16T03:50:51.217Z

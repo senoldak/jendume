@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic CEO'su Amodei halka arz öncesinde işlem gücü belirsizliğine dikkat çekti"
+title: "Anthropic CEO'su Amodei Halka Arz Öncesinde İşlem Gücü Belirsizliğine Dikkat Çekti"
 description: "Anthropic CEO'su Dario Amodei, rekor düzeydeki halka arzın eşiğinde şirketin en büyük ikileminin işlem gücü yatırımları olduğunu belirtti."
 category: ekonomi
 date: 2026-11-14T19:50:50.670Z

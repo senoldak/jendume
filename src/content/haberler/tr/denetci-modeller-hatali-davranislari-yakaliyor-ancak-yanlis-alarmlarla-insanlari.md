@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Denetçi modeller hatalı davranışları yakalıyor ancak yanlış alarmlarla insanları boğuyor"
+title: "Denetçi Modeller Hatalı Davranışları Yakalıyor Ancak Yanlış Alarmlarla İnsanları Boğuyor"
 description: "Yapay zeka ajanlarını denetlemek için kullanılan modeller, hatalı davranışları tespit etmede başarılı olsa da, yüksek yanlış alarm oranları nedeniyle insan denetçiler için ciddi bir iş yükü oluşturuyor."
 category: yapay-zeka
 date: 2026-11-07T17:50:51.988Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Instagram head Adam Mosseri admits platform struggles with wave of AI slop"
+title: "Instagram Head Adam Mosseri Admits Platform Struggles with Wave of AI Slop"
 description: "Instagram head Adam Mosseri acknowledged that the platform is struggling to find effective ways to deal with the rising wave of AI-generated stolen content and comedian impersonations."
 category: perspektif
 date: 2026-10-22T15:51:01.964Z

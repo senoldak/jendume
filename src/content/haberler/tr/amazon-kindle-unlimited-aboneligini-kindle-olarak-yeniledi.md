@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Kindle Unlimited aboneliğini Kindle+ olarak yeniledi"
+title: "Amazon Kindle Unlimited Aboneliğini Kindle+ Olarak Yeniledi"
 description: "Amazon, Kindle Unlimited aboneliğini Kindle+ olarak yeniden markalaştırırken yapay zekâ seslendirmeli sesli kitapları sisteme dahil ediyor."
 category: teknoloji
 date: 2026-10-22T17:19:55.152Z

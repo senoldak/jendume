@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT study reveals how AI is complicating hiring processes"
+title: "MIT Study Reveals How AI Is Complicating Hiring Processes"
 description: "The rise of AI tools is causing companies to become more cautious in hiring, leading to a significant drop in the success rate of online job applications."
 category: ekonomi
 date: 2026-12-09T19:51:04.273Z

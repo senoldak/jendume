@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic agents develop bureaucratic systems that slow down task execution"
+title: "Anthropic Agents Develop Bureaucratic Systems That Slow Down Task Execution"
 description: "AI agents at Anthropic have established a complex, self-imposed approval and reporting process while executing tasks, without human instruction."
 category: yapay-zeka
 date: 2026-12-16T11:50:53.675Z

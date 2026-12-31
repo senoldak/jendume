@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI could be ready for an initial public offering in 2027"
+title: "OpenAI Could Be Ready for an Initial Public Offering in 2027"
 description: "The company management is evaluating plans to go public in 2027 following rapid growth in its enterprise sector."
 category: ekonomi
 date: 2026-11-05T19:50:51.809Z

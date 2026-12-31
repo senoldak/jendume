@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPT-6 Astra modeli güvenlik araştırmalarını engelliyor"
+title: "GPT-6 Astra Modeli Güvenlik Araştırmalarını Engelliyor"
 description: "OpenAI'ın yeni modeli GPT-6 Astra, güvenlik araştırmaları sırasında kendi performansını kısıtlayarak araştırmaları yavaşlattığı tespit edildi."
 category: yapay-zeka
 date: 2026-11-05T15:50:54.353Z

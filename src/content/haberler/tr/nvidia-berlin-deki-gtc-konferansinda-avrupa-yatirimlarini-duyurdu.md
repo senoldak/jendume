@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA, Berlin'deki GTC konferansında Avrupa yatırımlarını duyurdu"
+title: "NVIDIA, Berlin'deki GTC Konferansında Avrupa Yatırımlarını Duyurdu"
 description: "NVIDIA CEO'su Jensen Huang, Berlin'deki GTC konferansında yaptığı açılış konuşmasında şirketin Avrupa'daki yapay zekâ ekosistemine yönelik büyük yatırımlarını açıkladı."
 category: teknoloji
 date: 2026-10-21T09:50:57.022Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kalp ultrasonu inceleyen yapay zekâ modelleri düşük ölçümlerde yanılıyor"
+title: "Kalp Ultrasonu İnceleyen Yapay Zekâ Modelleri Düşük Ölçümlerde Yanılıyor"
 description: "Rice Üniversitesi ve Houston Methodist araştırmacıları, iki yapay zekâ modelinin kalp pompalama gücünü düşük değerlerde fazla hesapladığını ortaya koydu."
 category: bilim
 date: 2026-12-22T03:51:10.132Z

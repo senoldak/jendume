@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cursor considers phasing out Chinese AI models amid geopolitical concerns"
+title: "Cursor Considers Phasing Out Chinese AI Models amid Geopolitical Concerns"
 description: "A US House committee report reveals that software development platform Cursor is exploring the removal of Chinese-developed AI models from its systems due to security risks."
 category: dunya
 date: 2026-11-21T17:50:54.453Z

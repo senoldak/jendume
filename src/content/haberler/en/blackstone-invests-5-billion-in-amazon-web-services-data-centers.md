@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Blackstone invests $5 billion in Amazon Web Services data centers"
+title: "Blackstone Invests $5 Billion in Amazon Web Services Data Centers"
 description: "Blackstone has acquired a majority stake in 13 Amazon Web Services data centers, marking a major investment in AI infrastructure."
 category: ekonomi
 date: 2026-11-16T19:50:52.954Z

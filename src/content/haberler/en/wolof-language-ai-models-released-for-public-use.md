@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Wolof language AI models released for public use"
+title: "Wolof Language AI Models Released for Public Use"
 description: "Five new AI models for the Wolof language, spoken by 16 million people in West Africa, have been released for free non-commercial use."
 category: yapay-zeka
 date: 2026-11-19T21:51:00.183Z

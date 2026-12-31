@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uluslararası Para Fonu yapay zekâ yatırımlarının küresel ekonomi için risk oluşturduğunu belirtti"
+title: "Uluslararası Para Fonu Yapay Zekâ Yatırımlarının Küresel Ekonomi İçin Risk Oluşturduğunu Belirtti"
 description: "IMF Başkanı Kristalina Georgieva, küresel ekonominin aşırı derecede yapay zekâ yatırımlarına bağımlı hale geldiğini ve bu durumun finansal istikrarı tehdit edebileceğini vurguladı."
 category: ekonomi
 date: 2026-11-16T21:50:54.664Z

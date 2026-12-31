@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Kyber rafı 500 evin tükettiği kadar elektrik harcayacak"
+title: "NVIDIA Kyber Rafı 500 Evin Tükettiği Kadar Elektrik Harcayacak"
 description: "NVIDIA'nın yeni nesil Rubin Ultra NVL576 sistemini taşıyacak olan Kyber rafı, tek başına 600 kW güç tüketerek veri merkezlerinde enerji devrimi yaratmaya hazırlanıyor."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

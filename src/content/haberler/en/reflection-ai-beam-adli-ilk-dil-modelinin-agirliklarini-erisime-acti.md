@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reflection AI releases open weights for its Beam language model"
+title: "Reflection AI Releases Open Weights for Its Beam Language Model"
 description: "Startup Reflection AI has made the weights of its 501-billion-parameter language model Beam available on Hugging Face."
 category: yapay-zeka
 date: 2026-10-16T23:20:56.430Z

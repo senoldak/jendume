@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic prepares for public debut with valuation up to two trillion dollars"
+title: "Anthropic Prepares for Public Debut with Valuation up to Two Trillion Dollars"
 description: "Frontier AI lab Anthropic is preparing for a public debut with a valuation of up to $2 trillion, while explicitly warning in its IPO prospectus that its products pose existential risks to humanity."
 category: ekonomi
 date: 2026-10-27T19:51:01.132Z

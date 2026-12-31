@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Netflix ve Alman seslendirme sanatçıları yapay zekâ eğitiminde bölündü"
+title: "Netflix ve Alman Seslendirme Sanatçıları Yapay Zekâ Eğitiminde Bölündü"
 description: "Almanya'da seslendirme sanatçıları ile Netflix arasında imzalanan yeni sözleşme, yapay zekâ eğitimi için ses verilerinin kullanımına izin vermesi nedeniyle sanatçıları böldü."
 category: perspektif
 date: 2026-12-26T15:50:54.333Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic çalışan profilinde ve iş yapış biçimlerinde radikal değişim yaşandı"
+title: "Anthropic Çalışan Profilinde ve İş Yapış Biçimlerinde Radikal Değişim Yaşandı"
 description: "Anthropic tarafından yayımlanan yeni rapor, şirketin iş yapış biçimlerinde ve çalışan profilinde yaşanan radikal değişimleri gözler önüne serdi."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

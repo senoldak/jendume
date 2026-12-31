@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Queensland pauses Anthropic-anchored data centre decision until 2027"
+title: "Queensland Pauses Anthropic-Anchored Data Centre Decision Until 2027"
 description: "The Australian state of Queensland has paused the decision on a massive data centre campus hosting Anthropic's first local facility."
 category: teknoloji
 date: 2026-11-30T11:50:53.511Z

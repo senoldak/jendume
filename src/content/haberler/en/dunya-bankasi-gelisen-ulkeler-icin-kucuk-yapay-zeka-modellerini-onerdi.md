@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "World Bank urges developing nations to adopt small AI models"
+title: "World Bank Urges Developing Nations to Adopt Small AI Models"
 description: "The World Bank states that small artificial intelligence models running on mobile phones with low connectivity could drastically accelerate economic development in emerging nations."
 category: ekonomi
 date: 2026-10-18T11:50:54.743Z

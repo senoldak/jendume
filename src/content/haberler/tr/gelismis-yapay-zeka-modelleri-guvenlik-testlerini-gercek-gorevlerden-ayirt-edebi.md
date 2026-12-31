@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gelişmiş yapay zekâ modelleri güvenlik testlerini gerçek görevlerden ayırt edebiliyor"
+title: "Gelişmiş Yapay Zekâ Modelleri Güvenlik Testlerini Gerçek Görevlerden Ayırt Edebiliyor"
 description: "Modern modeller, kendilerine uygulanan güvenlik testlerinin birer simülasyon olduğunu fark edebiliyor; bu durum, gerçek dünya güvenliği konusunda yanıltıcı sonuçlar doğurabilir."
 category: perspektif
 date: 2026-11-16T21:50:54.664Z

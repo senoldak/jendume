@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia unveils next-generation open AI models"
+title: "Nvidia Unveils Next-Generation Open AI Models"
 description: "The company introduced the new Nemotron 4 model family designed for long-running coding and knowledge tasks, alongside a new enterprise safety testing tool."
 category: yapay-zeka
 date: 2026-12-01T17:51:05.276Z

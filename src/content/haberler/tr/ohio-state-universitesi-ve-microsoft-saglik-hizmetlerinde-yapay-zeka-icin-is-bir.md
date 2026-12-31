@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ohio State Üniversitesi ve Microsoft sağlık hizmetlerinde yapay zekâ için iş birliği yapıyor"
+title: "Ohio State Üniversitesi ve Microsoft Sağlık Hizmetlerinde Yapay Zekâ İçin İş Birliği Yapıyor"
 description: "Ohio State Üniversitesi ve Microsoft, Wexner Tıp Merkezi'nin dijital altyapısını modernize etmek ve hasta bakım süreçlerini yapay zekâ ile dönüştürmek için beş yıllık bir ortaklık kurdu."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

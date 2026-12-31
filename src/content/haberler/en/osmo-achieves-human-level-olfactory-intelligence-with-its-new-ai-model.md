@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Osmo achieves human-level olfactory intelligence with its new AI model"
+title: "Osmo Achieves Human-Level Olfactory Intelligence with Its New AI Model"
 description: "Osmo has developed an AI model capable of detecting and discriminating smells at a human level, opening new possibilities in fragrance design and medical diagnostics."
 category: teknoloji
 date: 2026-11-19T09:50:58.427Z

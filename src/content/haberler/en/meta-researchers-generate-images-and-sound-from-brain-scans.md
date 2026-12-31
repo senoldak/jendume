@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta researchers generate images and sound from brain scans"
+title: "Meta Researchers Generate Images and Sound from Brain Scans"
 description: "Meta FAIR team published an experiment that produces approximate images and sound from fMRI scans of individuals watching films."
 category: bilim
 date: 2026-12-13T21:50:51.136Z

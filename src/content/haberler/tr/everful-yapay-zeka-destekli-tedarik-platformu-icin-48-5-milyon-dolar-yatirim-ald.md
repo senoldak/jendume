@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Everful yapay zekâ destekli tedarik platformu için 48,5 milyon dolar yatırım aldı"
+title: "Everful Yapay Zekâ Destekli Tedarik Platformu İçin 48,5 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı B2B tedarik platformu Everful, A serisi yatırım turunda 48,5 milyon dolar finansman sağladı."
 category: ekonomi
 date: 2026-11-20T13:50:56.879Z

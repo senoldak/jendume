@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Opami Protect yapay zekâ için özel veri gizleme modelini tanıttı"
+title: "Opami Protect Yapay Zekâ İçin Özel Veri Gizleme Modelini Tanıttı"
 description: "Lizbon merkezli girişim Opami, yapay zekâ modellerine metin gönderilmeden önce kişisel verileri gizleyen yeni aracı Opami Protect'i kullanıma sundu."
 category: teknoloji
 date: 2026-12-02T09:50:59.395Z

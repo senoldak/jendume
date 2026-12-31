@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Samsung prepares to introduce its first humanoid robot"
+title: "Samsung Prepares to Introduce Its First Humanoid Robot"
 description: "Samsung is advancing its humanoid robot project under the Robotics eXperience unit to transform its manufacturing processes."
 category: teknoloji
 date: 2026-11-29T17:50:54.910Z

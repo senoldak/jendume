@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "XBOW yapay zekâ ajanlarıyla altı günde Chrome açığı bulup 250 bin dolar kazandı"
+title: "XBOW Yapay Zekâ Ajanlarıyla Altı Günde Chrome Açığı Bulup 250 Bin Dolar Kazandı"
 description: "Güvenlik şirketi XBOW, OpenAI modelini kullanarak altı günde Google Chrome için ödüllü bir güvenlik açığı zinciri geliştirdi."
 category: teknoloji
 date: 2026-10-17T15:50:56.276Z

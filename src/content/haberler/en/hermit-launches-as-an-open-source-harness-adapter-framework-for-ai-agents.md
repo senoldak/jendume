@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hermit launches as an open-source harness adapter framework for AI agents"
+title: "Hermit Launches as an Open-Source Harness Adapter Framework for AI Agents"
 description: "Infini-AI-Lab has released Hermit, an open-source framework that adapts AI agents to new tasks without modifying their core models."
 category: yapay-zeka
 date: 2026-10-29T09:51:34.726Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SemiAnalysis tarafından geliştirilen GDPx testi yapay zekâ ajanlarını zorluyor"
+title: "SemiAnalysis Tarafından Geliştirilen GDPx Testi Yapay Zekâ Ajanlarını Zorluyor"
 description: "Yeni yayımlanan GDPx kıyaslama testi, en gelişmiş yapay zekâ modellerinin gerçek dünya iş simülasyonlarında %12 başarı oranını geçemediğini ortaya koydu."
 category: yapay-zeka
 date: 2026-11-05T17:50:52.539Z

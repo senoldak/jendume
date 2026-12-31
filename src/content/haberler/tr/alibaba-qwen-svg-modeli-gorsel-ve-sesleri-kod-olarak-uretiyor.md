@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba'nın Qwen-SVG modeli görsel ve sesleri kod olarak üretiyor"
+title: "Alibaba'nın Qwen-SVG Modeli Görsel ve Sesleri Kod Olarak Üretiyor"
 description: "Alibaba'nın yeni modeli, görüntü ve sesleri pikseller yerine doğrudan tarayıcıda düzenlenebilir kod blokları halinde oluşturuyor."
 category: yapay-zeka
 date: 2026-12-11T17:50:55.481Z

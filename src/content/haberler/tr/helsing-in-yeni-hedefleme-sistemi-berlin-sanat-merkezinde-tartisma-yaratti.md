@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Helsing'in yeni hedefleme sistemi Berlin sanat merkezinde tartışma yarattı"
+title: "Helsing'in Yeni Hedefleme Sistemi Berlin Sanat Merkezinde Tartışma Yarattı"
 description: "Alman savunma girişimi Helsing'in yapay zekâ tabanlı hedefleme platformunu bir sanat mekânında tanıtması, Berlin'in kültürel çevrelerinde tepki topladı."
 category: perspektif
 date: 2026-11-22T07:50:47.978Z

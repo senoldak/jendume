@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "HPE highlights enterprise AI infrastructure and cost efficiency"
+title: "HPE Highlights Enterprise AI Infrastructure and Cost Efficiency"
 description: "Enterprise artificial intelligence economics are shifting from token costs to effective outcomes, emphasizing utilization and integrated private platforms."
 category: ekonomi
 date: 2026-10-20T15:50:57.745Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otomatik denetim sistemleri yapay zekâ laboratuvarlarını şeffaflaştırıyor"
+title: "Otomatik Denetim Sistemleri Yapay Zekâ Laboratuvarlarını Şeffaflaştırıyor"
 description: "Araştırmacılar, yapay zekâ laboratuvarlarının iç işleyişini güvenli bir şekilde denetlemek için yapay zekâ ajanlarını kullanan yeni bir yöntem geliştirdi."
 category: perspektif
 date: 2026-12-17T19:50:50.458Z

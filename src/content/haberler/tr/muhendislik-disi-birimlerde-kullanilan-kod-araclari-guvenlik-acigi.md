@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mühendislik dışı birimlerde kullanılan kod araçları güvenlik açığı yaratıyor"
+title: "Mühendislik Dışı Birimlerde Kullanılan Kod Araçları Güvenlik Açığı Yaratıyor"
 description: "Şirketlerde mühendislik dışındaki çalışanların yapay zekâ kod araçlarını yaygın kullanması, denetim ve güvenlik süreçlerinde ciddi boşluklar oluşturuyor."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

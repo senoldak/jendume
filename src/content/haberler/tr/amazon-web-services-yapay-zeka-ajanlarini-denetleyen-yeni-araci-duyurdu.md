@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Web Services yapay zekâ ajanlarını denetleyen yeni aracı duyurdu"
+title: "Amazon Web Services Yapay Zekâ Ajanlarını Denetleyen Yeni Aracı Duyurdu"
 description: "Amazon Web Services, yapay zekâ ajanlarının kurallara uymasını sağlayan Greenlight adlı yeni aracını tanıttı."
 category: teknoloji
 date: 2026-12-01T17:51:05.276Z

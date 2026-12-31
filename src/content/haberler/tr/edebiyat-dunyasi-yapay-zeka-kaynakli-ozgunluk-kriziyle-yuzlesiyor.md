@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Edebiyat dünyası yapay zekâ kaynaklı özgünlük kriziyle yüzleşiyor"
+title: "Edebiyat Dünyası Yapay Zekâ Kaynaklı Özgünlük Kriziyle Yüzleşiyor"
 description: "Edebiyat ödülleri, yapay zekâ tarafından yazıldığı iddia edilen eserler nedeniyle güvenilirlik tartışmalarının merkezine yerleşti. Yazarlar ve jüriler, insan yaratıcılığının sınırlarını yeniden tanımlamaya çalışıyor."
 category: perspektif
 date: 2026-12-22T13:51:10.281Z

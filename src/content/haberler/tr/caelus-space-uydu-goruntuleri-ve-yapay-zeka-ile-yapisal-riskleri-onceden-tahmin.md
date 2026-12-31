@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Caelus Space uydu görüntüleri ve yapay zekâ ile yapısal riskleri önceden tahmin ediyor"
+title: "Caelus Space Uydu Görüntüleri ve Yapay Zekâ ile Yapısal Riskleri Önceden Tahmin Ediyor"
 description: "Eski askerler tarafından kurulan Caelus Space, uydu görüntüleri ve yapay zekâ modelleriyle binalar ile köprülerdeki yapısal riskleri önceden tespit ediyor."
 category: teknoloji
 date: 2026-11-30T15:50:55.983Z

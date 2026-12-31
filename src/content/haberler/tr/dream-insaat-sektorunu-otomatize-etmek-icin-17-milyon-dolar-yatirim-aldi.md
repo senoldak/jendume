@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dream, inşaat sektörünü otomatize etmek için 17 milyon dolar yatırım aldı"
+title: "Dream, İnşaat Sektörünü Otomatize Etmek İçin 17 Milyon Dolar Yatırım Aldı"
 description: "Eski Palantir yöneticileri tarafından kurulan Dream, mimari tasarımları fizik kurallarına göre otomatize eden yeni bir yapay zekâ modeli geliştirdi."
 category: teknoloji
 date: 2026-10-29T17:52:11.586Z

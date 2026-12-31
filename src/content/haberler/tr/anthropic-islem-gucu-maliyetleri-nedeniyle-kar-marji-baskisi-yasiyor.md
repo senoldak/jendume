@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, işlem gücü maliyetleri nedeniyle kâr marjı baskısı yaşıyor"
+title: "Anthropic, İşlem Gücü Maliyetleri Nedeniyle Kâr Marjı Baskısı Yaşıyor"
 description: "Halka arz sürecine hazırlanan Anthropic, üçüncü çeyrekte gelirini artırsa da işlem gücü maliyetlerinin toplam gelir içindeki payı yükseldi."
 category: ekonomi
 date: 2026-11-03T17:51:01.548Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tencent üç boyutlu dünyalar oluşturan Hy-World 3 modelini tanıttı"
+title: "Tencent Üç Boyutlu Dünyalar Oluşturan Hy-World 3 Modelini Tanıttı"
 description: "Tencent ekibi metin ve görsellerden yüksek çözünürlükte keşfedilebilir sanal dünyalar üreten yapay zekâ modelini duyurdu."
 category: yapay-zeka
 date: 2026-12-31T11:51:05.523Z

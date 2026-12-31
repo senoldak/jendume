@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yeni orta seviye yapay zekâ modeli Gemini 4 Neon'u duyurdu"
+title: "Google Yeni Orta Seviye Yapay Zekâ Modeli Gemini 4 Neon'u Duyurdu"
 description: "Google, karmaşık kodlama ve analitik akıl yürütme görevleri için tasarlanan yeni orta seviye modeli Gemini 4 Neon'u tanıttı."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

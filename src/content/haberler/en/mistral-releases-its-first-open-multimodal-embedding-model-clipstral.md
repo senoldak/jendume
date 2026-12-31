@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral releases its first open multimodal embedding model Clipstral"
+title: "Mistral Releases Its First Open Multimodal Embedding Model Clipstral"
 description: "French AI company Mistral has launched its first open multimodal embedding model, mapping images, videos, and text into a shared vector space."
 category: yapay-zeka
 date: 2026-12-01T21:50:52.612Z

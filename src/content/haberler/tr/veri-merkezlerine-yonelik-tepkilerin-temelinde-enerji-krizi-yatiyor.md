@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerine yönelik tepkilerin temelinde enerji krizi yatıyor"
+title: "Veri Merkezlerine Yönelik Tepkilerin Temelinde Enerji Krizi Yatıyor"
 description: "Yapay zekâ altyapısının devasa enerji ihtiyacı, yerel topluluklarda tepkilere yol açarken şirketleri yeni enerji stratejileri geliştirmeye zorluyor."
 category: teknoloji
 date: 2026-11-09T19:50:52.824Z

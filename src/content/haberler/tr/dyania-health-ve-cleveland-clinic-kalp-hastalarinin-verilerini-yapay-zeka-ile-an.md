@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dyania Health ve Cleveland Clinic kalp hastalarının verilerini yapay zekâ ile analiz ediyor"
+title: "Dyania Health ve Cleveland Clinic Kalp Hastalarının Verilerini Yapay Zekâ ile Analiz Ediyor"
 description: "Dyania Health tarafından geliştirilen Synapsis AI, 7.800'den fazla kalp hastasının geçmiş sağlık kayıtlarını inceleyerek tedavi süreçlerine destek oluyor."
 category: bilim
 date: 2026-11-13T21:50:54.301Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude, Microsoft 365 üzerindeki yazma yeteneklerini iş kullanıcıları için genişletiyor"
+title: "Claude, Microsoft 365 Üzerindeki Yazma Yeteneklerini İş Kullanıcıları İçin Genişletiyor"
 description: "Anthropic, Claude'un e-posta gönderme ve takvim yönetme gibi Microsoft 365 araçlarını kurumsal müşteriler için varsayılan olarak aktif hale getiriyor."
 category: yapay-zeka
 date: 2026-12-09T19:51:04.273Z

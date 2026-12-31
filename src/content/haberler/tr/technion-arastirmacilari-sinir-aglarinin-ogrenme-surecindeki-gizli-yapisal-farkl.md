@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Technion araştırmacıları sinir ağlarının öğrenme sürecindeki gizli yapısal farkları ortaya çıkardı"
+title: "Technion Araştırmacıları Sinir Ağlarının Öğrenme Sürecindeki Gizli Yapısal Farkları Ortaya Çıkardı"
 description: "Technion - İsrail Teknoloji Enstitüsü araştırmacıları, aynı dış davranışı sergileyen sinir ağlarının öğrenme süreçlerinde farklı yapısal özellikler barındırdığını gösterdi."
 category: bilim
 date: 2026-11-18T07:51:00.288Z

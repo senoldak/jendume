@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Open-weight AI models gain ground in enterprise adoption"
+title: "Open-Weight AI Models Gain Ground in Enterprise Adoption"
 description: "Enterprises are shifting away from relying solely on massive frontier models, favoring flexible and cost-effective open-weight alternatives."
 category: teknoloji
 date: 2026-11-25T19:50:51.179Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI halka arz öncesi 30 milyar dolar ek yatırım görüşmeleri yürütüyor"
+title: "OpenAI Halka Arz Öncesi 30 Milyar Dolar Ek Yatırım Görüşmeleri Yürütüyor"
 description: "Yapay zekâ şirketi OpenAI, halka arz sürecinden önce 30 milyar dolarlık yeni bir özel yatırım turuna hazırlanıyor."
 category: ekonomi
 date: 2026-10-23T03:50:56.832Z

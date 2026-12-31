@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anayasal demokrasi, yapay zekâ güvenliğinin en temel şartı"
+title: "Anayasal Demokrasi, Yapay Zekâ Güvenliğinin En Temel Şartı"
 description: "Yapay zekâ çağında güvenlik sadece teknik önlemlerle sağlanamaz; siyasi özgürlüklerin ve demokrasinin korunması hayati önem taşıyor."
 category: perspektif
 date: 2026-10-13T16:56:53.981Z

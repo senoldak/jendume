@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon builds nuclear power facility in Indiana for data centers"
+title: "Amazon Builds Nuclear Power Facility in Indiana for Data Centers"
 description: "Amazon signed a nuclear energy agreement to supply carbon-free electricity to its expanding artificial intelligence data centers."
 category: teknoloji
 date: 2026-10-20T13:50:57.703Z

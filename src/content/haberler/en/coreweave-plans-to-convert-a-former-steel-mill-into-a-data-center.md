@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave plans to convert a former steel mill into a data center in Florida"
+title: "CoreWeave Plans to Convert a Former Steel Mill into a Data Center in Florida"
 description: "CoreWeave is moving to transform a dormant industrial site in Florida into an AI-focused data center."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

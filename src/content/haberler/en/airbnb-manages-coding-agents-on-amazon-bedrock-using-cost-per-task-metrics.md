@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Airbnb manages coding agents on Amazon Bedrock using cost-per-task metrics"
+title: "Airbnb Manages Coding Agents on Amazon Bedrock Using Cost-per-Task Metrics"
 description: "Airbnb implements a cost-per-task evaluation system on Amazon Bedrock to optimize AI coding agents used by its engineers."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

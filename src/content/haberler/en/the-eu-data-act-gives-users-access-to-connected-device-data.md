@@ -5,7 +5,7 @@ lang: en
 esId: "ab-veri-yasasi-nedir-bagli-cihaz-verisi"
 kjede: {"runder":{"ceviri":2,"redaksiyon":1},"kontrollert":160,"hentet":0}
 uretim: yazi-isleri
-title: "The EU Data Act gives users access to connected device data"
+title: "The EU Data Act Gives Users Access to Connected Device Data"
 description: "The Act has applied since 12 September 2025. Charges for switching cloud provider end entirely on 12 January 2027; until then, providers may pass on only their direct costs."
 category: dunya
 why_matters: "The data a connected device generates no longer stays solely with the company that made it. The EU Data Act sets the conditions and the price at which users, other businesses and public bodies can get to that data."
@@ -31,7 +31,7 @@ Adopted by the European Parliament and the Council, the Act is a regulation. It 
 
 *Source: text of the EU Data Act and the European Commission's explainer page.*
 
-## Which data can users access?
+## Which Data Can Users Access?
 
 A connected product, under the text of the Act, is an item that collects or generates data about its use or surroundings and can transmit that data through a communications service, a physical connection or on-device access. Devices whose main function is to store or process data on someone else's behalf fall outside the definition. The user is the natural or legal person who owns the product, rents it or receives a service related to it.
 
@@ -43,7 +43,7 @@ For products placed on the market after 12 September 2026, the obligation starts
 
 Users who want to share the data with someone else can do so themselves or ask the data holder to pass it to a recipient of their choice. Companies designated as gatekeepers under the Digital Markets Act are an exception: under the text of the Act, they cannot receive data by this route.
 
-## What can the manufacturer do with the data?
+## What Can the Manufacturer Do with the Data?
 
 According to the Commission, the data holder is typically the company that makes the connected product or provides the related service. That company cannot use the non-personal data the product generates without the user's agreement, and the text of the Act ties this to a contract with the user.
 
@@ -53,13 +53,13 @@ Micro and small companies, as manufacturers or service providers, are not subjec
 
 Where personal data is involved, the General Data Protection Regulation (GDPR) is decisive. The Commission says the Data Act is fully compliant with those rules; if the user is not the person whose data is being requested, personal data can be shared only on a valid legal basis such as consent. When users are themselves the people the data concerns, the text of the Act says its rights complement the GDPR rights of access and portability. If the two regulations contradict each other, the rules on the protection of personal data prevail.
 
-## How do other businesses and public bodies get the data?
+## How Do Other Businesses and Public Bodies Get the Data?
 
 Data holders that are obliged to share data may ask the receiving business for reasonable compensation. Under the text of the Act, this compensation must be non-discriminatory and reasonable, and it may include a margin. The ceiling is different for SMEs and non-profit research organisations: according to the Commission, they cannot be charged more than the cost of making the data available. The Commission states that it will publish guidance on how to calculate reasonable compensation.
 
 Requests from public bodies fall into two situations. In a public emergency, data holders other than micro and small enterprises must provide the necessary data free of charge. Outside emergencies, the Commission says, public bodies may request only non-personal data; under the text of the Act, the data holder is entitled to fair compensation for these requests, which do not apply to micro and small enterprises. The same data cannot be requested more than once by more than one public body.
 
-## What do customers pay when they switch cloud provider?
+## What Do Customers Pay When They Switch Cloud Provider?
 
 Switching between providers of cloud and similar data processing services is also covered by the Act. A switching charge is what a customer pays to move to another provider or to its own infrastructure, apart from standard service fees and charges for ending a contract early; it includes data egress charges, the fees for moving data out.
 
@@ -69,13 +69,13 @@ Timing is limited by the Act as well: it sets a maximum notice period of 2 month
 
 Contracts have their own timetable under the Act's fourth chapter, which covers contracts concluded after 12 September 2025. For contracts concluded on or before that date, it will apply from 12 September 2027, provided that they are of indefinite duration or due to run for at least 10 years from 11 January 2024.
 
-## Why were these limits set?
+## Why Were These Limits Set?
 
 The Commission describes the Act's purpose as clarifying who can use what data and under which conditions. It also gives the reasons for the limits. According to the Commission, the ban on competing products is there so that businesses are not deterred from investing in products that generate data. Allowing data holders to request compensation is meant as an incentive to share. The rule that several public bodies cannot repeatedly request the same data is intended to reduce the burden on businesses.
 
 By its own account, the Commission will evaluate the Act's impact within 3 years of its entry into application; the text of the Act sets 12 September 2028 as the date for the report on that evaluation.
 
-## What it shows, and what it does not
+## What It Shows, and What It Does Not
 
 This overview shows the rules the Act sets for connected device data, sharing between businesses, public-body requests and cloud switching, along with their start dates. It does not show how the rules work in practice, how many companies share data or how far switching charges have fallen; the official sources used here give no figures on these points.
 

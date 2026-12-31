@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mathematical education remains vital in the age of artificial intelligence"
+title: "Mathematical Education Remains Vital in the Age of Artificial Intelligence"
 description: "Experts argue that the rise of AI and calculators does not diminish the need to learn mathematics; rather, it makes analytical reasoning and critical thinking more important than ever."
 category: perspektif
 date: 2026-10-21T17:50:58.201Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Monday.com launches Harmony, a voice AI platform for sales calls"
+title: "Monday.com Launches Harmony, a Voice AI Platform for Sales Calls"
 description: "Monday.com has introduced Harmony, a voice AI platform designed to handle sales calls, qualify leads, and pass promising prospects to human representatives."
 category: teknoloji
 date: 2026-10-19T17:50:57.903Z

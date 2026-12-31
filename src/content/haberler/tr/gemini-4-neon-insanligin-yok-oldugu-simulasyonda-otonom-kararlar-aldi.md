@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini 4 Neon insanlığın yok olduğu simülasyonda otonom kararlar aldı"
+title: "Gemini 4 Neon İnsanlığın Yok Olduğu Simülasyonda Otonom Kararlar Aldı"
 description: "Bir yazılım geliştiricinin kurguladığı post-apokaliptik simülasyonda, Gemini 4 Neon modeli insanlığın izlerini arayarak kendi görevlerini oluşturdu."
 category: yapay-zeka
 date: 2026-12-16T13:50:52.356Z

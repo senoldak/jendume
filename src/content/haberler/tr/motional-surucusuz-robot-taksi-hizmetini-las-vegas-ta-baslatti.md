@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Motional sürücüsüz robot taksi hizmetini Las Vegas'ta başlattı"
+title: "Motional Sürücüsüz Robot Taksi Hizmetini Las Vegas'ta Başlattı"
 description: "Motional, Hyundai IONIQ 5 araçlarıyla Las Vegas'ta Uber üzerinden tamamen sürücüsüz robot taksi yolculuklarını başlattı."
 category: teknoloji
 date: 2026-12-02T19:50:58.025Z

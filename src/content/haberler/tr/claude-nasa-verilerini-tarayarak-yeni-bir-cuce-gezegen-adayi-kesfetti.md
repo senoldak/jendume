@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude, NASA verilerini tarayarak yeni bir cüce gezegen adayı keşfetti"
+title: "Claude, NASA Verilerini Tarayarak Yeni Bir Cüce Gezegen Adayı Keşfetti"
 description: "Astrofizik araştırmalarında kullanılan yapay zekâ modeli, NASA'nın TESS teleskobu verilerinde daha önce fark edilmemiş bir gök cismi tespit etti."
 category: bilim
 date: 2026-12-09T13:50:54.221Z

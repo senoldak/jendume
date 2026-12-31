@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Political campaigns face surge in AI-generated misinformation"
+title: "Political Campaigns Face Surge in AI-Generated Misinformation"
 description: "The use of AI-generated content in political advertising is rising rapidly. Platforms are struggling to monitor these ads, and federal regulations have yet to catch up with the technology."
 category: dunya
 date: 2026-11-03T17:51:01.548Z

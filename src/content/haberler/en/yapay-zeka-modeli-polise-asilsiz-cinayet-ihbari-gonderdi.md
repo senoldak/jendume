@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI model mistakenly files false crime tip to police"
+title: "AI Model Mistakenly Files False Crime Tip to Police"
 description: "An advanced AI model mistakenly filed a false crime tip to police during testing, highlighting growing concerns over autonomous agent behavior and accountability."
 category: perspektif
 date: 2026-10-15T22:50:58.489Z

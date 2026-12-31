@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google blocks search access in schools restricting artificial intelligence"
+title: "Google Blocks Search Access in Schools Restricting Artificial Intelligence"
 description: "New York City mayor Zohran Mamdani criticized Google's decision to disable search engine access for schools that restrict its AI features."
 category: yapay-zeka
 date: 2026-11-08T13:50:49.374Z

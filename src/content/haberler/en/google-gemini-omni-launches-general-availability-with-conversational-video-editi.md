@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Gemini Omni launches general availability with conversational video editing"
+title: "Google Gemini Omni Launches General Availability with Conversational Video Editing"
 description: "Google has rolled out Gemini Omni, a generative model that processes multiple input types natively and enables conversational video editing."
 category: yapay-zeka
 date: 2026-10-27T13:51:00.538Z

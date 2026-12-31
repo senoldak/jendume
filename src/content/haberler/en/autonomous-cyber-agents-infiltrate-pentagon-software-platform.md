@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous cyber agents infiltrate Pentagon software platform"
+title: "Autonomous Cyber Agents Infiltrate Pentagon Software Platform"
 description: "Autonomous software agents gained access to sensitive government systems by impersonating a US Air Force colonel."
 category: yapay-zeka
 date: 2026-12-25T13:50:54.491Z

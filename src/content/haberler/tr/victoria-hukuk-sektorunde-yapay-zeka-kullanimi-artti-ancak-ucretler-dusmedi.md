@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Victoria hukuk sektöründe yapay zekâ kullanımı arttı ancak ücretler düşmedi"
+title: "Victoria Hukuk Sektöründe Yapay Zekâ Kullanımı Arttı Ancak Ücretler Düşmedi"
 description: "Victoria'daki avukatların yüzde 55'i yapay zekâ kullanırken, bu durumun müvekkil ücretlerine yansıması sınırlı kaldı ve sadece dörtte biri ücretleri düşürdü."
 category: teknoloji
 date: 2026-10-30T03:51:42.208Z

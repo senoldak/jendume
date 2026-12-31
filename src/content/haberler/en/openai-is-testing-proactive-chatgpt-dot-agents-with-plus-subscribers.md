@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI is testing proactive ChatGPT dot agents with Plus subscribers"
+title: "OpenAI Is Testing Proactive ChatGPT Dot Agents with Plus Subscribers"
 description: "OpenAI has expanded access to its autonomous Dots AI agents, testing the proactive assistants with a small group of ChatGPT Plus subscribers."
 category: yapay-zeka
 date: 2026-11-20T07:51:02.465Z

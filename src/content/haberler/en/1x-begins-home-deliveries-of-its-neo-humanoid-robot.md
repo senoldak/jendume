@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "1X begins home deliveries of its NEO humanoid robot"
+title: "1X Begins Home Deliveries of Its NEO Humanoid Robot"
 description: "1X has delivered its first NEO home robots to a select group of users in the San Francisco area."
 category: teknoloji
 date: 2026-12-30T13:50:58.856Z

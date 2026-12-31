@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Courtroom AI usage faces new restrictions after lawyer's over-reliance"
+title: "Courtroom AI Usage Faces New Restrictions After Lawyer's Over-Reliance"
 description: "A lawyer's heavy reliance on AI during a court hearing has prompted a federal judge to update courtroom rules, prohibiting the use of such technology during oral arguments."
 category: perspektif
 date: 2026-12-01T17:51:05.276Z

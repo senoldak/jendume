@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity yerel ve bulut ortamlarında çalışan yeni kodlama ajanını tanıttı"
+title: "Perplexity Yerel ve Bulut Ortamlarında Çalışan Yeni Kodlama Ajanını Tanıttı"
 description: "Arama motoru köklerinden uzaklaşan Perplexity, yazılım geliştirme süreçlerini hedefleyen yeni kodlama ajanı Perplexity for Engineering aracını duyurdu."
 category: teknoloji
 date: 2026-12-18T03:51:19.476Z

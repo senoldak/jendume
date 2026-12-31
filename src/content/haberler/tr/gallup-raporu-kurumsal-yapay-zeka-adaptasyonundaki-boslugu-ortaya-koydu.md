@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gallup raporu kurumsal yapay zekâ adaptasyonundaki boşluğu ortaya koydu"
+title: "Gallup Raporu Kurumsal Yapay Zekâ Adaptasyonundaki Boşluğu Ortaya Koydu"
 description: "Gallup araştırmasına göre çalışanların çoğunluğu verimlilik arttığını söylese de, şirketlerin çok azı iş yapış biçimini kökten dönüştürebilmiş durumda."
 category: perspektif
 date: 2026-10-19T09:50:56.164Z

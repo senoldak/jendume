@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK government proposes inspection powers for autonomous AI agents"
+title: "UK Government Proposes Inspection Powers for Autonomous AI Agents"
 description: "The UK government has introduced an amendment to establish search and investigation powers for out-of-control AI agents."
 category: dunya
 date: 2026-11-06T11:50:53.114Z

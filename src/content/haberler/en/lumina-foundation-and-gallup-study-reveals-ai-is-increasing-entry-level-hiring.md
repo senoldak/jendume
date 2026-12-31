@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Lumina Foundation and Gallup study reveals AI is increasing entry-level hiring"
+title: "Lumina Foundation and Gallup Study Reveals AI Is Increasing Entry-Level Hiring"
 description: "A new survey shows that AI has not displaced entry-level positions as widely feared, with employers increasingly valuing durable human skills over AI tools."
 category: ekonomi
 date: 2026-12-02T21:50:54.189Z

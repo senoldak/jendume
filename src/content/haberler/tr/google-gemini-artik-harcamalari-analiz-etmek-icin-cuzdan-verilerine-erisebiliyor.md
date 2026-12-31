@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini artık harcamaları analiz etmek için cüzdan verilerine erişebiliyor"
+title: "Google Gemini Artık Harcamaları Analiz Etmek İçin Cüzdan Verilerine Erişebiliyor"
 description: "Google, Gemini sohbet robotuna Google Cüzdan entegrasyonu getirerek kullanıcıların finansal verilerini analiz etmelerine ve bütçe planlaması yapmalarına olanak tanıyor."
 category: yapay-zeka
 date: 2026-11-13T19:50:51.882Z

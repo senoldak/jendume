@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data centers face growing political backlash across the United States"
+title: "Data Centers Face Growing Political Backlash Across the United States"
 description: "Following the U.S. midterm elections, public opposition to data centers has turned AI infrastructure into a central political flashpoint."
 category: dunya
 date: 2026-11-05T03:50:51.747Z

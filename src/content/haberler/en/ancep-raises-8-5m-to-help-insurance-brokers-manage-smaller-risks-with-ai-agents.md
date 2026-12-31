@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ancep raises $8.5M to help insurance brokers manage smaller risks with AI agents"
+title: "Ancep Raises $8.5M to Help Insurance Brokers Manage Smaller Risks with AI Agents"
 description: "London-based Ancep has secured funding to build AI agents that help insurance brokers profitably manage smaller deals they typically turn away."
 category: yapay-zeka
 date: 2026-11-10T15:50:54.454Z

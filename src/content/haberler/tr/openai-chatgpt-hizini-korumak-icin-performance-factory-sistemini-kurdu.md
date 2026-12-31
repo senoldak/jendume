@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ChatGPT hızını korumak için Performance Factory sistemini kurdu"
+title: "OpenAI ChatGPT Hızını Korumak İçin Performance Factory Sistemini Kurdu"
 description: "OpenAI, ChatGPT altyapısındaki performans sorunlarını otonom olarak tespit edip çözen Codex tabanlı mühendislik fabrikası geliştirdi."
 category: yapay-zeka
 date: 2026-12-08T17:50:53.505Z

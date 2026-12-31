@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Block yeni ses modeli Dessa ile insan gibi konuşabilen bir asistan tanıttı"
+title: "Block Yeni Ses Modeli Dessa ile İnsan Gibi Konuşabilen Bir Asistan Tanıttı"
 description: "Jack Dorsey’in kurduğu Block, kahkaha, duraksama ve ağlama gibi insan özellikleri sergileyebilen yerel olarak çalışabilen Dessa adlı yeni ses modelini tanıttı."
 category: teknoloji
 date: 2026-10-24T17:51:00.859Z

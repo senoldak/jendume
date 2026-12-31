@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "bilimsel-yayin-sira-degisimi"
 uretim: yazi-isleri
-title: "China's and India's shares of world journal articles rose over 2000–2023; the US and Japan's fell"
+title: "China's and India's Shares of World Journal Articles Rose over 2000–2023; the US and Japan's Fell"
 description: "In a series the World Bank draws from the US National Science Foundation, the world total of articles rose by 205.5%, while the shares of countries moved in very different directions."
 category: bilim
 why_matters: "Across thirteen countries, the distribution of scientific output shifted markedly in twenty-three years. Seeing the size of the shift together with the limits of the measure is the first condition for reading any ranking table correctly."
@@ -21,7 +21,7 @@ This article looks at one question: how did the shares of countries in that tota
 
 The data come from the World Bank's World Development Indicators, from the series on scientific and technical journal articles. The World Bank does not produce the series itself. It takes it from the Science and Engineering Indicators of the National Science Foundation (NSF) in the United States. The World Bank publishes the series under a Creative Commons Attribution (CC BY) licence.
 
-## How are articles counted?
+## How Are Articles Counted?
 
 The NSF counts articles from the records of a bibliographic database that it tracks. The count covers articles in scientific journals and some conference proceedings. The fields follow the NSF's own taxonomy: agricultural sciences, biological and biomedical sciences, chemistry, computer sciences, engineering, geosciences, health sciences, materials science, mathematics and statistics, physics, psychology and social sciences are among them.
 
@@ -29,7 +29,7 @@ One feature of the count is worth knowing: fractional counting. When authors at 
 
 Two cautions come first. The NSF says that the database is updated continuously, while each edition of its report uses a fixed copy; it therefore does not recommend comparing exact counts across editions, and it says that trends are comparable. The NSF also writes that the 2000–2002 data come from earlier editions and may not be strictly comparable with the 2003–2022 data. This article covers 2000–2023, so the second caution applies to us directly. In the section on other readings we recalculated the result, starting in 2003.
 
-## How did the shares of thirteen countries move?
+## How Did the Shares of Thirteen Countries Move?
 
 We compiled a list of thirteen countries for this article. The list has the United States, China, India, Germany, the United Kingdom, Japan, France, Italy, South Korea, Brazil, Türkiye, Canada and Australia. It is not a ranking of every country in the world; there are countries we left out. The ranks below are ranks among these thirteen countries only.
 
@@ -58,7 +58,7 @@ Three things stand out. First, China's share rose by 23.5 points. Second, the US
 
 Ranks give a similar picture. In 2000, among the thirteen countries, the United States was first, Japan second, the United Kingdom third, Germany fourth, China fifth, France sixth and India tenth. In 2023, China is first, the United States second, India third, Germany fourth, the United Kingdom fifth and Japan sixth. China's rank was fifth in 2000 and first in 2023; India's was tenth and third; Japan's was second and sixth. Germany's rank was fourth in both years.
 
-## How did the article counts of China and the US develop over the years?
+## How Did the Article Counts of China and the US Develop over the Years?
 
 Yearly series for these two countries show when the change happened. China's count was above Japan's in 2005: 165,262 against 111,936. In 2010, China's count was 307,848 and the US count was 407,406. China's count was 401,136 in 2015 and 671,731 in 2020; the US count was 429,258 in 2015 and 453,890 in 2020. In 2000 the US article count was 306,473 and China's was 53,285. China's count as a ratio to the US count was 0.17. In 2023, China's count was 932,712 and the US count was 430,843, and the ratio was 2.16.
 
@@ -69,7 +69,7 @@ Around 2016–2017 the order of the two series changed. In 2016 the US count was
 
 There is one more detail in the series. The US article count reached its highest value over 2000–2023, 471,378, in 2021; in 2023 it was 430,843, a fall of 8.6%. In the same two years China's count rose from 756,203 to 932,712. We say that these two movements occurred in the same period; the data themselves do not show that one depends on the other or on anything else.
 
-## Where did the growth in the world total come from?
+## Where Did the Growth in the World Total Come From?
 
 Over 2000–2023 the world total rose by 2,200,329 articles. Of this rise, 879,427 are credited to China, 206,765 to India and 124,370 to the United States. In other words, 40.0% of the rise comes from China, 9.4% from India and 5.7% from the United States. In 2023, China and India together had 1,160,886 articles, which is 35.5% of the world total.
 
@@ -78,7 +78,7 @@ Over 2000–2023 the world total rose by 2,200,329 articles. Of this rise, 879,4
 
 Worldwide, the total rose in every period: by 78.3% over 2000–2010, by 50.2% over 2010–2020 and by 14.1% over 2020–2023. The periods differ in length; the last one covers only three years. That concentration of the rise also explains the shift in shares. The total grew to more than three times its size; the share of every country that grew more slowly than that fell. A share is a ratio, so both the numerator and the denominator move: the US count rose by 40.6%, but because the world total rose by 205.5%, its share became smaller.
 
-## What happened in the middle of the list?
+## What Happened in the Middle of the List?
 
 ![Small multiples: The shares of China, India and Türkiye rose; those of the US, Japan and Germany fell: China: 4.98% in 2000, 11.13% in 2005, 16.12% in 2010, 17.81% in 2015, 23.42% in 2020, 28.51% in 2023; United States: 28.62% in 2000, 25.94% in 2005, 21.34% in 2010, 19.06% in 2015, 15.83% in 2020, 13.17% in 2023; India: 2.00% in 2000, 2.17% in 2005, 3.05% in 2010, 4.21% in 2015, 5.08% in 2020, 6.98% in 2023; Japan: 9.02% in 2000, 7.54% in 2005, 5.61% in 2010, 4.47% in 2015, 3.50% in 2020, 2.95% in 2023; Germany: 6.51% in 2000, 5.64% in 2005, 5.03% in 2010, 4.74% in 2015, 3.81% in 2020, 3.33% in 2023; Türkiye: 0.64% in 2000, 1.18% in 2005, 1.33% in 2010, 1.39% in 2015, 1.42% in 2020, 1.53% in 2023.](/grafik/bilimsel-yayin-sira-degisimi/graf-8.svg)
 *A country's article count as a share of the world total, per cent. Source: World Bank.*
@@ -97,7 +97,7 @@ Türkiye's count rose from 6,815 to 50,180. That is 7.4 times its value in 2000.
 
 Canada, France, Italy, Brazil and Australia have shares between 1.7% and 2.5% in 2023. In 2000, the shares of these five countries lay between 1.2% and 4.7%. Brazil's share rose; the shares of Canada, France, Italy and Australia fell.
 
-## How else can the same data be read?
+## How Else Can the Same Data Be Read?
 
 One other reading comes from the difference between share and count. In most countries whose share fell, the count did not fall. The article count rose over 2000–2023 in Germany, the United Kingdom and the United States. A table of shares can be read as if something were shrinking; here the count did not shrink, only the total grew faster. That is why we give counts and shares side by side.
 
@@ -105,7 +105,7 @@ A second concerns the starting year. The 2000–2002 data come from earlier edit
 
 A third concerns fractional counting. Because the credit for jointly written articles is divided, the count of a country with many international collaborations can come out smaller than it would under whole counting. The whole-counting series is not in this table, so we cannot measure the difference between the two methods. We report only the results of fractional counting.
 
-## What do these figures not say?
+## What Do These Figures Not Say?
 
 An article count measures the volume of output. It does not measure the quality, influence or originality of an article. Two countries may publish the same number of articles that are used in very different ways. These data do not show that.
 
@@ -115,7 +115,7 @@ Nor do the data explain causes. We do not say why a country's share rose or fell
 
 Finally, the World Bank reports that the aggregation method for this series is a gap-filled total. We used only the values published in the table and did not do our own gap-filling.
 
-## How we calculated
+## How We Calculated
 
 We set out each step. All values were retrieved from the World Bank's World Development Indicators API with a single-country, single-year query.
 

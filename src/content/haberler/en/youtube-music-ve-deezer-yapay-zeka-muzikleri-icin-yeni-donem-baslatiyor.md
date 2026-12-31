@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "YouTube Music and Deezer introduce new features to manage AI-generated tracks"
+title: "YouTube Music and Deezer Introduce New Features to Manage AI-Generated Tracks"
 description: "YouTube Music is rolling out labels for AI-generated songs, while Deezer plans to introduce a toggle that lets users completely filter out artificial music from their feeds."
 category: teknoloji
 date: 2026-10-17T03:50:54.401Z

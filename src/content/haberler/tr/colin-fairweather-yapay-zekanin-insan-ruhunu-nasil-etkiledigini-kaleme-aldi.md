@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Colin Fairweather yapay zekânın insan ruhunu nasıl etkilediğini kaleme aldı"
+title: "Colin Fairweather Yapay Zekânın İnsan Ruhunu Nasıl Etkilediğini Kaleme Aldı"
 description: "Bir din adamı tarafından kaleme alınan yazıda, yapay zekânın bilinçten yoksun olmasına rağmen insan düşüncesini derinleştirmede nasıl bir ortak rol oynayabileceği tartışılıyor."
 category: perspektif
 date: 2026-11-29T19:50:49.941Z

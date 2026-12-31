@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT 6.2 Astra uncovered the mystery artist behind a colonial Canadian sketchbook in 20 minutes"
+title: "ChatGPT 6.2 Astra Uncovered the Mystery Artist Behind a Colonial Canadian Sketchbook in 20 Minutes"
 description: "OpenAI's newest model plumbed historical archives to identify the unknown artist behind a colonial Canadian sketchbook in just 20 minutes."
 category: bilim
 date: 2026-11-30T21:50:50.425Z

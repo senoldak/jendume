@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hugging Face, Qwen3.8 kodlama başarısını artıran yeni LoRA adaptörünü duyurdu"
+title: "Hugging Face, Qwen3.8 Kodlama Başarısını Artıran Yeni LoRA Adaptörünü Duyurdu"
 description: "Hugging Face ekibi, Qwen3.8-27B modeli için geliştirilen ve kodlama ajanlarının başarısını %39'dan %65'e çıkaran yeni LoRA adaptörünü yayımladı."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

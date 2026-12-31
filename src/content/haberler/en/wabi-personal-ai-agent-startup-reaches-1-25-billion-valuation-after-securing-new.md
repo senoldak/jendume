@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Wabi personal AI agent startup reaches $1.25 billion valuation after securing new funding"
+title: "Wabi Personal AI Agent Startup Reaches $1.25 Billion Valuation After Securing New Funding"
 description: "Founded by Replika creator Eugenia Kuyda, Wabi has raised $55 million as it pivots into a personal AI agent."
 category: ekonomi
 date: 2026-10-29T15:52:15.776Z

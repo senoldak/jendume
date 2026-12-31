@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic shares fall below IPO price in worrying sign for startups"
+title: "Anthropic Shares Fall Below IPO Price in Worrying Sign for Startups"
 description: "Anthropic, viewed as a barometer for the AI industry, saw its stock drop below its initial public offering price just one week after its Nasdaq debut."
 category: ekonomi
 date: 2026-11-25T09:51:01.441Z

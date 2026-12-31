@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, otonom yapay zekâ asistanı Muse'u kullanıma sundu"
+title: "Meta, Otonom Yapay Zekâ Asistanı Muse'u Kullanıma Sundu"
 description: "Meta'nın alışveriş ve müzakere gibi işlemleri otonom olarak yapabilen yeni yapay zekâ asistanı Muse, birçok ülkede erişime açıldı."
 category: yapay-zeka
 date: 2026-11-26T11:50:50.466Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Argentina positions Patagonia as a haven for AI data centers"
+title: "Argentina Positions Patagonia as a Haven for AI Data Centers"
 description: "Argentine President Javier Milei is pitching Patagonia as a regulation-free hub to attract foreign investment for artificial intelligence data centers."
 category: ekonomi
 date: 2026-11-02T15:51:02.238Z

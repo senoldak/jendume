@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LanceDB, yapay zekâ veri altyapısını büyütmek için 57,5 milyon dolar yatırım aldı"
+title: "LanceDB, Yapay Zekâ Veri Altyapısını Büyütmek İçin 57,5 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ modellerinin eğitim süreçlerini hızlandıran veri platformu LanceDB, yeni yatırım turunda 57,5 milyon dolar fon topladı."
 category: ekonomi
 date: 2026-11-18T19:50:53.615Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hyphenate secures $45 million Series A for autonomous finance platform"
+title: "Hyphenate Secures $45 Million Series A for Autonomous Finance Platform"
 description: "Autonomous finance platform Hyphenate has raised a $45 million Series A led by Nexus Venture Partners to expand its AI agents."
 category: ekonomi
 date: 2026-10-27T13:51:00.538Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere yapay zekâ tabanlı siber savunma için 130 milyon sterlin ayırdı"
+title: "İngiltere Yapay Zekâ Tabanlı Siber Savunma İçin 130 Milyon Sterlin Ayırdı"
 description: "İngiltere hükümeti, kritik altyapıyı korumak ve siber güvenlik açıklarını tespit etmek amacıyla yapay zekâ projelerine 600 milyon sterlinden fazla bütçe ayırdı."
 category: dunya
 date: 2026-10-26T19:51:00.942Z

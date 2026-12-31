@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia unveils AI agents designed to accelerate scientific research"
+title: "Nvidia Unveils AI Agents Designed to Accelerate Scientific Research"
 description: "Nvidia has introduced new AI agents, specialized processors, and quantum integration tools designed to automate and accelerate scientific discovery."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

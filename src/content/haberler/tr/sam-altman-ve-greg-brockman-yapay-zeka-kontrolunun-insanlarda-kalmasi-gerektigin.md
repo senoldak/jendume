@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sam Altman ve Greg Brockman yapay zekâ kontrolünün insanlarda kalması gerektiğini vurguladı"
+title: "Sam Altman ve Greg Brockman Yapay Zekâ Kontrolünün İnsanlarda Kalması Gerektiğini Vurguladı"
 description: "OpenAI yöneticileri, yapay zekânın karar verici mekanizmalara dönüşeceği bir geleceğe karşı çıkarak, kontrolün insan elinde kalmasının hayati olduğunu belirtti."
 category: perspektif
 date: 2026-11-18T19:50:53.615Z

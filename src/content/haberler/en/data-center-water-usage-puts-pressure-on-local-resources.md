@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center water usage puts pressure on local resources"
+title: "Data Center Water Usage Puts Pressure on Local Resources"
 description: "One in four data centers powering AI models is located in water-stressed areas, posing significant risks to local communities and their water supplies."
 category: teknoloji
 date: 2026-11-09T07:50:48.384Z

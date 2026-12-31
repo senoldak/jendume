@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Content creators face rising threat from AI-powered video cloning"
+title: "Content Creators Face Rising Threat from AI-Powered Video Cloning"
 description: "Musicians and creators are discovering their videos are being cloned by AI tools and repurposed with different avatars."
 category: perspektif
 date: 2026-11-25T05:50:52.498Z

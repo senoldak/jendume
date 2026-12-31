@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Technion researchers reveal hidden structural differences in neural networks during learning"
+title: "Technion Researchers Reveal Hidden Structural Differences in Neural Networks During Learning"
 description: "Researchers at the Technion - Israel Institute of Technology have shown that neural networks with identical behaviors can harbor hidden structural differences revealed through learning."
 category: bilim
 date: 2026-11-18T07:51:00.288Z

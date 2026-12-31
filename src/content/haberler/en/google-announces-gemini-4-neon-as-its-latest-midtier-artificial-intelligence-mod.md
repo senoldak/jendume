@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google announces Gemini 4 Neon as its latest midtier artificial intelligence model"
+title: "Google Announces Gemini 4 Neon as Its Latest Midtier Artificial Intelligence Model"
 description: "Google has introduced Gemini 4 Neon, a new midtier model designed to handle complex coding tasks and analytical reasoning at a lower cost."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

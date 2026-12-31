@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Matematik olimpiyatlarını çözen yapay zekâ modelleri basit günlük görevlerde neden yanılıyor?"
+title: "Matematik Olimpiyatlarını Çözen Yapay Zekâ Modelleri Basit Günlük Görevlerde Neden Yanılıyor?"
 description: "Google ve OpenAI modelleri matematik olimpiyatlarında başarı gösterirken günlük basit konularda hata yapıyor. Bu durum yapay zekâ yeteneklerindeki düzensizliği gözler önüne seriyor."
 category: perspektif
 date: 2026-11-19T07:50:52.701Z

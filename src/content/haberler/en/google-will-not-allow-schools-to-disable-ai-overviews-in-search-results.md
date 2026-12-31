@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google will not allow schools to disable AI Overviews in search results"
+title: "Google Will Not Allow Schools to Disable AI Overviews in Search Results"
 description: "Google announced it will not offer schools a way to disable AI Overviews in search results, sparking concerns among educators."
 category: yapay-zeka
 date: 2026-11-04T21:50:51.597Z

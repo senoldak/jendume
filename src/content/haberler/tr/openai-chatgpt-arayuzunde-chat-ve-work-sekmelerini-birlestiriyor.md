@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, ChatGPT arayüzünde Chat ve Work sekmelerini birleştiriyor"
+title: "OpenAI, ChatGPT Arayüzünde Chat ve Work Sekmelerini Birleştiriyor"
 description: "OpenAI, kullanıcı deneyimini iyileştirmek ve yapay zekâ ajanlarının yeteneklerini ana platforma entegre etmek amacıyla ChatGPT'deki Chat ve Work sekmelerini tek bir alanda birleştiriyor."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

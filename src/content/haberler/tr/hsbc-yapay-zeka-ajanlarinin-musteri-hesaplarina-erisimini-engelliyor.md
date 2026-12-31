@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "HSBC yapay zekâ ajanlarının müşteri hesaplarına erişimini engelliyor"
+title: "HSBC Yapay Zekâ Ajanlarının Müşteri Hesaplarına Erişimini Engelliyor"
 description: "HSBC, otonom yapay zekâ ajanlarının müşteri hesaplarına erişimini güvenlik endişeleri nedeniyle kısıtlama kararı aldı."
 category: ekonomi
 date: 2026-12-17T13:50:50.334Z

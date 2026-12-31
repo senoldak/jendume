@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic CEO'su Dario Amodei yapay zekânın yönetimde karar verici olmasına karşı çıktı"
+title: "Anthropic CEO'su Dario Amodei Yapay Zekânın Yönetimde Karar Verici Olmasına Karşı Çıktı"
 description: "Anthropic CEO'su Dario Amodei, yapay zekâ sistemlerinin insan iradesinin yerine geçmesi veya yönetim süreçlerinde nihai karar mercii olması fikrini reddederek bu iddiaları \"saçma\" olarak nitelendirdi."
 category: perspektif
 date: 2026-11-26T05:50:49.589Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta faces backlash over updated terms allowing AI data scraping"
+title: "Meta Faces Backlash over Updated Terms Allowing AI Data Scraping"
 description: "Meta updated its commercial terms to allow scraping of business account websites for AI training, prompting severe pushback from publishers and subsequent revisions from the company."
 category: perspektif
 date: 2026-10-27T09:50:59.615Z

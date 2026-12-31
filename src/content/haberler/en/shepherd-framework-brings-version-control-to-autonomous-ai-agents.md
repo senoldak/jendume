@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Shepherd framework brings version control to autonomous AI agents"
+title: "Shepherd Framework Brings Version Control to Autonomous AI Agents"
 description: "Researchers from Northeastern and Stanford have introduced a system that uses version control principles to monitor, intercept, and correct the actions of autonomous AI agents."
 category: yapay-zeka
 date: 2026-11-19T15:51:03.569Z

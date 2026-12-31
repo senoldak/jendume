@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bulut sağlayıcılarının egemen yapay zekâ karnesi açıklandı"
+title: "Bulut Sağlayıcılarının Egemen Yapay Zekâ Karnesi Açıklandı"
 description: "Şirketler için yapay zekâ artık sadece bir yazılım değil, bir egemenlik meselesi. Yeni bir analiz, bulut sağlayıcılarının veri kontrolü ve güvenlik kriterlerine göre performansını ortaya koyuyor."
 category: dunya
 date: 2026-11-22T09:50:52.202Z

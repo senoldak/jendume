@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA Omniverse platform accelerates digital twin creation with frontier AI agents"
+title: "NVIDIA Omniverse Platform Accelerates Digital Twin Creation with Frontier AI Agents"
 description: "Developers are leveraging frontier AI agents to streamline the creation of complex simulations and digital twins within the NVIDIA Omniverse platform."
 category: teknoloji
 date: 2026-10-29T17:52:11.586Z

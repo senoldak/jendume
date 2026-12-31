@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "WatchGuard report reveals shadow AI data breach costs"
+title: "WatchGuard Report Reveals Shadow AI Data Breach Costs"
 description: "Unauthorized employee use of artificial intelligence tools creates major security risks, with breach costs surpassing global averages."
 category: perspektif
 date: 2026-10-30T15:51:54.513Z

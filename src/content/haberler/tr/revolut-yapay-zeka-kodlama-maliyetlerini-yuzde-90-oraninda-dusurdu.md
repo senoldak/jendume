@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Revolut yapay zekâ kodlama maliyetlerini yüzde 90 oranında düşürdü"
+title: "Revolut Yapay Zekâ Kodlama Maliyetlerini Yüzde 90 Oranında Düşürdü"
 description: "Fintech devi Revolut, kendi sunucularında çalıştırdığı açık kaynaklı yapay zekâ modelleri sayesinde yazılım geliştirme maliyetlerini ciddi oranda azalttı."
 category: ekonomi
 date: 2026-11-05T13:50:50.475Z

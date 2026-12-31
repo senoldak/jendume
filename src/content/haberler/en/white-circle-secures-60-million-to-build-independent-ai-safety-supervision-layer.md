@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "White Circle secures $60 million to build independent AI safety supervision layer"
+title: "White Circle Secures $60 Million to Build Independent AI Safety Supervision Layer"
 description: "White Circle has raised $60 million in Series A funding to develop an independent safety and supervision layer for AI models."
 category: yapay-zeka
 date: 2026-12-08T09:50:52.742Z

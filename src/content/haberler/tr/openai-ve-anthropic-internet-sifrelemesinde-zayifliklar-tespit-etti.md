@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Anthropic internet şifrelemesinde zayıflıklar tespit etti"
+title: "OpenAI ve Anthropic İnternet Şifrelemesinde Zayıflıklar Tespit Etti"
 description: "Gelişmiş yapay zekâ modelleri internet güvenliğini sağlayan şifreleme sistemlerinde zayıflıklar bulurken, ABD hükümetinin süreci denetlemesi bekleniyor."
 category: dunya
 date: 2026-12-07T11:50:52.732Z

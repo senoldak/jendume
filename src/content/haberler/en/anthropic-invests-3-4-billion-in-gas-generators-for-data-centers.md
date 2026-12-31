@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic invests $3.4 billion in gas generators for data centers"
+title: "Anthropic Invests $3.4 Billion in Gas Generators for Data Centers"
 description: "Anthropic has secured a deal to purchase 1.7 gigawatts of gas generators to power its data centers, marking a major infrastructure investment."
 category: ekonomi
 date: 2026-11-08T15:50:52.205Z

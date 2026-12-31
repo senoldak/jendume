@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Search is evolving into a personal knowledge agent"
+title: "Google Search Is Evolving into a Personal Knowledge Agent"
 description: "Google plans to transform its search engine into a personal knowledge agent that understands user profiles, ongoing projects, and daily apps."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

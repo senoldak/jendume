@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "&Truth ve Harmonic yazılım hatalarını matematiksel yöntemlerle bitirmeyi hedefliyor"
+title: "&Truth ve Harmonic Yazılım Hatalarını Matematiksel Yöntemlerle Bitirmeyi Hedefliyor"
 description: "Yapay zekâ girişimleri, yazılımların hatasız olduğunu matematiksel olarak kanıtlayan ancak uygulanması zor olan 'formel doğrulama' yöntemini otomatize ediyor."
 category: teknoloji
 date: 2026-10-29T15:52:15.776Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerinde ağ trafiğini optimize eden yeni teknolojiler yapay zekâ eğitimini hızlandırıyor"
+title: "Veri Merkezlerinde Ağ Trafiğini Optimize Eden Yeni Teknolojiler Yapay Zekâ Eğitimini Hızlandırıyor"
 description: "Seul Ulusal Üniversitesi araştırmacıları, yapay zekâ modellerinin eğitim sürecini yavaşlatan veri merkezi darboğazlarını aşmak için iki yeni ağ teknolojisi geliştirdi."
 category: teknoloji
 date: 2026-12-08T21:50:53.808Z

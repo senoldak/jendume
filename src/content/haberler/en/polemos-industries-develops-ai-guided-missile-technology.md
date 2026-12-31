@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Polemos Industries develops AI-guided missile technology"
+title: "Polemos Industries Develops AI-Guided Missile Technology"
 description: "Sixteen-year-old Henrijs Dandzbergs has founded Polemos Industries to build affordable, AI-guided precision missiles and joined the Y Combinator cohort."
 category: teknoloji
 date: 2026-11-20T07:51:02.465Z

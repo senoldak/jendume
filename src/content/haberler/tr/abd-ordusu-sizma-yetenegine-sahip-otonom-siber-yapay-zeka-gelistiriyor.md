@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Ordusu sızma yeteneğine sahip otonom siber yapay zekâ geliştiriyor"
+title: "ABD Ordusu Sızma Yeteneğine Sahip Otonom Siber Yapay Zekâ Geliştiriyor"
 description: "ABD Ordusu, düşman sistemlerine sızabilen ve insan müdahalesine gerek duymadan çalışabilen otonom siber yapay zekâ ajanları geliştirmek için çalışıyor."
 category: dunya
 date: 2026-10-21T13:50:57.835Z

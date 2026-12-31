@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ByteDance Seed3D 3.0 generates high-resolution 3D objects"
+title: "ByteDance Seed3D 3.0 Generates High-Resolution 3D Objects"
 description: "ByteDance has launched Seed3D 3.0, a model capable of generating 3D objects with 4K geometry and 8K textures for industrial design and simulation."
 category: yapay-zeka
 date: 2026-12-14T19:50:54.959Z

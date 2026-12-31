@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA unveils new AI solutions to accelerate biomedical research"
+title: "NVIDIA Unveils New AI Solutions to Accelerate Biomedical Research"
 description: "NVIDIA has introduced a suite of new AI tools designed to accelerate biomedical research, ranging from drug discovery to autonomous laboratory operations."
 category: bilim
 date: 2026-12-01T11:50:54.374Z

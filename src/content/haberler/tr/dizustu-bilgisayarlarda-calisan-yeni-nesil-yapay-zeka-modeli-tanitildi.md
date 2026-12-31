@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dizüstü bilgisayarlarda çalışan yeni nesil yapay zekâ modeli tanıtıldı"
+title: "Dizüstü Bilgisayarlarda Çalışan Yeni Nesil Yapay Zekâ Modeli Tanıtıldı"
 description: "Liquid AI, kişisel bilgisayarlarda yüksek performansla çalışabilen LFM2.5-24B-A2B adlı açık ağırlıklı akıl yürütme modelini duyurdu."
 category: teknoloji
 date: 2026-10-14T10:51:03.326Z

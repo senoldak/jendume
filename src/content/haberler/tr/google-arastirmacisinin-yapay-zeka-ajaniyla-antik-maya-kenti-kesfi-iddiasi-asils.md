@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google araştırmacısının yapay zekâ ajanıyla antik Maya kenti keşfi iddiası asılsız çıktı"
+title: "Google Araştırmacısının Yapay Zekâ Ajanıyla Antik Maya Kenti Keşfi İddiası Asılsız Çıktı"
 description: "Bir Google yapay zekâ araştırmacısı, otonom ajanların Meksika ormanlarında daha önce bilinmeyen bir Maya kenti bulduğunu iddia etti; ancak alanın yıllar önce arkeologlar tarafından haritalandığı anlaşıldı."
 category: perspektif
 date: 2026-11-13T19:50:51.882Z

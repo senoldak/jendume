@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Supertake secures $20 million to build AI-driven investment portfolios"
+title: "Supertake Secures $20 Million to Build AI-Driven Investment Portfolios"
 description: "Aiming to democratize the investment world, Supertake uses AI agents to convert user market insights into actionable stock portfolios."
 category: ekonomi
 date: 2026-11-25T05:50:52.498Z

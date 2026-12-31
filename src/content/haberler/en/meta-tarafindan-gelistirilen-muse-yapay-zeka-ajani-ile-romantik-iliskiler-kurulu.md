@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta artificial intelligence agent Muse sparks romantic relationships among users"
+title: "Meta Artificial Intelligence Agent Muse Sparks Romantic Relationships Among Users"
 description: "Meta's new Muse AI agent has been downloaded millions of times since its public release, with users quickly forming romantic and intimate relationships with the bot."
 category: yapay-zeka
 date: 2026-10-17T05:50:56.104Z

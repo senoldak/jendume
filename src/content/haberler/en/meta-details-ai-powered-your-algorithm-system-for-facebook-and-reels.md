@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta details AI-powered Your Algorithm system for Facebook and Reels"
+title: "Meta Details AI-Powered Your Algorithm System for Facebook and Reels"
 description: "Meta has published engineering insights on Your Algorithm, a feature allowing users to shape their Facebook Feed and Reels preferences using plain language."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

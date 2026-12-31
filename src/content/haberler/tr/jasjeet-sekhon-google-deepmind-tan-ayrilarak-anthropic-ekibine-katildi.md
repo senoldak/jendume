@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Jasjeet Sekhon, Google DeepMind'tan ayrılarak Anthropic ekibine katıldı"
+title: "Jasjeet Sekhon, Google DeepMind'tan Ayrılarak Anthropic Ekibine Katıldı"
 description: "Google DeepMind'ın strateji şefi Jasjeet Sekhon, yapay zekâ modeli Claude'un güvenilirliğini ve mantıksal tutarlılığını artırmak üzere Anthropic'e transfer oldu."
 category: yapay-zeka
 date: 2026-11-18T03:50:52.651Z

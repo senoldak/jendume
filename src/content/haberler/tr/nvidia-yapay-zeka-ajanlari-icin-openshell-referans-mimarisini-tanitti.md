@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, yapay zekâ ajanları için OpenShell referans mimarisini tanıttı"
+title: "Nvidia, Yapay Zekâ Ajanları İçin OpenShell Referans Mimarisini Tanıttı"
 description: "Nvidia, yapay zekâ ajanlarının güvenli çalışmasını sağlayan OpenShell donanım ve yazılım yığınını duyurdu. Şirket, Berlin'deki GTC konferansında sistemi tanıttı."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

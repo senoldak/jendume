@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Wayve will train its self-driving AI on CoreWeave cloud"
+title: "Wayve Will Train Its Self-Driving AI on CoreWeave Cloud"
 description: "London-based autonomous driving startup Wayve has signed a multi-year deal to train and test its AI Driver on CoreWeave's cloud."
 category: teknoloji
 date: 2026-11-09T17:50:54.175Z

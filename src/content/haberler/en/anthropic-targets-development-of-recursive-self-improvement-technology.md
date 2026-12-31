@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic targets development of recursive self improvement technology"
+title: "Anthropic Targets Development of Recursive Self Improvement Technology"
 description: "Anthropic engineering projections indicate the company aims to develop recursive self improvement technology"
 category: yapay-zeka
 date: 2026-12-22T21:50:57.277Z

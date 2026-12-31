@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Web Services releases framework to control agent costs"
+title: "Amazon Web Services Releases Framework to Control Agent Costs"
 description: "Amazon Web Services has open-sourced a framework to control token costs for multi-agent applications."
 category: teknoloji
 date: 2026-12-14T17:50:54.497Z

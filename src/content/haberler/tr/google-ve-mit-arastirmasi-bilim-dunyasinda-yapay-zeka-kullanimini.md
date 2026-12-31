@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google ve MIT araştırması bilim dünyasında yapay zekâ kullanımını analiz etti"
+title: "Google ve MIT Araştırması Bilim Dünyasında Yapay Zekâ Kullanımını Analiz Etti"
 description: "Google, Google DeepMind ve MIT FutureTech, yapay zekânın bilimsel araştırmalardaki etkisini inceleyen kapsamlı bir çalışma yayımladı."
 category: bilim
 date: 2026-12-15T15:50:53.045Z

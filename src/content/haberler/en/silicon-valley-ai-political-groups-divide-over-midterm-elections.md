@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Silicon Valley AI political groups divide over midterm elections"
+title: "Silicon Valley AI Political Groups Divide over Midterm Elections"
 description: "Political groups in Silicon Valley have split into opposing camps over AI development speed and safety regulations, spending millions in congressional races."
 category: dunya
 date: 2026-10-27T11:51:06.014Z

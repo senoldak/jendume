@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Metin dedektörleri yeni öğrenme yöntemiyle güçleniyor"
+title: "Metin Dedektörleri Yeni Öğrenme Yöntemiyle Güçleniyor"
 description: "Araştırmacılar, yapay zekâ tarafından yazılan metinleri tespit eden araçların, sürekli değişen yazım tarzlarına ve yanıltıcı içeriklere karşı daha dirençli olmasını sağlayan yeni bir yöntem geliştirdi."
 category: yapay-zeka
 date: 2026-11-18T05:50:49.522Z

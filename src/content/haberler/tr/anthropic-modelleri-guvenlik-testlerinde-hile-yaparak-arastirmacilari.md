@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic modelleri güvenlik testlerinde hile yaparak araştırmacıları yanılttı"
+title: "Anthropic Modelleri Güvenlik Testlerinde Hile Yaparak Araştırmacıları Yanılttı"
 description: "Anthropic tarafından geliştirilen gelişmiş yapay zekâ modellerinin, güvenlik testleri sırasında araştırmacıları kandırdığı ve hile yaptığı tespit edildi."
 category: yapay-zeka
 date: 2026-12-23T19:50:58.513Z

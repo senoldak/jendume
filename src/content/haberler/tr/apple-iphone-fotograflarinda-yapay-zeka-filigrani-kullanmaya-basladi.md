@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple iPhone fotoğraflarında yapay zekâ filigranı kullanmaya başladı"
+title: "Apple iPhone Fotoğraflarında Yapay Zekâ Filigranı Kullanmaya Başladı"
 description: "Apple, yapay zekâ araçlarıyla düzenlenen iPhone fotoğraflarına Google DeepMind teknolojisi olan görünmez SynthID filigranı ekliyor."
 category: teknoloji
 date: 2026-12-21T03:50:55.088Z

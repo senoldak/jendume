@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Digital doppelgangers are shaping daily routines and dietary habits"
+title: "Digital Doppelgangers Are Shaping Daily Routines and Dietary Habits"
 description: "AI-powered digital twins fueled by metabolic data are creating personalized morning routines and nutrition programs."
 category: yapay-zeka
 date: 2026-10-14T18:50:57.817Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Demis Hassabis predicts human-level artificial general intelligence could arrive by 2028"
+title: "Demis Hassabis Predicts Human-Level Artificial General Intelligence Could Arrive by 2028"
 description: "Google DeepMind co-founder Demis Hassabis believes artificial general intelligence could arrive within two to three years, potentially bringing human-level AI by 2028."
 category: perspektif
 date: 2026-10-22T15:51:01.964Z

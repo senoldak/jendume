@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Windows 11 bilgisayarları USB4 üzerinden birleşerek yapay zekâ modellerini çalıştıracak"
+title: "Windows 11 Bilgisayarları USB4 Üzerinden Birleşerek Yapay Zekâ Modellerini Çalıştıracak"
 description: "Microsoft, tek bir bilgisayarın kapasitesini aşan büyük yapay zekâ modellerini, USB4 kablolarıyla birbirine bağlanan birden fazla Windows 11 cihazı arasında paylaştırarak çalıştırmayı hedefliyor."
 category: teknoloji
 date: 2026-11-21T17:50:54.453Z

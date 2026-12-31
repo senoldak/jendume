@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind researcher Henry Shevlin warns against developing conscious artificial intelligence"
+title: "Google DeepMind Researcher Henry Shevlin Warns Against Developing Conscious Artificial Intelligence"
 description: "Google DeepMind philosopher Henry Shevlin states that attempting to build conscious AI models before fully understanding human consciousness is a major mistake."
 category: perspektif
 date: 2026-11-23T03:50:50.467Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Translated acquires 7.4 billion words of language data to train Lara AI"
+title: "Translated Acquires 7.4 Billion Words of Language Data to Train Lara AI"
 description: "Italian technology firm Translated has acquired a massive language dataset from TAUS to enhance its Lara AI translation system."
 category: yapay-zeka
 date: 2026-12-30T17:51:00.811Z

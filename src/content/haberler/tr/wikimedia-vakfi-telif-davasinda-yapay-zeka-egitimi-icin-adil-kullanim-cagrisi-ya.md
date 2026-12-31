@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Wikimedia vakfı telif davasında yapay zekâ eğitimi için adil kullanım çağrısı yaptı"
+title: "Wikimedia Vakfı Telif Davasında Yapay Zekâ Eğitimi İçin Adil Kullanım Çağrısı Yaptı"
 description: "Wikimedia vakfı, telif davasına sunduğu görüşte, yapay zekâ model eğitiminin adil kullanım kapsamına girebileceğini ancak sohbet botlarının doğrudan metin kopyalamasının farklı değerlendirilmesi gerektiğini savundu."
 category: perspektif
 date: 2026-10-30T11:51:34.759Z

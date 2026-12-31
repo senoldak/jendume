@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bulut tabanlı yazılımcıların yapay zekâ kullanımı hızla artıyor"
+title: "Bulut Tabanlı Yazılımcıların Yapay Zekâ Kullanımı Hızla Artıyor"
 description: "Bulut tabanlı altyapılarla çalışan yazılımcılar, yapay zekâ araçlarını diğer gruplara göre çok daha hızlı benimsiyor; bu durum açık kaynak projelerinde yeni bir iş yükü yaratıyor."
 category: teknoloji
 date: 2026-11-13T03:50:51.222Z

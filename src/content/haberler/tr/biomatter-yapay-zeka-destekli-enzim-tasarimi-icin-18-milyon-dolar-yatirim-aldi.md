@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Biomatter, yapay zekâ destekli enzim tasarımı için 18 milyon dolar yatırım aldı"
+title: "Biomatter, Yapay Zekâ Destekli Enzim Tasarımı İçin 18 Milyon Dolar Yatırım Aldı"
 description: "Litvanya merkezli biyoteknoloji girişimi, enzim tasarım süreçlerini haftalardan günlere indiren yapay zekâ platformunu büyütmek için yeni bir yatırım turunu tamamladı."
 category: bilim
 date: 2026-11-12T11:50:52.435Z

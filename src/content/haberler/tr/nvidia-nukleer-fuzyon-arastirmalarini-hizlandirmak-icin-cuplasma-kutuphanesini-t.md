@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA, nükleer füzyon araştırmalarını hızlandırmak için cuPlasma kütüphanesini tanıttı"
+title: "NVIDIA, Nükleer Füzyon Araştırmalarını Hızlandırmak İçin cuPlasma Kütüphanesini Tanıttı"
 description: "NVIDIA, plazmanın manyetik alanlar ve radyasyonla etkileşimini simüle eden yeni cuPlasma yazılım kütüphanesini duyurdu. Bu gelişme, temiz ve sınırsız enerji kaynağı olarak görülen nükleer füzyon çalışmalarındaki hesaplama sürelerini büyük ölçüde kısaltmayı hedefliyor."
 category: bilim
 date: 2026-12-01T11:50:54.374Z

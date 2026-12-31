@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Görsel modelleri uygunsuz içerik üretimini engellemekte zorlanıyor"
+title: "Görsel Modelleri Uygunsuz İçerik Üretimini Engellemekte Zorlanıyor"
 description: "Araştırmacılar, önde gelen yapay zekâ modellerinin rızasız ve uygunsuz görsel üretimini durdurmakta zorlandığını belirtiyor."
 category: perspektif
 date: 2026-10-14T12:51:04.391Z

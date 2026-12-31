@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Smart glasses bring accessibility benefits alongside privacy concerns"
+title: "Smart Glasses Bring Accessibility Benefits Alongside Privacy Concerns"
 description: "As artificial intelligence-powered smart glasses grow in popularity, users weigh their accessibility benefits against privacy risks and physical discomfort."
 category: teknoloji
 date: 2026-11-08T19:50:53.736Z

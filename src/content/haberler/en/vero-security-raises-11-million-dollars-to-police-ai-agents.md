@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Vero Security raises 11 million dollars to police AI agents"
+title: "Vero Security Raises 11 Million Dollars to Police AI Agents"
 description: "Vero Security has secured an 11 million dollar seed round led by TLV Partners to police workplace AI tools and agents."
 category: ekonomi
 date: 2026-11-19T03:50:54.087Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robotlar insan hareketlerinden öğreniyor: Mecka 60 milyon dolar aldı"
+title: "Robotlar İnsan Hareketlerinden Öğreniyor: Mecka 60 Milyon Dolar Aldı"
 description: "İnsansı robotların eğitimi için gerçek dünya verileri toplayan Mecka, Sequoia Capital liderliğinde 60 milyon dolarlık B serisi yatırım aldı."
 category: ekonomi
 date: 2026-10-13T00:50:25.537Z

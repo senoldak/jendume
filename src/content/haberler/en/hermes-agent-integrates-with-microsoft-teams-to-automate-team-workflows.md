@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hermes Agent integrates with Microsoft Teams to automate team workflows"
+title: "Hermes Agent Integrates with Microsoft Teams to Automate Team Workflows"
 description: "Nous Research's Hermes Agent now integrates with Microsoft Teams, introducing a Collective Wisdom feature to turn individual tasks into shared team skills."
 category: teknoloji
 date: 2026-11-20T11:50:51.570Z

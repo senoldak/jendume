@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tencent unveils Hy4 model with vision capabilities and autonomous computer use"
+title: "Tencent Unveils Hy4 Model with Vision Capabilities and Autonomous Computer Use"
 description: "Chinese tech giant Tencent has released its Hy4 AI model, featuring the ability to operate software independently and analyze complex visual data."
 category: yapay-zeka
 date: 2026-11-05T17:50:52.539Z

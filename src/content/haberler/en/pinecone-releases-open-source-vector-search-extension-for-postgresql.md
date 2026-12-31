@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pinecone releases open source vector search extension for PostgreSQL"
+title: "Pinecone Releases Open Source Vector Search Extension for PostgreSQL"
 description: "Pinecone has launched pg_pinecone, an open-source extension that enables vector search capabilities directly within PostgreSQL databases."
 category: teknoloji
 date: 2026-11-29T09:50:53.109Z

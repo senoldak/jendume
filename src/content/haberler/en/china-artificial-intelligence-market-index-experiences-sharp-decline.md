@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China artificial intelligence market index experiences sharp decline"
+title: "China Artificial Intelligence Market Index Experiences Sharp Decline"
 description: "China's AI and semiconductor index has suffered a major drop over recent months, erasing hundreds of billions in market value."
 category: ekonomi
 date: 2026-10-27T15:51:07.146Z

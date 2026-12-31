@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral 5 Flash ve Nano modelleri açık kaynak dünyasında çıtayı yükseltti"
+title: "Mistral 5 Flash ve Nano Modelleri Açık Kaynak Dünyasında Çıtayı Yükseltti"
 description: "Mistral, önceki amiral gemisi Large 4'ten daha küçük ve yetenekli olan iki yeni açık ağırlıklı yapay zekâ modelini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-18T11:51:13.031Z

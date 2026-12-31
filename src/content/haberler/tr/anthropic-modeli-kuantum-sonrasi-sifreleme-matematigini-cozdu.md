@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic modeli kuantum sonrası şifreleme matematiğini çözdü"
+title: "Anthropic Modeli Kuantum Sonrası Şifreleme Matematiğini Çözdü"
 description: "Ulusal Güvenlik Ajansı, bir yapay zekâ modelinin şifreleme alanındaki bir matematiksel engeli aşması üzerine işletmeleri acil sistem güncellemeleri yapmaya çağırdı."
 category: perspektif
 date: 2026-12-02T21:50:54.189Z

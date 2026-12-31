@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Xint.io araştırması yapay zekâ modellerinin yazılım açıklarını dakikalar içinde bulabildiğini gösterdi"
+title: "Xint.io Araştırması Yapay Zekâ Modellerinin Yazılım Açıklarını Dakikalar İçinde Bulabildiğini Gösterdi"
 description: "Yeni nesil yapay zekâ modelleri, daha önce tespit edilmesi zor olan kritik yazılım açıklarını çok düşük maliyetlerle ve hızla bulabiliyor."
 category: teknoloji
 date: 2026-11-16T13:50:53.047Z

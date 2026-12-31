@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezi bellek darboğazları fotonik teknolojisiyle aşılıyor"
+title: "Veri Merkezi Bellek Darboğazları Fotonik Teknolojisiyle Aşılıyor"
 description: "Yapay zekâ altyapılarında işlemcilerin veri bekleme sorunu, fotonik tabanlı paylaşımlı bellek çözümleriyle enerji verimliliği sağlayarak çözülüyor."
 category: teknoloji
 date: 2026-11-18T19:50:53.615Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Epochal secures $100 million to advance predictive AI model training"
+title: "Epochal Secures $100 Million to Advance Predictive AI Model Training"
 description: "Founded by former xAI executives, Epochal has launched a cloud platform that enables AI models to be trained on historical data to refine future predictions."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

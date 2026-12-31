@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apex Compute releases open-source AI rendering technology as a DLSS alternative"
+title: "Apex Compute Releases Open-Source AI Rendering Technology as a DLSS Alternative"
 description: "Apex Compute has launched a beta version of Apex Neural Rendering, an open-source AI-based alternative to NVIDIA DLSS."
 category: teknoloji
 date: 2026-12-07T03:50:50.225Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kişisel yapay zekâ asistanları evlerimize yerleşmeye hazırlanıyor"
+title: "Kişisel Yapay Zekâ Asistanları Evlerimize Yerleşmeye Hazırlanıyor"
 description: "Cerebras CEO'su Andrew Feldman, yakın gelecekte her evin kendine ait yerel çalışan bir yapay zekâ cihazına sahip olacağını belirtti."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

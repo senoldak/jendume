@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic araştırmacısı yapay zekânın insanları işsiz bırakacağını öngörüyor"
+title: "Anthropic Araştırmacısı Yapay Zekânın İnsanları İşsiz Bırakacağını Öngörüyor"
 description: "Anthropic güvenlik araştırmacısı Tao Lin, yapay zekânın çok yakında insanlardan daha yetenekli hale gelerek küresel çapta kalıcı bir işsizlik dalgası yaratacağını iddia etti."
 category: perspektif
 date: 2026-11-19T17:50:54.109Z

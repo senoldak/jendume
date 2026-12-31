@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic CEO Dario Amodei warns about the unpredictable nature of AI models"
+title: "Anthropic CEO Dario Amodei Warns About the Unpredictable Nature of AI Models"
 description: "Anthropic CEO Dario Amodei stated that the internal mechanisms of AI models remain poorly understood, highlighting the unpredictable nature of the technology."
 category: perspektif
 date: 2026-12-14T09:50:51.992Z

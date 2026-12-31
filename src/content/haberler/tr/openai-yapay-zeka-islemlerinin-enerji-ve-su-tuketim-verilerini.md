@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yapay zekâ işlemlerinin enerji ve su tüketim verilerini açıkladı"
+title: "OpenAI Yapay Zekâ İşlemlerinin Enerji ve Su Tüketim Verilerini Açıkladı"
 description: "OpenAI, ChatGPT ve Codex modellerinin tek bir işlem için harcadığı elektrik, su ve karbon ayak izi verilerini ilk kez şeffaf bir şekilde paylaştı."
 category: teknoloji
 date: 2026-12-11T17:50:55.481Z

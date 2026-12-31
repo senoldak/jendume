@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa Parlamentosu milletvekillerini yasa hazırlığında yapay zekâ kullanımı konusunda uyardı"
+title: "Avrupa Parlamentosu Milletvekillerini Yasa Hazırlığında Yapay Zekâ Kullanımı Konusunda Uyardı"
 description: "Avrupa Parlamentosu Başkanı Roberta Metsola, yapay zekânın yasa yapım sürecinde insan muhakemesinin yerini alamayacağını vurgulayarak milletvekillerini uyardı."
 category: dunya
 date: 2026-11-05T11:50:53.328Z

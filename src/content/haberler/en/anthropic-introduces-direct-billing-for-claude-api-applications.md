@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic introduces direct billing for Claude API applications"
+title: "Anthropic Introduces Direct Billing for Claude API Applications"
 description: "Anthropic has launched a new billing system that allows developers to pass AI usage costs directly to their customers' Claude accounts."
 category: ekonomi
 date: 2026-11-17T19:50:54.012Z

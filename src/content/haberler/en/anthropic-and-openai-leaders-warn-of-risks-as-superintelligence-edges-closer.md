@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic and OpenAI leaders warn of risks as superintelligence edges closer"
+title: "Anthropic and OpenAI Leaders Warn of Risks as Superintelligence Edges Closer"
 description: "Tech executives warn that humanity risks losing control of AI as financial commitments push companies to accelerate development."
 category: perspektif
 date: 2026-12-01T19:50:59.932Z

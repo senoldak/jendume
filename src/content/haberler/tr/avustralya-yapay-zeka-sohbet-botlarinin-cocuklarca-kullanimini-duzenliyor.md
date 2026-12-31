@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya yapay zekâ sohbet botlarının çocuklarca kullanımını düzenliyor"
+title: "Avustralya Yapay Zekâ Sohbet Botlarının Çocuklarca Kullanımını Düzenliyor"
 description: "Avustralya Temsilciler Meclisi, yapay zekâ sohbet botlarının çocuklarla duygusal yakınlık kurmasını yasaklayan dijital özen yükümlülüğü tasarısını onayladı."
 category: dunya
 date: 2026-10-28T19:51:35.120Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Greptile, GPT-6 Astra tabanlı yapay zekâ ajanlarıyla yazılım testlerini otomatikleştiriyor"
+title: "Greptile, GPT-6 Astra Tabanlı Yapay Zekâ Ajanlarıyla Yazılım Testlerini Otomatikleştiriyor"
 description: "Greptile, yazılım test süreçlerini ve hata tespitini GPT-6 Astra destekli bilgisayar kullanımı yetenekleriyle ölçeklendiriyor."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

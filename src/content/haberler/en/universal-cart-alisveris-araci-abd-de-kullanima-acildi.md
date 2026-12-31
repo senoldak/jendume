@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Universal Cart shopping tool in the US"
+title: "Google Launches Universal Cart Shopping Tool in the US"
 description: "Google's Universal Cart tool, which allows users to collect and monitor products found across search and the Gemini app, is now available to users in the United States."
 category: teknoloji
 date: 2026-10-15T14:51:08.933Z

@@ -5,7 +5,7 @@ lang: tr
 esId: "ai-and-youth-jobs-the-share-can-fall-while-the-headcount-holds"
 kjede: {"runder":{"arastirma":1,"ceviri":1,"dil":1,"grafik":1,"redaksiyon":2,"yazim":1},"kontrollert":250,"hentet":0}
 uretim: yazi-isleri
-title: "Yapay zekâ ve genç istihdamı: sayı azalmadan genç payı düşebilir"
+title: "Yapay Zekâ ve Genç İstihdamı: Sayı Azalmadan Genç Payı Düşebilir"
 description: "Güney Kore verisinde yapay zekâya açık mesleklerde genç payının gerilemesi 35–54 yaş grubunun büyümesinden kaynaklanıyor. ABD'de ise gençlerin göreli istihdamındaki düşüşün yaklaşık %38'i ileri yaş grubundaki yükselişten geliyor ve bu tahmin çok belirsiz."
 category: ekonomi
 why_matters: "Genç payı bir orandır ve gençler işini kaybetmeden de düşebilir. Düşüşün hangi yaş grubundan geldiğini bilmeden bu oran, yapay zekânın gençleri işinden ettiğinin kanıtı olarak okunamaz."
@@ -20,7 +20,7 @@ Yapay zekâya açık mesleklerde genç payının düşmesi, gençlerin işini ka
 
 Genç payı, gençlerin sayısının gençlerle ileri yaştaki çalışanların toplamına bölünmesiyle bulunuyor; gençler azalınca da düşer, ileri yaştakiler çoğalınca da. Benzer bir ayrım [yaşlı bağımlılık oranının payı ve paydası](/tr/haber/yasli-bagimlilik-pay-mi-payda-mi/) arasında da yapılabilir.
 
-## Güney Kore'de düşüş ileri yaş grubundan geliyor
+## Güney Kore'de Düşüş İleri Yaş Grubundan Geliyor
 
 Güney Kore çalışması, ülkenin Yerel İş Gücü Anketi'ne dayanıyor ve 163 mesleği kapsıyor. Yazarlar 20–29 yaşındaki ücretli çalışanları 35–54 yaş grubuyla karşılaştırıyor, aradaki 30–34 yaş grubunu dışarıda bırakıyor.
 
@@ -44,7 +44,7 @@ Dönem ya da hesap yöntemi değişince de ileri yaş grubunun katkısı her sat
 
 Son satırda yazarlar iki katkı arasındaki farkın istatistiksel olarak ayırt edilemediğini belirtiyor.
 
-## Genç payı iki meslekte iki ayrı nedenle düşüyor
+## Genç Payı İki Meslekte İki Ayrı Nedenle Düşüyor
 
 Yazılım ve muhasebe, oranın neyi sakladığını gösteriyor. Bilgisayar sistemleri ve yazılım uzmanları arasında 20–29 yaş çalışan sayısı 2021–2022'de ortalama 91,4 bin iken 2024–2026'da 98,5 bine çıktı. Gençler %7,8 arttı, 35–54 yaş grubu da %28,5 büyüyerek 186,2 binden 239,2 bine ulaştı; genç payı bu yüzden %32,9'dan %29,2'ye indi.
 
@@ -57,7 +57,7 @@ Paya bakan biri iki meslekte aynı yönde bir değişim görür, kişi sayısın
 
 Ülke genelinde genç ücretli çalışan sayısı da azaldı: 2023'ün ilk yarısında 3,48 milyondu, 2026'nın ilk yarısında 3,08 milyon oldu. Bu %11,5'lik düşüş yaşanırken aynı yaştaki nüfus da %9,9 küçüldü; bu toplamlarda meslek ayrımı yok.
 
-## İleri yaş grubu eğitim düzeyinde gençleri geçti
+## İleri Yaş Grubu Eğitim Düzeyinde Gençleri Geçti
 
 Ön baskının yazarlarına göre ileri yaş grubunun eğitim profilindeki değişim, düşen genç payının nasıl yorumlanacağını etkileyebiliyor. 2016'da ön lisans ve üstü diploma gençlerde daha yaygındı: 20–29 yaş grubundaki ücretli çalışanların %59,6'sında, 35–54 yaş grubundakilerin %52,5'inde vardı. 2026'da sıra tersine döndü; oran gençlerde %63,4, ileri yaş grubunda %71,0.
 
@@ -66,7 +66,7 @@ Paya bakan biri iki meslekte aynı yönde bir değişim görür, kişi sayısın
 
 Yazarların, mesleklerde çalışma olasılıklarını 2018–2019 düzeyinde sabit tutup yalnız nüfusun cinsiyet, yaş ve eğitim bileşimini değiştirdiği hesap, genç payındaki gerilemenin %54,4'ünü yeniden üretiyor; aralık %37,2 ile %92,3 arasında. Uzaktan çalışılabilirlik eklenince oran %36,6'ya iniyor. Eğitim hesaptan çıkarılıp yalnız cinsiyet ve yaş bırakıldığında ise beklenen değişim düşüş değil, 0,1 puanlık artış.
 
-## ABD'de gençlerin göreli istihdamı da geriliyor
+## ABD'de Gençlerin Göreli İstihdamı da Geriliyor
 
 Aylık hanehalkı anketi Current Population Survey'in (CPS) Ocak 2015–Ekim 2026 dosyalarına dayanan ABD çalışması başka bir ölçü kullanıyor. Meslekleri maruziyete göre beş dilime ayırıyor, sonra her yaş grubunda en çok maruz iki dilimdeki istihdamı öteki üç dilimdekine oranlıyor ve 22–25 yaş grubunun oranını 35–49 yaş grubununkiyle karşılaştırıyor.
 
@@ -79,7 +79,7 @@ Aralık 2021–Kasım 2022 dönemine göre gençlerin göreli istihdamındaki de
 
 Sonuç, karşılaştırılan yaşa ve döneme de bağlı. Karşılaştırma grubu 50–64 yaş olunca tahmin %−5,0 oluyor ve aralığı sıfırı içeriyor. Yıllık dönemler arasında aralığı sıfırı dışlayan tek dönem Aralık 2025–Ekim 2026; o dönemin tahmini %−12,1.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 İki ön baskı da çalışanların yaş gruplarına ve mesleklere nasıl dağıldığını ölçüyor, işe alımı ise ölçmüyor. Güney Kore'de mevcut çalışan sayısına bakan veri, genç sayısının başka koşullarda ne kadar artacağını da göstermiyor; yazarlar aralıkların gençler için ılımlı bir düşüşü dışlamadığını yazıyor.
 

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX, Google, Meta, Nvidia, OpenAI ve Anthropic dış denetim sözü verdi"
+title: "SpaceX, Google, Meta, Nvidia, OpenAI ve Anthropic Dış Denetim Sözü Verdi"
 description: "ABD hükümetinin yapay zekâ anlaşmasına imza atan altı teknoloji devi, yıl sonuna kadar dış güvenlik denetçileriyle çalışmayı taahhüt etti."
 category: dunya
 date: 2026-12-06T17:50:54.522Z

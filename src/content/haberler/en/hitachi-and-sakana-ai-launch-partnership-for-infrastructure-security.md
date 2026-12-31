@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hitachi and Sakana AI launch partnership for infrastructure security"
+title: "Hitachi and Sakana AI Launch Partnership for Infrastructure Security"
 description: "Hitachi and Sakana AI are developing an AI system to detect and fix security vulnerabilities in critical infrastructure like railways and energy grids."
 category: teknoloji
 date: 2026-12-11T19:50:55.961Z

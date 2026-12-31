@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic delays AI model training to address safety and alignment concerns"
+title: "Anthropic Delays AI Model Training to Address Safety and Alignment Concerns"
 description: "Anthropic has delayed the pretraining of its next AI model by six weeks to address internal security and alignment standards."
 category: perspektif
 date: 2026-11-30T17:50:52.705Z

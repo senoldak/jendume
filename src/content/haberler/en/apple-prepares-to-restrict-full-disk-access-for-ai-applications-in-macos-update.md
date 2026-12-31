@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple prepares to restrict full disk access for AI applications in macOS update"
+title: "Apple Prepares to Restrict Full Disk Access for AI Applications in macOS Update"
 description: "Code found in macOS 27.3 indicates that Apple is working on making it harder for AI agents and other apps to automatically gain Full Disk Access."
 category: teknoloji
 date: 2026-11-08T21:50:49.935Z

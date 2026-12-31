@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Matematik eğitimi yapay zekâ çağında daha da kritik hale geliyor"
+title: "Matematik Eğitimi Yapay Zekâ Çağında Daha da Kritik Hale Geliyor"
 description: "Uzmanlar, yapay zekâ ve hesap makinelerinin yaygınlaşmasının matematik öğrenme gereksinimsizliğini doğurmadığını, aksine akıl yürütme ve eleştirel düşünce için matematiğin her zamankinden daha önemli olduğunu vurguluyor."
 category: perspektif
 date: 2026-10-21T17:50:58.201Z

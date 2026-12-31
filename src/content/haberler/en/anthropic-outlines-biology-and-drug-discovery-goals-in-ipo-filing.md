@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic outlines biology and drug discovery goals in IPO filing"
+title: "Anthropic Outlines Biology and Drug Discovery Goals in IPO Filing"
 description: "Anthropic's IPO filing highlights AI's potential to accelerate biology and medicine, while acknowledging the lengthy and costly reality of drug development."
 category: ekonomi
 date: 2026-10-27T19:51:01.132Z

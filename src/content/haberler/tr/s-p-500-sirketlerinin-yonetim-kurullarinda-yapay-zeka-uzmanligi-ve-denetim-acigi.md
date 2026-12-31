@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "S&P 500 şirketlerinin yönetim kurullarında yapay zekâ uzmanlığı ve denetim açığı büyüyor"
+title: "S&P 500 Şirketlerinin Yönetim Kurullarında Yapay Zekâ Uzmanlığı ve Denetim Açığı Büyüyor"
 description: "Şirketlerin yapay zekâyı risk olarak açıklama oranı hızla artarken, yönetim kurulu üyelerinin bu alandaki uzmanlığı ve denetim yetkinliği çok düşük seviyede kalıyor."
 category: perspektif
 date: 2026-10-19T21:50:55.996Z

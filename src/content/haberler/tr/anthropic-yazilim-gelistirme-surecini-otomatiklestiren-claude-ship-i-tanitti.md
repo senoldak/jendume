@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, yazılım geliştirme sürecini otomatikleştiren Claude Ship'i tanıttı"
+title: "Anthropic, Yazılım Geliştirme Sürecini Otomatikleştiren Claude Ship'i Tanıttı"
 description: "Anthropic, GitHub üzerindeki kod inceleme, hata düzeltme ve onay süreçlerini otomatik hale getiren yapay zekâ ajan paketi Claude Ship'i duyurdu."
 category: teknoloji
 date: 2026-11-24T03:50:48.950Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Thinking Machines Lab, 594 milyar parametreli Inkling 2 Small modelini duyurdu"
+title: "Thinking Machines Lab, 594 Milyar Parametreli Inkling 2 Small Modelini Duyurdu"
 description: "Thinking Machines Lab, metin ve görsel işleyebilen yeni çok modüllü yapay zekâ modeli Inkling 2 Small'u tanıttı."
 category: yapay-zeka
 date: 2026-11-06T05:50:50.880Z

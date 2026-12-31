@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic Claude Mac app sent chat titles to outside firm"
+title: "Anthropic Claude Mac App Sent Chat Titles to Outside Firm"
 description: "Researchers revealed that the Mac application of AI assistant Claude sent private chat titles to Sift, an outside company that checks for fraud."
 category: perspektif
 date: 2026-12-31T13:51:02.180Z

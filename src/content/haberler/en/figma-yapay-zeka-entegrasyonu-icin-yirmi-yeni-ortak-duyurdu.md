@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Figma expands AI context protocol partnerships with twenty new integrations"
+title: "Figma Expands AI Context Protocol Partnerships with Twenty New Integrations"
 description: "Figma has announced twenty new Model Context Protocol partners while discussing the boundaries of data sharing for AI tools."
 category: teknoloji
 date: 2026-10-20T19:50:57.434Z

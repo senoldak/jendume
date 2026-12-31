@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft and Oracle lead in artificial intelligence investments"
+title: "Microsoft and Oracle Lead in Artificial Intelligence Investments"
 description: "As artificial intelligence investments strain tech giant budgets, Microsoft and Oracle stand out with strong cash flows."
 category: ekonomi
 date: 2026-10-29T05:51:56.332Z

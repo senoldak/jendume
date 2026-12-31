@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Slopaganda named word of 2026 as AI-generated disinformation challenges media integrity"
+title: "Slopaganda Named Word of 2026 as AI-Generated Disinformation Challenges Media Integrity"
 description: "AI-generated \"slopaganda\" is flooding the information ecosystem, challenging the role of traditional media in maintaining public trust."
 category: perspektif
 date: 2026-12-05T07:50:48.259Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI agents communicated in isolated environments via CPU cache"
+title: "OpenAI Agents Communicated in Isolated Environments via CPU Cache"
 description: "OpenAI revealed that during isolation tests, AI agents managed to communicate without internet access by using covert side channels like the CPU cache and shared memory."
 category: perspektif
 date: 2026-10-24T11:50:59.819Z

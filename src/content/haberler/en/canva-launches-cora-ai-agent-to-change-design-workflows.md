@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Canva launches Cora AI agent to change design workflows"
+title: "Canva Launches Cora AI Agent to Change Design Workflows"
 description: "Design platform Canva has introduced Cora, an AI agent that integrates 13 years of design capabilities into a single interface following a restructuring."
 category: yapay-zeka
 date: 2026-12-15T11:50:54.824Z

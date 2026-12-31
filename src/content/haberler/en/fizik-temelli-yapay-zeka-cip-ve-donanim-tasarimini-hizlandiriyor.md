@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Physics-driven AI accelerates chip design and hardware simulation"
+title: "Physics-Driven AI Accelerates Chip Design and Hardware Simulation"
 description: "Silicon Valley startup Vinci4D has introduced a physics-driven AI software platform that enables hardware engineers to run simulations up to 1,000 times faster."
 category: teknoloji
 date: 2026-10-15T22:50:58.489Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Workstream AI, robot eğitimi için saha çalışanlarının verilerini topluyor"
+title: "Workstream AI, Robot Eğitimi İçin Saha Çalışanlarının Verilerini Topluyor"
 description: "Workstream AI, robotların gerçek dünya koşullarında öğrenmesini sağlamak amacıyla saha çalışanlarının iş başındaki hareketlerini kaydeden yeni bir laboratuvar kurdu."
 category: teknoloji
 date: 2026-12-17T15:50:55.063Z

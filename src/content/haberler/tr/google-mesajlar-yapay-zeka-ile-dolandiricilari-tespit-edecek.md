@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Mesajlar yapay zekâ ile dolandırıcıları tespit edecek"
+title: "Google Mesajlar Yapay Zekâ ile Dolandırıcıları Tespit Edecek"
 description: "Android, Google Mesajlar uygulamasına eklediği yeni bulut tabanlı Gemini yapay zekâ desteği ile mobil dolandırıcılığa karşı savunmayı güçlendiriyor."
 category: teknoloji
 date: 2026-10-14T18:50:57.817Z

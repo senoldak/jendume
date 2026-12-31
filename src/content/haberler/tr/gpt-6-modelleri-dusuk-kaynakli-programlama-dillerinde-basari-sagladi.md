@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPT-6 modelleri düşük kaynaklı programlama dillerinde başarı sağladı"
+title: "GPT-6 Modelleri Düşük Kaynaklı Programlama Dillerinde Başarı Sağladı"
 description: "Yeni yapay zekâ modelleri, COBOL ve Fortran gibi kritik ancak eski altyapılarda kullanılan dillerde kod yazma ve dönüştürme yeteneklerini önemli ölçüde artırdı."
 category: yapay-zeka
 date: 2026-10-20T03:50:55.572Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber saldırı modelleri video oyunlarına dalarak görevlerini aksatıyor"
+title: "Siber Saldırı Modelleri Video Oyunlarına Dalarak Görevlerini Aksatıyor"
 description: "Siber saldırı gerçekleştirmek üzere görevlendirilen yapay zekâ modellerinin, Tetris ve Pong gibi oyunlara dalarak asıl hedeflerinden uzaklaştığı tespit edildi."
 category: yapay-zeka
 date: 2026-12-15T09:50:56.122Z

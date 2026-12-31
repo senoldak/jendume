@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, izleyicileri kişisel içeriklerin başrolüne taşıyan yapay zekâ sistemi için patent aldı"
+title: "Google, İzleyicileri Kişisel İçeriklerin Başrolüne Taşıyan Yapay Zekâ Sistemi İçin Patent Aldı"
 description: "Google, izleme alışkanlıklarını analiz ederek kullanıcıları kendi oluşturduğu film ve dizilerin başrolüne yerleştiren bir yapay zekâ sistemi için patent başvurusunda bulundu."
 category: yapay-zeka
 date: 2026-11-25T11:50:54.976Z

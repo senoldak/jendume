@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SuperDial sağlık bürokrasisini otomatikleştirmek için 38,5 milyon dolar topladı"
+title: "SuperDial Sağlık Bürokrasisini Otomatikleştirmek İçin 38,5 Milyon Dolar Topladı"
 description: "Sağlık sektöründeki idari yükü hafifletmeyi hedefleyen yapay zekâ girişimi, yeni yatırım turuyla toplam fonunu 50 milyon doların üzerine çıkardı."
 category: yapay-zeka
 date: 2026-12-16T13:50:52.356Z

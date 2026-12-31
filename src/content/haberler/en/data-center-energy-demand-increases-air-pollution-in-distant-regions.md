@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center energy demand increases air pollution in distant regions"
+title: "Data Center Energy Demand Increases Air Pollution in Distant Regions"
 description: "The intense electricity demand of artificial intelligence data centers is degrading air quality and causing health risks in regions far from the physical facilities."
 category: teknoloji
 date: 2026-11-20T03:50:53.631Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tech giants rely on legacy businesses to fund massive artificial intelligence infrastructure buildout"
+title: "Tech Giants Rely on Legacy Businesses to Fund Massive Artificial Intelligence Infrastructure Buildout"
 description: "Major technology companies are funding their multi-billion dollar AI ambitions through traditional revenue streams, but soaring expenditures are straining their cash flows and core operations."
 category: ekonomi
 date: 2026-10-30T11:51:34.759Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba yapay zekâ ajanları için OpenGuardrail aracını tanıttı"
+title: "Alibaba Yapay Zekâ Ajanları İçin OpenGuardrail Aracını Tanıttı"
 description: "Alibaba, yapay zekâ ajanlarının riskli eylemlerini denetleyen ve Apache 2.0 lisansıyla sunulan OpenGuardrail hizmetini açık kaynak olarak yayımladı."
 category: teknoloji
 date: 2026-12-16T03:50:51.217Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ iş yüklerini bulutlar arasında optimize eden kontrol merkezi geliştiriliyor"
+title: "Yapay Zekâ İş Yüklerini Bulutlar Arasında Optimize Eden Kontrol Merkezi Geliştiriliyor"
 description: "Seismora, yapay zekâ uygulamalarının görevlerini cihazlar, uç noktalar ve bulut sağlayıcıları arasında en uygun maliyet ve performansla dağıtan bir kontrol düzlemi geliştiriyor."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

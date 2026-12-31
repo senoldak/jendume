@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Deepseek V4.1 Flash siber güvenlik testinde hedeflerin yüzde 72,8'ini tamamladı"
+title: "Deepseek V4.1 Flash Siber Güvenlik Testinde Hedeflerin Yüzde 72,8'ini Tamamladı"
 description: "Deepseek V4.1 Flash, Vals AI'ın düzenlediği CyberOffense siber güvenlik testinde başarılı bir sonuç elde ederek maliyet avantajıyla dikkat çekti."
 category: teknoloji
 date: 2026-11-08T05:50:50.766Z

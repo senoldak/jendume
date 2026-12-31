@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Belçika'daki veri merkezi inşaatını durdurma talimatıyla karşı karşıya"
+title: "Google Belçika'daki Veri Merkezi İnşaatını Durdurma Talimatıyla Karşı Karşıya"
 description: "Belçikalı yetkililer, planlama izni onaylanmadığı gerekçesiyle Google'ın ülkenin güneyindeki dev veri merkezi inşaatını durdurdu."
 category: teknoloji
 date: 2026-11-27T17:50:53.335Z

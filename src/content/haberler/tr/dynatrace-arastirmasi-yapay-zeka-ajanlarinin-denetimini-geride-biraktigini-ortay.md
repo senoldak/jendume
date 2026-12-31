@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dynatrace araştırması yapay zekâ ajanlarının denetimini geride bıraktığını ortaya koydu"
+title: "Dynatrace Araştırması Yapay Zekâ Ajanlarının Denetimini Geride Bıraktığını Ortaya Koydu"
 description: "Kurumsal teknoloji liderlerinin büyük bir kısmı operasyonlarında yapay zekâ ajanları kullanırken, bu ajanların kararlarını izleme ve denetleme araçları aynı hızda gelişmiyor."
 category: teknoloji
 date: 2026-11-19T21:51:00.183Z

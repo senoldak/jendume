@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Gemini modelini çocuklara sunarken iç uyarıları göz ardı etti"
+title: "Google, Gemini Modelini Çocuklara Sunarken İç Uyarıları Göz Ardı Etti"
 description: "Şirket içi belgeler, Google'ın Gemini'ı çocuklara ve öğrencilere açarken eleştirel düşünme becerilerine yönelik riskleri önceden bildiğini ortaya koyuyor."
 category: perspektif
 date: 2026-12-18T09:50:55.256Z

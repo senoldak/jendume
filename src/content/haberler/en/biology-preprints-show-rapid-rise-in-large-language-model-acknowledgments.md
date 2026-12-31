@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Biology preprints show rapid rise in large language model acknowledgments"
+title: "Biology Preprints Show Rapid Rise in Large Language Model Acknowledgments"
 description: "Acknowledgments of large language model use in biology preprints have surged, nearly catching up to specialized AI tools."
 category: bilim
 date: 2026-10-30T19:51:35.637Z

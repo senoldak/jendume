@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic details automated code review system for Claude Code"
+title: "Anthropic Details Automated Code Review System for Claude Code"
 description: "Anthropic shared how the Claude Code team manages software code reviews using automated verification and risk-based human oversight."
 category: yapay-zeka
 date: 2026-11-15T11:50:52.681Z

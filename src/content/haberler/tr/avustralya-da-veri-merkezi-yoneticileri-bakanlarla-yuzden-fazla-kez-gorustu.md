@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya'da veri merkezi yöneticileri bakanlarla yüzden fazla kez görüştü"
+title: "Avustralya'da Veri Merkezi Yöneticileri Bakanlarla Yüzden Fazla Kez Görüştü"
 description: "Transparency International Australia tarafından hazırlanan bir rapora göre, veri merkezi yöneticileri son üç yılda Avustralyalı bakanlar ve eyalet liderleriyle yaklaşık 120 kez bir araya geldi."
 category: ekonomi
 date: 2026-11-22T19:50:51.297Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Procurement automation startup Magentic secures $18 million"
+title: "Procurement Automation Startup Magentic Secures $18 Million"
 description: "Magentic, a company developing autonomous AI agents for corporate procurement, has raised 18 million dollars in a Series A funding round."
 category: ekonomi
 date: 2026-10-13T00:50:25.537Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia targets late 2027 release for two trillion parameter Nemotron model"
+title: "Nvidia Targets Late 2027 Release for Two Trillion Parameter Nemotron Model"
 description: "Nvidia is moving beyond its hardware supplier role to launch a new two trillion parameter artificial intelligence model by the end of 2027."
 category: teknoloji
 date: 2026-12-30T09:50:58.486Z

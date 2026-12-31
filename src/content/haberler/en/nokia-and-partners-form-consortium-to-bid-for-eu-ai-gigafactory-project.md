@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nokia and partners form consortium to bid for EU AI gigafactory project"
+title: "Nokia and Partners Form Consortium to Bid for EU AI Gigafactory Project"
 description: "Nokia, Nscale, Skeleton, Telia, and Verda have teamed up as \"AI Gigafactory Northern\" to compete for the European Union's planned AI infrastructure tenders."
 category: dunya
 date: 2026-11-16T18:50:58.163Z

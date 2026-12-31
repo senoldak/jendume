@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous AI agents take over customer research for sales teams"
+title: "Autonomous AI Agents Take Over Customer Research for Sales Teams"
 description: "Floqer introduced an AI-powered autonomous platform designed to continuously collect, organize, and update customer data for sales teams."
 category: ekonomi
 date: 2026-10-14T16:51:03.626Z

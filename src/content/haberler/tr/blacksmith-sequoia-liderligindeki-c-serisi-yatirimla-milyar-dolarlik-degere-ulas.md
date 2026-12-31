@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Blacksmith, Sequoia liderliğindeki C serisi yatırımla milyar dolarlık değere ulaştı"
+title: "Blacksmith, Sequoia Liderliğindeki C Serisi Yatırımla Milyar Dolarlık Değere Ulaştı"
 description: "Yazılım test ve geliştirme platformu Blacksmith, Sequoia Capital liderliğinde 66 milyon dolar yatırım alarak unicorn statüsüne ulaştı."
 category: ekonomi
 date: 2026-10-22T03:50:54.679Z

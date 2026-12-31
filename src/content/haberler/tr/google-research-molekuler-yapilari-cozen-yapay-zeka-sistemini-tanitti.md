@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Research moleküler yapıları çözen yapay zekâ sistemini tanıttı"
+title: "Google Research Moleküler Yapıları Çözen Yapay Zekâ Sistemini Tanıttı"
 description: "Yeni geliştirilen çoklu ajan sistemi, karmaşık NMR verilerini analiz ederek ilaç geliştirme ve malzeme biliminde kritik olan moleküler yapıları %95 doğrulukla tespit ediyor."
 category: bilim
 date: 2026-12-23T15:50:55.193Z

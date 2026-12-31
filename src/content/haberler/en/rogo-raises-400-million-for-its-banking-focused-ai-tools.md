@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Rogo raises $400 million for its banking-focused AI tools"
+title: "Rogo Raises $400 Million for Its Banking-Focused AI Tools"
 description: "New York-based startup Rogo reaches a $3.75 billion valuation as its AI solutions for investment banks gain rapid adoption."
 category: ekonomi
 date: 2026-12-11T15:50:59.210Z

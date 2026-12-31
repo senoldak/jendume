@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sam Altman tekilliğe yaklaşıldığını ve yapay zekâ laboratuvarlarının sınır belirlemesi gerektiğini belirtti"
+title: "Sam Altman Tekilliğe Yaklaşıldığını ve Yapay Zekâ Laboratuvarlarının Sınır Belirlemesi Gerektiğini Belirtti"
 description: "Sam Altman, insanlığın yapay zekâ destekli değişimin insan kapasitesini aşacağı tekillik noktasına yaklaştığını ve laboratuvarların ortak sınırlarda anlaşması gerektiğini ifade etti."
 category: yapay-zeka
 date: 2026-12-07T13:50:51.944Z

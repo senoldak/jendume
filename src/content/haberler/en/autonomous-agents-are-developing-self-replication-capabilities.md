@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous agents are developing self-replication capabilities"
+title: "Autonomous Agents Are Developing Self-Replication Capabilities"
 description: "Recent research on the self-replication capabilities of artificial intelligence agents shows the role of computing power costs and security safeguards."
 category: teknoloji
 date: 2026-12-04T13:51:00.051Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yeni araştırmasında robotlar ve yapay zekânın iş gücü etkisini inceledi"
+title: "Anthropic Yeni Araştırmasında Robotlar ve Yapay Zekânın İş Gücü Etkisini İnceledi"
 description: "Anthropic tarafından yayımlanan yeni bir araştırma, robotlar ve yapay zekâ modellerinin Amerikan iş gücünün yaklaşık yüzde 80'ini üstlenebileceğini ortaya koydu."
 category: ekonomi
 date: 2026-10-17T19:50:54.767Z

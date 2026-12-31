@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Güney Kore'de yapay zekâ destekli sınav kopya iddiaları krize yol açtı"
+title: "Güney Kore'de Yapay Zekâ Destekli Sınav Kopya İddiaları Krize Yol Açtı"
 description: "Güney Kore'de sınav sistemleri, adayların yapay zekâ gözlükleri ve cihazlarla kopya çektiği iddialarıyla sarsılırken Eğitim Bakanı istifa etti ve önlemler sertleştirildi."
 category: yapay-zeka
 date: 2026-11-24T05:50:52.582Z

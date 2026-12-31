@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic increased its revenue to 16,8 billion dollars with strong growth"
+title: "Anthropic Increased Its Revenue to 16,8 Billion Dollars with Strong Growth"
 description: "Anthropic, the developer of Claude models, increased its quarterly revenue to 16,8 billion dollars while targeting a valuation exceeding 2 trillion dollars."
 category: ekonomi
 date: 2026-10-16T22:50:54.432Z

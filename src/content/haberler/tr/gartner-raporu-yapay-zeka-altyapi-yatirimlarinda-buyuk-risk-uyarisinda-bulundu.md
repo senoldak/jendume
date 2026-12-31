@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gartner raporu yapay zekâ altyapı yatırımlarında büyük risk uyarısında bulundu"
+title: "Gartner Raporu Yapay Zekâ Altyapı Yatırımlarında Büyük Risk Uyarısında Bulundu"
 description: "Gartner, yapay zekâ altyapı harcamalarının mevcut hızla devam etmesi halinde 2030 yılı sonuna kadar trilyonlarca dolarlık varlığın değer kaybedebileceğini duyurdu."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

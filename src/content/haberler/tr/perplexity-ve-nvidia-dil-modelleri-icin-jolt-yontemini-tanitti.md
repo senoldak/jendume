@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity ve NVIDIA, dil modelleri için JOLT yöntemini tanıttı"
+title: "Perplexity ve NVIDIA, Dil Modelleri İçin JOLT Yöntemini Tanıttı"
 description: "Perplexity ve NVIDIA araştırmacıkları, dil modellerinin pekiştirmeli öğrenme sürecini geliştiren JOLT adlı yeni bir ortak öğretmen-öğrenci yöntemi geliştirdi."
 category: yapay-zeka
 date: 2026-10-22T07:25:44.497Z

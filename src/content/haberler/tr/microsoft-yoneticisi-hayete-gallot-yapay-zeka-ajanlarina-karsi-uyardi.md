@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yöneticisi Hayete Gallot yapay zekâ ajanlarına karşı uyardı"
+title: "Microsoft Yöneticisi Hayete Gallot Yapay Zekâ Ajanlarına Karşı Uyardı"
 description: "Microsoft, yapay zekâ ajanlarının tahmin edilemez doğası nedeniyle kurumlar için risk oluşturduğunu ve tam güvenilmemesi gerektiğini açıkladı."
 category: perspektif
 date: 2026-10-27T11:51:06.014Z

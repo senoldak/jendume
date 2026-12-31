@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Skills.sh hosts thousands of malicious AI agent skills targeting Windows"
+title: "Skills.sh Hosts Thousands of Malicious AI Agent Skills Targeting Windows"
 description: "Thousands of fake AI agent skills designed to steal user data have been discovered on a popular coding assistant directory."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

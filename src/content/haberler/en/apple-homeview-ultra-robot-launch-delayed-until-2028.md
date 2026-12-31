@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple HomeView Ultra robot launch delayed until 2028"
+title: "Apple HomeView Ultra Robot Launch Delayed Until 2028"
 description: "Apple's upcoming smart home robot, HomeView Ultra, faces a delayed release as the company prioritizes software refinement over hardware readiness."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

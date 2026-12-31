@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yapay zekâ altyapısı için 25 milyar dolar borçlanacak"
+title: "Microsoft Yapay Zekâ Altyapısı İçin 25 Milyar Dolar Borçlanacak"
 description: "Microsoft, yapay zekâ altyapısını genişletmek ve artan talebi karşılamak amacıyla 25 milyar dolarlık tahvil ihraç etmeyi planlıyor."
 category: ekonomi
 date: 2026-10-30T03:51:42.208Z

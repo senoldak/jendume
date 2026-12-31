@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta'nın otomatik içerik kaldırma sistemi Hindistan'da siyasi krize yol açtı"
+title: "Meta'nın Otomatik İçerik Kaldırma Sistemi Hindistan'da Siyasi Krize Yol Açtı"
 description: "Hindistan'da ana muhalefet partisi, Meta'nın yapay zekâ destekli otomatik içerik kaldırma sisteminin siyasi paylaşımları haksız yere engellediği gerekçesiyle dava açtı."
 category: dunya
 date: 2026-11-26T11:50:50.466Z

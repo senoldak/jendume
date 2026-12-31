@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kuantum işlemciler \"sihirli kare\" oyununda klasik sınırları aştı"
+title: "Kuantum İşlemciler \"Sihirli Kare\" Oyununda Klasik Sınırları Aştı"
 description: "Kuantum mekâniğinin en gizemli özelliklerinden biri olan bağlamsallık, yeni bir deneyle kanıtlanarak kuantum donanımlarının klasik bilgisayarlardan üstün performans sergileyebileceği gösterildi."
 category: bilim
 date: 2026-11-19T21:51:00.183Z

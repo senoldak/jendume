@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kevin Roose, YZ çağının kurucu paradokslarını ve AGI yarışını kaleme aldı"
+title: "Kevin Roose, YZ Çağının Kurucu Paradokslarını ve AGI Yarışını Kaleme Aldı"
 description: "Teknoloji yazarı Kevin Roose, yeni kitabında yapay genel zekâ yarışının arkasındaki korkuları, üç farklı kabile yaklaşımını ve Red Queen yarışını inceliyor."
 category: perspektif
 date: 2026-11-06T09:50:52.381Z

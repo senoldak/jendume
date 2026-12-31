@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous trucks will rely on human collaboration for years"
+title: "Autonomous Trucks Will Rely on Human Collaboration for Years"
 description: "Driverless trucking technology is shifting toward a human-machine collaboration model due to challenges with complex road conditions."
 category: teknoloji
 date: 2026-11-01T09:51:00.812Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "RMIT, yapay zekâ tarayıcılarını engelleyen Sans AI yazı tipini geliştirdi"
+title: "RMIT, Yapay Zekâ Tarayıcılarını Engelleyen Sans AI Yazı Tipini Geliştirdi"
 description: "RMIT Üniversitesi, yazarların ve yayıncıların içeriklerini izinsiz yapay zekâ eğitiminden korumak için Sans AI adlı yeni bir yazı tipi geliştirdi."
 category: teknoloji
 date: 2026-12-07T19:50:54.691Z

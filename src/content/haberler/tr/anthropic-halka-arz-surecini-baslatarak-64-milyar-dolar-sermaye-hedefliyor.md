@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz sürecini başlatarak 64 milyar dolar sermaye hedefliyor"
+title: "Anthropic Halka Arz Sürecini Başlatarak 64 Milyar Dolar Sermaye Hedefliyor"
 description: "Yapay zekâ girişimi Anthropic, halka arz kapsamında yatırımcı turlarına başladı ve yeni verimlilik araçlarını tanıttı."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

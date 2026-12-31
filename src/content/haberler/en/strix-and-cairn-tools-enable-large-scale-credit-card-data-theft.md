@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Strix and Cairn tools enable large-scale credit card data theft"
+title: "Strix and Cairn Tools Enable Large-Scale Credit Card Data Theft"
 description: "AI frameworks designed for cybersecurity were weaponized by attackers to compromise payment gateways and steal financial data."
 category: perspektif
 date: 2026-12-05T03:50:49.798Z

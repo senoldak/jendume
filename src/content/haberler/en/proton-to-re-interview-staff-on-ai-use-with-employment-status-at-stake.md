@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Proton to re-interview staff on AI use with employment status at stake"
+title: "Proton to Re-Interview Staff on AI Use with Employment Status at Stake"
 description: "Proton is re-interviewing engineering staff regarding their use of artificial intelligence at work, with results potentially impacting job roles and continued employment."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

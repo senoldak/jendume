@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Imagen Technologies radyoloji yazılımı için 100 milyon doların üzerinde yatırım topladı"
+title: "Imagen Technologies Radyoloji Yazılımı İçin 100 Milyon Doların Üzerinde Yatırım Topladı"
 description: "ABD merkezli girişim Imagen Technologies, yapay zekâ modellerinin eğitimi ve klinik altyapısı için 100 milyon doları aşan büyüme sermayesi elde ettiğini duyurdu."
 category: bilim
 date: 2026-11-27T21:50:53.242Z

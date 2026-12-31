@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Reverse Engineer Anything ve ArtCraft yapay zekâ yazılım klonlarıyla öne çıkıyor"
+title: "Reverse Engineer Anything ve ArtCraft Yapay Zekâ Yazılım Klonlarıyla Öne Çıkıyor"
 description: "Yapay zekâ kodlama ajanları kullanan geliştiriciler, Adobe ve Microsoft gibi popüler ticari yazılımların arayüz ve işlevlerini taklit eden ücretsiz alternatifler geliştiriyor."
 category: teknoloji
 date: 2026-10-17T09:50:58.218Z

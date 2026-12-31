@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Foundation Future Industries yeni insansı robotu Phantom MKII modelini tanıttı"
+title: "Foundation Future Industries Yeni İnsansı Robotu Phantom MKII Modelini Tanıttı"
 description: "Eric Trump destekli girişim, inşaat ve savunma sanayi için tasarlanan, zorlu hava koşullarına dayanıklı yeni nesil insansı robotunu duyurdu."
 category: teknoloji
 date: 2026-11-18T19:50:53.615Z

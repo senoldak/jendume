@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX mühendisleri Grok modelini eğitmek için Claude verilerini kullandı"
+title: "SpaceX Mühendisleri Grok Modelini Eğitmek İçin Claude Verilerini Kullandı"
 description: "SpaceX bünyesindeki mühendislerin, kendi sohbet botları Grok'u geliştirmek için Anthropic'in Claude modellerinden faydalandığı ortaya çıktı."
 category: teknoloji
 date: 2026-12-30T17:51:00.811Z

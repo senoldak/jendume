@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Paul Christiano yapay zekâ kaynaklı varoluşsal riskler konusunda uyardı"
+title: "Paul Christiano Yapay Zekâ Kaynaklı Varoluşsal Riskler Konusunda Uyardı"
 description: "OpenAI güvenlik komitesi üyesi Paul Christiano, yapay zekâ sistemlerinin kontrolünün kaybedilme riskinin yakın gelecekte ciddi boyutlara ulaşabileceğini belirtti."
 category: perspektif
 date: 2026-11-13T11:50:51.330Z

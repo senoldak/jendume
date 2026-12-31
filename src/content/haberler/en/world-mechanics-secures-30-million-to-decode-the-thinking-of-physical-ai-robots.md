@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "World Mechanics secures $30 million to decode the \"thinking\" of physical AI robots"
+title: "World Mechanics Secures $30 Million to Decode the \"Thinking\" of Physical AI Robots"
 description: "World Mechanics has launched with $30 million in funding to develop tools that make the decision-making processes of physical AI and robotics transparent and verifiable."
 category: yapay-zeka
 date: 2026-12-09T21:50:49.330Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kusursuz sorumluluk ilkesi yapay zekâ şirketlerini denetlemek için tartışılıyor"
+title: "Kusursuz Sorumluluk İlkesi Yapay Zekâ Şirketlerini Denetlemek İçin Tartışılıyor"
 description: "Yapay zekâ sistemlerinin yol açtığı zararlar artarken, hukukçular şirketleri kusur aramaksızın sorumlu tutan kusursuz sorumluluk ve ürün sorumluluğu ilkelerini masaya yatırıyor."
 category: perspektif
 date: 2026-11-20T09:50:53.760Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reaches $16.8 billion in Q3 revenue ahead of planned public offering"
+title: "Anthropic Reaches $16.8 Billion in Q3 Revenue Ahead of Planned Public Offering"
 description: "Artificial intelligence lab Anthropic shared its Q3 financial results with potential investors, reporting solid revenues alongside slowing growth ahead of a planned November IPO."
 category: ekonomi
 date: 2026-10-15T10:50:53.347Z

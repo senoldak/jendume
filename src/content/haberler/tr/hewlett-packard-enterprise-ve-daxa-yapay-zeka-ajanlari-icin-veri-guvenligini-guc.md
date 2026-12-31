@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hewlett Packard Enterprise ve Daxa yapay zekâ ajanları için veri güvenliğini güçlendiriyor"
+title: "Hewlett Packard Enterprise ve Daxa Yapay Zekâ Ajanları İçin Veri Güvenliğini Güçlendiriyor"
 description: "Kurumlar yapay zekâ ajanlarına hassas verilerini açarken, Hewlett Packard Enterprise ve Daxa veri katmanında güvenlik önlemlerini artırmak için iş birliği yapıyor."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

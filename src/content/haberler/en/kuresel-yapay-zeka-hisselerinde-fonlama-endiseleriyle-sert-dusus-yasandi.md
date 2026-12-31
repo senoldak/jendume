@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Global AI stocks sink as funding and financing worries mount"
+title: "Global AI Stocks Sink as Funding and Financing Worries Mount"
 description: "Artificial intelligence and semiconductor stocks shed over 1 trillion dollars in value amid rising interest rates and financing concerns."
 category: ekonomi
 date: 2026-10-17T03:50:54.401Z

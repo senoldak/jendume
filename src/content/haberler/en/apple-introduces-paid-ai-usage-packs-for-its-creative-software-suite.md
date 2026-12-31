@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple introduces paid AI usage packs for its creative software suite"
+title: "Apple Introduces Paid AI Usage Packs for Its Creative Software Suite"
 description: "Apple is launching $50 one-time AI usage packs to cover server costs for its professional creative applications."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

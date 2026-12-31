@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ay Yapım premieres Castle Walls as Prime Video's first AI-generated series"
+title: "Ay Yapım Premieres Castle Walls as Prime Video's First AI-Generated Series"
 description: "Prime Video has released Castle Walls, billed as the first end-to-end AI-generated television series, sparking debate over synthetic media."
 category: yapay-zeka
 date: 2026-10-28T15:52:39.784Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Eka Robotics, dokunma duyusuna sahip robotlar geliştirmek için 150 milyon dolar yatırım aldı"
+title: "Eka Robotics, Dokunma Duyusuna Sahip Robotlar Geliştirmek İçin 150 Milyon Dolar Yatırım Aldı"
 description: "Cambridge merkezli yapay zekâ girişimi Eka Robotics, robotların nesneleri görmenin yanı sıra dokunarak kavramasını sağlayan teknolojisi için A serisi yatırım turunda 150 milyon dolar topladı."
 category: teknoloji
 date: 2026-10-23T13:51:03.338Z

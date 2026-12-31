@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Blacksmith hits unicorn valuation after Sequoia leads Series C"
+title: "Blacksmith Hits Unicorn Valuation After Sequoia Leads Series C"
 description: "Software development platform Blacksmith has raised $66 million in a Series C funding round led by Sequoia, pushing its valuation to $1 billion."
 category: ekonomi
 date: 2026-10-22T03:50:54.679Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic revenue surges twelvefold despite massive quarterly losses"
+title: "Anthropic Revenue Surges Twelvefold Despite Massive Quarterly Losses"
 description: "Anthropic reported a twelvefold increase in revenue, yet posted a $23.3 billion loss due to heavy infrastructure and compute investments."
 category: ekonomi
 date: 2026-11-02T17:51:00.306Z

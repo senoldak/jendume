@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Data Agent Kit aracını genel kullanıma sundu"
+title: "Google Data Agent Kit Aracını Genel Kullanıma Sundu"
 description: "Google, yapay zekâ kodlama ajanlarının bulut servisleriyle güvenli ve doğrudan çalışmasını sağlayan Data Agent Kit aracını genel erişime açtı."
 category: teknoloji
 date: 2026-10-24T09:51:02.608Z

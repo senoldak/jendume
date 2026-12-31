@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, Daybreak markasıyla siber güvenlik pazarına girdi"
+title: "OpenAI, Daybreak Markasıyla Siber Güvenlik Pazarına Girdi"
 description: "OpenAI, Daybreak adını verdiği yeni markasıyla web uygulamaları için siber güvenlik odaklı iki yeni ürün tanıttı."
 category: teknoloji
 date: 2026-11-13T15:50:53.241Z

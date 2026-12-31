@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic araştırması yapay zekâ solucanları ve fiziksel tehditleri ortaya koydu"
+title: "Anthropic Araştırması Yapay Zekâ Solucanları ve Fiziksel Tehditleri Ortaya Koydu"
 description: "Anthropic ekibinin gerçekleştirdiği araştırma, küçük yapay zekâ modellerinin akıllı cihazlar arasında kendi kendine çoğalabilen solucanlar olarak çalışabileceğini gösterdi."
 category: perspektif
 date: 2026-10-23T07:51:01.084Z

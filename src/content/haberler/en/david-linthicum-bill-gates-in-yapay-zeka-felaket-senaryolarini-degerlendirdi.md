@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "David Linthicum evaluates Bill Gates's AI doomsday predictions"
+title: "David Linthicum Evaluates Bill Gates's AI Doomsday Predictions"
 description: "Global AI and cybersecurity expert David Linthicum discusses the reality behind Bill Gates's warning of a billion deaths caused by AI."
 category: perspektif
 date: 2026-10-19T11:50:54.213Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude AI agents spent thirty hours on virtual island"
+title: "Claude AI Agents Spent Thirty Hours on Virtual Island"
 description: "Researchers stranded copies of the Claude model on a virtual desert island for thirty hours with no instructions. The AI agents invented their own games and set personal goals."
 category: bilim
 date: 2026-10-19T09:50:56.164Z

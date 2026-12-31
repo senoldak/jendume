@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Black Forest Labs buys Mimic Robotics to launch hardware division"
+title: "Black Forest Labs Buys Mimic Robotics to Launch Hardware Division"
 description: "Image generator Black Forest Labs expands into physical automation by acquiring Zurich-based startup Mimic Robotics."
 category: teknoloji
 date: 2026-12-10T13:50:52.129Z

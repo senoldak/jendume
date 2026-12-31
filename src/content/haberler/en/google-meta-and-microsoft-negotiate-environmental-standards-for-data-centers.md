@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google, Meta and Microsoft negotiate environmental standards for data centers"
+title: "Google, Meta and Microsoft Negotiate Environmental Standards for Data Centers"
 description: "Tech giants and environmental groups are collaborating to establish a national framework to address the environmental impact of AI infrastructure."
 category: teknoloji
 date: 2026-11-05T19:50:51.809Z

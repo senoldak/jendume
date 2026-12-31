@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Etsy, yapay zekâ eğitimi için içerik kullanım politikasını gözden geçiriyor"
+title: "Etsy, Yapay Zekâ Eğitimi İçin İçerik Kullanım Politikasını Gözden Geçiriyor"
 description: "Etsy, satıcıların içeriklerini yapay zekâ modellerini eğitmek için kullanma yetkisi veren yeni kullanım koşullarını, gelen yoğun tepkiler üzerine yeniden düzenleyeceğini duyurdu."
 category: teknoloji
 date: 2026-11-21T17:50:54.453Z

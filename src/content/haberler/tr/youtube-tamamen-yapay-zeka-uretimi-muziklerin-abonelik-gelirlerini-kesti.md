@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "YouTube, tamamen yapay zekâ üretimi müziklerin abonelik gelirlerini kesti"
+title: "YouTube, Tamamen Yapay Zekâ Üretimi Müziklerin Abonelik Gelirlerini Kesti"
 description: "YouTube, platforma yüklenen tamamen yapay zekâ tarafından oluşturulmuş müziklerin abonelik gelirlerinden pay almasını engelliyor ve sanatçılara ses klonlarını tespit etme imkânı sunuyor."
 category: yapay-zeka
 date: 2026-12-05T03:50:49.798Z

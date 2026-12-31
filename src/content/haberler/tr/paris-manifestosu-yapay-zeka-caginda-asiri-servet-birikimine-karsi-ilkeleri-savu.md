@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Paris Manifestosu yapay zekâ çağında aşırı servet birikimine karşı ilkeleri savunuyor"
+title: "Paris Manifestosu Yapay Zekâ Çağında Aşırı Servet Birikimine Karşı İlkeleri Savunuyor"
 description: "Uluslararası bir akademisyen ve yazar grubu, yapay zekâ çağındaki aşırı servet birikimine ve oligarşik tehditlere karşı birleşerek Paris Manifestosu'nu yayımladı."
 category: perspektif
 date: 2026-11-25T11:50:54.976Z

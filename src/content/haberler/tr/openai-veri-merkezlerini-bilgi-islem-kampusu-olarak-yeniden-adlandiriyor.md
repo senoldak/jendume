@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI veri merkezlerini \"bilgi işlem kampüsü\" olarak yeniden adlandırıyor"
+title: "OpenAI Veri Merkezlerini \"Bilgi İşlem Kampüsü\" Olarak Yeniden Adlandırıyor"
 description: "Yapay zekâ altyapısına yönelik artan toplumsal tepkiler üzerine OpenAI, veri merkezleri için daha yumuşak bir kurumsal dil benimsemeye başladı."
 category: perspektif
 date: 2026-11-03T17:51:01.548Z

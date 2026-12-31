@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta releases Muse Spark Open model for Mac computers"
+title: "Meta Releases Muse Spark Open Model for Mac Computers"
 description: "Meta has released Muse Spark Open, a new AI model capable of running on Mac computers and processing multiple media formats."
 category: yapay-zeka
 date: 2026-10-16T22:50:54.432Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Multiverse Computing, robot modellerini 8GB donanımda çalışacak şekilde küçülttü"
+title: "Multiverse Computing, Robot Modellerini 8GB Donanımda Çalışacak Şekilde Küçülttü"
 description: "Multiverse Computing, Physical Intelligence'ın π0.5 modelini sıkıştırarak 8GB'lık küçük bilgisayarlarda çalışabilen Ash modellerini geliştirdi."
 category: yapay-zeka
 date: 2026-12-04T17:51:03.442Z

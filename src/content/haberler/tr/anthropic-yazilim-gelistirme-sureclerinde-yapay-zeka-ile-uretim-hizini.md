@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yazılım geliştirme süreçlerinde yapay zekâ ile üretim hızını artırdı"
+title: "Anthropic Yazılım Geliştirme Süreçlerinde Yapay Zekâ ile Üretim Hızını Artırdı"
 description: "Yazılım dünyasında fikirleri çalışan uygulamalara dönüştürme hızı, insan planlama kapasitesini geride bıraktı."
 category: yapay-zeka
 date: 2026-12-22T09:50:58.546Z

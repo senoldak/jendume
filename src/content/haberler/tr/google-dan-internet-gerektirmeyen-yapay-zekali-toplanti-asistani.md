@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google'dan internet gerektirmeyen yapay zekâlı toplantı asistanı"
+title: "Google'dan İnternet Gerektirmeyen Yapay Zekâlı Toplantı Asistanı"
 description: "Google, Mac bilgisayarlar için internet bağlantısına ihtiyaç duymadan çalışan ve toplantı notları çıkaran AI Edge Foresight uygulamasını tanıttı."
 category: teknoloji
 date: 2026-10-13T00:50:25.537Z

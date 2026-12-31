@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fireworks AI data breach exposes Notion customers' chat transcripts"
+title: "Fireworks AI Data Breach Exposes Notion Customers' Chat Transcripts"
 description: "A cyberattack on a cloud provider led to the theft of customer data from Fireworks AI, including chat logs from Notion AI users."
 category: perspektif
 date: 2026-11-12T15:50:50.111Z

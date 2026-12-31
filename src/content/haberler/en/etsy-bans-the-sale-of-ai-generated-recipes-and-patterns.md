@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Etsy bans the sale of AI-generated recipes and patterns"
+title: "Etsy Bans the Sale of AI-Generated Recipes and Patterns"
 description: "Etsy has banned the sale of AI-generated recipes, patterns, and instructions while introducing new real-photo requirements for listings."
 category: ekonomi
 date: 2026-10-23T05:50:59.570Z

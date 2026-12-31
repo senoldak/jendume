@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic targets $1.4 trillion valuation in upcoming initial public offering"
+title: "Anthropic Targets $1.4 Trillion Valuation in Upcoming Initial Public Offering"
 description: "Anthropic is preparing for one of the largest IPOs in history, with pricing scheduled for November 18."
 category: ekonomi
 date: 2026-11-11T03:50:50.939Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz için başvuru yaptı ve regülasyon riskleriyle karşı karşıya"
+title: "Anthropic Halka Arz İçin Başvuru Yaptı ve Regülasyon Riskleriyle Karşı Karşıya"
 description: "Yapay zekâ şirketi Anthropic halka arz sürecini başlatırken, yaklaşan seçimler ve veri merkezlerine yönelik politik baskılar nedeniyle regülasyon riskleriyle karşılaşıyor."
 category: ekonomi
 date: 2026-10-27T15:51:07.146Z

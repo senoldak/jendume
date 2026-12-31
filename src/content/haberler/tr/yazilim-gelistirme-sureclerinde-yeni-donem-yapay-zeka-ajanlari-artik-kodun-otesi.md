@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yazılım geliştirme süreçlerinde yeni dönem: Yapay zekâ ajanları artık kodun ötesine geçiyor"
+title: "Yazılım Geliştirme Süreçlerinde Yeni Dönem: Yapay Zekâ Ajanları Artık Kodun Ötesine Geçiyor"
 description: "Amp, yeni yapay zekâ modelleri entegrasyonuyla yazılım geliştirme ajanlarının yeteneklerini genişletiyor."
 category: yapay-zeka
 date: 2026-10-14T18:50:57.817Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SK Hynix üçüncü çeyrekte rekor gelir elde etti ve bellek kıtlığı uyarısında bulundu"
+title: "SK Hynix Üçüncü Çeyrekte Rekor Gelir Elde Etti ve Bellek Kıtlığı Uyarısında Bulundu"
 description: "Güney Koreli şirket, üçüncü çeyrekte rekor gelir açıklarken bellek kıtlığının 2030 yılına kadar süreceğini öngördü."
 category: ekonomi
 date: 2026-10-29T11:52:11.682Z

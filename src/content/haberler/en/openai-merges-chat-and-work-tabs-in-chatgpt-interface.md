@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI merges Chat and Work tabs in ChatGPT interface"
+title: "OpenAI Merges Chat and Work Tabs in ChatGPT Interface"
 description: "OpenAI is merging the Chat and Work tabs in ChatGPT to streamline user experience and integrate agentic capabilities directly into the main platform."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

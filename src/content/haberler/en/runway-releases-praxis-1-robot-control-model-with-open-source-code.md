@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Runway releases Praxis-1 robot control model with open source code"
+title: "Runway Releases Praxis-1 Robot Control Model with Open Source Code"
 description: "Runway has released its robot control model Praxis-1 with open weights and source code, translating video learning into physical actions."
 category: teknoloji
 date: 2026-11-14T09:50:54.981Z

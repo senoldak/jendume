@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Waymo and Toyota partner to develop autonomous bZ4X robotaxis"
+title: "Waymo and Toyota Partner to Develop Autonomous bZ4X Robotaxis"
 description: "Waymo and Toyota have partnered to equip 2027 model bZ4X electric vehicles with autonomous driving systems, with initial tests in Japan."
 category: teknoloji
 date: 2026-10-30T21:52:07.228Z

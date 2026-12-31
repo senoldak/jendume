@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Non-engineering departments using coding tools create security gaps"
+title: "Non-Engineering Departments Using Coding Tools Create Security Gaps"
 description: "Widespread use of AI coding tools by non-engineering staff in companies is creating significant gaps in oversight and security protocols."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

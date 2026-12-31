@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa Parlamentosu yapay zekâ sorumluluk kuralları nedeniyle bölündü"
+title: "Avrupa Parlamentosu Yapay Zekâ Sorumluluk Kuralları Nedeniyle Bölündü"
 description: "Avrupa Parlamentosu’nda merkez sağ ile sosyalistler ve yeşiller, yapay zekâ şirketlerinin modellerinden kaynaklanan zararlardan sorumlu tutulup tutulmaması gerektiği konusunda anlaşmazlığa düştü."
 category: dunya
 date: 2026-10-26T11:50:59.153Z

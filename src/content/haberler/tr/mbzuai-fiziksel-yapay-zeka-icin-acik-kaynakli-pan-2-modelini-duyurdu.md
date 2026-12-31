@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MBZUAI, fiziksel yapay zekâ için açık kaynaklı PAN 2 modelini duyurdu"
+title: "MBZUAI, Fiziksel Yapay Zekâ İçin Açık Kaynaklı PAN 2 Modelini Duyurdu"
 description: "MBZUAI bünyesindeki Vakıf Modelleri Enstitüsü, robotik ve akıllı ajan geliştiricileri için simülasyon yapabilen açık kaynaklı PAN 2 modelini yayımladı."
 category: yapay-zeka
 date: 2026-11-11T07:50:52.763Z

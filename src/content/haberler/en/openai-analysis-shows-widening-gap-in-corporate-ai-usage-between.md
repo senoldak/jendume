@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI analysis shows widening gap in corporate AI usage between leaders"
+title: "OpenAI Analysis Shows Widening Gap in Corporate AI Usage Between Leaders"
 description: "While corporate AI adoption is doubling, a significant performance gap is emerging between industry leaders and the rest of the market."
 category: ekonomi
 date: 2026-12-15T19:50:54.813Z

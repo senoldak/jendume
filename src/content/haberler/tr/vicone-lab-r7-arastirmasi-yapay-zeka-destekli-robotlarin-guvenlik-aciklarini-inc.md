@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "VicOne LAB R7 araştırması yapay zekâ destekli robotların güvenlik açıklarını inceledi"
+title: "VicOne LAB R7 Araştırması Yapay Zekâ Destekli Robotların Güvenlik Açıklarını İnceledi"
 description: "Araştırmacılar, manipüle edilmiş görsel ve işitsel girdilerin otonom robotların ve yapay zekâ modellerinin hareketlerini nasıl değiştirebileceğini ortaya koydu."
 category: teknoloji
 date: 2026-10-27T17:51:02.057Z

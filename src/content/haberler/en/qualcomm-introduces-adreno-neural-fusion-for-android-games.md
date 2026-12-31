@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Qualcomm introduces Adreno Neural Fusion for Android games"
+title: "Qualcomm Introduces Adreno Neural Fusion for Android Games"
 description: "Qualcomm has unveiled Adreno Neural Fusion, a new AI-powered resolution upscaling and frame generation technology for Android games."
 category: teknoloji
 date: 2026-10-24T09:51:02.608Z

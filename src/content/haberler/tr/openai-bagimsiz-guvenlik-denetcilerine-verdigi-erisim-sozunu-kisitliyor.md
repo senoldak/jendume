@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, bağımsız güvenlik denetçilerine verdiği erişim sözünü kısıtlıyor"
+title: "OpenAI, Bağımsız Güvenlik Denetçilerine Verdiği Erişim Sözünü Kısıtlıyor"
 description: "OpenAI'ın modellerini denetlemek üzere görevlendirilen bağımsız araştırmacılar, şirketin vaat ettiği erişim imkânlarını sağlamadığını ve denetim sürecinin kısıtlandığını belirtiyor."
 category: perspektif
 date: 2026-12-04T21:50:51.086Z

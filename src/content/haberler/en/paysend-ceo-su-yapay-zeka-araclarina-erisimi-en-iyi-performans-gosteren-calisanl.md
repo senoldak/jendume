@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Paysend restricts AI tool access to top-performing employees to ensure proven results"
+title: "Paysend Restricts AI Tool Access to Top-Performing Employees to Ensure Proven Results"
 description: "London-based payments technology company Paysend limits artificial intelligence tools to its highest-performing staff rather than distributing them to everyone."
 category: ekonomi
 date: 2026-10-17T05:50:56.104Z

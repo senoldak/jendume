@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google highlights source links in AI search results to support publishers"
+title: "Google Highlights Source Links in AI Search Results to Support Publishers"
 description: "Google is making source links more visible in its AI-powered search results to help users easily find original content creators and publishers."
 category: teknoloji
 date: 2026-10-16T22:50:54.432Z

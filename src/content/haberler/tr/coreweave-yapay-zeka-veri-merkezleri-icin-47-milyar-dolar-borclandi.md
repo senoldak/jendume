@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave yapay zekâ veri merkezleri için 47 milyar dolar borçlandı"
+title: "CoreWeave Yapay Zekâ Veri Merkezleri İçin 47 Milyar Dolar Borçlandı"
 description: "Yapay zekâ altyapı tedarikçisi CoreWeave, çip teminatlı borçlanma modeliyle 47 milyar dolarlık yükümlülük altına girdi. Şirketin mali yapısı yapay zekâ sektöründeki riskleri göz önüne seriyor."
 category: ekonomi
 date: 2026-11-21T13:50:50.702Z

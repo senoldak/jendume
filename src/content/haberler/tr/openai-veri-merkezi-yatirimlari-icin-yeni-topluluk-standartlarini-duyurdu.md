@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI veri merkezi yatırımları için yeni topluluk standartlarını duyurdu"
+title: "OpenAI Veri Merkezi Yatırımları İçin Yeni Topluluk Standartlarını Duyurdu"
 description: "OpenAI, yapay zekâ altyapısı kurduğu bölgelerde yerel halkın haklarını korumayı ve ekonomik faydaları paylaşmayı amaçlayan yeni bir topluluk sözleşmesi ve politika taslağı yayımladı."
 category: dunya
 date: 2026-11-05T11:50:53.328Z

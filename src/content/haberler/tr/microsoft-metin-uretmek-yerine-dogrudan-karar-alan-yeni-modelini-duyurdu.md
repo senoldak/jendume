@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, metin üretmek yerine doğrudan karar alan yeni modelini duyurdu"
+title: "Microsoft, Metin Üretmek Yerine Doğrudan Karar Alan Yeni Modelini Duyurdu"
 description: "Microsoft, uzun metinler yazmak yerine doğrudan sabit seçenekleri puanlayan ve olasılık hesaplayan 'Microsoft-Decision-1' modelini tanıttı."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Staff say major publishers are using AI tools without telling authors"
+title: "Staff Say Major Publishers Are Using AI Tools Without Telling Authors"
 description: "Three of the major US book publishers have reportedly incorporated AI tools into their workflows without notifying authors, sparking internal dissent and growing concerns over copyright and data privacy."
 category: ekonomi
 date: 2026-10-13T16:56:53.981Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Gemini Helium model for routine workflows and AI agents"
+title: "Google Launches Gemini Helium Model for Routine Workflows and AI Agents"
 description: "Google has released Gemini Helium, a new AI model optimized for software development and routine tasks, now available globally."
 category: yapay-zeka
 date: 2026-12-18T19:51:19.476Z

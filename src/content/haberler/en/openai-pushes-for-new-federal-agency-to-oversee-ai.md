@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI pushes for new federal agency to oversee AI"
+title: "OpenAI Pushes for New Federal Agency to Oversee AI"
 description: "OpenAI CEO Sam Altman has called for a new US federal agency to oversee the world's most powerful artificial intelligence systems."
 category: dunya
 date: 2026-12-24T11:50:52.911Z

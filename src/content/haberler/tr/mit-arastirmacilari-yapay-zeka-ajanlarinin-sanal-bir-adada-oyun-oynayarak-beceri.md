@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları yapay zekâ ajanlarının sanal bir adada oyun oynayarak beceri kazandığını gözlemledi"
+title: "MIT Araştırmacıları Yapay Zekâ Ajanlarının Sanal Bir Adada Oyun Oynayarak Beceri Kazandığını Gözlemledi"
 description: "MIT araştırmacıları, hiçbir görev verilmeden sanal bir adaya bırakılan yapay zekâ ajanlarının kendi kendilerine oyunlar icat edip yeni beceriler kazandığını gözlemledi."
 category: yapay-zeka
 date: 2026-10-23T03:50:56.832Z

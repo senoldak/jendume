@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini Notebook belgelerle sınırlama ayarı getirdi"
+title: "Google Gemini Notebook Belgelerle Sınırlama Ayarı Getirdi"
 description: "Google, eski adı NotebookLM olan Gemini Notebook uygulamasına web aramasını kapatan yeni bir ayar ekledi."
 category: yapay-zeka
 date: 2026-12-11T05:50:51.578Z

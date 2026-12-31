@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Wherobots Waldo accelerates spatial data analysis with natural language"
+title: "Wherobots Waldo Accelerates Spatial Data Analysis with Natural Language"
 description: "Wherobots has introduced Waldo, an AI agent that enables teams to manage complex spatial data projects using natural language commands."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

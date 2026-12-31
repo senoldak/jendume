@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hong Kong summit brings clashing views on AI investment risks"
+title: "Hong Kong Summit Brings Clashing Views on AI Investment Risks"
 description: "Top bankers and fund managers at a Hong Kong investment summit expressed divided views on the financial risks and returns of the ongoing AI boom."
 category: ekonomi
 date: 2026-11-03T11:50:58.091Z

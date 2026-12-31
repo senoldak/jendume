@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Italy investigates Google and Microsoft over AI usage limits"
+title: "Italy Investigates Google and Microsoft over AI Usage Limits"
 description: "The Italian competition authority AGCM has opened investigations into Google’s Gemini AI plans and Microsoft’s cloud gaming caps over concerns about consumer transparency."
 category: dunya
 date: 2026-12-24T13:50:55.348Z

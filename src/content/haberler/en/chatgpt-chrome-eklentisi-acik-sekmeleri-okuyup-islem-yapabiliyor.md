@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT Chrome extension can now read open tabs and perform tasks"
+title: "ChatGPT Chrome Extension Can Now Read Open Tabs and Perform Tasks"
 description: "OpenAI has updated the ChatGPT Chrome extension with tab-reading capabilities and multi-step task execution."
 category: teknoloji
 date: 2026-10-16T22:50:54.432Z

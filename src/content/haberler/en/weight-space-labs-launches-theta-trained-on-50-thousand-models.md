@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Weight Space Labs launches Theta trained on 50 thousand models"
+title: "Weight Space Labs Launches Theta Trained on 50 Thousand Models"
 description: "Swiss-based Weight Space Labs unveiled Theta, a foundational model trained on the weights of 50 thousand neural networks."
 category: yapay-zeka
 date: 2026-12-10T13:50:52.129Z

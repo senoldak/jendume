@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "VocabX kelime dağarcığını özelleştirerek çıkarım maliyetini yüzde 77 düşürüyor"
+title: "VocabX Kelime Dağarcığını Özelleştirerek Çıkarım Maliyetini Yüzde 77 Düşürüyor"
 description: "Dharma-AI ekibi, açık kaynaklı dil modellerinde kelime dağarcığını göreve özel olarak yeniden düzenleyen VocabX yöntemini geliştirdi. Bu yaklaşım, taban modeli değiştirmeden çıkarım maliyetini önemli ölçüde azaltıyor."
 category: teknoloji
 date: 2026-10-21T17:50:58.201Z

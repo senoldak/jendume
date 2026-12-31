@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta expects its new AI agent Muse to surpass app revenue per user"
+title: "Meta Expects Its New AI Agent Muse to Surpass App Revenue per User"
 description: "Meta CEO Mark Zuckerberg announced that the company's new personal AI agent Muse has gained over 10 million users and is expected to eventually generate more revenue per user than Facebook and Instagram."
 category: ekonomi
 date: 2026-10-22T03:50:54.679Z

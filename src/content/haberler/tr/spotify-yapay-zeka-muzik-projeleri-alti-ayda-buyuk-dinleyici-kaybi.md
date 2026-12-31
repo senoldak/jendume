@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Spotify'daki yapay zekâ müzik projeleri altı ayda büyük dinleyici kaybı yaşadı"
+title: "Spotify'daki Yapay Zekâ Müzik Projeleri Altı Ayda Büyük Dinleyici Kaybı Yaşadı"
 description: "Haziran ve Aralık 2026 verileri, yapay zekâ ile üretilen müzik projelerinin dinleyici kitlelerini korumakta zorlandığını ve ilginin hızla düştüğünü gösteriyor."
 category: yapay-zeka
 date: 2026-12-30T09:50:58.486Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "The Biological Computing Co. launches AI video model shaped by brain cells"
+title: "The Biological Computing Co. Launches AI Video Model Shaped by Brain Cells"
 description: "San Francisco startup The Biological Computing Co. has released TBC Mischief 1, an AI video model built with insights from living neurons."
 category: yapay-zeka
 date: 2026-10-30T17:51:49.117Z

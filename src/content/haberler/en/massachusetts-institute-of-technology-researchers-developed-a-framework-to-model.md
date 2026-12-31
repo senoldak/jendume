@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Massachusetts Institute of Technology researchers developed a framework to model human-AI collaboration"
+title: "Massachusetts Institute of Technology Researchers Developed a Framework to Model Human-AI Collaboration"
 description: "Researchers at the Massachusetts Institute of Technology have developed a new framework that models how human behavioral biases and AI systems jointly determine collaboration outcomes."
 category: bilim
 date: 2026-11-30T15:50:55.983Z

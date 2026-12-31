@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "British intelligence service head calls for independent AI testing before release"
+title: "British Intelligence Service Head Calls for Independent AI Testing Before Release"
 description: "The head of the UK's Secret Intelligence Service has urged AI developers to open their models to independent testers before public release and called for AI crisis hotlines with China."
 category: perspektif
 date: 2026-12-05T17:50:53.100Z

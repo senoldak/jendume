@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Researchers build machine learning framework to identify fake news"
+title: "Researchers Build Machine Learning Framework to Identify Fake News"
 description: "Scientists designed a computer system that identifies deceptive online articles with over 98 percent accuracy across benchmark datasets."
 category: bilim
 date: 2026-10-20T17:50:55.962Z

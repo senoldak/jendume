@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Epic Games yapay zekâ oyun geliştirme yarışmasını duyurdu"
+title: "Epic Games Yapay Zekâ Oyun Geliştirme Yarışmasını Duyurdu"
 description: "Epic Games, yapay zekâ araçlarıyla oyun prototipleri geliştirilecek Epic AI MegaJAM yarışmasını duyurdu."
 category: teknoloji
 date: 2026-10-23T13:51:03.338Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Modal Labs 750 milyon dolar yatırım alarak değerini 15,75 milyar dolara çıkardı"
+title: "Modal Labs 750 Milyon Dolar Yatırım Alarak Değerini 15,75 Milyar Dolara Çıkardı"
 description: "Yapay zekâ altyapı sağlayıcısı Modal Labs, Accel liderliğinde gerçekleştirdiği son yatırım turunda 750 milyon dolar finansman elde etti."
 category: ekonomi
 date: 2026-10-14T20:50:17.929Z

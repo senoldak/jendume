@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Araştırmacılar yalan haberi tespit eden yeni yapay zekâ sistemi geliştirdi"
+title: "Araştırmacılar Yalan Haberi Tespit Eden Yeni Yapay Zekâ Sistemi Geliştirdi"
 description: "Bilim insanları, iki veri kümesinde yüzde 98'in üzerinde doğruluk oranına ulaşan otomatik bir yalan haber tespit sistemi geliştirdi."
 category: bilim
 date: 2026-10-20T17:50:55.962Z

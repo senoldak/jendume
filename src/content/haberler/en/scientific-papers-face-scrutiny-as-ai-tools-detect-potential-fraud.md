@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Scientific papers face scrutiny as AI tools detect potential fraud"
+title: "Scientific Papers Face Scrutiny as AI Tools Detect Potential Fraud"
 description: "Researchers are increasingly deploying AI tools to audit scientific literature for errors and potential misconduct."
 category: bilim
 date: 2026-12-16T15:50:55.660Z

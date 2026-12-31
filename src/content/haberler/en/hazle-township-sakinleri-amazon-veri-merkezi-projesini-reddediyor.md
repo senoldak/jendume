@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hazle Township residents reject Amazon data center cash payout"
+title: "Hazle Township Residents Reject Amazon Data Center Cash Payout"
 description: "Residents in Hazle Township, Pennsylvania are organizing against an Amazon Web Services data center project, turning down a 10,000 dollar direct cash dividend per person."
 category: teknoloji
 date: 2026-10-17T13:50:57.809Z

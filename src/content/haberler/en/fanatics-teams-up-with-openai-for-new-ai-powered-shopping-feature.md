@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fanatics teams up with OpenAI for new AI-powered shopping feature"
+title: "Fanatics Teams Up with OpenAI for New AI-Powered Shopping Feature"
 description: "Fanatics has launched a new shopping feature powered by OpenAI technology to help sports fans easily find coordinated outfits within its massive product catalog."
 category: teknoloji
 date: 2026-10-26T13:51:04.362Z

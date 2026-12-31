@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Madrid is getting its first quantum computer from Telefónica and IQM"
+title: "Madrid Is Getting Its First Quantum Computer from Telefónica and IQM"
 description: "Telefónica and IQM Quantum Computers announced that an IQM Spark quantum computer will be installed at the Universidad Politécnica de Madrid before the end of 2026."
 category: teknoloji
 date: 2026-10-23T11:51:02.167Z

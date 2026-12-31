@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Moonshot AI düşük maliyetli Kimi K3.2 Flash modelini tanıttı"
+title: "Moonshot AI Düşük Maliyetli Kimi K3.2 Flash Modelini Tanıttı"
 description: "Çinli yapay zekâ girişimi Moonshot AI, yüksek hacimli veri işleme süreçlerini ucuzlatmayı hedefleyen yeni dil modeli Kimi K3.2 Flash'ı duyurdu."
 category: yapay-zeka
 date: 2026-12-23T15:50:55.193Z

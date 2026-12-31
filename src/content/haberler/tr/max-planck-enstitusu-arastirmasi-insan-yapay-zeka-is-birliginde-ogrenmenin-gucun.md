@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Max Planck Enstitüsü araştırması insan-yapay zekâ iş birliğinde öğrenmenin gücünü ortaya koydu"
+title: "Max Planck Enstitüsü Araştırması İnsan-Yapay Zekâ İş Birliğinde Öğrenmenin Gücünü Ortaya Koydu"
 description: "Max Planck İnsan Gelişimi Enstitüsü araştırmacıları, insan ve yapay zekâ ekiplerinin başarısında öğrenme süreçlerinin kritik bir rol oynadığını gösterdi."
 category: bilim
 date: 2026-10-17T03:50:54.401Z

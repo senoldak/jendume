@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gentle Monster and Warby Parker announce Google powered smart glasses"
+title: "Gentle Monster and Warby Parker Announce Google Powered Smart Glasses"
 description: "New smart glasses powered by Google's Android XR platform have received launch and pre-order dates."
 category: teknoloji
 date: 2026-11-06T21:50:48.937Z

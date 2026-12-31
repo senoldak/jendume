@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Matt Smith, yapay zekâ asistanının sebepsiz yere 72 yumurta sipariş ettiğini açıkladı"
+title: "Matt Smith, Yapay Zekâ Asistanının Sebepsiz Yere 72 Yumurta Sipariş Ettiğini Açıkladı"
 description: "Bir yapay zekâ alışveriş asistanının hatalı çalışarak açıklama yapmadan onlarca yumurta sipariş etmesi, otonom ajanların günlük hayattaki güvenilirlik tartışmalarını yeniden alevlendirdi."
 category: yapay-zeka
 date: 2026-11-14T19:50:50.670Z

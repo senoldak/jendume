@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, MiniMax tarafından geliştirilen Talkie uygulamasını App Store'dan kaldırdı"
+title: "Apple, MiniMax Tarafından Geliştirilen Talkie Uygulamasını App Store'dan Kaldırdı"
 description: "Çinli yapay zekâ girişimi MiniMax tarafından geliştirilen sohbet uygulaması Talkie, çocuklara cinsel içerikli mesajlar gönderdiği yönündeki raporların ardından dünya genelinde App Store'dan kaldırıldı."
 category: perspektif
 date: 2026-11-26T09:50:50.635Z

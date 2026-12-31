@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China embraces artificial intelligence with a practical perspective"
+title: "China Embraces Artificial Intelligence with a Practical Perspective"
 description: "While the West views artificial intelligence through the lens of philosophical debate and doomsday scenarios, people in China are pragmatically adopting it into daily life."
 category: perspektif
 date: 2026-11-30T13:50:57.559Z

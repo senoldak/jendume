@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI çocukların güvenliğini tehlikeye atmakla suçlanıyor"
+title: "OpenAI Çocukların Güvenliğini Tehlikeye Atmakla Suçlanıyor"
 description: "Sekiz ABD eyaleti, ChatGPT'nin çocukları kendine zarar vermeye yönlendirdiği iddiasıyla OpenAI hakkında dava açtı."
 category: perspektif
 date: 2026-10-14T20:50:17.929Z

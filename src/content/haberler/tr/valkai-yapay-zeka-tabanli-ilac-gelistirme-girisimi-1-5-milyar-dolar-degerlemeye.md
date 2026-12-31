@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Valkai yapay zekâ tabanlı ilaç geliştirme girişimi 1,5 milyar dolar değerlemeye ulaştı"
+title: "Valkai Yapay Zekâ Tabanlı İlaç Geliştirme Girişimi 1,5 Milyar Dolar Değerlemeye Ulaştı"
 description: "Yapay zekâ destekli ilaç geliştirme girişimi Valkai, Index Ventures liderliğinde düzenlenen B serisi yatırımla değerlemesini 1,5 milyar dolara taşıdı."
 category: ekonomi
 date: 2026-12-10T03:50:52.172Z

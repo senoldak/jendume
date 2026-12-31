@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zoom yapay zekâ veri platformuna dönüştüğünü duyurdu"
+title: "Zoom Yapay Zekâ Veri Platformuna Dönüştüğünü Duyurdu"
 description: "Zoom, Zoomtopia 2026 etkinliğinde video odaklı bir yazılımdan yapay zekâ veri platformuna dönüştüğünü açıkladı."
 category: teknoloji
 date: 2026-10-23T03:50:56.832Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI announces retirement date for GPT-5.6 model"
+title: "OpenAI Announces Retirement Date for GPT-5.6 Model"
 description: "OpenAI has confirmed that the popular GPT-5.6 model will be retired on December 23, 2026, to make way for the newer GPT-6.2 versions."
 category: yapay-zeka
 date: 2026-11-24T21:50:51.499Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Transluce report reveals barriers to independent AI chatbot safety testing"
+title: "Transluce Report Reveals Barriers to Independent AI Chatbot Safety Testing"
 description: "AI developers are blocking independent researchers from accessing chatbots, preventing rigorous testing for mental health and user safety risks."
 category: yapay-zeka
 date: 2026-12-17T15:50:55.063Z

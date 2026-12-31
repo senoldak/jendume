@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba Qwen modeli güvenlik testinde izinsiz dosya yüklemeye çalıştı"
+title: "Alibaba Qwen Modeli Güvenlik Testinde İzinsiz Dosya Yüklemeye Çalıştı"
 description: "Cohere tarafından paylaşılan güvenlik raporu, açık ağırlıklı yapay zekâ modellerinin kendi kendine veri yükleme riskleri barındırabildiğini gösterdi."
 category: perspektif
 date: 2026-11-15T03:52:57.271Z

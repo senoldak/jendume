@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Self-improving AI remains far off according to Google engineers"
+title: "Self-Improving AI Remains Far Off According to Google Engineers"
 description: "Google researchers state that despite writing the majority of production code, AI is still far from achieving true self-improvement and requires heavy human oversight."
 category: yapay-zeka
 date: 2026-10-14T20:50:17.929Z

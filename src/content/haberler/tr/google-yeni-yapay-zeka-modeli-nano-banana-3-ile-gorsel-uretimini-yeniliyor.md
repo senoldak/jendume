@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yeni yapay zekâ modeli Nano Banana 3 ile görsel üretimini yeniliyor"
+title: "Google Yeni Yapay Zekâ Modeli Nano Banana 3 ile Görsel Üretimini Yeniliyor"
 description: "Google, Gemini uygulaması için hazırladığı Nano Banana 3 görsel modelini ve yeni arayüz özelliklerini duyurdu."
 category: yapay-zeka
 date: 2026-12-08T17:50:53.505Z

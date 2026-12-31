@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Intuit and OpenAI launch NightFalcon security review tool"
+title: "Intuit and OpenAI Launch NightFalcon Security Review Tool"
 description: "Intuit and OpenAI have launched NightFalcon, an open-source security-review system that uses AI agents to trace vulnerabilities across complex business workflows."
 category: teknoloji
 date: 2026-12-03T15:50:54.967Z

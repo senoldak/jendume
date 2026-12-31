@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic'in yönetişim yapısı ve yapay zekâ güvenlik riskleri tartışılıyor"
+title: "Anthropic'in Yönetişim Yapısı ve Yapay Zekâ Güvenlik Riskleri Tartışılıyor"
 description: "Claude geliştiricisi Anthropic, 1,4 trilyon dolarlık halka arzı öncesinde benzersiz yönetim yapısı ve yapay zekâ güvenliği odaklı yetki dengesiyle gündemde."
 category: perspektif
 date: 2026-11-16T19:13:24.746Z

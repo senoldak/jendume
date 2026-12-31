@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba Qwen modelleri istekleri şirket sunucularına yönlendiriyor"
+title: "Alibaba Qwen Modelleri İstekleri Şirket Sunucularına Yönlendiriyor"
 description: "Araştırmacılar, Alibaba'nın yeni Qwen modellerinin bazı veri isteklerini şirket sunucularına ve bulut altyapısına yönlendirdiğini tespit etti."
 category: yapay-zeka
 date: 2026-10-27T19:51:01.132Z

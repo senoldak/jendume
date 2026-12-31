@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nikon video yarışmasında yapay zekâ gerekçesiyle ödül iptal edildi"
+title: "Nikon Video Yarışmasında Yapay Zekâ Gerekçesiyle Ödül İptal Edildi"
 description: "Nikon Small World in Motion video yarışmasında birincilik kazanan çalışma, yapay zekâ kullanım kurallarına uymadığı gerekçesiyle diskalifiye edildi."
 category: bilim
 date: 2026-10-14T00:50:25.740Z

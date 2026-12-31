@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic, Nscale and OpenAI navigate financial and legal challenges · 10 December, closing"
+title: "Anthropic, Nscale and OpenAI Navigate Financial and Legal Challenges · 10 December, Closing"
 description: "The AI industry is navigating legal challenges at Anthropic, financing issues at Nscale, and IPO planning at OpenAI."
 category: ekonomi
 date: 2026-12-11T03:50:51.445Z

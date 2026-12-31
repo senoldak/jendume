@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon veri merkezleri için Indiana eyaletinde nükleer tesis kuruyor"
+title: "Amazon Veri Merkezleri İçin Indiana Eyaletinde Nükleer Tesis Kuruyor"
 description: "Amazon, yapay zekâ veri merkezlerinin artan elektrik ihtiyacını karşılamak amacıyla nükleer enerji anlaşması imzaladı."
 category: teknoloji
 date: 2026-10-20T13:50:57.703Z

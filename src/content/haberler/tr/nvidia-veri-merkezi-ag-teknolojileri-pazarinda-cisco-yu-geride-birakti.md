@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia veri merkezi ağ teknolojileri pazarında Cisco'yu geride bıraktı"
+title: "Nvidia Veri Merkezi Ağ Teknolojileri Pazarında Cisco'yu Geride Bıraktı"
 description: "Yapay zekâ odaklı dönüşümüyle dikkat çeken Nvidia, veri merkezi ağ teknolojileri pazarında liderliği ele geçirdi."
 category: teknoloji
 date: 2026-10-31T09:51:46.959Z

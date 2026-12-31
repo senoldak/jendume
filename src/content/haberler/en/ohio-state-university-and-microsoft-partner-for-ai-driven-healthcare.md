@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ohio State University and Microsoft partner for AI-driven healthcare"
+title: "Ohio State University and Microsoft Partner for AI-Driven Healthcare"
 description: "Ohio State University and Microsoft have formed a five-year partnership to modernize the Wexner Medical Center's digital infrastructure and transform patient care through AI."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

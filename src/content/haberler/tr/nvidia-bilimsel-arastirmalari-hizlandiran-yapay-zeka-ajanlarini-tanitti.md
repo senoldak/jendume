@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, bilimsel araştırmaları hızlandıran yapay zekâ ajanlarını tanıttı"
+title: "Nvidia, Bilimsel Araştırmaları Hızlandıran Yapay Zekâ Ajanlarını Tanıttı"
 description: "Nvidia, bilim dünyasında keşif süreçlerini otonom hale getiren yeni yapay zekâ ajanları, özel işlemciler ve kuantum entegrasyon araçlarını duyurdu."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

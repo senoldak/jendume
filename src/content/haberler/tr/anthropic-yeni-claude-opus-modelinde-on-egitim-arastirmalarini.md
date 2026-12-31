@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yeni Claude Opus modelinde ön eğitim araştırmalarını kısıtlıyor"
+title: "Anthropic Yeni Claude Opus Modelinde Ön Eğitim Araştırmalarını Kısıtlıyor"
 description: "Şirket, büyük dil modellerinin geliştirilme aşamalarını kolaylaştıran tekniklerin kötüye kullanımını önlemek amacıyla yeni kısıtlamalar getiriyor."
 category: yapay-zeka
 date: 2026-12-20T17:50:58.202Z

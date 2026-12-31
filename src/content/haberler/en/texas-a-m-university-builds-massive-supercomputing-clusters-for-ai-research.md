@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Texas A&M University builds massive supercomputing clusters for AI research"
+title: "Texas A&M University Builds Massive Supercomputing Clusters for AI Research"
 description: "Texas A&M University is deploying cloud-scale supercomputing infrastructure to accelerate scientific research in fields like molecular discovery and materials engineering."
 category: teknoloji
 date: 2026-11-18T19:50:53.615Z

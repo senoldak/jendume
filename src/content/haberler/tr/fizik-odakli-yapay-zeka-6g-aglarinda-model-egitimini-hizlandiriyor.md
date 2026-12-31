@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fizik odaklı yapay zekâ 6G ağlarında model eğitimini hızlandırıyor"
+title: "Fizik Odaklı Yapay Zekâ 6G Ağlarında Model Eğitimini Hızlandırıyor"
 description: "Araştırmacılar, 6G kablosuz ağlarda aynı anda hem kullanıcı hizmeti sunmayı hem de yapay zekâ modelleri eğitmesini sağlayan fizik odaklı bir yöntem geliştirdi."
 category: bilim
 date: 2026-12-01T03:50:52.856Z

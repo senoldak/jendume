@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google çalışanları yapay zekâ aramasının internet sözleşmesini bozduğunu yazdı"
+title: "Google Çalışanları Yapay Zekâ Aramasının İnternet Sözleşmesini Bozduğunu Yazdı"
 description: "Google çalışanlarının silinen bir yazısında yapay zekâ aramalarının web sitelerine gelen tıklamaları büyük ölçüde azalttığı ve geleneksel arama modelini sarstığı belirtildi."
 category: teknoloji
 date: 2026-12-21T11:50:56.615Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia shares slide amid data centre backlash and US sell-off"
+title: "Nvidia Shares Slide amid Data Centre Backlash and US Sell-off"
 description: "US stock markets suffered their sharpest drop in months as AI chipmakers and infrastructure providers plunged following political pushback against data centres."
 category: ekonomi
 date: 2026-11-06T09:50:52.381Z

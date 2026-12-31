@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sweden Government Offices block ChatGPT and Claude on work computers"
+title: "Sweden Government Offices Block ChatGPT and Claude on Work Computers"
 description: "Sweden's Government Offices have restricted staff from accessing ChatGPT and Claude on work computers over data security concerns."
 category: dunya
 date: 2026-10-26T15:51:37.096Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT kullanıcıların sohbetlerinden gizli psikolojik profiller çıkarıyor"
+title: "ChatGPT Kullanıcıların Sohbetlerinden Gizli Psikolojik Profiller Çıkarıyor"
 description: "Yeni bir araştırma, ChatGPT'nin bellek özelliğinin kullanıcıların sohbetlerindeki ipuçlarından yola çıkarak derinlemesine psikolojik profiller oluşturduğunu ortaya koydu."
 category: yapay-zeka
 date: 2026-10-21T19:50:56.537Z

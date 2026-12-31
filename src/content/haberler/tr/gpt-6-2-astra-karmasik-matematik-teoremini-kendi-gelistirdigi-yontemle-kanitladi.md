@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPT-6.2 Astra karmaşık matematik teoremini kendi geliştirdiği yöntemle kanıtladı"
+title: "GPT-6.2 Astra Karmaşık Matematik Teoremini Kendi Geliştirdiği Yöntemle Kanıtladı"
 description: "OpenAI'ın GPT-6.2 Astra modeli, Smoktunowicz'in boşluk teoremini insan müdahalesi olmadan Lean diliyle kanıtlayarak Autoform-Hard liderlik tablosunda ilk sıraya yerleşti."
 category: bilim
 date: 2026-11-23T13:50:50.806Z

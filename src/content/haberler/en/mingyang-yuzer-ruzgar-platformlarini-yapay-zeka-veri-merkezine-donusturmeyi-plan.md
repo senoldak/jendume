@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mingyang explores turning floating wind turbines into AI data centers"
+title: "Mingyang Explores Turning Floating Wind Turbines into AI Data Centers"
 description: "Mingyang is investigating adding computing capacity for AI workloads to its OceanX floating wind power platforms."
 category: teknoloji
 date: 2026-10-20T19:50:57.434Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Emaar saves millions in tender costs using AI agents for document review"
+title: "Emaar Saves Millions in Tender Costs Using AI Agents for Document Review"
 description: "Emaar Properties is achieving significant cost savings by using AI agents to review tender documents and prevent unnecessary expenditures."
 category: yapay-zeka
 date: 2026-12-07T11:50:52.732Z

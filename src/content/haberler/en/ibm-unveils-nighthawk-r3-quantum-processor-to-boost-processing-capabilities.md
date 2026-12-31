@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IBM unveils Nighthawk r3 quantum processor to boost processing capabilities"
+title: "IBM Unveils Nighthawk r3 Quantum Processor to Boost Processing Capabilities"
 description: "IBM has announced the Nighthawk r3, a new quantum processor featuring 520 programmable qubits. This development significantly enhances the speed and scalability of quantum computing for complex problem-solving."
 category: teknoloji
 date: 2026-11-12T09:50:49.333Z

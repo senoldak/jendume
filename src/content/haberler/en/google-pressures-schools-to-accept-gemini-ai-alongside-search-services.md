@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google pressures schools to accept Gemini AI alongside search services"
+title: "Google Pressures Schools to Accept Gemini AI Alongside Search Services"
 description: "Google is forcing educational institutions to choose between providing search engine access and implementing Gemini AI, sparking a debate over corporate influence in classrooms."
 category: dunya
 date: 2026-11-05T17:50:52.539Z

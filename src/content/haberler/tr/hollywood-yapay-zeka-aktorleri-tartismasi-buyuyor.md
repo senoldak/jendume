@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hollywood yapay zekâ aktörleri tartışması büyüyor"
+title: "Hollywood Yapay Zekâ Aktörleri Tartışması Büyüyor"
 description: "Yapay zekâ ile üretilen sanal oyuncular ve filmler sinema dünyasında tartışma yaratırken, uzmanlar teknolojinin insan duygularını taklit etmekte henüz yetersiz olduğunu belirtiyor."
 category: yapay-zeka
 date: 2026-10-20T07:50:56.746Z

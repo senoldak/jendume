@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Illinois Üniversitesi akıllı telefonla 3D ölçüm yapan yeni bir model geliştirdi"
+title: "Illinois Üniversitesi Akıllı Telefonla 3D Ölçüm Yapan Yeni Bir Model Geliştirdi"
 description: "Illinois Üniversitesi araştırmacıları, akıllı telefon fotoğraflarını kullanarak üretim parçalarının 3D ölçümlerini 10 saniyenin altında yapan bir model tasarladı."
 category: bilim
 date: 2026-12-15T19:50:54.813Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DoubleAI, Nvidia ve Dell'in katıldığı turda 200 milyon dolar yatırım aldı"
+title: "DoubleAI, Nvidia ve Dell'in Katıldığı Turda 200 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ geliştiricisi doubleAI, Series A turunda 200 milyon dolar yatırım alarak değerlemesini 1 milyar doların üzerine çıkardı."
 category: ekonomi
 date: 2026-10-20T03:50:55.572Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fortytwo, yeni modeli Laser Blue ile yapay zekâ verimliliğini artırıyor"
+title: "Fortytwo, Yeni Modeli Laser Blue ile Yapay Zekâ Verimliliğini Artırıyor"
 description: "Fortytwo, kendi hatalarını gerçek zamanlı düzeltebilen ve işlem verimliliğini 10 kata kadar artıran yeni genel amaçlı yapay zekâ modeli Laser Blue'yu tanıttı."
 category: yapay-zeka
 date: 2026-12-23T17:51:01.984Z

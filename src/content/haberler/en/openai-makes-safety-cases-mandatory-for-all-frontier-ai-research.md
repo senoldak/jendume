@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI makes safety cases mandatory for all frontier AI research projects"
+title: "OpenAI Makes Safety Cases Mandatory for All Frontier AI Research Projects"
 description: "OpenAI announced that it now requires a formally approved safety case for every research project involving artificial intelligence inference."
 category: perspektif
 date: 2026-12-23T03:50:55.577Z

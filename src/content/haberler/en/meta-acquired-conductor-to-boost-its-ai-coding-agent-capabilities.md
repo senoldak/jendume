@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta acquired Conductor to boost its AI coding agent capabilities"
+title: "Meta Acquired Conductor to Boost Its AI Coding Agent Capabilities"
 description: "Meta has bought Conductor, a startup whose application allows software engineers to run multiple AI coding agents in parallel."
 category: teknoloji
 date: 2026-11-06T15:50:52.638Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave turns to customer prepayments and shorter contracts to fund AI growth"
+title: "CoreWeave Turns to Customer Prepayments and Shorter Contracts to Fund AI Growth"
 description: "AI cloud provider CoreWeave is focusing on customer prepayments, contract-backed loans, and shorter-term deals to finance its rapid infrastructure growth."
 category: ekonomi
 date: 2026-11-11T21:50:56.696Z

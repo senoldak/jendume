@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IBM, watsonx Orchestrate ile yapay zekâ ajanlarını üretime taşıyor"
+title: "IBM, watsonx Orchestrate ile Yapay Zekâ Ajanlarını Üretime Taşıyor"
 description: "IBM ve Amazon Web Services, işletmelerin yapay zekâ pilot projelerini gerçek operasyonlara dönüştüren çözümleri duyurdu."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

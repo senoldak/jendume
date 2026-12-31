@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Roze AI binalardaki yangın riskini hava durumu tahmini gibi önceden belirliyor"
+title: "Roze AI Binalardaki Yangın Riskini Hava Durumu Tahmini Gibi Önceden Belirliyor"
 description: "Eski bir yarı iletken mühendisi tarafından geliştirilen sistem, binalardaki çevresel verileri analiz ederek yangın riskini önceden tahmin etmeyi hedefliyor."
 category: yapay-zeka
 date: 2026-12-23T19:50:58.513Z

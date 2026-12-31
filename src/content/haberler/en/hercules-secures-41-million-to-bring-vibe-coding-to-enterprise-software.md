@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hercules secures $41 million to bring vibe coding to enterprise software"
+title: "Hercules Secures $41 Million to Bring Vibe Coding to Enterprise Software"
 description: "Founded by former Fig creator Brendan Falk, Hercules has raised $41 million in Series A funding to help businesses build custom enterprise software using AI."
 category: ekonomi
 date: 2026-12-09T17:50:57.287Z

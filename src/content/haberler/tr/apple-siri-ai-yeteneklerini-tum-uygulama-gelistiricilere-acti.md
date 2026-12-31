@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Siri AI yeteneklerini tüm uygulama geliştiricilere açtı"
+title: "Apple Siri AI Yeteneklerini Tüm Uygulama Geliştiricilere Açtı"
 description: "Apple, Siri'nin yapay zekâ yeteneklerini tüm üçüncü taraf uygulamalara açarak asistanın uygulama içindeki eylemleri gerçekleştirmesine ve karmaşık komutları anlamasına olanak tanıyor."
 category: teknoloji
 date: 2026-11-04T15:50:49.438Z

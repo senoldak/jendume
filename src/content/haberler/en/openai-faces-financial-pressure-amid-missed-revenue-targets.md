@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI faces financial pressure amid missed revenue targets"
+title: "OpenAI Faces Financial Pressure amid Missed Revenue Targets"
 description: "OpenAI is struggling to meet financial goals and secure investor confidence as revenue growth slows ahead of its planned IPO."
 category: ekonomi
 date: 2026-12-21T15:51:01.417Z

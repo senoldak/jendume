@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Physicl, robotların eğitimi için 10 milyon dolar tohum yatırım aldı"
+title: "Physicl, Robotların Eğitimi İçin 10 Milyon Dolar Tohum Yatırım Aldı"
 description: "Robotların fiziksel dünyayı daha iyi anlamasını sağlamak amacıyla sentetik eğitim verisi üreten Physicl, Inovia Capital liderliğinde 10 milyon dolar tohum yatırımı aldı."
 category: teknoloji
 date: 2026-11-06T13:50:56.034Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NEURA Robotics to open robot training gym in Spain's Aragón region"
+title: "NEURA Robotics to Open Robot Training Gym in Spain's Aragón Region"
 description: "German robotics firm NEURA Robotics has partnered with the Government of Aragón and Costa Group to establish a new robot training center by mid-2027."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

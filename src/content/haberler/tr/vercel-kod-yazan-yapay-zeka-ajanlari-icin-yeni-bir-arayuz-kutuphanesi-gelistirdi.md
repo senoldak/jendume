@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Vercel, kod yazan yapay zekâ ajanları için yeni bir arayüz kütüphanesi geliştirdi"
+title: "Vercel, Kod Yazan Yapay Zekâ Ajanları İçin Yeni Bir Arayüz Kütüphanesi Geliştirdi"
 description: "Vercel Labs, yazılım geliştiren yapay zekâ ajanlarının kullanıcı arayüzleriyle daha verimli etkileşime girmesini sağlayan açık kaynaklı UI SDK kütüphanesini duyurdu."
 category: teknoloji
 date: 2026-11-14T09:50:54.981Z

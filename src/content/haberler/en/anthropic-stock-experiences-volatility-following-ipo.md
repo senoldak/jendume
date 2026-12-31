@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic stock experiences volatility following IPO"
+title: "Anthropic Stock Experiences Volatility Following IPO"
 description: "As the first exclusively AI-focused company to go public, Anthropic faces intense market scrutiny regarding its financial sustainability."
 category: ekonomi
 date: 2026-11-20T19:51:02.484Z

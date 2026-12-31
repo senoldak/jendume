@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Creator Studio yeni yapay zekâ asistanlarıyla genişliyor"
+title: "Apple Creator Studio Yeni Yapay Zekâ Asistanlarıyla Genişliyor"
 description: "Apple Creator Studio aboneliği, eklenecek yeni yapay zekâ asistanları, MotionVFX içerikleri ve üretken görsel düzenleme araçlarıyla güncelleniyor."
 category: teknoloji
 date: 2026-10-27T15:51:07.146Z

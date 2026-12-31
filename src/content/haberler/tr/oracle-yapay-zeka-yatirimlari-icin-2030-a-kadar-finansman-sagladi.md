@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle, yapay zekâ yatırımları için 2030'a kadar finansman sağladı"
+title: "Oracle, Yapay Zekâ Yatırımları İçin 2030'a Kadar Finansman Sağladı"
 description: "Oracle, 2030 mali yılı sonuna kadar planladığı yapay zekâ altyapı yatırımları için gereken finansmanı güvence altına aldığını duyurdu."
 category: ekonomi
 date: 2026-12-15T11:50:54.824Z

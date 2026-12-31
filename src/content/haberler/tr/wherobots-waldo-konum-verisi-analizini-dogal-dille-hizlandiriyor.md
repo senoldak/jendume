@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Wherobots Waldo konum verisi analizini doğal dille hızlandırıyor"
+title: "Wherobots Waldo Konum Verisi Analizini Doğal Dille Hızlandırıyor"
 description: "Wherobots, karmaşık uzamsal veri projelerini doğal dille yönetilebilir hale getiren yeni yapay zekâ ajanı Waldo'yu duyurdu."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

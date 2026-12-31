@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa teknoloji liderleri AB'den yapay zekâ için özel bütçe talep ediyor"
+title: "Avrupa Teknoloji Liderleri AB'den Yapay Zekâ İçin Özel Bütçe Talep Ediyor"
 description: "ElevenLabs, DeepL ve Lovable gibi şirketlerin yöneticileri, Avrupa'nın yapay zekâ yarışında geri kalmaması için AB bütçesinde teknolojiye özel fon ayrılmasını istiyor."
 category: dunya
 date: 2026-11-18T13:50:57.193Z

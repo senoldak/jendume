@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pangram AI detection tool flags award-winning novel as AI-generated"
+title: "Pangram AI Detection Tool Flags Award-Winning Novel as AI-Generated"
 description: "The Pangram detection tool labeled nearly an entire award-winning novel as AI-generated, prompting the publisher to stand by the author despite the claims."
 category: perspektif
 date: 2026-11-19T07:50:52.701Z

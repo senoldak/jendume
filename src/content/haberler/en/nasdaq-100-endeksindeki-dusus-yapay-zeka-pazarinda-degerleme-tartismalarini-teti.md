@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nasdaq 100 drop sparks valuation reassessment across the artificial intelligence market"
+title: "Nasdaq 100 Drop Sparks Valuation Reassessment Across the Artificial Intelligence Market"
 description: "A 5.5 percent drop in the tech-heavy Nasdaq 100 index has prompted investors to reassess the true value of artificial intelligence investments."
 category: ekonomi
 date: 2026-10-20T03:50:55.572Z

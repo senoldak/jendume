@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI veri merkezlerine yönelik toplumsal tepkiyi şeffaflıkla aşmayı hedefliyor"
+title: "OpenAI Veri Merkezlerine Yönelik Toplumsal Tepkiyi Şeffaflıkla Aşmayı Hedefliyor"
 description: "ABD'deki yerel seçimlerde veri merkezlerine karşı artan siyasi muhalefetin ardından OpenAI, altyapı projelerinde daha şeffaf bir yaklaşım benimseyeceğini duyurdu."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

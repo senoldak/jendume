@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Etsy revises AI training policy following seller backlash over content usage"
+title: "Etsy Revises AI Training Policy Following Seller Backlash over Content Usage"
 description: "Etsy has announced plans to revise its updated terms of service following backlash from sellers regarding a clause that would have allowed the platform to use their content for training artificial intelligence models."
 category: teknoloji
 date: 2026-11-21T17:50:54.453Z

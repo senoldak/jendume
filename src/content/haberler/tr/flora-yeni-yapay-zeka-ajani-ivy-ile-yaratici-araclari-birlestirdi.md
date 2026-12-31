@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Flora yeni yapay zekâ ajanı Ivy ile yaratıcı araçları birleştirdi"
+title: "Flora Yeni Yapay Zekâ Ajanı Ivy ile Yaratıcı Araçları Birleştirdi"
 description: "New York merkezli girişim Flora, tasarımcıların Photoshop ve Figma gibi araçları tek bir arayüz üzerinden yönetmesine olanak tanıyan Ivy adlı yapay zekâ ajanını kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-10T17:50:54.840Z

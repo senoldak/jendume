@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oregon sues OpenAI for at least $2 billion over child safety concerns"
+title: "Oregon Sues OpenAI for at Least $2 Billion over Child Safety Concerns"
 description: "The Oregon Attorney General has filed a lawsuit against OpenAI, alleging the company endangers children and misleads the public, seeking at least $2 billion in damages."
 category: dunya
 date: 2026-11-18T03:50:52.651Z

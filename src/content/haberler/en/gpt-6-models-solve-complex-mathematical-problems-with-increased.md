@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPT-6 models solve complex mathematical problems with increased compute"
+title: "GPT-6 Models Solve Complex Mathematical Problems with Increased Compute"
 description: "Researchers investigated how increasing inference budgets impacts the mathematical capabilities of AI models. The experiments show that models can solve complex problems when given longer trajectories and more agents."
 category: bilim
 date: 2026-12-17T03:50:51.271Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sydney University mandates oral thesis defenses as AI transforms academic assessment"
+title: "Sydney University Mandates Oral Thesis Defenses as AI Transforms Academic Assessment"
 description: "As artificial intelligence makes written research harder to verify, the University of Sydney has made oral thesis defenses a requirement for all honours students."
 category: yapay-zeka
 date: 2026-11-25T19:50:51.179Z

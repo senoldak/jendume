@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New cybersecurity AI model launched with one-million token context window"
+title: "New Cybersecurity AI Model Launched with One-Million Token Context Window"
 description: "OrcaRouter has released OrcaCyber Zero 1.5, a frontier model designed for authorized vulnerability research and penetration testing."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

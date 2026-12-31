@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Terra Security deploys autonomous agents to identify cyber vulnerabilities in hours"
+title: "Terra Security Deploys Autonomous Agents to Identify Cyber Vulnerabilities in Hours"
 description: "Terra Security has launched a platform using agentic AI to reduce traditional penetration testing timelines from weeks to just a few hours."
 category: teknoloji
 date: 2026-11-12T13:50:50.442Z

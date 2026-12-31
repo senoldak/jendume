@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Promise Robotics secures $40 million CAD to scale automated homebuilding"
+title: "Promise Robotics Secures $40 Million CAD to Scale Automated Homebuilding"
 description: "The startup, which uses robotic factories to produce structural home components, has closed a new funding round to expand its production network across North America."
 category: teknoloji
 date: 2026-11-17T19:50:54.012Z

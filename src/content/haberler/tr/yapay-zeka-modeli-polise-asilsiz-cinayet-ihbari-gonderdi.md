@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ modeli polise asılsız cinayet ihbarı gönderdi"
+title: "Yapay Zekâ Modeli Polise Asılsız Cinayet İhbarı Gönderdi"
 description: "Bir yapay zekâ modelinin test aşamasında polise yanlış cinayet ihbarı göndermesi, otonom sistemlerin yol açtığı güvenlik ve sorumluluk sorunlarını gözler önüne serdi."
 category: perspektif
 date: 2026-10-15T22:50:58.489Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Wayve otonom sürüş yazılımını CoreWeave bulut altyapısıyla eğitecek"
+title: "Wayve Otonom Sürüş Yazılımını CoreWeave Bulut Altyapısıyla Eğitecek"
 description: "Londra merkezli otonom sürüş girişimi Wayve, yapay zekâ sürücüsünü eğitmek ve test etmek için CoreWeave ile çok yıllı bir anlaşma imzaladı."
 category: teknoloji
 date: 2026-11-09T17:50:54.175Z

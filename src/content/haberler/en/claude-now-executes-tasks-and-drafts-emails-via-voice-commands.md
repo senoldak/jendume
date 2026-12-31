@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude now executes tasks and drafts emails via voice commands"
+title: "Claude Now Executes Tasks and Drafts Emails via Voice Commands"
 description: "Anthropic has updated Claude to handle tasks like drafting documents and creating presentations through voice commands."
 category: yapay-zeka
 date: 2026-12-17T19:50:50.458Z

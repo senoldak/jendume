@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle ve OpenAI New Mexico veri merkezi için boru hattı onayı aldı"
+title: "Oracle ve OpenAI New Mexico Veri Merkezi İçin Boru Hattı Onayı Aldı"
 description: "ABD Federal Enerji Düzenleme Komisyonu, Oracle'ın OpenAI için inşa ettiği 165 milyar dolarlık veri merkezine güç verecek doğal gaz hattını onayladı."
 category: ekonomi
 date: 2026-12-17T17:51:01.720Z

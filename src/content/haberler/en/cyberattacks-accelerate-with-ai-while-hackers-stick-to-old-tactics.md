@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cyberattacks accelerate with AI while hackers stick to old tactics"
+title: "Cyberattacks Accelerate with AI While Hackers Stick to Old Tactics"
 description: "Artificial intelligence is driving cyberattacks to record levels, yet experts find that attackers are still relying on familiar methods like phishing and weak passwords."
 category: perspektif
 date: 2026-12-25T13:50:54.491Z

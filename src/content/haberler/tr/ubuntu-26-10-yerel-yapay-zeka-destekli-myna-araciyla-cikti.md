@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ubuntu 26.10 yerel yapay zekâ destekli Myna aracıyla çıktı"
+title: "Ubuntu 26.10 Yerel Yapay Zekâ Destekli Myna Aracıyla Çıktı"
 description: "Canonical, Ubuntu 26.10 sürümünü GNOME 51 ve Linux 7.3 ile kullanıma sunarken, konuşmayı cihaz üzerinde metne çeviren Myna aracının ön izlemesini de duyurdu."
 category: teknoloji
 date: 2026-10-18T17:50:55.522Z

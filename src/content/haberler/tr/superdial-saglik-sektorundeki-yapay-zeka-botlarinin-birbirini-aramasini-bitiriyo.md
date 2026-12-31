@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SuperDial sağlık sektöründeki yapay zekâ botlarının birbirini aramasını bitiriyor"
+title: "SuperDial Sağlık Sektöründeki Yapay Zekâ Botlarının Birbirini Aramasını Bitiriyor"
 description: "Sağlık sektöründe idari süreçleri yöneten yapay zekâ ajanları, artık sadece telefon görüşmeleri yapmak yerine dijital veri paylaşımına odaklanarak verimsizliği azaltıyor."
 category: yapay-zeka
 date: 2026-11-17T13:50:57.134Z

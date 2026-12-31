@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kyutai introduces CADRE video autoencoders to reduce model lag"
+title: "Kyutai Introduces CADRE Video Autoencoders to Reduce Model Lag"
 description: "Kyutai has released CADRE, an open-source family of video autoencoders designed to reduce action lag in interactive world models."
 category: yapay-zeka
 date: 2026-10-24T03:50:57.892Z

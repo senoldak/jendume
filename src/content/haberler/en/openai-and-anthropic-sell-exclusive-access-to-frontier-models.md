@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Anthropic sell exclusive access to frontier models"
+title: "OpenAI and Anthropic Sell Exclusive Access to Frontier Models"
 description: "OpenAI and Anthropic are providing exclusive, high-cost access to their unreleased, cutting-edge AI models for select enterprises."
 category: ekonomi
 date: 2026-12-22T03:51:10.132Z

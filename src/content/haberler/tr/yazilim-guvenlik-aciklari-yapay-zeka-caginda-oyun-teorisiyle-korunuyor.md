@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yazılım güvenlik açıkları yapay zekâ çağında oyun teorisiyle korunuyor"
+title: "Yazılım Güvenlik Açıkları Yapay Zekâ Çağında Oyun Teorisiyle Korunuyor"
 description: "Yapay zekâ modellerinin siber güvenlik açıklarını hızla artırması karşısında araştırmacılar, yazılım üreticilerine stratejik avantaj sağlayacak oyun teorisi tabanlı bir model geliştirdi."
 category: perspektif
 date: 2026-10-26T17:51:09.812Z

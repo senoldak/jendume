@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hollanda hükümeti yapay zekâ odaklı verimlilik planıyla iş gücünü azaltıyor"
+title: "Hollanda Hükümeti Yapay Zekâ Odaklı Verimlilik Planıyla İş Gücünü Azaltıyor"
 description: "Hollanda kabinesi, yapay zekâyı verimlilik artışı için kullanarak 2035 yılına kadar 25 bin tam zamanlı pozisyonu azaltmayı planlıyor."
 category: dunya
 date: 2026-10-26T17:51:09.812Z

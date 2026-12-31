@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoSToM method helps large language models understand human intent"
+title: "CoSToM Method Helps Large Language Models Understand Human Intent"
 description: "Researchers have developed CoSToM, a method that enables large language models to grasp human mental states and intentions without requiring lengthy prompts."
 category: yapay-zeka
 date: 2026-11-30T21:50:50.425Z

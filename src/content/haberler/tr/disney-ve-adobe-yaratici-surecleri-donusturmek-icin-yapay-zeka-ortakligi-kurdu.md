@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Disney ve Adobe yaratıcı süreçleri dönüştürmek için yapay zekâ ortaklığı kurdu"
+title: "Disney ve Adobe Yaratıcı Süreçleri Dönüştürmek İçin Yapay Zekâ Ortaklığı Kurdu"
 description: "Disney, animasyon ve medya operasyonlarını geliştirmek amacıyla Adobe ile çok yıllı bir yapay zekâ iş birliği başlattı."
 category: teknoloji
 date: 2026-11-09T19:50:52.824Z

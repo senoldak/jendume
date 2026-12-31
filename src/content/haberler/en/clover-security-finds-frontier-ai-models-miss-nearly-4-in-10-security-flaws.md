@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Clover Security finds frontier AI models miss nearly 4 in 10 security flaws"
+title: "Clover Security Finds Frontier AI Models Miss Nearly 4 in 10 Security Flaws"
 description: "A new study reveals that the most advanced AI models are 15 times more expensive yet less effective at catching software security vulnerabilities than their smaller counterparts."
 category: teknoloji
 date: 2026-12-07T11:50:52.732Z

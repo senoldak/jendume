@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amulya Vishwanath fiziksel yapay zekâ sektörünün LEGO çağında olduğunu söyledi"
+title: "Amulya Vishwanath Fiziksel Yapay Zekâ Sektörünün LEGO Çağında Olduğunu Söyledi"
 description: "Techable Ventures kurucusu Amulya Vishwanath, robotik ve fiziksel yapay zekâ sektörünün temel yapı taşlarının inşa edildiği bir LEGO çağından geçtiğini belirtti."
 category: teknoloji
 date: 2026-10-21T03:50:56.510Z

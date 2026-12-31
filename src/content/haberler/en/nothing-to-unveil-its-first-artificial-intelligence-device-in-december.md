@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nothing to unveil its first artificial intelligence device in December"
+title: "Nothing to Unveil Its First Artificial Intelligence Device in December"
 description: "Smartphone and audio brand Nothing is preparing to launch its first AI device, which reportedly features a new form factor without a traditional screen."
 category: teknoloji
 date: 2026-11-06T13:50:56.034Z

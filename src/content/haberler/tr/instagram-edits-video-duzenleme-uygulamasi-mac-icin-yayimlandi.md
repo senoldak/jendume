@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Instagram Edits video düzenleme uygulaması Mac için yayımlandı"
+title: "Instagram Edits Video Düzenleme Uygulaması Mac İçin Yayımlandı"
 description: "Meta, Instagram için geliştirdiği video düzenleme aracı Edits'in masaüstü sürümünü duyurarak yapay zekâ ajanları için yeni bir altyapı sundu."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

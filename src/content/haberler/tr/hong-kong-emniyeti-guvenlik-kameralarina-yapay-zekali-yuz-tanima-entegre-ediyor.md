@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hong Kong Emniyeti güvenlik kameralarına yapay zekâlı yüz tanıma entegre ediyor"
+title: "Hong Kong Emniyeti Güvenlik Kameralarına Yapay Zekâlı Yüz Tanıma Entegre Ediyor"
 description: "Hong Kong emniyet teşkilatı, SmartView projesi kapsamında şehirdeki kamu gözetim kameralarına yapay zekâ destekli yüz tanıma ve gerçek zamanlı takip yeteneği ekledi."
 category: dunya
 date: 2026-11-18T11:50:50.424Z

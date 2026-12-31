@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "G20 liderleri Miami zirvesinde küresel yapay zekâ risklerini tartıştı"
+title: "G20 Liderleri Miami Zirvesinde Küresel Yapay Zekâ Risklerini Tartıştı"
 description: "G20 liderleri Miami zirvesinde yapay zekâ risklerine karşı uyarıda bulunurken, zirve ABD'nin desteklediği esnek düzenleme yaklaşımına doğru ilerliyor."
 category: dunya
 date: 2026-12-15T03:50:50.997Z

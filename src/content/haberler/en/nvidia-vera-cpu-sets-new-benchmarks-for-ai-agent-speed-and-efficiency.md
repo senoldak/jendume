@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA Vera CPU sets new benchmarks for AI agent speed and efficiency"
+title: "NVIDIA Vera CPU Sets New Benchmarks for AI Agent Speed and Efficiency"
 description: "NVIDIA's new Vera CPU delivers significantly higher speed and energy efficiency for AI agent workloads compared to traditional x86 architectures."
 category: teknoloji
 date: 2026-11-05T21:50:50.749Z

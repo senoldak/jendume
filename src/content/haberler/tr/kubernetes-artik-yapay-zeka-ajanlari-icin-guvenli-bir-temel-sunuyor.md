@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kubernetes artık yapay zekâ ajanları için güvenli bir temel sunuyor"
+title: "Kubernetes Artık Yapay Zekâ Ajanları İçin Güvenli Bir Temel Sunuyor"
 description: "Broadcom, yapay zekâ ajanlarının farklı bulut ortamlarında güvenli ve taşınabilir bir şekilde çalışabilmesi için yeni açık kaynak projelerini duyurdu."
 category: teknoloji
 date: 2026-11-11T17:50:49.675Z

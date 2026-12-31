@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Helsing unveils Clarity, an AI-powered platform for military target identification"
+title: "Helsing Unveils Clarity, an AI-Powered Platform for Military Target Identification"
 description: "German defense tech firm Helsing has launched Clarity, an AI-driven platform designed to process military data and provide target recommendations."
 category: teknoloji
 date: 2026-11-11T15:50:50.732Z

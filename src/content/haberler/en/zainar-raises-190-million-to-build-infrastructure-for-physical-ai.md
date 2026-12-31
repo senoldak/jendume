@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ZaiNar raises $190 million to build infrastructure for physical AI"
+title: "ZaiNar Raises $190 Million to Build Infrastructure for Physical AI"
 description: "California-based ZaiNar has secured $190 million at a $3.5 billion valuation to scale its software that turns 5G and Wi-Fi networks into precision location sensors."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

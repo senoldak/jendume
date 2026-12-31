@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SAP plans to cut 10 thousand positions amid artificial intelligence pivot"
+title: "SAP Plans to Cut 10 Thousand Positions amid Artificial Intelligence Pivot"
 description: "European software giant SAP is restructuring at least 10 thousand positions globally as part of its artificial intelligence integration and corporate strategy shift."
 category: ekonomi
 date: 2026-11-26T21:50:49.901Z

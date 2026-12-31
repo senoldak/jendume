@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave physical AI chief discusses factory data battles"
+title: "CoreWeave Physical AI Chief Discusses Factory Data Battles"
 description: "Factories and robot makers are competing for valuable factory floor data as physical artificial intelligence gains momentum heading into 2027."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

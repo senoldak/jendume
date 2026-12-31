@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Suno introduces a new label to distinguish human involvement in AI music"
+title: "Suno Introduces a New Label to Distinguish Human Involvement in AI Music"
 description: "As music streaming platforms crack down on fully AI-generated tracks, Suno is planning a new labeling system to highlight human involvement."
 category: yapay-zeka
 date: 2026-12-07T21:50:59.741Z

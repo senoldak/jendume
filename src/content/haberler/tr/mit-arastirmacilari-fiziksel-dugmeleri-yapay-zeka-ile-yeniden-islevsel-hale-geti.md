@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları fiziksel düğmeleri yapay zekâ ile yeniden işlevsel hale getiriyor"
+title: "MIT Araştırmacıları Fiziksel Düğmeleri Yapay Zekâ ile Yeniden İşlevsel Hale Getiriyor"
 description: "MIT araştırmacıları, dijital yazılımları fiziksel kontrol cihazlarına bağlayan TangiMap adlı yeni bir sistem geliştirdi. Bu teknoloji, kullanıcıların ekranlara bakmadan fiziksel düğmelerle karmaşık işlemleri yönetmesini sağlıyor."
 category: teknoloji
 date: 2026-11-24T21:50:51.499Z

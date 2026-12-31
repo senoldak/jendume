@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI struggles to close funding round amid investor financial concerns"
+title: "OpenAI Struggles to Close Funding Round amid Investor Financial Concerns"
 description: "OpenAI is reportedly facing difficulties closing its 20 billion dollar funding round due to investor concerns over cash burn and financial opacity."
 category: ekonomi
 date: 2026-12-02T21:50:54.189Z

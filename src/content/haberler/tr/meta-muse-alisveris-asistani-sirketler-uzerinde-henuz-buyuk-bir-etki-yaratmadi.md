@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta Muse alışveriş asistanı şirketler üzerinde henüz büyük bir etki yaratmadı"
+title: "Meta Muse Alışveriş Asistanı Şirketler Üzerinde Henüz Büyük Bir Etki Yaratmadı"
 description: "Meta'nın yeni yapay zekâ alışveriş asistanı Muse milyonlarca kullanıcıya ulaşsa da, perakende ve hizmet şirketleri satışların ve iptallerin henüz çok düşük seviyede olduğunu belirtiyor."
 category: ekonomi
 date: 2026-10-31T11:51:55.401Z

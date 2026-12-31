@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İsveç Hükümet Ofisleri iş bilgisayarlarında ChatGPT ve Claude erişimini engelledi"
+title: "İsveç Hükümet Ofisleri İş Bilgisayarlarında ChatGPT ve Claude Erişimini Engelledi"
 description: "İsveç Hükümet Ofisleri, çalışanlarının iş bilgisayarlarından ChatGPT ve Claude erişimini güvenlik gerekçesiyle kısıtladı."
 category: dunya
 date: 2026-10-26T15:51:37.096Z

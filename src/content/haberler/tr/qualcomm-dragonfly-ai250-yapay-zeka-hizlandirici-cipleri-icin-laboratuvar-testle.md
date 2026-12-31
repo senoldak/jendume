@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Qualcomm, Dragonfly AI250 yapay zekâ hızlandırıcı çipleri için laboratuvar testlerini tamamladı"
+title: "Qualcomm, Dragonfly AI250 Yapay Zekâ Hızlandırıcı Çipleri İçin Laboratuvar Testlerini Tamamladı"
 description: "Qualcomm, veri merkezi yapay zekâ donanımları için geliştirdiği yeni bellek teknolojisi çiplerinin laboratuvar testlerini başarıyla tamamladı."
 category: teknoloji
 date: 2026-11-04T11:50:50.153Z

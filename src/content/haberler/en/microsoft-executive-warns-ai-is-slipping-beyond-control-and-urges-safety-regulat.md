@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft executive warns AI is slipping beyond control and urges safety regulation"
+title: "Microsoft Executive Warns AI Is Slipping Beyond Control and Urges Safety Regulation"
 description: "Microsoft Vice Chair Brad Smith called on US Congress to pass AI safety legislation by mid-2027 as cyber threats and rogue agents surge."
 category: dunya
 date: 2026-12-08T13:51:00.487Z

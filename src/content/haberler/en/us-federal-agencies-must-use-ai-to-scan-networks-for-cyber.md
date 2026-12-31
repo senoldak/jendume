@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US federal agencies must use AI to scan networks for cyber vulnerabilities"
+title: "US Federal Agencies Must Use AI to Scan Networks for Cyber Vulnerabilities"
 description: "The US administration has issued a new directive mandating that civilian federal agencies utilize AI to identify and mitigate security flaws in their networks."
 category: dunya
 date: 2026-12-13T13:50:52.055Z

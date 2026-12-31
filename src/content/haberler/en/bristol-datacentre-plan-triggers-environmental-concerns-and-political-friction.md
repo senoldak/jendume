@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bristol datacentre plan triggers environmental concerns and political friction"
+title: "Bristol Datacentre Plan Triggers Environmental Concerns and Political Friction"
 description: "A planned 40MW AI datacentre near Bristol has sparked opposition from environmental advisers over wildlife and flood risks."
 category: teknoloji
 date: 2026-11-27T07:51:00.118Z

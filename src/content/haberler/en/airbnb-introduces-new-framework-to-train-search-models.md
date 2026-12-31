@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Airbnb introduces new framework to train search models"
+title: "Airbnb Introduces New Framework to Train Search Models"
 description: "Airbnb has launched a new AI-powered framework to address data scarcity in natural language search models."
 category: teknoloji
 date: 2026-11-16T13:50:53.047Z

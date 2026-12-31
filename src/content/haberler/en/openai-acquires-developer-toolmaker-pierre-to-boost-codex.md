@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI acquires developer toolmaker Pierre to boost Codex"
+title: "OpenAI Acquires Developer Toolmaker Pierre to Boost Codex"
 description: "OpenAI is acquiring Pierre Computer Company to integrate its open-source developer tools and code storage solutions into the Codex platform for the agentic era."
 category: teknoloji
 date: 2026-11-04T15:50:49.438Z

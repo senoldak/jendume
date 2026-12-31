@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft sunucu zafiyeti üzerinden yapay zekâ destekli siber saldırı düzenlendi"
+title: "Microsoft Sunucu Zafiyeti Üzerinden Yapay Zekâ Destekli Siber Saldırı Düzenlendi"
 description: "Yapay zekâ araçlarını kullanan korsanlar NASA ile birlikte yaklaşık 80 devlet kurumunun sistemlerine sızdı."
 category: yapay-zeka
 date: 2026-12-14T13:51:06.249Z

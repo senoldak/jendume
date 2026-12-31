@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SAP yapay zekâ odaklı strateji kapsamında 10 bin pozisyonu kaldırıyor"
+title: "SAP Yapay Zekâ Odaklı Strateji Kapsamında 10 Bin Pozisyonu Kaldırıyor"
 description: "Avrupa'nın en değerli yazılım şirketi SAP, yapay zekâ entegrasyonu ve stratejik dönüşüm planı doğrultusunda dünya genelinde 10 bin pozisyonda yeniden yapılandırıma gidiyor."
 category: ekonomi
 date: 2026-11-26T21:50:49.901Z

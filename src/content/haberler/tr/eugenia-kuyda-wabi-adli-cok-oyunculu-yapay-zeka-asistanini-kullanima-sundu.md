@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Eugenia Kuyda, Wabi adlı çok oyunculu yapay zekâ asistanını kullanıma sundu"
+title: "Eugenia Kuyda, Wabi Adlı Çok Oyunculu Yapay Zekâ Asistanını Kullanıma Sundu"
 description: "Replika’nın kurucusu Eugenia Kuyda, kullanıcıların farklı görevler için özelleştirilmiş uygulamalar ve paylaşımlı sohbetler oluşturabildiği yeni yapay zekâ asistanı Wabi’yi genel kullanıma açtı."
 category: teknoloji
 date: 2026-10-19T19:50:59.833Z

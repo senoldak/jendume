@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robotic hands strive to match human dexterity"
+title: "Robotic Hands Strive to Match Human Dexterity"
 description: "Replicating the intricate dexterity of human hands remains a challenge for artificial intelligence and robotics, with implications for the future of labor."
 category: teknoloji
 date: 2026-11-21T07:50:48.383Z

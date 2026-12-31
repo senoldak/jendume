@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, yazılımcılar için yapay zekâ asistanları geliştiren Conductor'ı satın aldı"
+title: "Meta, Yazılımcılar İçin Yapay Zekâ Asistanları Geliştiren Conductor'ı Satın Aldı"
 description: "Meta, yazılım mühendislerinin birden fazla yapay zekâ kodlama ajanını aynı anda çalıştırmasını sağlayan Conductor girişimini bünyesine kattı."
 category: teknoloji
 date: 2026-11-06T15:50:52.638Z

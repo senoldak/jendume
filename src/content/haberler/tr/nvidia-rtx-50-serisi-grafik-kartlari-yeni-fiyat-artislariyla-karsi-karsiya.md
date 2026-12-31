@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia RTX 50 serisi grafik kartları yeni fiyat artışlarıyla karşı karşıya"
+title: "Nvidia RTX 50 Serisi Grafik Kartları Yeni Fiyat Artışlarıyla Karşı Karşıya"
 description: "Küresel bellek kıtlığı ve yapay zekâ odaklı gelişmeler nedeniyle Nvidia, RTX 50 serisi grafik kartlarının fiyatlarında yeni artışlara gidiyor."
 category: teknoloji
 date: 2026-11-03T19:50:55.983Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT merges usage limits for Chat and Work features"
+title: "ChatGPT Merges Usage Limits for Chat and Work Features"
 description: "OpenAI is consolidating usage limits for its Chat and Work features into a single quota. This update means heavy users may reach their usage caps faster under the new system."
 category: yapay-zeka
 date: 2026-11-25T21:50:52.366Z

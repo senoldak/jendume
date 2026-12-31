@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Samsung acquires Modexus for $14.5 billion to expand AI data center cooling"
+title: "Samsung Acquires Modexus for $14.5 Billion to Expand AI Data Center Cooling"
 description: "Samsung Electronics has announced an agreement to acquire U.S.-based cooling systems maker Modexus Solutions for approximately $14.5 billion to expand its presence in the AI data center cooling market."
 category: ekonomi
 date: 2026-12-09T03:50:55.608Z

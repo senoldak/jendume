@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple releases Intelligent Assistant beta for Pages, Numbers and Keynote"
+title: "Apple Releases Intelligent Assistant Beta for Pages, Numbers and Keynote"
 description: "Apple has rolled out a new artificial intelligence assistant called Intelligent Assistant in beta for Pages, Numbers and Keynote applications."
 category: teknoloji
 date: 2026-10-23T19:51:05.283Z

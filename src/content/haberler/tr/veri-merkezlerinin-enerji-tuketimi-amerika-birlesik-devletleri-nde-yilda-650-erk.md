@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerinin enerji tüketimi Amerika Birleşik Devletleri'nde yılda 650 erken ölüme yol açıyor"
+title: "Veri Merkezlerinin Enerji Tüketimi Amerika Birleşik Devletleri'nde Yılda 650 Erken Ölüme Yol Açıyor"
 description: "Massachusetts Teknoloji Enstitüsü tarafından yapılan yeni bir araştırma, veri merkezlerini besleyen fosil yakıtlı enerji santrallerinin yol açtığı hava kirliliğinin Amerika Birleşik Devletleri'nde yılda 650 erken ölüme neden olduğunu ortaya koydu."
 category: teknoloji
 date: 2026-12-07T19:50:54.691Z

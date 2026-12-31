@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "United States data centers are driving up household electricity bills"
+title: "United States Data Centers Are Driving Up Household Electricity Bills"
 description: "The surging energy demand from artificial intelligence data centers is raising electricity bills across the United States, sparking debates over who should pay for the new grid infrastructure."
 category: ekonomi
 date: 2026-10-31T05:52:04.607Z

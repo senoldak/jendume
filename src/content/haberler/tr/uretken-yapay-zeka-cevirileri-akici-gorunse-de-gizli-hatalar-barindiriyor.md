@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Üretken yapay zekâ çevirileri akıcı görünse de gizli hatalar barındırıyor"
+title: "Üretken Yapay Zekâ Çevirileri Akıcı Görünse de Gizli Hatalar Barındırıyor"
 description: "Üretken yapay zekâ araçları hızlı çeviriler sunsa da akıcılık doğruluk anlamına gelmiyor ve gizli hatalar, kültürel yanlış anlamalar barındırabiliyor."
 category: perspektif
 date: 2026-11-02T13:50:59.479Z

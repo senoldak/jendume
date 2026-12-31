@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ aramalarının düşük gelir getirmesiyle piyasa değerinin bir kısmını kaybetti"
+title: "Google Yapay Zekâ Aramalarının Düşük Gelir Getirmesiyle Piyasa Değerinin Bir Kısmını Kaybetti"
 description: "Google, yapay zekâ destekli arama sorgularının geleneksel aramaya göre daha az gelir getirmesi ve üçüncü çeyrek arama gelirlerinin beklentilerin altında kalması nedeniyle piyasa değerinde düşüş yaşadı."
 category: ekonomi
 date: 2026-10-29T11:52:11.682Z

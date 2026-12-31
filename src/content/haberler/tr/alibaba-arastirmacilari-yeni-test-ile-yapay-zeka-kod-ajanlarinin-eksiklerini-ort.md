@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba araştırmacıları yeni test ile yapay zekâ kod ajanlarının eksiklerini ortaya koydu"
+title: "Alibaba Araştırmacıları Yeni Test ile Yapay Zekâ Kod Ajanlarının Eksiklerini Ortaya Koydu"
 description: "Alibaba ve Asya üniversitelerinden araştırmacılar, gerçek dünya verileriyle hazırladıkları yeni bir test sonucunda yapay zekâ kod ajanlarının görevlerin yaklaşık dörtte üçünde insan müdahalesine ihtiyaç duyduğunu gösterdi."
 category: teknoloji
 date: 2026-11-08T11:50:50.079Z

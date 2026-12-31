@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Intelligence Çin'de 4 Kasım'da geliştirici testine açılıyor"
+title: "Apple Intelligence Çin'de 4 Kasım'da Geliştirici Testine Açılıyor"
 description: "Apple, Çin'deki kullanıcılar için Apple Intelligence özelliklerini 4 Kasım'da geliştirici testine açıyor ve aralık ayında iOS 27.3 ile genel dağıtımı hedefliyor."
 category: teknoloji
 date: 2026-10-31T07:51:56.336Z

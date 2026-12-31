@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Applied Compute yeni yatırım turunda 3,25 milyar dolar değerlemeye ulaştı"
+title: "Applied Compute Yeni Yatırım Turunda 3,25 Milyar Dolar Değerlemeye Ulaştı"
 description: "Yapay zekâ ve teknoloji şirketlerinin değerleme ile gelir makası, kasım ayındaki finansman turlarıyla yeniden tartışmaya açıldı."
 category: ekonomi
 date: 2026-11-08T13:50:49.374Z

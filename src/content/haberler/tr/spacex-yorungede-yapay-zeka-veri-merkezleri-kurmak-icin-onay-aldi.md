@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX yörüngede yapay zekâ veri merkezleri kurmak için onay aldı"
+title: "SpaceX Yörüngede Yapay Zekâ Veri Merkezleri Kurmak İçin Onay Aldı"
 description: "ABD Federal İletişim Kurulu, SpaceX'in uzayda yapay zekâ işlemleri yapacak 1 milyon uyduluk Starmind ağını kurmasına onay verdi."
 category: teknoloji
 date: 2026-11-26T09:50:50.635Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nokia, Nvidia ve T-Mobile stadyumda yapay zekâ test ediyor"
+title: "Nokia, Nvidia ve T-Mobile Stadyumda Yapay Zekâ Test Ediyor"
 description: "Nokia, Nvidia ve T-Mobile, Los Angeles'taki bir stadyumda yapay zekâ uygulamalarını mobil şebeke üzerinden çalıştıran bir pilot projeyi hayata geçirdi."
 category: teknoloji
 date: 2026-12-01T17:51:05.276Z

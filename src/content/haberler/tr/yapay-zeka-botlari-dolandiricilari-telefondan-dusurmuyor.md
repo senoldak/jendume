@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ botları dolandırıcıları telefondan düşürmüyor"
+title: "Yapay Zekâ Botları Dolandırıcıları Telefondan Düşürmüyor"
 description: "Avustralyalı teknoloji şirketi Apate, telefon dolandırıcılarını saatlerce hatta tutarak zaman kaybettiren ve suçlular hakkında istihbarat toplayan yapay zekâ botları geliştirdi."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

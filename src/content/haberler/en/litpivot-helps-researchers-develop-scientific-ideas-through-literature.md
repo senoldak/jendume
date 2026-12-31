@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LitPivot helps researchers develop scientific ideas through literature"
+title: "LitPivot Helps Researchers Develop Scientific Ideas Through Literature"
 description: "Researchers from the Allen Institute for AI and the University of Pennsylvania have developed LitPivot, a system that helps scientists refine research ideas using academic literature."
 category: bilim
 date: 2026-10-23T17:51:01.150Z

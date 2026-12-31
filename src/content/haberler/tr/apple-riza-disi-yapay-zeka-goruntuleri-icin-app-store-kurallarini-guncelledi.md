@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple rıza dışı yapay zekâ görüntüleri için App Store kurallarını güncelledi"
+title: "Apple Rıza Dışı Yapay Zekâ Görüntüleri İçin App Store Kurallarını Güncelledi"
 description: "Apple, App Store geliştirici kılavuzunu güncelleyerek rıza dışı mahrem yapay zekâ içeriklerinin önlenmesi ve kaldırılması sorumluluğunu netleştirdi."
 category: yapay-zeka
 date: 2026-10-17T09:50:58.218Z

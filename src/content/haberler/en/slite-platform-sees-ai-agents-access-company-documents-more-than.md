@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Slite platform sees AI agents access company documents more than humans"
+title: "Slite Platform Sees AI Agents Access Company Documents More than Humans"
 description: "AI agents on the Slite platform accessed more documents than human users."
 category: yapay-zeka
 date: 2026-12-22T17:51:01.881Z

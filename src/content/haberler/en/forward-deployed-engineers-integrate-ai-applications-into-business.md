@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Forward-deployed engineers integrate AI applications into business processes"
+title: "Forward-Deployed Engineers Integrate AI Applications into Business Processes"
 description: "The role of forward-deployed engineers, who integrate AI agents into corporate operations, has emerged as a rapidly growing specialization in the business world."
 category: teknoloji
 date: 2026-12-11T07:50:57.134Z

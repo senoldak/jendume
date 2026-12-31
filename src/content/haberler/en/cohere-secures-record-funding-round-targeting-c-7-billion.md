@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cohere secures record funding round targeting C$7 billion"
+title: "Cohere Secures Record Funding Round Targeting C$7 Billion"
 description: "Toronto-based AI company Cohere has launched the largest private financing round in Canadian history, aiming for a valuation of C$35.7 billion."
 category: ekonomi
 date: 2026-10-29T19:51:47.673Z

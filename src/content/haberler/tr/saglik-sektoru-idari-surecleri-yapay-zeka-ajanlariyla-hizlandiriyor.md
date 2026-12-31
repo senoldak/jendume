@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sağlık sektörü idari süreçleri yapay zekâ ajanlarıyla hızlandırıyor"
+title: "Sağlık Sektörü İdari Süreçleri Yapay Zekâ Ajanlarıyla Hızlandırıyor"
 description: "Sağlık kuruluşları, hasta kayıtları ve sigorta işlemleri gibi yoğun idari yükleri otomatize etmek için yeni nesil bilgisayar kullanabilen yapay zekâ ajanlarını devreye alıyor."
 category: yapay-zeka
 date: 2026-11-17T21:50:49.204Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google MedGemma 2 models enable offline medical record management"
+title: "Google MedGemma 2 Models Enable Offline Medical Record Management"
 description: "Google's new medical AI models, MedGemma 2, can run entirely offline on local devices, offering a privacy-focused alternative for managing health records."
 category: teknoloji
 date: 2026-12-08T07:50:53.510Z

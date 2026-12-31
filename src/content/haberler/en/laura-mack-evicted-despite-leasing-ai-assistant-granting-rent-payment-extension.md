@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Laura Mack evicted despite leasing AI assistant granting rent payment extension"
+title: "Laura Mack Evicted Despite Leasing AI Assistant Granting Rent Payment Extension"
 description: "A North Carolina tenant was evicted by her landlord despite a leasing office AI assistant granting her an extension to pay overdue rent. The incident involves legal and ethical questions surrounding AI autonomy in business communications."
 category: perspektif
 date: 2026-11-25T05:50:52.498Z

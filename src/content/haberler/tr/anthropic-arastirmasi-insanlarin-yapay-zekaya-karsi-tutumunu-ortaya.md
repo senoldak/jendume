@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic araştırması insanların yapay zekâya karşı tutumunu ortaya koydu"
+title: "Anthropic Araştırması İnsanların Yapay Zekâya Karşı Tutumunu Ortaya Koydu"
 description: "Anthropic, 180 ülkeden 490.074 kişiyle yaptığı görüşmelerle insanların yapay zekâya dair umutlarını ve endişelerini raporladı."
 category: perspektif
 date: 2026-12-11T07:50:57.134Z

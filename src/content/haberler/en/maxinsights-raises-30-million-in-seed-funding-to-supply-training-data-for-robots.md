@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Maxinsights raises $30 million in seed funding to supply training data for robots"
+title: "Maxinsights Raises $30 Million in Seed Funding to Supply Training Data for Robots"
 description: "Santa Clara-based startup Maxinsights has secured $30 million in seed funding to turn first-person footage of everyday chores into training data for autonomous robots."
 category: teknoloji
 date: 2026-10-23T11:51:02.167Z

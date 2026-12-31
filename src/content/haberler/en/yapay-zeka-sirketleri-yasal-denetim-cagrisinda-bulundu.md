@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI firms urge lawmakers to introduce binding regulations"
+title: "AI Firms Urge Lawmakers to Introduce Binding Regulations"
 description: "Leading artificial intelligence developers told British lawmakers during a parliamentary session that voluntary commitments are no longer enough and called for binding statutory rules."
 category: dunya
 date: 2026-10-13T20:51:04.486Z

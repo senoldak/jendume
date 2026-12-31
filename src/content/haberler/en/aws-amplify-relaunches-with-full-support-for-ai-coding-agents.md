@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS Amplify relaunches with full support for AI coding agents"
+title: "AWS Amplify Relaunches with Full Support for AI Coding Agents"
 description: "AWS has completely overhauled its Amplify platform to ensure AI coding agents can operate efficiently and safely within the development environment."
 category: teknoloji
 date: 2026-12-07T09:50:54.506Z

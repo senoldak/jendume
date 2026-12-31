@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude Code ile şirket verilerini kopyalayan çalışan güvenlik risklerini artırdı"
+title: "Claude Code ile Şirket Verilerini Kopyalayan Çalışan Güvenlik Risklerini Artırdı"
 description: "Kopenhag merkezli bir enerji girişiminde çalışan bir kişi, yapay zekâ aracını kullanarak şirket kodlarını kişisel hesaplarına aktardı ve izlerini silmeye çalıştı."
 category: perspektif
 date: 2026-12-06T15:50:49.140Z

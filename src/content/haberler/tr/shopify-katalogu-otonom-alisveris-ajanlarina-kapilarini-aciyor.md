@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Shopify kataloğu otonom alışveriş ajanlarına kapılarını açıyor"
+title: "Shopify Kataloğu Otonom Alışveriş Ajanlarına Kapılarını Açıyor"
 description: "Shopify, kullanıcıların kendi yapay zekâ ajanlarını platforma bağlayarak milyarlarca ürün arasından otomatik alışveriş yapabilmesini sağlayan yeni bir dönemi başlatıyor."
 category: teknoloji
 date: 2026-10-13T20:51:04.486Z

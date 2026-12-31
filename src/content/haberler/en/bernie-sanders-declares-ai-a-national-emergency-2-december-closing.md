@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bernie Sanders declares AI a national emergency · 2 December, closing"
+title: "Bernie Sanders Declares AI a National Emergency · 2 December, Closing"
 description: "US Senator Bernie Sanders has declared artificial intelligence a national emergency as experts raise concerns over rapid technological advancements."
 category: perspektif
 date: 2026-12-03T03:50:50.559Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Yapay Zeka Modu sorgularının geleneksel aramalara göre üç kat daha uzun olduğunu açıkladı"
+title: "Google Yapay Zeka Modu Sorgularının Geleneksel Aramalara Göre Üç Kat Daha Uzun Olduğunu Açıkladı"
 description: "Google, Yapay Zeka Modu’ndaki sorguların geleneksel aramalara kıyasla ortalama üç kat daha uzun olduğunu duyurdu. Şirket, her beş aramadan birinin ses, görüntü veya belge içerdiğini belirtti."
 category: teknoloji
 date: 2026-10-29T07:51:54.567Z

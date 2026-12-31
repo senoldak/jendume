@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, iş dünyası için otonom yapay zekâ ajanlarını kullanıma sundu"
+title: "Google, İş Dünyası İçin Otonom Yapay Zekâ Ajanlarını Kullanıma Sundu"
 description: "Şirket, çalışanlar gibi görev üstlenebilen ve arka planda işleri yürütebilen yeni yapay zekâ ajanlarını ve \"mini\" iş arkadaşı modellerini piyasaya sürüyor."
 category: yapay-zeka
 date: 2026-12-09T15:51:06.574Z

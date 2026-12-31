@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Web Services connects models with company data"
+title: "Amazon Web Services Connects Models with Company Data"
 description: "Amazon Web Services enables machine learning models to be stored in the same catalogue as company data, allowing coding agents to search them using plain language."
 category: teknoloji
 date: 2026-12-10T21:50:56.718Z

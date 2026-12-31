@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google gives Gemini users more control over data used for AI training"
+title: "Google Gives Gemini Users More Control over Data Used for AI Training"
 description: "Google is rolling out new privacy controls in the Gemini app that allow users to separate their chat history from AI model training."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gina Hinojosa yapay zekâ veri merkezlerine karşı yeni yasalar çıkaracak"
+title: "Gina Hinojosa Yapay Zekâ Veri Merkezlerine Karşı Yeni Yasalar Çıkaracak"
 description: "Teksas'ın seçilmiş valisi Gina Hinojosa, yapay zekâ veri merkezlerinin denetimsiz büyüme döneminin sona erdiğini belirterek yeni koruyucu yasalar çıkaracağını açıkladı."
 category: dunya
 date: 2026-11-10T03:50:57.410Z

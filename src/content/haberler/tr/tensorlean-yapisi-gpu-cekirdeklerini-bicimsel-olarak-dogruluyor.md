@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TensorLean yapısı GPU çekirdeklerini biçimsel olarak doğruluyor"
+title: "TensorLean Yapısı GPU Çekirdeklerini Biçimsel Olarak Doğruluyor"
 description: "Araştırmacılar, GPU çekirdeklerinin biçimsel doğrulamasını PTX seviyesinde gerçekleştiren yeni bir çerçeve olan TensorLean'i tanıttı."
 category: bilim
 date: 2026-11-22T03:50:52.079Z

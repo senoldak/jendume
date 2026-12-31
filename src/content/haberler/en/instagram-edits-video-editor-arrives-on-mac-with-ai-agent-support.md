@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Instagram Edits video editor arrives on Mac with AI agent support"
+title: "Instagram Edits Video Editor Arrives on Mac with AI Agent Support"
 description: "Meta has launched the desktop version of its Edits app for macOS, introducing a new interface that allows AI agents to assist in video production."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

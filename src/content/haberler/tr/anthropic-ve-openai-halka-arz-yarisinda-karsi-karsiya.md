@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic ve OpenAI halka arz yarışında karşı karşıya"
+title: "Anthropic ve OpenAI Halka Arz Yarışında Karşı Karşıya"
 description: "Yapay zekâ dünyasının iki devi, devasa işlem gücü maliyetlerini karşılamak için halka arz sürecine hazırlanıyor. Anthropic'in Kasım ayında borsaya girmesi beklenirken, OpenAI daha geniş bir iş modeliyle strateji geliştiriyor."
 category: ekonomi
 date: 2026-11-12T17:50:52.116Z

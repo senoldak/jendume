@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yılın üçüncü çeyreğinde 16.8 milyar dolar gelir elde etti"
+title: "Anthropic Yılın Üçüncü Çeyreğinde 16.8 Milyar Dolar Gelir Elde Etti"
 description: "Halka arz hazırlıkları yapan yapay zekâ şirketi Anthropic, üçüncü çeyrekte gelirini önemli ölçüde artırarak ilk kez kârlılığa ulaştı."
 category: ekonomi
 date: 2026-10-15T06:50:52.295Z

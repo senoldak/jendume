@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yaban hayatını trenlerden ve uçaklardan uzak tutan yapay zekâ cihazları geliştiriliyor"
+title: "Yaban Hayatını Trenlerden ve Uçaklardan Uzak Tutan Yapay Zekâ Cihazları Geliştiriliyor"
 description: "Flox Intelligence, yaban hayvanlarının davranışlarını algılayarak onlara özel sesler çıkaran yapay zekâ tabanlı uç cihazlar geliştiriyor."
 category: teknoloji
 date: 2026-10-13T18:52:55.320Z

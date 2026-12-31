@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral raises 229 million euros in debt for AI compute near Paris"
+title: "Mistral Raises 229 Million Euros in Debt for AI Compute near Paris"
 description: "European artificial intelligence developer Mistral has raised 229 million euros in bank financing to expand its compute capacity south of Paris."
 category: ekonomi
 date: 2026-12-15T11:50:54.824Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Tabletop lets groups build AI-powered planning tools together"
+title: "Google Tabletop Lets Groups Build AI-Powered Planning Tools Together"
 description: "Google has introduced an experimental platform that allows groups to create custom planning tools using artificial intelligence."
 category: yapay-zeka
 date: 2026-11-11T19:50:55.149Z

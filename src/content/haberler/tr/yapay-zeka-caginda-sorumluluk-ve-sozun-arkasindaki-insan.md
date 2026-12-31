@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT’den Deb Roy: Makinenin yazdığı sözün sorumluluğu kimde?"
+title: "MIT’den Deb Roy: Makinenin Yazdığı Sözün Sorumluluğu Kimde?"
 description: "MIT’den Deb Roy, yapay zekâ tarafından üretilen metinlerin kamuoyu tartışmalarında hesap verebilirlik krizine yol açtığına dikkat çekiyor."
 category: perspektif
 date: 2026-10-13T06:50:27.543Z

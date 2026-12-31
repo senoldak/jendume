@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Linq, yapay zekâ asistanlarına telefon ve bilgisayar yeteneği kazandırmak için 90 milyon dolar yatırım aldı"
+title: "Linq, Yapay Zekâ Asistanlarına Telefon ve Bilgisayar Yeteneği Kazandırmak İçin 90 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ asistanlarının gerçek dünyadaki işleri bizzat yapabilmesi için gerekli altyapıyı geliştiren Linq, yeni yatırım turunu tamamladı."
 category: teknoloji
 date: 2026-11-20T15:51:01.496Z

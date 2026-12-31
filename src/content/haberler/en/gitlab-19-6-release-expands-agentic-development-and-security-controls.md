@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GitLab 19.6 release expands agentic development and security controls"
+title: "GitLab 19.6 Release Expands Agentic Development and Security Controls"
 description: "GitLab has launched version 19.6, introducing enhanced AI agent capabilities, automated security workflows, and stricter governance controls."
 category: teknoloji
 date: 2026-12-11T13:50:51.998Z

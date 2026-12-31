@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Red Hat AI 3.6 introduces security sandboxes for autonomous agents"
+title: "Red Hat AI 3.6 Introduces Security Sandboxes for Autonomous Agents"
 description: "Red Hat announced its 3.6 platform update, featuring isolated execution environments and centralized governance to control autonomous AI agents in enterprise systems."
 category: teknoloji
 date: 2026-12-08T15:50:58.437Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Basis çalışanları klavye yerine yapay zekâ ses komutlarını kullanıyor"
+title: "Basis Çalışanları Klavye Yerine Yapay Zekâ Ses Komutlarını Kullanıyor"
 description: "ABD'deki teknoloji çalışanları arasında yaygınlaşan sesli dikte araçları, karmaşık komutları yazmak yerine konuşarak iletmeyi standart hâle getiriyor."
 category: yapay-zeka
 date: 2026-12-15T11:50:54.824Z

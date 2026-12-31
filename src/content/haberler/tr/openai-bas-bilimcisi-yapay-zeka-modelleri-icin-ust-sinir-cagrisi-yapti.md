@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI baş bilimcisi yapay zekâ modelleri için üst sınır çağrısı yaptı"
+title: "OpenAI Baş Bilimcisi Yapay Zekâ Modelleri İçin Üst Sınır Çağrısı Yaptı"
 description: "OpenAI baş bilimcisi Jakub Pachocki, denetlenmeyen yapay zekâ yarışının kontrolsüz sistemler doğurabileceğini belirterek sektör genelinde ortak bir durdurma noktası belirlenmesi gerektiğini söyledi."
 category: perspektif
 date: 2026-12-07T19:50:54.691Z

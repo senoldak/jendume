@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Heriot-Watt University researchers train transport simulations to mimic human behavior"
+title: "Heriot-Watt University Researchers Train Transport Simulations to Mimic Human Behavior"
 description: "Researchers have developed a new method using large language models to simulate transport preferences more realistically."
 category: bilim
 date: 2026-12-04T15:50:49.231Z

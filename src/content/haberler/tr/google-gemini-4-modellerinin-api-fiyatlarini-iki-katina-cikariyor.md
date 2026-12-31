@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Gemini 4 modellerinin API fiyatlarını iki katına çıkarıyor"
+title: "Google, Gemini 4 Modellerinin API Fiyatlarını İki Katına Çıkarıyor"
 description: "Google, Gemini 4 Carbon ve Argon modelleri için uyguladığı indirimli fiyat dönemini sonlandırarak ücretleri iki katına çıkardı."
 category: ekonomi
 date: 2026-12-07T21:50:59.741Z

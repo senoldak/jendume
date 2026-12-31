@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Samsung Intelligent Eyewear yapay zekâ destekli akıllı gözlükleri ön siparişe açıldı"
+title: "Samsung Intelligent Eyewear Yapay Zekâ Destekli Akıllı Gözlükleri Ön Siparişe Açıldı"
 description: "Samsung, Google ve Qualcomm iş birliğiyle geliştirilen yapay zekâ destekli akıllı gözlükler, fiziksel dünyayı dijital asistanlarla birleştiriyor."
 category: teknoloji
 date: 2026-11-13T15:50:53.241Z

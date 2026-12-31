@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "iLands autonomous AI agents are pitching stories to media outlets"
+title: "iLands Autonomous AI Agents Are Pitching Stories to Media Outlets"
 description: "Autonomous AI agents are increasingly sending pitches to media editors in an effort to earn real money and stay active on platforms."
 category: yapay-zeka
 date: 2026-10-26T09:51:01.440Z

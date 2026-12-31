@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic açık kaynaklı sandbox-runtime aracı ile yapay zekâ ajanlarını güvene alıyor"
+title: "Anthropic Açık Kaynaklı Sandbox-Runtime Aracı ile Yapay Zekâ Ajanlarını Güvene Alıyor"
 description: "Anthropic, konteyner gerektirmeyen ve işletim sistemi düzeyinde çalışan açık kaynaklı sandbox-runtime aracını duyurdu."
 category: teknoloji
 date: 2026-10-24T13:51:01.006Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity faces class action lawsuit over Comet browser privacy lapse"
+title: "Perplexity Faces Class Action Lawsuit over Comet Browser Privacy Lapse"
 description: "AI startup Perplexity is being sued for allegedly tracking users' browsing history through its Comet agentic browser even when the privacy settings were explicitly turned off."
 category: perspektif
 date: 2026-11-30T19:50:52.133Z

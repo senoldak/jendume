@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Windows 11 PCs will run AI models by linking together via USB4"
+title: "Windows 11 PCs Will Run AI Models by Linking Together via USB4"
 description: "Microsoft aims to run large AI models that exceed a single computer's capacity by distributing them across multiple Windows 11 devices connected via USB4 cables."
 category: teknoloji
 date: 2026-11-21T17:50:54.453Z

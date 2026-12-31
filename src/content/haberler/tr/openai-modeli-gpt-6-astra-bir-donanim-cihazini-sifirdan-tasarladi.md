@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modeli GPT-6 Astra bir donanım cihazını sıfırdan tasarladı"
+title: "OpenAI Modeli GPT-6 Astra Bir Donanım Cihazını Sıfırdan Tasarladı"
 description: "OpenAI ekibi, GPT-6 Astra modelini kullanarak bir haftadan kısa sürede sıfırdan yeni bir donanım cihazı tasarladı."
 category: yapay-zeka
 date: 2026-11-03T21:50:55.215Z

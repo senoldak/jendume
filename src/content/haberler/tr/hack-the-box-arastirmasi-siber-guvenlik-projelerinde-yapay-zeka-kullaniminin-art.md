@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hack The Box araştırması siber güvenlik projelerinde yapay zekâ kullanımının arttığını ortaya koyuyor"
+title: "Hack The Box Araştırması Siber Güvenlik Projelerinde Yapay Zekâ Kullanımının Arttığını Ortaya Koyuyor"
 description: "Yeni bir analiz, siber güvenlik alanındaki popüler projelerin yarısından fazlasının yapay zekâ teknolojilerini içerdiğini gösteriyor."
 category: teknoloji
 date: 2026-12-09T17:50:57.287Z

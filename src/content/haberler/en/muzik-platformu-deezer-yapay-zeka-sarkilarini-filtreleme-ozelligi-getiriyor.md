@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Deezer is introducing a filter to hide AI-generated music"
+title: "Deezer Is Introducing a Filter to Hide AI-Generated Music"
 description: "Streaming platform Deezer is developing a new toggle that allows users to filter out AI-generated music from their feeds."
 category: teknoloji
 date: 2026-10-14T16:51:03.626Z

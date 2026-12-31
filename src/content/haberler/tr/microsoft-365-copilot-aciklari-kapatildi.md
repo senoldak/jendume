@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft 365 Copilot açıkları kapatıldı"
+title: "Microsoft 365 Copilot Açıkları Kapatıldı"
 description: "Araştırmacıların Microsoft 365 Copilot'ta tespit ettiği üç veri sızıntısı açığı Microsoft tarafından giderildi."
 category: teknoloji
 date: 2026-12-03T13:50:52.747Z

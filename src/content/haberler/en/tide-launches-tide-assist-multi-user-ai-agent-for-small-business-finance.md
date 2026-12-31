@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tide launches Tide Assist multi-user AI agent for small business finance"
+title: "Tide Launches Tide Assist Multi-User AI Agent for Small Business Finance"
 description: "UK-based financial platform Tide is rolling out Tide Assist, a collaborative AI agent that helps small business teams manage invoices, cash flow, and admin tasks."
 category: teknoloji
 date: 2026-12-08T17:50:53.505Z

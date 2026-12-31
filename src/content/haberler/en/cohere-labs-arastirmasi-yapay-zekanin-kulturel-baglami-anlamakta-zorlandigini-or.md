@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cohere Labs study reveals AI chatbots struggle with cultural context and local nuances"
+title: "Cohere Labs Study Reveals AI Chatbots Struggle with Cultural Context and Local Nuances"
 description: "A new benchmark developed by Cohere Labs shows that AI models struggle to understand cultural riddles and local contexts, often guessing instead of admitting ignorance."
 category: perspektif
 date: 2026-10-21T17:50:58.201Z

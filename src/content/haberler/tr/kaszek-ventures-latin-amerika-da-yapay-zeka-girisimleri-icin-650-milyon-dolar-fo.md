@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kaszek Ventures, Latin Amerika'da yapay zekâ girişimleri için 650 milyon dolar fon topladı"
+title: "Kaszek Ventures, Latin Amerika'da Yapay Zekâ Girişimleri İçin 650 Milyon Dolar Fon Topladı"
 description: "Bölgenin teknoloji dünyasında şimdiye kadar kurulan en büyük erken aşama fonlarından biri, yapay zekâ odaklı girişimleri desteklemek için hayata geçirildi."
 category: ekonomi
 date: 2026-11-25T03:50:52.113Z

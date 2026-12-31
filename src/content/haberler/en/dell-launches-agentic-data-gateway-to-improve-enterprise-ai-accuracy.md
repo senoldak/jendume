@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dell launches Agentic Data Gateway to improve enterprise AI accuracy"
+title: "Dell Launches Agentic Data Gateway to Improve Enterprise AI Accuracy"
 description: "Dell Technologies has introduced a new data gateway solution to streamline how enterprise AI agents access and utilize data."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Messages uses AI to detect scammers in conversations"
+title: "Google Messages Uses AI to Detect Scammers in Conversations"
 description: "Android is introducing new security features in Google Messages powered by cloud-based Gemini AI to help users evade mobile fraud."
 category: teknoloji
 date: 2026-10-14T18:50:57.817Z

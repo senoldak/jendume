@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple software development schedule struggles to match AI pace"
+title: "Apple Software Development Schedule Struggles to Match AI Pace"
 description: "Recent layoffs in Apple's Siri team targeted legacy infrastructure staff, while the company's annual update cycle hinders its ability to keep pace with fast-moving AI rivals."
 category: teknoloji
 date: 2026-11-23T05:50:51.430Z

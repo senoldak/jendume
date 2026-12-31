@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ground Truth project analyzes voter conversations using artificial intelligence"
+title: "Ground Truth Project Analyzes Voter Conversations Using Artificial Intelligence"
 description: "Political campaigns in the United States are utilizing large language models to process and analyze extensive voter conversation data."
 category: dunya
 date: 2026-10-19T11:50:54.213Z

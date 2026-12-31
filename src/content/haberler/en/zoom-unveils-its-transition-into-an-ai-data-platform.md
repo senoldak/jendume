@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zoom unveils its transition into an AI data platform"
+title: "Zoom Unveils Its Transition into an AI Data Platform"
 description: "Zoom announced its evolution from a video communication tool into an artificial intelligence data platform at Zoomtopia 2026."
 category: teknoloji
 date: 2026-10-23T03:50:56.832Z

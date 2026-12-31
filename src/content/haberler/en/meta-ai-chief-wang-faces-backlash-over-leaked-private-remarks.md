@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta AI chief Wang faces backlash over leaked private remarks"
+title: "Meta AI Chief Wang Faces Backlash over Leaked Private Remarks"
 description: "Leaked recordings of Meta's Chief AI Officer Kevin Wang reveal private predictions that AI will outperform humans in business and potentially hollow out the economy."
 category: perspektif
 date: 2026-12-30T03:50:54.745Z

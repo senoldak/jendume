@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Herizon Linux integrates local chatbot to simplify user experience"
+title: "Herizon Linux Integrates Local Chatbot to Simplify User Experience"
 description: "The new Debian-based operating system Herizon Linux features a built-in, offline chatbot that runs efficiently on low-end hardware."
 category: teknoloji
 date: 2026-12-16T19:50:53.223Z

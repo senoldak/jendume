@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ tabanlı arama reklamlarını küresel pazara taşıyor"
+title: "Google Yapay Zekâ Tabanlı Arama Reklamlarını Küresel Pazara Taşıyor"
 description: "Google, çekirdek arama reklam gelirlerindeki yavaşlamayı telafi etmek amacıyla yapay zekâ destekli arama deneyimlerindeki reklamları uluslararası pazarlara genişletiyor."
 category: ekonomi
 date: 2026-10-28T21:51:45.739Z

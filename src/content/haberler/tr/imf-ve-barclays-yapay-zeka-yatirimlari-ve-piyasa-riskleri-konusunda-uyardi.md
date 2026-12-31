@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IMF ve Barclays yapay zekâ yatırımları ve piyasa riskleri konusunda uyardı"
+title: "IMF ve Barclays Yapay Zekâ Yatırımları ve Piyasa Riskleri Konusunda Uyardı"
 description: "IMF ve Barclays, devasa yapay zekâ yatırımlarının gerçek gelire dönüşüp dönüşemeyeceği konusunda endişelerini dile getirerek olası bir piyasa düzeltmesine karşı uyardı."
 category: ekonomi
 date: 2026-10-19T15:51:16.207Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "G20 liderleri yapay zekâ şirketlerinden siber saldırı çözümü talep etti"
+title: "G20 Liderleri Yapay Zekâ Şirketlerinden Siber Saldırı Çözümü Talep Etti"
 description: "Dünya liderleri Miami'deki G20 zirvesi öncesinde teknoloji devleriyle bir araya gelerek yapay zekâ destekli siber saldırılara karşı çözüm talep etti."
 category: dunya
 date: 2026-12-14T03:50:52.618Z

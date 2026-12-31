@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İtalya, Google ve Microsoft'un yapay zekâ kısıtlamalarını inceliyor"
+title: "İtalya, Google ve Microsoft'un Yapay Zekâ Kısıtlamalarını İnceliyor"
 description: "İtalyan rekabet kurumu AGCM, Google'ın Gemini planlarındaki kullanım sınırları ve Microsoft'un bulut oyun hizmetindeki saat kısıtlamaları nedeniyle soruşturma başlattı."
 category: dunya
 date: 2026-12-24T13:50:55.348Z

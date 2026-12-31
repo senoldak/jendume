@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Novartis CEO'su yapay zekânın ilaç geliştirme sürecini dört yıl kısaltacağını öngörüyor"
+title: "Novartis CEO'su Yapay Zekânın İlaç Geliştirme Sürecini Dört Yıl Kısaltacağını Öngörüyor"
 description: "Novartis CEO'su Vas Narasimhan, yapay zekânın sağlık sektöründeki etkisine dair daha temkinli bir yaklaşım sergileyerek, teknolojinin ilaç geliştirme sürelerini 12 yıldan 8 yıla indirebileceğini belirtti."
 category: bilim
 date: 2026-11-24T21:50:51.499Z

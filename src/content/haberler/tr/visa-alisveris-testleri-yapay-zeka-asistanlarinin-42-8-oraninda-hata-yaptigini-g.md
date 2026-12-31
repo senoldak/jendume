@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Visa alışveriş testleri yapay zekâ asistanlarının %42,8 oranında hata yaptığını gösterdi"
+title: "Visa Alışveriş Testleri Yapay Zekâ Asistanlarının %42,8 Oranında Hata Yaptığını Gösterdi"
 description: "Visa tarafından gerçekleştirilen yeni bir araştırma, yapay zekâ modellerinin karmaşık alışveriş görevlerinde henüz beklenen güvenilirliğe ulaşamadığını ortaya koydu."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

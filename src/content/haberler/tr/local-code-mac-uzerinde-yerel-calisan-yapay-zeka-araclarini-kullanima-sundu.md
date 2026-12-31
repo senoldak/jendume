@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Local Code, Mac üzerinde yerel çalışan yapay zekâ araçlarını kullanıma sundu"
+title: "Local Code, Mac Üzerinde Yerel Çalışan Yapay Zekâ Araçlarını Kullanıma Sundu"
 description: "Geliştiriciler, Mac cihazlarda doğrudan model çalıştıran ve belgelerle işlem yapan Local Code uygulamasını açık kaynak olarak yayınladı."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

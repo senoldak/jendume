@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Netflix ruh hâline göre film öneren yeni yapay zekâ sistemini test ediyor"
+title: "Netflix Ruh Hâline Göre Film Öneren Yeni Yapay Zekâ Sistemini Test Ediyor"
 description: "Netflix, kullanıcıların ruh hâline ve tercihlerine göre içerik keşfetmesini sağlayan yapay zekâ destekli AI Discover özelliğini televizyon uygulamasında test etmeye başladı."
 category: yapay-zeka
 date: 2026-11-04T11:50:50.153Z

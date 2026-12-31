@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hastane yapay zekâ araçları hemşirelerin iş yükünü artırıyor"
+title: "Hastane Yapay Zekâ Araçları Hemşirelerin İş Yükünü Artırıyor"
 description: "ABD hastanelerinde kullanılmaya başlanan yapay zekâ tabanlı planlama ve kayıt araçları, hemşireler arasında iş yükü, gizlilik ve hasta güvenliği endişelerine yol açıyor."
 category: teknoloji
 date: 2026-12-22T11:51:06.747Z

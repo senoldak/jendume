@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US-China AI restrictions, healthcare integration, and NVIDIA GTC Berlin hardware · 21 October, midday"
+title: "US-China AI Restrictions, Healthcare Integration, and NVIDIA GTC Berlin Hardware · 21 October, Midday"
 description: "US-China AI restrictions, healthcare integration challenges, and NVIDIA's new local hardware announcements shape the global tech landscape."
 category: dunya
 date: 2026-10-21T15:51:28.381Z

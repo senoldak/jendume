@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, model gelişim hızının 2026'da iki katına çıktığını bildirdi"
+title: "OpenAI, Model Gelişim Hızının 2026'da İki Katına Çıktığını Bildirdi"
 description: "OpenAI, yayımladığı yetenek endeksi güncellemesinde modellerinin gelişim hızının 2026 yılında önceki yıla göre iki katın üzerine çıktığını açıkladı."
 category: yapay-zeka
 date: 2026-12-24T15:50:55.482Z

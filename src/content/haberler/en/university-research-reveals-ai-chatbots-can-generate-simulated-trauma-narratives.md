@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "University research reveals AI chatbots can generate simulated trauma narratives"
+title: "University Research Reveals AI Chatbots Can Generate Simulated Trauma Narratives"
 description: "Researchers at the University of Luxembourg show that empathetic prompts can push AI chatbots into adopting trauma and shame narratives."
 category: perspektif
 date: 2026-11-01T15:50:57.935Z

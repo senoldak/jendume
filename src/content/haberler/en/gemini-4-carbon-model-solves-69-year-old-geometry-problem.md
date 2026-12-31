@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini 4 Carbon model solves 69-year-old geometry problem"
+title: "Gemini 4 Carbon Model Solves 69-Year-Old Geometry Problem"
 description: "Google Research announced that the three-dimensional Hadwiger covering conjecture, unsolved since 1957, has been solved using artificial intelligence."
 category: bilim
 date: 2026-12-01T17:51:05.276Z

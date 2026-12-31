@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google ve teknoloji devleri çocuk güvenliği davalarıyla karşı karşıya"
+title: "Google ve Teknoloji Devleri Çocuk Güvenliği Davalarıyla Karşı Karşıya"
 description: "Teknoloji şirketleri çocukların güvenliğini tehlikeye atan yapay zekâ ve sosyal medya ürünleri nedeniyle yeni davalarla ve uzlaşmalarla karşı karşıya."
 category: perspektif
 date: 2026-11-07T13:50:52.144Z

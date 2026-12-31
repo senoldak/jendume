@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ ajanları için sanal bilgisayar altyapısı geliştirdi"
+title: "Google Yapay Zekâ Ajanları İçin Sanal Bilgisayar Altyapısı Geliştirdi"
 description: "Google Cloud, yapay zekâ ajanlarının yalıtılmış sanal makinelerde güvenle çalışmasını sağlayan Agent Compute Engine altyapısını duyurdu."
 category: teknoloji
 date: 2026-10-24T05:51:05.193Z

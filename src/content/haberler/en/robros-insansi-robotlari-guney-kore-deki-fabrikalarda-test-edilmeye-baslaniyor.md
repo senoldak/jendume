@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robros humanoid robots set for workplace trials across South Korea"
+title: "Robros Humanoid Robots Set for Workplace Trials Across South Korea"
 description: "South Korea has authorized the trial of twenty humanoid robots by Robros to operate alongside human workers in semiconductor, automotive, shipbuilding, and logistics facilities."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple introduces daily usage limits for new Siri AI features"
+title: "Apple Introduces Daily Usage Limits for New Siri AI Features"
 description: "Apple has implemented daily usage caps for its advanced AI features with the iOS 27.3 update. Users hitting these limits must upgrade to paid subscription plans to continue using the tools."
 category: yapay-zeka
 date: 2026-12-16T13:50:52.356Z

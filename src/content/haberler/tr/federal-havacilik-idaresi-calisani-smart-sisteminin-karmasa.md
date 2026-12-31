@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Federal Havacılık İdaresi çalışanı SMART sisteminin karmaşa yarattığını bildirdi"
+title: "Federal Havacılık İdaresi Çalışanı SMART Sisteminin Karmaşa Yarattığını Bildirdi"
 description: "Federal Havacılık İdaresi çalışanı, yeni entegre edilen yapay zekâ aracının hava trafik kontrolörlerini karıştırdığını ve ek iş yükü yarattığını belirtti."
 category: teknoloji
 date: 2026-12-19T21:51:07.371Z

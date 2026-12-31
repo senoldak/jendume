@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave ve yapay zekâ sektörünün toplam borcu 3 trilyon doları aştı"
+title: "CoreWeave ve Yapay Zekâ Sektörünün Toplam Borcu 3 Trilyon Doları Aştı"
 description: "Yapay zekâ altyapısı ve veri merkezi yatırımları için alınan borçlar 3 trilyon doları aşarken, CoreWeave gibi şirketlerin mali durumu finans piyasalarında endişe yaratıyor."
 category: ekonomi
 date: 2026-10-20T09:50:56.012Z

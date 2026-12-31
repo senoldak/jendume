@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Modellerdeki gizli arka kapı saldırılarını engelleyen üç yeni yöntem geliştirildi"
+title: "Modellerdeki Gizli Arka Kapı Saldırılarını Engelleyen Üç Yeni Yöntem Geliştirildi"
 description: "Araştırmacılar, yapay zekâ modellerine sızdırılan kötü niyetli tetikleyicileri, sistemin performansını düşürmeden etkisiz hale getiren yeni teknikler sundu."
 category: teknoloji
 date: 2026-11-06T19:50:51.853Z

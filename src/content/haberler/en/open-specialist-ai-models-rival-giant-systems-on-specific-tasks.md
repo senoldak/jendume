@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Open specialist AI models rival giant systems on specific tasks"
+title: "Open Specialist AI Models Rival Giant Systems on Specific Tasks"
 description: "Seven open-source specialist models under ten billion parameters are competing with much larger systems on targeted jobs like speech recognition and document parsing."
 category: teknoloji
 date: 2026-11-04T13:50:51.290Z

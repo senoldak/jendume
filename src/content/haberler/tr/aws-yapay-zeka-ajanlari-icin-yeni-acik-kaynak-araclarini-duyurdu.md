@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS yapay zekâ ajanları için yeni açık kaynak araçlarını duyurdu"
+title: "AWS Yapay Zekâ Ajanları İçin Yeni Açık Kaynak Araçlarını Duyurdu"
 description: "Amazon Web Services, yapay zekâ ajanlarının karar süreçlerini yönetmek ve güvenli bir şekilde çalıştırılmasını sağlamak amacıyla Strands Decider 2B ve Strands Box adlı iki açık kaynak projeyi tanıttı."
 category: yapay-zeka
 date: 2026-10-17T03:50:54.401Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "BrightAI secures $97 million to scale physical infrastructure monitoring"
+title: "BrightAI Secures $97 Million to Scale Physical Infrastructure Monitoring"
 description: "California-based BrightAI has raised $97 million to expand its AI-powered platform, which uses sensors and robots to monitor critical energy and water infrastructure."
 category: ekonomi
 date: 2026-11-18T17:50:55.889Z

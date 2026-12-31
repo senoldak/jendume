@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data centers turn to converted jet engines amid surging AI power demand"
+title: "Data Centers Turn to Converted Jet Engines amid Surging AI Power Demand"
 description: "Facing multi-year delays for grid connections, artificial intelligence data centers are turning to converted aircraft engines modified to burn natural gas for electricity."
 category: teknoloji
 date: 2026-11-04T03:50:57.540Z

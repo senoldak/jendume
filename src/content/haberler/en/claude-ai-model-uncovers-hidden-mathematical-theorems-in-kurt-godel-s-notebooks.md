@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude AI model uncovers hidden mathematical theorems in Kurt Gödel's notebooks"
+title: "Claude AI Model Uncovers Hidden Mathematical Theorems in Kurt Gödel's Notebooks"
 description: "Artificial intelligence has analyzed Kurt Gödel's decades-old, cryptic handwritten notes, revealing hundreds of previously unknown mathematical proofs."
 category: bilim
 date: 2026-11-13T17:50:54.274Z

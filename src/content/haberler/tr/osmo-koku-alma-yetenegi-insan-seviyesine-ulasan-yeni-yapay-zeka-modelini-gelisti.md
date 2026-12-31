@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Osmo, koku alma yeteneği insan seviyesine ulaşan yeni yapay zekâ modelini geliştirdi"
+title: "Osmo, Koku Alma Yeteneği İnsan Seviyesine Ulaşan Yeni Yapay Zekâ Modelini Geliştirdi"
 description: "Osmo, geliştirdiği yapay zekâ modeliyle bilgisayarlara koku alma duyusu kazandırarak parfüm tasarımından hastalık teşhisine kadar geniş bir alanda devrim yaratmayı hedefliyor."
 category: teknoloji
 date: 2026-11-19T09:50:58.427Z

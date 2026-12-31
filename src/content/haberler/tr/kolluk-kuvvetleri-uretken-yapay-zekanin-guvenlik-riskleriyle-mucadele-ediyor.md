@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kolluk kuvvetleri üretken yapay zekânın güvenlik riskleriyle mücadele ediyor"
+title: "Kolluk Kuvvetleri Üretken Yapay Zekânın Güvenlik Riskleriyle Mücadele Ediyor"
 description: "ABD'li güvenlik birimleri, kötü niyetli kişilerin saldırı planlamak için sohbet botlarını kullanması ve veri merkezlerine yönelik tehditler nedeniyle alarma geçti."
 category: perspektif
 date: 2026-10-14T10:51:03.326Z

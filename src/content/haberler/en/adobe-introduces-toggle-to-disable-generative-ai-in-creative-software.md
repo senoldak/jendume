@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Adobe introduces toggle to disable generative AI in creative software"
+title: "Adobe Introduces Toggle to Disable Generative AI in Creative Software"
 description: "Adobe has introduced a new setting that allows users to completely disable generative AI features across its suite of creative software."
 category: yapay-zeka
 date: 2026-12-16T17:50:57.300Z

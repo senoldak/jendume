@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK mandates local economic benefits for new data center projects"
+title: "UK Mandates Local Economic Benefits for New Data Center Projects"
 description: "The UK government is prioritizing data center expansion for AI infrastructure while requiring that these facilities deliver tangible benefits to local communities."
 category: ekonomi
 date: 2026-11-09T11:50:51.003Z

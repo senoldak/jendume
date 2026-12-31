@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Michigan prisons adopt AI software to classify incarcerated individuals"
+title: "Michigan Prisons Adopt AI Software to Classify Incarcerated Individuals"
 description: "The Michigan Department of Corrections is partnering with non-profit tech company Recidiviz to deploy an AI-driven classification system for inmate housing placements."
 category: perspektif
 date: 2026-11-01T19:51:02.737Z

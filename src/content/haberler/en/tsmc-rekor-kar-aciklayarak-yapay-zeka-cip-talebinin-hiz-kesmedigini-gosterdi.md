@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TSMC posts record profit driven by relentless global demand for AI chips"
+title: "TSMC Posts Record Profit Driven by Relentless Global Demand for AI Chips"
 description: "Taiwan Semiconductor Manufacturing Co. reported a record third-quarter net profit surge of 68.7%, fueled by booming demand for artificial intelligence hardware."
 category: ekonomi
 date: 2026-10-16T22:50:54.432Z

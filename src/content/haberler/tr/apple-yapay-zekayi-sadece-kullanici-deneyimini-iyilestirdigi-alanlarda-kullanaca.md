@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple yapay zekayı sadece kullanıcı deneyimini iyileştirdiği alanlarda kullanacak"
+title: "Apple Yapay Zekayı Sadece Kullanıcı Deneyimini İyileştirdiği Alanlarda Kullanacak"
 description: "Apple CEO'su John Ternus, şirketin yapay zeka stratejisini kullanıcı odaklılık temelinde tanımlayarak teknolojinin bir amaç değil araç olduğunu vurguladı."
 category: teknoloji
 date: 2026-11-01T09:51:00.812Z

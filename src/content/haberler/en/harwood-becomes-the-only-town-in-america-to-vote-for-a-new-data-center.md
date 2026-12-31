@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Harwood becomes the only town in America to vote for a new data center"
+title: "Harwood Becomes the Only Town in America to Vote for a New Data Center"
 description: "Harwood, North Dakota became the sole town in the US to vote in favor of a massive new artificial intelligence data center project."
 category: teknoloji
 date: 2026-11-10T13:50:53.026Z

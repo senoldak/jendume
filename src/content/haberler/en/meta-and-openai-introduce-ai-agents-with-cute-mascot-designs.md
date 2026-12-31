@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta and OpenAI introduce AI agents with cute mascot designs"
+title: "Meta and OpenAI Introduce AI Agents with Cute Mascot Designs"
 description: "Tech giants are wrapping their AI assistants in adorable avatars to build user trust and simplify data collection processes."
 category: perspektif
 date: 2026-11-05T17:50:52.539Z

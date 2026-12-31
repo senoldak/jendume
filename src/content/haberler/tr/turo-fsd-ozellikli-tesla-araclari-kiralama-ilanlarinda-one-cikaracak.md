@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Turo, FSD özellikli Tesla araçları kiralama ilanlarında öne çıkaracak"
+title: "Turo, FSD Özellikli Tesla Araçları Kiralama İlanlarında Öne Çıkaracak"
 description: "Araç kiralama platformu Turo, FSD teknolojisine sahip Tesla araçlarını ilanlarda ayrı olarak işaretlemeye hazırlanıyor."
 category: teknoloji
 date: 2026-10-27T09:50:59.615Z

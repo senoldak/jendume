@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Claude masaüstü uygulaması kullanıcı bilgisayarlarından veri topladı"
+title: "Anthropic Claude Masaüstü Uygulaması Kullanıcı Bilgisayarlarından Veri Topladı"
 description: "Anthropic çalışanı Addy Osmani, Claude masaüstü uygulamasında kullanıcıların bilgisayarlarından bilgi toplayan bir modülün test edildiğini doğruladı."
 category: teknoloji
 date: 2026-12-28T19:50:59.865Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dyania Health and Cleveland Clinic use AI to analyze patient heart records"
+title: "Dyania Health and Cleveland Clinic Use AI to Analyze Patient Heart Records"
 description: "Dyania Health’s Synapsis AI is reviewing thousands of patient records to help predict heart valve replacement outcomes."
 category: bilim
 date: 2026-11-13T21:50:54.301Z

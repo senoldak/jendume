@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anglia Ruskin University researchers unveil a new framework for AI governance"
+title: "Anglia Ruskin University Researchers Unveil a New Framework for AI Governance"
 description: "Researchers propose the Four As framework—Action, Access, Authority and Allocation—to address complex ethical challenges in frontier artificial intelligence."
 category: perspektif
 date: 2026-10-30T03:51:42.208Z

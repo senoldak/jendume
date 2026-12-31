@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oregon, çocuk güvenliği gerekçesiyle OpenAI'a 2 milyar dolarlık dava açtı"
+title: "Oregon, Çocuk Güvenliği Gerekçesiyle OpenAI'a 2 Milyar Dolarlık Dava Açtı"
 description: "Oregon Başsavcılığı, OpenAI'ın çocukların güvenliğini tehlikeye attığı ve kamuoyunu yanılttığı iddiasıyla dava açarak en az 2 milyar dolar tazminat talep etti."
 category: dunya
 date: 2026-11-18T03:50:52.651Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google AI Mode 2020 ABD başkanlık seçimi sorularında kaçamak yanıtlar veriyor"
+title: "Google AI Mode 2020 ABD Başkanlık Seçimi Sorularında Kaçamak Yanıtlar Veriyor"
 description: "Google'ın yapay zeka arama özelliği AI Mode, 2020 ABD seçimlerinin kazananı hakkındaki doğrudan sorulara kaçamak yanıtlar vererek kullanıcıları Federal Seçim Komisyonuna yönlendiriyor."
 category: yapay-zeka
 date: 2026-10-28T19:51:35.120Z

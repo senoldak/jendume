@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Replit değerlemesini 9 milyar dolara çıkararak hızlı bir büyüme kaydetti"
+title: "Replit Değerlemesini 9 Milyar Dolara Çıkararak Hızlı Bir Büyüme Kaydetti"
 description: "Yapay zekâ kodlama platformu Replit, altı ay içinde değerlemesini 9 milyar dolara yükselterek büyük bir dönüşüm yaşadı."
 category: ekonomi
 date: 2026-11-19T05:50:50.376Z

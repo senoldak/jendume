@@ -5,7 +5,7 @@ lang: tr
 esId: "eu-ai-act-risk-classes-and-the-obligations-each-tier-carries"
 kjede: {"runder":{"redaksiyon":2,"yazim":3},"kontrollert":173,"hentet":0}
 uretim: yazi-isleri
-title: "AB Yapay Zekâ Yasası'nın risk sınıfları nedir ve nasıl belirlenir"
+title: "AB Yapay Zekâ Yasası'nın Risk Sınıfları Nedir ve Nasıl Belirlenir"
 description: "Avrupa Komisyonu yasanın yapay zekâ sistemlerini dört risk düzeyine ayırdığını söylüyor. Yasaklı uygulamalar, yüksek risk ve şeffaflık yükümlülükleri yasanın ayrı maddelerinden doğuyor; asgari risk için yasada ayrı bir kural yok."
 category: dunya
 why_matters: "Bir yapay zekâ sisteminin hangi katmana girdiği, ona hiç kural düşmeyeceğini ya da piyasaya çıkmadan önce sıkı yükümlülüklere uyması gerekeceğini belirliyor. Katmanların takvimi Dijital Omnibus ile değişti."
@@ -29,13 +29,13 @@ Komisyonun özet sayfası katmanları adıyla sayıyor. Bu yazı her katmanın y
 
 *Kaynak: Avrupa Komisyonu, Yapay Zekâ Yasası politika sayfası ve Hizmet Masası birleştirilmiş metni.*
 
-## Neden katmanlara ayrılıyor?
+## Neden Katmanlara Ayrılıyor?
 
 Komisyonun gerekçesi her katmanın tanımında duruyor. Özet sayfasındaki tanıma göre insanların emniyeti, geçim kaynakları ve hakları için açık bir tehdit sayılan bütün yapay zekâ sistemleri yasaklanıyor. Sağlık, emniyet ya da temel haklar için ciddi risk oluşturabilecek kullanımlar yüksek riskli sınıfa giriyor.
 
 Şeffaflık katmanının gerekçesini Komisyon bir örnekle veriyor: sohbet robotu gibi bir sistemi kullanan kişi, bilinçli bir karar verebilmek için bir makineyle konuştuğunu bilmeli. Kural getirilmeyen katman için de Komisyon, bugün AB'de kullanılan yapay zekâ sistemlerinin büyük çoğunluğunun bu sınıfa girdiğini söylüyor.
 
-## Birinci adım: uygulama yasaklı mı?
+## Birinci Adım: Uygulama Yasaklı mı?
 
 Sınıflandırma yasaklarla başlıyor. Yasaklı uygulamalar maddesi, belirli kullanımları piyasaya sürmeyi, hizmete koymayı ya da kullanmayı tümden kapatıyor. Birleştirilmiş metindeki örnekler arasında şunlar var:
 
@@ -44,7 +44,7 @@ Sınıflandırma yasaklarla başlıyor. Yasaklı uygulamalar maddesi, belirli ku
 
 Yasaklardan birinin Dijital Omnibus ile eklendiği Komisyonun sayfasında yazıyor; bu yasak Aralık 2026'da yürürlüğe giriyor, ötekiler Şubat 2025'ten beri geçerli.
 
-## İkinci adım: sistem yüksek riskli mi?
+## İkinci Adım: Sistem Yüksek Riskli mi?
 
 Yüksek risk sınıfına ayrı kapılardan giriliyor.
 
@@ -54,7 +54,7 @@ Dijital Omnibus bu kapıya yeni fıkralar ekledi. Birine göre yalnız kullanıc
 
 İkinci kapı yasanın Ek III'ü. Buradaki liste 8 kullanım alanından oluşuyor: [biyometri](/tr/haber/ingiltere-de-magazalardaki-yapay-zeka-yuz-tanima-sistemleri-masum-musterileri-su/) ile başlıyor, adalet yönetimi ve demokratik süreçlerle bitiyor. Komisyon bu alanlar arasında kritik altyapı, eğitim ve istihdamı da sayıyor.
 
-## Ek listedeki istisna ve sınırı
+## Ek Listedeki İstisna ve Sınırı
 
 Ek III'teki her sistem otomatik olarak yüksek riskli değil. Sistem kişilerin sağlığı, emniyeti ya da temel hakları için önemli bir zarar riski taşımıyorsa yüksek riskli sayılmıyor. Bu, karar sürecinin sonucunu esaslı biçimde etkilemeyen sistemleri de kapsıyor. Madde bu istisna için dört koşul sayıyor; bunlardan biri sistemin dar bir usul görevini yerine getirmeye yönelik olması.
 
@@ -62,7 +62,7 @@ Ek III'teki her sistem otomatik olarak yüksek riskli değil. Sistem kişilerin 
 
 Yüksek riskli sınıfa giren sistemlerin, amaçları ve yapay zekâda genel kabul gören teknik düzey göz önünde tutularak [yasadaki gereklere uyması](/tr/haber/ab-yapay-zeka-yasasi-ilk-uyumlastirilmis-standart-kalite-yonetimi/) gerekiyor. Komisyonun sayfası bu yükümlülükleri yedi başlık altında sıralıyor; liste risk değerlendirmesiyle başlıyor, sağlamlık ve doğruluk gerekleriyle bitiyor.
 
-## Üçüncü adım: şeffaflık yükümlülüğü var mı?
+## Üçüncü Adım: Şeffaflık Yükümlülüğü Var mı?
 
 Yasak ya da yüksek risk kapsamına girmeyen bir sistem de şeffaflık yükümlülüğü taşıyabiliyor. Şeffaflık maddesi şu durumları ayrı ayrı düzenliyor:
 
@@ -73,13 +73,13 @@ Yasak ya da yüksek risk kapsamına girmeyen bir sistem de şeffaflık yüküml�
 
 Bu bilgi, kişiye açık ve ayırt edilebilir biçimde, en geç ilk etkileşim ya da ilk maruz kalma anında verilmeli. Komisyon şeffaflık kurallarının uygulanma tarihini Ağustos 2026 olarak veriyor.
 
-## Dördüncü adım: geriye kalanlar
+## Dördüncü Adım: Geriye Kalanlar
 
 Asgari ya da sıfır riskli sayılan yapay zekâya yasa, Komisyonun özetine göre, kural getirmiyor; yapay zekâ destekli video oyunları ve istenmeyen e-posta süzgeçleri bu sınıfa giriyor. Yasa bu sistemler için gönüllü yolu açık tutuyor: Yapay Zekâ Ofisi ve üye devletler, davranış kuralları hazırlanmasını teşvik edecek. Bu kurallarla yüksek riskli olmayan sistemler, yüksek risk gereklerinin bir kısmını ya da tamamını gönüllü olarak uygulayabilecek.
 
 Katmandan bağımsız bir madde de var: yapay zekâ sistemlerinin sağlayıcıları ve kullanıcıları, personelinin ve sistemi onlar adına işleten kişilerin yapay zekâ okuryazarlığını destekleyecek önlemler almalı.
 
-## Katmanlar cezada da ayrışıyor
+## Katmanlar Cezada da Ayrışıyor
 
 Yasanın ceza maddesi idari para cezalarının üst sınırını ihlalin türüne göre basamaklıyor. Her basamakta sabit tutar ile teşebbüsün bir önceki mali yıldaki dünya çapında yıllık cirosunun belli bir yüzdesinden hangisi yüksekse o uygulanıyor.
 
@@ -92,7 +92,7 @@ Yasaklı uygulamalardaki ciro tavanı, ikinci basamaktakinden 4 puan yüksek.
 ![Çubuk grafik: Ciro tavanı en yüksek yasaklı uygulamalarda: Ciro tavanı: Yasaklı uygulamalar: %7, Şeffaflık dahil yükümlülükler: %3, Makamlara yanlış bilgi: %1.](/grafik/ab-yapay-zeka-yasasi-risk-siniflari/graf-1.svg)
 *İdari para cezası üst sınırı, dünya çapındaki yıllık cironun yüzdesi. Kaynak: European Commission.*
 
-## Takvim: hangi katman ne zaman
+## Takvim: Hangi Katman Ne Zaman
 
 Yasa, Komisyonun sayfasına göre 1 Ağustos 2024'te yürürlüğe girdi ve bazı istisnalarla 2 Ağustos 2026'dan beri uygulanıyor.
 
@@ -103,7 +103,7 @@ Takvimi Dijital Omnibus da etkiledi. Komisyonun sayfasına göre yapay zekâ omn
 - Biyometri, kritik altyapı, eğitim ve istihdam gibi alanlardaki yüksek riskli sistemler: 2 Aralık 2027.
 - Asansör ya da oyuncak gibi ürünlere yerleşik sistemler: 2 Ağustos 2028.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 Katmanlar yasanın ayrı hükümlerinden okunuyor: yasak için yasaklı uygulamalar maddesi, yüksek risk için sınıflandırma maddesi ile Ek I ve Ek III, şeffaflık için şeffaflık maddesi. Asgari risk için yasada ayrı bir kural maddesi yok; Komisyon bu sınıfı yapay zekâ destekli video oyunları ve istenmeyen e-posta süzgeçleri gibi örneklerle anlatıyor.
 

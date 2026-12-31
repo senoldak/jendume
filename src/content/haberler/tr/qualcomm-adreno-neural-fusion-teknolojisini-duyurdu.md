@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Qualcomm Adreno Neural Fusion teknolojisini duyurdu"
+title: "Qualcomm Adreno Neural Fusion Teknolojisini Duyurdu"
 description: "Qualcomm, Android oyunları için geliştirdiği yapay zekâ destekli çözünürlük artırma ve kare oluşturma teknolojisi Adreno Neural Fusion'ı tanıttı."
 category: teknoloji
 date: 2026-10-24T09:51:02.608Z

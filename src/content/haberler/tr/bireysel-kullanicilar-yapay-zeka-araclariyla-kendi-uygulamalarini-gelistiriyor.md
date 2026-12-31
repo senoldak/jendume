@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bireysel kullanıcılar yapay zekâ araçlarıyla kendi uygulamalarını geliştiriyor"
+title: "Bireysel Kullanıcılar Yapay Zekâ Araçlarıyla Kendi Uygulamalarını Geliştiriyor"
 description: "Kullanıcılar artık yapay zekâ yardımıyla kişisel uygulamalar tasarlarken, bu durum telif hakları ve şirket politikalarıyla ilgili yeni tartışmaları beraberinde getiriyor."
 category: perspektif
 date: 2026-10-21T19:50:56.537Z

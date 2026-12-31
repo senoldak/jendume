@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New open-source benchmark tool launched to audit document parsing AI models"
+title: "New Open-Source Benchmark Tool Launched to Audit Document Parsing AI Models"
 description: "Datalab has released an open-source benchmark featuring over 16,000 tests to evaluate AI document parsers objectively."
 category: yapay-zeka
 date: 2026-10-15T00:51:10.349Z

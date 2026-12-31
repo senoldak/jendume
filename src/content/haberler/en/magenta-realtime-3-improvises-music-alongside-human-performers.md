@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Magenta RealTime 3 improvises music alongside human performers"
+title: "Magenta RealTime 3 Improvises Music Alongside Human Performers"
 description: "Google has introduced Magenta RealTime 3, an open-weight model that listens to live audio streams and accompanies musicians in real time."
 category: yapay-zeka
 date: 2026-12-13T21:50:51.136Z

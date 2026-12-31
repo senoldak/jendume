@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zohran Mamdani criticizes federal policies and urges AI resistance"
+title: "Zohran Mamdani Criticizes Federal Policies and Urges AI Resistance"
 description: "New York Mayor Zohran Mamdani criticized the federal government's lack of AI regulation, urging cities to take action and hold tech companies accountable."
 category: dunya
 date: 2026-10-20T03:50:55.572Z

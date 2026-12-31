@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Thomas Nagel yapay zekâ sistemlerinin bilinçli olduğu iddialarını eleştirdi"
+title: "Thomas Nagel Yapay Zekâ Sistemlerinin Bilinçli Olduğu İddialarını Eleştirdi"
 description: "Ünlü filozof Thomas Nagel, büyük dil modellerinin bilinç kazanabileceği yönündeki görüşlerin saçma olduğunu belirterek şirketlerin bilinç taklidi yapmasını eleştirdi."
 category: perspektif
 date: 2026-11-19T03:50:54.087Z

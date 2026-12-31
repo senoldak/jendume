@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, Birleşik Krallık'ta 25 bin gence yapay zekâ eğitimi vermek için fon sağlıyor"
+title: "OpenAI, Birleşik Krallık'ta 25 Bin Gence Yapay Zekâ Eğitimi Vermek İçin Fon Sağlıyor"
 description: "OpenAI, The King's Trust ile iş birliği yaparak eğitim veya istihdam dışındaki gençlere 18 ay boyunca yapay zekâ becerileri kazandırmayı hedefliyor."
 category: ekonomi
 date: 2026-11-16T13:50:53.047Z

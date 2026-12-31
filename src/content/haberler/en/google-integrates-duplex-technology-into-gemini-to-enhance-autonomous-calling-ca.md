@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google integrates Duplex technology into Gemini to enhance autonomous calling capabilities"
+title: "Google Integrates Duplex Technology into Gemini to Enhance Autonomous Calling Capabilities"
 description: "Google has updated its 2018 Duplex technology with the Gemini model, making phone calls significantly more capable and autonomous."
 category: yapay-zeka
 date: 2026-11-21T03:50:51.800Z

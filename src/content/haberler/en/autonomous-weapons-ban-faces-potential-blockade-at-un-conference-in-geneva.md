@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous weapons ban faces potential blockade at UN conference in Geneva"
+title: "Autonomous Weapons Ban Faces Potential Blockade at UN Conference in Geneva"
 description: "A UN conference in Geneva is debating a ban on autonomous weapons, but major military powers are expected to block the initiative."
 category: dunya
 date: 2026-11-20T17:50:53.802Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Qodo integrates organizational context and standards into software development workflows"
+title: "Qodo Integrates Organizational Context and Standards into Software Development Workflows"
 description: "Qodo is enhancing OpenAI's Codex platform by integrating organizational knowledge and coding standards to improve the accuracy of AI-generated code."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

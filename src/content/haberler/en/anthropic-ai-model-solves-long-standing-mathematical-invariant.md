@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic AI model solves long-standing mathematical invariant subspace problem"
+title: "Anthropic AI Model Solves Long-Standing Mathematical Invariant Subspace Problem"
 description: "An internal Anthropic AI model has solved the decades-old \"invariant subspace problem\" in mathematics, providing a counterexample that challenges existing assumptions."
 category: bilim
 date: 2026-12-14T17:50:54.497Z

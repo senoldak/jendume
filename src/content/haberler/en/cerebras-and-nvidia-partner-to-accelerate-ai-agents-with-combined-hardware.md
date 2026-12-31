@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cerebras and Nvidia partner to accelerate AI agents with combined hardware"
+title: "Cerebras and Nvidia Partner to Accelerate AI Agents with Combined Hardware"
 description: "Cerebras and Nvidia announced a multiyear collaboration to combine their AI hardware and disaggregate inference for faster AI agents."
 category: teknoloji
 date: 2026-12-01T13:50:56.124Z

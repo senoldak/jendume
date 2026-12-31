@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepGreen proposes underwater AI data centers threatening endangered whales"
+title: "DeepGreen Proposes Underwater AI Data Centers Threatening Endangered Whales"
 description: "DeepGreen Holdings has proposed 100 million dollars worth of underwater AI data centers off the coasts of Maine and Alaska, sparking serious concerns for endangered whale species."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

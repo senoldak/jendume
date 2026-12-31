@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "iFood, 15 bin kod deposunu yönetmek için yapay zekâ tabanlı platform geliştirdi"
+title: "iFood, 15 Bin Kod Deposunu Yönetmek İçin Yapay Zekâ Tabanlı Platform Geliştirdi"
 description: "Yazılım geliştirme süreçlerini ölçeklendirmek isteyen iFood, 15 binden fazla kod deposundaki rutin görevleri otomatize eden yeni bir altyapı kurdu."
 category: teknoloji
 date: 2026-11-24T19:50:52.484Z

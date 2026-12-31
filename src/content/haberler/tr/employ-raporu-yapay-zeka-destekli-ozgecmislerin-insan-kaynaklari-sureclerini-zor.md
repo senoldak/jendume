@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Employ raporu yapay zekâ destekli özgeçmişlerin insan kaynakları süreçlerini zorlaştırdığını ortaya koydu"
+title: "Employ Raporu Yapay Zekâ Destekli Özgeçmişlerin İnsan Kaynakları Süreçlerini Zorlaştırdığını Ortaya Koydu"
 description: "Yayınlanan Recruiter Nation raporuna göre, yapay zekâ araçlarıyla kusursuz hâle getirilen özgeçmişler işe alım uzmanları için en büyük stres kaynağı hâline geldi."
 category: ekonomi
 date: 2026-10-17T09:50:58.218Z

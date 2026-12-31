@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI introduces temporary account pauses for violent chat fixations"
+title: "OpenAI Introduces Temporary Account Pauses for Violent Chat Fixations"
 description: "OpenAI is rolling out new safety interventions for ChatGPT that include in-chat warnings, ended conversations, and twenty-four-hour account pauses for users fixated on violence."
 category: yapay-zeka
 date: 2026-12-10T21:50:56.718Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI accuses former employee of leaking secret product plans to Apple"
+title: "OpenAI Accuses Former Employee of Leaking Secret Product Plans to Apple"
 description: "OpenAI alleges that a former employee who moved to Apple transferred over 100 confidential files regarding unreleased products and presented them to executives."
 category: teknoloji
 date: 2026-10-15T12:50:59.336Z

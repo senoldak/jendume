@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Netomi launches platform to adapt enterprise websites to each customer in real time"
+title: "Netomi Launches Platform to Adapt Enterprise Websites to Each Customer in Real Time"
 description: "Customer experience startup Netomi Inc. announced the launch of Agentic Digital Experience Studio, a platform built on OpenAI models that lets large enterprises customize their websites and apps for every visitor."
 category: teknoloji
 date: 2026-12-01T15:51:08.780Z

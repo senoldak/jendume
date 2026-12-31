@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ElevenLabs ses teknolojisinin ötesine geçerek kurumsal iş çözümlerine odaklanıyor"
+title: "ElevenLabs Ses Teknolojisinin Ötesine Geçerek Kurumsal İş Çözümlerine Odaklanıyor"
 description: "Ses odaklı yapay zeka şirketi ElevenLabs, kurumsal iş süreçlerini otomatize eden yeni uygulamalar, pazar yeri ve Nvidia ile genişletilmiş ortaklığını duyurdu."
 category: teknoloji
 date: 2026-11-11T19:50:55.149Z

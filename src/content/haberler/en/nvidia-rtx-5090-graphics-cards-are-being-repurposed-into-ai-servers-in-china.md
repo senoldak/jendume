@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia RTX 5090 graphics cards are being repurposed into AI servers in China"
+title: "Nvidia RTX 5090 Graphics Cards Are Being Repurposed into AI Servers in China"
 description: "Industrial facilities in China are reportedly taking apart thousands of high-end Nvidia RTX 5090 graphics cards to repurpose them for AI data center servers."
 category: teknoloji
 date: 2026-10-26T19:51:00.942Z

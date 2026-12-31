@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Scott Wiener enters Congress pushing for federal AI regulation"
+title: "Scott Wiener Enters Congress Pushing for Federal AI Regulation"
 description: "Newly elected US lawmaker Scott Wiener is calling for urgent federal regulation and oversight of advanced artificial intelligence models to prevent loss of control."
 category: dunya
 date: 2026-11-09T17:50:54.175Z

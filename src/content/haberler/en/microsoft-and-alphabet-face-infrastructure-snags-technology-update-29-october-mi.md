@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft and Alphabet face infrastructure snags ~ Technology Update · 29 October, midday"
+title: "Microsoft and Alphabet Face Infrastructure Snags ~ Technology Update · 29 October, Midday"
 description: "Tech giants face supply delays in AI infrastructure build-outs while AssemblyAI launches a new low-latency text-to-speech model for voice agents."
 category: ekonomi
 date: 2026-10-29T15:52:15.776Z

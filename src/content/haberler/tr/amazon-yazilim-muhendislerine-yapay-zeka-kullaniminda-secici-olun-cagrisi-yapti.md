@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon yazılım mühendislerine yapay zekâ kullanımında seçici olun çağrısı yaptı"
+title: "Amazon Yazılım Mühendislerine Yapay Zekâ Kullanımında Seçici Olun Çağrısı Yaptı"
 description: "Amazon, yazılım mühendisleri için yapay zekâ kullanım kılavuzunu yayımlayarak çalışanların token tüketiminde aşırıya kaçmamasını istedi."
 category: teknoloji
 date: 2026-10-27T19:51:01.132Z

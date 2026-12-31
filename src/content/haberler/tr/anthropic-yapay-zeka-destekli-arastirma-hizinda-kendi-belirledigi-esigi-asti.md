@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, yapay zekâ destekli araştırma hızında kendi belirlediği eşiği aştı"
+title: "Anthropic, Yapay Zekâ Destekli Araştırma Hızında Kendi Belirlediği Eşiği Aştı"
 description: "Anthropic, yapay zekâ modellerinin yeni teknolojiler geliştirme sürecini önemli ölçüde hızlandırdığına dair kritik eşiği resmen geçtiğini duyurdu."
 category: yapay-zeka
 date: 2026-11-12T17:50:52.116Z

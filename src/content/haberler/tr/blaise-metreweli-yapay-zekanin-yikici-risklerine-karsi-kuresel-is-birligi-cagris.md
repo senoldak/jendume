@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Blaise Metreweli yapay zekânın yıkıcı risklerine karşı küresel iş birliği çağrısı yaptı"
+title: "Blaise Metreweli Yapay Zekânın Yıkıcı Risklerine Karşı Küresel İş Birliği Çağrısı Yaptı"
 description: "İngiltere istihbarat teşkilatı MI6'nın başı Blaise Metreweli, yapay zekânın çatışma ortamlarını ve bilişsel savaşı nasıl körüklediğine dikkat çekti."
 category: dunya
 date: 2026-12-05T11:50:51.015Z

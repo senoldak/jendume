@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "E-ticarette yapay zekâ deneyimini birleştiren Loops 3,5 milyon dolar yatırım aldı"
+title: "E-Ticarette Yapay Zekâ Deneyimini Birleştiren Loops 3,5 Milyon Dolar Yatırım Aldı"
 description: "E-ticaret sitelerindeki dağınık yapay zekâ araçlarını tek bir çatı altında toplayan Loops Smart AI, tohum yatırım turunda 3,5 milyon dolar topladı."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

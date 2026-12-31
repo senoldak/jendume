@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic to rewrite leaked draft AI safety bill following heavy backlash"
+title: "Anthropic to Rewrite Leaked Draft AI Safety Bill Following Heavy Backlash"
 description: "Anthropic has announced it will revise parts of its leaked draft AI safety bill after facing widespread criticism from safety experts."
 category: dunya
 date: 2026-10-20T15:50:57.745Z

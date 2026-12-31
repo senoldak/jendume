@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Antseed yapay zekâ çıkarım hizmetleri için 5,7 milyon dolar yatırım aldı"
+title: "Antseed Yapay Zekâ Çıkarım Hizmetleri İçin 5,7 Milyon Dolar Yatırım Aldı"
 description: "Merkeziyetsiz bir yapay zekâ ağı kuran Antseed, 5,7 milyon dolarlık yeni yatırımını duyururken, platform üzerinden işlenen veri miktarının 1 trilyon token seviyesini aştığını açıkladı."
 category: ekonomi
 date: 2026-12-01T15:51:08.780Z

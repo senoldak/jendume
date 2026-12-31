@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fortinet yeni servisiyle yapay zeka güvenliğini ağ altyapısına taşıyor"
+title: "Fortinet Yeni Servisiyle Yapay Zeka Güvenliğini Ağ Altyapısına Taşıyor"
 description: "Fortinet, işletmelerin yapay zeka kullanımlarını güvenli hale getirmek için mevcut ateş duvarı altyapısına entegre edilen yeni güvenlik servisini duyurdu."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

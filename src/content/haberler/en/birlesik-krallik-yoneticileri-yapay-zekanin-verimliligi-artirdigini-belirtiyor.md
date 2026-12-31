@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "United Kingdom chief executives credit artificial intelligence with boosting productivity"
+title: "United Kingdom Chief Executives Credit Artificial Intelligence with Boosting Productivity"
 description: "A new study reveals that half of UK CEOs rank AI as a top productivity booster, yet many struggle to track exact costs and returns on investment."
 category: ekonomi
 date: 2026-10-17T09:50:58.218Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mansa yapay zekâ destekli mikro dizi projesiyle eleştirilerin hedefi oldu"
+title: "Mansa Yapay Zekâ Destekli Mikro Dizi Projesiyle Eleştirilerin Hedefi Oldu"
 description: "Mansa platformunun tamamen yapay zekâ ile üretilen ilk dizisi, siyah sanatçıların iş imkânlarını azalttığı gerekçesiyle sosyal medyada tepki çekti."
 category: yapay-zeka
 date: 2026-11-13T11:50:51.330Z

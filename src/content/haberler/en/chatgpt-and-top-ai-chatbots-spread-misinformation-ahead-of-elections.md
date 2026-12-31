@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT and top AI chatbots spread misinformation ahead of elections"
+title: "ChatGPT and Top AI Chatbots Spread Misinformation Ahead of Elections"
 description: "A recent study reveals that major AI models are providing US voters with flawed candidate information and incorrect voting districts."
 category: perspektif
 date: 2026-11-02T17:51:00.306Z

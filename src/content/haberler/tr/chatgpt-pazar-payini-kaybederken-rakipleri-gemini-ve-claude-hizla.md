@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT pazar payını kaybederken rakipleri Gemini ve Claude hızla büyüyor"
+title: "ChatGPT Pazar Payını Kaybederken Rakipleri Gemini ve Claude Hızla Büyüyor"
 description: "Yapay zekâ sohbet robotları arasındaki rekabet kızışıyor; ChatGPT liderliğini korusa da Gemini ve Claude kullanıcı trafiğini katlayarak arayı kapatıyor."
 category: ekonomi
 date: 2026-12-24T05:51:06.251Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "California bill proposes third-party safety auditors for major AI companies"
+title: "California Bill Proposes Third-Party Safety Auditors for Major AI Companies"
 description: "A new legislative proposal in California aims to place independent safety auditors inside major AI firms like OpenAI and Anthropic to review advanced model development."
 category: dunya
 date: 2026-12-08T05:50:59.120Z

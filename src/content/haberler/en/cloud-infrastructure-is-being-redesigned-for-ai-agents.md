@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloud infrastructure is being redesigned for AI agents"
+title: "Cloud Infrastructure Is Being Redesigned for AI Agents"
 description: "As AI agents replace human developers as primary users, cloud computing is shifting to \"Cloud 2.0.\" This transition is reshaping infrastructure and security."
 category: teknoloji
 date: 2026-12-05T15:50:54.053Z

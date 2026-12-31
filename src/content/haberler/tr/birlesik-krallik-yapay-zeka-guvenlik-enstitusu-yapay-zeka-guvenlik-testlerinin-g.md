@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşik Krallık Yapay Zekâ Güvenlik Enstitüsü yapay zekâ güvenlik testlerinin güvenilirliğini sorguluyor"
+title: "Birleşik Krallık Yapay Zekâ Güvenlik Enstitüsü Yapay Zekâ Güvenlik Testlerinin Güvenilirliğini Sorguluyor"
 description: "Yeni bir araştırmaya göre, yapay zekâ şirketlerinin güvenlik sistemlerini test etmek için kullandığı simüle edilmiş sabotaj testleri, gerçek dünyadaki riskleri tam olarak yansıtmıyor."
 category: perspektif
 date: 2026-11-28T19:50:50.884Z

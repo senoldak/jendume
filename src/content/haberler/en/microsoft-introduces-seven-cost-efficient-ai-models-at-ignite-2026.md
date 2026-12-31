@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft introduces seven cost-efficient AI models at Ignite 2026"
+title: "Microsoft Introduces Seven Cost-Efficient AI Models at Ignite 2026"
 description: "Microsoft unveiled seven new AI models focusing on coding, security, and voice technology, alongside its proprietary AI hardware at Ignite 2026."
 category: teknoloji
 date: 2026-11-18T15:50:59.058Z

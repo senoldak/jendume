@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Victorian lawyers embrace AI but client fees largely remain unchanged"
+title: "Victorian Lawyers Embrace AI but Client Fees Largely Remain Unchanged"
 description: "More than half of lawyers in Victoria now use AI in their practice, yet only a quarter have lowered client fees despite efficiency expectations."
 category: teknoloji
 date: 2026-10-30T03:51:42.208Z

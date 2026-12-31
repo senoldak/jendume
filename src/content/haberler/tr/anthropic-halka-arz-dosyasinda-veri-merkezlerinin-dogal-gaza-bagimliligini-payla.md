@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz dosyasında veri merkezlerinin doğal gaza bağımlılığını paylaştı"
+title: "Anthropic Halka Arz Dosyasında Veri Merkezlerinin Doğal Gaza Bağımlılığını Paylaştı"
 description: "Anthropic’in ABD Menkul Kıymetler ve Borsa Komisyonuna sunduğu belgeler, yapay zekâ veri merkezlerinin artan enerji ihtiyacını ve doğal gaza olan bağımlılığını gözler önüne seriyor."
 category: ekonomi
 date: 2026-10-27T05:51:02.005Z

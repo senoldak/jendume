@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "1X insansı robotu NEO evlere teslim edilmeye başlandı"
+title: "1X İnsansı Robotu NEO Evlere Teslim Edilmeye Başlandı"
 description: "1X, geliştirdiği insansı robot NEO'nun ilk teslimatlarını San Francisco'daki sınırlı bir kullanıcı grubuna gerçekleştirdi."
 category: teknoloji
 date: 2026-12-30T13:50:58.856Z

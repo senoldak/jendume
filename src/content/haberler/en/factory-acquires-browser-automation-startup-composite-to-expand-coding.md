@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Factory acquires browser automation startup Composite to expand coding agents"
+title: "Factory Acquires Browser Automation Startup Composite to Expand Coding Agents"
 description: "Enterprise AI coding agent maker Factory has bought browser automation startup Composite to enhance its desktop capabilities."
 category: ekonomi
 date: 2026-12-24T19:50:53.423Z

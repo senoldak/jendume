@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zenzap raises $44M to bring AI-powered messaging to the workplace"
+title: "Zenzap Raises $44M to Bring AI-Powered Messaging to the Workplace"
 description: "Zenzap, an AI-powered messaging startup designed to replace consumer chat apps in the workplace while complying with IT security rules, has secured $44 million in funding."
 category: ekonomi
 date: 2026-10-14T16:51:03.626Z

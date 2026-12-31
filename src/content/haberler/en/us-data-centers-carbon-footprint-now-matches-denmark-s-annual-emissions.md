@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US data centers' carbon footprint now matches Denmark's annual emissions"
+title: "US Data Centers' Carbon Footprint Now Matches Denmark's Annual Emissions"
 description: "A new Harvard-led study reveals the significant environmental cost of energy consumption and carbon emissions from major US data centers."
 category: perspektif
 date: 2026-11-17T07:50:49.574Z

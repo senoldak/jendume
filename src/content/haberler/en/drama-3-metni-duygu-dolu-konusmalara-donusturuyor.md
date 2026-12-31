@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Drama 3 transforms text into emotionally directed speech"
+title: "Drama 3 Transforms Text into Emotionally Directed Speech"
 description: "Fish Audio has released Drama 3, a 35-billion parameter open-weight text-to-speech model capable of following plain-language acting directions for natural voice acting."
 category: teknoloji
 date: 2026-10-15T00:51:10.349Z

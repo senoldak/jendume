@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Müzik platformu Deezer yapay zekâ şarkılarını filtreleme özelliği getiriyor"
+title: "Müzik Platformu Deezer Yapay Zekâ Şarkılarını Filtreleme Özelliği Getiriyor"
 description: "Deezer, kullanıcıların platformdaki yapay zekâ ürünü müziklerden kaçınmasını sağlayacak yeni bir filtreleme düğmesi üzerinde çalışıyor."
 category: teknoloji
 date: 2026-10-14T16:51:03.626Z

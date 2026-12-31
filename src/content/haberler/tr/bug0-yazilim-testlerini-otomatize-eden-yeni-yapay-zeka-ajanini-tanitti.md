@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bug0, yazılım testlerini otomatize eden yeni yapay zekâ ajanını tanıttı"
+title: "Bug0, Yazılım Testlerini Otomatize Eden Yeni Yapay Zekâ Ajanını Tanıttı"
 description: "Linearbytes tarafından geliştirilen Bug0 QA Agent, doğal dildeki talimatları tarayıcı eylemlerine dönüştürerek yazılım test süreçlerini hızlandırıyor."
 category: teknoloji
 date: 2026-10-29T15:52:15.776Z

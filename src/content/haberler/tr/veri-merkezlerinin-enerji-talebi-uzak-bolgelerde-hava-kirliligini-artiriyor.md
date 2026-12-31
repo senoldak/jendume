@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerinin enerji talebi uzak bölgelerde hava kirliliğini artırıyor"
+title: "Veri Merkezlerinin Enerji Talebi Uzak Bölgelerde Hava Kirliliğini Artırıyor"
 description: "Yapay zekâ veri merkezlerinin yoğun elektrik ihtiyacı, tesislerden çok uzaktaki bölgelerde hava kalitesini düşürerek sağlık risklerine yol açıyor."
 category: teknoloji
 date: 2026-11-20T03:50:53.631Z

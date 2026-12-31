@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin'deki yapay zekâ algısı Batı'dan farklı bir yöne evriliyor"
+title: "Çin'deki Yapay Zekâ Algısı Batı'dan Farklı Bir Yöne Evriliyor"
 description: "Batı dünyasında kıyamet senaryoları ve felsefi tartışmalarla ele alınan yapay zekâ, Çin'de günlük hayatın sıradan bir aracı olarak hızla benimseniyor."
 category: perspektif
 date: 2026-11-30T13:50:57.559Z

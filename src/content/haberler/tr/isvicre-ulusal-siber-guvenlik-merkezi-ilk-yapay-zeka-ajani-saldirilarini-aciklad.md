@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İsviçre Ulusal Siber Güvenlik Merkezi ilk yapay zekâ ajanı saldırılarını açıkladı"
+title: "İsviçre Ulusal Siber Güvenlik Merkezi İlk Yapay Zekâ Ajanı Saldırılarını Açıkladı"
 description: "İsviçre'de hayati altyapıları ve şirketleri hedef alan ilk yapay zekâ ajanı siber saldırıları doğrulandı. Yetkililer, otonom ajanların açık tarama ve sızma süreçlerini insanlardan çok daha hızlı gerçekleştirdiğini belirtiyor."
 category: teknoloji
 date: 2026-11-27T11:50:48.597Z

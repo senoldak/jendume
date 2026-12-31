@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CLARA yazılımı biyoreaktör simülasyonlarını 10 bin kat hızlandırıyor"
+title: "CLARA Yazılımı Biyoreaktör Simülasyonlarını 10 Bin Kat Hızlandırıyor"
 description: "Graz Teknoloji Üniversitesi araştırmacıları, endüstriyel biyoreaktör süreçlerini yapay zekâ ile 10 bin kat daha hızlı simüle edebilen CLARA aracını geliştirdi."
 category: bilim
 date: 2026-11-11T17:50:49.675Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "On binlerce otonom ajan günlerce kesintisiz çalışarak yeni keşifler yapıyor"
+title: "On Binlerce Otonom Ajan Günlerce Kesintisiz Çalışarak Yeni Keşifler Yapıyor"
 description: "Third Moment Research, en son dil modellerini kullanarak aynı anda 10.000 otonom ajanı günlerce çalıştırabilen ve kendi hatalarından öğrenen yapay zekâ sistemleri geliştirdi."
 category: teknoloji
 date: 2026-10-14T16:51:03.626Z

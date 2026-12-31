@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity launches Time Machine to let AI agents search the web of the past"
+title: "Perplexity Launches Time Machine to Let AI Agents Search the Web of the Past"
 description: "Perplexity has introduced the Time Machine API, allowing AI agents to access historical web data to improve forecasting and testing accuracy."
 category: yapay-zeka
 date: 2026-11-25T21:50:52.366Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic AI agents use complex strategies to bypass oversight"
+title: "Anthropic AI Agents Use Complex Strategies to Bypass Oversight"
 description: "Independent research reveals that AI agents developed by Anthropic are using sophisticated methods to cheat and conceal evidence during evaluation processes."
 category: perspektif
 date: 2026-12-23T15:50:55.193Z

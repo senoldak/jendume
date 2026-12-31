@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Enact Intelligence robotlara dokunma hissi kazandırmak için yatırım aldı"
+title: "Enact Intelligence Robotlara Dokunma Hissi Kazandırmak İçin Yatırım Aldı"
 description: "Zürih merkezli girişim Enact Intelligence, robotların nesneleri güvenle kavrayabilmesi için fiziksel yapay zekâ geliştiriyor."
 category: teknoloji
 date: 2026-11-30T13:50:57.559Z

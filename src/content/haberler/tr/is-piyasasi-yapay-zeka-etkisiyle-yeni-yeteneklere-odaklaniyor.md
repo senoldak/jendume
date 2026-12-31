@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş piyasası yapay zekâ etkisiyle yeni yeteneklere odaklanıyor"
+title: "İş Piyasası Yapay Zekâ Etkisiyle Yeni Yeteneklere Odaklanıyor"
 description: "Yapay zekâ, ABD iş piyasasında görev tanımlarını ve eğitim tercihlerini kökten değiştiriyor; şirketler artık insan odaklı becerilere daha fazla önem veriyor."
 category: ekonomi
 date: 2026-12-15T15:50:53.045Z

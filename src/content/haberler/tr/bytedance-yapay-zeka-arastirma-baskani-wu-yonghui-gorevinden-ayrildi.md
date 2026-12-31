@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ByteDance yapay zekâ araştırma başkanı Wu Yonghui görevinden ayrıldı"
+title: "ByteDance Yapay Zekâ Araştırma Başkanı Wu Yonghui Görevinden Ayrıldı"
 description: "ByteDance bünyesindeki yapay zekâ modellerinin lideri Wu Yonghui, CEO Liang Rubo'nun bölümün yönetimini doğrudan devralmasından kısa süre sonra görevinden ayrıldı."
 category: ekonomi
 date: 2026-12-25T17:50:58.351Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Endonezya'nın yapay zekâ telif yasası teknoloji devlerini karşı karşıya getirdi"
+title: "Endonezya'nın Yapay Zekâ Telif Yasası Teknoloji Devlerini Karşı Karşıya Getirdi"
 description: "Endonezya'da görüşülen yeni telif hakkı tasarısı, dijital platformların haber içerikleri ve yapay zekâ kullanımı için yayıncılara ödeme yapmasını zorunlu kılmayı hedefliyor."
 category: dunya
 date: 2026-11-11T15:50:50.732Z

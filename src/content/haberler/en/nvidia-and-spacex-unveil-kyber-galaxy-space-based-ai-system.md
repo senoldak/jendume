@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia and SpaceX unveil Kyber Galaxy space-based AI system"
+title: "Nvidia and SpaceX Unveil Kyber Galaxy Space-Based AI System"
 description: "Nvidia and SpaceX unveiled Kyber Galaxy, a space-ready AI system featuring 72 Rubin GPUs, slated to launch on solar-powered satellites."
 category: teknoloji
 date: 2026-12-01T13:50:56.124Z

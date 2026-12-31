@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NextDC vows to keep future data centers away from residential areas"
+title: "NextDC Vows to Keep Future Data Centers Away from Residential Areas"
 description: "Following community backlash and share price turbulence in Melbourne, NextDC announced it will no longer pursue new data center developments near homes."
 category: teknoloji
 date: 2026-11-20T05:50:51.530Z

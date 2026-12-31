@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta FAIR araştırmacıları yapay zekâ ajanlarının kendi hafızalarını optimize etmesini sağladı"
+title: "Meta FAIR Araştırmacıları Yapay Zekâ Ajanlarının Kendi Hafızalarını Optimize Etmesini Sağladı"
 description: "Yapay zekâ ajanları, artık insan müdahalesine ihtiyaç duymadan kendi hafıza yönergelerini oluşturabiliyor ve bu becerileri kendi sistemlerine entegre edebiliyor."
 category: yapay-zeka
 date: 2026-11-19T21:51:00.183Z

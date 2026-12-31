@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Richard Sutton warns that raw compute alone is not enough for LLM scaling"
+title: "Richard Sutton Warns That Raw Compute Alone Is Not Enough for LLM Scaling"
 description: "Turing Award winner Richard Sutton argues that raw compute is insufficient for true intelligence, sparking a major debate among AI researchers and industry leaders."
 category: perspektif
 date: 2026-11-08T11:50:50.079Z

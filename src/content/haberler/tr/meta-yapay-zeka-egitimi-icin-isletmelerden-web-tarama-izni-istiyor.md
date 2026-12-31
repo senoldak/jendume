@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yapay zekâ eğitimi için işletmelerden web tarama izni istiyor"
+title: "Meta Yapay Zekâ Eğitimi İçin İşletmelerden Web Tarama İzni İstiyor"
 description: "Meta, işletmelere kendi ekosisteminde kalmak ya da web içeriklerinin yapay zekâ eğitimi için taranmasına izin vermek arasında seçim sunuyor."
 category: ekonomi
 date: 2026-10-17T17:50:57.078Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Raporlara göre Meta yapay zekâ planlarında temkinli adımlar atıyor"
+title: "Raporlara Göre Meta Yapay Zekâ Planlarında Temkinli Adımlar Atıyor"
 description: "Şirketler, çalışanların yapay zekâ araçlarını verimsiz ve hatalı içerikler üretmek için kullandığını fark ederek bütçelerini düşürmeye başladığı bildiriliyor."
 category: ekonomi
 date: 2026-10-18T11:50:54.743Z

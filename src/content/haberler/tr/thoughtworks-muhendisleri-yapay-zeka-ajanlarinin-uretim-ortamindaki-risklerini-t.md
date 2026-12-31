@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ThoughtWorks mühendisleri yapay zekâ ajanlarının üretim ortamındaki risklerini tartıştı"
+title: "ThoughtWorks Mühendisleri Yapay Zekâ Ajanlarının Üretim Ortamındaki Risklerini Tartıştı"
 description: "Bir etkinlikte bir araya gelen uzmanlar, otonom yazılım ajanlarının gizli hatalarını, veri sızıntılarını ve kod inceleme tıkanıklıklarını ele aldı."
 category: teknoloji
 date: 2026-10-16T23:20:56.430Z

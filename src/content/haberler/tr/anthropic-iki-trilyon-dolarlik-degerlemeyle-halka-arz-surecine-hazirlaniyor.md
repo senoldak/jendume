@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic iki trilyon dolarlık değerlemeyle halka arz sürecine hazırlanıyor"
+title: "Anthropic İki Trilyon Dolarlık Değerlemeyle Halka Arz Sürecine Hazırlanıyor"
 description: "Yapay zekâ şirketi Anthropic, iki trilyon dolara varan değerlemeyle halka arz edilmeye hazırlanırken, ürünlerinin insanlık için felaket riskleri barındırabileceğini halka arz izahnamesinde açıkça belirtti."
 category: ekonomi
 date: 2026-10-27T19:51:01.132Z

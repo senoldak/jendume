@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Linq raises $90 million to equip AI assistants with phone and computer capabilities"
+title: "Linq Raises $90 Million to Equip AI Assistants with Phone and Computer Capabilities"
 description: "Linq has secured new funding to build the infrastructure that allows AI assistants to perform real-world tasks like making calls and using websites."
 category: teknoloji
 date: 2026-11-20T15:51:01.496Z

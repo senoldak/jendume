@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Instinct doğrudan otel rezervasyonu yapabilen yapay zekâ ajanını kullanıma sundu"
+title: "Instinct Doğrudan Otel Rezervasyonu Yapabilen Yapay Zekâ Ajanını Kullanıma Sundu"
 description: "Instinct, Booking.com ve Expedia ile kurduğu ortaklık sayesinde kullanıcılarının uygulama içinden doğrudan otel rezervasyonu yapmasını sağlıyor."
 category: yapay-zeka
 date: 2026-12-14T19:50:54.959Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta Muse assistant causes chaos in restaurant bookings"
+title: "Meta Muse Assistant Causes Chaos in Restaurant Bookings"
 description: "Meta's new AI assistant Muse is disrupting restaurant reservation systems in the UK, causing frustration for business owners."
 category: yapay-zeka
 date: 2026-11-28T09:50:53.725Z

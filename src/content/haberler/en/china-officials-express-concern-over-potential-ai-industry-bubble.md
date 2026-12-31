@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China officials express concern over potential AI industry bubble burst"
+title: "China Officials Express Concern over Potential AI Industry Bubble Burst"
 description: "Chinese officials fear that a potential economic collapse in the US-based AI sector could severely disrupt the country's manufacturing and export capabilities."
 category: ekonomi
 date: 2026-12-14T19:50:54.959Z

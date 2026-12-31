@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Wolof dili için geliştirilen yeni yapay zekâ modelleri erişime açıldı"
+title: "Wolof Dili İçin Geliştirilen Yeni Yapay Zekâ Modelleri Erişime Açıldı"
 description: "Batı Afrika'da 16 milyon kişi tarafından konuşulan Wolof dili için geliştirilen beş yeni yapay zekâ modeli, ticari olmayan kullanımlar için ücretsiz olarak yayımlandı."
 category: yapay-zeka
 date: 2026-11-19T21:51:00.183Z

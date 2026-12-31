@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Netflix is testing an AI-powered Discover tab for its television app"
+title: "Netflix Is Testing an AI-Powered Discover Tab for Its Television App"
 description: "Netflix is testing a new AI-driven Discover tab on its TV app to help users find shows and movies faster."
 category: teknoloji
 date: 2026-11-03T21:50:55.215Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oura, sağlık hizmetlerini yapay zekâ ile birleştirmek için Counsel Health'i satın alıyor"
+title: "Oura, Sağlık Hizmetlerini Yapay Zekâ ile Birleştirmek İçin Counsel Health'i Satın Alıyor"
 description: "Giyilebilir teknoloji şirketi Oura, tıbbi yapay zekâ girişimi Counsel Health'i 625 milyon dolara bünyesine katarak kullanıcılarına doğrudan doktor erişimi sunmayı hedefliyor."
 category: teknoloji
 date: 2026-11-10T17:50:51.161Z

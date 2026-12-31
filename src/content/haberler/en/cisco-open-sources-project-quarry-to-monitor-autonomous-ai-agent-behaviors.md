@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cisco open-sources Project Quarry to monitor autonomous AI agent behaviors"
+title: "Cisco Open-Sources Project Quarry to Monitor Autonomous AI Agent Behaviors"
 description: "Cisco has released Project Quarry, an open-source engine designed to detect malicious AI agent activities and prevent data breaches in real-time."
 category: teknoloji
 date: 2026-10-28T13:51:34.689Z

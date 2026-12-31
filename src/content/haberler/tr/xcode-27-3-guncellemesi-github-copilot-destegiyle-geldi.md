@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Xcode 27.3 güncellemesi GitHub Copilot desteğiyle geldi"
+title: "Xcode 27.3 Güncellemesi GitHub Copilot Desteğiyle Geldi"
 description: "Apple, geliştiricilerin kodlama asistanına GitHub Copilot entegrasyonunu ekleyerek yapay zekâ araçlarının yeteneklerini genişletti."
 category: teknoloji
 date: 2026-12-15T05:51:01.236Z

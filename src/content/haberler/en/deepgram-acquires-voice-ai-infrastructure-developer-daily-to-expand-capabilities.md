@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Deepgram acquires voice AI infrastructure developer Daily to expand capabilities"
+title: "Deepgram Acquires Voice AI Infrastructure Developer Daily to Expand Capabilities"
 description: "Deepgram has acquired Daily, the developer behind the open-source voice agent framework Pipecat, to strengthen its real-time voice AI infrastructure."
 category: yapay-zeka
 date: 2026-10-29T13:51:56.560Z

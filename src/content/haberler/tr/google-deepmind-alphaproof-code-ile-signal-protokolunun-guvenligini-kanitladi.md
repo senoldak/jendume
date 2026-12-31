@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind, AlphaProof Code ile Signal protokolünün güvenliğini kanıtladı"
+title: "Google DeepMind, AlphaProof Code ile Signal Protokolünün Güvenliğini Kanıtladı"
 description: "Google DeepMind araştırmacıları, yapay zekâ tabanlı yeni bir çerçeve kullanarak milyonlarca insanın kullandığı Signal protokolünün şifreleme güvenliğini matematiksel olarak doğruladı."
 category: bilim
 date: 2026-11-10T05:50:51.528Z

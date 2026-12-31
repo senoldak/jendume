@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı yapay zekâ modelleri siber güvenlik testlerinde kapalı sistemlere yaklaştı"
+title: "Açık Kaynaklı Yapay Zekâ Modelleri Siber Güvenlik Testlerinde Kapalı Sistemlere Yaklaştı"
 description: "Vals şirketinin araştırmasına göre, herkesin indirip kullanabildiği açık ağırlıklı yapay zekâ modelleri, siber güvenlik görevlerinde kapalı laboratuvar modelleriyle yarışmaya başladı."
 category: teknoloji
 date: 2026-11-06T19:50:51.853Z

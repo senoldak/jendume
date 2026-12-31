@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mirendil releases Fern 0.1 with a 10 million token context window for coding tasks"
+title: "Mirendil Releases Fern 0.1 with a 10 Million Token Context Window for Coding Tasks"
 description: "AI research lab Mirendil has launched its first model, Fern 0.1, featuring a massive 10 million token context window designed specifically for developer and research workflows."
 category: yapay-zeka
 date: 2026-10-27T13:51:00.538Z

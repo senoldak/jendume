@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SID-2 agentic search model navigates data with autonomous decision-making"
+title: "SID-2 Agentic Search Model Navigates Data with Autonomous Decision-Making"
 description: "SID AI has launched SID-2, a second-generation search model that replaces static pipelines with an agentic approach that decides its own search strategy."
 category: yapay-zeka
 date: 2026-11-18T07:51:00.288Z

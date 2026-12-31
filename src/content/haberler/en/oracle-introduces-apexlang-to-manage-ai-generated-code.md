@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle introduces APEXlang to manage AI-generated code"
+title: "Oracle Introduces APEXlang to Manage AI-Generated Code"
 description: "Oracle has unveiled APEXlang, a high-abstraction application definition language designed to make AI-generated code easier to manage and maintain."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

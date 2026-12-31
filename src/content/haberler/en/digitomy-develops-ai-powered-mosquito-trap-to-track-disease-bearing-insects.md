@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Digitomy develops AI-powered mosquito trap to track disease-bearing insects"
+title: "Digitomy Develops AI-Powered Mosquito Trap to Track Disease-Bearing Insects"
 description: "Researchers at the University of South Florida have created an AI-powered smart mosquito trap that achieves over 98% accuracy in identifying mosquito species during laboratory testing."
 category: bilim
 date: 2026-10-26T15:51:37.096Z

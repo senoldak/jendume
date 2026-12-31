@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind, RSA-1024 şifreleme açığını 1600 kat daha hızlı tespit etti"
+title: "Google DeepMind, RSA-1024 Şifreleme Açığını 1600 Kat Daha Hızlı Tespit Etti"
 description: "Google DeepMind tarafından geliştirilen yapay zekâ ajanları, eski RSA-1024 şifreleme standardındaki zayıflıkları önceki yöntemlerden 1600 kat daha hızlı ortaya çıkardı."
 category: bilim
 date: 2026-11-08T15:50:52.205Z

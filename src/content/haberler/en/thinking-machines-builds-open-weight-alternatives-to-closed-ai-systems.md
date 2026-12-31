@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Thinking Machines builds open-weight alternatives to closed AI systems"
+title: "Thinking Machines Builds Open-Weight Alternatives to Closed AI Systems"
 description: "Founded by former OpenAI CTO Mira Murati, Thinking Machines aims for a decentralized future with open-weight models as an alternative to closed systems."
 category: yapay-zeka
 date: 2026-12-16T11:50:53.675Z

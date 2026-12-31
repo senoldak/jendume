@@ -5,7 +5,7 @@ lang: tr
 esId: "what-a-token-is-the-same-text-token-count-varies-by-language"
 kjede: {"runder":{"ceviri":1},"kontrollert":292,"hentet":0}
 uretim: yazi-isleri
-title: "Token nedir: aynı metnin token sayısı dile göre değişiyor"
+title: "Token Nedir: Aynı Metnin Token Sayısı Dile Göre Değişiyor"
 description: "Türkçe metin, ChatGPT ve GPT-4 için kullanılan parçalayıcıda İngilizcesinin 1,91 katı token tutuyor; çok dilli XLM-RoBERTa'da oran 1,04'e iniyor."
 category: yapay-zeka
 why_matters: "Dil modelleri harfleri ya da kelimeleri değil, token dizilerini işliyor. Aynı içeriğin kaç token tuttuğu, metnin diline olduğu kadar parçalayıcının nasıl kurulduğuna da bağlı."
@@ -18,7 +18,7 @@ key_points:
 
 Token, bir dil modelinin metni işlerken kullandığı parçadır: bazen bütün bir kelime, bazen bir ek, bazen tek bir harf. Aynı metnin kaç token tuttuğu dile göre değişiyor. Oxford Üniversitesi araştırmacılarının 2023 yılında NeurIPS konferansında yayımlanan hakemli bildirisine göre Türkçe metin, ChatGPT ve GPT-4 için kullanılan parçalayıcıda İngilizcesinin 1,91 katı token tutuyor. Çok dilli XLM-RoBERTa modelinin parçalayıcısında ise oran 1,04, yani iki dil neredeyse eşit.
 
-## Metin nasıl token oluyor?
+## Metin Nasıl Token Oluyor?
 
 Büyük dil modeli, metin işleyen ve üreten bir yapay zekâ modelidir. Token, metnin bu modele nasıl girdiğiyle ilgili; [dil modelinde büyüklük, veri ve kayıp](/tr/haber/olcekleme-yasalari-nedir/) ise ayrı bir yazının konusu. Model bir cümleyi harf ya da kelime olarak görmez. Oxford ekibinin tanımıyla önce parçalama (tokenization) yapılır: metin, önceden belirlenmiş sonlu bir sözlükten seçilen token'lara bölünür; modelin işlediği şey, bu token'ların karşılığı olan tam sayılardır.
 
@@ -26,7 +26,7 @@ Sözlük çoğu zaman elle yazılmaz, metinden öğrenilir. Edinburgh Üniversit
 
 Neyin token sayılacağı ise bir tasarım tercihi. Washington Üniversitesi, Carnegie Mellon Üniversitesi ve Allen Yapay Zekâ Enstitüsü araştırmacıları, 2023 yılındaki EMNLP bildirilerinde token'ın herkesçe kabul edilmiş tek bir tanımı olmadığını, kararı modeli geliştirenlerin verdiğini yazıyor.
 
-## Oran dile ve parçalayıcıya göre ne kadar değişiyor?
+## Oran Dile ve Parçalayıcıya Göre Ne Kadar Değişiyor?
 
 Oxford ekibi karşılaştırmayı, Wikipedia'dan alınan aynı cümlelerin çok sayıda dildeki insan çevirilerinden oluşan FLORES adlı derlemle yaptı. Her dildeki token sayısı İngilizcedekine bölünüyor; yazarların token primi dediği bu oran 1 ise iki dil eşit, 2 ise öteki dil iki kat token tutuyor demektir.
 
@@ -46,13 +46,13 @@ Fark Türkçeye özgü değil: Almanca, cl100k_base'de İngilizceden %58 fazla t
 
 XLM-RoBERTa'ya geçildiğinde bu dillerin hepsi 1'e yaklaşıyor, Hintçe bile 1,25'e iniyor. Ama her dil 1'e bu kadar yaklaşmıyor: Şan dilinde oran cl100k_base'de 15,05, XLM-RoBERTa'da hâlâ 4,43.
 
-## Neden aynı cümle farklı sayıda token tutuyor?
+## Neden Aynı Cümle Farklı Sayıda Token Tutuyor?
 
 EMNLP bildirisinin yazarları iki etken sayıyor: dilin, modelin ön eğitim verisindeki payı ve dilin kendi özellikleriyle yazı sistemi. Ekip, aynı bilgiyi aktarmak için bazı dillerde ötekilerin 5 katı token gerektiğini bildiriyor.
 
 Türkçede iki etken birleşiyor. Hasan Kalyoncu Üniversitesi araştırmacılarının 19 Aralık 2026 tarihli ön baskısı (hakem değerlendirmesinden geçmemiş makale), Türkçe gibi eklemeli dillerde tek bir kökün uzun yapım ve çekim eki zincirleri alabildiğini belirtiyor. Potsdam Üniversitesi'nden 12 Ekim 2026 tarihli bir ön baskı da eğitim verisine işaret ediyor: buna göre çok dilli modellerin parçalayıcıları, kaynağı bol birkaç dilin baskın olduğu veriyle eğitiliyor, Türk dillerindeki uzun kelimeler de bu yüzden sık sık çok sayıda parçaya bölünüyor.
 
-## Bir sözcük, beş ayrı bölünme
+## Bir Sözcük, Beş Ayrı Bölünme
 
 Hasan Kalyoncu Üniversitesi ekibi, Türkçe için sıklık ve biçimbilgisi kurallarını birleştiren AFM adlı bir yöntem öneriyor ve onu başka yöntemlerle karşılaştırıyor. “Küreselleşebileceklerimizden” sözcüğü ön baskıda şöyle bölünüyor:
 
@@ -80,7 +80,7 @@ Ekip yöntemleri haber metinlerini konularına göre sınıflandırarak da dened
 
 Farklar küçük: AFM ile TurkishTokenizer arasındaki 0,54 puan, sınama kümesinde yaklaşık dört belgeye karşılık geliyor ve ön baskı anlamlılık testi vermiyor. Yazarlar, kazanımın büyük dil modellerine taşınıp taşınmadığının sınanmadığını da belirtiyor.
 
-## Token primi ile kelime başına token aynı şey değil
+## Token Primi ile Kelime Başına Token Aynı Şey Değil
 
 Son tabloda yöntemleri sıralamak için kullanılan ölçü, Oxford bildirisindekinden farklı. Token primi aynı cümlelerin iki dildeki toplamını karşılaştırır; kelime başına token ise bir kelimenin ortalama kaç parçaya ayrıldığını sayar.
 
@@ -88,7 +88,7 @@ Potsdam Üniversitesi'nden çıkan ön baskı bu ikinci ölçüyü küçük bir 
 
 Token primi hesaplanan cl100k_base için başka bir kaynakta farklı bir değer de var. İstanbul Teknik Üniversitesi'nden 2026 yılına ait bir ön baskı, bu parçalayıcıda Türkçe için 2,16 değerini veriyor; ölçüyü karakter başına göreli maliyet diye tanımlıyor ve tabloda hangi metnin kullanıldığını yazmıyor. Buradaki karşılaştırmalar, tanımı ve metni açık olan hakemli bildirideki 1,91'e dayanıyor.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 Oranlar, belirli bir çeviri derleminde belirli parçalayıcıların kaç token ürettiğini gösteriyor. Oxford ekibi, derlemde İngilizce merkezli çok sayıda kişi ve kurum adı bulunduğunu, bunun sonuçları İngilizce lehine kaydırabileceğini yazıyor. EMNLP bildirisi de çeviri metinlerin o dilde yazılmış özgün metinlerden birçok bakımdan ayrılabildiğini hatırlatıyor. Bu nedenle bir Türkçe e-postanın ya da romanın oranı farklı çıkabilir.
 

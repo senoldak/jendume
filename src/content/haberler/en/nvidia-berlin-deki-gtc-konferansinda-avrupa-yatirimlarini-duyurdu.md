@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA announces major investments at GTC Berlin conference"
+title: "NVIDIA Announces Major Investments at GTC Berlin Conference"
 description: "NVIDIA CEO Jensen Huang delivered a keynote at GTC Berlin, detailing the company's substantial investments and partnerships within the European AI ecosystem."
 category: teknoloji
 date: 2026-10-21T09:50:57.022Z

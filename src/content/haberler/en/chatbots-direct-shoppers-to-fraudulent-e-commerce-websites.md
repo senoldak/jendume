@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chatbots direct shoppers to fraudulent e-commerce websites"
+title: "Chatbots Direct Shoppers to Fraudulent E-Commerce Websites"
 description: "Popular artificial intelligence assistants sometimes guide deal-seeking shoppers toward scam websites, exposing users to payment theft and counterfeit goods."
 category: perspektif
 date: 2026-12-19T11:50:58.405Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anything ve Lindy gibi girişimler yapay zekâ iş arkadaşları dönemini başlattı"
+title: "Anything ve Lindy Gibi Girişimler Yapay Zekâ İş Arkadaşları Dönemini Başlattı"
 description: "Şirketler, rutin ofis işlerinden yönetici asistanlığına kadar pek çok görevi otonom yapay zekâ ajanlarına devrederek insan çalışan sayısını azaltıyor."
 category: ekonomi
 date: 2026-10-29T15:52:15.776Z

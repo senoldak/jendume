@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elon Musk uzaydaki veri merkezleri fikrini cazip buluyor"
+title: "Elon Musk Uzaydaki Veri Merkezleri Fikrini Cazip Buluyor"
 description: "ABD seçimlerinin ardından Teksas'taki yapay zekâ veri merkezi projelerinin risk altına girmesi, Elon Musk'ın uzay tabanlı veri merkezi fikirlerini yeniden gündeme getirdi."
 category: ekonomi
 date: 2026-11-04T09:52:44.183Z

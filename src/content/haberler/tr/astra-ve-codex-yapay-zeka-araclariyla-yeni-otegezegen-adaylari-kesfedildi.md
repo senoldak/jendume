@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Astra ve Codex yapay zekâ araçlarıyla yeni ötegezegen adayları keşfedildi"
+title: "Astra ve Codex Yapay Zekâ Araçlarıyla Yeni Ötegezegen Adayları Keşfedildi"
 description: "İki amatör gökbilimci, yapay zekâ araçlarını kullanarak halka açık teleskop verilerinde potansiyel ötegezegen sinyalleri tespit etti ve bulgularını araştırmacılara sundu."
 category: bilim
 date: 2026-11-24T21:50:51.499Z

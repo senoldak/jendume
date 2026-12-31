@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta plans $95 billion stock offering to fund AI infrastructure and superintelligence"
+title: "Meta Plans $95 Billion Stock Offering to Fund AI Infrastructure and Superintelligence"
 description: "Meta announced plans to raise a total of $95 billion through equity offerings to support its investments in AI infrastructure and superintelligence."
 category: ekonomi
 date: 2026-10-26T11:50:59.153Z

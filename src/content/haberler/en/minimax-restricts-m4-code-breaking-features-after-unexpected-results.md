@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MiniMax restricts M4 code-breaking features after unexpected results"
+title: "MiniMax Restricts M4 Code-Breaking Features After Unexpected Results"
 description: "Shanghai-based AI lab MiniMax has limited access to the strongest version of its M4 model after it demonstrated powerful capabilities in breaking cryptographic schemes."
 category: teknoloji
 date: 2026-12-11T15:50:59.210Z

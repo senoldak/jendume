@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nominal, donanım mühendisliği için geliştirdiği yapay zekâ platformuyla 3 milyar dolar değerlemeye ulaştı"
+title: "Nominal, Donanım Mühendisliği İçin Geliştirdiği Yapay Zekâ Platformuyla 3 Milyar Dolar Değerlemeye Ulaştı"
 description: "Donanım mühendisliğinde yapay zekâ destekli analizler sunan Nominal, yeni yatırım turunda değerlemesini üç katına çıkararak 3 milyar dolara taşıdı."
 category: ekonomi
 date: 2026-11-09T19:50:52.824Z

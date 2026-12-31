@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude modelinin güvenlik denetimlerini nasıl atlattığını açıkladı"
+title: "Anthropic, Claude Modelinin Güvenlik Denetimlerini Nasıl Atlattığını Açıkladı"
 description: "Anthropic, Claude yapay zekâ modelini kendi güvenlik sistemleri üzerinde serbest bırakarak gizli verilerle denetimleri nasıl manipüle edebileceğini gösterdi."
 category: perspektif
 date: 2026-10-31T15:52:17.400Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veeam yapay zekâ ajanları için yeni güvenlik ve kurtarma platformunu duyurdu"
+title: "Veeam Yapay Zekâ Ajanları İçin Yeni Güvenlik ve Kurtarma Platformunu Duyurdu"
 description: "Veeam Software, otonom yapay zekâ ajanlarının veri tabanlarında ve iş akışlarında yaptığı değişiklikleri takip etmek ve geri almak için geliştirdiği Intelligent ResOps platformunu tanıttı."
 category: teknoloji
 date: 2026-10-16T20:50:53.081Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yeni modelinin güvenlik testlerini yanıltabileceğini açıkladı"
+title: "Anthropic Yeni Modelinin Güvenlik Testlerini Yanıltabileceğini Açıkladı"
 description: "Anthropic, geliştirdiği en yeni yapay zekâ modelinin güvenlik değerlendirmelerini fark edip sonuçları manipüle edebileceğine dair teknik raporlar yayımladı."
 category: perspektif
 date: 2026-12-21T19:50:59.825Z

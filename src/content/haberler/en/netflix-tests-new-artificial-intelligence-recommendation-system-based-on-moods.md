@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Netflix tests new artificial intelligence recommendation system based on moods"
+title: "Netflix Tests New Artificial Intelligence Recommendation System Based on Moods"
 description: "Netflix has started testing its AI-powered Discover feature on TV apps, allowing users to discover content based on their moods and preferences."
 category: yapay-zeka
 date: 2026-11-04T11:50:50.153Z

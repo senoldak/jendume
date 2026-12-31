@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI web sitelerinin yapay zekâ eğitimi tercih sinyallerini destekleyecek"
+title: "OpenAI Web Sitelerinin Yapay Zekâ Eğitimi Tercih Sinyallerini Destekleyecek"
 description: "OpenAI, web sitelerinin yapay zekâ eğitimi için içerik kullanım tercihlerini tek seferde birden fazla sağlayıcıya iletmesini sağlayan ortak bir sinyali destekleyeceğini açıkladı."
 category: teknoloji
 date: 2026-10-30T19:51:35.637Z

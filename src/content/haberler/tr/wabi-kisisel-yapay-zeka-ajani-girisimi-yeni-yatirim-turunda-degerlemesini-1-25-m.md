@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Wabi kişisel yapay zekâ ajanı girişimi yeni yatırım turunda değerlemesini 1,25 milyar dolara çıkardı"
+title: "Wabi Kişisel Yapay Zekâ Ajanı Girişimi Yeni Yatırım Turunda Değerlemesini 1,25 Milyar Dolara Çıkardı"
 description: "Replika kurucusu Eugenia Kuyda tarafından hayata geçirilen Wabi, kişisel yapay zekâ ajanı vizyonuyla 55 milyon dolar yatırım aldı."
 category: ekonomi
 date: 2026-10-29T15:52:15.776Z

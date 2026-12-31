@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Putin warns against foreign AI dependence and urges local models"
+title: "Putin Warns Against Foreign AI Dependence and Urges Local Models"
 description: "Speaking at the AI Journey 2026 conference in Moscow, officials highlighted the risks of foreign technology dependence and proposed updating national AI strategies."
 category: dunya
 date: 2026-11-26T19:50:52.846Z

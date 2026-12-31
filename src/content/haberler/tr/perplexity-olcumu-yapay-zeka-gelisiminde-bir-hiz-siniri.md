@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity ölçümü yapay zekâ gelişiminde bir hız sınırı olarak kullanılıyor"
+title: "Perplexity Ölçümü Yapay Zekâ Gelişiminde Bir Hız Sınırı Olarak Kullanılıyor"
 description: "Yapay zekâ şirketleri, modellerin gelişim hızını denetlemek ve güvenliği sağlamak için 'perplexity' adlı bir ölçüm yöntemini tartışıyor."
 category: yapay-zeka
 date: 2026-12-21T17:50:58.881Z

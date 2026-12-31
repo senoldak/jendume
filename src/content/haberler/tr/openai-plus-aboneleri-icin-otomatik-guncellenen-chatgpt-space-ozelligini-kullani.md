@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, Plus aboneleri için otomatik güncellenen ChatGPT Space özelliğini kullanıma sundu"
+title: "OpenAI, Plus Aboneleri İçin Otomatik Güncellenen ChatGPT Space Özelliğini Kullanıma Sundu"
 description: "OpenAI, kullanıcıların Gmail ve Slack gibi uygulamalardan gelen verilerle otomatik olarak güncellenen belgeler, sunumlar ve tablolar oluşturmasını sağlayan ChatGPT Space'i Plus abonelerine sunuyor."
 category: yapay-zeka
 date: 2026-11-21T05:50:53.152Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Star Wars animatronics now interact with guests using generative AI"
+title: "Star Wars Animatronics Now Interact with Guests Using Generative AI"
 description: "Disney has developed autonomous Star Wars characters that use Amazon Web Services to perceive their surroundings and react to guests in real time."
 category: yapay-zeka
 date: 2026-11-18T15:50:59.058Z

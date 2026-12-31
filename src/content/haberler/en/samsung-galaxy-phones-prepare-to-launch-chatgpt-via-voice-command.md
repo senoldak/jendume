@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Samsung Galaxy phones prepare to launch ChatGPT via voice command"
+title: "Samsung Galaxy Phones Prepare to Launch ChatGPT via Voice Command"
 description: "OpenAI is developing a new feature that allows users to trigger ChatGPT on Samsung devices via voice command without opening the app."
 category: teknoloji
 date: 2026-12-21T15:51:01.417Z

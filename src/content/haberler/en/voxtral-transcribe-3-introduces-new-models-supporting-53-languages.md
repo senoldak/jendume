@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Voxtral Transcribe 3 introduces new models supporting 53 languages"
+title: "Voxtral Transcribe 3 Introduces New Models Supporting 53 Languages"
 description: "The new speech recognition models Voxtral Transcribe 3 and its Mini variant offer advanced accuracy and cost-efficiency across 53 languages."
 category: yapay-zeka
 date: 2026-12-01T15:51:08.780Z

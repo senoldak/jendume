@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PJM Interconnection warns of rolling blackouts over data center power demand"
+title: "PJM Interconnection Warns of Rolling Blackouts over Data Center Power Demand"
 description: "The largest US electric grid operator warns that Maryland, Virginia, and DC may need to cut power to AI data centers during summer 2027 to avoid blackouts."
 category: ekonomi
 date: 2026-12-20T13:50:56.692Z

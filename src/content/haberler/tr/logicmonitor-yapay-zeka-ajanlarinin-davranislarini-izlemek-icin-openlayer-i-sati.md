@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LogicMonitor, yapay zekâ ajanlarının davranışlarını izlemek için Openlayer'ı satın aldı"
+title: "LogicMonitor, Yapay Zekâ Ajanlarının Davranışlarını İzlemek İçin Openlayer'ı Satın Aldı"
 description: "LogicMonitor, yapay zekâ sistemlerinin karar süreçlerini ve davranışlarını denetlemek amacıyla Openlayer'ı bünyesine kattı."
 category: teknoloji
 date: 2026-12-09T17:50:57.287Z

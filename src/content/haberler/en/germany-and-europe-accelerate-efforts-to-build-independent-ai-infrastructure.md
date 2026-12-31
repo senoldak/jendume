@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Germany and Europe accelerate efforts to build independent AI infrastructure"
+title: "Germany and Europe Accelerate Efforts to Build Independent AI Infrastructure"
 description: "German Chancellor Friedrich Merz has emphasized that Europe must accelerate the development of its own AI technology to avoid external dependency."
 category: dunya
 date: 2026-11-02T19:51:01.794Z

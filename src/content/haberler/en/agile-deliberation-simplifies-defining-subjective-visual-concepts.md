@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Agile Deliberation simplifies defining subjective visual concepts"
+title: "Agile Deliberation Simplifies Defining Subjective Visual Concepts"
 description: "Google has released a new framework that helps AI models better understand subjective concepts like 'healthy food' with unclear boundaries."
 category: yapay-zeka
 date: 2026-11-05T07:50:59.692Z

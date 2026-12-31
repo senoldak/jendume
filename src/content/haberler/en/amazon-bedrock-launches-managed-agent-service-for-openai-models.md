@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Bedrock launches managed agent service for OpenAI models"
+title: "Amazon Bedrock Launches Managed Agent Service for OpenAI Models"
 description: "Amazon has introduced a preview of a new service that allows developers to build and run stateful, long-running AI agents using OpenAI models without managing the underlying infrastructure."
 category: teknoloji
 date: 2026-12-28T18:00:54.637Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Üretim tesisleri için geliştirilen yapay zekâ satış temsilcisi yatırım aldı"
+title: "Üretim Tesisleri İçin Geliştirilen Yapay Zekâ Satış Temsilcisi Yatırım Aldı"
 description: "Forgepoint, imalat sektöründe fiyat teklifi süreçlerini otomatikleştirerek hızlandıran otonom yapay zekâ ajanı Frank için 9,8 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-10-14T12:51:04.391Z

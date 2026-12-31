@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "in-september-2026-the-oecd-leading-indicator-is-rising-for-the-g7-total-and"
 uretim: yazi-isleri
-title: "OECD'nin öncü göstergesi Eylül 2026'da G7 toplamında yükseliyor, Asya'nın beş büyük ekonomisinin toplam serisinde geriliyor"
+title: "OECD'nin Öncü Göstergesi Eylül 2026'da G7 Toplamında Yükseliyor, Asya'nın Beş Büyük Ekonomisinin Toplam Serisinde Geriliyor"
 description: "Seçilen on iki ekonominin onunda gösterge bir yılda yükseldi; Türkiye'nin serisi iki gerileme döneminden sonra yeniden yükseldi."
 category: ekonomi
 why_matters: "Öncü gösterge bir tahmin değil, bir hareket yönü ölçüsüdür; hangi ekonomide hangi yöne gittiğini görmek, ortalama bir sayının gizlediği ayrışmayı gösterir."
@@ -21,7 +21,7 @@ OECD'ye göre öncü gösterge, kısa vadeli ekonomik hareketler hakkında nitel
 
 Okurun bilmesi gereken tek şey şu: bu endeks bir büyüme oranı değil; OECD'nin tanımına göre ana mesaj hareketin yönü, yani artış ya da azalış. Aşağıdaki sayıları bu çerçevede okuyoruz.
 
-## Öncü gösterge tam olarak neyi ölçüyor?
+## Öncü Gösterge Tam Olarak Neyi Ölçüyor?
 
 Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) bileşik öncü göstergeyi, birçok bileşen serinin birleştirilmesiyle oluşan bir zaman serisi olarak tanımlıyor. Bileşenler, bir referans seriyle dönüm noktalarında tutarlı bir ilişki gösteren göstergelerden seçiliyor; referans seri Mart 2012'den beri gayrisafi yurt içi hasıla (GSYH). OECD'ye göre gösterge, nicel bir ölçüden çok kısa vadeli hareketler, özellikle dönüm noktaları hakkında nitel bilgi vermek için tasarlandı. Bu yüzden gösterge hareketlerinin ana mesajı değişimin büyüklüğü değil, artış ya da azalış olması.
 
@@ -29,7 +29,7 @@ OECD ayrıca başlık göstergesinin genlik düzeltmeli bileşik öncü gösterg
 
 Göstergeler G20 ülkeleri ile İspanya ve beş bölge toplamı için hesaplanıyor. Bizim ele aldığımız seriler: on yedi ülke ve üç toplam (G7, G20, Asya'nın beş büyük ekonomisi).
 
-## İki toplam, iki yön
+## İki Toplam, İki Yön
 
 İlk grafik üç seriyi iki aylık adımlarla gösteriyor: G7, Asya'nın beş büyük ekonomisi ve G20 toplamı. Ocak 2025'te G7 toplamı 99,6, Asya toplamı 100,6, G20 toplamı 100,2 idi. Eylül 2026'da bu değerler sırasıyla 100,9, 99,2 ve 100,1 oldu.
 
@@ -40,7 +40,7 @@ Göstergeler G20 ülkeleri ile İspanya ve beş bölge toplamı için hesaplanı
 
 Bir yıllık farka bakarsak, Eylül 2025 ile Eylül 2026 arasında G7 toplamı 1,0 yükseldi, Asya toplamı 1,1 geriledi, G20 toplamı değişmedi. Yani yön ayrışması son bir yıla özgü değil; iki aylık adımlarda Mart 2025'ten sonra iki toplam zıt yönde ilerledi.
 
-## Türkiye'nin serisi iki gerileme döneminden sonra yeniden yükseldi
+## Türkiye'nin Serisi İki Gerileme Döneminden Sonra Yeniden Yükseldi
 
 Türkiye'nin serisi iki yönde de hareket etti ve iki gerileme dönemi geçirdi. Birinci dönemde, Ocak 2025'te 100,2 olan değer Mart 2025'te 99,8'e, Mayıs 2025'te 99,2'ye indi; Temmuz 2025'te de 99,2 idi ve Eylül 2025'te 99,6'ya çıktı. Kasım 2025'te 100,1, Ocak 2026'da 100,4 oldu. İkinci dönemde değer Mart 2026'da 100,1'e, Mayıs 2026'da 99,9'a geriledi. Ocak 2025'ten Eylül 2026'ya net değişim 0,5 yükseliş; yani iki gerileme dönemine rağmen seri başladığı yerin üzerinde. Aynı dönemde G20 toplamı Ocak 2025'te 100,2 iken Eylül 2026'da 100,1 oldu. Mayıs 2026'da 99,9'a gerileyen seri, Eylül 2026'da 100,7'ye ulaştı. İkinci grafik bu seriyi G20 toplamıyla birlikte gösteriyor.
 
@@ -51,7 +51,7 @@ G20 toplamı aynı dönemde dar bir bantta kaldı: Eylül 2026'da Türkiye'nin d
 
 Eylül 2025 ile Eylül 2026 arasında Türkiye'nin serisi 1,1 yükseldi. Eylül 2025'te 99,6 olan değer, bir yıl sonra 100,7. Altı aylık adımla bakınca da yön aynı: Mart 2026'dan Eylül 2026'ya değer 0,7 yükseldi.
 
-## On iki ekonomi tek tabloda
+## On İki Ekonomi Tek Tabloda
 
 Üçüncü grafik, on iki ekonominin Eylül 2026 değerini ve bir yıldaki değişimini aynı tabloya koyuyor. Seçilen on iki ekonominin onunda gösterge bir yılda yükseldi, ikisinde geriledi. En büyük yükselişler Kore (2,9), Kanada (2,1), Brezilya (2,3) ve Hindistan'da (2,0); en büyük gerileme Çin'de (2,9). İtalya'da değişim küçük bir düşüş (0,2). Seçkinin dışında Avustralya'da bir yıllık değişim 0,5 düşüş, Güney Afrika'da 0,3 düşüş.
 
@@ -62,7 +62,7 @@ Tabloyu okumak için iki sütuna bakmak yeter: soldaki değer Eylül 2026'daki d
 
 Aynı seçkinin dışında kalan bazı ekonomilerde de tablo benzer ayrışmayı gösteriyor. Meksika'da gösterge bir yılda 2,3 yükseldi; Endonezya'da 2,7 geriledi, İspanya'da 1,1 geriledi. Brezilya'da son altı ayda gösterge 0,8 geriledi, oysa bir yıllık değişim yükseliş; bu, bir yıllık değişimin içinde bir yön değişikliğinin gizlenebileceğine örnek.
 
-## Bir yıl önce ile bugün
+## Bir Yıl Önce ile Bugün
 
 Dördüncü grafik sekiz ekonomide Eylül 2025 ve Eylül 2026 değerlerini iki dönemli eğim olarak gösteriyor. Sekiz ekonominin yedisinde gösterge yükseldi, birinde, Çin'de, geriledi. Çin'in serisi Eylül 2025'te 100,3 iken Eylül 2026'da 97,4.
 
@@ -71,7 +71,7 @@ Dördüncü grafik sekiz ekonomide Eylül 2025 ve Eylül 2026 değerlerini iki d
 
 Aynı grafikte Hindistan'ın serisi 100,0'dan 102,0'a, Güney Kore'nin serisi 99,7'den 102,5'e çıkıyor.
 
-## Altı aylık adım ve seçili aylardan uzaklık
+## Altı Aylık Adım ve Seçili Aylardan Uzaklık
 
 Bir yıllık fark iki ayı karşılaştırır; altı aylık fark ve seçili aylardaki değerler hareketin nerede döndüğünü daha iyi gösterir. On yedi ülkenin on birinde bir yıllık değişim yükseliş, altısında düşüş. Altı aylık değişimde yükseliş sayısı dokuz, düşüş sayısı sekiz oluyor. Yani iki ölçüde de seriler aynı yönde değil, ama ayrışma bir yıllık ölçüde daha belirgin.
 
@@ -83,7 +83,7 @@ Geriye giden serilerde mesafe daha büyük. Çin'de Şubat 2025 değeri 101,4 id
 
 İtalya, Avustralya ve Güney Afrika'da Aralık 2025 değerleri sırasıyla 100,8, 100,7 ve 100,7. Eylül 2026'da bu aylardan uzaklık İtalya'da 0,5 düşük, Avustralya'da 0,8 düşük, Güney Afrika'da 0,5 düşük. Bu yazı bu üç serinin Ocak 2025–Eylül 2026 arasındaki tüm aylık seyrini kayıt altına almadı.
 
-## Karşı okuma: seviye mi, yön mü?
+## Karşı Okuma: Seviye mi, Yön mü?
 
 Tabloda iki okuma mümkün. Birinci okuma seviyeye bakar: Eylül 2026'da Hindistan'ın değeri 102,0, Çin'in değeri 97,4; yani Hindistan'ın değeri 4,6 yüksek. Bu okuma cazip ama OECD'nin kendi uyarısıyla çelişiyor: gösterge hareketlerinin ana mesajı artış ya da azalış, değişimin genliği değil. Ülkeler arasında düzey farkını sıralamaya çevirmiyoruz.
 
@@ -91,13 +91,13 @@ Tabloda iki okuma mümkün. Birinci okuma seviyeye bakar: Eylül 2026'da Hindist
 
 Üçüncü bir okuma toplamlarla ilgili. G7 ve Asya toplamlarının zıt yönlü hareketi, toplamın içindeki ülkelerin hepsinin aynı yönde gittiği anlamına gelmiyor. Bu yazı toplam serilerinin bileşimini yeniden kurmadı.
 
-## Ölçüm sınırları
+## Ölçüm Sınırları
 
 Birincisi, gösterge bir tahmin değil. OECD açıklamasında niteliksel bir bilgi olduğu vurgulanıyor. İkincisi, bu tür bileşik göstergelerde geçmiş değerler güncellenebilir; biz bunu OECD'nin belgesinden doğrulamadık, bu yüzden bu yazıdaki değerler Ekim 2026'da çekilen sürümdür. Üçüncüsü, OECD'ye göre bir ülkenin göstergesi geniş bir kısa vadeli gösterge yelpazesinden seçilen bileşenlerden oluşuyor; aynı endeks adı altında farklı bileşenler birleşiyor. Dördüncüsü, aylık seriler ay ay dalgalanabilir; iki aylık adımlar bu dalgalanmanın bir kısmını gizleyebilir. Beşincisi, yazının bütün sayıları OECD'nin tek bir veri akışından geliyor; başka bir kaynakla çapraz doğrulama yapmadık. Altıncısı, yazı yalnızca Ocak 2025 ile Eylül 2026 arasını kapsıyor; daha uzun bir dönemde serilerin tepe ve çukurlarına göre konum başka görünebilir; aylık serinin tamamını kayıt altına almadık.
 
 Bu yazıdaki hiçbir sayı bir öngörü değildir; hepsi yayımlanmış geçmiş aylara aittir ve kanıt dosyasında kaynağıyla birlikte durur. Bu veri, ekonomik büyümenin ne olacağı ya da politika kararlarının sonuçları hakkında bir şey söylemiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 - OECD'nin veri arayüzünden bileşik öncü gösterge (genlik düzeltmeli, OECD uyumlaştırmalı, aylık) serilerini çektik: yirmi ekonomi ve toplam serisi için Eylül 2025, Mart 2026 ve Eylül 2026 değerleri; G7, G20, Asya'nın beş büyük ekonomisi ve Türkiye için ayrıca iki aylık adımlarla Ocak 2025'ten Eylül 2026'ya.
 - Değişimleri iki değerin farkı olarak hesapladık: bir yıllık değişim Eylül 2026 değerinden Eylül 2025 değerinin çıkarılmasıdır; altı aylık değişim Eylül 2026'dan Mart 2026'nın çıkarılması.

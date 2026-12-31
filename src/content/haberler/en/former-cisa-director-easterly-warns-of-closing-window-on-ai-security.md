@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Former CISA Director Easterly warns of closing window on AI security"
+title: "Former CISA Director Easterly Warns of Closing Window on AI Security"
 description: "Jen Easterly, former head of the US Cybersecurity and Infrastructure Security Agency, warns that lack of binding regulation has heightened AI cyber risks."
 category: teknoloji
 date: 2026-12-12T13:50:55.455Z

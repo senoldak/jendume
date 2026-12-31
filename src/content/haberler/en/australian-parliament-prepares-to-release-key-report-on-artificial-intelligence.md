@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australian parliament prepares to release key report on artificial intelligence regulation"
+title: "Australian Parliament Prepares to Release Key Report on Artificial Intelligence Regulation"
 description: "The Australian government is set to unveil a comprehensive report addressing the impact of artificial intelligence on energy, data centers, and copyright laws."
 category: dunya
 date: 2026-11-22T15:50:51.019Z

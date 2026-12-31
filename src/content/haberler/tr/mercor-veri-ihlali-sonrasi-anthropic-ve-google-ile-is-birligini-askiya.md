@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mercor veri ihlali sonrası Anthropic ve Google ile iş birliğini askıya aldı"
+title: "Mercor Veri İhlali Sonrası Anthropic ve Google ile İş Birliğini Askıya Aldı"
 description: "Yapay zekâ laboratuvarlarına eğitim verisi sağlayan Mercor, yaşadığı siber saldırı nedeniyle büyük teknoloji şirketleriyle olan projelerini geçici olarak durdurdu."
 category: teknoloji
 date: 2026-12-18T15:50:54.679Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Job applicants using AI assistants in interviews are easily spotted by recruiters"
+title: "Job Applicants Using AI Assistants in Interviews Are Easily Spotted by Recruiters"
 description: "Graduate employers in the UK report a record high in candidates secretly using AI tools during virtual interviews, though recruiters say unnatural pauses and overly formal language immediately give them away."
 category: ekonomi
 date: 2026-10-14T00:50:25.740Z

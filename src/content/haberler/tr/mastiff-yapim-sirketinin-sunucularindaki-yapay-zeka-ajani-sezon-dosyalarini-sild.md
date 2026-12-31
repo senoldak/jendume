@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mastiff yapım şirketinin sunucularındaki yapay zekâ ajanı sezon dosyalarını silmiş olabilir"
+title: "Mastiff Yapım Şirketinin Sunucularındaki Yapay Zekâ Ajanı Sezon Dosyalarını Silmiş Olabilir"
 description: "İsveç'te yayınlanacak popüler yarışma programı The Challenge Sverige, kurgulanmış tüm bölümlerin silinmesi nedeniyle 2027 yılına ertelendi."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

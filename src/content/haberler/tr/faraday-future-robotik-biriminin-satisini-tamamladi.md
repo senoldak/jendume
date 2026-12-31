@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Faraday Future robotik biriminin satışını tamamladı"
+title: "Faraday Future Robotik Biriminin Satışını Tamamladı"
 description: "Faraday Future, robotik birimini Nasdaq'ta işlem gören FF EAI Robotics Ecosystem şirketine yaklaşık 200 milyon dolar değerindeki hisse anlaşmasıyla devretti."
 category: teknoloji
 date: 2026-10-26T17:51:09.812Z

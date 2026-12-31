@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "San Francisco dating apps show growing backlash against artificial intelligence"
+title: "San Francisco Dating Apps Show Growing Backlash Against Artificial Intelligence"
 description: "Even in the heart of the tech boom, San Francisco residents are increasingly pushing back against artificial intelligence in their dating lives."
 category: perspektif
 date: 2026-11-14T13:50:54.599Z

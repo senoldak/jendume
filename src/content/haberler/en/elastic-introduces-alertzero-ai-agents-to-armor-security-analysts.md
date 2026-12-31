@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elastic introduces AlertZero AI agents to armor security analysts"
+title: "Elastic Introduces AlertZero AI Agents to Armor Security Analysts"
 description: "As attackers weaponize artificial intelligence to accelerate threats, Elastic has unveiled specialized AI agents designed to support security analysts."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

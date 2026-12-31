@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Databricks 4 milyar dolar yatırım alarak yapay zekâ ajanlarını geliştiriyor"
+title: "Databricks 4 Milyar Dolar Yatırım Alarak Yapay Zekâ Ajanlarını Geliştiriyor"
 description: "Veri platformu Databricks, kurumsal yapay zekâ ajanlarını ve veri yönetimi sistemlerini genişletmek için büyük bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-12-16T15:50:55.660Z

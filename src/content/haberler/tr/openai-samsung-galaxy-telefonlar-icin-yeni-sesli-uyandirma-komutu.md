@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI Samsung Galaxy telefonlar için yeni sesli uyandırma komutu hazırlıyor"
+title: "OpenAI Samsung Galaxy Telefonlar İçin Yeni Sesli Uyandırma Komutu Hazırlıyor"
 description: "ChatGPT uygulamasının son sürümünde bulunan kod dizileri, Samsung Galaxy telefonlar için yeni bir uyandırma komutunun gelebileceğini gösteriyor."
 category: teknoloji
 date: 2026-12-21T21:50:54.616Z

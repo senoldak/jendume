@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches intelligent eyewear to challenge competitors"
+title: "Google Launches Intelligent Eyewear to Challenge Competitors"
 description: "Google begins selling camera-equipped smart glasses powered by its Gemini AI assistant."
 category: teknoloji
 date: 2026-12-10T15:50:55.381Z

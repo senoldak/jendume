@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ASI 3 milyar dolar değerlemeyle 325 milyon dolar yatırım aldı"
+title: "ASI 3 Milyar Dolar Değerlemeyle 325 Milyon Dolar Yatırım Aldı"
 description: "Boston merkezli yapay zekâ şirketi ASI, hava trafiği ve enerji şebekelerini yöneten yazılımlarını geliştirmek için yeni bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-10-20T21:50:54.756Z

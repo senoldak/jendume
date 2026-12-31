@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, canlı video işleyebilen yeni ses modeli GPT-Live-1.2'yi kullanıma sundu"
+title: "OpenAI, Canlı Video İşleyebilen Yeni Ses Modeli GPT-Live-1.2'yi Kullanıma Sundu"
 description: "OpenAI, kullanıcıların kamera veya ekran paylaşımı üzerinden gerçek zamanlı etkileşim kurabildiği yeni ses modeli GPT-Live-1.2'yi tanıttı."
 category: yapay-zeka
 date: 2026-12-18T17:51:00.881Z

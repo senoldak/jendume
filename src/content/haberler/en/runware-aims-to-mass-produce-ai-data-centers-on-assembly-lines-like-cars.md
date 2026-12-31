@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Runware aims to mass-produce AI data centers on assembly lines like cars"
+title: "Runware Aims to Mass-Produce AI Data Centers on Assembly Lines like Cars"
 description: "AI infrastructure company Runware plans to mass-produce modular data centers on assembly lines, aiming to reduce installation times to 48 hours."
 category: teknoloji
 date: 2026-10-30T13:51:58.733Z

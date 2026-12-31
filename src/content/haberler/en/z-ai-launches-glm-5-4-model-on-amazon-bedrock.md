@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Z.ai launches GLM 5.4 model on Amazon Bedrock"
+title: "Z.ai Launches GLM 5.4 Model on Amazon Bedrock"
 description: "Z.ai's new GLM 5.4 model arrives on Amazon Bedrock, featuring loop transformer architecture and enhanced multi-modal capabilities."
 category: yapay-zeka
 date: 2026-12-18T19:51:19.476Z

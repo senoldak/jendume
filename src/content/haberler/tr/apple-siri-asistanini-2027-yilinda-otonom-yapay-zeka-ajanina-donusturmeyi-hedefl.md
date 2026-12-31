@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, Siri asistanını 2027 yılında otonom yapay zekâ ajanına dönüştürmeyi hedefliyor"
+title: "Apple, Siri Asistanını 2027 Yılında Otonom Yapay Zekâ Ajanına Dönüştürmeyi Hedefliyor"
 description: "Apple, Siri'yi sadece sorulara yanıt veren bir asistan olmaktan çıkarıp, ekranlar arasında gezinebilen ve karmaşık görevleri yürütebilen otonom bir yapay zekâ ajanına dönüştürmek için yeni bir çalışma başlattı."
 category: teknoloji
 date: 2026-11-20T07:51:02.465Z

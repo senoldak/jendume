@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare CEO Matthew Prince highlights AI agents as a growing challenge for web traffic"
+title: "Cloudflare CEO Matthew Prince Highlights AI Agents as a Growing Challenge for Web Traffic"
 description: "During its third-quarter earnings call, Cloudflare discussed the economic burden and infrastructure challenges posed by rising AI agent traffic."
 category: teknoloji
 date: 2026-11-06T07:50:49.694Z

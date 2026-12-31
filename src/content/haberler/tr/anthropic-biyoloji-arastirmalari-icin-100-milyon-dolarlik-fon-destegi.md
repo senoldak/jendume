@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic biyoloji araştırmaları için 100 milyon dolarlık fon desteği sunuyor"
+title: "Anthropic Biyoloji Araştırmaları İçin 100 Milyon Dolarlık Fon Desteği Sunuyor"
 description: "Anthropic, Claude modelinin ürettiği biyolojik hipotezleri test etmeleri için bilim insanlarına 100 milyon dolarlık hibe programı başlattı."
 category: perspektif
 date: 2026-12-22T11:51:06.747Z

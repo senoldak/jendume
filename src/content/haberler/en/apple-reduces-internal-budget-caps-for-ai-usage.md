@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple reduces internal budget caps for AI usage"
+title: "Apple Reduces Internal Budget Caps for AI Usage"
 description: "Apple is lowering daily AI spending limits for its engineering teams, signaling a shift toward more cautious cost management."
 category: ekonomi
 date: 2026-11-05T03:50:51.747Z

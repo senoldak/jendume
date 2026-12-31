@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Town raises 108 million dollars at a 1 billion dollar valuation for team-based AI assistants"
+title: "Town Raises 108 Million Dollars at a 1 Billion Dollar Valuation for Team-Based AI Assistants"
 description: "San Francisco startup Town has secured 108 million dollars in a Series B funding round, valuing the company at 1 billion dollars as it expands its AI assistants to work collaboratively across teams."
 category: ekonomi
 date: 2026-10-19T15:51:16.207Z

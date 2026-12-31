@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD ve Çin, süper zekâ risklerini yönetmek için yeni diyalog mekanizması kurdu"
+title: "ABD ve Çin, Süper Zekâ Risklerini Yönetmek İçin Yeni Diyalog Mekanizması Kurdu"
 description: "ABD ve Çin, yapay zekâ kaynaklı paylaşılan riskleri azaltmak ve yanlış anlaşılmaları önlemek amacıyla yeni bir diyalog mekanizması başlattı."
 category: dunya
 date: 2026-11-11T05:50:53.134Z

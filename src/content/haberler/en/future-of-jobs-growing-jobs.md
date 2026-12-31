@@ -4,7 +4,7 @@ uretim: ajan
 yaziTuru: analiz
 lang: en
 esId: "isin-gelecegi-buyuyen-isler"
-title: "Employers expect the fastest percentage growth in digital jobs and the largest gains in numbers in farming, construction and care"
+title: "Employers Expect the Fastest Percentage Growth in Digital Jobs and the Largest Gains in Numbers in Farming, Construction and Care"
 description: "The two lists of growing occupations in the World Economic Forum's Future of Jobs Report 2027 barely overlap. Data and security specialists lead the percentage list; people working in fields, on construction sites and in hospitals lead the list by number of jobs."
 category: ekonomi
 dizi:
@@ -24,13 +24,13 @@ The World Economic Forum (WEF) ranks growing occupations by two different measur
 
 The difference comes from digital specialists starting from a small employment base. Their percentage growth is high, but because few people work in these jobs, the number of jobs added stays limited. The millions come from fields, construction sites and care services. Nurses are the only occupation on both lists.
 
-## Whose expectations are these?
+## Whose Expectations Are These?
 
 The figures rest on the WEF's Future of Jobs Survey, carried out in 2026. Only companies with at least 500 employees worldwide could take part, so small businesses and the informal economy are outside the scope. The report does not present these figures as a forecast. They are the expectations of large employers.
 
 For the percentage list, employers estimated themselves how much each occupation would grow or shrink in their own workforce. The list by number of jobs comes from combining these expectations with ILO employment data. The occupations with sufficient survey data cover 1.48 billion workers, about half of the world employment the ILO estimates. The list by number of jobs should therefore not be read as a comprehensive assessment; it shows only which large segments of the workforce employers think will expand.
 
-## The fastest percentage growth: digital and data jobs
+## The Fastest Percentage Growth: Digital and Data Jobs
 
 Growth by 2032 is expected to be most pronounced in digital, data and cybersecurity occupations; ten of the 15 fastest-growing occupations come from this group. The top of the list:
 
@@ -47,7 +47,7 @@ The rest of the list includes full stack engineers, big data specialists, broadc
 
 According to employers, technology does most to grow these occupations. The spread of generative and agentic AI accounts for 20% to 30% of the growth of the first four occupations. For information security analysts, process automation specialists, big data specialists and AI specialists, more than 70% of the growth expectation is attributed to technology trends. The picture is more scattered for energy-transition occupations: new energy technologies are one of the main drivers, but a large part of the growth cannot be tied to a single trend. Climate and energy trends account for between one-quarter and one-third of the growth expectations for energy and environmental engineers and renewable energy technicians.
 
-## The largest gains in numbers: farming, construction and care
+## The Largest Gains in Numbers: Farming, Construction and Care
 
 The list by number of jobs differs from the percentage list through the weight of agriculture and food, and of health and care jobs. The 15 largest-growing occupations add 81 million jobs in total. The top of the list:
 
@@ -64,7 +64,7 @@ Agriculture and food is the largest cluster on the list. Alongside agricultural 
 
 As in the 2025 edition, employers expect the largest gains in numbers to come from labour-intensive, in-person occupations that form the core of the workforce. Digital occupations do not appear on this list.
 
-## What drives physical and care jobs?
+## What Drives Physical and Care Jobs?
 
 On the percentage list technology stands out, while on the list by number of jobs the drivers are more varied. Roughly one-third of expected job creation is attributed to technology and one-fifth to demographic change and labour supply; for occupations such as agricultural workers, construction trades workers, nurses, and food and beverage serving workers, a much broader range of trends is at work.
 
@@ -72,13 +72,13 @@ The share of demographics is pronounced in care and front-line occupations. Abou
 
 For construction trades workers a different driver stands out: employers attribute the expected growth mostly to industrial policy, which the report links to public investment in strategic industries. Decreasing migration is one of the three trends expected to reduce net employment. The report sees this as consistent with the role of migrant workers in sectors with structural labour shortages, such as health and care, agriculture, construction, and accommodation and food services.
 
-## The energy transition sits between the two lists
+## The Energy Transition Sits Between the Two Lists
 
 By the report's calculation, climate and energy trends create 11 million jobs and displace only 1 million. Environmental engineers and solar energy installation and system engineers, which are tied to these trends, appear on the percentage list, while no energy occupation appears on the list by number of jobs.
 
 The effect is expected to concentrate in particular industries and regions. Clean-energy investment is already creating jobs in renewable power, electricity networks, electric vehicles and batteries, and energy employers report labour shortages in technical occupations such as electricians, line workers, plant operators and engineers.
 
-## Industry expectations
+## Industry Expectations
 
 The fifth section of the report asks employers a different question: how will the total workforce of their own industry change by 2032? Three-quarters of employers (73%) expect the workforce to stay stable or grow. Adding up moderate and significant increases, those who expect the workforce to grow reach 49%.
 
@@ -88,7 +88,7 @@ One box in the report looks at these expectations together with workload. The WE
 
 The list of growing jobs does not show whether workers in declining jobs can move into them. The fourth article in the series looks at how feasible a move from a declining occupation to a growing one is, and which skills it requires.
 
-## How we read it
+## How We Read It
 
 - All figures are from the WEF's Future of Jobs Report 2027: section 2.1 (pp. 22–26), sections 2.2 and 2.3 (pp. 27–33), and section 5.1 with Box 5.1 (pp. 79–81).
 - The percentage figures show employers' expected growth relative to today's workforce. The figures in numbers of jobs are found by combining this expectation with ILO employment data; they are calculated only for occupations with sufficient data.

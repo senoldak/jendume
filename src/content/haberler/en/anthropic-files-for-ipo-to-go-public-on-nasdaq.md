@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic files for IPO to go public on Nasdaq"
+title: "Anthropic Files for IPO to Go Public on Nasdaq"
 description: "AI giant Anthropic has officially filed its S-1 document, signaling a massive public offering that could value the company at up to $2 trillion."
 category: ekonomi
 date: 2026-10-29T15:52:15.776Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Boston Children’s Hospital redefines the role of clinical AI engineering"
+title: "Boston Children’s Hospital Redefines the Role of Clinical AI Engineering"
 description: "Dinesh Rai, clinical AI engineer at Boston Children’s Hospital, highlights how elaborate prompt writing has given way to deeper integration into healthcare systems."
 category: bilim
 date: 2026-11-27T15:50:49.872Z

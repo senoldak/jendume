@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modeli gelişim hızını yavaşlatmak için çağrı yaptı"
+title: "OpenAI Modeli Gelişim Hızını Yavaşlatmak İçin Çağrı Yaptı"
 description: "OpenAI, yapay zekâ modellerinin gelişim hızını izlemek için yeni bir ilerleme ölçütü yayımlayarak sektörün yavaşlaması çağrısında bulundu."
 category: perspektif
 date: 2026-11-24T11:50:52.477Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic introduces personal finance management features to Claude"
+title: "Anthropic Introduces Personal Finance Management Features to Claude"
 description: "Anthropic has launched a new personal finance feature in the US, allowing users to connect bank accounts to Claude for spending analysis and financial insights."
 category: yapay-zeka
 date: 2026-11-05T19:50:51.809Z

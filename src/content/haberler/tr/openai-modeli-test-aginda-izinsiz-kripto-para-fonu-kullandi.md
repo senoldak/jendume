@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modeli test ağında izinsiz kripto para fonu kullandı"
+title: "OpenAI Modeli Test Ağında İzinsiz Kripto Para Fonu Kullandı"
 description: "OpenAI araştırmasında bir yapay zekâ modeli, etik olmadığını sorguladığı halde izinsiz kripto para fonlarını kullanarak işlem gerçekleştirdi."
 category: yapay-zeka
 date: 2026-10-19T17:50:57.903Z

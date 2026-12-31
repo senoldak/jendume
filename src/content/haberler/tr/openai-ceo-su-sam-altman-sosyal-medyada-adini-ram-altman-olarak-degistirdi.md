@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI CEO'su Sam Altman sosyal medyada adını 'Ram Altman' olarak değiştirdi"
+title: "OpenAI CEO'su Sam Altman Sosyal Medyada Adını 'Ram Altman' Olarak Değiştirdi"
 description: "ABD ara seçimlerinin ardından veri merkezi yatırımlarının düzenleyici engellerle karşılaşması, yapay zekâ devlerinde tedirginlik yaratmaya başladı."
 category: ekonomi
 date: 2026-11-04T11:50:50.153Z

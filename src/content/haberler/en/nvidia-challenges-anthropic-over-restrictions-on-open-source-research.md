@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia challenges Anthropic over restrictions on open-source research"
+title: "Nvidia Challenges Anthropic over Restrictions on Open-Source Research"
 description: "Anthropic's decision to restrict pretraining research in its next model has drawn criticism from Nvidia and the tech community."
 category: perspektif
 date: 2026-12-20T17:50:58.202Z

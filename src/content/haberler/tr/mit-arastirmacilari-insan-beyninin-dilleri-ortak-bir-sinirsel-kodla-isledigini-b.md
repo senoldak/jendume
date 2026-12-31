@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları insan beyninin dilleri ortak bir sinirsel kodla işlediğini buldu"
+title: "MIT Araştırmacıları İnsan Beyninin Dilleri Ortak Bir Sinirsel Kodla İşlediğini Buldu"
 description: "MIT araştırmacıları, yapay zekâ modellerini kullanarak insan beyninin 21 farklı dilde ortak bir sinirsel kod paylaştığını ortaya koydu."
 category: bilim
 date: 2026-11-24T05:50:52.582Z

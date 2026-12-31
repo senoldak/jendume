@@ -4,7 +4,7 @@ uretim: ajan
 yaziTuru: analiz
 lang: en
 esId: "isin-gelecegi-gecis-yollari"
-title: "The route from a declining job to a growing one is narrow: 44% of the most similar occupations are declining too"
+title: "The Route from a Declining Job to a Growing One Is Narrow: 44% of the Most Similar Occupations Are Declining Too"
 description: "The World Economic Forum's Future of Jobs Report 2027 maps the routes from declining to growing jobs for the first time. About six in ten routes lead into a different job family. Employers expect training needs to rise, and the share of workers who will not get that training to grow."
 category: yapay-zeka
 dizi:
@@ -24,19 +24,19 @@ A worker whose job is shrinking will first look at the occupations most like the
 
 The first article in this series found that jobs lost in clerical work and jobs created in specialist digital roles do not belong to the same people. The chapter that maps the route between those two ends shows that the route often passes through a different job family, and that employers see training needs growing.
 
-## Whose expectations?
+## Whose Expectations?
 
 The figures come from the Future of Jobs Survey of companies with at least 500 employees worldwide. They reflect employers' expectations and are not a forecast. This article uses shares rather than job counts; the 1.48 billion coverage note in the first article applied to job counts.
 
 The transition map combines the survey's growth and decline expectations with the US Department of Labor's O*NET database. O*NET describes about 1,000 occupations by the knowledge, skills and abilities they require, and ranks the occupations most similar to each one. Occupations in the top five places count as "very close", those ranked sixth to tenth as "close", and the rest as "distant". The analysis is limited to occupations in the survey, so the WEF treats its results as a conservative estimate of the routes and a qualitative guide to where investment should go.
 
-## When the similar occupation is declining too
+## When the Similar Occupation Is Declining Too
 
 An occupation's own growth outlook and that of its similar occupations move together. The related occupations of a declining occupation are expected to grow by 4% on average, those of a growing occupation by 12%. The gap is widest among the nearest destinations: the 44% and 11% above refer to the very close occupations in the top five.
 
 For 13 declining occupations in the dataset, the closest related occupation is declining too. Cashiers, the largest declining occupation in the dataset, are most similar to bank tellers and related clerks, and administrative assistants to executive assistants. All four are among the 15 fastest-declining occupations through 2032. According to the report, jobseekers tend to look first at occupations resembling their own, and for a worker in a declining occupation that first move offers no favourable growth or employment outlook.
 
-## Declining occupations are not all in the same position
+## Declining Occupations Are Not All in the Same Position
 
 Declining occupations fall into three groups according to the options open to them:
 
@@ -52,17 +52,17 @@ Limited pathways are concentrated in clerical and customer-facing work. Of the f
 
 Technology and analytical occupations show the opposite picture. Web developers and software testers, both expected to decline, sit close to some of the fastest-growing occupations, such as full stack engineers and fintech engineers. Four in ten of their destination occupations are both close and fast-growing. Survey researchers and insurance underwriters are also very close to data and risk occupations, which are among the fastest-growing.
 
-## About six in ten routes require changing job family
+## About Six in Ten Routes Require Changing Job Family
 
 About six in ten routes from declining to growing occupations lead into a different job family. Observed hiring fits this. In the WEF's analysis of LinkedIn data for seven economies, 26.0% of hires in 2025 came from another industry, down from 30.4% in 2022. 74% of applications went to jobs in another industry, and that share has not changed since 2022. Interest persists, but hiring is not opening up in that direction. Changing industry is not the same as changing job family; the two measures are related but separate.
 
-## Growing jobs combine more skills
+## Growing Jobs Combine More Skills
 
 Growing and declining occupations share a base: in the large majority of both, human-centric skills are important. The difference shows in how far each extends beyond that base. Among the 120 growing and 28 declining occupations examined, more than half of the growing ones combine three or more skill groups, against 14% of the declining ones. The median declining occupation has 8 skills rated important, the median growing occupation 13.
 
 The gap is concentrated in a few skills. Analytical and systems thinking is rated important in 76% of growing occupations and 25% of declining ones. For creative thinking and for curiosity and lifelong learning, the gaps are 45 and 38 points. Customer service and service orientation is the only skill rated important more often in declining occupations than in growing ones.
 
-## Skill changes shorten some routes
+## Skill Changes Shorten Some Routes
 
 The skill changes employers expect through 2032 bring some routes closer. Of the 164 routes from declining to growing occupations, 38% move closer and 30% move further apart. Most of the gain comes from "distant" routes becoming "close".
 
@@ -70,7 +70,7 @@ The improvement is uneven. Among occupations that currently have only stretch pa
 
 The convergence comes almost entirely from human-centric skills that declining occupations are expected to build more of and growing occupations already require. Among the 138 routes with skill data, the skills that narrow the gap most are analytical and systems thinking, curiosity and lifelong learning, and creative thinking, each on about thirty routes. Design and user experience and mathematical and statistical thinking work the other way: each widens the gap on 16 routes and narrows it on none. Even so, 96% of routes still require improvement in at least one skill by 2032.
 
-## Training needs are growing, and so is the share who will not get it
+## Training Needs Are Growing, and So Is the Share Who Will Not Get It
 
 The WEF scales employers' answers to a group of 100 workers:
 
@@ -85,7 +85,7 @@ The share not expected to receive training is growing, and it comes to about one
 
 Supplementary data on US job postings (Indeed) shows the same gap in postings. The share of postings that mention training has more than doubled since 2018, but in the occupations most exposed to AI only about 4% of postings mention it, against about 10% in occupations with low AI exposure. Employers are not yet showing training investment in their postings where the need is highest.
 
-## Employers' plans and risks
+## Employers' Plans and Risks
 
 Redesigning jobs is at the centre of the plan: 59% of employers plan to restructure jobs so that workers take on new tasks, and 50% plan to move workers internally from declining roles to growing ones. Skill assessment is shifting too. The share of employers who rate a university degree among the three most relevant ways to assess skills in 2032 was 45% in 2023 and has fallen to 23% in 2027, about half. Work experience is still first, at 64%.
 
@@ -95,7 +95,7 @@ An AI-related risk adds to this picture: 53% of employers plan to monitor the er
 
 The last article in the series looks at where employers in Türkiye differ from the global average in these expectations.
 
-## How we read it
+## How We Read It
 
 - All figures are from the WEF's Future of Jobs Report 2027: key findings (pp. 6–8), training needs and returns (pp. 58–61), Chapter 4 (pp. 64–78), employer strategies (pp. 82, 89) and AI risks (p. 99). No figure was derived by calculation.
 - The route calculation in Chapter 4 is limited to occupations in the survey and to O*NET's related-occupations data; the report reads the results as a conservative estimate of the routes.

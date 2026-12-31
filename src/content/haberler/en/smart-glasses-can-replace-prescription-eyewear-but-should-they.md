@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Smart glasses can replace prescription eyewear, but should they?"
+title: "Smart Glasses Can Replace Prescription Eyewear, but Should They?"
 description: "AI-powered smart glasses are available with prescription lenses, but factors like weight, battery life, and privacy concerns present daily challenges."
 category: teknoloji
 date: 2026-11-02T03:51:00.046Z

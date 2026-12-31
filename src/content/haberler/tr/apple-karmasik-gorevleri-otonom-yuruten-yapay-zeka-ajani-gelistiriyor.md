@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple karmaşık görevleri otonom yürüten yapay zekâ ajanı geliştiriyor"
+title: "Apple Karmaşık Görevleri Otonom Yürüten Yapay Zekâ Ajanı Geliştiriyor"
 description: "Apple'ın sızan resmi iş ilanı, şirketin kod yazabilen ve cihazları bağımsız yönetebilen gelişmiş bir otonom yapay zekâ ajanı üzerinde çalıştığını ortaya koydu."
 category: teknoloji
 date: 2026-11-23T13:50:50.806Z

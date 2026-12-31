@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia unveils GR00T 2 model to help robots learn from human video"
+title: "Nvidia Unveils GR00T 2 Model to Help Robots Learn from Human Video"
 description: "Nvidia introduced GR00T 2, an open AI model that enables robots to learn delicate hand skills through human video observation."
 category: teknoloji
 date: 2026-11-09T15:50:50.985Z

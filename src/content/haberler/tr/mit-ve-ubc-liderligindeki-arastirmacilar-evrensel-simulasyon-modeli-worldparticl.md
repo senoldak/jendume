@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT ve UBC liderliğindeki araştırmacılar evrensel simülasyon modeli WorldParticle'ı geliştirdi"
+title: "MIT ve UBC Liderliğindeki Araştırmacılar Evrensel Simülasyon Modeli WorldParticle'ı Geliştirdi"
 description: "Araştırmacılar, akan sudan katlanan proteinlere kadar çok sayıda farklı fiziksel süreci tek bir yapay zekâ mimarisiyle simüle edebilen WorldParticle sistemini tanıttı."
 category: bilim
 date: 2026-11-09T05:50:51.673Z

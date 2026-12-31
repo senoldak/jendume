@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple adds invisible AI watermarks to edited iPhone photos"
+title: "Apple Adds Invisible AI Watermarks to Edited iPhone Photos"
 description: "Apple is embedding Google DeepMind SynthID watermarks into photos edited with iPhone AI tools to help identify manipulated images."
 category: teknoloji
 date: 2026-12-21T03:50:55.088Z

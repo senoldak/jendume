@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "California, deepfake içeriklerin etiketlenmesini zorunlu kılıyor"
+title: "California, Deepfake İçeriklerin Etiketlenmesini Zorunlu Kılıyor"
 description: "California, 2027 yılından itibaren büyük çevrimiçi platformların yapay zekâ tarafından oluşturulan içerikleri tespit edip etiketlemesini zorunlu kılan bir yasa yürürlüğe koyuyor."
 category: dunya
 date: 2026-12-19T15:50:56.071Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Blacklight Science identifies 500 research papers with fabricated data"
+title: "Blacklight Science Identifies 500 Research Papers with Fabricated Data"
 description: "Blacklight Science has used AI to identify 500 research papers that presented data from random number generators as authentic measurements."
 category: bilim
 date: 2026-12-16T15:50:55.660Z

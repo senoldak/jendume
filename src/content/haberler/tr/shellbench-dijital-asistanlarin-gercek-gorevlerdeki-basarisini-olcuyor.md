@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ShellBench, dijital asistanların gerçek görevlerdeki başarısını ölçüyor"
+title: "ShellBench, Dijital Asistanların Gerçek Görevlerdeki Başarısını Ölçüyor"
 description: "Dijital asistanların doğru cevap vermesi yeterli olmuyor; görevleri eksiksiz ve güvenli tamamlamaları gerekiyor. ShellBench, bu yetenekleri 100 farklı senaryoda test ediyor."
 category: yapay-zeka
 date: 2026-11-26T15:51:02.368Z

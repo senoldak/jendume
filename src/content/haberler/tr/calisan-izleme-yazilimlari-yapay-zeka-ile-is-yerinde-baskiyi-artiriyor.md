@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çalışan izleme yazılımları yapay zekâ ile iş yerinde baskıyı artırıyor"
+title: "Çalışan İzleme Yazılımları Yapay Zekâ ile İş Yerinde Baskıyı Artırıyor"
 description: "Yapay zekâ tabanlı gözetim sistemleri iş yerlerinde çalışanların dakikalık aktivitelerini takip ederek büyük bir stres ve baskı yaratıyor."
 category: perspektif
 date: 2026-10-15T06:50:52.295Z

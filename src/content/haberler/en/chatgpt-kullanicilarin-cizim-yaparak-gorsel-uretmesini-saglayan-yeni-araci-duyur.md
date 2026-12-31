@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT introduces new Sketch tool allowing users to create images from drawings"
+title: "ChatGPT Introduces New Sketch Tool Allowing Users to Create Images from Drawings"
 description: "ChatGPT has launched the Sketch tool, enabling users to create precise images by drawing rough outlines instead of relying solely on complex text prompts."
 category: yapay-zeka
 date: 2026-10-17T09:50:58.218Z

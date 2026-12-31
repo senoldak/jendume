@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, yapay zekâ güvenlik programını yeniden yapılandırıyor"
+title: "Anthropic, Yapay Zekâ Güvenlik Programını Yeniden Yapılandırıyor"
 description: "Anthropic, güvenlik inisiyatiflerini tek çatı altında toplayarak üç katmanlı yeni bir siber güvenlik doğrulama programı başlattı."
 category: perspektif
 date: 2026-10-13T06:50:27.543Z

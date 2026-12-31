@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Vultr shifts AI infrastructure focus toward data sovereignty and profitability"
+title: "Vultr Shifts AI Infrastructure Focus Toward Data Sovereignty and Profitability"
 description: "The AI industry is moving from speculative infrastructure builds to profitable operations and compliance-focused cloud strategies."
 category: teknoloji
 date: 2026-11-19T21:51:00.183Z

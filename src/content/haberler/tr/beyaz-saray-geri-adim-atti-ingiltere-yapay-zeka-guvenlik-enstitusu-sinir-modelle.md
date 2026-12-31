@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Beyaz Saray geri adım attı: İngiltere Yapay Zekâ Güvenlik Enstitüsü sınır modelleri yeniden test edecek"
+title: "Beyaz Saray Geri Adım Attı: İngiltere Yapay Zekâ Güvenlik Enstitüsü Sınır Modelleri Yeniden Test Edecek"
 description: "ABD yönetimi, İngiltere Yapay Zekâ Güvenlik Enstitüsü’nün yeni nesil yapay zekâ modellerini piyasaya çıkmadan önce güvenlik testinden geçirmesine yönelik engeli kaldırdı."
 category: dunya
 date: 2026-10-12T15:40:00Z
@@ -15,7 +15,7 @@ ABD Beyaz Saray yönetimi, İngiltere’nin Yapay Zekâ Güvenlik Enstitüsü’
 
 Eylül ayında ABD yönetimi, Amerikan yapay zekâ şirketlerine modellerini İngiliz denetim kurumuyla paylaşmama yönünde telkinde bulunmuş ve bunun ardından Anthropic, yeni Claude Mythos 5.1 modeline erken erişimi kısıtlamıştı. İngiltere Yapay Zekâ Bakanı Kanishka Narayan’ın yürüttüğü diplomatik girişimlerin ardından bu kısıtlama kaldırıldı.
 
-## Kritik altyapılar için yeni bildirim kuralları
+## Kritik Altyapılar İçin Yeni Bildirim Kuralları
 
 İngiltere Başbakanı Andy Burnham daha önce Birleşmiş Milletler Genel Kurulu’nda uluslararası yapay zekâ denetimi çağrısı yapmış, güvenlik kurumları da gelişmiş modellerin kötü niyetli aktörler tarafından istismar edilebileceği uyarısında bulunmuştu.
 

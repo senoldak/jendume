@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz için resmi başvuruyu yaptı"
+title: "Anthropic Halka Arz İçin Resmi Başvuruyu Yaptı"
 description: "Yapay zekâ dünyasının devlerinden Anthropic, Nasdaq borsasında işlem görmek üzere S-1 belgesini yayımlayarak halka arz sürecini başlattı."
 category: ekonomi
 date: 2026-10-29T15:52:15.776Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Z.ai GLM-5.3 model leads open-weight systems in cybersecurity benchmark evaluations"
+title: "Z.ai GLM-5.3 Model Leads Open-Weight Systems in Cybersecurity Benchmark Evaluations"
 description: "According to data from Epoch AI, open-weight artificial intelligence models lag behind closed models by six to seven months in cybersecurity capabilities."
 category: yapay-zeka
 date: 2026-10-17T03:50:54.401Z

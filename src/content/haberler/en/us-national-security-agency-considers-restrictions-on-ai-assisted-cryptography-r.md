@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US National Security Agency considers restrictions on AI-assisted cryptography research"
+title: "US National Security Agency Considers Restrictions on AI-Assisted Cryptography Research"
 description: "The US National Security Agency is evaluating new restrictions and security checks for AI-assisted research that could potentially crack internet encryption."
 category: dunya
 date: 2026-12-07T09:50:54.506Z

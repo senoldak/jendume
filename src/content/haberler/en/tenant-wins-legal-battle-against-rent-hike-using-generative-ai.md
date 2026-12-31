@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tenant wins legal battle against rent hike using generative AI"
+title: "Tenant Wins Legal Battle Against Rent Hike Using Generative AI"
 description: "A London resident successfully contested a rent increase by using generative AI to draft legal arguments. The property tribunal ruled in the tenant's favor, resulting in a significant rent reduction."
 category: yapay-zeka
 date: 2026-11-13T21:50:54.301Z

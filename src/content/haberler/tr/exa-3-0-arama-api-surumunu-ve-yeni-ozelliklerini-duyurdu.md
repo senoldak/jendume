@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Exa 3.0 arama API sürümünü ve yeni özelliklerini duyurdu"
+title: "Exa 3.0 Arama API Sürümünü ve Yeni Özelliklerini Duyurdu"
 description: "Exa, yapay zekâ ajanları için geliştirilen Exa 3.0 arama API sürümünü tanıttı ve yeni modelin performans testlerindeki başarısını paylaştı."
 category: teknoloji
 date: 2026-10-20T09:50:56.012Z

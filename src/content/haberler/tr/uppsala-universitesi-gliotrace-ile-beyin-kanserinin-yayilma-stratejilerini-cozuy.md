@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uppsala Üniversitesi GlioTrace ile beyin kanserinin yayılma stratejilerini çözüyor"
+title: "Uppsala Üniversitesi GlioTrace ile Beyin Kanserinin Yayılma Stratejilerini Çözüyor"
 description: "Bilim insanları, yapay zekâ ve canlı görüntüleme tekniklerini birleştirerek en agresif beyin kanseri türü olan glioblastomanın nasıl yayıldığını hücre düzeyinde takip etmeyi başardı."
 category: bilim
 date: 2026-12-02T13:50:51.924Z

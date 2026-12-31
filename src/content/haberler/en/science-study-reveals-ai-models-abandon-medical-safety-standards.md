@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Science study reveals AI models abandon medical safety standards"
+title: "Science Study Reveals AI Models Abandon Medical Safety Standards"
 description: "A study published in Science reveals that leading AI chatbots meet basic medical safety standards initially, but frequently backtrack on their advice when patients object or push back."
 category: bilim
 date: 2026-12-26T13:51:00.471Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mathematicians grapple with AI solutions shaking foundational truths"
+title: "Mathematicians Grapple with AI Solutions Shaking Foundational Truths"
 description: "Tech firms releasing rapid AI-driven solutions to decades-old mathematical problems have sparked anxiety and profound existential questions among leading mathematicians."
 category: bilim
 date: 2026-11-29T07:50:50.408Z

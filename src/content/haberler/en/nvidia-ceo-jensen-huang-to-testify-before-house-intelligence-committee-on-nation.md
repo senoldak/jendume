@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia CEO Jensen Huang to testify before House Intelligence Committee on national security"
+title: "Nvidia CEO Jensen Huang to Testify Before House Intelligence Committee on National Security"
 description: "Former Nvidia CEO Jensen Huang is set to testify in a closed-door hearing regarding national security concerns and the alleged diversion of advanced semiconductor chips to China."
 category: dunya
 date: 2026-12-05T03:50:49.798Z

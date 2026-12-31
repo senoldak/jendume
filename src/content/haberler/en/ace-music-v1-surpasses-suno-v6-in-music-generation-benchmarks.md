@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ACE Music v1 surpasses Suno v6 in music generation benchmarks"
+title: "ACE Music v1 Surpasses Suno v6 in Music Generation Benchmarks"
 description: "Reaching 1160 Elo points in blind listening tests, ACE Music v1 has claimed the top spot among music generation models."
 category: yapay-zeka
 date: 2026-11-23T19:50:53.758Z

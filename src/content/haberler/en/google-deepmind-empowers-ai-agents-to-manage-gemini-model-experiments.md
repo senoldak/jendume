@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind empowers AI agents to manage Gemini model experiments"
+title: "Google DeepMind Empowers AI Agents to Manage Gemini Model Experiments"
 description: "Google DeepMind is allowing AI agents to run experiments independently as part of the development process for its next-generation Gemini models."
 category: yapay-zeka
 date: 2026-11-25T13:50:54.850Z

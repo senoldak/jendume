@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Will Wright announces MyMems, a generative AI simulation game based on memories"
+title: "Will Wright Announces MyMems, a Generative AI Simulation Game Based on Memories"
 description: "SimCity and The Sims creator Will Wright has unveiled MyMems, a new simulation game that uses generative artificial intelligence to turn players' personal memories into digital worlds."
 category: yapay-zeka
 date: 2026-11-19T07:50:52.701Z

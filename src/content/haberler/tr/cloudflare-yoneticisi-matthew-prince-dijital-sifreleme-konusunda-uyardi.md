@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare yöneticisi Matthew Prince dijital şifreleme konusunda uyardı"
+title: "Cloudflare Yöneticisi Matthew Prince Dijital Şifreleme Konusunda Uyardı"
 description: "Cloudflare yöneticisi Matthew Prince, internet güvenliğinde kullanılan şifreleme sistemlerinin gelecekteki tehditlere karşı korunması gerektiğini belirterek durumun ciddiyetine dikkat çekti."
 category: teknoloji
 date: 2026-12-03T17:50:53.622Z

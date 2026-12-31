@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robros insansı robotları Güney Kore'deki fabrikalarda test edilmeye başlanıyor"
+title: "Robros İnsansı Robotları Güney Kore'deki Fabrikalarda Test Edilmeye Başlanıyor"
 description: "Güney Kore, Robros tarafından geliştirilen yirmi insansı robotun yarı iletken, otomotiv, gemi inşa ve lojistik tesislerinde çalışanlarla aynı alanda test edilmesine izin verdi."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

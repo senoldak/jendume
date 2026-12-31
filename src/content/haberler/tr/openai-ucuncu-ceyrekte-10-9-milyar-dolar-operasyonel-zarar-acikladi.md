@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI üçüncü çeyrekte 10,9 milyar dolar operasyonel zarar açıkladı"
+title: "OpenAI Üçüncü Çeyrekte 10,9 Milyar Dolar Operasyonel Zarar Açıkladı"
 description: "Yapay zekâ geliştiricisi OpenAI, gelirlerini artırmasına rağmen operasyonel zararlarının 10,9 milyar dolara yükseldiğini duyurdu."
 category: ekonomi
 date: 2026-11-12T17:50:52.116Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic fends off cyber attacks targeting its defense systems"
+title: "Anthropic Fends Off Cyber Attacks Targeting Its Defense Systems"
 description: "Anthropic faced cyber attack attempts alongside Google and Mistral, though the company confirmed no data breaches occurred."
 category: teknoloji
 date: 2026-12-31T13:51:02.180Z

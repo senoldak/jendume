@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Rivian expands partnership with Volkswagen to integrate AI assistant technology"
+title: "Rivian Expands Partnership with Volkswagen to Integrate AI Assistant Technology"
 description: "Rivian is expanding its multi-billion-dollar partnership with Volkswagen Group to license its AI voice assistant technology."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Palo Alto Networks acquires Applied Compute for 4.5 billion dollars"
+title: "Palo Alto Networks Acquires Applied Compute for 4.5 Billion Dollars"
 description: "Palo Alto Networks is acquiring AI infrastructure company Applied Compute in a 4.5 billion dollar all-stock deal."
 category: ekonomi
 date: 2026-11-19T05:50:50.376Z

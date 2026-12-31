@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic IPO could direct $156 billion to philanthropic causes"
+title: "Anthropic IPO Could Direct $156 Billion to Philanthropic Causes"
 description: "The market debut of AI lab Anthropic is set to create a historic windfall for charity through its Public Benefit Fund and employee donation pledges."
 category: ekonomi
 date: 2026-11-19T19:50:52.630Z

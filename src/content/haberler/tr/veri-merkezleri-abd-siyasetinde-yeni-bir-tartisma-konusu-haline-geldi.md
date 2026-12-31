@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezleri ABD siyasetinde yeni bir tartışma konusu haline geldi"
+title: "Veri Merkezleri ABD Siyasetinde Yeni Bir Tartışma Konusu Haline Geldi"
 description: "ABD'deki ara seçimler sonrası veri merkezlerine yönelik toplumsal tepki, yapay zekâ altyapısının inşasını siyasi bir krizin merkezine taşıdı."
 category: dunya
 date: 2026-11-05T03:50:51.747Z

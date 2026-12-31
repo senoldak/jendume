@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CaRi-Heart AI test to predict heart attacks a decade in advance in England"
+title: "CaRi-Heart AI Test to Predict Heart Attacks a Decade in Advance in England"
 description: "Patients in England will be offered a world-first AI tool, CaRi-Heart, to predict heart attack risks a decade in advance."
 category: bilim
 date: 2026-12-02T07:50:58.595Z

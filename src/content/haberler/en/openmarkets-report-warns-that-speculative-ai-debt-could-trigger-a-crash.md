@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenMarkets report warns that speculative AI debt could trigger a crash"
+title: "OpenMarkets Report Warns That Speculative AI Debt Could Trigger a Crash"
 description: "DC-based think tank OpenMarkets warns in a new analysis that surging speculative debt and risky financial engineering in the artificial intelligence sector mirror the conditions of the 2008 subprime mortgage crisis."
 category: ekonomi
 date: 2026-10-26T19:51:00.942Z

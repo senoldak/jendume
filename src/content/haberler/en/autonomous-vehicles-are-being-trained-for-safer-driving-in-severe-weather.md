@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous vehicles are being trained for safer driving in severe weather"
+title: "Autonomous Vehicles Are Being Trained for Safer Driving in Severe Weather"
 description: "Researchers are using digital twin technology to simulate thousands of storm scenarios, aiming to improve autonomous vehicle safety in unpredictable weather."
 category: teknoloji
 date: 2026-12-04T17:51:03.442Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US House passes permitting bill to accelerate energy buildout for AI data centers"
+title: "US House Passes Permitting Bill to Accelerate Energy Buildout for AI Data Centers"
 description: "The US House of Representatives approved the BAAJA bill, aimed at speeding up energy and technology infrastructure needed to power booming artificial intelligence data centers."
 category: ekonomi
 date: 2026-12-02T03:51:01.226Z

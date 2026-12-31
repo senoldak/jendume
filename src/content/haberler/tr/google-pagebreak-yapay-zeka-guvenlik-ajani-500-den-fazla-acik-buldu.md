@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google PageBreak yapay zekâ güvenlik ajanı 500'den fazla açık buldu"
+title: "Google PageBreak Yapay Zekâ Güvenlik Ajanı 500'den Fazla Açık Buldu"
 description: "Google, Gemini modelleriyle çalışan ve web uygulamalarında 500'den fazla XSS açığı tespit eden PageBreak güvenlik ajanını açıkladı."
 category: teknoloji
 date: 2026-10-31T07:51:56.336Z

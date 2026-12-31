@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google araştırmacılarından otonom ajanların öğrenmesini hızlandıran EnvHarness çatısı"
+title: "Google Araştırmacılarından Otonom Ajanların Öğrenmesini Hızlandıran EnvHarness Çatısı"
 description: "Google tarafından geliştirilen EnvHarness, yapay zekâ ajanlarının zayıf yönlerine göre eğitim ortamlarını dinamik olarak uyarlayarak sürekli gelişim sağlamalarını mümkün kılıyor."
 category: yapay-zeka
 date: 2026-10-16T23:20:56.430Z

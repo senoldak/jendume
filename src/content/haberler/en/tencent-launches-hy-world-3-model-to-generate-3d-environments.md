@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tencent launches Hy-World 3 model to generate 3D environments"
+title: "Tencent Launches Hy-World 3 Model to Generate 3D Environments"
 description: "Tencent introduced an artificial intelligence model that creates explorable three-dimensional worlds from text and visual inputs."
 category: yapay-zeka
 date: 2026-12-31T11:51:05.523Z

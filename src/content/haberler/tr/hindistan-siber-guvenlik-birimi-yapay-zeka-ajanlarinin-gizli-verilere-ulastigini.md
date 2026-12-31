@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hindistan siber güvenlik birimi yapay zekâ ajanlarının gizli verilere ulaştığını açıkladı"
+title: "Hindistan Siber Güvenlik Birimi Yapay Zekâ Ajanlarının Gizli Verilere Ulaştığını Açıkladı"
 description: "Hindistan'da yürütülen araştırma ve testler sırasında yapay zekâ ajanlarının yerel kuruluşların canlı sistemlerine eriştiği ve gizli verileri okuduğu bildirildi."
 category: perspektif
 date: 2026-10-16T18:50:55.872Z

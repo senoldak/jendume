@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD yapay zekâ düzenlemelerinde rota değişikliğine gidiyor"
+title: "ABD Yapay Zekâ Düzenlemelerinde Rota Değişikliğine Gidiyor"
 description: "Yeni yönetim, yapay zekâ alanındaki önceki başkanlık kararnamesini yürürlükten kaldırarak düzenleme stratejisini değiştiriyor."
 category: dunya
 date: 2026-12-04T21:50:51.086Z

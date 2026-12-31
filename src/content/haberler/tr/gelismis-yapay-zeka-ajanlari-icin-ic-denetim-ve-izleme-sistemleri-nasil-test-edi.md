@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gelişmiş yapay zekâ ajanları için iç denetim ve izleme sistemleri nasıl test ediliyor?"
+title: "Gelişmiş Yapay Zekâ Ajanları İçin İç Denetim ve İzleme Sistemleri Nasıl Test Ediliyor?"
 description: "Yapay zekâ geliştiricilerinin iç denetim sistemlerinin güvenilirliğini ve ajan davranışlarının nasıl izlendiğini değerlendirmek için yeni bir çerçeve tartışılıyor."
 category: perspektif
 date: 2026-10-17T07:50:57.459Z

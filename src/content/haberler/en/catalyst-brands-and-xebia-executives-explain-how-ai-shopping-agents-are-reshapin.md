@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Catalyst Brands and Xebia executives explain how AI shopping agents are reshaping retail infrastructure"
+title: "Catalyst Brands and Xebia Executives Explain How AI Shopping Agents Are Reshaping Retail Infrastructure"
 description: "As autonomous AI agents begin shopping on behalf of consumers, retail companies are being forced to overhaul their data foundations."
 category: teknoloji
 date: 2026-12-03T03:50:50.559Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS, yazılım hatalarını bulan Project C2 aracını tanıttı"
+title: "AWS, Yazılım Hatalarını Bulan Project C2 Aracını Tanıttı"
 description: "Amazon, yapay zekâ destekli kodlama süreçlerinde insan gözünden kaçan hataları tespit edip düzelten yeni bir sistemi kullanıma sundu."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

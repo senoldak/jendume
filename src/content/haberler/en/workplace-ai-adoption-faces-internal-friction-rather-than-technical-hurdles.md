@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workplace AI adoption faces internal friction rather than technical hurdles"
+title: "Workplace AI Adoption Faces Internal Friction Rather than Technical Hurdles"
 description: "The primary barriers to integrating AI in business are technical limitations, organizational resistance, and operational friction."
 category: ekonomi
 date: 2026-11-25T13:50:54.850Z

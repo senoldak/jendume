@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kuantum işlemcilerde enerji seviyeleri kullanılarak yapay zekâ kapasitesi artırıldı"
+title: "Kuantum İşlemcilerde Enerji Seviyeleri Kullanılarak Yapay Zekâ Kapasitesi Artırıldı"
 description: "Çin Bilim ve Teknoloji Üniversitesi araştırmacıları, fiziksel birim sayısını artırmadan kuantum sinir ağlarının işlem kapasitesini yükselten yeni bir yöntem geliştirdi."
 category: bilim
 date: 2026-11-16T13:50:53.047Z

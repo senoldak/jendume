@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Smart glasses face growing bans across courts and public spaces worldwide"
+title: "Smart Glasses Face Growing Bans Across Courts and Public Spaces Worldwide"
 description: "AI-powered smart glasses equipped with cameras and microphones are increasingly banned in public places due to privacy and security concerns."
 category: perspektif
 date: 2026-11-15T17:50:53.819Z

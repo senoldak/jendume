@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft proposes continuous monitoring systems for artificial intelligence agents"
+title: "Microsoft Proposes Continuous Monitoring Systems for Artificial Intelligence Agents"
 description: "Microsoft stated that AI agents deployed in corporate systems pose internal security risks and recommended continuous monitoring and permission-limiting systems."
 category: teknoloji
 date: 2026-10-20T17:50:55.962Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "The Biological Computing Co. canlı beyin hücrelerinden ilham alan video modelini duyurdu"
+title: "The Biological Computing Co. Canlı Beyin Hücrelerinden İlham Alan Video Modelini Duyurdu"
 description: "San Francisco merkezli The Biological Computing Co., canlı nöronlardan elde edilen verilerle geliştirilen TBC Mischief 1 video modelini piyasaya sürdü."
 category: yapay-zeka
 date: 2026-10-30T17:51:49.117Z

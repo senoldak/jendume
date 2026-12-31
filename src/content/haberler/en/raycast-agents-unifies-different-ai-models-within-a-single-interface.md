@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Raycast Agents unifies different AI models within a single interface"
+title: "Raycast Agents Unifies Different AI Models Within a Single Interface"
 description: "Raycast simplifies developer workflows with a new application that allows users to switch between different AI models."
 category: teknoloji
 date: 2026-12-19T11:50:58.405Z

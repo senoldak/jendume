@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mindmax, sınavlara hazırlık için yapay zekâ destekli özel ders platformu kuruyor"
+title: "Mindmax, Sınavlara Hazırlık İçin Yapay Zekâ Destekli Özel Ders Platformu Kuruyor"
 description: "Memrise'ın kurucuları tarafından geliştirilen Mindmax, profesyonel sınavlara hazırlanan ve yeni beceriler edinmek isteyenler için gerçek zamanlı, etkileşimli bir yapay zekâ öğretmeni sunuyor."
 category: yapay-zeka
 date: 2026-11-05T11:50:53.328Z

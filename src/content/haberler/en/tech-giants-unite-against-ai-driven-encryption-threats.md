@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tech giants unite against AI-driven encryption threats"
+title: "Tech Giants Unite Against AI-Driven Encryption Threats"
 description: "Major tech companies including OpenAI, Google, and Apple are accelerating the transition to new security standards to counter potential AI-driven threats to encryption."
 category: dunya
 date: 2026-12-04T09:50:53.730Z

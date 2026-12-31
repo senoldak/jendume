@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, işletmeler için yeni ChatGPT profil özelliklerini duyurdu"
+title: "OpenAI, İşletmeler İçin Yeni ChatGPT Profil Özelliklerini Duyurdu"
 description: "OpenAI, işletmelerin ChatGPT üzerinde kurumsal profiller oluşturmasını ve ürün akışlarını yönetmesini sağlayan yeni özelliğini beta olarak kullanıma sundu."
 category: teknoloji
 date: 2026-11-11T03:50:50.939Z

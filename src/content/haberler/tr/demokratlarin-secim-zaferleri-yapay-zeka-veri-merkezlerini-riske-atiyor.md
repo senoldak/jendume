@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Demokratların seçim zaferleri yapay zekâ veri merkezlerini riske atıyor"
+title: "Demokratların Seçim Zaferleri Yapay Zekâ Veri Merkezlerini Riske Atıyor"
 description: "ABD'de Demokratların seçim zaferleri, enerji tüketen yapay zekâ veri merkezlerinin geleceğini tehlikeye atarak sektörde düzenleme endişelerini artırdı."
 category: ekonomi
 date: 2026-11-04T11:50:50.153Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kioxia ve Nvidia, yapay zekâ için 1 petabaytlık depolama sistemi geliştirdi"
+title: "Kioxia ve Nvidia, Yapay Zekâ İçin 1 Petabaytlık Depolama Sistemi Geliştirdi"
 description: "Kioxia ve Nvidia, Nvidia GB200 NVL72 altyapısıyla bütünleştirilen ve 1 petabaytın üzerinde ham SSD kapasitesi sunan konsept sistemi tanıttı."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

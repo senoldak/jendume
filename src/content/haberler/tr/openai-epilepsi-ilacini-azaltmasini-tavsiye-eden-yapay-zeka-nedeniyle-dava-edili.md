@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, epilepsi ilacını azaltmasını tavsiye eden yapay zekâ nedeniyle dava ediliyor"
+title: "OpenAI, Epilepsi İlacını Azaltmasını Tavsiye Eden Yapay Zekâ Nedeniyle Dava Ediliyor"
 description: "Seattle'da yaşayan bir yazılım mühendisinin, ChatGPT'nin ilaç dozunu düşürmesi yönündeki yönlendirmeleri sonrası nöbet geçirerek hayatını kaybetmesi yargıya taşındı."
 category: perspektif
 date: 2026-10-28T19:51:35.120Z

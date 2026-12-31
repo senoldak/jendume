@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük dil modelleri insan hafızasının çalışma biçimini tahmin edebiliyor"
+title: "Büyük Dil Modelleri İnsan Hafızasının Çalışma Biçimini Tahmin Edebiliyor"
 description: "Araştırmacılar, yapay zekânın insanların hafızalarından bilgi çağırma süreçlerini diğer insanlardan daha iyi tahmin edebildiğini ve bilişsel performansı artırdığını ortaya koydu."
 category: bilim
 date: 2026-12-21T21:50:54.616Z

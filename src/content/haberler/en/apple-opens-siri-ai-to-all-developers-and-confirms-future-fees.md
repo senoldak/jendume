@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple opens Siri AI to all developers and confirms future fees"
+title: "Apple Opens Siri AI to All Developers and Confirms Future Fees"
 description: "Apple is expanding Siri AI capabilities to all third-party apps, allowing the assistant to perform in-app actions and understand complex, multi-step requests."
 category: teknoloji
 date: 2026-11-04T15:50:49.438Z

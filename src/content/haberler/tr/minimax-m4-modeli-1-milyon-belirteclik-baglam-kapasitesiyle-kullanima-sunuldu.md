@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MiniMax M4 modeli 1 milyon belirteçlik bağlam kapasitesiyle kullanıma sunuldu"
+title: "MiniMax M4 Modeli 1 Milyon Belirteçlik Bağlam Kapasitesiyle Kullanıma Sunuldu"
 description: "MiniMax, yeni nesil M4 modelini API üzerinden geliştiricilere açtı. Model, 1 milyon belirteçlik bağlam penceresi ve uzman karışımı mimarisiyle çalışıyor."
 category: yapay-zeka
 date: 2026-12-07T21:50:59.741Z

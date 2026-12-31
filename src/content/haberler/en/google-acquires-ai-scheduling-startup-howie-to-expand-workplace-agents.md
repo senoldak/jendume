@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google acquires AI scheduling startup Howie to expand workplace agents"
+title: "Google Acquires AI Scheduling Startup Howie to Expand Workplace Agents"
 description: "Google Labs has acquired Howie, an AI scheduling assistant that automatically manages calendars and books meetings via email."
 category: teknoloji
 date: 2026-11-17T17:50:56.283Z

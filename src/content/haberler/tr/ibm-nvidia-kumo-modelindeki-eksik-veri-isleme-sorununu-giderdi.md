@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IBM, Nvidia'nın Kumo modelindeki eksik veri işleme sorununu giderdi"
+title: "IBM, Nvidia'nın Kumo Modelindeki Eksik Veri İşleme Sorununu Giderdi"
 description: "IBM araştırmacıları, Nvidia'nın tablo verisi modeli Kumo'yu 15.000 sentetik veri setiyle eğiterek eksik verileri yorumlama yeteneğini geliştirdi."
 category: yapay-zeka
 date: 2026-12-15T17:51:02.539Z

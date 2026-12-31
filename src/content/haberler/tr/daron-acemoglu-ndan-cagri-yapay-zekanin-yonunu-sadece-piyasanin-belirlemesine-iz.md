@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Daron Acemoğlu’ndan çağrı: “Yapay zekânın yönünü sadece piyasanın belirlemesine izin vermeyin”"
+title: "Daron Acemoğlu’ndan Çağrı: “Yapay Zekânın Yönünü Sadece Piyasanın Belirlemesine İzin Vermeyin”"
 description: "2024 Nobel İktisat Ödülü sahibi Prof. Dr. Daron Acemoğlu, yapay zekânın insan emeğini dışlayan değil, çalışanları ve demokratik kurumları güçlendiren bir yönde geliştirilmesi gerektiğini vurguladı."
 category: ekonomi
 date: 2026-10-10T11:00:00Z
@@ -15,7 +15,7 @@ Bilim Akademisi üyesi ve 2024 Nobel İktisat Ödülü sahibi Prof. Dr. Daron Ac
 
 Acemoğlu’na göre teknolojinin insanlığa kendiliğinden refah getireceği düşüncesi tarihsel olarak doğru değil. Sanayi devriminden bugüne teknolojik sıçramalar, ancak çalışanların sesini duyurabildiği, kurumların adil kurallar koyduğu ve bilimin toplumsal yararı gözettiği dönemlerde geniş kitlelerin yaşam standardını yükseltti.
 
-## İnsanı ikame eden değil, insanı güçlendiren teknoloji
+## İnsanı İkame Eden Değil, İnsanı Güçlendiren Teknoloji
 
 Yapay zekânın mevcut gelişim rotasının çoğu zaman insan emeğini devre dışı bırakmaya ve bilgiyi birkaç merkeze toplamaya odaklandığını belirten Acemoğlu, alternatif bir yolun mümkün olduğunu vurguluyor: yapay zekâyı öğretmenlerin, sağlık çalışanlarının, mühendislerin ve işçilerin karar alma kapasitesini artıran güvenilir bir yardımcı olarak tasarlamak.
 

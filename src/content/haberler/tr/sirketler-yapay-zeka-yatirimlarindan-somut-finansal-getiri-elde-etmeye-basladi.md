@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Şirketler yapay zekâ yatırımlarından somut finansal getiri elde etmeye başladı"
+title: "Şirketler Yapay Zekâ Yatırımlarından Somut Finansal Getiri Elde Etmeye Başladı"
 description: "Küresel şirketler üçüncü çeyrek bilançolarında yapay zekâ yatırımlarının maliyetleri düşürdüğünü ve gelirleri artırdığını açıklamaya başladı."
 category: ekonomi
 date: 2026-11-01T07:51:00.954Z

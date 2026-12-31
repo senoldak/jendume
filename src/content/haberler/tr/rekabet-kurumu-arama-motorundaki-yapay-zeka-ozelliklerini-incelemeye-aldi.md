@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Rekabet Kurumu arama motorundaki yapay zekâ özelliklerini incelemeye aldı"
+title: "Rekabet Kurumu Arama Motorundaki Yapay Zekâ Özelliklerini İncelemeye Aldı"
 description: "Rekabet Kurumu, Google'ın arama motorunda sunduğu yapay zekâ ön izlemeleri ve modu için resmî soruşturma açıp geçici tedbir kararı çıkardı."
 category: ekonomi
 date: 2026-11-02T15:51:02.238Z

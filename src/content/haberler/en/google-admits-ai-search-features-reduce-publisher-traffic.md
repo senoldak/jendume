@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google admits AI search features reduce publisher traffic"
+title: "Google Admits AI Search Features Reduce Publisher Traffic"
 description: "In a briefly published blog post, Google acknowledged that AI-powered search summaries keep users away from source links, breaking the traditional web contract."
 category: perspektif
 date: 2026-12-22T17:51:01.881Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI ordered to turn over hiring records in Apple trade secrets case"
+title: "OpenAI Ordered to Turn over Hiring Records in Apple Trade Secrets Case"
 description: "A court has ruled that Apple will gain expedited access to OpenAI's hiring materials and messaging logs as part of an ongoing trade secrets lawsuit."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

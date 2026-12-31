@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zendesk, yapay zekâ hizmetlerinde sonuç odaklı ücretlendirme modeline geçiyor"
+title: "Zendesk, Yapay Zekâ Hizmetlerinde Sonuç Odaklı Ücretlendirme Modeline Geçiyor"
 description: "Müşteri hizmetleri platformu, kullanıcı başına ücretlendirme yerine yapay zekânın çözdüğü problem başına ödeme alınan yeni bir sisteme geçiş yapıyor."
 category: teknoloji
 date: 2026-11-11T03:50:50.939Z

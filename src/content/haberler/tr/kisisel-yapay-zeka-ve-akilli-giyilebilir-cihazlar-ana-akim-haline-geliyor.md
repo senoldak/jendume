@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kişisel yapay zekâ ve akıllı giyilebilir cihazlar ana akım haline geliyor"
+title: "Kişisel Yapay Zekâ ve Akıllı Giyilebilir Cihazlar Ana Akım Haline Geliyor"
 description: "Qualcomm Technologies tarafından yayımlanan yeni bir rapor, tüketicilerin kişiselleştirilmiş yapay zekâ asistanlarına ve akıllı giyilebilir cihazlara olan ilgisinin hızla arttığını ortaya koyuyor."
 category: teknoloji
 date: 2026-10-30T11:51:34.759Z

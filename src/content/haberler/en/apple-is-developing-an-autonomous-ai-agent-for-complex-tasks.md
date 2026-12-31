@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple is developing an autonomous AI agent for complex tasks"
+title: "Apple Is Developing an Autonomous AI Agent for Complex Tasks"
 description: "A leaked job posting reveals Apple is working on an advanced autonomous AI agent capable of writing code and operating applications independently."
 category: teknoloji
 date: 2026-11-23T13:50:50.806Z

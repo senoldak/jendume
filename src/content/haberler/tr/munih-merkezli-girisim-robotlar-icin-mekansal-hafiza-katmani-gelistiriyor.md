@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Münih merkezli girişim robotlar için mekansal hafıza katmanı geliştiriyor"
+title: "Münih Merkezli Girişim Robotlar İçin Mekansal Hafıza Katmanı Geliştiriyor"
 description: "Münih merkezli Spranic, robotların fiziksel çevrelerini anlamalarını ve değişen koşullara uyum sağlamalarını kolaylaştıracak mekansal bir hafıza katmanı geliştiriyor."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

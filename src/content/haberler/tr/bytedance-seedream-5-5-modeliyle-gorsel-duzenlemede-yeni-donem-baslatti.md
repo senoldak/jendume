@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ByteDance Seedream 5,5 modeliyle görsel düzenlemede yeni dönem başlattı"
+title: "ByteDance Seedream 5,5 Modeliyle Görsel Düzenlemede Yeni Dönem Başlattı"
 description: "ByteDance, aynı görsel üzerinde 100 kez üst üste düzenleme yapabilen ve şeffaf arka plan üretebilen Seedream 5,5 yapay zekâ modelini tanıttı."
 category: yapay-zeka
 date: 2026-11-10T03:50:57.410Z

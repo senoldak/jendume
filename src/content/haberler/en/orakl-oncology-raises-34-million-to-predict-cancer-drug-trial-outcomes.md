@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Orakl Oncology raises $34 million to predict cancer drug trial outcomes"
+title: "Orakl Oncology Raises $34 Million to Predict Cancer Drug Trial Outcomes"
 description: "The Paris-based startup is using AI to forecast the efficacy of cancer treatments before clinical trials, aiming to streamline drug development."
 category: bilim
 date: 2026-11-12T17:50:52.116Z

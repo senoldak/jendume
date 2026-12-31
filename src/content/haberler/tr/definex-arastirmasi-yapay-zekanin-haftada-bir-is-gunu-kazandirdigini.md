@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DefineX araştırması yapay zekânın haftada bir iş günü kazandırdığını gösteriyor"
+title: "DefineX Araştırması Yapay Zekânın Haftada Bir İş Günü Kazandırdığını Gösteriyor"
 description: "Teknoloji profesyonelleri yapay zekâ araçlarıyla haftada ortalama 8 saat kazanırken, üretilen işlerin doğrulanması için harcanan çaba da artıyor."
 category: teknoloji
 date: 2026-12-14T09:50:51.992Z

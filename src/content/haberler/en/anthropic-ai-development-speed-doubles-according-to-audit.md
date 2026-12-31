@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic AI development speed doubles according to audit"
+title: "Anthropic AI Development Speed Doubles According to Audit"
 description: "Nonprofit organization METR found that Anthropic's model improvement rate has roughly doubled, driven largely by AI being used in the company's own research."
 category: yapay-zeka
 date: 2026-11-06T13:50:56.034Z

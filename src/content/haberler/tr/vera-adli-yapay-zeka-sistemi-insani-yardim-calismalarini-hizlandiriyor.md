@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "VERA adlı yapay zekâ sistemi insani yardım çalışmalarını hızlandırıyor"
+title: "VERA Adlı Yapay Zekâ Sistemi İnsani Yardım Çalışmalarını Hızlandırıyor"
 description: "İnsani yardım kuruluşları, çatışma bölgelerindeki araştırma süreçlerini kısaltmak için VERA adlı çoklu yapay zekâ ajanını kullanmaya başladı."
 category: yapay-zeka
 date: 2026-10-30T13:51:58.733Z

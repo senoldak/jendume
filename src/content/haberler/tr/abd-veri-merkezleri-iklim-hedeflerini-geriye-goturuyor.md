@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD veri merkezleri iklim hedeflerini geriye götürüyor"
+title: "ABD Veri Merkezleri İklim Hedeflerini Geriye Götürüyor"
 description: "Yeni veri merkezleri ve yapay zekâ projeleri nedeniyle Amerika Birleşik Devletleri'nde sera gazı emisyonlarının hızla artması bekleniyor."
 category: teknoloji
 date: 2026-11-01T17:50:58.361Z

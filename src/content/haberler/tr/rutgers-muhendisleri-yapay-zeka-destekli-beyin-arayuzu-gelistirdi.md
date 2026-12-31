@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Rutgers mühendisleri yapay zekâ destekli beyin arayüzü geliştirdi"
+title: "Rutgers Mühendisleri Yapay Zekâ Destekli Beyin Arayüzü Geliştirdi"
 description: "Rutgers Üniversitesi mühendisleri, yapay zekâ kullanarak beyin dalgalarını kelimelere ve cümlelere çok daha hızlı dönüştüren yeni bir iletişim arayüzü geliştirdi."
 category: bilim
 date: 2026-11-20T21:50:51.541Z

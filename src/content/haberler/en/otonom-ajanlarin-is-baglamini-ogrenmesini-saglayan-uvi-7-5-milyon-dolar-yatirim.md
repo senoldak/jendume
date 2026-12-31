@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Uvi raises $7.5M to give autonomous AI agents persistent business context"
+title: "Uvi Raises $7.5M to Give Autonomous AI Agents Persistent Business Context"
 description: "Artificial intelligence startup Uvi has secured $7.5 million in seed funding for a context reasoning layer that drastically lowers the cost of deploying autonomous agents."
 category: ekonomi
 date: 2026-10-14T12:51:04.391Z

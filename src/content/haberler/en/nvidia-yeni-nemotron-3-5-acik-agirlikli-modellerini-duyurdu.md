@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA announces new Nemotron 3.5 open-weight models"
+title: "NVIDIA Announces New Nemotron 3.5 Open-Weight Models"
 description: "NVIDIA has officially unveiled its new Nemotron 3.5 open-weight models designed for enterprise AI agents and edge computing scenarios."
 category: teknoloji
 date: 2026-10-20T13:50:57.703Z

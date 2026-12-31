@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Lumai optik tabanlı sunucularını İngiltere'deki veri merkezlerinde test etmeye başlıyor"
+title: "Lumai Optik Tabanlı Sunucularını İngiltere'deki Veri Merkezlerinde Test Etmeye Başlıyor"
 description: "İngiltere merkezli bir girişim, yapay zekâ hesaplamalarını ışık hüzmeleriyle yaparak enerji tüketimini düşürmeyi hedefleyen yeni sunucu teknolojisini gerçek dünya koşullarında deniyor."
 category: teknoloji
 date: 2026-11-03T17:51:01.548Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google updates Gemini Task mode with new Gemini 4 Hydrogen model"
+title: "Google Updates Gemini Task Mode with New Gemini 4 Hydrogen Model"
 description: "Google has updated the Task mode of its Gemini AI assistant with the new Gemini 4 Hydrogen model, enhancing speed and e-commerce capabilities."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google updates Gemini models with safeguards against breaking encryption"
+title: "Google Updates Gemini Models with Safeguards Against Breaking Encryption"
 description: "Google is introducing new guardrails for its Gemini AI models to prevent them from being used to break or weaken widely used cryptographic schemes."
 category: teknoloji
 date: 2026-12-27T19:50:58.042Z

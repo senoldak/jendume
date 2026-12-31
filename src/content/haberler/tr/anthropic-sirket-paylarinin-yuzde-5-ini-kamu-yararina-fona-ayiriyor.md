@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic şirket paylarının yüzde 5'ini kamu yararına fona ayırıyor"
+title: "Anthropic Şirket Paylarının Yüzde 5'ini Kamu Yararına Fona Ayırıyor"
 description: "Anthropic, şirket paylarının yüzde 5'ini kamu yararına çalışacak yeni bir fona ayırma planını duyurdu."
 category: ekonomi
 date: 2026-10-19T03:50:52.743Z

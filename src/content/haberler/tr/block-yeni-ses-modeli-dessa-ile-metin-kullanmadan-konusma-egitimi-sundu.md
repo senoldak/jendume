@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Block yeni ses modeli Dessa ile metin kullanmadan konuşma eğitimi sundu"
+title: "Block Yeni Ses Modeli Dessa ile Metin Kullanmadan Konuşma Eğitimi Sundu"
 description: "Block yapay zekâ araştırma laboratuvarı, yalnızca insan konuşmalarıyla eğitilen tam çift yönlü ses modeli Dessa'yı duyurdu."
 category: yapay-zeka
 date: 2026-10-29T09:51:34.726Z

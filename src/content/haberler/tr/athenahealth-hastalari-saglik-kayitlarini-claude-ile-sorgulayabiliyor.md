@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Athenahealth hastaları sağlık kayıtlarını Claude ile sorgulayabiliyor"
+title: "Athenahealth Hastaları Sağlık Kayıtlarını Claude ile Sorgulayabiliyor"
 description: "ABD'nin önde gelen sağlık teknolojisi sağlayıcılarından biri, hastaların tıbbi kayıtlarına erişimini kolaylaştırmak amacıyla Anthropic ile iş birliğine gitti."
 category: yapay-zeka
 date: 2026-11-02T19:51:01.794Z

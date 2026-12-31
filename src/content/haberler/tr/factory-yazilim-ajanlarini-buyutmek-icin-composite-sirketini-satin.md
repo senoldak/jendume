@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Factory yazılım ajanlarını büyütmek için Composite şirketini satın aldı"
+title: "Factory Yazılım Ajanlarını Büyütmek İçin Composite Şirketini Satın Aldı"
 description: "Kurumsal yazılım ajanları geliştiren Factory, tarayıcı otomasyonu üzerine çalışan Composite şirketini bünyesine kattı."
 category: ekonomi
 date: 2026-12-24T19:50:53.423Z

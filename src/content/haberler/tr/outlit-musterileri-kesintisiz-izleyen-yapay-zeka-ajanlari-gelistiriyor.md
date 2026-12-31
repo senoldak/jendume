@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Outlit müşterileri kesintisiz izleyen yapay zekâ ajanları geliştiriyor"
+title: "Outlit Müşterileri Kesintisiz İzleyen Yapay Zekâ Ajanları Geliştiriyor"
 description: "Silikon Vadisi girişimi Outlit, şirketlerin müşterilerini her an takip etmesi için yapay zekâ ajanları hazırlıyor."
 category: yapay-zeka
 date: 2026-10-17T05:50:56.104Z

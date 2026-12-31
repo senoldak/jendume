@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Massachusetts sürücüsüz araçlara yönelik yasal düzenlemeyi geri çekti"
+title: "Massachusetts Sürücüsüz Araçlara Yönelik Yasal Düzenlemeyi Geri Çekti"
 description: "Eyalet yönetimi, sürücüsüz araçların ticari faaliyetlerine izin verecek yasal düzenlemeyi, sendikalı çalışanların yoğun baskısı üzerine tasarıdan çıkardı."
 category: dunya
 date: 2026-12-01T15:51:08.780Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia cuts gaming GPU supply to prioritize AI accelerator production"
+title: "Nvidia Cuts Gaming GPU Supply to Prioritize AI Accelerator Production"
 description: "Nvidia is reducing shipments of gaming-focused graphics cards to meet the surging demand for its AI data center accelerators."
 category: ekonomi
 date: 2026-11-26T09:50:50.635Z

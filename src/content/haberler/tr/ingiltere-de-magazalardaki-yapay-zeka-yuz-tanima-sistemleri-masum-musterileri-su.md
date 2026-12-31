@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere'de mağazalardaki yapay zekâ yüz tanıma sistemleri masum müşterileri suçluyor"
+title: "İngiltere'de Mağazalardaki Yapay Zekâ Yüz Tanıma Sistemleri Masum Müşterileri Suçluyor"
 description: "İngiltere'de perakende mağazalarında kullanılan yapay zekâ destekli yüz tanıma sistemleri, müşterilerin hırsızlıkla yanlışlıkla suçlanmasında endişe verici bir artışa yol açtı."
 category: perspektif
 date: 2026-11-01T13:50:57.530Z

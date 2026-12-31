@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Terra Security otonom ajanlarla siber güvenlik açıklarını saniyeler içinde buluyor"
+title: "Terra Security Otonom Ajanlarla Siber Güvenlik Açıklarını Saniyeler İçinde Buluyor"
 description: "Terra Security, yapay zekâ tabanlı otonom ajanlar kullanarak geleneksel sızma testlerini haftalardan saatlere indiren yeni platformunu duyurdu."
 category: teknoloji
 date: 2026-11-12T13:50:50.442Z

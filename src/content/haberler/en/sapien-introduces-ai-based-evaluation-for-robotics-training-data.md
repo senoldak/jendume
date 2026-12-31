@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sapien introduces AI-based evaluation for robotics training data"
+title: "Sapien Introduces AI-Based Evaluation for Robotics Training Data"
 description: "As data quality emerges as a major bottleneck in robotics training, Sapien deploys AI evaluation systems to assess training data before model development."
 category: teknoloji
 date: 2026-12-02T15:50:55.981Z

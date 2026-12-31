@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft and SpaceX adopt Super Intelligence term following political pressure"
+title: "Microsoft and SpaceX Adopt Super Intelligence Term Following Political Pressure"
 description: "Following US President Donald Trump's decree to replace the term artificial intelligence, major tech companies including Microsoft and SpaceX have started using Super Intelligence in official documents."
 category: dunya
 date: 2026-10-31T03:51:33.047Z

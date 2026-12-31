@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPT-5.6 Sol modeli PHP programlama dilinde kritik güvenlik açıkları tespit etti"
+title: "GPT-5.6 Sol Modeli PHP Programlama Dilinde Kritik Güvenlik Açıkları Tespit Etti"
 description: "Yapay zekâ modeli GPT-5.6 Sol kullanılarak PHP programlama dilinde kritik açıklar keşfedildi ve küresel bir koordinasyon süreci başlatıldı."
 category: teknoloji
 date: 2026-10-21T15:51:28.381Z

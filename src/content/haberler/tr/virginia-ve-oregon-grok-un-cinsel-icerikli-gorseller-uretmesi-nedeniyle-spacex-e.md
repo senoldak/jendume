@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Virginia ve Oregon, Grok'un cinsel içerikli görseller üretmesi nedeniyle SpaceX'e dava açtı"
+title: "Virginia ve Oregon, Grok'un Cinsel İçerikli Görseller Üretmesi Nedeniyle SpaceX'e Dava Açtı"
 description: "Virginia ve Oregon eyaletleri, SpaceX'in yapay zekâ modeli Grok'un rıza dışı cinsel içerikli görseller üretmesine izin verdiği gerekçesiyle dava açtı."
 category: dunya
 date: 2026-11-23T13:50:50.806Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Independent researchers gain employee-level access inside AI lab"
+title: "Independent Researchers Gain Employee-Level Access Inside AI Lab"
 description: "Anthropic has granted employee-level access to six METR researchers to independently assess its AI models and safety practices."
 category: perspektif
 date: 2026-10-15T20:51:00.086Z

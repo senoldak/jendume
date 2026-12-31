@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Spotify yapay zekâ ajanlarının tercih ettiği müzik servisi olmayı hedefliyor"
+title: "Spotify Yapay Zekâ Ajanlarının Tercih Ettiği Müzik Servisi Olmayı Hedefliyor"
 description: "Spotify, üçüncü çeyrekte 788 milyon aktif kullanıcıya ulaşırken Co-CEO Gustav Söderström, yapay zekâ ajanlarının çağında eğlence sektörünün büyüyeceğini ve Spotify'ın bu süreçte stratejik bir konuma sahip olduğunu belirtti."
 category: teknoloji
 date: 2026-10-22T15:51:01.964Z

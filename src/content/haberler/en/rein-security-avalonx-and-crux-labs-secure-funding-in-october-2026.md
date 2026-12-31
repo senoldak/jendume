@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Rein Security, AvalonX and Crux Labs secure funding in October 2026"
+title: "Rein Security, AvalonX and Crux Labs Secure Funding in October 2026"
 description: "Three startups focused on artificial intelligence agent security announced a total of up to $41 million in investments in October 2026."
 category: ekonomi
 date: 2026-11-02T07:50:58.393Z

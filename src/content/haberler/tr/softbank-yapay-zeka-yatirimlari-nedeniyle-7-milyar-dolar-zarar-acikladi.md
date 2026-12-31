@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SoftBank yapay zekâ yatırımları nedeniyle 7 milyar dolar zarar açıkladı"
+title: "SoftBank Yapay Zekâ Yatırımları Nedeniyle 7 Milyar Dolar Zarar Açıkladı"
 description: "Yapay zekâ altyapı projelerine yoğun yatırım yapan SoftBank, son çeyrekte ciddi bir mali kayıp yaşayarak iki yıl aradan sonra ilk kez zarar etti."
 category: ekonomi
 date: 2026-11-12T13:50:50.442Z

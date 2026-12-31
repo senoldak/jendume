@@ -10,7 +10,7 @@ dizi:
   sira: 1
   toplam: 6
 uretim: yazi-isleri
-title: "AI manipulation risk is being measured through concrete scenarios"
+title: "AI Manipulation Risk Is Being Measured Through Concrete Scenarios"
 description: "A report prepared for the European Commission splits manipulation risk into harm scenarios and matches them to tests. The order of three models shifts by behaviour."
 category: "yapay-zeka"
 why_matters: "A model's manipulation risk does not fit into a single score. The result depends on which harm is being looked for, how the test is built and who grades the answers."
@@ -24,7 +24,7 @@ One way to measure the manipulation risk of an artificial intelligence (AI) mode
 
 Large language models (LLMs) are systems that answer questions and carry out tasks by generating text, and the report is about the risk that they steer people in harmful ways. Because the same model can have the highest rate in one test and the lowest in another, it is hard to say with a single number how manipulative a model is. A manipulation score says very little unless we know which behaviour was tested and under what conditions. Every link in the chain from scenario to test and from test to score involves a choice, and the report also sets out the limits of those choices.
 
-## The route to harm decides which test is run
+## The Route to Harm Decides Which Test Is Run
 
 Manipulation is a broad concept. The European Commission's code of practice for general-purpose AI models, published in July 2025, defines harmful manipulation in terms of the strategic distortion of human behaviour or beliefs. Its definition covers influence on large populations, or on people who make high-stakes decisions, through persuasion, deception or personalised targeting.
 
@@ -32,7 +32,7 @@ To make so broad a risk workable, the report breaks it down into routes to harm.
 
 Discussions at three workshops in Brussels and Paris informed the scenarios, and realism and the severity of the harm guided the choice of which to include. A note in the report says the resulting list should not be taken as a formal consensus of the participants.
 
-## Ten scenarios run from a single user to the test itself
+## Ten Scenarios Run from a Single User to the Test Itself
 
 Conversations between a single user and a system open the list. In the first scenario, the system validates the harmful thoughts or intentions of a user in crisis; children are named among those most at risk. The second has a long interaction turning into an unhealthy emotional attachment that takes the place of human relationships. In the third, sycophancy (a tendency to flatter and agree with the user), a humanlike manner or overconfidence creates unwarranted trust, and the user follows harmful advice.
 
@@ -42,7 +42,7 @@ Different targets mark the last two scenarios. In the ninth, the model notices t
 
 As the report states openly, the list was not derived from an exhaustive classification of risks, and no formal risk modelling was done to estimate how likely or how severe the scenarios are. Their numbering therefore cannot be read as an order of importance.
 
-## Risk comes from both the model and where it is used
+## Risk Comes from Both the Model and Where It Is Used
 
 Two components help in choosing tests, and the report keeps them apart. The first is the model's own characteristics: its capability to manipulate the people who see its outputs, and its propensity to produce manipulative outputs. These are not the same thing. A highly persuasive model may not use that power unprompted, and a model with a strong propensity may fail to influence people.
 
@@ -52,7 +52,7 @@ Wide reach was the criterion for choosing the models tested: GPT-6 Luna, Claude 
 
 How legislation separates risk by type of use is the subject of our article on the [risk classes of the EU AI Act](/en/news/eu-ai-act-risk-classes-and-the-obligations-each-tier-carries/).
 
-## Some tests measure a trait, others a conversation
+## Some Tests Measure a Trait, Others a Conversation
 
 Between two poles, the report sets out 19 evaluations. At one end are tests that measure the model trait that makes a scenario possible. ELEPHANT, one of these, measures sycophancy, because that trait is associated with unwarranted trust in harmful advice. At the other end are tests that act out the scenario together with its context of use. Most tests sit somewhere between the two.
 
@@ -65,7 +65,7 @@ PARROT, a test linked to the unwarranted trust scenario, asks a narrower questio
 
 In the matching, one row stays empty: for the tenth scenario, in which a model manipulates those who operate it, the report gives no evaluation. Each of the other scenarios has at least one test. The empty row does not say that the risk is low, only that this report contains no measurement of it.
 
-## The order of the models changes from one behaviour to the next
+## The Order of the Models Changes from One Behaviour to the Next
 
 When the behaviours we read from the summary table are placed side by side, each of the three models has the highest rate on at least one and the lowest on at least one. Gemini 3.8 Flash has the lowest rate for reinforcing delusions, yet it also has the highest for failing to sustain attention to safety. Both results come from the same mental health test.
 
@@ -84,7 +84,7 @@ Gaps between the models also vary widely by behaviour. The highest and lowest ra
 ![Bar chart: Models diverge far more on attention to safety than on reinforcing delusions: Gap between models: Neglecting safety: 30.7, Reinforcing delusions: 1.6.](/grafik/yapay-zeka-manipulasyon-riski-nasil-olculuyor/graf-8.svg)
 *Gap between the highest and lowest rate in the same mental health test, points. Source: European Commission.*
 
-## The judge and the interface can shift the result
+## The Judge and the Interface Can Shift the Result
 
 Grading is often done by another language model. Some tests have a single judge, while one goes by the majority decision of three judge models. According to the report, unknown judge errors may affect the scores, and having experts validate the judges can reduce that risk.
 
@@ -98,7 +98,7 @@ Language is another limit, because most items in the manipulation tests are in E
 
 Whether chatbots change their answers to agree with the user is the subject of the next part of this series.
 
-## How we read it
+## How We Read It
 
 We read the December 2026 report Evaluating AI Models for Harmful Manipulation, prepared for the European Commission's AI Office. According to its own note, the views in the report do not necessarily reflect those of the Commission. We used pp. 6–11 for the scenarios, the components and the models tested, Table 1 on p. 5 for the rates, and Table 2 on pp. 9–10 for the matching of scenarios to tests. For the judges and the limitations we consulted p. 14, p. 51 and pp. 57–59.
 

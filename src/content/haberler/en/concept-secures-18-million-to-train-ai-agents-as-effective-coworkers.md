@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Concept secures $18 million to train AI agents as effective coworkers"
+title: "Concept Secures $18 Million to Train AI Agents as Effective Coworkers"
 description: "Startup Concept has raised $18 million in seed funding to develop \"Operator,\" an AI agent designed to integrate into companies through a human-like onboarding process."
 category: yapay-zeka
 date: 2026-12-08T21:50:53.808Z

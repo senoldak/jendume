@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Workspace Models robot kollarına hızlı tepki yeteneği kazandırdı"
+title: "Workspace Models Robot Kollarına Hızlı Tepki Yeteneği Kazandırdı"
 description: "Araştırmacılar, robot kollarının çevrelerindeki değişikliklere milisaniyeler içinde tepki vermesini sağlayan Workspace Models adlı yeni bir bellek yaklaşımı geliştirdi."
 category: teknoloji
 date: 2026-12-01T21:50:52.612Z

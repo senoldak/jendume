@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mirendil, 10 milyon token bağlam penceresine sahip ilk kodlama modeli Fern 0.1'i duyurdu"
+title: "Mirendil, 10 Milyon Token Bağlam Penceresine Sahip İlk Kodlama Modeli Fern 0.1'i Duyurdu"
 description: "Mirendil, yapay zekâ araştırma ve geliştirme çalışmalarına odaklanan ilk modeli Fern 0.1'i tanıttı. Model, 10 milyon tokenlik devasa bağlam penceresiyle dikkat çekiyor."
 category: yapay-zeka
 date: 2026-10-27T13:51:00.538Z

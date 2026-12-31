@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Princeton University researchers build computer using living brain cells"
+title: "Princeton University Researchers Build Computer Using Living Brain Cells"
 description: "Researchers at Princeton University have created a novel computing device by fusing living neural tissue with advanced electronics in a three-dimensional architecture."
 category: bilim
 date: 2026-12-01T03:50:52.856Z

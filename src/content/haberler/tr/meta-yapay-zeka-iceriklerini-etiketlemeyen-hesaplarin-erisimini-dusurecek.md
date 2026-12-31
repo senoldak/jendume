@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yapay zekâ içeriklerini etiketlemeyen hesapların erişimini düşürecek"
+title: "Meta Yapay Zekâ İçeriklerini Etiketlemeyen Hesapların Erişimini Düşürecek"
 description: "Meta, Facebook ve Instagram'da gerçekçi yapay zekâ içeriklerini etiketlemeyen içerik üreticilerinin erişimini kısıtlayacağını açıkladı."
 category: perspektif
 date: 2026-12-02T17:50:59.325Z

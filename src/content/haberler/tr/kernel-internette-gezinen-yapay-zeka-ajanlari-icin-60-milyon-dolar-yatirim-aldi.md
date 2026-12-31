@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "KERNEL, internette gezinen yapay zekâ ajanları için 60 milyon dolar yatırım aldı"
+title: "KERNEL, İnternette Gezinen Yapay Zekâ Ajanları İçin 60 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ajanlarının internette insan gibi işlem yapabilmesini sağlayan KERNEL, yeni yatırım turuyla değerlemesini 600 milyon dolara taşıdı."
 category: teknoloji
 date: 2026-12-01T17:51:05.276Z

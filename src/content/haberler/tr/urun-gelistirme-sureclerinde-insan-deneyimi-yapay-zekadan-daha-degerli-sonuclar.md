@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ürün geliştirme süreçlerinde insan deneyimi yapay zekâdan daha değerli sonuçlar veriyor"
+title: "Ürün Geliştirme Süreçlerinde İnsan Deneyimi Yapay Zekâdan Daha Değerli Sonuçlar Veriyor"
 description: "Georgia State Üniversitesi araştırması, yapay zekânın teknik konularda başarılı olduğunu ancak günlük yaşam zorluklarını çözmede insan deneyiminin hâlâ üstün olduğunu ortaya koydu."
 category: yapay-zeka
 date: 2026-12-04T15:50:49.231Z

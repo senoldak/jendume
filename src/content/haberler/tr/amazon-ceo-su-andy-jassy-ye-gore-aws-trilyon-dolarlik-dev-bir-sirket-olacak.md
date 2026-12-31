@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon CEO'su Andy Jassy'ye göre AWS trilyon dolarlık dev bir şirket olacak"
+title: "Amazon CEO'su Andy Jassy'ye Göre AWS Trilyon Dolarlık Dev Bir Şirket Olacak"
 description: "Amazon CEO'su Andy Jassy, yapay zekâ altyapı yatırımlarının büyüme getireceğini belirterek AWS'nin gelecekte trilyon dolarlık gelir elde eden bir işletme olacağını açıkladı."
 category: ekonomi
 date: 2026-10-30T03:51:42.208Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mastiff production servers may have lost entire season files to an autonomous agent"
+title: "Mastiff Production Servers May Have Lost Entire Season Files to an Autonomous Agent"
 description: "The Swedish reality show The Challenge Sverige has been postponed to 2027 after all edited season files were deleted from servers."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

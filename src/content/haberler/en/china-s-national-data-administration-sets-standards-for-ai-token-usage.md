@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China’s National Data Administration sets standards for AI token usage"
+title: "China’s National Data Administration Sets Standards for AI Token Usage"
 description: "China is developing new quality and billing standards for AI tokens, the fundamental units of AI processing."
 category: ekonomi
 date: 2026-11-21T15:50:54.464Z

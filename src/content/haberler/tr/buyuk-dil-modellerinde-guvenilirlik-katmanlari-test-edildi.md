@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük dil modellerinde güvenilirlik katmanları test edildi"
+title: "Büyük Dil Modellerinde Güvenilirlik Katmanları Test Edildi"
 description: "Yapay zekâ modellerinin klinik metinlerdeki güvenilirliğini artırmak için test edilen güvenlik katmanlarının, hataları düzeltmek yerine yalnızca güvenilirlik düzeyine göre sıraladığı ortaya çıktı."
 category: yapay-zeka
 date: 2026-11-10T09:50:52.381Z

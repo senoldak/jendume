@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta gelecekteki veri merkezi ve altyapı projeleri için 825 milyar dolarlık taahhütte bulundu"
+title: "Meta Gelecekteki Veri Merkezi ve Altyapı Projeleri İçin 825 Milyar Dolarlık Taahhütte Bulundu"
 description: "Meta, yapay zekâ altyapısı ve veri merkezleri için gelecekteki kira ve sözleşme taahhütlerinin 825 milyar dolara ulaştığını açıkladı."
 category: ekonomi
 date: 2026-10-22T15:51:01.964Z

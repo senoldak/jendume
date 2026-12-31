@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Brookfield and Drax plan $27 billion AI data center in North Yorkshire"
+title: "Brookfield and Drax Plan $27 Billion AI Data Center in North Yorkshire"
 description: "Brookfield and energy firm Drax have agreed to jointly develop a massive AI data center in northern England to boost computing infrastructure."
 category: ekonomi
 date: 2026-11-03T09:50:57.338Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google introduces Nano Banana 3 to elevate AI image generation"
+title: "Google Introduces Nano Banana 3 to Elevate AI Image Generation"
 description: "Google unveils its new image model, Nano Banana 3, alongside interface updates for the Gemini app designed for professional creative control."
 category: yapay-zeka
 date: 2026-12-08T17:50:53.505Z

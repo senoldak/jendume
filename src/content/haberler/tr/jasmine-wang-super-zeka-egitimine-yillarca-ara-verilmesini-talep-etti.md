@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Jasmine Wang süper zekâ eğitimine yıllarca ara verilmesini talep etti"
+title: "Jasmine Wang Süper Zekâ Eğitimine Yıllarca Ara Verilmesini Talep Etti"
 description: "OpenAI'ın eski güvenlik araştırmacısı Jasmine Wang, süper zekâ sistemlerinin kontrol edilemez olduğunu savunarak geliştirme süreçlerinin durdurulması çağrısında bulundu."
 category: perspektif
 date: 2026-12-17T13:50:50.334Z

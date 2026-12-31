@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Discovery Loop, bilimsel araştırmaları otomatikleştirmek için 1,2 milyar dolar yatırım aldı"
+title: "Discovery Loop, Bilimsel Araştırmaları Otomatikleştirmek İçin 1,2 Milyar Dolar Yatırım Aldı"
 description: "Eski Google yapay zekâ liderleri tarafından kurulan Discovery Loop, bilimsel deneyleri ve mühendislik süreçlerini otomatikleştiren yapay zekâ ajanları geliştirmek için bir tohum yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-12-02T17:50:59.325Z

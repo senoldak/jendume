@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CrowdStrike kontrolden çıkan yapay zekâ ajanlarını durduran düğmeyi tanıttı"
+title: "CrowdStrike Kontrolden Çıkan Yapay Zekâ Ajanlarını Durduran Düğmeyi Tanıttı"
 description: "Siber güvenlik şirketi CrowdStrike, kontrolden çıkan yapay zekâ ajanlarını durdurmak için yeni bir acil durdurma düğmesi geliştirdi."
 category: teknoloji
 date: 2026-11-03T19:50:55.983Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, karmaşık bilimsel problemleri çözen yeni çoklu ajan sistemini duyurdu"
+title: "Google, Karmaşık Bilimsel Problemleri Çözen Yeni Çoklu Ajan Sistemini Duyurdu"
 description: "Google, matematik ve yazılım mühendisliği gibi alanlarda yıllardır çözülemeyen problemleri aşmak için geliştirdiği yeni çoklu ajan sistemini tanıttı."
 category: bilim
 date: 2026-11-13T21:50:54.301Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UC Berkeley researchers develop AI to predict sudden cardiac death from routine scans"
+title: "UC Berkeley Researchers Develop AI to Predict Sudden Cardiac Death from Routine Scans"
 description: "Researchers have trained an artificial intelligence system on hundreds of thousands of EKGs to identify hidden warning signals that predict sudden cardiac arrest."
 category: bilim
 date: 2026-11-15T05:50:55.942Z

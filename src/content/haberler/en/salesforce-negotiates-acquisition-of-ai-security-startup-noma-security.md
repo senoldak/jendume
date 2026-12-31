@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Salesforce negotiates acquisition of AI security startup Noma Security"
+title: "Salesforce Negotiates Acquisition of AI Security Startup Noma Security"
 description: "Salesforce is in talks to acquire Noma Security, a startup specializing in protecting enterprise AI systems and autonomous agents."
 category: ekonomi
 date: 2026-12-11T13:50:51.998Z

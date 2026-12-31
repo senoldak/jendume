@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere yapay zekâ ekonomik katkı tahminini 120 milyar sterline revize etti"
+title: "İngiltere Yapay Zekâ Ekonomik Katkı Tahminini 120 Milyar Sterline Revize Etti"
 description: "İngiltere hükümeti, yapay zekânın 2030 yılına kadar ekonomiye yapacağı katkı tahminini 120 milyar sterline revize etti."
 category: ekonomi
 date: 2026-11-06T13:50:56.034Z

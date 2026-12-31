@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Scientific research adopts AI-driven statistical standards"
+title: "Scientific Research Adopts AI-Driven Statistical Standards"
 description: "AI agents are standardizing statistical methods in scientific papers, while simultaneously creating new risks for research transparency and verification."
 category: bilim
 date: 2026-12-28T11:50:57.099Z

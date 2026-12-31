@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Odyssey targets general intelligence in robotics with \"world models\""
+title: "Odyssey Targets General Intelligence in Robotics with \"World Models\""
 description: "Odyssey CEO Oliver Cameron discusses \"world models,\" a technology enabling robots to understand the world and perform any physical task rather than just specific functions."
 category: yapay-zeka
 date: 2026-12-05T15:50:54.053Z

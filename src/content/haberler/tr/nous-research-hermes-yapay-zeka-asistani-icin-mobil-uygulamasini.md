@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nous Research, Hermes yapay zekâ asistanı için mobil uygulamasını çıkardı"
+title: "Nous Research, Hermes Yapay Zekâ Asistanı İçin Mobil Uygulamasını Çıkardı"
 description: "Açık kaynaklı yapay zekâ ajanı Hermes, artık iOS ve Android cihazlarda resmi bir uygulama üzerinden kullanılabiliyor."
 category: teknoloji
 date: 2026-12-18T11:51:13.031Z

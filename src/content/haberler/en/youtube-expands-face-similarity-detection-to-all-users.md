@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "YouTube expands face similarity detection to all users"
+title: "YouTube Expands Face Similarity Detection to All Users"
 description: "YouTube has expanded its AI-generated fake face detection tool to all account holders and mobile applications."
 category: teknoloji
 date: 2026-12-09T07:50:53.347Z

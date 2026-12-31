@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google updates privacy policy to allow connected app data to shape ads"
+title: "Google Updates Privacy Policy to Allow Connected App Data to Shape Ads"
 description: "Google has updated its privacy policy so that content from Gmail, Drive, and Google Photos can influence personalized ads if users connect those apps to AI tools like Gemini and Search."
 category: teknoloji
 date: 2026-10-26T11:50:59.153Z

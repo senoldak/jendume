@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Scott Aaronson discusses AI mathematical breakthroughs and their broader implications"
+title: "Scott Aaronson Discusses AI Mathematical Breakthroughs and Their Broader Implications"
 description: "Former OpenAI researcher Scott Aaronson explores what recent AI math breakthroughs mean for science, technology, and daily life."
 category: bilim
 date: 2026-11-26T19:50:52.846Z

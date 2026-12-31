@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US government can use export controls against non-cooperative AI labs"
+title: "US Government Can Use Export Controls Against Non-Cooperative AI Labs"
 description: "Pentagon technology chief Emil Michael stated that export controls could be used against AI companies that fail to cooperate with the government."
 category: dunya
 date: 2026-10-19T15:51:16.207Z

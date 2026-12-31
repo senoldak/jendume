@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "42AI introduces behavioral world model to predict human decisions"
+title: "42AI Introduces Behavioral World Model to Predict Human Decisions"
 description: "Tel Aviv-based startup 42AI has introduced a behavioral world model designed to predict how individuals will respond under changing circumstances."
 category: yapay-zeka
 date: 2026-11-02T17:51:00.306Z

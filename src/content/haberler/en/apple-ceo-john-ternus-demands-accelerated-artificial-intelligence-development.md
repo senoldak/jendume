@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple CEO John Ternus demands accelerated artificial intelligence development"
+title: "Apple CEO John Ternus Demands Accelerated Artificial Intelligence Development"
 description: "Apple CEO John Ternus is demanding changes in software development processes to prevent the company from falling behind in the AI race."
 category: teknoloji
 date: 2026-11-09T07:50:48.384Z

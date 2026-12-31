@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK AI Security Institute questions the reliability of AI safety tests"
+title: "UK AI Security Institute Questions the Reliability of AI Safety Tests"
 description: "A new study reveals that simulated sabotage tests used by AI companies to evaluate safety systems may fall short of reflecting real-world risks."
 category: perspektif
 date: 2026-11-28T19:50:50.884Z

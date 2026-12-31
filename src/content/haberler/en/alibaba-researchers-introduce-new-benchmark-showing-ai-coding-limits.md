@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba researchers introduce new benchmark showing AI coding limits"
+title: "Alibaba Researchers Introduce New Benchmark Showing AI Coding Limits"
 description: "Researchers from Alibaba and Asian universities developed a new real-world benchmark showing that AI coding agents still require human cleanup on nearly three out of four tasks."
 category: teknoloji
 date: 2026-11-08T11:50:50.079Z

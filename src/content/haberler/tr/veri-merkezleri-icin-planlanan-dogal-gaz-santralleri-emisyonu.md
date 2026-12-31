@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezleri için planlanan doğal gaz santralleri emisyonu artırıyor"
+title: "Veri Merkezleri İçin Planlanan Doğal Gaz Santralleri Emisyonu Artırıyor"
 description: "ABD genelinde veri merkezlerinin enerji ihtiyacını karşılamak için planlanan 130 yeni doğal gaz santrali, ciddi çevresel ve sağlık risklerini beraberinde getiriyor."
 category: perspektif
 date: 2026-12-16T11:50:53.675Z

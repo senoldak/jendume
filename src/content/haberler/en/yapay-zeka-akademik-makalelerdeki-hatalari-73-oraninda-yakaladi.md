@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sakana’s review system catches 73% of core research errors"
+title: "Sakana’s Review System Catches 73% of Core Research Errors"
 description: "Sakana AI has developed a multi-layered review system that successfully detects core-claim errors in scientific papers."
 category: bilim
 date: 2026-10-13T10:50:39.807Z

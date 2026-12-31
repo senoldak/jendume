@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "National Grid, Teesside bölgesinde büyük yapay zekâ veri merkezi için adım attı"
+title: "National Grid, Teesside Bölgesinde Büyük Yapay Zekâ Veri Merkezi İçin Adım Attı"
 description: "National Grid, Birleşik Krallık'ın yapay zekâ altyapısını güçlendirmek amacıyla Teesside'da ülkenin en büyük elektrik trafo merkezini kurmak için arazi satın aldı."
 category: teknoloji
 date: 2026-11-01T17:50:58.361Z

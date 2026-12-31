@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Boomi uses artificial intelligence to review half of accounts payable"
+title: "Boomi Uses Artificial Intelligence to Review Half of Accounts Payable"
 description: "Data integration company Boomi stated that about half of its accounts payable are now reviewed and managed by AI."
 category: ekonomi
 date: 2026-10-22T09:51:00.926Z

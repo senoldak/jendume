@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cohere, AISLE satın almasını tamamlayarak Cohere Cyber'ı kurdu"
+title: "Cohere, AISLE Satın Almasını Tamamlayarak Cohere Cyber'ı Kurdu"
 description: "Kanadalı yapay zekâ şirketi Cohere, Prag merkezli güvenlik girişimi AISLE'ı satın alarak Cohere Cyber'ı kurduğunu açıkladı."
 category: ekonomi
 date: 2026-11-11T07:50:52.763Z

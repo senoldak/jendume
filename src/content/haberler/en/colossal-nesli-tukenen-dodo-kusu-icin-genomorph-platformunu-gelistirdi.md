@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Colossal unveils GenoMorph AI platform to bring back the dodo"
+title: "Colossal Unveils GenoMorph AI Platform to Bring Back the Dodo"
 description: "Colossal Biosciences has introduced GenoMorph, an AI platform designed to accelerate the resurrection of extinct species with limited genomic data, starting with the dodo."
 category: bilim
 date: 2026-10-15T12:50:59.336Z

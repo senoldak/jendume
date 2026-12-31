@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GXO to accelerate the deployment of robotic technologies in US warehouses in 2027"
+title: "GXO to Accelerate the Deployment of Robotic Technologies in US Warehouses in 2027"
 description: "Logistics company GXO announced it will accelerate the deployment of adaptive robotic technologies across its US facilities in 2027."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

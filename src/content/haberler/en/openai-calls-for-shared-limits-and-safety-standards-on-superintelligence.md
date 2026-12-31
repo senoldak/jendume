@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI calls for shared limits and safety standards on superintelligence"
+title: "OpenAI Calls for Shared Limits and Safety Standards on Superintelligence"
 description: "OpenAI leadership proposed shared and adjustable limits on superintelligence development to ensure humanity retains control over its future."
 category: perspektif
 date: 2026-11-30T19:50:52.133Z

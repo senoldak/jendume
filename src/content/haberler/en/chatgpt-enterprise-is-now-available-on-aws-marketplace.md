@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT Enterprise is now available on AWS Marketplace"
+title: "ChatGPT Enterprise Is Now Available on AWS Marketplace"
 description: "OpenAI has launched ChatGPT Enterprise on AWS Marketplace, allowing organizations to easily access and manage the tool through their existing cloud infrastructure."
 category: ekonomi
 date: 2026-11-09T19:50:52.824Z

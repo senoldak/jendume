@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Applied Compute yeni yatırımla değerlemesini 3,25 milyar dolara çıkardı"
+title: "Applied Compute Yeni Yatırımla Değerlemesini 3,25 Milyar Dolara Çıkardı"
 description: "ABD merkezli yapay zekâ girişimi Applied Compute, Elad Gil liderliğindeki turda 350 milyon dolar yatırım aldı ve değerlemesini 3,25 milyar dolara yükseltti."
 category: ekonomi
 date: 2026-11-03T11:50:58.091Z

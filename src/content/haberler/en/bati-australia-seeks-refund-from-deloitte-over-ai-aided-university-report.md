@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Batı Australia seeks refund from Deloitte over AI-aided university report"
+title: "Batı Australia Seeks Refund from Deloitte over AI-Aided University Report"
 description: "The Western Australian government is seeking a refund from Deloitte after a university merger report was found to contain AI hallucinations and major cost errors."
 category: perspektif
 date: 2026-10-25T14:56:57.695Z

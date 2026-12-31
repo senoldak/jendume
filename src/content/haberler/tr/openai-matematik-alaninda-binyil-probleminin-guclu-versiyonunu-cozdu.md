@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI matematik alanında binyıl probleminin güçlü versiyonunu çözdü"
+title: "OpenAI Matematik Alanında Binyıl Probleminin Güçlü Versiyonunu Çözdü"
 description: "OpenAI yapay zekâ modeli, matematik dünyasının en büyük bulmacalarından biri olan Birch ve Swinnerton-Dyer sanısının güçlü versiyonunu kanıtladı."
 category: bilim
 date: 2026-12-27T11:50:56.597Z

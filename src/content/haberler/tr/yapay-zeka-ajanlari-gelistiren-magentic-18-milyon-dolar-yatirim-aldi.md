@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Satın almayı otomatikleştiren Magentic 18 milyon dolar yatırım aldı"
+title: "Satın Almayı Otomatikleştiren Magentic 18 Milyon Dolar Yatırım Aldı"
 description: "Satın alma ve tedarik zinciri süreçlerini otonomlaştıran yapay zeka girişimi Magentic, 18 milyon dolarlık A serisi yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-10-13T00:50:25.537Z

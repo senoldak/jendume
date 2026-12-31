@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Unitree CEO'su GPT-7 modelinin robotik yapay zekâ sorunlarını çözeceğini öngörüyor"
+title: "Unitree CEO'su GPT-7 Modelinin Robotik Yapay Zekâ Sorunlarını Çözeceğini Öngörüyor"
 description: "Unitree CEO'su Wang Xingxing, OpenAI'ın gelecekteki modellerinin robotik yapay zekâ alanında devrim yaratabileceğini belirtti."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

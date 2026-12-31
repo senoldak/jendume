@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PRISM kıyaslama sistemi yapay zekâ tabanlı yazılım testlerini daha güvenilir kılıyor"
+title: "PRISM Kıyaslama Sistemi Yapay Zekâ Tabanlı Yazılım Testlerini Daha Güvenilir Kılıyor"
 description: "Yazılım dünyasında yapay zekâ ajanlarının test başarılarını ölçmek için geliştirilen PRISM, sadece \"geçti/kaldı\" sonuçlarına değil, sistemin niyet ve algı yeteneğine odaklanıyor."
 category: teknoloji
 date: 2026-12-03T09:50:56.018Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Left to Solve platformu yapay zekâ ajanlarıyla binlerce matematik problemini çözdü"
+title: "Left to Solve Platformu Yapay Zekâ Ajanlarıyla Binlerce Matematik Problemini Çözdü"
 description: "Fransa'da 18 yaşındaki bir öğrenci tarafından kurulan Left to Solve, yapay zekâ ajanlarını matematiksel araştırmalar için bir araya getiriyor."
 category: bilim
 date: 2026-12-01T07:50:52.558Z

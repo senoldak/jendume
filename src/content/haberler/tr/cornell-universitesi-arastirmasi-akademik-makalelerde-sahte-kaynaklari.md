@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cornell Üniversitesi araştırması akademik makalelerde sahte kaynakları saptadı"
+title: "Cornell Üniversitesi Araştırması Akademik Makalelerde Sahte Kaynakları Saptadı"
 description: "Cornell Üniversitesi araştırmacıları, 2025 yılındaki bilimsel makalelerde yapay zekâ araçlarının ürettiği yaklaşık 128 bin sahte kaynak bulunduğunu tahmin ediyor."
 category: bilim
 date: 2026-12-23T19:50:58.513Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MasTec deploys Gritt’s robotic arms to accelerate solar farm construction"
+title: "MasTec Deploys Gritt’s Robotic Arms to Accelerate Solar Farm Construction"
 description: "Solar farm construction is accelerating with AI-powered robotic arms. A major infrastructure builder is integrating these systems to automate panel installation."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

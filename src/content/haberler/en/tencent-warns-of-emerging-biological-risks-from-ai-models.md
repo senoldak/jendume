@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tencent warns of emerging biological risks from AI models"
+title: "Tencent Warns of Emerging Biological Risks from AI Models"
 description: "Tencent's chief AI scientist has warned that AI models could soon pose biological threats, similar to the risks already seen in cybersecurity."
 category: perspektif
 date: 2026-11-08T15:50:52.205Z

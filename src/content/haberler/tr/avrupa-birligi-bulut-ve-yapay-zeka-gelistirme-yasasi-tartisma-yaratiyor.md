@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa Birliği Bulut ve yapay Zekâ Geliştirme Yasası tartışma yaratıyor"
+title: "Avrupa Birliği Bulut ve Yapay Zekâ Geliştirme Yasası Tartışma Yaratıyor"
 description: "Amsterdam Üniversitesi araştırmacıları, Avrupa Birliği'nin yeni Bulut ve Yapay Zekâ Geliştirme Yasası'nın dijital özerkliği sağlamada yetersiz kaldığını belirtiyor."
 category: dunya
 date: 2026-11-18T11:50:50.424Z

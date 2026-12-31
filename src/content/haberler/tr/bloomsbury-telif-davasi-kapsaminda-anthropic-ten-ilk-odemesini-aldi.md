@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bloomsbury telif davası kapsamında Anthropic'ten ilk ödemesini aldı"
+title: "Bloomsbury Telif Davası Kapsamında Anthropic'ten İlk Ödemesini Aldı"
 description: "Yayıncı Bloomsbury, telif davası kapsamında Anthropic'ten 7,2 milyon sterlin tutarındaki ilk ödemesini aldığını duyurdu."
 category: ekonomi
 date: 2026-12-07T17:50:55.792Z

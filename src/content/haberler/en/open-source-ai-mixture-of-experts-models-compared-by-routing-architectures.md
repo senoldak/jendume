@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Open-source AI mixture-of-experts models compared by routing architectures"
+title: "Open-Source AI Mixture-of-Experts Models Compared by Routing Architectures"
 description: "An extensive comparison examines the token routing mechanisms of open MoE models including DeepSeek, Qwen, Mixtral, Llama 4, and gpt-oss."
 category: teknoloji
 date: 2026-11-08T11:50:50.079Z

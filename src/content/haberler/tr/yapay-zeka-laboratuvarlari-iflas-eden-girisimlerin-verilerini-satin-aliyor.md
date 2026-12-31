@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Laboratuvarlar model eğitmek için batan girişimlerin verisini alıyor"
+title: "Laboratuvarlar Model Eğitmek İçin Batan Girişimlerin Verisini Alıyor"
 description: "Yapay zeka modellerini eğitecek veri arayan teknoloji labaratuvarları, batan girişimlerin kod tabanlarını ve çalışma alanı arşivlerini satın almaya başladı."
 category: yapay-zeka
 date: 2026-10-13T10:50:39.807Z

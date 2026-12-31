@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia ve AMD, Meta'nın yapay zekâ altyapısı için 4 milyar dolar yatırım yapacak"
+title: "Nvidia ve AMD, Meta'nın Yapay Zekâ Altyapısı İçin 4 Milyar Dolar Yatırım Yapacak"
 description: "Nvidia ve AMD, Meta'nın yapay zekâ altyapısını güçlendirmek amacıyla toplam 4 milyar dolarlık hisse alımı ve stratejik ortaklık duyurdu."
 category: ekonomi
 date: 2026-10-28T07:51:31.580Z

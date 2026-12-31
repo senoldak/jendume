@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AVEVA endüstriyel tesisleri otonom canlı dijital ikizlerle dönüştürüyor"
+title: "AVEVA Endüstriyel Tesisleri Otonom Canlı Dijital İkizlerle Dönüştürüyor"
 description: "Yapay zekâ destekli yeni nesil dijital ikizler, fabrikaların sadece simülasyonunu yapmakla kalmıyor, otonom ajanlar aracılığıyla fiziksel dünyaya doğrudan müdahale edebiliyor."
 category: teknoloji
 date: 2026-10-28T13:51:34.689Z

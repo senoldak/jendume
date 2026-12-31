@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft ve SpaceX yapay zekâ terimini terk edip Süper Zekâ ifadesine geçti"
+title: "Microsoft ve SpaceX Yapay Zekâ Terimini Terk Edip Süper Zekâ İfadesine Geçti"
 description: "ABD Başkanı Donald Trump'ın yapay zekâ ifadesini yasaklama kararının ardından Microsoft, SpaceX ve Meta gibi teknoloji devleri resmi belgelerinde Süper Zekâ terimini kullanmaya başladı."
 category: dunya
 date: 2026-10-31T03:51:33.047Z

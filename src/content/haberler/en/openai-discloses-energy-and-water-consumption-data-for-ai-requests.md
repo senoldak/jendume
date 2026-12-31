@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI discloses energy and water consumption data for AI requests"
+title: "OpenAI Discloses Energy and Water Consumption Data for AI Requests"
 description: "OpenAI has released its first transparency report detailing the electricity, water, and carbon footprint associated with ChatGPT and Codex model requests."
 category: teknoloji
 date: 2026-12-11T17:50:55.481Z

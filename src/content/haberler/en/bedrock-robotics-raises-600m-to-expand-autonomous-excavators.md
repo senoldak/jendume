@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bedrock Robotics raises $600M to expand autonomous excavators"
+title: "Bedrock Robotics Raises $600M to Expand Autonomous Excavators"
 description: "Autonomous heavy machinery startup Bedrock Robotics has closed a $600 million Series C funding round, valuing the company at $4.1 billion."
 category: teknoloji
 date: 2026-10-26T17:51:09.812Z

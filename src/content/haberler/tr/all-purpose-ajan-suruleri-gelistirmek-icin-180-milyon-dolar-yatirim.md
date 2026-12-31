@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "All Purpose ajan sürüleri geliştirmek için 180 milyon dolar yatırım topladı"
+title: "All Purpose Ajan Sürüleri Geliştirmek İçin 180 Milyon Dolar Yatırım Topladı"
 description: "Yapay zekâ girişimi All Purpose, ajan sürüleri teknolojisini geliştirmek için 180 milyon dolarlık yatırım alarak değerlemesini 1 milyar doların üzerine taşıdı."
 category: ekonomi
 date: 2026-12-15T21:50:49.977Z

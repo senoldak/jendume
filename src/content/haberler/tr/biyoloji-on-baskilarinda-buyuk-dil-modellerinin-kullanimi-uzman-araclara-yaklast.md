@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Biyoloji ön baskılarında büyük dil modellerinin kullanımı uzman araçlara yaklaştı"
+title: "Biyoloji Ön Baskılarında Büyük Dil Modellerinin Kullanımı Uzman Araçlara Yaklaştı"
 description: "Biyoloji alanındaki ön baskı makalelerinde büyük dil modellerinin kullanımına yönelik atıflar, özelleşmiş yapay zekâ araçlarıyla neredeyse başa baş seviyeye ulaştı."
 category: bilim
 date: 2026-10-30T19:51:35.637Z

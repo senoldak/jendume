@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Second Nature CEO Ariel Hitron discusses AI avatars and trust"
+title: "Second Nature CEO Ariel Hitron Discusses AI Avatars and Trust"
 description: "Adding human-like faces to AI chatbots and agents raises questions about trust. Experts argue that feeling understood matters more than appearance."
 category: yapay-zeka
 date: 2026-10-20T09:50:56.012Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta new commercial terms may allow news sites to be used for AI training"
+title: "Meta New Commercial Terms May Allow News Sites to Be Used for AI Training"
 description: "Meta’s upcoming commercial terms set for October 30, 2026, could allow the company to use business website content for training artificial intelligence models."
 category: perspektif
 date: 2026-10-17T13:50:57.809Z

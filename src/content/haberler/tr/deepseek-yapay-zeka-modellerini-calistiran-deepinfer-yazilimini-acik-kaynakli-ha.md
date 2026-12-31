@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepSeek, yapay zekâ modellerini çalıştıran DeepInfer yazılımını açık kaynaklı hale getirdi"
+title: "DeepSeek, Yapay Zekâ Modellerini Çalıştıran DeepInfer Yazılımını Açık Kaynaklı Hale Getirdi"
 description: "DeepSeek, üretim ortamında yapay zekâ modellerini çalıştırmak için kullandığı DeepInfer yazılımını Apache 2.0 lisansıyla açık kaynak olarak yayımladı."
 category: teknoloji
 date: 2026-10-20T15:50:57.745Z

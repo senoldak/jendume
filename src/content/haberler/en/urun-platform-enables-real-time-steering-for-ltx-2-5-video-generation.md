@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "uRun platform enables real-time steering for LTX-2.5 video generation"
+title: "uRun Platform Enables Real-Time Steering for LTX-2.5 Video Generation"
 description: "San Francisco-based startup uRun has integrated the LTX-2.5 video model, allowing users to steer video generation while it is actively streaming."
 category: teknoloji
 date: 2026-12-15T19:50:54.813Z

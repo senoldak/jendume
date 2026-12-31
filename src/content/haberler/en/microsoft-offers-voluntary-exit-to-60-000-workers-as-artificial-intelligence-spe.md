@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft offers voluntary exit to 60,000 workers as artificial intelligence spending grows"
+title: "Microsoft Offers Voluntary Exit to 60,000 Workers as Artificial Intelligence Spending Grows"
 description: "Microsoft is offering roughly 60,000 employees the option to take a voluntary buyout package with financial support."
 category: ekonomi
 date: 2026-10-27T17:51:02.057Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reddit shifts to mandatory user login as AI search traffic declines"
+title: "Reddit Shifts to Mandatory User Login as AI Search Traffic Declines"
 description: "Following a drop in search referral traffic driven by AI-powered search features, Reddit is planning to require user accounts for platform access."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

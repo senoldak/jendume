@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amerikan kamuoyu yapay zekâya karşı güvenini kaybediyor"
+title: "Amerikan Kamuoyu Yapay Zekâya Karşı Güvenini Kaybediyor"
 description: "Aralık 2026 itibarıyla yapılan araştırmalar, toplumun yapay zekâ teknolojilerine yönelik bakış açısının iki yıl içinde ciddi oranda olumsuzlaştığını gösteriyor."
 category: perspektif
 date: 2026-12-09T19:51:04.273Z

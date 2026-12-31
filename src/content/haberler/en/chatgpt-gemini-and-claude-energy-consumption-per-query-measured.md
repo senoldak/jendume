@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT, Gemini and Claude energy consumption per query measured"
+title: "ChatGPT, Gemini and Claude Energy Consumption per Query Measured"
 description: "The energy consumption of AI models varies significantly based on the type of query and the specific system architecture."
 category: teknoloji
 date: 2026-12-12T13:50:55.455Z

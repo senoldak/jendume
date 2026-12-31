@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US agencies identify encryption methods threatened by artificial intelligence"
+title: "US Agencies Identify Encryption Methods Threatened by Artificial Intelligence"
 description: "US government agencies have identified encryption methods threatened by recent AI discoveries, urging companies to upgrade systems faster."
 category: teknoloji
 date: 2026-12-31T03:51:00.458Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "EVA-Multilingual launched to benchmark voice agents across nine languages"
+title: "EVA-Multilingual Launched to Benchmark Voice Agents Across Nine Languages"
 description: "Researchers have introduced EVA-Multilingual, a new benchmarking tool designed to evaluate voice agents in multiple languages and realistic settings."
 category: yapay-zeka
 date: 2026-12-02T15:50:55.981Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI veri merkezlerini yapay zeka işlem kampüsü olarak yeniden adlandırmaya hazırlanıyor"
+title: "OpenAI Veri Merkezlerini Yapay Zeka İşlem Kampüsü Olarak Yeniden Adlandırmaya Hazırlanıyor"
 description: "OpenAI, kamuoyunda tartışmalara yol açan veri merkezlerini yapay zeka işlem kampüsleri olarak yeniden adlandırmayı ve yeni bir iletişim stratejisi yürütmeyi değerlendiriyor."
 category: ekonomi
 date: 2026-11-02T03:51:00.046Z

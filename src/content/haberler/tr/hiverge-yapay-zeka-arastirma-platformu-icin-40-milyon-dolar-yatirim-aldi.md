@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hiverge yapay zekâ araştırma platformu için 40 milyon dolar yatırım aldı"
+title: "Hiverge Yapay Zekâ Araştırma Platformu İçin 40 Milyon Dolar Yatırım Aldı"
 description: "Eski DeepMind araştırmacılarının kurduğu yapay zekâ girişimi Hiverge, Plural liderliğindeki yatırım turunda 40 milyon dolar topladı."
 category: ekonomi
 date: 2026-12-03T15:50:54.967Z

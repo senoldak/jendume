@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "BBVA müşterilerin yapay zekâ ajanlarıyla şifre paylaşmasını yasaklıyor · 25 Aralık, kapanış"
+title: "BBVA Müşterilerin Yapay Zekâ Ajanlarıyla Şifre Paylaşmasını Yasaklıyor · 25 Aralık, Kapanış"
 description: "BBVA müşterilerin yapay zekâ ajanlarına banka şifrelerini vermesini engelleyen yeni sözleşme maddelerini yürürlüğe koyuyor."
 category: ekonomi
 date: 2026-12-26T03:50:53.332Z

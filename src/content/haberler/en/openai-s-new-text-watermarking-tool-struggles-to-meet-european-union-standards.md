@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI’s new text watermarking tool struggles to meet European Union standards"
+title: "OpenAI’s New Text Watermarking Tool Struggles to Meet European Union Standards"
 description: "OpenAI’s textGrain tool, designed to identify AI-generated content, faces challenges with short texts and editing, raising compliance concerns under EU law."
 category: dunya
 date: 2026-11-05T15:50:54.353Z

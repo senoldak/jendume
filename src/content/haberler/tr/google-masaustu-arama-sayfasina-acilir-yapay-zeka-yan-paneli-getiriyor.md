@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google masaüstü arama sayfasına açılır yapay zekâ yan paneli getiriyor"
+title: "Google Masaüstü Arama Sayfasına Açılır Yapay Zekâ Yan Paneli Getiriyor"
 description: "Google, masaüstü arama ana sayfasında yapay zekâ sohbetlerinin kolayca bulunmasını ve sürdürülmesini sağlayan açılır bir yan panel özelliğini kullanıma sunuyor."
 category: teknoloji
 date: 2026-11-20T05:50:51.530Z

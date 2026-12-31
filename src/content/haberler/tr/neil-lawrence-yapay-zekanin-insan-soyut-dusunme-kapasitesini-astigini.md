@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Neil Lawrence yapay zekânın insan soyut düşünme kapasitesini aştığını belirtti"
+title: "Neil Lawrence Yapay Zekânın İnsan Soyut Düşünme Kapasitesini Aştığını Belirtti"
 description: "Makine öğrenimi profesörü Neil Lawrence, yapay zekânın artık insan düzeyindeki soyut ve tümdengelimsel düşünme süreçlerini aşmaya başladığını belirtiyor."
 category: perspektif
 date: 2026-12-20T13:50:56.692Z

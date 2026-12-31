@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Waymo ve Toyota otonom bZ4X robotaksi filosu için ortaklık kurdu"
+title: "Waymo ve Toyota Otonom bZ4X Robotaksi Filosu İçin Ortaklık Kurdu"
 description: "Waymo ve Toyota, 2027 model bZ4X elektrikli araçlarını sürücüsüz sistemle donatmak için ortaklık kurdu. İlk testler Japonya'da başlayacak."
 category: teknoloji
 date: 2026-10-30T21:52:07.228Z

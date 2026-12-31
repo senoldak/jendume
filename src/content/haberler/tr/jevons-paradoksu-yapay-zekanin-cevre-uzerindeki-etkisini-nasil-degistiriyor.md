@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Jevons Paradoksu yapay zekânın çevre üzerindeki etkisini nasıl değiştiriyor"
+title: "Jevons Paradoksu Yapay Zekânın Çevre Üzerindeki Etkisini Nasıl Değiştiriyor"
 description: "Yapay zekâ teknolojilerinin üretimde sağladığı verimlilik, Jevons Paradoksu nedeniyle toplam kaynak tüketimini ve çevre kirliliğini artırabilir."
 category: perspektif
 date: 2026-11-26T19:50:52.846Z

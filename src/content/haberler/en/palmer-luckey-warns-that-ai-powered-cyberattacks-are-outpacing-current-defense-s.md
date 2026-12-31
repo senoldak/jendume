@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Palmer Luckey warns that AI-powered cyberattacks are outpacing current defense systems"
+title: "Palmer Luckey Warns That AI-Powered Cyberattacks Are Outpacing Current Defense Systems"
 description: "Oculus and Anduril Industries founder Palmer Luckey warns that outdated defense systems are struggling to keep up with the speed of AI-driven cyberattacks."
 category: teknoloji
 date: 2026-11-18T21:50:51.394Z

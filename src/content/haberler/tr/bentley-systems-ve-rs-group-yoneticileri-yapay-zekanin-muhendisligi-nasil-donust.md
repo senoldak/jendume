@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bentley Systems ve RS Group yöneticileri yapay zekânın mühendisliği nasıl dönüştürdüğünü anlatıyor"
+title: "Bentley Systems ve RS Group Yöneticileri Yapay Zekânın Mühendisliği Nasıl Dönüştürdüğünü Anlatıyor"
 description: "Yapay zekâ ve dronelar mühendislik sektöründeki rutin işleri devralırken, uzmanlar bu dönüşümün sektörün beceri açığını kapatmaya ve genç yetenekleri cezbetmeye yardımcı olabileceğini belirtiyor."
 category: teknoloji
 date: 2026-12-06T07:50:47.705Z

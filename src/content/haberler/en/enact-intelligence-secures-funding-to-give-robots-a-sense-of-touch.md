@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Enact Intelligence secures funding to give robots a sense of touch"
+title: "Enact Intelligence Secures Funding to Give Robots a Sense of Touch"
 description: "Zurich-based startup Enact Intelligence is developing physical AI to help robots grip objects safely without breaking them."
 category: teknoloji
 date: 2026-11-30T13:50:57.559Z

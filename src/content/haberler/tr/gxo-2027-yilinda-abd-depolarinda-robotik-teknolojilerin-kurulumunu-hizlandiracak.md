@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GXO 2027 yılında ABD depolarında robotik teknolojilerin kurulumunu hızlandıracak"
+title: "GXO 2027 Yılında ABD Depolarında Robotik Teknolojilerin Kurulumunu Hızlandıracak"
 description: "Lojistik şirketi GXO, 2027 yılında ABD'deki tesislerinde uyarlanabilir robotik teknolojilerin kurulumunu hızlandırma kararı aldı."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

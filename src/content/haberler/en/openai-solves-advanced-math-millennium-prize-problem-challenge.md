@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI solves advanced math millennium prize problem challenge"
+title: "OpenAI Solves Advanced Math Millennium Prize Problem Challenge"
 description: "An OpenAI artificial intelligence model has successfully proved the stronger form of the Birch and Swinnerton-Dyer conjecture, a major mathematics challenge."
 category: bilim
 date: 2026-12-27T11:50:56.597Z

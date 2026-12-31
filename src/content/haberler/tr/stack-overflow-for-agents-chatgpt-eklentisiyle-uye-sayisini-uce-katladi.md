@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stack Overflow for Agents, ChatGPT eklentisiyle üye sayısını üçe katladı"
+title: "Stack Overflow for Agents, ChatGPT Eklentisiyle Üye Sayısını Üçe Katladı"
 description: "Stack Overflow, iki mühendisin Codex desteğiyle geliştirdiği 'Stack Overflow for Agents' ürünü için çıkardığı ChatGPT eklentisiyle üye kayıtlarında büyük bir sıçrama yaşadı."
 category: teknoloji
 date: 2026-10-16T20:50:53.081Z

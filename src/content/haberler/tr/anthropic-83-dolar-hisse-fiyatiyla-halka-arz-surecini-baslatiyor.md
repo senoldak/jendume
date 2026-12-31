@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, 83 dolar hisse fiyatıyla halka arz sürecini başlatıyor"
+title: "Anthropic, 83 Dolar Hisse Fiyatıyla Halka Arz Sürecini Başlatıyor"
 description: "Yapay zekâ şirketi Anthropic, Nasdaq borsasında işlem görmeye hazırlanırken hisse fiyatını beklentilerin üzerinde belirledi."
 category: ekonomi
 date: 2026-11-18T21:50:51.394Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stanford araştırmacıları büyük dil modelleri için Memorilla bellek sistemini yayınladı"
+title: "Stanford Araştırmacıları Büyük Dil Modelleri İçin Memorilla Bellek Sistemini Yayınladı"
 description: "Stanford Üniversitesi araştırmacıları, büyük dil modellerinin tüm belgeleri okumak yerine 16 bellek jetonuyla çalışmasını sağlayan Memorilla sistemini açık kaynak olarak duyurdu."
 category: bilim
 date: 2026-11-14T13:50:54.599Z

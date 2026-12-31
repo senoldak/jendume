@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dragos research exposes massive data theft by AI inference providers"
+title: "Dragos Research Exposes Massive Data Theft by AI Inference Providers"
 description: "Security researchers uncovered that low-cost AI service intermediaries are intercepting user data and stealing cloud credentials."
 category: perspektif
 date: 2026-11-22T13:50:55.437Z

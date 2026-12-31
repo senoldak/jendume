@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük dil modelleri süper zekâya ulaşmasa da ciddi operasyonel riskler barındırıyor"
+title: "Büyük Dil Modelleri Süper Zekâya Ulaşmasa da Ciddi Operasyonel Riskler Barındırıyor"
 description: "Uzmanlar, yapay zekâdaki asıl tehlikenin insanüstü bir bilinçten ziyade, mevcut modellerin tasarımındaki yapısal eksiklikler ve denetim boşluğu olduğunu belirtiyor."
 category: perspektif
 date: 2026-11-09T11:50:51.003Z

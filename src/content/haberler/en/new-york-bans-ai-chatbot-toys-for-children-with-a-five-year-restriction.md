@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New York bans AI chatbot toys for children with a five-year restriction"
+title: "New York Bans AI Chatbot Toys for Children with a Five-Year Restriction"
 description: "New York state has enacted a five-year ban on the sale of AI chatbot toys that converse with children over the internet to protect privacy and mental health."
 category: dunya
 date: 2026-11-26T07:50:49.479Z

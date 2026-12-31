@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elorian releases its first AI model Glimpse to reason directly with images"
+title: "Elorian Releases Its First AI Model Glimpse to Reason Directly with Images"
 description: "Palo Alto-based AI startup Elorian has introduced Glimpse, its first model designed to continuously refer back to source images during reasoning rather than relying on a single initial scan."
 category: yapay-zeka
 date: 2026-10-16T16:50:55.013Z

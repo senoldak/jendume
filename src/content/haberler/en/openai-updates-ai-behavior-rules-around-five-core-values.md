@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI updates AI behavior rules around five core values"
+title: "OpenAI Updates AI Behavior Rules Around Five Core Values"
 description: "AI leader OpenAI has reorganized its Model Spec, the public rulebook for its models, focusing on human intent and honesty to guide how its systems interact with users."
 category: perspektif
 date: 2026-10-29T19:51:47.673Z

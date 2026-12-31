@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kardi Ai yapay zekâ odaklı kalp ritmi izleme sistemi için yatırım aldı"
+title: "Kardi Ai Yapay Zekâ Odaklı Kalp Ritmi İzleme Sistemi İçin Yatırım Aldı"
 description: "Çek girişimi Kardi Ai, yapay zekâ tabanlı kalp ritmi takip çözümü için Seri A yatırım turunu tamamladı."
 category: bilim
 date: 2026-11-11T11:50:51.918Z

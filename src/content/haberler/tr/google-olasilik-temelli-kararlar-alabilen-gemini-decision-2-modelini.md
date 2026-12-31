@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google olasılık temelli kararlar alabilen Gemini Decision 2 modelini duyurdu"
+title: "Google Olasılık Temelli Kararlar Alabilen Gemini Decision 2 Modelini Duyurdu"
 description: "Google, metin üretmek yerine olasılık değerleri hesaplayan yeni yapay zekâ modeli Gemini Decision 2'yi geliştiricilerin kullanımına sundu."
 category: yapay-zeka
 date: 2026-12-16T11:50:53.675Z

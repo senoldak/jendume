@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google işletmeler için Gemini agent ve minis sistemini kullanıma açtı"
+title: "Google İşletmeler İçin Gemini Agent ve Minis Sistemini Kullanıma Açtı"
 description: "Google, web ve mobilde dünya genelinde Gemini agent ve uzman minis araçlarını erişime açarken, Meta da Muse yapay zekâ asistanını Messenger'a getiriyor."
 category: yapay-zeka
 date: 2026-12-10T09:51:28.746Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya'da yetişkinlerin çoğunluğu yapay zekâ içeriklerini ayırt edemiyor"
+title: "Avustralya'da Yetişkinlerin Çoğunluğu Yapay Zekâ İçeriklerini Ayırt Edemiyor"
 description: "Yeni bir araştırmaya göre Avustralyalıların büyük bir kısmı yapay zekâ tarafından üretilen içerikleri gerçek içeriklerden ayırt etmekte zorlanıyor ve teknolojiye duyulan güven düşük seyrediyor."
 category: perspektif
 date: 2026-11-27T17:50:53.335Z

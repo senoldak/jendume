@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft unveils new coding and work models to cut costs"
+title: "Microsoft Unveils New Coding and Work Models to Cut Costs"
 description: "Microsoft's new models introduced at Ignite 2026 aim to significantly reduce operational costs and reliance on external providers."
 category: teknoloji
 date: 2026-11-18T03:50:52.651Z

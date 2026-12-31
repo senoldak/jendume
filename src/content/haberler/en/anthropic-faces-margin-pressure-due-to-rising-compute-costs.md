@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic faces margin pressure due to rising compute costs"
+title: "Anthropic Faces Margin Pressure Due to Rising Compute Costs"
 description: "As it prepares for an IPO, Anthropic reports strong revenue growth but faces rising compute costs that are impacting profit margins."
 category: ekonomi
 date: 2026-11-03T17:51:01.548Z

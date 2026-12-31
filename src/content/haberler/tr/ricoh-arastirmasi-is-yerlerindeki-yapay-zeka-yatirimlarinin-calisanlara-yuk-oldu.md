@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ricoh araştırması iş yerlerindeki yapay zekâ yatırımlarının çalışanlara yük olduğunu gösterdi"
+title: "Ricoh Araştırması İş Yerlerindeki Yapay Zekâ Yatırımlarının Çalışanlara Yük Olduğunu Gösterdi"
 description: "Şirket yöneticilerinin büyük kısmı yapay zekânın verim getirdiğini düşünürken, çalışanların yarıdan fazlası bu araçların ek iş ve sürtünme yarattığını belirtiyor."
 category: ekonomi
 date: 2026-10-22T13:51:02.891Z

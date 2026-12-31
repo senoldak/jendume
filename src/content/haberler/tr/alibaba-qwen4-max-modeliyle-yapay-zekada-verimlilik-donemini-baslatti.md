@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba, Qwen4-Max modeliyle yapay zekâda verimlilik dönemini başlattı"
+title: "Alibaba, Qwen4-Max Modeliyle Yapay Zekâda Verimlilik Dönemini Başlattı"
 description: "Alibaba, yeni nesil yapay zekâ modeli Qwen4-Max'i tanıttı. Model, daha düşük maliyetle daha yüksek performans sunarken, oyun geliştirmeden moleküler keşfe kadar karmaşık görevleri otonom olarak yürütebiliyor."
 category: yapay-zeka
 date: 2026-11-16T13:50:53.047Z

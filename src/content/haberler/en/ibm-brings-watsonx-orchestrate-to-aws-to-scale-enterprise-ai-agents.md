@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IBM brings watsonx Orchestrate to AWS to scale enterprise AI agents"
+title: "IBM Brings watsonx Orchestrate to AWS to Scale Enterprise AI Agents"
 description: "IBM and Amazon Web Services are collaborating to help businesses move AI agents from pilot programs into everyday production systems."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

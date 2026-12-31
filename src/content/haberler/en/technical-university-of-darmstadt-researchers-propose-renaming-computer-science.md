@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Technical University of Darmstadt researchers propose renaming computer science"
+title: "Technical University of Darmstadt Researchers Propose Renaming Computer Science"
 description: "German researchers argue that the field must evolve into \"Computer and AI Science\" as artificial intelligence becomes a core technology for future systems."
 category: yapay-zeka
 date: 2026-11-25T09:51:01.441Z

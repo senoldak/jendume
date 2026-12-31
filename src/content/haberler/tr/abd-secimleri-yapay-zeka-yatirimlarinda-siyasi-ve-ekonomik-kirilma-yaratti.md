@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD seçimleri yapay zekâ yatırımlarında siyasi ve ekonomik kırılma yarattı"
+title: "ABD Seçimleri Yapay Zekâ Yatırımlarında Siyasi ve Ekonomik Kırılma Yarattı"
 description: "ABD ara seçimleri, yapay zekâ altyapısına yönelik toplumsal tepkiyi ve piyasalardaki sert düşüşü tetikledi."
 category: dunya
 date: 2026-11-06T19:50:51.853Z

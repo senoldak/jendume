@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Honeyjar, halkla ilişkiler işini otomatikleştirmeyi hedefliyor"
+title: "Honeyjar, Halkla İlişkiler İşini Otomatikleştirmeyi Hedefliyor"
 description: "Deneyimli iletişim profesyonelleri tarafından kurulan Honeyjar, stratejik iletişim süreçlerini ve medya ilişkilerini otomatikleştiren yapay zekâ araçları geliştiriyor."
 category: teknoloji
 date: 2026-10-13T08:50:26.774Z

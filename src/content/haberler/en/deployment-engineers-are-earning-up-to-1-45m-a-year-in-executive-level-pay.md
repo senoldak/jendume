@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Deployment engineers are earning up to $1.45M a year in executive-level pay"
+title: "Deployment Engineers Are Earning up to $1.45M a Year in Executive-Level Pay"
 description: "A new study reveals that experienced AI deployment engineers are securing compensation packages that rival executive officers."
 category: ekonomi
 date: 2026-11-04T19:50:54.161Z

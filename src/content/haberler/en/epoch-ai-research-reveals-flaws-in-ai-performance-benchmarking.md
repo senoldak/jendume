@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Epoch AI research reveals flaws in AI performance benchmarking"
+title: "Epoch AI Research Reveals Flaws in AI Performance Benchmarking"
 description: "Researchers have demonstrated that testing methods used to evaluate AI models can make them appear less capable than they actually are."
 category: yapay-zeka
 date: 2026-12-15T03:50:50.997Z

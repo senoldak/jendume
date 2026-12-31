@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare and OpenAI launch decision models to rival TypeSafe Jev"
+title: "Cloudflare and OpenAI Launch Decision Models to Rival TypeSafe Jev"
 description: "Following the release of TypeSafe's decision model Jev, over twenty alternatives have emerged from major tech companies including Cloudflare, OpenAI, and Perplexity."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

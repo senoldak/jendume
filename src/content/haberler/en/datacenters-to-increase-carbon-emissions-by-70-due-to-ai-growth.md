@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Datacenters to increase carbon emissions by 70% due to AI growth"
+title: "Datacenters to Increase Carbon Emissions by 70% Due to AI Growth"
 description: "A report from the International Energy Agency warns that the rapid expansion of AI technologies is driving datacenter energy demand and carbon footprints to critical levels."
 category: teknoloji
 date: 2026-11-19T05:50:50.376Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş mülakatlarında yapay zekâ asistanı kullanan adaylar kolayca fark ediliyor"
+title: "İş Mülakatlarında Yapay Zekâ Asistanı Kullanan Adaylar Kolayca Fark Ediliyor"
 description: "Birleşik Krallık'ta işverenler, sanal mülakatlarda gizlice yapay zekâ desteği alan adayların rekor seviyeye ulaştığını ancak bu kişilerin doğallıktan uzak yanıt süreleriyle hemen yakalandığını belirtiyor."
 category: ekonomi
 date: 2026-10-14T00:50:25.740Z

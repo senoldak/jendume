@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Visa ve Tencent yapay zekâ ajanlarıyla alışveriş deneyimini dönüştürüyor"
+title: "Visa ve Tencent Yapay Zekâ Ajanlarıyla Alışveriş Deneyimini Dönüştürüyor"
 description: "Visa ve Tencent, yapay zekâ ajanlarının alışveriş süreçlerinde ürün keşfinden ödeme aşamasına kadar kullanıcı adına hareket edebilmesi için stratejik bir iş birliğine imza attı."
 category: yapay-zeka
 date: 2026-10-29T19:51:47.673Z

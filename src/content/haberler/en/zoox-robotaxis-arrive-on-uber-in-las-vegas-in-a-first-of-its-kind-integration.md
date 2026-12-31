@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zoox robotaxis arrive on Uber in Las Vegas in a first-of-its-kind integration"
+title: "Zoox Robotaxis Arrive on Uber in Las Vegas in a First-of-Its-Kind Integration"
 description: "Amazon-owned Zoox has integrated its steering wheel-free robotaxis onto the Uber platform for the first time in Las Vegas."
 category: teknoloji
 date: 2026-11-16T18:50:58.163Z

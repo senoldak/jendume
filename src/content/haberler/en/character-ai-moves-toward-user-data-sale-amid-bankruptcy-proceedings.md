@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Character.AI moves toward user data sale amid bankruptcy proceedings"
+title: "Character.AI Moves Toward User Data Sale amid Bankruptcy Proceedings"
 description: "Failed chatbot startup Character.AI is moving forward with an auction to sell its user data, facing strong pushback from state attorneys general over children's privacy."
 category: ekonomi
 date: 2026-11-27T15:50:49.872Z

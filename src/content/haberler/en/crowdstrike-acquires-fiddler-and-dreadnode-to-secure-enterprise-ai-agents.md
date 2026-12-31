@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CrowdStrike acquires Fiddler and Dreadnode to secure enterprise AI agents"
+title: "CrowdStrike Acquires Fiddler and Dreadnode to Secure Enterprise AI Agents"
 description: "CrowdStrike has agreed to acquire Fiddler AI for agent observability and Dreadnode for security testing to integrate into its Falcon platform."
 category: teknoloji
 date: 2026-11-04T05:50:51.859Z

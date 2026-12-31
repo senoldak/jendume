@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla's self-driving system causes traffic accidents and violations in China"
+title: "Tesla's Self-Driving System Causes Traffic Accidents and Violations in China"
 description: "Tesla's Full Self-Driving feature has faced immediate scrutiny in China after reports of multiple crashes and traffic violations shortly after its launch."
 category: teknoloji
 date: 2026-12-09T19:51:04.273Z

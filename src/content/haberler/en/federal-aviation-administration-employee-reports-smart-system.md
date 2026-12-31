@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Federal Aviation Administration employee reports SMART system confusion"
+title: "Federal Aviation Administration Employee Reports SMART System Confusion"
 description: "A Federal Aviation Administration air traffic controller stated that the hurried integration of an artificial intelligence tool has confused colleagues."
 category: teknoloji
 date: 2026-12-19T21:51:07.371Z

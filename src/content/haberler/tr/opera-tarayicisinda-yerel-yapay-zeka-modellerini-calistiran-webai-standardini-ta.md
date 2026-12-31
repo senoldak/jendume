@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Opera, tarayıcısında yerel yapay zekâ modellerini çalıştıran WebAI standardını tanıttı"
+title: "Opera, Tarayıcısında Yerel Yapay Zekâ Modellerini Çalıştıran WebAI Standardını Tanıttı"
 description: "Opera, kullanıcıların yapay zekâ modellerini buluta ihtiyaç duymadan doğrudan kendi bilgisayarlarında çalıştırmasını sağlayan WebAI standardını duyurdu."
 category: teknoloji
 date: 2026-10-27T13:51:00.538Z

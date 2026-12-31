@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta launches Muse AI agent in India"
+title: "Meta Launches Muse AI Agent in India"
 description: "Meta has launched its Muse AI agent in India, integrating shopping, travel booking, and email management features directly into WhatsApp for over 500 million users."
 category: yapay-zeka
 date: 2026-12-16T11:50:53.675Z

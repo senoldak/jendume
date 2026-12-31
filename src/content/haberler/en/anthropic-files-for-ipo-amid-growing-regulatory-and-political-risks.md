@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic files for IPO amid growing regulatory and political risks"
+title: "Anthropic Files for IPO amid Growing Regulatory and Political Risks"
 description: "AI company Anthropic has filed paperwork to go public while navigating an evolving regulatory landscape and mounting political scrutiny over data centers."
 category: ekonomi
 date: 2026-10-27T15:51:07.146Z

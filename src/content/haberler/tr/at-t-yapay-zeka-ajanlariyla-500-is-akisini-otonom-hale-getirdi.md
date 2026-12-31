@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AT&T yapay zekâ ajanlarıyla 500 iş akışını otonom hale getirdi"
+title: "AT&T Yapay Zekâ Ajanlarıyla 500 İş Akışını Otonom Hale Getirdi"
 description: "Telekomünikasyon devi AT&T, günlük 45 milyar yapay zekâ tokenı işleyerek eski mainframe sistemlerini yapay zekâ ajanlarıyla yönetmeye başladı ve teslimat sürelerini hızlandırdı."
 category: teknoloji
 date: 2026-11-15T13:50:52.152Z

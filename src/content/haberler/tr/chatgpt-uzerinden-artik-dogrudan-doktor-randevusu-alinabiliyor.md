@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT üzerinden artık doğrudan doktor randevusu alınabiliyor"
+title: "ChatGPT Üzerinden Artık Doğrudan Doktor Randevusu Alınabiliyor"
 description: "ChatGPT, sağlık platformu Zocdoc ile entegre olarak kullanıcıların sohbet penceresinden ayrılmadan doktor randevusu almasını sağlıyor."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

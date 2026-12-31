@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Neuralwatt doubles data center inference capacity without extra power"
+title: "Neuralwatt Doubles Data Center Inference Capacity Without Extra Power"
 description: "Neuralwatt has unveiled software designed to boost data center efficiency, allowing for increased AI inference capacity without requiring additional power infrastructure."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

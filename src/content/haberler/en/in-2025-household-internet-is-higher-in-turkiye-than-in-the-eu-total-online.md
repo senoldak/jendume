@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "dijital-basamaklar"
 uretim: yazi-isleri
-title: "In 2025, household internet is higher in Türkiye than in the EU total; online shopping and tax filing are lower"
+title: "In 2025, Household Internet Is Higher in Türkiye than in the EU Total; Online Shopping and Tax Filing Are Lower"
 description: "In Eurostat's survey for the year 2025, online contact with public authorities is higher in Türkiye than in the EU total; the gap changes sign from step to step."
 category: teknoloji
 why_matters: "Access to digital services does not fit into one number: connection, use and transactions are separate steps, and the share at each step measures a different thing."
@@ -21,7 +21,7 @@ Eurostat, the statistical office of the European Union, measures these steps wit
 
 This article does not read those numbers as good or bad. It looks at what exactly each step asks, and whether the steps sit inside one another. The answer can be given up front: they do not behave like nested rungs of a ladder but like separate questions put to the same people.
 
-## Which steps are we counting?
+## Which Steps Are We Counting?
 
 Eurostat compiles the survey on households and individuals that national statistical offices carry out. The individuals part of the survey covers people aged 16 to 74; the household part covers households with at least one member in that age range. From this survey we lined up five indicators.
 
@@ -29,7 +29,7 @@ First, the share of households with an internet connection. Second, the share of
 
 Household internet counts households, while the others count individuals. The difference looks small but matters: a household can be connected without everyone in it using the internet. So we read the change from the first step to the second not as a loss but as the difference between two denominators.
 
-## A small gap at the first step, a change of sign at the second
+## A Small Gap at the First Step, a Change of Sign at the Second
 
 Household internet in 2025 is 96.2% in Türkiye and 94.8% in the EU total. The gap is 1.4 points, with Türkiye's value higher. Three years earlier, in 2022, the two values were 94.2% and 92.4%, so both have risen.
 
@@ -42,7 +42,7 @@ Spread over all individuals, the EU total has 93.8% who used the internet in the
 ![Unit chart: In the EU, most individuals used the internet in the last three months: EU: Used it in the last three months: 93.79%, Used it earlier: 1.77%, Never used it: 4.37%.](/grafik/dijital-basamaklar/graf-5.svg)
 *EU total, year 2025: individuals by last internet use, per cent. Source: Eurostat.*
 
-## Of those who are online, how many shop?
+## Of Those Who Are Online, How Many Shop?
 
 Step three is online shopping. The share who bought online in the last three months is 42.3% in Türkiye and 62.4% in the EU total. At this step Türkiye's value is 20.1 points lower than the EU total.
 
@@ -55,7 +55,7 @@ There is also a distribution inside the group of shoppers, because Eurostat asks
 
 For the EU total, the same four groups are 21.3%, 20.9%, 10.5% and 9.5%. Türkiye's value is 7.4 points lower for one or two purchases; it is 6.8 points lower for three to five; it is 4.8 points lower for six to ten; it is 1.0 points lower for above ten times. So the gap shrinks as frequency rises. The share who bought six times or more is 14.3% in Türkiye and 20.1% in the EU total. The shopping gap is therefore not only a gap in never buying; it is wider among occasional shoppers and narrow among frequent ones.
 
-## With public authorities, the gap reverses
+## With Public Authorities, the Gap Reverses
 
 At the fourth step the picture turns around. The share of individuals who dealt with public authorities online in the last twelve months is 71.3% in Türkiye and 57.7% in the EU total; Türkiye's value is 13.7 points higher. That a value low at the shopping step can be high for public services shows that the steps do not follow one another automatically.
 
@@ -65,7 +65,7 @@ The share of people who accessed personal information and who requested document
 
 Two questions in the same survey, put to the same people under the same heading of public authorities, separate the two sides in opposite directions. This shows there is no single number for the level of digital public services: each transaction is a separate behaviour.
 
-## The widest gap is in tax filing
+## The Widest Gap Is in Tax Filing
 
 Step five is submitting a tax declaration online. In 2025, 9.7% of individuals in Türkiye and 38.2% in the EU total submitted their tax declaration online in the last twelve months. Türkiye's value is 28.5 points lower. It is the widest gap of the five steps.
 
@@ -76,7 +76,7 @@ Nothing in the data explains the source of this gap. The denominator is all indi
 
 We put five gaps side by side in the chart: household internet 1.4 points, internet use −4.0 points, online shopping −20.1 points, contact with public authorities 13.7 points, tax declaration −28.5 points. The gap is positive at two steps and negative at three. A one-directional story does not come out of this data.
 
-## What changed in three years?
+## What Changed in Three Years?
 
 Our comparison starts from the year 2022, chosen because the question on contact with public authorities began in its new form at Eurostat in the year 2022; the tax declaration indicator was added later, so it is outside this comparison. In Türkiye, household internet rose by 2.0 points over 2022–2025, internet use by 6.3 points, online shopping by 8.7 points and contact with public authorities by 5.3 points.
 
@@ -87,7 +87,7 @@ In the EU total, the rises over the same period were 2.3, 3.9, 6.3 and 7.0 point
 
 At the shopping step, Türkiye's value was 33.6% in 2022 and 42.3% in 2025. In the EU total the same values are 56.0% and 62.4%. In 2025, Türkiye's value is 20.1 points lower than the EU total.
 
-## A counter-reading: are the steps really a ladder?
+## A Counter-Reading: Are the Steps Really a Ladder?
 
 The word step in the title is a convenience. The five indicators do not form a ladder, because their denominators differ and it is not clear in every pair who sits inside whom. Household internet counts households. Shopping and internet use ask about the last three months; contact with public authorities and tax declarations ask about the last twelve months. Even the time windows are not the same.
 
@@ -97,13 +97,13 @@ A third reading concerns age structure. Eurostat also breaks the indicators down
 
 Another reading is to see the differences between steps as a natural feature of behaviour. A person who does not shop online may use a public authority's website, and the reverse is also true. These two steps form different clusters among the same people. So a high value at one step does not imply a high value at another.
 
-## What these numbers do not say
+## What These Numbers Do Not Say
 
 First, the data rest on people's own reports; whether a transaction was actually made has not been checked against records. Second, the survey is run in each country by the national statistical office with the same question list, but sample size and method can differ between countries; Eurostat keeps those details in national reports. Third, in indicators such as the tax declaration, the rule that the denominator is all individuals also carries differences in filing conditions between countries into the number. How much of the gap comes from behaviour and how much from conditions cannot be separated in the data.
 
 Fourth, this article shows a narrow cross-section: two sides, two years and five indicators. Other steps, such as online banking, online learning or health services, may give a different table. It should also be noted that indicator definitions change over time: the question on contact with public authorities has been published in its new form since 2022, so we did not compare it directly with years before the year 2022.
 
-## How we calculated
+## How We Calculated
 
 - From four Eurostat data tables we pulled the values for the year 2025 for Türkiye and the EU total: household internet access, internet use by individuals, online shopping, and contact with public authorities. For comparison we also took the values for the year 2022.
 - To build the split of internet use, we added the share who last used the internet between three and twelve months ago to the share who last used it more than twelve months ago; the result is the share who used it earlier. We show it together with the shares of recent users and of people who never used it.

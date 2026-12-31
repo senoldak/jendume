@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD federal kurumları DeepSeek ürünlerini sistemlerinden kaldırıyor"
+title: "ABD Federal Kurumları DeepSeek Ürünlerini Sistemlerinden Kaldırıyor"
 description: "ABD federal kurumları, güvenlik endişeleri nedeniyle Çin merkezli DeepSeek yapay zekâ ürünlerini sistemlerinden kaldırmaya ve satın almayı durdurmaya başladı."
 category: dunya
 date: 2026-10-19T15:51:16.207Z

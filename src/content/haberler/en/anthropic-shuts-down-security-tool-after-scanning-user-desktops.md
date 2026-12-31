@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic shuts down security tool after scanning user desktops"
+title: "Anthropic Shuts Down Security Tool After Scanning User Desktops"
 description: "AI startup Anthropic has disabled a fraud-prevention tool called Umber Finch in its Claude Desktop app after researchers discovered it was quietly collecting data from user computers."
 category: perspektif
 date: 2026-12-30T03:50:54.745Z

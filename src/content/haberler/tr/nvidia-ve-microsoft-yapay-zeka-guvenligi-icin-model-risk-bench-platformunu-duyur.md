@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA ve Microsoft yapay zekâ güvenliği için Model Risk Bench platformunu duyurdu"
+title: "NVIDIA ve Microsoft Yapay Zekâ Güvenliği İçin Model Risk Bench Platformunu Duyurdu"
 description: "NVIDIA, Microsoft ve geniş bir ekosistem iş birliğiyle geliştirilen yeni araç seti, yapay zekâ modellerindeki siber güvenlik, veri koruma ve taraflılık risklerini ölçmeyi hedefliyor."
 category: perspektif
 date: 2026-12-01T11:50:54.374Z

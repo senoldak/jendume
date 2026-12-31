@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI integrates GPT-6.2 into the regular chat tab"
+title: "OpenAI Integrates GPT-6.2 into the Regular Chat Tab"
 description: "OpenAI is bringing its advanced GPT-6.2 model to the standard chat tab, enhancing everyday image analysis and instruction following."
 category: yapay-zeka
 date: 2026-11-25T05:50:52.498Z

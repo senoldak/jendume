@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IBM fixes data handling issue in Nvidia’s Kumo tabular AI model"
+title: "IBM Fixes Data Handling Issue in Nvidia’s Kumo Tabular AI Model"
 description: "IBM researchers trained Nvidia's Kumo model on 15,000 synthetic datasets to improve how it interprets missing data."
 category: yapay-zeka
 date: 2026-12-15T17:51:02.539Z

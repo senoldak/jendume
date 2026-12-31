@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google AI Mode gives evasive answers regarding the 2020 US presidential election"
+title: "Google AI Mode Gives Evasive Answers Regarding the 2020 US Presidential Election"
 description: "Google's AI Mode search feature provides indirect responses to direct questions about the winner of the 2020 US presidential election, directing users to official documents instead."
 category: yapay-zeka
 date: 2026-10-28T19:51:35.120Z

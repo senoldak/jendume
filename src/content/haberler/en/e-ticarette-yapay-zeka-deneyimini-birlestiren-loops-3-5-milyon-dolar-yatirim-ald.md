@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "E-commerce AI startup Loops secures $3.5M to unify online shopping experiences"
+title: "E-Commerce AI Startup Loops Secures $3.5M to Unify Online Shopping Experiences"
 description: "Loops Smart AI has raised $3.5 million in seed funding to streamline fragmented e-commerce tools into a single, unified shopping assistant."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

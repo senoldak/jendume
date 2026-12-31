@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nebius faces operational hurdles amid ambitious $40 billion expansion plan"
+title: "Nebius Faces Operational Hurdles amid Ambitious $40 Billion Expansion Plan"
 description: "The AI infrastructure provider is navigating financial risks and construction delays that threaten its massive data center expansion strategy."
 category: ekonomi
 date: 2026-11-12T21:50:50.960Z

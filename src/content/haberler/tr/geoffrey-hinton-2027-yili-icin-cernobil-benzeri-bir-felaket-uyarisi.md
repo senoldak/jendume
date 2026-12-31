@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Geoffrey Hinton 2027 yılı için Çernobil benzeri bir felaket uyarısı yaptı"
+title: "Geoffrey Hinton 2027 Yılı İçin Çernobil Benzeri Bir Felaket Uyarısı Yaptı"
 description: "Nobel ödüllü bilim insanı Geoffrey Hinton, güçlü yapay zekâ modellerinin açık ağırlıklarının yasaklanmasını ve ilaç benzeri sıkı testlerden geçirilmesini istedi."
 category: perspektif
 date: 2026-12-28T11:50:57.099Z

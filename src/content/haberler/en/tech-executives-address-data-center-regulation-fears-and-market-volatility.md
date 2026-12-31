@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tech executives address data center regulation fears and market volatility"
+title: "Tech Executives Address Data Center Regulation Fears and Market Volatility"
 description: "Tech leaders reaffirm infrastructure investment commitments as post-election concerns over data center regulations trigger market volatility."
 category: ekonomi
 date: 2026-11-06T19:50:51.853Z

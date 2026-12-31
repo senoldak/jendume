@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bilgi yönetimi sistemleri graf tabanlı yapay zekâ ile hatasız çalışıyor"
+title: "Bilgi Yönetimi Sistemleri Graf Tabanlı Yapay Zekâ ile Hatasız Çalışıyor"
 description: "Imago Platform, şirketlerin garanti politikaları ve karmaşık verilerle başa çıkabilmesi için yapay zekâ modellerini graf tabanlı veritabanlarıyla buluşturuyor."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

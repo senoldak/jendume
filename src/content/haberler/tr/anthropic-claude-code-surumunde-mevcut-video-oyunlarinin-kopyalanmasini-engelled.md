@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude Code sürümünde mevcut video oyunlarının kopyalanmasını engelledi"
+title: "Anthropic, Claude Code Sürümünde Mevcut Video Oyunlarının Kopyalanmasını Engelledi"
 description: "Anthropic, yapay zekâ modeli Claude'un mevcut video oyunlarını isim değiştirilse dahi yeniden oluşturmasını yasaklayan yeni bir kural getirdi."
 category: yapay-zeka
 date: 2026-11-01T03:50:58.761Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Corma, siber güvenlik odaklı yapay zekâ modelleri için 125 milyon dolar yatırım aldı"
+title: "Corma, Siber Güvenlik Odaklı Yapay Zekâ Modelleri İçin 125 Milyon Dolar Yatırım Aldı"
 description: "Siber güvenlik alanında otonom ajanlar geliştiren girişim, Seri A yatırım turunu tamamlayarak değerlemesini 1 milyar dolara taşıdı."
 category: ekonomi
 date: 2026-11-17T13:50:57.134Z

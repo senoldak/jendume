@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dünya Bankası gelişen ülkeler için küçük yapay zekâ modellerini önerdi"
+title: "Dünya Bankası Gelişen Ülkeler İçin Küçük Yapay Zekâ Modellerini Önerdi"
 description: "Dünya Bankası, mobil telefonlarda ve düşük internet bağlantısıyla çalışabilen küçük yapay zekâ modellerinin gelişmekte olan ülkelerdeki ekonomik kalkınmayı hızlandırabileceğini açıkladı."
 category: ekonomi
 date: 2026-10-18T11:50:54.743Z

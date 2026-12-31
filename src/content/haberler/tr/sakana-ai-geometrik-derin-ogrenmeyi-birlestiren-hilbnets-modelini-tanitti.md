@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sakana AI geometrik derin öğrenmeyi birleştiren HilbNets modelini tanıttı"
+title: "Sakana AI Geometrik Derin Öğrenmeyi Birleştiren HilbNets Modelini Tanıttı"
 description: "Sakana AI, Pensilvanya, Northeastern, Harvard ve Brown üniversiteleriyle ortaklaşa geliştirdiği HilbNets adlı geometrik derin öğrenme çerçevesini duyurdu."
 category: bilim
 date: 2026-12-05T17:50:53.100Z

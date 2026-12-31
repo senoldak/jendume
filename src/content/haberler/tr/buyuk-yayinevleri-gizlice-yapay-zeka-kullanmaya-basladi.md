@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çalışanlara göre büyük yayınevleri yazarlara haber vermeden yapay zekâ araçları kullanıyor"
+title: "Çalışanlara Göre Büyük Yayınevleri Yazarlara Haber Vermeden Yapay Zekâ Araçları Kullanıyor"
 description: "HarperCollins, Simon & Schuster ve Hachette gibi dev yayınevlerinin, yazarların bilgisi olmadan pazarlama ve tanıtım süreçlerinde yapay zekâ araçları kullandığı, çalışanların ifadelerine göre ortaya çıktı. Bu durum çalışanlar arasında huzursuzluk yaratırken telif ve gizlilik endişelerini de beraberinde getiriyor."
 category: ekonomi
 date: 2026-10-13T16:56:53.981Z

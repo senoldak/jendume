@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon introduces conversational supply chain intelligence with AI"
+title: "Amazon Introduces Conversational Supply Chain Intelligence with AI"
 description: "Amazon unveiled a new architecture combining Amazon Quick and Amazon Bedrock AgentCore to let supply chain teams manage operations through a single conversational interface."
 category: teknoloji
 date: 2026-10-20T19:50:57.434Z

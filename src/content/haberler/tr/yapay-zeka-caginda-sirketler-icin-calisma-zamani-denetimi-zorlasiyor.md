@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gece gündüz çalışan otonom ajanları denetlemek şirketleri zorluyor"
+title: "Gece Gündüz Çalışan Otonom Ajanları Denetlemek Şirketleri Zorluyor"
 description: "Şirketler yapay zeka kullanımını artırırken, gece gündüz çalışan otonom ajanların denetimi ve veri güvenliği en büyük zorluklardan biri haline geliyor."
 category: teknoloji
 date: 2026-10-13T08:50:26.774Z

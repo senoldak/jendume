@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla Cybercab modelini 2026 yılı bitmeden müşterilere teslim etmeyi hedefliyor"
+title: "Tesla Cybercab Modelini 2026 Yılı Bitmeden Müşterilere Teslim Etmeyi Hedefliyor"
 description: "Tesla, direksiyonsuz ve pedalsız Cybercab modelini 2026 bitmeden müşterilere teslim etmeyi hedefliyor."
 category: yapay-zeka
 date: 2026-10-22T12:36:58.580Z

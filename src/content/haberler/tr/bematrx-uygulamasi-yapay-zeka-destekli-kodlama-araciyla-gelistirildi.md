@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "BeMatrx uygulaması yapay zekâ destekli kodlama aracıyla geliştirildi"
+title: "BeMatrx Uygulaması Yapay Zekâ Destekli Kodlama Aracıyla Geliştirildi"
 description: "Yazılım eğitimi olmayan bir girişimci, Claude Code kullanarak geliştirdiği yaşam simülasyonu ve sosyal ağ uygulaması BeMatrx'i yayınladı."
 category: teknoloji
 date: 2026-11-03T11:50:58.091Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Orange Ventures yapay zekâ girişimleri için fonunu büyütüyor"
+title: "Orange Ventures Yapay Zekâ Girişimleri İçin Fonunu Büyütüyor"
 description: "Orange, kurumsal risk sermayesi kolu Orange Ventures için 2027 ile 2032 yılları arasında kullanılmak üzere 250 milyon euro ek kaynak ayırdı."
 category: ekonomi
 date: 2026-11-20T03:50:53.631Z

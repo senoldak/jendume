@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple takes a different path in the AI race with its new Siri strategy"
+title: "Apple Takes a Different Path in the AI Race with Its New Siri Strategy"
 description: "Apple is betting on personal device context rather than building the smartest chatbot to redefine Siri's role in the AI landscape."
 category: yapay-zeka
 date: 2026-10-17T03:50:54.401Z

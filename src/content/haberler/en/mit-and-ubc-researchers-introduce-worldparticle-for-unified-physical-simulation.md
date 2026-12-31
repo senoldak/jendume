@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT and UBC researchers introduce WorldParticle for unified physical simulation"
+title: "MIT and UBC Researchers Introduce WorldParticle for Unified Physical Simulation"
 description: "Researchers have developed WorldParticle, a single deep-learning architecture capable of simulating diverse physical phenomena from flowing liquids to folding proteins."
 category: bilim
 date: 2026-11-09T05:50:51.673Z

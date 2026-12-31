@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "The control gap in artificial intelligence demands independent public oversight"
+title: "The Control Gap in Artificial Intelligence Demands Independent Public Oversight"
 description: "Experts and industry leaders are debating who should decide when artificial intelligence systems are truly safe for deployment."
 category: perspektif
 date: 2026-10-13T16:56:53.981Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral confirms security breach hitting Vibe coding assistant"
+title: "Mistral Confirms Security Breach Hitting Vibe Coding Assistant"
 description: "French AI startup Mistral confirmed an unauthorized access incident affecting cloud environments behind its Vibe assistant in early November."
 category: perspektif
 date: 2026-12-28T09:50:58.993Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elon Musk warns AI companies could face severe cash crunch by 2027"
+title: "Elon Musk Warns AI Companies Could Face Severe Cash Crunch by 2027"
 description: "Elon Musk states that growing delays between massive data center investments and revenue generation could trigger a liquidity crisis."
 category: ekonomi
 date: 2026-11-23T09:50:55.288Z

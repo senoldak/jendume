@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz belgelerinde super intelligence terimini kullanmaya başladı"
+title: "Anthropic Halka Arz Belgelerinde Super Intelligence Terimini Kullanmaya Başladı"
 description: "ABD Menkul Kıymetler ve Borsa Komisyonu, Anthropic şirketinden halka arz izahnamesinde yapay zekâ yerine Donald Trump'ın tercih ettiği terminolojiyi kullanmasını istedi."
 category: ekonomi
 date: 2026-12-24T13:50:55.348Z

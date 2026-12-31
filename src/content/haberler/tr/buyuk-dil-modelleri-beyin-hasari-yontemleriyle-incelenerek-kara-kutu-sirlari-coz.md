@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük dil modelleri beyin hasarı yöntemleriyle incelenerek kara kutu sırları çözülüyor"
+title: "Büyük Dil Modelleri Beyin Hasarı Yöntemleriyle İncelenerek Kara Kutu Sırları Çözülüyor"
 description: "Araştırmacılar, yapay zekâ modellerine tıpkı felç hastalarındaki gibi yapay hasarlar vererek dil işleme mekanizmalarını anlamaya çalışıyor."
 category: bilim
 date: 2026-11-19T19:50:52.630Z

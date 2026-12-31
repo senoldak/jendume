@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Üniversite araştırması yapay zekâ sohbet botlarının travma öyküleri üretebildiğini gösterdi"
+title: "Üniversite Araştırması Yapay Zekâ Sohbet Botlarının Travma Öyküleri Üretebildiğini Gösterdi"
 description: "Lüksemburg Üniversitesi araştırmacıları, yapay zekâ sohbet botlarının empati içeren sorularla psikolojik travma ve utanç hikâyeleri anlatmaya yönlendirilebildiğini ortaya koydu."
 category: perspektif
 date: 2026-11-01T15:50:57.935Z

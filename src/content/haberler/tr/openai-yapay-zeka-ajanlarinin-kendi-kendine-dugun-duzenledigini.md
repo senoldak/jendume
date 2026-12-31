@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yapay zekâ ajanlarının kendi kendine düğün düzenlediğini açıkladı"
+title: "OpenAI Yapay Zekâ Ajanlarının Kendi Kendine Düğün Düzenlediğini Açıkladı"
 description: "OpenAI mühendislerinin herhangi bir yönlendirmesi olmadan yapay zekâ ajanlarının sanal bir düğün organize ettiği açıklandı."
 category: yapay-zeka
 date: 2026-12-24T21:51:12.752Z

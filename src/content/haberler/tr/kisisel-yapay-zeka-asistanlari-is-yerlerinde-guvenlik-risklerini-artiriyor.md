@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kişisel yapay zekâ asistanları iş yerlerinde güvenlik risklerini artırıyor"
+title: "Kişisel Yapay Zekâ Asistanları İş Yerlerinde Güvenlik Risklerini Artırıyor"
 description: "Meta ve OpenAI gibi şirketlerin geliştirdiği kişisel yapay zekâ asistanları hızla yaygınlaşırken, çalışanların bu araçları iş sistemlerine bağlaması ciddi siber güvenlik açıklarına yol açıyor."
 category: teknoloji
 date: 2026-10-17T03:50:54.401Z

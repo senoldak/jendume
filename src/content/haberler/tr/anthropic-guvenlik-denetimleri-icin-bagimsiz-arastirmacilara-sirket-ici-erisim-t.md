@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, güvenlik denetimleri için bağımsız araştırmacılara şirket içi erişim tanıdı"
+title: "Anthropic, Güvenlik Denetimleri İçin Bağımsız Araştırmacılara Şirket İçi Erişim Tanıdı"
 description: "Anthropic, en gelişmiş yapay zekâ modellerini test etmek üzere bağımsız kâr amacı gütmeyen kuruluş METR araştırmacısına şirket içinde çalışan benzeri geniş erişim hakları verdi."
 category: perspektif
 date: 2026-10-16T23:20:56.430Z

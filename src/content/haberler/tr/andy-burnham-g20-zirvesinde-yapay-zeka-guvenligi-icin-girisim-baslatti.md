@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Andy Burnham G20 zirvesinde yapay zekâ güvenliği için girişim başlattı"
+title: "Andy Burnham G20 Zirvesinde Yapay Zekâ Güvenliği İçin Girişim Başlattı"
 description: "Birleşik Krallık Başbakanı Andy Burnham, yapay zekâ teknolojilerinin güvenli kullanımı için uluslararası bir mutabakat sağlamak amacıyla G20 liderleriyle görüşmelere başladı."
 category: dunya
 date: 2026-12-14T17:50:54.497Z

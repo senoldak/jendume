@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Western public distrusts AI companies and wants slower progress"
+title: "Western Public Distrusts AI Companies and Wants Slower Progress"
 description: "A major survey across six countries reveals that most people doubt AI firms will act responsibly and support stricter government regulations."
 category: perspektif
 date: 2026-12-26T15:50:54.333Z

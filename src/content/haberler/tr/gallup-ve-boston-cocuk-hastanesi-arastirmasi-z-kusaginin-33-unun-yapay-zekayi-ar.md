@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gallup ve Boston Çocuk Hastanesi araştırması Z kuşağının %33'ünün yapay zekâyı arkadaş olarak gördüğünü ortaya koydu"
+title: "Gallup ve Boston Çocuk Hastanesi Araştırması Z Kuşağının %33'ünün Yapay Zekâyı Arkadaş Olarak Gördüğünü Ortaya Koydu"
 description: "Gallup ve Digital Wellness Lab tarafından yapılan yeni bir araştırma, Z kuşağının önemli bir kesiminin yapay zekâ ile arkadaşlık kurduğunu ve yalnızlık hissiyle baş etmeye çalıştığını gösteriyor."
 category: perspektif
 date: 2026-11-18T05:50:49.522Z

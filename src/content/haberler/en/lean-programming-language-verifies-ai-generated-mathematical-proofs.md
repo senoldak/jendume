@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Lean programming language verifies AI-generated mathematical proofs"
+title: "Lean Programming Language Verifies AI-Generated Mathematical Proofs"
 description: "AI models are using the Lean programming language to verify the validity of complex mathematical proofs they generate."
 category: bilim
 date: 2026-12-22T11:51:06.747Z

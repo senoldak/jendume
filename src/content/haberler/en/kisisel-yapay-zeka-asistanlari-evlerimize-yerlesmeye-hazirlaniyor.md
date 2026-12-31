@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Personal AI assistants are preparing to move into our homes"
+title: "Personal AI Assistants Are Preparing to Move into Our Homes"
 description: "Cerebras CEO Andrew Feldman stated that we are nearing a future where every home will have its own local AI appliance."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İçerik üreticilerinin videoları yapay zekâ ile kopyalanarak izinsiz kullanılıyor"
+title: "İçerik Üreticilerinin Videoları Yapay Zekâ ile Kopyalanarak İzinsiz Kullanılıyor"
 description: "Müzisyenler ve dansçılar, videolarının yapay zekâ araçlarıyla birebir kopyalanıp farklı karakterlerle değiştirildiğini fark etti."
 category: perspektif
 date: 2026-11-25T05:50:52.498Z

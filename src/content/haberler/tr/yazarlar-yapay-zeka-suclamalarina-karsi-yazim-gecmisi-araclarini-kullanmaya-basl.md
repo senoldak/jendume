@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yazarlar yapay zekâ suçlamalarına karşı \"yazım geçmişi\" araçlarını kullanmaya başladı"
+title: "Yazarlar Yapay Zekâ Suçlamalarına Karşı \"Yazım Geçmişi\" Araçlarını Kullanmaya Başladı"
 description: "Yayıncılık dünyasında eserlerinin yapay zekâ tarafından yazıldığına dair haksız suçlamalarla karşılaşan yazarlar, yaratıcılıklarını kanıtlamak için yeni dijital takip araçlarına yöneliyor."
 category: perspektif
 date: 2026-11-09T11:50:51.003Z

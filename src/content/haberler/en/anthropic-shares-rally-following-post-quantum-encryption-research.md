@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic shares rally following post-quantum encryption research"
+title: "Anthropic Shares Rally Following Post-Quantum Encryption Research"
 description: "Anthropic researchers published papers on the limitations of post-quantum encryption standards, sparking market excitement and a surge in company shares."
 category: teknoloji
 date: 2026-12-01T15:51:08.780Z

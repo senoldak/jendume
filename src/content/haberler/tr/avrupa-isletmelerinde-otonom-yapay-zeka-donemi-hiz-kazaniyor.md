@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa işletmelerinde otonom yapay zekâ dönemi hız kazanıyor"
+title: "Avrupa İşletmelerinde Otonom Yapay Zekâ Dönemi Hız Kazanıyor"
 description: "OpenAI tarafından yayımlanan son araştırma, Avrupa Birliği'ndeki şirketlerin yapay zekâyı sadece soru sormak için değil, karmaşık görevleri başından sonuna kadar yürüten otonom ajanlar olarak kullanmaya başladığını ortaya koydu."
 category: ekonomi
 date: 2026-10-14T10:51:03.326Z

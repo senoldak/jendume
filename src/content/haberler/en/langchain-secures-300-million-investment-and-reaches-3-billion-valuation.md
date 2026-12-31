@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LangChain secures $300 million investment and reaches $3 billion valuation"
+title: "LangChain Secures $300 Million Investment and Reaches $3 Billion Valuation"
 description: "AI agent tooling provider LangChain has raised $300 million in a funding round led by Alphabet's CapitalG, pushing its valuation to $3 billion."
 category: ekonomi
 date: 2026-11-13T03:50:51.222Z

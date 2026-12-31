@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Adrian Flux introduces specialized insurance policy for home humanoid robots"
+title: "Adrian Flux Introduces Specialized Insurance Policy for Home Humanoid Robots"
 description: "UK-based insurer Adrian Flux has developed the country's first specialized insurance policy for domestic humanoid robots."
 category: teknoloji
 date: 2026-10-30T11:51:34.759Z

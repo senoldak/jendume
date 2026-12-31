@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Uppsala University uses GlioTrace to decode brain cancer invasion strategies"
+title: "Uppsala University Uses GlioTrace to Decode Brain Cancer Invasion Strategies"
 description: "Researchers have combined artificial intelligence with live imaging to observe how glioblastoma, an aggressive form of brain cancer, spreads through living tissue at a cellular level."
 category: bilim
 date: 2026-12-02T13:50:51.924Z

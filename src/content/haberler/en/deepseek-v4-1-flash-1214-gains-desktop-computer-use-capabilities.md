@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepSeek-V4.1-Flash-1214 gains desktop computer use capabilities"
+title: "DeepSeek-V4.1-Flash-1214 Gains Desktop Computer Use Capabilities"
 description: "DeepSeek has launched its latest model update, enabling coding agents to interact with desktop interfaces and execute parallel tool calls."
 category: teknoloji
 date: 2026-12-14T19:50:54.959Z

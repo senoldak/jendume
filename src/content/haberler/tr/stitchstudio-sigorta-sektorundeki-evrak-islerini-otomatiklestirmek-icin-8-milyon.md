@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "StitchStudio sigorta sektöründeki evrak işlerini otomatikleştirmek için 8 milyon dolar yatırım aldı"
+title: "StitchStudio Sigorta Sektöründeki Evrak İşlerini Otomatikleştirmek İçin 8 Milyon Dolar Yatırım Aldı"
 description: "Sigorta şirketleri için yapay zekâ tabanlı otonom ajanlar geliştiren StitchStudio, operasyonel verimliliği artırmak amacıyla yeni bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-11-11T17:50:49.675Z

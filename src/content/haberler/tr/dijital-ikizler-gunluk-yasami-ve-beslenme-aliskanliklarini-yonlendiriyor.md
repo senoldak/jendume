@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dijital ikizler günlük yaşamı ve beslenme alışkanlıklarını yönlendiriyor"
+title: "Dijital İkizler Günlük Yaşamı ve Beslenme Alışkanlıklarını Yönlendiriyor"
 description: "Metabolik verilerle beslenen yapay zekâ tabanlı dijital ikizler, kişiselleştirilmiş sabah rutinleri ve beslenme programları oluşturuyor."
 category: yapay-zeka
 date: 2026-10-14T18:50:57.817Z

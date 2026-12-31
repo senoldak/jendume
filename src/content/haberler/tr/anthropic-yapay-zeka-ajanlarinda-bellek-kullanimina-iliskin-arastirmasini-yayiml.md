@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ ajanlarında bellek kullanımına ilişkin araştırmasını yayımladı"
+title: "Anthropic Yapay Zekâ Ajanlarında Bellek Kullanımına İlişkin Araştırmasını Yayımladı"
 description: "Anthropic tarafından yayımlanan araştırma, yapay zekâ ajanlarının geçmiş oturumlardan bilgi taşırken her şeyi kaydetmek yerine doğru bilgileri seçip yanlışları ayıklamasının daha başarılı sonuç verdiğini ortaya koyuyor."
 category: yapay-zeka
 date: 2026-11-16T15:50:52.618Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba launches HappyShrimp 2.0 for AI-powered voice cloning in music"
+title: "Alibaba Launches HappyShrimp 2.0 for AI-Powered Voice Cloning in Music"
 description: "Alibaba has released HappyShrimp 2.0, an AI music model capable of mimicking vocal techniques, accents, and tones from reference recordings to generate songs up to ten minutes long."
 category: yapay-zeka
 date: 2026-12-26T11:50:58.744Z

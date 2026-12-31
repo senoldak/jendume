@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center equipment transport trucks are targeted by organized criminal rings"
+title: "Data Center Equipment Transport Trucks Are Targeted by Organized Criminal Rings"
 description: "Organized criminal rings are intercepting trucks carrying server equipment and hardware destined for rapidly expanding AI data centers."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

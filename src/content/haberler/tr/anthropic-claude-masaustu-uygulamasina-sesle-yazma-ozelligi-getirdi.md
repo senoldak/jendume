@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Claude masaüstü uygulamasına sesle yazma özelliği getirdi"
+title: "Anthropic Claude Masaüstü Uygulamasına Sesle Yazma Özelliği Getirdi"
 description: "Anthropic, Claude masaüstü uygulaması için sesli dikte özelliğini beta olarak kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-18T05:50:57.039Z

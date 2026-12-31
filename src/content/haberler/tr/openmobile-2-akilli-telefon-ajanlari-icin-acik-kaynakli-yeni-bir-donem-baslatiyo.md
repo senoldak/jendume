@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenMobile-2 akıllı telefon ajanları için açık kaynaklı yeni bir dönem başlatıyor"
+title: "OpenMobile-2 Akıllı Telefon Ajanları İçin Açık Kaynaklı Yeni Bir Dönem Başlatıyor"
 description: "Araştırmacılar, tescilli modellerle rekabet edebilen yeni açık kaynaklı akıllı telefon ajanları OpenMobile-2'yi tanıttı."
 category: teknoloji
 date: 2026-10-25T07:50:58.565Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Gemini Notebook adds setting to limit responses to uploaded documents"
+title: "Google Gemini Notebook Adds Setting to Limit Responses to Uploaded Documents"
 description: "Google has added a new setting to Gemini Notebook, formerly known as NotebookLM, to turn off web searches."
 category: yapay-zeka
 date: 2026-12-11T05:50:51.578Z

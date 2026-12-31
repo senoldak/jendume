@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI Dots alternatives for building personal AI agents"
+title: "OpenAI Dots Alternatives for Building Personal AI Agents"
 description: "Five open-source projects are emerging as powerful alternatives to OpenAI Dots, allowing users to run persistent, always-on AI agents on their own infrastructure."
 category: yapay-zeka
 date: 2026-11-26T13:50:51.299Z

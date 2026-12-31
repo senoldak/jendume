@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Araçlar herkesin elinde, fark yaratan artık süreçler"
+title: "Araçlar Herkesin Elinde, Fark Yaratan Artık Süreçler"
 description: "Yapay zeka araçlarına erişim kolaylaşırken, şirketlerin başarısını belirleyen temel unsur operasyonel süreçlerini dijitalleştirmesi ve bağlam katması oluyor."
 category: ekonomi
 date: 2026-10-13T13:02:16.306Z

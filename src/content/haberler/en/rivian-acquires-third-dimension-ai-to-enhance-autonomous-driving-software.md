@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Rivian acquires Third Dimension AI to enhance autonomous driving software"
+title: "Rivian Acquires Third Dimension AI to Enhance Autonomous Driving Software"
 description: "Rivian has bought Third Dimension AI, a startup that converts real-world camera footage into 3D environments, to train and test its autonomous driving systems."
 category: teknoloji
 date: 2026-10-23T11:51:02.167Z

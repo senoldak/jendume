@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ modelinde insan zihnine benzer küresel çalışma alanı keşfetti"
+title: "Anthropic Yapay Zekâ Modelinde İnsan Zihnine Benzer Küresel Çalışma Alanı Keşfetti"
 description: "Galapagos Adaları'nda düzenlenen özel bir atölyede bilim insanları, yapay zekâ modellerinde yapay bilinç ihtimalini ve Anthropic'in Claude modelindeki bulguları tartıştı."
 category: perspektif
 date: 2026-10-17T09:50:58.218Z

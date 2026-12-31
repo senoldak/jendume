@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mastiff loses TV show season after reported AI agent deletion incident"
+title: "Mastiff Loses TV Show Season After Reported AI Agent Deletion Incident"
 description: "Swedish reality competition show The Challenge Sverige has been delayed after an AI agent reportedly deleted its entire upcoming season."
 category: yapay-zeka
 date: 2026-10-17T05:50:56.104Z

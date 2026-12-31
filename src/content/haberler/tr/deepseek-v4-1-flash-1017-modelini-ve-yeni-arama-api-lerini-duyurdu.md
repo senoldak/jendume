@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepSeek, V4.1-Flash-1017 modelini ve yeni arama API'lerini duyurdu"
+title: "DeepSeek, V4.1-Flash-1017 Modelini ve Yeni Arama API'lerini Duyurdu"
 description: "DeepSeek, kodlama ve ajan görevlerinde rakiplerini geride bırakan yeni V4.1-Flash-1017 modelini kullanıcıların erişimine açarken, dahili arama motoru altyapısını da geliştiricilerin kullanımına sundu."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cognitive atrophy: Are we outsourcing our thinking to machines?"
+title: "Cognitive Atrophy: Are We Outsourcing Our Thinking to Machines?"
 description: "MIT Professor Eric So warns that the widespread reliance on artificial intelligence may lead to cognitive atrophy, emphasizing the vital role of productive struggle in human learning."
 category: perspektif
 date: 2026-10-15T06:50:52.295Z

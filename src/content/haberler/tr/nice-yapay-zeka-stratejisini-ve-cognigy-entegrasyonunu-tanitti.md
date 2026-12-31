@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NiCE yapay zekâ stratejisini ve Cognigy entegrasyonunu tanıttı"
+title: "NiCE Yapay Zekâ Stratejisini ve Cognigy Entegrasyonunu Tanıttı"
 description: "NiCE Ltd., yıllık analist zirvesinde Cognigy satın almasının ardından yapay zekâ odaklı platform dönüşümünü ve büyüme stratejilerini paylaştı."
 category: ekonomi
 date: 2026-10-19T19:50:59.833Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic adds voice typing and live translation to Claude"
+title: "Anthropic Adds Voice Typing and Live Translation to Claude"
 description: "Anthropic introduced Quick Write and live translation features for its AI assistant Claude, expanding voice interaction to desktop applications."
 category: yapay-zeka
 date: 2026-12-18T07:50:53.835Z

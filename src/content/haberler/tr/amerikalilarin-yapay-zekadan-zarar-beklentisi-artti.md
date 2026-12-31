@@ -10,7 +10,7 @@ dizi:
   sira: 3
   toplam: 4
 uretim: yazi-isleri
-title: "Amerikalıların yapay zekâdan zarar beklentisi arttı"
+title: "Amerikalıların Yapay Zekâdan Zarar Beklentisi Arttı"
 description: "Pew Research Center'ın Ekim 2026 anketinde yapay zekânın topluma ve kişinin kendisine etkisinin olumsuz olacağını düşünenlerin payı şubattan yüksek."
 category: "yapay-zeka"
 why_matters: "Aynı kuruluşun aynı yıl iki kez sorduğu sorular, beklentinin topluma ve kişinin kendi hayatına dair ayrı ayrı nasıl değiştiğini gösteriyor."
@@ -26,7 +26,7 @@ Demek ki olumsuz beklenti, kişinin kendi hayatı söz konusu olduğunda topluma
 
 Anketteki daha sert bir soru ise yapay zekânın insanlara büyük zarar verip vermeyeceği üzerine. Bu ihtimali son derece ya da çok yüksek görenlerin payı Ağustos 2024'ten Ekim 2026'ya yükseldi, ancak soru iki ankette aynı biçimde sorulmadığı için karşılaştırmayı temkinle okumak gerekiyor.
 
-## Topluma bakışta olumsuz pay büyüdü
+## Topluma Bakışta Olumsuz Pay Büyüdü
 
 Aynı yılın iki ölçümü yan yana konduğunda, topluma olumsuz etki bekleyenlerin payı şubatta %40 iken ekimde %45'e çıkıyor. Aradaki 5 puanlık artış, yıl içinde kamuoyunun bir kısmının daha kötümser bir yanıta geçtiğini gösteriyor. Yayıncı da bunu, Amerikalıların yapay zekânın toplum üzerindeki genel etkisine artık daha olumsuz baktığı biçiminde özetliyor.
 
@@ -41,7 +41,7 @@ Ekimdeki dağılımda iki uç arasındaki fark da göze çarpıyor: Toplum için
 
 Ekim 2026'da topluma etki sorusuna olumsuz yanıt verenler %45, olumlu yanıt verenler %15, iki etkinin eşit olacağını söyleyenler ise %30. Geri kalan küçük kesim emin değil ya da yanıt vermemiş. Başka bir deyişle topluma etki sorusunda tek başına en kalabalık grup olumsuz beklenti taşıyanlar, ama yetişkinlerin yarıdan fazlası bu grubun dışında kalıyor. Amerikalıların tümüne zarar beklentisi yakıştıran toptan bir cümle bu tabloyu olduğundan keskin gösterirdi.
 
-## Kendi hayatı için beklenti daha yumuşak
+## Kendi Hayatı İçin Beklenti Daha Yumuşak
 
 Aynı soru ankette kişinin kendisi için de soruluyor ve burada olumsuz yanıt verenlerin payı Şubat 2026'da %31, Ekim 2026'da %36. Artış yine 5 puan, yani kişisel beklentideki kötüleşme toplum sorusundakiyle aynı büyüklükte.
 
@@ -56,7 +56,7 @@ Kişisel soruda da en sert yanıtın payı büyüdü. Yapay zekânın kendisi i�
 
 Olumlu ve olumsuz etkinin eşit olacağını düşünenler, kişisel soruda %28 ile toplum sorusundaki %30'a yakın bir yerde duruyor. Emin olmadığını söyleyenler ise kendi hayatı sorulduğunda daha fazla: Ekim 2026'da %15, toplum sorusunda %9.
 
-## Kararsız yanıtlar azaldı
+## Kararsız Yanıtlar Azaldı
 
 İki soruda da en net gerileme “emin değilim” diyenlerde. Toplum sorusunda bu pay Şubat 2026'daki %13'ten Ekim 2026'da %9'a indi, kişisel soruda ise %19'dan %15'e geriledi.
 
@@ -69,7 +69,7 @@ Bu eşleşme, aynı insanların kararsızlıktan doğrudan en sert yanıta geçt
 
 Ortadaki yanıt ise yerinden kıpırdamadı sayılır. Toplum için etkinin eşit derecede olumlu ve olumsuz olacağını düşünenlerin payı %31'den %30'a, kişisel soruda %27'den %28'e geçti. Dengeli beklenti, iki ölçümde de her dört yetişkinden birinden fazlasında görülüyor.
 
-## İnsanlara büyük zarar ihtimali
+## İnsanlara Büyük Zarar İhtimali
 
 Anketin bir başka sorusu doğrudan zarara odaklanıyor: Yapay zekânın önümüzdeki yirmi yılda insanlara büyük zarar vermesi ne kadar olası? Ağustos 2024'te bunu son derece ya da çok olası görenler %35'ti. Ekim 2026'da pay %42'ye ulaştı ve aradaki fark 7 puan.
 
@@ -84,13 +84,13 @@ Sorunun ölçtüğü şeyi de ayırmak gerekiyor. Yanıtlayıcı zararın olup o
 
 Büyük zararı son derece ya da çok olası görenlerin payında 2024'ten 2026'ya en büyük artış, 14 puanla 18–29 yaş grubunda görülüyor. Yaşa göre farklar dizinin bir önceki bölümünde ele alındı.
 
-## Neden arttı: raporun verdiği zamanlama
+## Neden Arttı: Raporun Verdiği Zamanlama
 
 Rapor bu artış için sınanmış bir neden öne sürmüyor. Bunun yerine bir zamanlamaya işaret ediyor: yayıncıya göre yükseliş, teknoloji şirketi yöneticilerinin yapay zekânın gelecekte insanlara verebileceği zararlar konusunda uyarılar dile getirmesinin ardından geldi.
 
 Bu ifade, uyarıların anketteki yanıtları değiştirdiğini göstermiyor. İki gelişme aynı dönemde art arda geliyor ve rapor, yanıtlayıcıların bu uyarıları duyup duymadığını ya da duyanların farklı yanıt verip vermediğini ölçen bir sonuç sunmuyor. Dolayısıyla toplumsal ve kişisel etki sorularındaki şubat–ekim artışının nedenini de bu veriden bilmiyoruz.
 
-## Ölçümün sınırları
+## Ölçümün Sınırları
 
 Büyük zarar sorusunda en önemli sınır soruluş biçimi. Raporun dipnotuna göre 2024 anketinde bu soru üç başka maddeyle birlikte bir soru dizisi içinde soruldu, 2026 anketinde ise tek başına. Yanıtlar, soruların hangi sırayla ve ne ile birlikte sorulduğundan etkilenebilir. İki yıl arasındaki 7 puanlık farkın bir bölümünün bu değişiklikten gelip gelmediğini tablodan anlamak mümkün değil.
 
@@ -104,7 +104,7 @@ Anket yalnız ABD yetişkinlerini kapsıyor. Başka ülkelerdeki beklentiye dair
 
 Dizinin sıradaki bölümü, Amerikalıların yapay zekânın hızı ve kontrolü hakkında ne düşündüğünü ele alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Kaynağımız Pew Research Center'ın Aralık 2026'da yayımladığı “Americans’ Views of AI Turned More Negative in 2026” adlı rapor. Toplumsal ve kişisel etki için s. 6, s. 22 ve s. 23'ü, büyük zarar sorusu için s. 8, s. 13 ve s. 26'yı, yöntem için s. 15 ve s. 20'yi okuduk. Toplam paylar ve puan farkları, tablolardaki yuvarlanmış yüzdelerden hesapladığımız değerler ya da raporun metninde verdiği rakamlar. Yuvarlama nedeniyle bir toplam, yayıncının yuvarlanmamış veriden bulacağı sonuçtan küçük ölçüde ayrılabilir.
 

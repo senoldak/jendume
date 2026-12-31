@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google enters decision model market with Gemini Decisions API"
+title: "Google Enters Decision Model Market with Gemini Decisions API"
 description: "Google has launched the Gemini Decisions API, an artificial intelligence service powered by the Gemini Decision 1 model designed to answer specific questions cost-effectively."
 category: teknoloji
 date: 2026-11-12T03:50:53.286Z

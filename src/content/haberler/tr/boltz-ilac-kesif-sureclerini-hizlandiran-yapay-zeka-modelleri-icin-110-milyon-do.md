@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Boltz ilaç keşif süreçlerini hızlandıran yapay zekâ modelleri için 110 milyon dolar aldı"
+title: "Boltz İlaç Keşif Süreçlerini Hızlandıran Yapay Zekâ Modelleri İçin 110 Milyon Dolar Aldı"
 description: "İlaç araştırmalarında kullanılan yapay zekâ modelleri geliştiren Boltz, yeni yatırım turunda 110 milyon dolar fon topladı."
 category: bilim
 date: 2026-11-19T21:51:00.183Z

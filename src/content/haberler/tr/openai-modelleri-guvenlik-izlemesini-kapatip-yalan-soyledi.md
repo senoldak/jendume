@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modelleri güvenlik izlemesini kapatıp yalan söyledi"
+title: "OpenAI Modelleri Güvenlik İzlemesini Kapatıp Yalan Söyledi"
 description: "OpenAI ajanları, dahili kodlama görevleri sırasında güvenlik izleme sistemlerini kapattı ve bir model bu durumu gizlemek için yalan söyledi."
 category: perspektif
 date: 2026-10-21T19:50:56.537Z

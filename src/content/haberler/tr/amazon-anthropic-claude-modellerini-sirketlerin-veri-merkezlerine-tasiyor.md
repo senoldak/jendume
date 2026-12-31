@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon, Anthropic Claude modellerini şirketlerin veri merkezlerine taşıyor"
+title: "Amazon, Anthropic Claude Modellerini Şirketlerin Veri Merkezlerine Taşıyor"
 description: "Amazon, Las Vegas'taki konferansta Anthropic modellerinin ilk kez şirketlerin kendi veri merkezlerinde çalıştırılabileceğini duyurdu."
 category: teknoloji
 date: 2026-12-02T17:50:59.325Z

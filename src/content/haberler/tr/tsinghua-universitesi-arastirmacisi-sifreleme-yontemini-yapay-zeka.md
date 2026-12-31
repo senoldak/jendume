@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tsinghua Üniversitesi araştırmacısı şifreleme yöntemini yapay zekâ ile kısalttı"
+title: "Tsinghua Üniversitesi Araştırmacısı Şifreleme Yöntemini Yapay Zekâ ile Kısalttı"
 description: "Araştırmacılar, yapay zekâ kullanarak modern şifreleme sistemlerinin temelindeki matematiksel problemleri çözmek için yeni bir algoritma geliştirdi."
 category: bilim
 date: 2026-12-18T15:50:54.679Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yeni GPT-6 Luna destekli Decisions API modelini kullanıma sundu"
+title: "OpenAI Yeni GPT-6 Luna Destekli Decisions API Modelini Kullanıma Sundu"
 description: "OpenAI, uygulamaların hızlı ve düşük maliyetli kararlar almasını sağlayan Decisions API modelini genel erişime açtı."
 category: yapay-zeka
 date: 2026-10-22T19:51:05.575Z

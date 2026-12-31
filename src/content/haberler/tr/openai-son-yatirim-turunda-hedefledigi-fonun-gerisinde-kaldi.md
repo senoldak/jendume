@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI son yatırım turunda hedeflediği fonun gerisinde kaldı"
+title: "OpenAI Son Yatırım Turunda Hedeflediği Fonun Gerisinde Kaldı"
 description: "OpenAI, son finansman turunda hedeflediği 30 milyar doların yarısından daha azını toplayabildi ve değerlemesi 1,25 trilyon dolara geriledi."
 category: ekonomi
 date: 2026-11-02T21:51:01.149Z

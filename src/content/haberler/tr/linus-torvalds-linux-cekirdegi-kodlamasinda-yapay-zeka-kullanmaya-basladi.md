@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Linus Torvalds Linux çekirdeği kodlamasında yapay zekâ kullanmaya başladı"
+title: "Linus Torvalds Linux Çekirdeği Kodlamasında Yapay Zekâ Kullanmaya Başladı"
 description: "Linux yaratıcısı Linus Torvalds, bellek önbelleği darboğazını çözmek için Anthropic’in Claude Code aracını kullanarak ilk yama serisini yayımladı."
 category: teknoloji
 date: 2026-10-17T09:50:58.218Z

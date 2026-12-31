@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT Slides rolls out to transform chats and files into presentations"
+title: "ChatGPT Slides Rolls Out to Transform Chats and Files into Presentations"
 description: "OpenAI has officially launched ChatGPT Slides, enabling users to convert chat history and files into professional presentations."
 category: teknoloji
 date: 2026-10-20T11:50:55.506Z

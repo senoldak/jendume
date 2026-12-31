@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Los Angeles school district disables Google AI search summaries on student devices"
+title: "Los Angeles School District Disables Google AI Search Summaries on Student Devices"
 description: "The Los Angeles Unified School District has disabled AI-generated search summaries on school-issued devices, reflecting tensions between educational institutions and technology giants."
 category: yapay-zeka
 date: 2026-11-27T17:50:53.335Z

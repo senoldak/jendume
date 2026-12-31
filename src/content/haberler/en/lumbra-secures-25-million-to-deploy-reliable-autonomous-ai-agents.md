@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Lumbra secures $25 million to deploy reliable autonomous AI agents"
+title: "Lumbra Secures $25 Million to Deploy Reliable Autonomous AI Agents"
 description: "Lumbra has raised funding to advance its platform for managing autonomous AI agents in high-stakes environments like national security."
 category: teknoloji
 date: 2026-11-10T15:50:54.454Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robots learn from human movement: Mecka raises $60 million"
+title: "Robots Learn from Human Movement: Mecka Raises $60 Million"
 description: "Mecka, a company gathering real-world data to train robots, secured $60 million in a Series B funding round led by Sequoia Capital."
 category: ekonomi
 date: 2026-10-13T00:50:25.537Z

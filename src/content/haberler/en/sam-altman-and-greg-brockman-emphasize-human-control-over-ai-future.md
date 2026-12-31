@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sam Altman and Greg Brockman emphasize human control over AI future"
+title: "Sam Altman and Greg Brockman Emphasize Human Control over AI Future"
 description: "OpenAI executives reject the idea of a gradual handover to AI, stressing that humans must remain the ultimate decision-makers in the future."
 category: perspektif
 date: 2026-11-18T19:50:53.615Z

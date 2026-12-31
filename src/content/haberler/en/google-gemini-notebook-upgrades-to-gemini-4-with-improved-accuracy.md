@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Gemini Notebook upgrades to Gemini 4 with improved accuracy"
+title: "Google Gemini Notebook Upgrades to Gemini 4 with Improved Accuracy"
 description: "Google has updated its Gemini Notebook research assistant with Gemini 4 models, delivering faster performance and significantly fewer errors."
 category: yapay-zeka
 date: 2026-12-11T07:50:57.134Z

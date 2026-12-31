@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, Amazon ve Apple yapay zekâ cihazları gizlilik sınırlarını zorluyor"
+title: "Meta, Amazon ve Apple Yapay Zekâ Cihazları Gizlilik Sınırlarını Zorluyor"
 description: "Sürekli dinleme yapan yeni nesil yapay zekâ giyilebilir cihazları, çevredekilerin rızası ve yasal düzenlemeler açısından yeni tartışmaları beraberinde getiriyor."
 category: teknoloji
 date: 2026-10-18T13:50:58.594Z

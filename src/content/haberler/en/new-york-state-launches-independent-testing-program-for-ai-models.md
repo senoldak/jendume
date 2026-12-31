@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New York state launches independent testing program for AI models"
+title: "New York State Launches Independent Testing Program for AI Models"
 description: "New York is launching the nation's first state-run AI testing program to verify model safety through independent researchers instead of relying on corporate claims."
 category: dunya
 date: 2026-11-10T19:50:55.357Z

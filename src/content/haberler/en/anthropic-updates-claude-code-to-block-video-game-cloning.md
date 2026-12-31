@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic updates Claude Code to block video game cloning"
+title: "Anthropic Updates Claude Code to Block Video Game Cloning"
 description: "Anthropic has updated its coding assistant Claude Code to prevent users from recreating existing video games."
 category: yapay-zeka
 date: 2026-11-03T09:50:57.338Z

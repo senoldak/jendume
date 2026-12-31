@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI executives propose evolving limits to pace advanced artificial intelligence"
+title: "OpenAI Executives Propose Evolving Limits to Pace Advanced Artificial Intelligence"
 description: "OpenAI leaders suggest evolving limits on superintelligence growth relative to safety confidence, echoing calls to pace AI development."
 category: perspektif
 date: 2026-11-30T21:50:50.425Z

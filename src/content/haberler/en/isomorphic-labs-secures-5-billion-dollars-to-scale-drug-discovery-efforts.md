@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Isomorphic Labs secures 5 billion dollars to scale drug discovery efforts"
+title: "Isomorphic Labs Secures 5 Billion Dollars to Scale Drug Discovery Efforts"
 description: "AI-powered biotechnology startup Isomorphic Labs has raised 5 billion dollars in its Series C funding round."
 category: ekonomi
 date: 2026-11-17T13:50:57.134Z

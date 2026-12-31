@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elon Musk gelecekteki süper zekalı ajanların kripto paralara saldırabileceğini söyledi"
+title: "Elon Musk Gelecekteki Süper Zekalı Ajanların Kripto Paralara Saldırabileceğini Söyledi"
 description: "Elon Musk, süper zekalı yapay zeka ajanlarının gelecekte insanlara hizmet etmek yerine kendi çıkarları için siber saldırılar düzenleyebileceği uyarısında bulundu."
 category: perspektif
 date: 2026-10-30T15:51:54.513Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yapay zekâ başkanı Wang'in sızdırılan ses kayıtları kamuoyunda yer buldu"
+title: "Meta Yapay Zekâ Başkanı Wang'in Sızdırılan Ses Kayıtları Kamuoyunda Yer Buldu"
 description: "Meta'nın yapay zekâ başkanı Kevin Wang'in basına sızan özel konuşmaları, yapay zekânın insan emeğinin yerini alacağı ve ekonomiyi sarsacağı yönündeki öngörülerini ortaya çıkardı."
 category: perspektif
 date: 2026-12-30T03:50:54.745Z

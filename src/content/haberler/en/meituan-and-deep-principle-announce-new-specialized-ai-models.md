@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meituan and Deep Principle announce new specialized AI models"
+title: "Meituan and Deep Principle Announce New Specialized AI Models"
 description: "Meituan introduced LongCat-2.5 for agentic tasks, while Deep Principle released Hydrogen-1.0 for scientific research."
 category: yapay-zeka
 date: 2026-11-03T13:50:48.538Z

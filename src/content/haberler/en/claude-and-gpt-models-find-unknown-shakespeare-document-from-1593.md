@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude and GPT models find unknown Shakespeare document from 1593"
+title: "Claude and GPT Models Find Unknown Shakespeare Document from 1593"
 description: "AI models scanned digitized legal archives to uncover a previously unknown court record involving William Shakespeare, dating back to 1593."
 category: bilim
 date: 2026-12-17T15:50:55.063Z

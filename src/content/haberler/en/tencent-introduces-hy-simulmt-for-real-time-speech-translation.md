@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tencent introduces Hy-SimulMT for real-time speech translation"
+title: "Tencent Introduces Hy-SimulMT for Real-Time Speech Translation"
 description: "Tencent has unveiled Hy-SimulMT, a bilingual real-time speech translation model between Chinese and English that outperforms human translators in accuracy."
 category: yapay-zeka
 date: 2026-11-02T21:51:01.149Z

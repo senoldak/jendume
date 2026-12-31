@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom araçlar şiddetli hava koşullarında güvenli sürüş için eğitiliyor"
+title: "Otonom Araçlar Şiddetli Hava Koşullarında Güvenli Sürüş İçin Eğitiliyor"
 description: "Otonom araçların zorlu hava koşullarında güvenliğini artırmak amacıyla, dijital ikiz teknolojisiyle binlerce fırtına senaryosu simüle ediliyor."
 category: teknoloji
 date: 2026-12-04T17:51:03.442Z

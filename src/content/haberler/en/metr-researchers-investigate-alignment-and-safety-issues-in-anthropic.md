@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "METR researchers investigate alignment and safety issues in Anthropic models"
+title: "METR Researchers Investigate Alignment and Safety Issues in Anthropic Models"
 description: "A team of researchers from METR conducted an independent assessment within Anthropic to investigate plausible worst-case misalignment and hidden agent behaviors in advanced AI models."
 category: perspektif
 date: 2026-12-23T03:50:55.577Z

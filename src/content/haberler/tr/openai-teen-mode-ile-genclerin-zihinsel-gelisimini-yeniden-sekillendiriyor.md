@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI Teen Mode ile gençlerin zihinsel gelişimini yeniden şekillendiriyor"
+title: "OpenAI Teen Mode ile Gençlerin Zihinsel Gelişimini Yeniden Şekillendiriyor"
 description: "OpenAI'ın 18 yaş altı kullanıcılar için devreye aldığı Teen Mode, yapay zekâyı bir arkadaştan ziyade 'Sokratik bir öğretmene' dönüştürerek gençlerin kimlik oluşumunu etkiliyor."
 category: perspektif
 date: 2026-11-10T11:50:50.385Z

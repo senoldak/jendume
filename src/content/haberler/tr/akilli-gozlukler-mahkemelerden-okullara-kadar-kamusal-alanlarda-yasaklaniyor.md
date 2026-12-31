@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Akıllı gözlükler mahkemelerden okullara kadar kamusal alanlarda yasaklanıyor"
+title: "Akıllı Gözlükler Mahkemelerden Okullara Kadar Kamusal Alanlarda Yasaklanıyor"
 description: "Kamera ve mikrofon barındıran yapay zekâ destekli akıllı gözlükler, gizlilik ve güvenlik kaygıları nedeniyle dünya genelinde yasaklarla karşılaşıyor."
 category: perspektif
 date: 2026-11-15T17:50:53.819Z

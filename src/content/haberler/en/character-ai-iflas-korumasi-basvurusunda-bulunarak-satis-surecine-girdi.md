@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Character.AI files for Chapter 11 bankruptcy and pursues a court-supervised sale"
+title: "Character.AI Files for Chapter 11 Bankruptcy and Pursues a Court-Supervised Sale"
 description: "Popular AI companion platform Character.AI has filed for Chapter 11 bankruptcy due to high operating costs, with Disney emerging as the initial bidder."
 category: ekonomi
 date: 2026-10-16T22:50:54.432Z

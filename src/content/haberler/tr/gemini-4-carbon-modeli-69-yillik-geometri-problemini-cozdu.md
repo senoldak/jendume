@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini 4 Carbon modeli 69 yıllık geometri problemini çözdü"
+title: "Gemini 4 Carbon Modeli 69 Yıllık Geometri Problemini Çözdü"
 description: "Google Research, 1957 yılından bu yana çözülemeyen üç boyutlu Hadwiger kaplama varsayımının yapay zekâ yardımıyla çözüldüğünü duyurdu."
 category: bilim
 date: 2026-12-01T17:51:05.276Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Imagen Technologies secures over 100 million dollars in funding for radiology software development"
+title: "Imagen Technologies Secures over 100 Million Dollars in Funding for Radiology Software Development"
 description: "US-based radiology provider Imagen Technologies announced it has raised over 100 million dollars in growth capital to train artificial intelligence models and expand its clinical infrastructure."
 category: bilim
 date: 2026-11-27T21:50:53.242Z

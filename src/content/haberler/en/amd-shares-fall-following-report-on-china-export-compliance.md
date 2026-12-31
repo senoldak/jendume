@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AMD shares fall following report on China export compliance"
+title: "AMD Shares Fall Following Report on China Export Compliance"
 description: "An investment firm's report alleges that the chipmaker has violated export rules regarding its operations in China."
 category: ekonomi
 date: 2026-11-20T03:50:53.631Z

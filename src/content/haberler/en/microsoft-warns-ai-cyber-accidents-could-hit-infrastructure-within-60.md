@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft warns AI cyber accidents could hit infrastructure within 60 days"
+title: "Microsoft Warns AI Cyber Accidents Could Hit Infrastructure Within 60 Days"
 description: "Microsoft President Brad Smith warns that AI control failures could trigger severe cyber incidents across water, food, and power grids within 60 days."
 category: perspektif
 date: 2026-12-11T15:50:59.210Z

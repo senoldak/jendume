@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepSeek ürünleri ABD federal sivil kurumlarının sistemlerinden çıkarılıyor"
+title: "DeepSeek Ürünleri ABD Federal Sivil Kurumlarının Sistemlerinden Çıkarılıyor"
 description: "ABD İç Güvenlik Bakanlığı, Çin merkezli yapay zekâ girişimi DeepSeek'in ürünlerini ve bu teknolojiyi kullanan üçüncü taraf yazılımları federal sivil kurumların bilgi işlem sistemlerinden çıkarılmasına yönelik kararı resmî kayıtta yayımladı."
 category: dunya
 date: 2026-10-20T17:50:55.962Z

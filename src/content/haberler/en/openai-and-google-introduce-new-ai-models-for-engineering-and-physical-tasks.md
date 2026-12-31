@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Google introduce new AI models for engineering and physical tasks"
+title: "OpenAI and Google Introduce New AI Models for Engineering and Physical Tasks"
 description: "OpenAI, Google Cloud, and Google DeepMind released new artificial intelligence initiatives focusing on hardware design, engineering tests, and drug chemistry."
 category: teknoloji
 date: 2026-11-04T13:50:51.290Z

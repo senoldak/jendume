@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI model GPT-6 Astra designed a hardware device from scratch"
+title: "OpenAI Model GPT-6 Astra Designed a Hardware Device from Scratch"
 description: "OpenAI's hardware team used GPT-6 Astra to design a brand new hardware device in under a week."
 category: yapay-zeka
 date: 2026-11-03T21:50:55.215Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic risk raporu otomatize araştırma ve geliştirme süreçlerinde uyarı eşiklerini tartışmaya açıyor"
+title: "Anthropic Risk Raporu Otomatize Araştırma ve Geliştirme Süreçlerinde Uyarı Eşiklerini Tartışmaya Açıyor"
 description: "METR, Anthropic'in 2026 Ağustos tarihli risk raporunu inceleyerek, şirketin otomatize araştırma süreçlerine dair değerlendirmelerinin bazı noktalarda iyimser kalabileceğini belirtiyor."
 category: perspektif
 date: 2026-11-05T19:50:51.809Z

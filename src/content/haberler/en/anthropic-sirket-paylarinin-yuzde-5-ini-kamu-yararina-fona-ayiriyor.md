@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic allocates 5 percent of company shares to public benefit fund"
+title: "Anthropic Allocates 5 Percent of Company Shares to Public Benefit Fund"
 description: "Anthropic has announced a plan to allocate 5 percent of its company shares to a new fund dedicated to the public good."
 category: ekonomi
 date: 2026-10-19T03:50:52.743Z

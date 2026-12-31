@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China drafts export controls on open-weight AI models and key tech"
+title: "China Drafts Export Controls on Open-Weight AI Models and Key Tech"
 description: "China's commerce and science ministries have unveiled a draft update to restrict exports of key AI technologies and open-weight models."
 category: dunya
 date: 2026-10-16T18:50:55.872Z

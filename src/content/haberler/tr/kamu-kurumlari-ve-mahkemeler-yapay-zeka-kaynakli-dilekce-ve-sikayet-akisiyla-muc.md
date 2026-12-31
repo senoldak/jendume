@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kamu kurumları ve mahkemeler yapay zekâ kaynaklı dilekçe ve şikayet akışıyla mücadele ediyor"
+title: "Kamu Kurumları ve Mahkemeler Yapay Zekâ Kaynaklı Dilekçe ve Şikayet Akışıyla Mücadele Ediyor"
 description: "Yapay zekâ otomasyonunun kamu hizmetlerinde tasarruf sağlaması beklenirken, artan yapay zekâ üretimi dilekçe ve şikayetler bürokrasiyi yavaşlatıyor."
 category: perspektif
 date: 2026-10-20T05:50:54.227Z

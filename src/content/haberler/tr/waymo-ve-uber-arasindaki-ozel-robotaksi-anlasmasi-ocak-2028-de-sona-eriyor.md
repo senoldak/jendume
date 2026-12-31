@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Waymo ve Uber arasındaki özel robotaksi anlaşması Ocak 2028'de sona eriyor"
+title: "Waymo ve Uber Arasındaki Özel Robotaksi Anlaşması Ocak 2028'de Sona Eriyor"
 description: "Waymo, Austin ve Atlanta'daki münhasır robotaksi ortaklığının Ocak 2028'de biteceğini ve bu tarihten sonra hizmetin kendi uygulaması üzerinden sunulacağını duyurdu."
 category: teknoloji
 date: 2026-11-05T05:50:51.118Z

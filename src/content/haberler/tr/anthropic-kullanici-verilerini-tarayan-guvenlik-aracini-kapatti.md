@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic kullanıcı verilerini tarayan güvenlik aracını kapattı"
+title: "Anthropic Kullanıcı Verilerini Tarayan Güvenlik Aracını Kapattı"
 description: "Yapay zekâ girişimi Anthropic, Claude masaüstü uygulamasında kullanıcıların bilgisayarlarını izinsiz taradığı ortaya çıkan Umber Finch adlı test aracını durdurduğunu açıkladı."
 category: perspektif
 date: 2026-12-30T03:50:54.745Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Küresel karbon emisyonları 2040 yılına kadar %11 artabilir"
+title: "Küresel Karbon Emisyonları 2040 Yılına Kadar %11 Artabilir"
 description: "Yapay zekâ veri merkezlerinin enerji tüketimi ve fosil yakıt kullanımı, küresel karbon emisyonlarını 2040 yılına kadar %11 artırabilir."
 category: bilim
 date: 2026-12-20T13:50:56.692Z

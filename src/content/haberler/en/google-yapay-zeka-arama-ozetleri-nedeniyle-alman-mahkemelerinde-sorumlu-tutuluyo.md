@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google under legal pressure in Germany over AI search overview statements"
+title: "Google Under Legal Pressure in Germany over AI Search Overview Statements"
 description: "German courts rule that Google's AI-generated search summaries count as the company's own content rather than neutral third-party information."
 category: perspektif
 date: 2026-10-18T11:50:54.743Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Baidu, yapay zekâ modellerini kendi kendine geliştiren ERNIE Evolve sistemini tanıttı"
+title: "Baidu, Yapay Zekâ Modellerini Kendi Kendine Geliştiren ERNIE Evolve Sistemini Tanıttı"
 description: "Baidu, yapay zekâ modellerinin araştırma ve kod geliştirme süreçlerini otomatikleştiren yeni bir sistem olan ERNIE Evolve'u kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-09T19:50:52.824Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Claude tabanlı uygulamalar için veri saklamama seçeneğini sundu"
+title: "Anthropic Claude Tabanlı Uygulamalar İçin Veri Saklamama Seçeneğini Sundu"
 description: "Anthropic, şirketlerin Claude üzerinde geliştirdikleri ürünlerde müşterilerine sıfır veri saklama imkânı sunan yeni özelliğini kamuya açık test aşamasına taşıdı."
 category: yapay-zeka
 date: 2026-12-17T21:50:52.209Z

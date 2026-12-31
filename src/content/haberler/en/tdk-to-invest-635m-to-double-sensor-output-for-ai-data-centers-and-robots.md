@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TDK to invest $635M to double sensor output for AI data centers and robots"
+title: "TDK to Invest $635M to Double Sensor Output for AI Data Centers and Robots"
 description: "Japanese technology company TDK plans to invest $635 million to double the production of TMR sensors used in humanoid robots and AI data centers."
 category: teknoloji
 date: 2026-11-26T21:50:49.901Z

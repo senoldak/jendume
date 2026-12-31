@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Nemotron modeli güvenlik analizinde Claude Opus ile benzer sonuçlar verdi"
+title: "NVIDIA Nemotron Modeli Güvenlik Analizinde Claude Opus ile Benzer Sonuçlar Verdi"
 description: "Lava Security tarafından yapılan bir karşılaştırma, açık modellerin güvenlik analizinde barındırılan modellerle rekabet edebileceğini gösteriyor."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

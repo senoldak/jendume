@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, Muse kişisel yapay zekâ asistanını Birleşik Krallık'ta kullanıma sundu"
+title: "Meta, Muse Kişisel Yapay Zekâ Asistanını Birleşik Krallık'ta Kullanıma Sundu"
 description: "Meta, kullanıcıların adına alışveriş yapabilen ve günlük görevleri yöneten otonom asistanı Muse'u Birleşik Krallık'ta erişime açtı."
 category: yapay-zeka
 date: 2026-11-24T07:50:51.886Z

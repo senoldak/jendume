@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta'nın Muse uygulaması kullanıcı verilerini karıştırıyor"
+title: "Meta'nın Muse Uygulaması Kullanıcı Verilerini Karıştırıyor"
 description: "Meta'nın yapay zekâ ajanı Muse, kullanıcıların özel konuşmalarını ve finansal verilerini birbirine karıştırarak ciddi gizlilik ihlallerine yol açıyor."
 category: teknoloji
 date: 2026-11-19T17:50:54.109Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Delivery robots face lawsuits as Anthropic advocates single AI agents · 25 October, midday"
+title: "Delivery Robots Face Lawsuits as Anthropic Advocates Single AI Agents · 25 October, Midday"
 description: "Delivery robot companies face legal challenges over data collection, while Anthropic recommends shifting to single AI agent architectures."
 category: teknoloji
 date: 2026-10-25T15:50:59.806Z

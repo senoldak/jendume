@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA Kyber rack to consume as much electricity as 500 homes"
+title: "NVIDIA Kyber Rack to Consume as Much Electricity as 500 Homes"
 description: "NVIDIA's Kyber rack, designed for the next-generation Rubin Ultra NVL576 system, is set to demand 600 kW of power, challenging existing data center infrastructures."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

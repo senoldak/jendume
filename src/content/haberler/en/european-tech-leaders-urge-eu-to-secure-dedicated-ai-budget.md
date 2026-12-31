@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European tech leaders urge EU to secure dedicated AI budget"
+title: "European Tech Leaders Urge EU to Secure Dedicated AI Budget"
 description: "Executives from companies like ElevenLabs, DeepL, and Lovable are calling on the EU to allocate dedicated funding for AI in its upcoming long-term budget to remain competitive."
 category: dunya
 date: 2026-11-18T13:50:57.193Z

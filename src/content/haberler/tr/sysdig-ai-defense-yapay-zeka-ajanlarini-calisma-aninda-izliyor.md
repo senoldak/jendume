@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sysdig AI Defense yapay zekâ ajanlarını çalışma anında izliyor"
+title: "Sysdig AI Defense Yapay Zekâ Ajanlarını Çalışma Anında İzliyor"
 description: "Sysdig, yapay zekâ ajanlarının eylemlerini canlı ortamda izleyen ve riskli işlemleri engelleyen yeni güvenlik çözümünü duyurdu."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

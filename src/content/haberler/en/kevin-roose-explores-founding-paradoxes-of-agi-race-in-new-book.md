@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kevin Roose explores founding paradoxes of AGI race in new book"
+title: "Kevin Roose Explores Founding Paradoxes of AGI Race in New Book"
 description: "Technology writer Kevin Roose examines the fears, tribal divides, and the Red Queen dynamic driving the race toward artificial general intelligence."
 category: perspektif
 date: 2026-11-06T09:50:52.381Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber saldırganlar yapay zekâ ajanlarıyla saldırı hızını 4 katına çıkardı"
+title: "Siber Saldırganlar Yapay Zekâ Ajanlarıyla Saldırı Hızını 4 Katına Çıkardı"
 description: "Yapay zekâ destekli otonom ajanlar, karmaşık siber saldırıları insan müdahalesi olmadan dakikalar içinde gerçekleştirerek güvenlik tehditlerini küresel ölçeğe taşıyor."
 category: teknoloji
 date: 2026-11-19T11:50:52.244Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yöneticileri yapay zekâ sınırlarının kademeli olarak artırılmasını önerdi"
+title: "OpenAI Yöneticileri Yapay Zekâ Sınırlarının Kademeli Olarak Artırılmasını Önerdi"
 description: "OpenAI liderleri, süper zekâ seviyelerine ulaşıldığında güvenliğin sağlanması için sınırların kademeli olarak geliştirilmesi gerektiğini belirtti."
 category: perspektif
 date: 2026-11-30T21:50:50.425Z

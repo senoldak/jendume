@@ -5,7 +5,7 @@ lang: en
 esId: "token-nedir-token-sayisi-dile-gore-degisiyor"
 kjede: {"runder":{"ceviri":1},"kontrollert":292,"hentet":0}
 uretim: yazi-isleri
-title: "What a token is: the same text's token count varies by language"
+title: "What a Token Is: The Same Text's Token Count Varies by Language"
 description: "In the tokenizer used for ChatGPT and GPT-4, Turkish text takes 1.91 times as many tokens as its English equivalent; in the multilingual XLM-RoBERTa the ratio falls to 1.04."
 category: yapay-zeka
 why_matters: "Language models process sequences of tokens, not letters or words. How many tokens the same content takes depends on how the tokenizer was built as well as on the language of the text."
@@ -18,7 +18,7 @@ key_points:
 
 A token is the piece of text a language model works with: sometimes a whole word, sometimes a suffix, sometimes a single letter. How many tokens the same text takes varies by language. In the tokenizer used for ChatGPT and GPT-4, Turkish text takes 1.91 times as many tokens as its English equivalent, according to a peer-reviewed paper by University of Oxford researchers published at the NeurIPS conference in 2023. For the tokenizer of the multilingual XLM-RoBERTa model the ratio is 1.04, which puts the two languages almost level.
 
-## How does text become tokens?
+## How Does Text Become Tokens?
 
 A large language model (LLM) is an artificial intelligence (AI) model that processes and generates text. Tokens concern how text enters that model; [how model size, data and loss relate](/en/news/scaling-laws-how-model-size-data-and-compute-shape-loss/) is the subject of a separate article. The model does not see a sentence as letters or words. As the Oxford team describes it, tokenization comes first: the text is divided into tokens drawn from a finite, predetermined vocabulary, and what the model processes are the integers that stand for those tokens.
 
@@ -26,7 +26,7 @@ Most vocabularies are learned from text rather than written by hand. A paper by 
 
 What counts as a token is a design choice. In their EMNLP paper from 2023, researchers at the University of Washington, Carnegie Mellon University and the Allen Institute for AI write that the term has no single universally accepted definition and that model developers make the decision.
 
-## How much does the ratio vary by language and tokenizer?
+## How Much Does the Ratio Vary by Language and Tokenizer?
 
 For its comparison, the Oxford team used FLORES, a corpus of the same Wikipedia sentences translated by people into a large number of languages. Each language's token count is divided by the count in English. The authors call this ratio the tokenization premium (token premium in this article): at 1 the two languages are level, and at 2 the other language takes twice as many tokens.
 
@@ -46,13 +46,13 @@ This gap is not specific to Turkish. In cl100k_base, German takes 58% more token
 
 With XLM-RoBERTa, all of these languages move closer to 1, and even Hindi drops to 1.25. Not every language gets that close to 1, however: for Shan the ratio is 15.05 in cl100k_base and still 4.43 in XLM-RoBERTa.
 
-## Why does the same sentence take a different number of tokens?
+## Why Does the Same Sentence Take a Different Number of Tokens?
 
 Two factors are at work, according to the authors of the EMNLP paper: the language's share of the model's pretraining data, and the properties of the language itself and its writing system. They report that some languages need 5 times as many tokens as others to convey the same information.
 
 In Turkish the two factors combine. A preprint (a paper that has not been peer reviewed) by Hasan Kalyoncu University researchers, dated 19 December 2026, notes that in agglutinative languages such as Turkish, which build words by adding suffixes, a single root can take long chains of derivational and inflectional endings. Another preprint, from the University of Potsdam and dated 12 October 2026, points to the training data. It says the tokenizers of multilingual models are trained on data dominated by a few high-resource languages, and that long words in Turkic languages are often split into many pieces as a result.
 
-## One word, five different splits
+## One Word, Five Different Splits
 
 The Hasan Kalyoncu University team proposes a method for Turkish called AFM, which combines frequency with morphological rules, and compares it with other methods. In the preprint, the word “küreselleşebileceklerimizden” is split as follows:
 
@@ -80,7 +80,7 @@ To test the methods, the team also classified news texts by topic; fewer pieces 
 
 These differences are small. The 0.54 points between AFM and TurkishTokenizer correspond to about four documents in the test set, and the preprint gives no significance test. As the authors also state, whether the gain carries over to large language models has not been tested.
 
-## Token premium and tokens per word are different measures
+## Token Premium and Tokens per Word Are Different Measures
 
 Methods in the last table are ordered by a measure that differs from the one in the Oxford paper. Token premium compares the totals for the same sentences in two languages; tokens per word counts how many pieces a word is split into on average.
 
@@ -88,7 +88,7 @@ Using a small set of parallel sentences, the University of Potsdam preprint appl
 
 Another source gives a different value for cl100k_base, one of the tokenizers for which the token premium was calculated. A preprint from Istanbul Technical University, dated 2026, puts Turkish at 2.16 in this tokenizer; it defines the measure as relative cost per character and does not say which text the table is based on. The comparisons here rely on the 1.91 in the peer-reviewed paper, whose definition and text are clear.
 
-## What it shows, and what it does not
+## What It Shows, and What It Does Not
 
 The ratios show how many tokens particular tokenizers produce on a particular corpus of translations. According to the Oxford team, the corpus contains many English-centric names of people and institutions, which might skew the results in favour of English. As the EMNLP paper recalls, translated texts may differ in many ways from texts originally written in that language. A Turkish email or novel may therefore have a different ratio.
 

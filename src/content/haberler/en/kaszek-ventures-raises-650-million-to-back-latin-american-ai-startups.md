@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kaszek Ventures raises $650 million to back Latin American AI startups"
+title: "Kaszek Ventures Raises $650 Million to Back Latin American AI Startups"
 description: "One of the largest early-stage funds ever raised in the region is set to support startups building with artificial intelligence."
 category: ekonomi
 date: 2026-11-25T03:50:52.113Z

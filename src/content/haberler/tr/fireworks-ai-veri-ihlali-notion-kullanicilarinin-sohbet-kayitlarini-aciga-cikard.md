@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fireworks AI veri ihlali Notion kullanıcılarının sohbet kayıtlarını açığa çıkardı"
+title: "Fireworks AI Veri İhlali Notion Kullanıcılarının Sohbet Kayıtlarını Açığa Çıkardı"
 description: "Bulut sağlayıcısına yapılan siber saldırı sonucunda Fireworks AI üzerinden hizmet alan Notion müşterilerinin yapay zekâ yazışmaları çalındı."
 category: perspektif
 date: 2026-11-12T15:50:50.111Z

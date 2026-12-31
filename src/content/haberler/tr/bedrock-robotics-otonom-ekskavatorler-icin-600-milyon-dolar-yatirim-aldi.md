@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bedrock Robotics otonom ekskavatörler için 600 milyon dolar yatırım aldı"
+title: "Bedrock Robotics Otonom Ekskavatörler İçin 600 Milyon Dolar Yatırım Aldı"
 description: "Otonom iş makineleri geliştiren Bedrock Robotics, 600 milyon dolarlık C Serisi yatırım turunu tamamladı ve şirket değerlemesini 4,1 milyar dolara çıkardı."
 category: teknoloji
 date: 2026-10-26T17:51:09.812Z

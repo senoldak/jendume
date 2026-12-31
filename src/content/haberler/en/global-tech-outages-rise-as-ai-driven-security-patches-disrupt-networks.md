@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Global tech outages rise as AI-driven security patches disrupt networks"
+title: "Global Tech Outages Rise as AI-Driven Security Patches Disrupt Networks"
 description: "As AI rapidly discovers vulnerabilities in software, urgent security updates are causing chain-reaction outages across major global networks."
 category: teknoloji
 date: 2026-11-19T11:50:52.244Z

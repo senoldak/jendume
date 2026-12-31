@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "JPMorgan ve Amazon gibi devler kişisel yapay zekâ ajanlarını engelliyor"
+title: "JPMorgan ve Amazon Gibi Devler Kişisel Yapay Zekâ Ajanlarını Engelliyor"
 description: "JPMorgan Chase, Amazon ve Neiman Marcus gibi bankacılık ve perakende devleri, müşteri adına işlem yapan kişisel yapay zekâ ajanlarını engellemeye başladı."
 category: teknoloji
 date: 2026-11-01T15:50:57.935Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Photon Bridge raises €10M to build lasers for AI data centres"
+title: "Photon Bridge Raises €10M to Build Lasers for AI Data Centres"
 description: "Eindhoven-based Photon Bridge has secured €10 million in funding to mass-produce laser light sources for optical links inside AI data centres."
 category: teknoloji
 date: 2026-10-21T17:50:58.201Z

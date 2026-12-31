@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Liquid AI launches the d1-ultra multimodal decision model"
+title: "Liquid AI Launches the d1-Ultra Multimodal Decision Model"
 description: "Liquid AI has introduced d1-ultra, a new multimodal decision model that processes text and images to provide probability-based answers without generating output tokens."
 category: teknoloji
 date: 2026-10-16T08:50:53.507Z

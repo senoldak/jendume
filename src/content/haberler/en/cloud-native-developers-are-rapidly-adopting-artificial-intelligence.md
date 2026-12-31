@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloud-native developers are rapidly adopting artificial intelligence"
+title: "Cloud-Native Developers Are Rapidly Adopting Artificial Intelligence"
 description: "Developers working with cloud-native infrastructure are adopting AI tools faster than other groups, creating new challenges for open-source project maintenance."
 category: teknoloji
 date: 2026-11-13T03:50:51.222Z

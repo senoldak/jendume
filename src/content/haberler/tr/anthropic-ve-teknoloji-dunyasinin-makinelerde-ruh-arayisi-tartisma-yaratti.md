@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic ve teknoloji dünyasının makinelerde \"ruh\" arayışı tartışma yarattı"
+title: "Anthropic ve Teknoloji Dünyasının Makinelerde \"Ruh\" Arayışı Tartışma Yarattı"
 description: "Teknoloji şirketlerinin yapay zekâ modellerinde bilinç ve ruh arayışı, insan doğasının sadece üretkenlikten ibaret olduğu algısı nedeniyle eleştiriliyor."
 category: perspektif
 date: 2026-11-21T13:50:50.702Z

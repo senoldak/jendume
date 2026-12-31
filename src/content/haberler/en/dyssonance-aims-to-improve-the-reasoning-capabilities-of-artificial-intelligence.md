@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dyssonance aims to improve the reasoning capabilities of artificial intelligence"
+title: "Dyssonance Aims to Improve the Reasoning Capabilities of Artificial Intelligence"
 description: "Founded by a former Google DeepMind researcher, Dyssonance aims to build a common-sense reasoning engine that enables AI to resolve contradictions rather than just storing information."
 category: yapay-zeka
 date: 2026-11-16T13:50:53.047Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Spotify removed over 50 million AI spam tracks from recommendations"
+title: "Spotify Removed over 50 Million AI Spam Tracks from Recommendations"
 description: "Spotify has removed more than 50 million low-quality and AI-generated spam tracks from user recommendations."
 category: teknoloji
 date: 2026-10-20T17:50:55.962Z

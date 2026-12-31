@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "BSL Glossary Project creates new signs for artificial intelligence terms"
+title: "BSL Glossary Project Creates New Signs for Artificial Intelligence Terms"
 description: "A team of forty-six deaf scientists and linguists created one hundred new British Sign Language signs for concepts like artificial intelligence and deepfake."
 category: yapay-zeka
 date: 2026-12-20T09:50:58.175Z

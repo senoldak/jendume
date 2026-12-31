@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic CEO Dario Amodei rejects AI taking over human decision-making processes"
+title: "Anthropic CEO Dario Amodei Rejects AI Taking Over Human Decision-Making Processes"
 description: "Anthropic CEO Dario Amodei has dismissed claims that his company advocates for replacing human will with AI, stating that AI should not be the final decision-maker in governance."
 category: perspektif
 date: 2026-11-26T05:50:49.589Z

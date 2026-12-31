@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Opera introduces WebAI standard to run local AI models directly in browsers"
+title: "Opera Introduces WebAI Standard to Run Local AI Models Directly in Browsers"
 description: "Opera has introduced the WebAI standard, allowing users to run AI models directly on their own devices without relying on cloud servers."
 category: teknoloji
 date: 2026-10-27T13:51:00.538Z

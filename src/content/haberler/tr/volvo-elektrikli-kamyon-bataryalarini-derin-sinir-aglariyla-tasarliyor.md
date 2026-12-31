@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Volvo elektrikli kamyon bataryalarını derin sinir ağlarıyla tasarlıyor"
+title: "Volvo Elektrikli Kamyon Bataryalarını Derin Sinir Ağlarıyla Tasarlıyor"
 description: "Araştırmacılar, elektrikli kamyon bataryalarının ömrünü ve dayanıklılığını optimize etmek için derin sinir ağları destekli özel bir simülasyon uygulaması geliştirdi."
 category: teknoloji
 date: 2026-10-16T20:50:53.081Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave ve Nebius hisseleri Microsoft harcamalarının gerisinde kalmasıyla düştü"
+title: "CoreWeave ve Nebius Hisseleri Microsoft Harcamalarının Gerisinde Kalmasıyla Düştü"
 description: "Microsoft'un sermaye harcamalarının piyasa beklentilerinin gerisinde kalması, CoreWeave ve Nebius gibi yapay zekâ altyapı sağlayıcılarının hisselerinde düşüşe yol açtı."
 category: ekonomi
 date: 2026-10-28T21:51:45.739Z

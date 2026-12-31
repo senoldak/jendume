@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa Birliği savunma ve sağlık alanlarında yapay zekâ kullanımını hızlandırmalı"
+title: "Avrupa Birliği Savunma ve Sağlık Alanlarında Yapay Zekâ Kullanımını Hızlandırmalı"
 description: "Avrupa Birliği endüstriyel yapay zekâ elçisi Jim Hagemann Snabe, bloğun yarışta geride kalmaması için sağlık ve savunma gibi kilit sektörlerde hızlı adımlar atılması gerektiğini belirtti."
 category: dunya
 date: 2026-11-30T17:50:52.705Z

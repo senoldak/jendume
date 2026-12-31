@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Münchner Taxi Zentrum, Alman şehirlerinde 500 otonom araç devreye sokmayı planlıyor"
+title: "Münchner Taxi Zentrum, Alman Şehirlerinde 500 Otonom Araç Devreye Sokmayı Planlıyor"
 description: "Münih'in en büyük taksi operatörü Münchner Taxi Zentrum, ABD merkezli Tensor ile imzaladığı niyet mektubu kapsamında Alman şehirlerinde 500 adede kadar otonom aracı hizmete sokmayı hedefliyor."
 category: teknoloji
 date: 2026-10-28T19:51:35.120Z

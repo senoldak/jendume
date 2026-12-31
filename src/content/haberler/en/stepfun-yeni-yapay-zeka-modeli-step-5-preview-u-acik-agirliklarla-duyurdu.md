@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "StepFun releases Step 5 Preview open-weight model with 1M context"
+title: "StepFun Releases Step 5 Preview Open-Weight Model with 1M Context"
 description: "StepFun has made its 600-billion parameter model available as open weights, offering a 1-million token context window for agentic workflows."
 category: yapay-zeka
 date: 2026-10-17T07:50:57.459Z

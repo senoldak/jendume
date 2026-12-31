@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Andy Burnham calls for global action on artificial intelligence"
+title: "Andy Burnham Calls for Global Action on Artificial Intelligence"
 description: "UK Prime Minister Andy Burnham has called for renewed international action to keep AI in check, while Anthropic delayed its next model's development to enhance safety measures."
 category: dunya
 date: 2026-11-30T17:50:52.705Z

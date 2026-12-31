@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NoTraffic sistemi Saint-Jerome kentinde trafik krizine yol açtı"
+title: "NoTraffic Sistemi Saint-Jerome Kentinde Trafik Krizine Yol Açtı"
 description: "Kanada'nın Saint-Jerome kentinde yapay zekâ destekli trafik ışıkları, Noel alışverişi yoğunluğu sırasında hatalı çalışarak trafiği durma noktasına getirdi."
 category: teknoloji
 date: 2026-12-29T15:50:58.076Z

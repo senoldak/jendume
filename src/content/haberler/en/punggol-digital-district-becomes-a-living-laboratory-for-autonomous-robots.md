@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Punggol Digital District becomes a living laboratory for autonomous robots"
+title: "Punggol Digital District Becomes a Living Laboratory for Autonomous Robots"
 description: "Singapore's Punggol Digital District is serving as a large-scale test bed where autonomous robots are integrated into everyday urban life, from cleaning to security."
 category: teknoloji
 date: 2026-11-26T09:50:50.635Z

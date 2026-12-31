@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dell ve AMD, otonom yapay zekâ çağında merkezi işlem birimlerinin rolünü yeniden tanımlıyor"
+title: "Dell ve AMD, Otonom Yapay Zekâ Çağında Merkezi İşlem Birimlerinin Rolünü Yeniden Tanımlıyor"
 description: "Otonom yapay zekâ ajanlarının yükselişi, veri merkezlerindeki güç sınırları içinde çalışabilmek için merkezi işlem birimlerine olan ihtiyacı artırıyor."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

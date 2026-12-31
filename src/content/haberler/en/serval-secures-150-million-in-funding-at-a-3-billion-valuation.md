@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Serval secures $150 million in funding at a $3 billion valuation"
+title: "Serval Secures $150 Million in Funding at a $3 Billion Valuation"
 description: "Serval, which automates enterprise workflows with AI agents, has raised $150 million in a funding round led by Sequoia."
 category: ekonomi
 date: 2026-10-30T13:51:58.733Z

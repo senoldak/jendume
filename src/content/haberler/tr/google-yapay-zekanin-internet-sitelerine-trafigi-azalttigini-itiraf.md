@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekânın internet sitelerine trafiği azalttığını itiraf etti"
+title: "Google Yapay Zekânın İnternet Sitelerine Trafiği Azalttığını İtiraf Etti"
 description: "Google, yayımlayıp kısa süre sonra sildiği bir blog yazısında, yapay zekâ özetlerinin kullanıcıların kaynak sitelere tıklama oranını düşürdüğünü kabul etti."
 category: perspektif
 date: 2026-12-22T17:51:01.881Z

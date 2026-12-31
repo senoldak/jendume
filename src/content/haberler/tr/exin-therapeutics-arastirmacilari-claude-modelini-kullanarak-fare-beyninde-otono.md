@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Exin Therapeutics araştırmacıları Claude modelini kullanarak fare beyninde otonom ameliyat gerçekleştirdi"
+title: "Exin Therapeutics Araştırmacıları Claude Modelini Kullanarak Fare Beyninde Otonom Ameliyat Gerçekleştirdi"
 description: "Bir yapay zekâ ajanı, epilepsi hastası bir farenin tedavisini kendi seçerek cerrahi operasyonu insan müdahalesi olmadan gerçekleştirdi."
 category: bilim
 date: 2026-10-30T19:51:35.637Z

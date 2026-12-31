@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alphabet, Amazon, Meta ve Microsoft altyapı harcamalarını artırıyor"
+title: "Alphabet, Amazon, Meta ve Microsoft Altyapı Harcamalarını Artırıyor"
 description: "Büyük teknoloji şirketleri yapay zekâ altyapısı için milyarlarca dolar harcama planı açıklarken, yatırımcılar artan maliyetler ve borçlanmalar nedeniyle endişe duyuyor."
 category: ekonomi
 date: 2026-10-30T21:52:07.228Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US senators urge White House AI chief to fix infrastructure vulnerabilities"
+title: "US Senators Urge White House AI Chief to Fix Infrastructure Vulnerabilities"
 description: "US senators have called on the White House AI czar to address critical infrastructure vulnerabilities following widespread tech outages across major companies and agencies."
 category: dunya
 date: 2026-11-19T07:50:52.701Z

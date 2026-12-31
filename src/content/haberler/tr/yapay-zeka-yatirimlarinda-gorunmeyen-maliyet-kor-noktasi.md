@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mühendislik ekipleri altyapı maliyetini göremiyor"
+title: "Mühendislik Ekipleri Altyapı Maliyetini Göremiyor"
 description: "Kurumsal mühendislik ekipleri, yapay zekâ altyapılarında maliyetleri şeffaf bir şekilde ölçmekte zorlanıyor ve bu durum stratejik bir risk oluşturuyor."
 category: ekonomi
 date: 2026-10-13T06:50:27.543Z

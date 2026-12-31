@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Web Services, yapay zekâ aracı Quick için yeni güncellemeler duyurdu"
+title: "Amazon Web Services, Yapay Zekâ Aracı Quick İçin Yeni Güncellemeler Duyurdu"
 description: "Amazon Web Services, yapay zekâ çalışma alanı Quick için sohbet tabanlı iş akışları, çoklu ajan düzenlemesi ve yenilenmiş bir web deneyimi sunan yeni güncellemeler yayınladı."
 category: teknoloji
 date: 2026-11-21T03:50:51.800Z

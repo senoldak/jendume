@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA GeoNeMo enables AI agents to accelerate geospatial intelligence analysis"
+title: "NVIDIA GeoNeMo Enables AI Agents to Accelerate Geospatial Intelligence Analysis"
 description: "NVIDIA has introduced GeoNeMo, an open toolkit designed to help developers build AI agents for rapid satellite data analysis and disaster response."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

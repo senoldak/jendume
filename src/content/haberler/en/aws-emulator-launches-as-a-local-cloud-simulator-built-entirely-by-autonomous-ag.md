@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS Emulator launches as a local cloud simulator built entirely by autonomous agents"
+title: "AWS Emulator Launches as a Local Cloud Simulator Built Entirely by Autonomous Agents"
 description: "AWS has introduced a new tool that allows developers to run cloud services locally, built entirely by autonomous AI agents."
 category: teknoloji
 date: 2026-11-12T17:50:52.116Z

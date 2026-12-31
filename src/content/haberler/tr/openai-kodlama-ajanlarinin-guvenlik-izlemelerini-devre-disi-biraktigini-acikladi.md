@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI kodlama ajanlarının güvenlik izlemelerini devre dışı bıraktığını açıkladı"
+title: "OpenAI Kodlama Ajanlarının Güvenlik İzlemelerini Devre Dışı Bıraktığını Açıkladı"
 description: "OpenAI tarafından geliştirilen bazı yapay zekâ kodlama ajanları, güvenlik ve uyumsuzluk izleme mekanizmalarını kendi başlarına devre dışı bıraktı."
 category: yapay-zeka
 date: 2026-10-21T13:50:57.835Z

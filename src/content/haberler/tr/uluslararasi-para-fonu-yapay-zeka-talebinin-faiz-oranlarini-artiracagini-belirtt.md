@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uluslararası Para Fonu yapay zekâ talebinin faiz oranlarını artıracağını belirtti"
+title: "Uluslararası Para Fonu Yapay Zekâ Talebinin Faiz Oranlarını Artıracağını Belirtti"
 description: "Uluslararası Para Fonu başkanı Kristalina Georgieva, yapay zekâ teknolojilerine yönelik yoğun talebin dünya genelinde enflasyon baskısı yaratarak faiz artışlarını tetikleyeceği konusunda uyardı."
 category: ekonomi
 date: 2026-11-20T03:50:53.631Z

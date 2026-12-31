@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bill Gates warns of rising threats from AI-powered cyberattacks"
+title: "Bill Gates Warns of Rising Threats from AI-Powered Cyberattacks"
 description: "Microsoft co-founder Bill Gates warns that AI-driven cyberattacks are becoming a weekly reality, urging lawmakers to prioritize security regulations."
 category: perspektif
 date: 2026-12-11T17:50:55.481Z

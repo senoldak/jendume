@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AVEVA transforms industrial plants with autonomous living digital twins"
+title: "AVEVA Transforms Industrial Plants with Autonomous Living Digital Twins"
 description: "AI-powered next-generation digital twins are moving beyond simulation to actively intervene in the physical world through autonomous agents."
 category: teknoloji
 date: 2026-10-28T13:51:34.689Z

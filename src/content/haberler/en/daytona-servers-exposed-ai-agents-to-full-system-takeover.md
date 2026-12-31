@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Daytona servers exposed AI agents to full system takeover"
+title: "Daytona Servers Exposed AI Agents to Full System Takeover"
 description: "Security researchers discovered a critical vulnerability in Daytona's infrastructure that allowed root access to servers running autonomous AI agents."
 category: perspektif
 date: 2026-12-21T13:50:56.192Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Airbnb yazılım ajanlarını Amazon Bedrock üzerinde maliyet odaklı yönetiyor"
+title: "Airbnb Yazılım Ajanlarını Amazon Bedrock Üzerinde Maliyet Odaklı Yönetiyor"
 description: "Airbnb, mühendislerinin kullandığı yapay zekâ kodlama ajanlarını optimize etmek için Amazon Bedrock üzerinde görev başına maliyet ölçüm sistemi kurdu."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sinir ağları dışarıdan müdahale olmadan kendi kendine öğrenebiliyor"
+title: "Sinir Ağları Dışarıdan Müdahale Olmadan Kendi Kendine Öğrenebiliyor"
 description: "MIT araştırmacıları, yapay sinir ağlarının insan beynine benzer şekilde, bir geliştiricinin rehberliği olmadan kendi öğrenme mekanizmalarını kurabileceğini gösterdi."
 category: bilim
 date: 2026-10-13T22:51:05.691Z

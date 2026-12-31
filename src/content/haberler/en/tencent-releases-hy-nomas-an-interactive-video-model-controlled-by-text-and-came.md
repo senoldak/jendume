@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tencent releases Hy-Nomas, an interactive video model controlled by text and camera"
+title: "Tencent Releases Hy-Nomas, an Interactive Video Model Controlled by Text and Camera"
 description: "Tencent's Hunyuan AI team has launched Hy-Nomas, an open-source video model that users can interactively guide using text prompts and camera trajectories."
 category: yapay-zeka
 date: 2026-10-23T19:51:05.283Z

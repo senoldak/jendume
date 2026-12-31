@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "yasli-bagimlilik-pay-mi-payda-mi"
 uretim: yazi-isleri
-title: "The old-age dependency ratio rose from 10.9% to 15.4% over 2000–2023; the numerator grew, and so did the denominator"
+title: "The Old-Age Dependency Ratio Rose from 10.9% to 15.4% over 2000–2023; the Numerator Grew, and So Did the Denominator"
 description: "Worldwide, the population aged 65 and over rose by 91.1% and the working-age population by 35.4%; in Japan, Germany and Italy the working-age population fell."
 category: dunya
 why_matters: "A rising ratio does not reduce to a single component: worldwide the rise is carried by growth in the number of older people, while in some countries a shrinking working-age population is also involved. Separating them shows that the same figure says different things in different countries."
@@ -21,7 +21,7 @@ This ratio is known as the old-age dependency ratio. It is a fraction: the older
 
 The data come from the World Bank's World Development Indicators. The World Bank takes its population age-structure series from the World Population Prospects of the United Nations (UN) Population Division. The series are published under a Creative Commons Attribution (CC BY) licence.
 
-## What exactly does the ratio measure?
+## What Exactly Does the Ratio Measure?
 
 The World Bank defines the ratio as the number of people older than 64 divided by the population aged 15–64, multiplied by one hundred. We rebuilt the ratio in the same way with our own calculation and compared it with the World Bank's ready-made ratio series; the results were the same for every value in 2000 and in 2023.
 
@@ -34,7 +34,7 @@ Coverage is 2000–2023. The World Bank's series also contain later years, but w
 ![Key figure: The number of older people per hundred people of working age rose worldwide: World: World, in 2023: 15.4%; Comparison: Türkiye: 14.7%, Japan: 50.3%, India: 10.2%.](/grafik/yasli-bagimlilik-pay-mi-payda-mi/graf-5.svg)
 *Older population as a share of the working-age population, per cent. Source: World Bank.*
 
-## Is the denominator shrinking?
+## Is the Denominator Shrinking?
 
 Not in the overall picture. The working-age population was 3,868,030,547 people in 2000 and 5,238,831,212 in 2023, a rise of 35.4%. In absolute numbers that is an increase of 1,370,800,665 people.
 
@@ -42,7 +42,7 @@ Meanwhile the older population rose from 421,192,302 people in 2000 to 804,797,2
 
 A fraction rises only if its numerator grows faster than its denominator. Here the numerator grew by 91.1% and the denominator by 35.4%; both rose, but at different speeds. So for the ratio to rise at world level, the working-age population does not need to shrink. At country level a shrinking denominator does appear; we take that up separately below.
 
-## Is the numerator growing?
+## Is the Numerator Growing?
 
 Yes, and without a break. Taking the population in 2000 as the base, in 2023 the older population stands at 191 and the working-age population at 135 on an index where the base is 100. The index of the older population stayed above the working-age index at every five-year point, and the gap widened.
 
@@ -51,7 +51,7 @@ Yes, and without a break. Taking the population in 2000 as the base, in 2023 the
 
 At the five-year points, the index of the older population was 113 in 2005, 126 in 2010, 146 in 2015 and 174 in 2020. The working-age index was 109, 118, 125 and 132 in the same years. The ratio at these points was measured at 11.3%, 11.6%, 12.7% and 14.4%; that is, it rose at every five-year step.
 
-## We split the four and a half points in two
+## We Split the Four and a Half Points in Two
 
 We can split the 4.5-point rise in the ratio into the contributions of the numerator and the denominator. This is a calculation exercise, not a value that occurred: first we hold the denominator at its level in 2000. With only the rise in the older population, the ratio would be 20.8%; that is, it would rise by 9.9 points. Then we add the actual growth of the denominator: because the working-age population grew, the denominator contribution is minus 5.4 points. The net result is 4.5 points.
 
@@ -60,7 +60,7 @@ We can split the 4.5-point rise in the ratio into the contributions of the numer
 
 Splitting also involves an order. If we reverse it, fixing the older population at its level in 2000 and then letting the denominator grow, the denominator contribution is minus 2.8 points and the numerator contribution is 7.3 points. The direction stays the same, the sizes change. For that reason we do not read the contributions as an exact division; we say only which side's contribution is positive and which is negative.
 
-## How does the picture change in twelve countries?
+## How Does the Picture Change in Twelve Countries?
 
 Averages hide countries. Below are the changes in the older and working-age populations of twelve countries, with the ratio in the two years. We chose the list ourselves: Türkiye and countries with different age structures. It is not a world ranking.
 
@@ -88,7 +88,7 @@ All twelve countries saw the ratio rise. On this measure the highest value in 20
 
 Rankings change in part. In 2000, among the twelve countries, the ratio was highest in Italy (27.0%), with Japan second (25.6%). In 2023, Japan is first and Italy second. South Korea's rank was ninth in 2000 and eighth in 2023; China's was eighth and ninth. Brazil and Türkiye changed places: in 2000, Türkiye was above Brazil, and in 2023, Brazil is above Türkiye. Türkiye's ratio rose from 9.1% to 14.7%, Brazil's from 7.9% to 15.3%.
 
-## What happens where the denominator shrank?
+## What Happens Where the Denominator Shrank?
 
 Three of the twelve countries had a falling working-age population: Japan saw a fall of 15.4%, Germany a fall of 5.5% and Italy a fall of 2.4%. In these three the denominator contribution turned positive: 7.7 points in Japan, 2 points in Germany and 0.9 points in Italy. In the order of the split used here, Japan's numerator contribution is 17.0 points and its denominator contribution 7.7 points, a total of 24.7 points.
 
@@ -104,7 +104,7 @@ South Korea is a separate example. The older population rose by 184.4% and the w
 
 Both sides of the question are right: at world level the growth in the number of older people is decisive for the rise in the ratio, while at country level a shrinking working-age population is also involved in some places. In the order of the split used here, in the world and in all twelve countries the numerator contribution is larger than the denominator contribution; what differs from country to country is the sign and size of the denominator contribution. For that reason, reading the ratio through a single component alone would be incomplete; the numerator and the denominator have to be followed separately.
 
-## How else can the same data be read?
+## How Else Can the Same Data Be Read?
 
 One reading is to separate percentages from numbers. In percentage terms the older population grows faster; in absolute terms the working-age population grew more in the world. Both readings are correct, but they say different things.
 
@@ -114,7 +114,7 @@ Third, the weight of countries matters. India's working-age population rose from
 
 Fourth, age limits matter. We use a definition that counts 65 as the start of old age; if the limit were elsewhere, the ratio and the contributions would come out differently. We stay with the World Bank's definition of the series.
 
-## What does this ratio not measure?
+## What Does This Ratio Not Measure?
 
 Age structure is what the ratio measures; it does not measure who works or who supports whom. Nor does this article explain the causes of the change in age structure. The data do not say why the older population rose or why the working-age population shrank.
 
@@ -124,7 +124,7 @@ Small differences between countries, especially between values that lie close to
 
 Finally, the twelve countries are a selection. Generalisations drawn from them should not be taken to hold for all countries.
 
-## How we calculated
+## How We Calculated
 
 All values were retrieved from the World Bank's World Development Indicators API with a single-country, single-year query.
 

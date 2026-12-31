@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft open-sources Agensh to coordinate 1,024 coding agents without a central orchestrator"
+title: "Microsoft Open-Sources Agensh to Coordinate 1,024 Coding Agents Without a Central Orchestrator"
 description: "Microsoft Research has released Agensh as an open-source, decentralized harness capable of coordinating up to 1,024 coding agents."
 category: teknoloji
 date: 2026-10-25T05:50:59.331Z

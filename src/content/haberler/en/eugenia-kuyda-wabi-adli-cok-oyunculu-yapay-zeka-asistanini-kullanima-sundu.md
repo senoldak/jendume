@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Eugenia Kuyda officially launches Wabi multiplayer AI assistant"
+title: "Eugenia Kuyda Officially Launches Wabi Multiplayer AI Assistant"
 description: "Replika founder Eugenia Kuyda has rolled out Wabi for all users, introducing a multi-threaded, multiplayer personal AI assistant that builds custom apps and facilitates shared group chats."
 category: teknoloji
 date: 2026-10-19T19:50:59.833Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Professional services firms are redesigning operations around AI"
+title: "Professional Services Firms Are Redesigning Operations Around AI"
 description: "As artificial intelligence takes over routine tasks, professional services organizations are rethinking their operating models, workflows, and the value of human judgment."
 category: ekonomi
 date: 2026-10-13T22:51:05.691Z

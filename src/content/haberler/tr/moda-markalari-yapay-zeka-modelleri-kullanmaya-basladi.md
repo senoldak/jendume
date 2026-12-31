@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Moda markaları yapay zekâ modelleri kullanmaya başladı"
+title: "Moda Markaları Yapay Zekâ Modelleri Kullanmaya Başladı"
 description: "Moda dünyası maliyetleri düşürmek ve üretim hızını artırmak için yapay zekâ ile oluşturulan sanal modelleri tercih etmeye başladı."
 category: yapay-zeka
 date: 2026-12-19T15:50:56.071Z

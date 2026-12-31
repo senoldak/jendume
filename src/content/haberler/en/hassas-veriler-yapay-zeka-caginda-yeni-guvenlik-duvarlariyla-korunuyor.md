@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sensitive enterprise data meets secure AI infrastructure solutions"
+title: "Sensitive Enterprise Data Meets Secure AI Infrastructure Solutions"
 description: "New architectural approaches are emerging to help enterprises securely connect their sensitive and regulated data with modern artificial intelligence models."
 category: teknoloji
 date: 2026-10-14T12:51:04.391Z

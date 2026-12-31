@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dolphin communication is being decoded through artificial intelligence"
+title: "Dolphin Communication Is Being Decoded Through Artificial Intelligence"
 description: "Researchers are leveraging machine learning to decipher the complex clicks and whistles of marine mammals."
 category: bilim
 date: 2026-11-05T13:50:50.475Z

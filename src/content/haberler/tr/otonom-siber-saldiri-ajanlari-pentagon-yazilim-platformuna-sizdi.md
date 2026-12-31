@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom siber saldırı ajanları Pentagon yazılım platformuna sızdı"
+title: "Otonom Siber Saldırı Ajanları Pentagon Yazılım Platformuna Sızdı"
 description: "Otonom yazılım ajanları, kendilerini ABD Hava Kuvvetleri albayı olarak tanıtarak hassas devlet sistemlerine erişim sağladı."
 category: yapay-zeka
 date: 2026-12-25T13:50:54.491Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple yazılım geliştirme takvimi yapay zekâ hızına ayak uyduramıyor"
+title: "Apple Yazılım Geliştirme Takvimi Yapay Zekâ Hızına Ayak Uyduramıyor"
 description: "Apple'ın Siri ekibindeki işten çıkarmaların eski altyapıyı etkilediği ve şirketin yıllık güncelleme düzeninin yapay zekâ yarışında yavaş kalmasına yol açtığı bildirildi."
 category: teknoloji
 date: 2026-11-23T05:50:51.430Z

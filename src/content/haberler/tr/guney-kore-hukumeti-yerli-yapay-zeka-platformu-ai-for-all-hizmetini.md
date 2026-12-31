@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Güney Kore hükümeti yerli yapay zekâ platformu AI for All hizmetini başlatıyor"
+title: "Güney Kore Hükümeti Yerli Yapay Zekâ Platformu AI for All Hizmetini Başlatıyor"
 description: "Güney Kore, dışa bağımlılığı azaltmak ve ulusal yapay zekâ egemenliğini güçlendirmek amacıyla geliştirdiği yerli hizmeti kullanıma sunuyor."
 category: teknoloji
 date: 2026-12-14T09:50:51.992Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Proton launches open-source coding agent with privacy focus"
+title: "Proton Launches Open-Source Coding Agent with Privacy Focus"
 description: "Proton has released Lumo Code, an open-source coding assistant designed to give software developers strict data privacy controls."
 category: teknoloji
 date: 2026-12-10T11:51:06.838Z

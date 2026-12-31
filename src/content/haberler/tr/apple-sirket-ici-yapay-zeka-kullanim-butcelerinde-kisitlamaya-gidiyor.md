@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple şirket içi yapay zekâ kullanım bütçelerinde kısıtlamaya gidiyor"
+title: "Apple Şirket İçi Yapay Zekâ Kullanım Bütçelerinde Kısıtlamaya Gidiyor"
 description: "Apple, mühendislik ekiplerinin günlük yapay zekâ harcama limitlerini düşürerek daha temkinli bir maliyet yönetimine geçiyor."
 category: ekonomi
 date: 2026-11-05T03:50:51.747Z

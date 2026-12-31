@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google faces class action lawsuit over student AI policy"
+title: "Google Faces Class Action Lawsuit over Student AI Policy"
 description: "A group of parents has filed a class action lawsuit against Google over its mandatory AI features in student products and search tools."
 category: yapay-zeka
 date: 2026-12-01T21:50:52.612Z

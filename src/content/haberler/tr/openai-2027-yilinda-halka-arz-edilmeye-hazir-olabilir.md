@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI 2027 yılında halka arz edilmeye hazır olabilir"
+title: "OpenAI 2027 Yılında Halka Arz Edilmeye Hazır Olabilir"
 description: "Şirket yönetimi, kurumsal taraftaki hızlı büyümenin ardından 2027 yılında halka açılma planlarını değerlendiriyor."
 category: ekonomi
 date: 2026-11-05T19:50:51.809Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fujifilm, yapay zekâ veri patlaması nedeniyle manyetik bant üretimini beş katına çıkaracak"
+title: "Fujifilm, Yapay Zekâ Veri Patlaması Nedeniyle Manyetik Bant Üretimini Beş Katına Çıkaracak"
 description: "Fujifilm, yapay zekâ veri merkezlerinin depolama ihtiyacını karşılamak için manyetik bant üretim kapasitesini beş katına çıkaracak büyük bir yatırım duyurdu."
 category: teknoloji
 date: 2026-10-29T09:51:34.726Z

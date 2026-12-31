@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic CEO Amodei highlights compute uncertainty ahead of historic IPO"
+title: "Anthropic CEO Amodei Highlights Compute Uncertainty Ahead of Historic IPO"
 description: "Just days before a potential record IPO, Anthropic CEO Dario Amodei addresses the core business dilemma surrounding compute investments."
 category: ekonomi
 date: 2026-11-14T19:50:50.670Z

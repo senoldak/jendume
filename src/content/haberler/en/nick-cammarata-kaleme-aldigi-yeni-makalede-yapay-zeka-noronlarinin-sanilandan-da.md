@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nick Cammarata argues in a new essay that neural networks are far cleaner and easier to understand"
+title: "Nick Cammarata Argues in a New Essay That Neural Networks Are Far Cleaner and Easier to Understand"
 description: "A new essay arguing that the inner workings of AI models are much simpler than previously assumed has sparked a sharp debate among researchers."
 category: bilim
 date: 2026-10-16T16:50:55.013Z

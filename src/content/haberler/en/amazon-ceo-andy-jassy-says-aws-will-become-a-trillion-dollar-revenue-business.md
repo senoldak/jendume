@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon CEO Andy Jassy says AWS will become a trillion-dollar revenue business"
+title: "Amazon CEO Andy Jassy Says AWS Will Become a Trillion-Dollar Revenue Business"
 description: "Amazon CEO Andy Jassy stated during an earnings call that AWS is on track to become a trillion-dollar business driven by massive AI infrastructure investments."
 category: ekonomi
 date: 2026-10-30T03:51:42.208Z

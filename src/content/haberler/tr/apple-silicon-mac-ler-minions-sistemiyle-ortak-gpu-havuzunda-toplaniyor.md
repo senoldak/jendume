@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Silicon Mac'ler Minions sistemiyle ortak GPU havuzunda toplanıyor"
+title: "Apple Silicon Mac'ler Minions Sistemiyle Ortak GPU Havuzunda Toplanıyor"
 description: "Apple araştırmacıları, boşta kalan Apple Silicon Mac'leri ortak bir yapay zekâ hesaplama havuzuna bağlayan Minions sistemini geliştirdi."
 category: teknoloji
 date: 2026-10-18T11:50:54.743Z

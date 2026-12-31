@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "KiteFishAI, yerel donanımda çalışan açık ağırlıklı NanoI1 modelini tanıttı"
+title: "KiteFishAI, Yerel Donanımda Çalışan Açık Ağırlıklı NanoI1 Modelini Tanıttı"
 description: "Hindistan merkezli KiteFishAI, yerel sunucularda ve dizüstü bilgisayarlarda çalışabilen 155 milyon parametreli NanoI1 dil modelini duyurdu."
 category: teknoloji
 date: 2026-11-18T05:50:49.522Z

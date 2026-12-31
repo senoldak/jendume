@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "BlackBerry yapay zekâ destekli robotlar ve QNX yazılımı ile büyüme hedefliyor"
+title: "BlackBerry Yapay Zekâ Destekli Robotlar ve QNX Yazılımı ile Büyüme Hedefliyor"
 description: "Kanada merkezli BlackBerry, QNX işletim sistemini otomotiv sektörünün ötesine taşıyarak fiziksel yapay zekâ ve robotik pazarına odaklanıyor."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

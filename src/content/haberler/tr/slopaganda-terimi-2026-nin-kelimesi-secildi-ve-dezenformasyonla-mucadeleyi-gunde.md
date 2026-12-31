@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Slopaganda terimi 2026'nın kelimesi seçildi ve dezenformasyonla mücadeleyi gündeme taşıdı"
+title: "Slopaganda Terimi 2026'nın Kelimesi Seçildi ve Dezenformasyonla Mücadeleyi Gündeme Taşıdı"
 description: "Yapay zekâ tarafından üretilen kaba ve manipülatif içerikler, bilgi kirliliğini artırarak toplumsal güveni ve doğru haberciliği zorluyor."
 category: perspektif
 date: 2026-12-05T07:50:48.259Z

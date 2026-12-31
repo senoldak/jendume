@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Voxel insansı robotu ev içi asistanlık için tasarlandı"
+title: "Voxel İnsansı Robotu Ev İçi Asistanlık İçin Tasarlandı"
 description: "Tuesday Labs, ev işlerine yardımcı olması planlanan Voxel adlı insansı robotunu tanıttı. Şirket, robotun teknik yeteneklerinden önce kullanıcıyla kuracağı duygusal bağa odaklanıyor."
 category: yapay-zeka
 date: 2026-12-15T21:50:49.977Z

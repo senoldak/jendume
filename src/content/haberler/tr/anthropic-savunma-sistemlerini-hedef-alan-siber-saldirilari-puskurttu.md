@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic savunma sistemlerini hedef alan siber saldırıları püskürttü"
+title: "Anthropic Savunma Sistemlerini Hedef Alan Siber Saldırıları Püskürttü"
 description: "Anthropic, Google ve Mistral'in ardından siber saldırıların hedefi oldu ancak şirket herhangi bir veri sızıntısı yaşanmadığını açıkladı."
 category: teknoloji
 date: 2026-12-31T13:51:02.180Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Visa verileri yapay zekâ destekli girişimcilik dalgasını ortaya koyuyor"
+title: "Visa Verileri Yapay Zekâ Destekli Girişimcilik Dalgasını Ortaya Koyuyor"
 description: "Ödeme şirketi tarafından hazırlanan yeni bir rapor, yapay zekâ araçlarını kullanarak kendi işini kurmaya çalışan kişilerin sayısında artış olduğunu gösteriyor."
 category: ekonomi
 date: 2026-12-08T17:50:53.505Z

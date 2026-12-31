@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Langlands program proof published with AI assistance"
+title: "Langlands Program Proof Published with AI Assistance"
 description: "An anonymous author has published a proposed AI-assisted proof for the Langlands program, known as the grand unified theory of mathematics."
 category: bilim
 date: 2026-12-29T19:50:58.530Z

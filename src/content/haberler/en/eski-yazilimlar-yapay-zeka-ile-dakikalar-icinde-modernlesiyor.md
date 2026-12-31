@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Legacy software transforms into modern code in minutes"
+title: "Legacy Software Transforms into Modern Code in Minutes"
 description: "Advanced artificial intelligence coding agents are reshaping software engineering by rapidly converting decades-old codebases into modern infrastructure."
 category: teknoloji
 date: 2026-10-14T14:51:01.970Z

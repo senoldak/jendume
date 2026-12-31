@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yeni amiral gemisi Gemini 4 Argon modelini küresel olarak kullanıma sundu"
+title: "Google Yeni Amiral Gemisi Gemini 4 Argon Modelini Küresel Olarak Kullanıma Sundu"
 description: "Google, gelişmiş muhakeme yetenekleri ve otonom kodlama performansıyla öne çıkan yeni nesil yapay zekâ modeli Gemini 4 Argon'u dünya genelinde erişime açtı."
 category: yapay-zeka
 date: 2026-10-13T18:52:55.320Z

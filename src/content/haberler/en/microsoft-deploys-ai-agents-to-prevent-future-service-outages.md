@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft deploys AI agents to prevent future service outages"
+title: "Microsoft Deploys AI Agents to Prevent Future Service Outages"
 description: "Microsoft is deploying AI agents to diagnose and resolve service outages faster, following a massive disruption that crippled email services globally."
 category: teknoloji
 date: 2026-11-25T21:50:52.366Z

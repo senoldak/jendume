@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI pretraining loss data reveals significant acceleration in model development"
+title: "OpenAI Pretraining Loss Data Reveals Significant Acceleration in Model Development"
 description: "OpenAI has released pretraining loss data for 13 models developed since GPT-3.5, highlighting a striking acceleration in the pace of AI development."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

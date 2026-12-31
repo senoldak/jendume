@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI bans nearly 10000 accounts over election interference attempts"
+title: "OpenAI Bans Nearly 10000 Accounts over Election Interference Attempts"
 description: "The company announced it blocked nearly 10,000 accounts worldwide that attempted to use its tools for election interference."
 category: yapay-zeka
 date: 2026-12-17T21:50:52.209Z

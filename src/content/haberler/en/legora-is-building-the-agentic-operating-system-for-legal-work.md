@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Legora is building the agentic operating system for legal work"
+title: "Legora Is Building the Agentic Operating System for Legal Work"
 description: "Stockholm-based startup Legora is developing an agentic AI operating system powered by OpenAI models to transform legal workflows and automate document review."
 category: teknoloji
 date: 2026-10-28T17:51:38.873Z

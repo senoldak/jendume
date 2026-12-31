@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Düşük gelirli çalışanlar yapay zekâ ekonomisinde \"bilişsel vergi\" ödüyor"
+title: "Düşük Gelirli Çalışanlar Yapay Zekâ Ekonomisinde \"Bilişsel Vergi\" Ödüyor"
 description: "Yapay zekâ iş dünyasını dönüştürürken, finansal güvensizlik yaşayan çalışanlar üzerinde oluşan zihinsel yük, adaptasyon sürecini zorlaştırıyor."
 category: perspektif
 date: 2026-11-20T11:50:51.570Z

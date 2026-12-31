@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "David Fincher’s new film faces criticism over heavy AI usage"
+title: "David Fincher’s New Film Faces Criticism over Heavy AI Usage"
 description: "Director David Fincher’s latest film is drawing backlash from audiences due to noticeable technical flaws and errors in its AI-generated imagery."
 category: perspektif
 date: 2026-11-22T15:50:51.019Z

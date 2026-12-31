@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Georgetown Üniversitesi'nden süper zekâ ve yapay zekâ sınırları analizi"
+title: "Georgetown Üniversitesi'nden Süper Zekâ ve Yapay Zekâ Sınırları Analizi"
 description: "Bilgisayar bilimcileri, yapay zekânın kendi kendini geliştirerek kontrolden çıkabileceği yönündeki yaygın kabulleri ve mühendislik sınırlarını tartışıyor."
 category: perspektif
 date: 2026-11-20T03:50:53.631Z

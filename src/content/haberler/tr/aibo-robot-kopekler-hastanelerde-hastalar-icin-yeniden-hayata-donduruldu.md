@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Aibo robot köpekler hastanelerde hastalar için yeniden hayata döndürüldü"
+title: "Aibo Robot Köpekler Hastanelerde Hastalar İçin Yeniden Hayata Döndürüldü"
 description: "Sony tarafından geliştirilen robot köpek Aibo, sahiplerinin bağışladığı cihazlarla onarılarak hastanelerde hastalar ile personele moral kaynağı oluyor."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

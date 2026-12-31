@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic disables data collection module in Claude desktop app"
+title: "Anthropic Disables Data Collection Module in Claude Desktop App"
 description: "Anthropic has removed the \"Umber Finch\" module from its Claude desktop application following public scrutiny regarding unauthorized device data collection."
 category: teknoloji
 date: 2026-12-28T15:50:56.093Z

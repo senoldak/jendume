@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezleri su ve enerji kullanımı nedeniyle yerel halkın tepkisiyle karşılaşıyor"
+title: "Veri Merkezleri Su ve Enerji Kullanımı Nedeniyle Yerel Halkın Tepkisiyle Karşılaşıyor"
 description: "Yapay zekâ modellerini çalıştıran devasa veri merkezleri, yüksek su ve enerji tüketimleri nedeniyle yerel toplulukların kısıtlama talepleriyle karşı karşıya."
 category: teknoloji
 date: 2026-11-05T13:50:50.475Z

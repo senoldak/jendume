@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australians struggle to distinguish real content from artificial intelligence"
+title: "Australians Struggle to Distinguish Real Content from Artificial Intelligence"
 description: "A new survey reveals that a vast majority of Australians have mistaken AI-generated content for real material, highlighting low public trust and a growing need for digital literacy."
 category: perspektif
 date: 2026-11-27T17:50:53.335Z

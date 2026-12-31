@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon ve Microsoft Beyaz Saray yapay zekâ mutabakatına katılıyor"
+title: "Amazon ve Microsoft Beyaz Saray Yapay Zekâ Mutabakatına Katılıyor"
 description: "Amazon ve Microsoft, daha önce altı büyük teknoloji şirketinin imzaladığı gönüllü yapay zekâ güvenlik taahhüdüne dahil oluyor."
 category: dunya
 date: 2026-12-17T11:50:55.518Z

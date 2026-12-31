@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Meet mobil uygulamaları için video kutusu eşleme özelliğini sundu"
+title: "Google Meet Mobil Uygulamaları İçin Video Kutusu Eşleme Özelliğini Sundu"
 description: "Google Meet, işaret dili tercümanları ve ortak sunucular için geliştirilen video kutusu eşleme özelliğini mobil cihazlara taşıyor."
 category: teknoloji
 date: 2026-10-26T15:51:37.096Z

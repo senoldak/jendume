@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş yerinde yapay zekâ gözetimi: Patronlar çalışanları nasıl izliyor?"
+title: "İş Yerinde Yapay Zekâ Gözetimi: Patronlar Çalışanları Nasıl İzliyor?"
 description: "Yapay zekâ tabanlı gözetim yazılımları, çalışanların dijital hareketlerini dakika dakika takip ederek iş yerinde yeni bir denetim dönemi başlatıyor."
 category: perspektif
 date: 2026-10-15T12:50:59.336Z

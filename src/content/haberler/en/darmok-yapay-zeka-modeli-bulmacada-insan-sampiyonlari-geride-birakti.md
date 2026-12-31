@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Darmok AI model beats human champions at cryptic crosswords"
+title: "Darmok AI Model Beats Human Champions at Cryptic Crosswords"
 description: "An AI program named Darmok has outperformed humans at solving cryptic crosswords, beating the contest's youngest winner by three minutes."
 category: bilim
 date: 2026-10-20T19:50:57.434Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Earthborne Rangers testlerinde modeller insan benzeri öğrenme becerisi sergiliyor"
+title: "Earthborne Rangers Testlerinde Modeller İnsan Benzeri Öğrenme Becerisi Sergiliyor"
 description: "Yapay zekâ modelleri, pratik yaparak öğrenme yeteneklerini geliştirmeye devam ediyor. Gemini 4 Carbon, insan medyan öğrenme kazanımının %80'ine ulaşarak önemli bir eşiği aştı."
 category: yapay-zeka
 date: 2026-12-07T21:50:59.741Z

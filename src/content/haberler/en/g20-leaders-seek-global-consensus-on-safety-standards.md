@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "G20 leaders seek global consensus on safety standards"
+title: "G20 Leaders Seek Global Consensus on Safety Standards"
 description: "World leaders at the G20 summit are attempting to establish a framework for international cooperation to ensure the safe development of technology."
 category: dunya
 date: 2026-12-15T15:50:53.045Z

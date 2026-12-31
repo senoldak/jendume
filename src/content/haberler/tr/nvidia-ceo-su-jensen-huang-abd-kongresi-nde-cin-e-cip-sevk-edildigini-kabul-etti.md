@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia CEO'su Jensen Huang ABD Kongresi'nde Çin'e çip sevk edildiğini kabul etti"
+title: "Nvidia CEO'su Jensen Huang ABD Kongresi'nde Çin'e Çip Sevk Edildiğini Kabul Etti"
 description: "Nvidia CEO'su Jensen Huang, ABD Temsilciler Meclisi'nde gerçekleştirdiği kapalı oturumda bazı yapay zekâ çiplerinin Çin'e ulaştırıldığını kabul etti."
 category: ekonomi
 date: 2026-12-02T21:50:54.189Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "All Purpose raises $180 million to develop AI agent swarms"
+title: "All Purpose Raises $180 Million to Develop AI Agent Swarms"
 description: "AI startup All Purpose has secured $180 million in funding, pushing its valuation past the $1 billion mark to advance agent swarm technology."
 category: ekonomi
 date: 2026-12-15T21:50:49.977Z

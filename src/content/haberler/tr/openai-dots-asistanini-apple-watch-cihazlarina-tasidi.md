@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, Dots asistanını Apple Watch cihazlarına taşıdı"
+title: "OpenAI, Dots Asistanını Apple Watch Cihazlarına Taşıdı"
 description: "OpenAI, kişisel yapay zekâ ajanı Dots'u Apple Watch'a getirerek giyilebilir teknolojilerdeki varlığını genişletiyor."
 category: teknoloji
 date: 2026-12-18T11:51:13.031Z

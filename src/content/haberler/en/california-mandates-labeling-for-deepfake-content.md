@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "California mandates labeling for deepfake content"
+title: "California Mandates Labeling for Deepfake Content"
 description: "California is implementing a new law starting in 2027 that mandates large online platforms to detect and display labels on generative content."
 category: dunya
 date: 2026-12-19T15:50:56.071Z

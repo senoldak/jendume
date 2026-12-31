@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle raises funding for AI investments through 2030"
+title: "Oracle Raises Funding for AI Investments Through 2030"
 description: "Software giant Oracle announced it has secured all necessary financing for its massive AI infrastructure investments planned through the end of fiscal year 2030."
 category: ekonomi
 date: 2026-12-15T11:50:54.824Z

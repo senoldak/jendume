@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Royal Air Force outlines future strategy relying on AI-enabled drones"
+title: "Royal Air Force Outlines Future Strategy Relying on AI-Enabled Drones"
 description: "The UK Royal Air Force has announced a new strategy to integrate AI-enabled drones alongside crewed fighter jets."
 category: dunya
 date: 2026-10-26T19:51:00.942Z

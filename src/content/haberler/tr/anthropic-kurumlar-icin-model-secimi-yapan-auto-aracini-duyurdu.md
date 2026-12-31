@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic kurumlar için model seçimi yapan Auto aracını duyurdu"
+title: "Anthropic Kurumlar İçin Model Seçimi Yapan Auto Aracını Duyurdu"
 description: "Anthropic, Claude Enterprise kullanıcıları için sohbetin içeriğine göre Haiku, Sonnet veya Opus modelleri arasında otomatik seçim yapan Auto yönlendiricisini tanıttı."
 category: teknoloji
 date: 2026-12-14T19:50:54.959Z

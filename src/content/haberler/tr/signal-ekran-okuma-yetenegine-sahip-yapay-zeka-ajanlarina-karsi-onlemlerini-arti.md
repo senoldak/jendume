@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Signal ekran okuma yeteneğine sahip yapay zekâ ajanlarına karşı önlemlerini artırıyor"
+title: "Signal Ekran Okuma Yeteneğine Sahip Yapay Zekâ Ajanlarına Karşı Önlemlerini Artırıyor"
 description: "Mesajlaşma uygulaması Signal, ekran üzerindeki verileri tarayabilen yapay zekâ ajanlarının gizlilik riskleri oluşturması nedeniyle yeni koruma kalkanları devreye alıyor."
 category: teknoloji
 date: 2026-11-24T07:50:51.886Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ethan Mollick explores how to work with AI in his new book"
+title: "Ethan Mollick Explores How to Work with AI in His New Book"
 description: "Wharton professor Ethan Mollick explores how to trust and work alongside artificial intelligence in his new book."
 category: perspektif
 date: 2026-12-02T17:50:59.325Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Jev 1.14 released with image support and expanded context window"
+title: "Jev 1.14 Released with Image Support and Expanded Context Window"
 description: "TypeSafe AI has launched version 1.14 of its decision model Jev, introducing experimental image processing and a 262k token context window."
 category: teknoloji
 date: 2026-10-15T08:50:57.022Z

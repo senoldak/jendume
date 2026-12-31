@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "India plans AI surveillance for child development and public management"
+title: "India Plans AI Surveillance for Child Development and Public Management"
 description: "The Indian government is preparing to launch an AI application to analyze the talents of three-year-olds and a comprehensive state-level AI monitoring system."
 category: dunya
 date: 2026-11-26T09:50:50.635Z

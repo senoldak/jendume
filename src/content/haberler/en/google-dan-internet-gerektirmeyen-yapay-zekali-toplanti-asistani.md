@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google unveils offline AI meeting assistant for Mac"
+title: "Google Unveils Offline AI Meeting Assistant for Mac"
 description: "Google introduced AI Edge Foresight, a Mac application that generates meeting notes and transcripts completely offline without needing an internet connection."
 category: teknoloji
 date: 2026-10-13T00:50:25.537Z

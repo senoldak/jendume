@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic establishes applied frontier AI lab in India to solve local challenges"
+title: "Anthropic Establishes Applied Frontier AI Lab in India to Solve Local Challenges"
 description: "Anthropic is establishing an applied AI lab in India to pair local engineers with public agencies and nonprofits for targeted solutions."
 category: yapay-zeka
 date: 2026-12-04T11:50:51.576Z

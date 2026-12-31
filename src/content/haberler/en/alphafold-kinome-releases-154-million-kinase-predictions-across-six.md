@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AlphaFold Kinome releases 154 million kinase predictions across six species"
+title: "AlphaFold Kinome Releases 154 Million Kinase Predictions Across Six Species"
 description: "Google DeepMind has released AlphaFold Kinome, a new model built on AlphaFold 3 that provides over 154 million kinase predictions across six species."
 category: bilim
 date: 2026-12-13T11:50:51.701Z

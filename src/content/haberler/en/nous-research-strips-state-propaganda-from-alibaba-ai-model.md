@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nous Research strips state propaganda from Alibaba AI model"
+title: "Nous Research Strips State Propaganda from Alibaba AI Model"
 description: "US startup Nous Research fine-tuned Alibaba's Qwen model to remove state propaganda, successfully dropping the rate from twenty-two percent to under one percent."
 category: yapay-zeka
 date: 2026-11-07T13:50:52.144Z

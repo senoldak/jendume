@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Large language models predict human memory search patterns"
+title: "Large Language Models Predict Human Memory Search Patterns"
 description: "Researchers have discovered that AI models can predict how humans retrieve information from memory more accurately than human partners, enhancing cognitive performance."
 category: bilim
 date: 2026-12-21T21:50:54.616Z

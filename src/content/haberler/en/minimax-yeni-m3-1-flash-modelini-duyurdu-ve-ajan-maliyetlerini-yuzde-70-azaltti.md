@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MiniMax launches M3.1 Flash model to cut AI agent costs by 70 percent"
+title: "MiniMax Launches M3.1 Flash Model to Cut AI Agent Costs by 70 Percent"
 description: "Chinese artificial intelligence developer MiniMax released its M3.1 Flash model, promising a 70 percent reduction in AI agent operating costs."
 category: teknoloji
 date: 2026-10-20T03:50:55.572Z

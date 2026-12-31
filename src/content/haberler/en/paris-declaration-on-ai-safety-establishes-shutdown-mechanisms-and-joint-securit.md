@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Paris declaration on AI safety establishes shutdown mechanisms and joint security commitments"
+title: "Paris Declaration on AI Safety Establishes Shutdown Mechanisms and Joint Security Commitments"
 description: "Eight countries and leading AI labs signed the Paris call for AI safety, committing to shutdown mechanisms and shared security evaluations."
 category: dunya
 date: 2026-11-10T13:50:53.026Z

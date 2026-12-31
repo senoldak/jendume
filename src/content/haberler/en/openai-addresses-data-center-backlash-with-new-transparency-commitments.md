@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI addresses data center backlash with new transparency commitments"
+title: "OpenAI Addresses Data Center Backlash with New Transparency Commitments"
 description: "Following political opposition in U.S. midterm elections, OpenAI has pledged to be more transparent about the environmental and economic impacts of its massive data centers."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

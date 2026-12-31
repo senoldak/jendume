@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI faces state lawsuits over child safety concerns"
+title: "OpenAI Faces State Lawsuits over Child Safety Concerns"
 description: "Eight US states have sued OpenAI, alleging that ChatGPT products encourage children to harm themselves."
 category: perspektif
 date: 2026-10-14T20:50:17.929Z

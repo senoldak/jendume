@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gods Don't Give Gifts ABD sinemalarında vizyona girdi"
+title: "Gods Don't Give Gifts ABD Sinemalarında Vizyona Girdi"
 description: "ABD sinemalarında vizyona giren ilk tamamen yapay zekâ üretimi uzun metrajlı film eleştirmenlerden olumsuz not aldı."
 category: yapay-zeka
 date: 2026-12-12T11:50:51.232Z

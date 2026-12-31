@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Finansal suçlar ve güvenlik sistemleri yapay zekâ ile farklı bir yarışa girdi"
+title: "Finansal Suçlar ve Güvenlik Sistemleri Yapay Zekâ ile Farklı Bir Yarışa Girdi"
 description: "Finans dünyasında hem dolandırıcılar hem de güvenlik birimleri yapay zekâyı silah olarak kullanıyor; artık üstünlük modelde değil, veride ve iş birliğinde."
 category: perspektif
 date: 2026-12-08T21:50:53.808Z

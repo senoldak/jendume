@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Caltech araştırmacıları yapay zekâ modellerine fiziksel gerçeklik kazandırıyor"
+title: "Caltech Araştırmacıları Yapay Zekâ Modellerine Fiziksel Gerçeklik Kazandırıyor"
 description: "Caltech ekibi, yapay zekâ modellerinin kamera hareketlerinden bağımsız olarak nesne hareketlerini tutarlı bir şekilde takip etmesini sağlayan yeni bir yöntem geliştirdi."
 category: bilim
 date: 2026-12-08T21:50:53.808Z

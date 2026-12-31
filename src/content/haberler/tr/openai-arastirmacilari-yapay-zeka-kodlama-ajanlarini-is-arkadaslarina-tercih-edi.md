@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI araştırmacıları yapay zekâ kodlama ajanlarını iş arkadaşlarına tercih ediyor"
+title: "OpenAI Araştırmacıları Yapay Zekâ Kodlama Ajanlarını İş Arkadaşlarına Tercih Ediyor"
 description: "OpenAI tarafından yayımlanan raporda, şirket içindeki araştırmacıların kodlama ajanlarını yoğun şekilde kullandığı ve bu araçlardan vazgeçmektense ekip arkadaşlarının bir kısmından vazgeçmeyi göze alabileceği belirtildi."
 category: yapay-zeka
 date: 2026-11-20T03:50:53.631Z

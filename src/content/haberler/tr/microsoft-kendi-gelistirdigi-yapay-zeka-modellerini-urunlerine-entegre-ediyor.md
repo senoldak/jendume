@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft kendi geliştirdiği yapay zekâ modellerini ürünlerine entegre ediyor"
+title: "Microsoft Kendi Geliştirdiği Yapay Zekâ Modellerini Ürünlerine Entegre Ediyor"
 description: "Microsoft, kurumsal müşterilerinin maliyetlerini düşürmek amacıyla dış kaynaklı modeller yerine kendi geliştirdiği yedi yeni yapay zekâ modelini kullanıma sunuyor."
 category: teknoloji
 date: 2026-11-18T19:50:53.615Z

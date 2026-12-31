@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Xiaomi insansı robotları otomobil fabrikasında sekiz saatlik vardiyayı tamamladı"
+title: "Xiaomi İnsansı Robotları Otomobil Fabrikasında Sekiz Saatlik Vardiyayı Tamamladı"
 description: "Xiaomi, geliştirdiği insansı robotların otomobil üretim hattında sekiz saat boyunca kesintisiz çalıştığı ve hataları kendi başına düzeltebildiği yeni bir test sürecini paylaştı."
 category: teknoloji
 date: 2026-11-05T07:50:59.692Z

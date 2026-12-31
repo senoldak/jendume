@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alphabet hisseleri yapay zekâ harcamaları gölgesinde düştü"
+title: "Alphabet Hisseleri Yapay Zekâ Harcamaları Gölgesinde Düştü"
 description: "Google'ın çatı şirketi Alphabet, arama gelirlerindeki yavaşlama ve devasa yapay zekâ altyapı harcamaları nedeniyle borsa açılışı öncesinde değer kaybetti."
 category: ekonomi
 date: 2026-10-29T11:52:11.682Z

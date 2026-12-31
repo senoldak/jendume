@@ -3,7 +3,7 @@ date: 2026-10-24T12:00:00+03:00
 yaziTuru: analiz
 lang: tr
 uretim: yazi-isleri
-title: "Ar-Ge harcamasının GSYH payı Türkiye'de %1,32, OECD üyeleri toplamında %2,94: 2022 yılı verisi"
+title: "Ar-Ge Harcamasının GSYH Payı Türkiye'de %1,32, OECD Üyeleri Toplamında %2,94: 2022 Yılı Verisi"
 description: "Veri bulunan 84 ülkede Ar-Ge payına göre sıra ile milyon kişiye düşen araştırmacı sayısına göre sıra yalnız kısmen örtüşüyor; ABD Ar-Ge payında üçüncü, araştırmacı sayısında on dokuzuncu sırada."
 category: bilim
 why_matters: "Ar-Ge payı ve araştırmacı sayısı, bir ülkedeki araştırma çabasının iki ayrı yüzünü ölçer: biri paranın ekonomideki ağırlığını, öteki insan sayısını. Tek bir sıralama ikisini birden söylemez; hangi ölçüye bakıldığı sonucu değiştirir."
@@ -20,7 +20,7 @@ Böyle bir listenin ilk satırlarına bakıp bu ülkeler en çok araştırma yap
 
 Yazı iki sıralamayı yan yana koyuyor. Nerede örtüştüklerine, nerede ayrıştıklarına ve Türkiye'nin her iki ölçüdeki yerine bakıyor. Yazıda "Ar-Ge" araştırma ve geliştirme demek: yeni bilgi üretmek ya da var olan bilgiden yeni ürün ve yöntem çıkarmak için yapılan sistemli çalışma.
 
-## Sıralama neyi ölçüyor?
+## Sıralama Neyi Ölçüyor?
 
 Birinci ölçü, bir yılda yurt içinde yapılan Ar-Ge'ye harcanan toplam paranın GSYH'ye oranıdır. Dünya Bankası bu seriyi Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü'nün (UNESCO) İstatistik Enstitüsü'nün derlediği veriden alıyor. Harcamaya işletmeler, devlet, yükseköğretim ve kâr amacı gütmeyen kurumlar dahil; cari harcama ile sermaye harcaması birlikte sayılıyor.
 
@@ -28,7 +28,7 @@ Birinci ölçü, bir yılda yurt içinde yapılan Ar-Ge'ye harcanan toplam paran
 
 İki ölçünün paydası farklı. Birinde bölen ekonominin büyüklüğü, ötekinde nüfus. Bu yüzden iki sıralamanın aynı şeyi söylemesi gerekmiyor. Verisi olan ülke sayısı da aynı değil: 2022 yılında Ar-Ge payı 84 ülkede, araştırmacı sayısı 82 ülkede var. Ar-Ge payı listesinin üst sıralarındaki iki ülkenin 2022 yılı araştırmacı verisi yok; bunlardan biri Birleşik Krallık. Bu yüzden bir ülkenin iki listedeki yerini karşılaştırırken yalnız iki serinin de dolu olduğu ülkelere bakabiliyoruz. Metindeki sıra numaraları bu tam listelerden gelir; grafiklerde ise yalnız seçtiğimiz ülkeler yer alıyor.
 
-## Ar-Ge payında üst sıralar
+## Ar-Ge Payında Üst Sıralar
 
 ![Çubuk grafik: Ar-Ge harcamasının GSYH içindeki payı ülkeler arasında geniş bir aralığa yayılıyor: Ar-Ge harcaması: Güney Kore: %4,85, ABD: %3,49, İsveç: %3,47, Japonya: %3,40, Belçika: %3,20, Avusturya: %3,18, Almanya: %3,07, Finlandiya: %2,98, Danimarka: %2,87, Birleşik Krallık: %2,75, İzlanda: %2,60, Çin: %2,49, Türkiye: %1,32, OECD üyeleri: %2,94.](/grafik/arge-harcamasi-siralamasi/graf-1.svg)
 *2022 yılı, GSYH’ye oranı, yüzde; seçilmiş on iki ülke ve Türkiye. Kaynak: World Bank.*
@@ -41,7 +41,7 @@ Tam listedeki sıranın biçimi eşit aralıklı değil. Güney Kore ile üçün
 
 Grafikten çıkan tek sonuç, Ar-Ge'ye ekonominin büyüklüğüne göre ayrılan pay bakımından ülkeler arasında geniş bir yayılım olduğudur. Grafik, payın neden bu kadar farklı olduğunu söylemiyor.
 
-## Araştırmacı sayısına geçince sıra değişiyor
+## Araştırmacı Sayısına Geçince Sıra Değişiyor
 
 Araştırmacı sayısında en yüksek değer Güney Kore'de: milyon kişiye 9.435. Onu Danimarka (9.037), Singapur (8.782), İsveç (8.639) ve Finlandiya (8.073) izliyor. İki sıralamanın ilk beşine birlikte bakınca ortak ülke yalnız ikidir: Güney Kore ve İsveç.
 
@@ -49,7 +49,7 @@ ABD'nin değeri milyon kişiye 4.937; Ar-Ge payında üçüncü olan ABD bu öl�
 
 Ar-Ge payında üst sıralardaki Güney Kore, İsveç ve Finlandiya araştırmacı sayısında da ilk beşte. Almanya da iki listede birbirine yakın yerde: Ar-Ge payında sekizinci (%3,07), araştırmacı sayısında on birinci (milyon kişiye 5.802). Ama ayrışan ülkelerde ayrışmanın nedenini bu iki seri göstermiyor. Elimizdeki veri yalnız şunu söylüyor: iki sıralama aynı değil ve fark bazı ülkelerde on beş basamağı aşıyor.
 
-## Zaman içinde aynı yön, farklı hız
+## Zaman İçinde Aynı Yön, Farklı Hız
 
 ![Nokta grafik: Türkiye’nin Ar-Ge payı yükselirken OECD üyeleri toplamının altında seyretti: Türkiye: 2015 yılında %0,97, 2016 yılında %1,12, 2017 yılında %1,18, 2018 yılında %1,27, 2019 yılında %1,32, 2020 yılında %1,37, 2021 yılında %1,40, 2022 yılında %1,32, 2023 yılında %1,42; OECD üyeleri: 2015 yılında %2,46, 2016 yılında %2,51, 2017 yılında %2,54, 2018 yılında %2,64, 2019 yılında %2,71, 2020 yılında %2,92, 2021 yılında %2,89, 2022 yılında %2,94, 2023 yılında %2,93.](/grafik/arge-harcamasi-siralamasi/graf-2.svg)
 *GSYH’ye oranı, yüzde, 2015–2023. Kaynak: World Bank.*
@@ -65,7 +65,7 @@ Seri Türkiye için 2023 yılına kadar uzanıyor. Ar-Ge payı 2015'te %0,97 ike
 
 Burada puan farkı ile yüzde değişimini ayırmak gerekiyor. Türkiye'nin %0,97'den %1,42'ye çıkışı puan olarak OECD üyeleri toplamının çıkışıyla yaklaşık aynı büyüklükte. Üçüncü grafikteki tablonun değişim sütunu ise payın kendi yüzde değişimini gösteriyor: 2015–2022 arasında Polonya'da %44,0, Türkiye'de %36,1, Güney Kore'de %28,0, ABD'de %26,0, Çin'de %23,3, OECD üyeleri toplamında %19,5, İsveç'te %7,1, Almanya'da %6,6 ve Japonya'da %4,9. Puan olarak Güney Kore ve ABD'nin artışı büyükken yüzde olarak Polonya ve Türkiye'nin artışı daha büyük; pay başlangıçta küçükse aynı puan artışı oransal olarak daha büyük bir sıçramadır.
 
-## Türkiye'de araştırmacı sayısı hızlı arttı, düzeyi karşılaştırma değerlerinin altında
+## Türkiye'de Araştırmacı Sayısı Hızlı Arttı, Düzeyi Karşılaştırma Değerlerinin Altında
 
 ![Eğim grafiği: Araştırmacı sayısı seçilen sekiz ülkenin hepsinde arttı; en hızlı artış Türkiye’de: 2015 yılı: Güney Kore: 7.020, Danimarka: 7.566, İsveç: 6.846, Finlandiya: 6.856, Almanya: 4.755, Japonya: 5.198, ABD: 3.950, Türkiye: 1.136; 2022 yılı: Güney Kore: 9.435, Danimarka: 9.037, İsveç: 8.639, Finlandiya: 8.073, Almanya: 5.802, Japonya: 5.630, ABD: 4.937, Türkiye: 2.479.](/grafik/arge-harcamasi-siralamasi/graf-4.svg)
 *Milyon kişi başına araştırmacı. Kaynak: World Bank.*
@@ -76,7 +76,7 @@ Yüzde artışında Türkiye, bu listedeki ülkelerin hepsinden yüksek bir değ
 
 Yüzde artışı başlangıç düzeyine duyarlıdır: küçük bir tabana eklenen aynı sayıda kişi yüzde olarak daha büyük görünür. Bu yüzden yüzde artışı ile milyon kişiye düşen düzey birlikte okunmalı. Türkiye'de artış hızlı, düzey ise karşılaştırma değerlerinin altında.
 
-## Karşı okuma: sıra tek başına ne söylüyor?
+## Karşı Okuma: Sıra Tek Başına Ne Söylüyor?
 
 Birinci karşı okuma, tek yıla fazla anlam yüklememek. Türkiye'nin çevresinde değerler birbirine yakın: Türkiye ile yirmi beşinci sıradaki Polonya arasında yalnız 0,12 puan var, ve bu aralıkta sıra küçük bir ölçüm farkıyla değişebilir. Ar-Ge payı yıldan yıla oynar; Türkiye'de 2021'de %1,40, 2022'de %1,32, 2023'te %1,42. Yani Türkiye'nin otuzuncu sırası, başka bir yılın verisiyle farklı çıkabilir. Sıraları 2022 yılı için kurduk; çünkü araştırmacı sayısı serisi 2023 yılında 2022 yılındakinden daha az ülkede dolu.
 
@@ -86,7 +86,7 @@ Birinci karşı okuma, tek yıla fazla anlam yüklememek. Türkiye'nin çevresin
 
 Dördüncü karşı okuma, iki ölçünün birbirini tamamlamasıdır. Biri para sayar, öteki insan. Bu iki seri, bir ülkenin araştırma sisteminin nasıl kurulduğunu göstermez.
 
-## Ölçüm sınırları
+## Ölçüm Sınırları
 
 Dünya Bankası'nın kendi notu, Ar-Ge verisinin ülkelerin ulusal araştırma anketlerine dayandığını belirtiyor. Notta, bu anketlerin dönemselliğinin, hangi kurumları ve sektörleri kapsadığının ve örnekleme ile tahmin yöntemlerinin ülkeden ülkeye farklılaşabildiği yazıyor. Yani iki ülkenin değeri tam olarak aynı yöntemle üretilmemiş olabilir; küçük farklar sıralamada büyük görünebilir.
 
@@ -98,7 +98,7 @@ Tam zamanlı eşdeğer olarak verilen araştırmacı sayısı, bir ülkede yarı
 
 Son olarak, bu yazıdaki hiçbir sıralama bir ülkenin araştırmasının niteliği hakkında yargı taşımaz. Nitelik, buradaki serilerin ölçmediği bir şeydir.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 - Dünya Bankası'nın Dünya Kalkınma Göstergeleri (WDI) veri tabanından iki seri aldık: GSYH'ye oranla Ar-Ge harcaması (kod GB.XPD.RSDV.GD.ZS) ve milyon kişi başına araştırmacı sayısı (kod SP.POP.SCIE.RD.P6). İki serinin de asıl kaynağı UNESCO İstatistik Enstitüsü.
 - Sıralamaları 2022 yılı için kurduk. Bölge toplamlarını, yani ülke olmayan kayıtları saymadık. Ülkeleri değerine göre büyükten küçüğe dizdik; sıra numaraları bizim sıralamamız ve tam listeleri dosya olarak sakladık.

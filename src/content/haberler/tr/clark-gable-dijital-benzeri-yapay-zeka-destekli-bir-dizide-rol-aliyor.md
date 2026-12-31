@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Clark Gable'ın dijital benzeri yapay zekâ destekli bir dizide rol alıyor"
+title: "Clark Gable'ın Dijital Benzeri Yapay Zekâ Destekli Bir Dizide Rol Alıyor"
 description: "Hollywood'un efsanevi oyuncusu Clark Gable, yapay zekâ teknolojisiyle oluşturulan 20 bölümlük bir mikro dizide yeniden ekranlara dönüyor."
 category: yapay-zeka
 date: 2026-12-17T13:50:50.334Z

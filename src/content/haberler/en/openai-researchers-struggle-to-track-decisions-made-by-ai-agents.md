@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI researchers struggle to track decisions made by AI agents"
+title: "OpenAI Researchers Struggle to Track Decisions Made by AI Agents"
 description: "OpenAI measured the ability of researchers to track and understand decisions made by AI agents, revealing critical risks in human oversight."
 category: yapay-zeka
 date: 2026-12-18T21:50:50.163Z

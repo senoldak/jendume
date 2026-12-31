@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IBM açık kaynaklı modelleriyle PDF belgelerini yapısal verilere dönüştürüyor"
+title: "IBM Açık Kaynaklı Modelleriyle PDF Belgelerini Yapısal Verilere Dönüştürüyor"
 description: "IBM, taranmış belgeleri ve PDF dosyalarını tablo, formül ve kod yapılarını koruyarak temiz verilere dönüştüren iki yeni açık kaynaklı yapay zekâ modeli yayınladı."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

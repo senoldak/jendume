@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba yeni Qwen4-Max yapay zekâ modelini tanıttı"
+title: "Alibaba Yeni Qwen4-Max Yapay Zekâ Modelini Tanıttı"
 description: "Alibaba, 2,4 trilyon parametreli yeni çok modüllü yapay zekâ modeli Qwen4-Max'i duyurdu. Model, kapalı ağırlıklarla ve düşen API fiyatlarıyla gelirken uzun görevlerde yüksek başarı vadediyor."
 category: yapay-zeka
 date: 2026-11-16T09:50:55.722Z

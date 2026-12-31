@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz sürecini 93,5 milyar dolar gelirle tamamladı"
+title: "Anthropic Halka Arz Sürecini 93,5 Milyar Dolar Gelirle Tamamladı"
 description: "Yapay zekâ şirketi Anthropic, halka arz sürecini toplamda 93,5 milyar dolar gelir elde ederek tamamladı. Şirket, özel yerleştirmelerle birlikte toplamda 119,5 milyar dolarlık bir kaynağa ulaştı."
 category: ekonomi
 date: 2026-11-20T15:51:01.496Z

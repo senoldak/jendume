@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI builds Performance Factory to maintain ChatGPT speed through automation"
+title: "OpenAI Builds Performance Factory to Maintain ChatGPT Speed Through Automation"
 description: "OpenAI has deployed an autonomous engineering system using Codex agents to detect and resolve performance regressions within ChatGPT infrastructure."
 category: yapay-zeka
 date: 2026-12-08T17:50:53.505Z

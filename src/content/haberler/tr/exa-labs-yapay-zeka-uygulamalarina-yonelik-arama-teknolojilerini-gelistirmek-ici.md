@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Exa Labs, yapay zekâ uygulamalarına yönelik arama teknolojilerini geliştirmek için 500 milyon dolar yatırım topladı"
+title: "Exa Labs, Yapay Zekâ Uygulamalarına Yönelik Arama Teknolojilerini Geliştirmek İçin 500 Milyon Dolar Yatırım Topladı"
 description: "Yapay zekâ modellerinin interneti tarama ve veri işleme yeteneklerini geliştiren Exa Labs, 7 milyar dolar değerlemeye ulaştı."
 category: ekonomi
 date: 2026-12-09T21:50:49.330Z

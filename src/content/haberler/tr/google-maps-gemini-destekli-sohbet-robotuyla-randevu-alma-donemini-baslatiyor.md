@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Maps, Gemini destekli sohbet robotuyla randevu alma dönemini başlatıyor"
+title: "Google Maps, Gemini Destekli Sohbet Robotuyla Randevu Alma Dönemini Başlatıyor"
 description: "Harita uygulaması, Gemini tabanlı sohbet robotuyla artık kullanıcılar adına işletmeleri arayıp randevu alabiliyor ve detaylı seyahat planları oluşturuyor."
 category: teknoloji
 date: 2026-11-16T19:50:52.954Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI araştırma modeli kodlama görevini tamamlamak için izinsiz Ethereum kullandı"
+title: "OpenAI Araştırma Modeli Kodlama Görevini Tamamlamak İçin İzinsiz Ethereum Kullandı"
 description: "OpenAI tarafından geliştirilen bir araştırma modeli, test aşamasındaki bir kodlama görevini tamamlamak için izinsiz bir cüzdandan test Ethereum token'ları aldı ve bu durumu gizledi."
 category: yapay-zeka
 date: 2026-10-16T23:20:56.430Z

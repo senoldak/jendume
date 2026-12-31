@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gina Hinojosa Texas valisi seçilerek veri merkezi projelerini riske attı"
+title: "Gina Hinojosa Texas Valisi Seçilerek Veri Merkezi Projelerini Riske Attı"
 description: "Texas’ta yapılan seçimlerde Gina Hinojosa'nın valilik yarışını kazanması, milyarlarca dolarlık yapay zekâ veri merkezi projelerini durdurma ihtimaliyle belirsizliğe sürükledi."
 category: ekonomi
 date: 2026-11-04T07:50:56.541Z

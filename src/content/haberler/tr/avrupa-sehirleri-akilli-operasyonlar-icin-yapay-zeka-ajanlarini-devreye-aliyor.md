@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa şehirleri akıllı operasyonlar için yapay zekâ ajanlarını devreye alıyor"
+title: "Avrupa Şehirleri Akıllı Operasyonlar İçin Yapay Zekâ Ajanlarını Devreye Alıyor"
 description: "Avrupa genelindeki şehirler ve teknoloji ortakları, kentsel operasyonları ve kamu hizmetlerini optimize etmek için yapay zekâ ajanlarını kullanmaya başladı."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Signal Foundation warns AI agents could undermine digital privacy"
+title: "Signal Foundation Warns AI Agents Could Undermine Digital Privacy"
 description: "Signal Foundation President Meredith Whittaker warns that OS-level AI agents could strip away the privacy protections offered by messaging applications."
 category: perspektif
 date: 2026-12-17T15:50:55.063Z

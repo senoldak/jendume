@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Modal Labs secures $750 million in funding at a $15.75 billion valuation"
+title: "Modal Labs Secures $750 Million in Funding at a $15.75 Billion Valuation"
 description: "AI infrastructure provider Modal Labs has raised $750 million in a Series D funding round led by Accel."
 category: ekonomi
 date: 2026-10-14T20:50:17.929Z

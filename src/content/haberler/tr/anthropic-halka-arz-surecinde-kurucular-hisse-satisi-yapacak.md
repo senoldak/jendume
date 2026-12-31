@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz sürecinde kurucular hisse satışı yapacak"
+title: "Anthropic Halka Arz Sürecinde Kurucular Hisse Satışı Yapacak"
 description: "Yapay zekâ şirketi Anthropic, halka arz yolunda ilerlerken yedi kurucusunun hisse satış planlarını açıkladı. Şirketin 1,4 trilyon dolarlık bir değerlemeye ulaşması bekleniyor."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

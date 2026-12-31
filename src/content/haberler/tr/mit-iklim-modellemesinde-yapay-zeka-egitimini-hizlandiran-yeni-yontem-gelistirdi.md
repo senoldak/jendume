@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT iklim modellemesinde yapay zekâ eğitimini hızlandıran yeni yöntem geliştirdi"
+title: "MIT İklim Modellemesinde Yapay Zekâ Eğitimini Hızlandıran Yeni Yöntem Geliştirdi"
 description: "MIT, ETH Zürih ve Imperial College London araştırmacıları, yapay zekâ iklim tahmin modellerini tek bir simülasyonla daha hızlı, ucuz ve güvenilir şekilde eğiten bir yöntem geliştirdi."
 category: bilim
 date: 2026-11-25T11:50:54.976Z

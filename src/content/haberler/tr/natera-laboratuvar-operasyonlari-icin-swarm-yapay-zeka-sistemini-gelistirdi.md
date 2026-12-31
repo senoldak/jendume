@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Natera laboratuvar operasyonları için SWARM yapay zekâ sistemini geliştirdi"
+title: "Natera Laboratuvar Operasyonları İçin SWARM Yapay Zekâ Sistemini Geliştirdi"
 description: "Natera, laboratuvar cihazlarının kesintisiz çalışmasını sağlamak ve destek taleplerini hızlandırmak amacıyla Amazon Bedrock AgentCore üzerinde SWARM adlı otonom yapay zekâ sistemini hayata geçirdi."
 category: teknoloji
 date: 2026-11-12T21:50:50.960Z

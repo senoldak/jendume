@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dyania Health utilizes Synapsis AI to analyze clinical data and improve patient care"
+title: "Dyania Health Utilizes Synapsis AI to Analyze Clinical Data and Improve Patient Care"
 description: "A new clinical reasoning engine processes decades of patient records in seconds, allowing medical teams to reduce administrative burdens and focus more on direct patient care."
 category: teknoloji
 date: 2026-11-13T13:50:53.011Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US House plans more legal staff to handle AI bill drafting"
+title: "US House Plans More Legal Staff to Handle AI Bill Drafting"
 description: "The US House of Representatives plans to hire more lawyers as artificial intelligence tools drive a surge in bill-drafting requests."
 category: dunya
 date: 2026-12-26T15:50:54.333Z

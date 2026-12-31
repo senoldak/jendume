@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Playtika cuts 15 percent of its workforce citing AI agents and tools"
+title: "Playtika Cuts 15 Percent of Its Workforce Citing AI Agents and Tools"
 description: "Israeli mobile games company Playtika announced it will cut about 15 percent of its workforce, pointing to the maturation of AI agents as a key factor."
 category: ekonomi
 date: 2026-12-02T19:50:58.025Z

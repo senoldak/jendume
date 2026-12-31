@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Haipeng Luo examines overconfidence issues in artificial intelligence models"
+title: "Haipeng Luo Examines Overconfidence Issues in Artificial Intelligence Models"
 description: "Training language models to favor human-preferred answers can increase their overconfidence and reduce reliability."
 category: perspektif
 date: 2026-12-10T21:50:56.718Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Patent avukatlığı araştırması yapay zekânın genç çalışanların beceri gelişimini engellediğini gösteriyor"
+title: "Patent Avukatlığı Araştırması Yapay Zekânın Genç Çalışanların Beceri Gelişimini Engellediğini Gösteriyor"
 description: "Google destekli yeni bir araştırma, yapay zekâ araçlarının patent avukatlarının günlük performansını artırdığını ancak genç çalışanlarda kalıcı beceri gelişimini zayıflatabildiğini ortaya koyuyor."
 category: perspektif
 date: 2026-10-24T15:50:58.846Z

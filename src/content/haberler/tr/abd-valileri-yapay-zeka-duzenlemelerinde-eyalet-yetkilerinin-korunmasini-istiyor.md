@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD valileri yapay zekâ düzenlemelerinde eyalet yetkilerinin korunmasını istiyor"
+title: "ABD Valileri Yapay Zekâ Düzenlemelerinde Eyalet Yetkilerinin Korunmasını İstiyor"
 description: "Ulusal Valiler Birliği, federal hükümetin ulusal riskleri yönetirken eyaletlerin vatandaşlarını koruma yetkisini saklı tutması gerektiğini savunan yeni ilkelerini açıkladı."
 category: dunya
 date: 2026-11-23T11:50:50.061Z

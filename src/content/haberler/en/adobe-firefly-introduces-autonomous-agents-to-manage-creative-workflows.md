@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Adobe Firefly introduces autonomous agents to manage creative workflows"
+title: "Adobe Firefly Introduces Autonomous Agents to Manage Creative Workflows"
 description: "At its MAX conference, Adobe unveiled new agentic capabilities for Firefly AI Assistant that can plan multi-step tasks and handle recurring background work."
 category: yapay-zeka
 date: 2026-11-10T15:50:54.454Z

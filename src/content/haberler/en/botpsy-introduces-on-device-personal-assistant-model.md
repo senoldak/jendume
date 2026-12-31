@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "BotPsy introduces on-device personal assistant model"
+title: "BotPsy Introduces On-Device Personal Assistant Model"
 description: "Tether AI Research has unveiled a new 0.8-billion-parameter agentic model designed to run locally on user devices without cloud dependency."
 category: yapay-zeka
 date: 2026-11-11T05:50:53.134Z

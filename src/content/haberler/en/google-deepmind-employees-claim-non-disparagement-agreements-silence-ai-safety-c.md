@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind employees claim non-disparagement agreements silence AI safety concerns"
+title: "Google DeepMind Employees Claim Non-Disparagement Agreements Silence AI Safety Concerns"
 description: "Google DeepMind employees report that restrictive non-disparagement agreements are preventing them from speaking publicly about potential risks and harms associated with AI development."
 category: perspektif
 date: 2026-11-05T15:50:54.353Z

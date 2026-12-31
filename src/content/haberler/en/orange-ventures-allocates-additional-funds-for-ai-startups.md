@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Orange Ventures allocates additional funds for AI startups"
+title: "Orange Ventures Allocates Additional Funds for AI Startups"
 description: "Orange is providing its corporate venture arm, Orange Ventures, with another €250m to invest in startups from 2027 to 2032."
 category: ekonomi
 date: 2026-11-20T03:50:53.631Z

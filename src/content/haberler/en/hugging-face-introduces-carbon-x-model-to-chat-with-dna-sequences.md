@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hugging Face introduces Carbon-X model to chat with DNA sequences"
+title: "Hugging Face Introduces Carbon-X Model to Chat with DNA Sequences"
 description: "Hugging Face has unveiled Carbon-X, a new artificial intelligence model that allows researchers to interact with DNA sequences using natural language."
 category: bilim
 date: 2026-10-23T07:51:01.084Z

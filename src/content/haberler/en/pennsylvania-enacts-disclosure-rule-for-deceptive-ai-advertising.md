@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pennsylvania enacts disclosure rule for deceptive AI advertising"
+title: "Pennsylvania Enacts Disclosure Rule for Deceptive AI Advertising"
 description: "A new law signed in Pennsylvania requires clear disclosures for AI-generated advertisements that create misleading impressions for consumers."
 category: dunya
 date: 2026-10-25T07:50:58.565Z

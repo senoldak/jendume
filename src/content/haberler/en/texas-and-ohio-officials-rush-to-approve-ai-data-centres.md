@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Texas and Ohio officials rush to approve AI data centres"
+title: "Texas and Ohio Officials Rush to Approve AI Data Centres"
 description: "Outgoing officials in states like Texas and Ohio are rapidly approving AI data centre projects just weeks before incoming governors attempt to freeze or regulate them."
 category: dunya
 date: 2026-12-26T19:51:15.289Z

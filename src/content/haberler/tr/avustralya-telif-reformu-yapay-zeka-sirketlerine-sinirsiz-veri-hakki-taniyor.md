@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya telif reformu yapay zekâ şirketlerine sınırsız veri hakkı tanıyor"
+title: "Avustralya Telif Reformu Yapay Zekâ Şirketlerine Sınırsız Veri Hakkı Tanıyor"
 description: "Avustralya hükümetinin büyük teknoloji yatırımlarını çekmek için planladığı telif reformları, yaratıcı sektörü ve telif haklarını tehlikeye atıyor."
 category: perspektif
 date: 2026-10-27T03:50:58.522Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nokia, Nvidia and T-Mobile test AI robots at stadium"
+title: "Nokia, Nvidia and T-Mobile Test AI Robots at Stadium"
 description: "Nokia, Nvidia and T-Mobile are running artificial intelligence software on cellular infrastructure at a Los Angeles venue in a joint pilot project."
 category: teknoloji
 date: 2026-12-01T17:51:05.276Z

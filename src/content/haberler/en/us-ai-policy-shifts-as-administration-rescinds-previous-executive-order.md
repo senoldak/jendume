@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US AI policy shifts as administration rescinds previous executive order"
+title: "US AI Policy Shifts as Administration Rescinds Previous Executive Order"
 description: "The new administration is changing its regulatory strategy by rescinding the previous executive order on artificial intelligence."
 category: dunya
 date: 2026-12-04T21:50:51.086Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Northeastern Üniversitesi araştırmacıları insan kararlarını taklit eden yapay zekâ modelleri geliştirdi"
+title: "Northeastern Üniversitesi Araştırmacıları İnsan Kararlarını Taklit Eden Yapay Zekâ Modelleri Geliştirdi"
 description: "Yapay zekâ modellerine insan davranışlarının eklenmesiyle tedarik zinciri ve kriz durumları daha doğru simüle edilebiliyor."
 category: bilim
 date: 2026-11-21T19:50:50.132Z

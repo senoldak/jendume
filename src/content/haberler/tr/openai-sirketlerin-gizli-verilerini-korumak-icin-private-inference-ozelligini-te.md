@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI şirketlerin gizli verilerini korumak için Private Inference özelliğini test ediyor"
+title: "OpenAI Şirketlerin Gizli Verilerini Korumak İçin Private Inference Özelliğini Test Ediyor"
 description: "OpenAI, işletmelerin yapay zekâ modellerini kullanırken veri gizliliğini korumasını sağlayacak Private Inference adlı yeni bir özelliği test etmeye başladı."
 category: teknoloji
 date: 2026-11-25T19:50:51.179Z

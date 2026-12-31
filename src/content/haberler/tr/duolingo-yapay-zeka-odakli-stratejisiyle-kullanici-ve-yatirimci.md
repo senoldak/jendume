@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Duolingo yapay zekâ odaklı stratejisiyle kullanıcı ve yatırımcı tepkisi çekiyor"
+title: "Duolingo Yapay Zekâ Odaklı Stratejisiyle Kullanıcı ve Yatırımcı Tepkisi Çekiyor"
 description: "Dil öğrenme platformu Duolingo, içerik üretiminde yapay zekâya ağırlık vermesi ve agresif gelir modelleri nedeniyle sadık kullanıcılarının ve yatırımcıların eleştirileriyle karşı karşıya."
 category: yapay-zeka
 date: 2026-12-18T13:50:58.078Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI third-quarter revenue surpasses 10 billion dollars"
+title: "OpenAI Third-Quarter Revenue Surpasses 10 Billion Dollars"
 description: "OpenAI achieved strong growth in the third quarter, surpassing 10 billion dollars in revenue for the first time."
 category: ekonomi
 date: 2026-11-12T05:50:52.587Z

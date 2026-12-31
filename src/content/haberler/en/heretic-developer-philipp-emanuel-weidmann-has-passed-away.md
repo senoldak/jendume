@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Heretic developer Philipp Emanuel Weidmann has passed away"
+title: "Heretic Developer Philipp Emanuel Weidmann Has Passed Away"
 description: "The creator of the Heretic tool, which removes restrictions from open-source AI models, has died at his home in India."
 category: perspektif
 date: 2026-12-01T09:51:04.218Z

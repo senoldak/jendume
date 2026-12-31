@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Entire launches new developer platform built for coding agents"
+title: "Entire Launches New Developer Platform Built for Coding Agents"
 description: "Created by former GitHub CEO Thomas Dohmke, Entire is a new developer platform designed to handle the fast pace of AI-generated code."
 category: teknoloji
 date: 2026-10-26T17:51:09.812Z

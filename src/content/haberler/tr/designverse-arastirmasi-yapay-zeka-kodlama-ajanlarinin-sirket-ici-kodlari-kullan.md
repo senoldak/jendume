@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DesignVerse araştırması yapay zekâ kodlama ajanlarının şirket içi kodları kullanma oranını inceledi"
+title: "DesignVerse Araştırması Yapay Zekâ Kodlama Ajanlarının Şirket İçi Kodları Kullanma Oranını İnceledi"
 description: "DesignVerse tarafından yayımlanan yeni bir rapor, şirket bağlamından yoksun kodlama ajanlarının kendi onaylı kodları yerine sıkça yeni bileşenler uydurduğunu ortaya koydu."
 category: teknoloji
 date: 2026-11-24T05:50:52.582Z

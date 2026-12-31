@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI partners with Hacktron to identify system vulnerabilities"
+title: "OpenAI Partners with Hacktron to Identify System Vulnerabilities"
 description: "OpenAI has entered a partnership with Hacktron to strengthen the security of its AI models and identify vulnerabilities in third-party service connections."
 category: teknoloji
 date: 2026-11-06T19:50:51.853Z

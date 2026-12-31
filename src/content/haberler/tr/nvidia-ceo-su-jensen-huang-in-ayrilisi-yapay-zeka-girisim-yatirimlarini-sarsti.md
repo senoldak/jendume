@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia CEO'su Jensen Huang'ın ayrılışı yapay zekâ girişim yatırımlarını sarstı"
+title: "Nvidia CEO'su Jensen Huang'ın Ayrılışı Yapay Zekâ Girişim Yatırımlarını Sarstı"
 description: "Nvidia'nın kurucu CEO'su Jensen Huang'ın 33 yılın ardından görevden ayrılması, yapay zekâ girişimleri için devasa bir fon boşluğu yaratabileceği endişelerini beraberinde getirdi."
 category: ekonomi
 date: 2026-11-14T03:50:52.888Z

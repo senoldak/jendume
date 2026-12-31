@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral AI gerçek zamanlı sesli asistanlar için Voxtral 3 model ailesini duyurdu"
+title: "Mistral AI Gerçek Zamanlı Sesli Asistanlar İçin Voxtral 3 Model Ailesini Duyurdu"
 description: "Mistral AI, gerçek zamanlı sesli asistan geliştirme süreçlerini kolaylaştıran Voxtral 3 model ailesini ve sesli ajan SDK'sını tanıttı."
 category: yapay-zeka
 date: 2026-10-20T17:50:55.962Z

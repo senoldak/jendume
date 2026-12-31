@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, yapay zekâ harcamaları artarken 60 bin çalışanına gönüllü ayrılma teklifi sundu"
+title: "Microsoft, Yapay Zekâ Harcamaları Artarken 60 Bin Çalışanına Gönüllü Ayrılma Teklifi Sundu"
 description: "Microsoft, küresel iş gücünün yaklaşık yüzde 27'sine denk gelen 60 bin çalışana finansal destek içeren gönüllü ayrılma teklifi sundu."
 category: ekonomi
 date: 2026-10-27T17:51:02.057Z

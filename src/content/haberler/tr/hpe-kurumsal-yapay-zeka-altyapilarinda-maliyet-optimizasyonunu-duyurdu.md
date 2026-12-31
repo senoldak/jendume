@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "HPE kurumsal yapay zekâ altyapılarında maliyet optimizasyonunu duyurdu"
+title: "HPE Kurumsal Yapay Zekâ Altyapılarında Maliyet Optimizasyonunu Duyurdu"
 description: "Kurumsal yapay zekâ kullanımında maliyetler ve verimlilik ele alınırken, etkin maliyet hesaplama yöntemleri ve özel yapay zekâ platformlarının avantajları öne çıkarılıyor."
 category: ekonomi
 date: 2026-10-20T15:50:57.745Z

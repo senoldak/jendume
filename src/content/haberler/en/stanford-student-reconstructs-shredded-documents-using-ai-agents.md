@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Stanford student reconstructs shredded documents using AI agents"
+title: "Stanford Student Reconstructs Shredded Documents Using AI Agents"
 description: "A Stanford student used OpenAI's GPT-6.3 Astra model to successfully reconstruct shredded documents that the FBI had previously struggled to piece together."
 category: teknoloji
 date: 2026-12-17T19:50:50.458Z

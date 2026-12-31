@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle otonom yapay zekâ ajanlarını kurumsal üretime taşımayı hedefliyor"
+title: "Oracle Otonom Yapay Zekâ Ajanlarını Kurumsal Üretime Taşımayı Hedefliyor"
 description: "Oracle, şirketlerin deneme aşamasında takılı kalan yapay zekâ ajanlarını güvenli ve kesintisiz bir şekilde gerçek iş süreçlerine dahil etmeleri için yeni altyapı çözümlerini duyurdu."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

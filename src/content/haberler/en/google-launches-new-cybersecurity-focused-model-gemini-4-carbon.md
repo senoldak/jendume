@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches new cybersecurity-focused model Gemini 4 Carbon"
+title: "Google Launches New Cybersecurity-Focused Model Gemini 4 Carbon"
 description: "Google has announced Gemini 4 Carbon, its most powerful model designed for coding, agentic tasks, and cybersecurity."
 category: yapay-zeka
 date: 2026-10-28T21:51:45.739Z

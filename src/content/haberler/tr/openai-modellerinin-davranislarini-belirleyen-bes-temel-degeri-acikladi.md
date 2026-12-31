@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modellerinin davranışlarını belirleyen beş temel değeri açıkladı"
+title: "OpenAI Modellerinin Davranışlarını Belirleyen Beş Temel Değeri Açıkladı"
 description: "Yapay zekâ devi OpenAI, modellerinin nasıl davranması gerektiğini tanımlayan kurallar bütününü güncelleyerek insan niyetine sadakati merkeze alan yeni bir yaklaşım benimsedi."
 category: perspektif
 date: 2026-10-29T19:51:47.673Z

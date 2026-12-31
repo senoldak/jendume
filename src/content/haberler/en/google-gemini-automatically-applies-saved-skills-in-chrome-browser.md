@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Gemini automatically applies saved skills in Chrome browser"
+title: "Google Gemini Automatically Applies Saved Skills in Chrome Browser"
 description: "Google updated its browser-based Gemini assistant with three new features. Users can now create skills via chat and have the browser automatically apply them based on context."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

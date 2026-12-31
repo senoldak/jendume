@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Neel Nanda resigns from Google DeepMind to warn against rapid AI development"
+title: "Neel Nanda Resigns from Google DeepMind to Warn Against Rapid AI Development"
 description: "Google DeepMind's interpretability lead Neel Nanda has resigned, warning that the pace of AI development is outpacing safety measures."
 category: perspektif
 date: 2026-12-18T19:51:19.476Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle yapay zekâ kodu yönetimi için APEXlang dilini duyurdu"
+title: "Oracle Yapay Zekâ Kodu Yönetimi İçin APEXlang Dilini Duyurdu"
 description: "Oracle, yapay zekâ tarafından üretilen kodların yönetilebilirliğini artırmak amacıyla APEXlang adlı yüksek soyutlamalı bir uygulama tanım dili tanıttı."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

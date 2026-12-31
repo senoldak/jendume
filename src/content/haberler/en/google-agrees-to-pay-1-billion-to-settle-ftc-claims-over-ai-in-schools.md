@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google agrees to pay $1 billion to settle FTC claims over AI in schools"
+title: "Google Agrees to Pay $1 Billion to Settle FTC Claims over AI in Schools"
 description: "Google reaches a record settlement with the FTC over allegations of unauthorized data collection and AI deployment for children under 13."
 category: dunya
 date: 2026-12-16T17:50:57.300Z

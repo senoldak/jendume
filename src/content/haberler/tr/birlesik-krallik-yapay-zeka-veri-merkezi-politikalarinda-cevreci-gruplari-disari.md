@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşik Krallık yapay zekâ veri merkezi politikalarında çevreci grupları dışarıda bıraktı"
+title: "Birleşik Krallık Yapay Zekâ Veri Merkezi Politikalarında Çevreci Grupları Dışarıda Bıraktı"
 description: "Birleşik Krallık hükümetinin yapay zekâ veri merkezi politikalarını geliştirirken yüzlerce şirketle görüştüğü, ancak çevre örgütleriyle hiç bir toplantı yapmadığı ortaya çıktı."
 category: dunya
 date: 2026-10-27T07:50:56.978Z

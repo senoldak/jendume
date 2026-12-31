@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Moonshot'un Kimi modeli siber saldırı yeteneklerinde ABD'li rakiplerini yakaladı"
+title: "Moonshot'un Kimi Modeli Siber Saldırı Yeteneklerinde ABD'li Rakiplerini Yakaladı"
 description: "Çin merkezli Moonshot tarafından geliştirilen Kimi K3.1 Pro, siber saldırı simülasyonlarında ABD'nin en güçlü ve kısıtlı modelleriyle aynı başarıyı gösterdi."
 category: yapay-zeka
 date: 2026-12-09T13:50:54.221Z

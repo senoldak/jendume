@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Celonis CEO'su Alexander Rinke Avrupa'nın yapay zekâ egemenliği için yerel şirketlerin önemini vurguladı"
+title: "Celonis CEO'su Alexander Rinke Avrupa'nın Yapay Zekâ Egemenliği İçin Yerel Şirketlerin Önemini Vurguladı"
 description: "Celonis'in kurucu ortağı Alexander Rinke, Avrupa'nın yapay zekâ ekonomisinden pay alabilmesi için kendi yerel teknoloji devlerini yaratması gerektiğini savunuyor."
 category: dunya
 date: 2026-11-13T19:50:51.882Z

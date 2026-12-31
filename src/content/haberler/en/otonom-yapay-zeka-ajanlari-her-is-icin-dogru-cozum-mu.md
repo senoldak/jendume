@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Are autonomous AI agents really right for every task?"
+title: "Are Autonomous AI Agents Really Right for Every Task?"
 description: "An in-depth look at the rapid rise of AI agents in the workplace, their inherent unpredictability, and the risks they bring."
 category: perspektif
 date: 2026-10-13T22:51:05.691Z

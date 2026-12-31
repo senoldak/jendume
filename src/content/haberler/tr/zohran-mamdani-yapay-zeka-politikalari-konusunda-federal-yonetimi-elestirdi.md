@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zohran Mamdani yapay zekâ politikaları konusunda federal yönetimi eleştirdi"
+title: "Zohran Mamdani Yapay Zekâ Politikaları Konusunda Federal Yönetimi Eleştirdi"
 description: "New York Belediye Başkanı Zohran Mamdani, federal hükümetin yapay zekâ düzenlemesindeki eksikliklerini eleştirerek şehirlerin kendi adımlarını atması gerektiğini belirtti."
 category: dunya
 date: 2026-10-20T03:50:55.572Z

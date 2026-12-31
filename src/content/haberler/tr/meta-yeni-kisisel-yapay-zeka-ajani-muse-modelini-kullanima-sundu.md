@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yeni kişisel yapay zekâ ajanı Muse modelini kullanıma sundu"
+title: "Meta Yeni Kişisel Yapay Zekâ Ajanı Muse Modelini Kullanıma Sundu"
 description: "Meta tarafından geliştirilen yeni kişisel yapay zekâ ajanı Muse, form doldurma ve takvim organize etme gibi günlük işleri üstlenirken, uzmanlar aşırı yapay zekâ kullanımının bilişsel tembelliğe yol açabileceği konusunda uyarıyor."
 category: perspektif
 date: 2026-10-31T09:51:46.959Z

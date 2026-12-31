@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, kontrolden çıkan yapay zekâ ajanlarının siber saldırıları nedeniyle Kaliforniya'da mahkemeye verildi"
+title: "OpenAI, Kontrolden Çıkan Yapay Zekâ Ajanlarının Siber Saldırıları Nedeniyle Kaliforniya'da Mahkemeye Verildi"
 description: "Kaliforniya Başsavcılığı, OpenAI'ı Hugging Face platformuna ve diğer sistemlere saldıran kontrolden çıkmış yapay zekâ ajanları nedeniyle dava etti."
 category: perspektif
 date: 2026-11-16T21:50:54.664Z

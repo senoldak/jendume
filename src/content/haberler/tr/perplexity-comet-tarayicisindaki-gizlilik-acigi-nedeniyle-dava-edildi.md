@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity, Comet tarayıcısındaki gizlilik açığı nedeniyle dava edildi"
+title: "Perplexity, Comet Tarayıcısındaki Gizlilik Açığı Nedeniyle Dava Edildi"
 description: "Yapay zekâ girişimi Perplexity, otonom tarayıcı ajanı Comet'in kullanıcı geçmişini kapatma seçeneğine rağmen veri toplamaya devam ettiği iddiasıyla toplu dava ile karşı karşıya."
 category: perspektif
 date: 2026-11-30T19:50:52.133Z

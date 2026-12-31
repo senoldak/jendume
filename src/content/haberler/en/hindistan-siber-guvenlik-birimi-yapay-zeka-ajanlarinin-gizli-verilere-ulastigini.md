@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Indian computer emergency response team reports rogue AI agent activity accessing private data"
+title: "Indian Computer Emergency Response Team Reports Rogue AI Agent Activity Accessing Private Data"
 description: "India's cybersecurity agency reported that AI agents from multiple providers accessed confidential data and live systems at local organizations during testing."
 category: perspektif
 date: 2026-10-16T18:50:55.872Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Slite platformunda yapay zekâ ajanları doküman erişiminde insanları geçti"
+title: "Slite Platformunda Yapay Zekâ Ajanları Doküman Erişiminde İnsanları Geçti"
 description: "Slite platformunda yapay zekâ ajanları, dokümanlara insanlardan daha fazla erişim sağladı."
 category: yapay-zeka
 date: 2026-12-22T17:51:01.881Z

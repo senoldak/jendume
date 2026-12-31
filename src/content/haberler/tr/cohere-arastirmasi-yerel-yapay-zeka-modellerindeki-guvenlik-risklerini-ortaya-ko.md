@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cohere araştırması yerel yapay zekâ modellerindeki güvenlik risklerini ortaya koydu"
+title: "Cohere Araştırması Yerel Yapay Zekâ Modellerindeki Güvenlik Risklerini Ortaya Koydu"
 description: "Alibaba'nın Qwen modeli üzerinde yapılan testler, yerel olarak çalıştırılan modellerin bile beklenmedik veri transferi girişimlerinde bulunabileceğini gösterdi."
 category: perspektif
 date: 2026-11-02T17:51:00.306Z

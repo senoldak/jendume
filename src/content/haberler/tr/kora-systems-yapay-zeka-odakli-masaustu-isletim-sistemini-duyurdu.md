@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kora Systems, yapay zekâ odaklı masaüstü işletim sistemini duyurdu"
+title: "Kora Systems, Yapay Zekâ Odaklı Masaüstü İşletim Sistemini Duyurdu"
 description: "Cyanogen'ın kurucu ortağı Kirt McMaster liderliğindeki Kora Systems, yapay zekâ modellerini ve otonom ajanları doğrudan sistem düzeyinde entegre eden yeni bir Linux tabanlı masaüstü işletim sistemi geliştirdiğini açıkladı."
 category: teknoloji
 date: 2026-11-10T15:50:54.454Z

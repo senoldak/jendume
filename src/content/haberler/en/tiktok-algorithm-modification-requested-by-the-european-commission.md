@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TikTok algorithm modification requested by the European Commission"
+title: "TikTok Algorithm Modification Requested by the European Commission"
 description: "The European Commission has requested changes to TikTok's recommendation system, citing risks to the mental health of minors and vulnerable users."
 category: dunya
 date: 2026-11-08T11:50:50.079Z

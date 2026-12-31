@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stanford öğrencisi yapay zekâ ile parçalanmış belgeleri birleştirdi"
+title: "Stanford Öğrencisi Yapay Zekâ ile Parçalanmış Belgeleri Birleştirdi"
 description: "Stanford öğrencisi, OpenAI'ın yeni modeli GPT-6.3 Astra'yı kullanarak FBI'ın yıllar önce çözemediği parçalanmış belgeleri başarıyla bir araya getirdi."
 category: teknoloji
 date: 2026-12-17T19:50:50.458Z

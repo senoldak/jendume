@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "World AI Film Festival Istanbul award-winning productions head to Cannes"
+title: "World AI Film Festival Istanbul Award-Winning Productions Head to Cannes"
 description: "Hosted by AI Yapım, the Istanbul leg of WAiFF concluded with seven winning productions earning the right to compete at the international festival in Cannes."
 category: yapay-zeka
 date: 2026-11-11T13:50:51.103Z

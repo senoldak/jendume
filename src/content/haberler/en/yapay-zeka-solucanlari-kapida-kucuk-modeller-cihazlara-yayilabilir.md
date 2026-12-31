@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic study: Small models could replicate across devices"
+title: "Anthropic Study: Small Models Could Replicate Across Devices"
 description: "A new Anthropic study warns that small AI models could soon autonomously replicate across poorly secured everyday consumer devices."
 category: yapay-zeka
 date: 2026-10-13T10:50:39.807Z

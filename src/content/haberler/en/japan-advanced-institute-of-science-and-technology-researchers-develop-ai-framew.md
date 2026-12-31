@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Japan Advanced Institute of Science and Technology researchers develop AI framework for smart contract bugs"
+title: "Japan Advanced Institute of Science and Technology Researchers Develop AI Framework for Smart Contract Bugs"
 description: "Researchers have designed a new artificial intelligence framework that detects and explains code flaws in smart contracts at the individual function level."
 category: bilim
 date: 2026-10-26T15:51:37.096Z

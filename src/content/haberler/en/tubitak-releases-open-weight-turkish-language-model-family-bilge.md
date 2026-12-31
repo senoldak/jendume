@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TUBITAK releases open-weight Turkish language model family BİLGE"
+title: "TUBITAK Releases Open-Weight Turkish Language Model Family BİLGE"
 description: "TUBITAK BİLGEM released BİLGE, an open-weight Turkish language model family optimized for local cultural context and data privacy."
 category: yapay-zeka
 date: 2026-12-11T09:51:02.943Z

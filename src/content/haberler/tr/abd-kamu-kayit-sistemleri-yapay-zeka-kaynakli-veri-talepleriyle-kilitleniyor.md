@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD kamu kayıt sistemleri yapay zekâ kaynaklı veri talepleriyle kilitleniyor"
+title: "ABD Kamu Kayıt Sistemleri Yapay Zekâ Kaynaklı Veri Talepleriyle Kilitleniyor"
 description: "Yapay zekâ girişimlerinin ve kullanıcıların otomatik kamu kayıt talepleri ABD genelinde yerel yönetimlerin iş yükünü artırıyor."
 category: teknoloji
 date: 2026-11-25T11:50:54.976Z

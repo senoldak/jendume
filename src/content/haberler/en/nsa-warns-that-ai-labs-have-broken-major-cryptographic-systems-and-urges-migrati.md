@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NSA warns that AI labs have broken major cryptographic systems and urges migration"
+title: "NSA Warns That AI Labs Have Broken Major Cryptographic Systems and Urges Migration"
 description: "The National Security Agency has issued an urgent warning urging organizations to accelerate their transition to post-quantum cryptography following key AI discoveries."
 category: teknoloji
 date: 2026-12-03T15:50:54.967Z

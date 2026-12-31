@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Quantum AI kuantum bilgisayarlarındaki hataları azaltıyor"
+title: "Google Quantum AI Kuantum Bilgisayarlarındaki Hataları Azaltıyor"
 description: "Araştırmacılar Willow kuantum bilgisayarı üzerinde hata düzeltme sürecini geliştirerek hataları 40 kat azalttı."
 category: bilim
 date: 2026-10-16T22:50:54.432Z

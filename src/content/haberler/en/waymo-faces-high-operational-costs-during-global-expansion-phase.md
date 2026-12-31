@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Waymo faces high operational costs during global expansion phase"
+title: "Waymo Faces High Operational Costs During Global Expansion Phase"
 description: "Alphabet's Waymo continues its global expansion while facing high operational losses and massive investments in autonomous driving technologies."
 category: ekonomi
 date: 2026-10-29T03:51:57.158Z

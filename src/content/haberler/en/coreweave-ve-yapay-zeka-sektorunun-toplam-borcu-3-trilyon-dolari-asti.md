@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave and the AI sector debt exceed 3 trillion dollars"
+title: "CoreWeave and the AI Sector Debt Exceed 3 Trillion Dollars"
 description: "AI infrastructure and data center investments have pushed total sector debt past 3 trillion dollars, raising financial concerns."
 category: ekonomi
 date: 2026-10-20T09:50:56.012Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Athletes featured in AI-generated gambling ads without permission"
+title: "Athletes Featured in AI-Generated Gambling Ads Without Permission"
 description: "The Australian Football League has told its betting partner Sportsbet to halt the unauthorized use of AI-generated player videos in social media content."
 category: perspektif
 date: 2026-10-13T20:51:04.486Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta launches Muse AI shopping assistant in the UK"
+title: "Meta Launches Muse AI Shopping Assistant in the UK"
 description: "Meta has introduced its AI shopping assistant Muse to the UK market, marking a significant shift in retail and consumer interaction."
 category: teknoloji
 date: 2026-11-27T07:51:00.118Z

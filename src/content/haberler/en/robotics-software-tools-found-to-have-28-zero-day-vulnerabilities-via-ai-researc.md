@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robotics software tools found to have 28 zero-day vulnerabilities via AI research"
+title: "Robotics Software Tools Found to Have 28 Zero-Day Vulnerabilities via AI Research"
 description: "Researchers identified 28 critical zero-day vulnerabilities in robotics software tools in under two days using AI-assisted methods."
 category: teknoloji
 date: 2026-11-16T13:50:53.047Z

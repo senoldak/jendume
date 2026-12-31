@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Solink, güvenlik kameralarını yapay zekâ ile iş zekasına dönüştürmek için 100 milyon doların üzerinde yatırım aldı"
+title: "Solink, Güvenlik Kameralarını Yapay Zekâ ile İş Zekasına Dönüştürmek İçin 100 Milyon Doların Üzerinde Yatırım Aldı"
 description: "Solink, mevcut güvenlik kameralarını gelişmiş görsel zekâ araçlarına dönüştüren platformunu büyütmek için büyük bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-10-29T13:51:56.560Z

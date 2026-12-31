@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Coyotec yapay zekâ radyo sunucusu ile dinleyici kitlesini önemli ölçüde büyüttü"
+title: "Coyotec Yapay Zekâ Radyo Sunucusu ile Dinleyici Kitlesini Önemli Ölçüde Büyüttü"
 description: "Los Angeles merkezli radyo istasyonu, İspanyolca yayın yapan yapay zekâ sunucusu Coyotec ile özellikle genç dinleyiciler arasında büyük bir kitle yakaladı."
 category: yapay-zeka
 date: 2026-10-26T09:51:01.440Z

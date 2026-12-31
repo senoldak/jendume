@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic AI model helps crack the Riemann hypothesis in math"
+title: "Anthropic AI Model Helps Crack the Riemann Hypothesis in Math"
 description: "The Riemann hypothesis, long considered mathematics' top unsolved problem, has been tackled with the help of an AI chatbot. This breakthrough has sparked excitement in the math community while fueling debates over AI's potential and limits in medicine."
 category: bilim
 date: 2026-11-30T19:50:52.133Z

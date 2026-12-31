@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Medya kuruluşları içeriklerini yapay zekâ ajanları için uyarlıyor"
+title: "Medya Kuruluşları İçeriklerini Yapay Zekâ Ajanları İçin Uyarlıyor"
 description: "Medya kuruluşları, haber tüketim alışkanlıklarının değişmesiyle birlikte içeriklerini insan okurların yanı sıra yapay zekâ ajanlarına göre de optimize etmeye başladı."
 category: teknoloji
 date: 2026-10-27T11:51:06.014Z

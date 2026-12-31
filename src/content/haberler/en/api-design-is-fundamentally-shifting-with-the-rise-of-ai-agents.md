@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "API design is fundamentally shifting with the rise of AI agents"
+title: "API Design Is Fundamentally Shifting with the Rise of AI Agents"
 description: "The rise of AI agents is reshaping the design principles and documentation processes of APIs, which have long been the backbone of software development."
 category: teknoloji
 date: 2026-12-04T09:50:53.730Z

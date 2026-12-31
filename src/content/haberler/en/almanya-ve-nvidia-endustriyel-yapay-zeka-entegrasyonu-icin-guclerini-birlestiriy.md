@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Germany and NVIDIA partner to accelerate industrial AI and advanced manufacturing"
+title: "Germany and NVIDIA Partner to Accelerate Industrial AI and Advanced Manufacturing"
 description: "Germany and NVIDIA signed a Joint Declaration of Intent to merge traditional engineering expertise with cutting-edge physical AI technologies."
 category: teknoloji
 date: 2026-10-19T19:50:59.833Z

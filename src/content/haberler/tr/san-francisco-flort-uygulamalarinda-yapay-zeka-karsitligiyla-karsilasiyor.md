@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "San Francisco flört uygulamalarında yapay zekâ karşıtlığıyla karşılaşıyor"
+title: "San Francisco Flört Uygulamalarında Yapay Zekâ Karşıtlığıyla Karşılaşıyor"
 description: "Yapay zekânın merkezi olarak bilinen San Francisco'da, flört uygulamalarında yapay zekâya karşı duyulan tepki ve hoşnutsuzluk artıyor."
 category: perspektif
 date: 2026-11-14T13:50:54.599Z

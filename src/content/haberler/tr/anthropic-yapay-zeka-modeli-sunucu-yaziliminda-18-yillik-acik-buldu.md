@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ modeli sunucu yazılımında 18 yıllık açık buldu"
+title: "Anthropic Yapay Zekâ Modeli Sunucu Yazılımında 18 Yıllık Açık Buldu"
 description: "Anthropic tarafından geliştirilen henüz yayımlanmamış bir yapay zekâ modeli, sunucu yazılımlarında 2008 yılından bu yana gizlenen kritik bir açığı tespit ederek yama hazırladı."
 category: teknoloji
 date: 2026-11-30T19:50:52.133Z

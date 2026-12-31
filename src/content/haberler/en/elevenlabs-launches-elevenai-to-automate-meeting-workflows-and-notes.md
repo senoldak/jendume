@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ElevenLabs launches ElevenAI to automate meeting workflows and notes"
+title: "ElevenLabs Launches ElevenAI to Automate Meeting Workflows and Notes"
 description: "Voice technology company ElevenLabs has introduced ElevenAI, a new platform that integrates meeting notes, voice dictation, and AI agents into a single workflow."
 category: yapay-zeka
 date: 2026-11-16T13:50:53.047Z

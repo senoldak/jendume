@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Verizon, yapay zekâ iş yükleri için Amazon Web Services ile 2 milyar dolarlık anlaşma imzaladı"
+title: "Verizon, Yapay Zekâ İş Yükleri İçin Amazon Web Services ile 2 Milyar Dolarlık Anlaşma İmzaladı"
 description: "Verizon, üretken ve otonom yapay zekâ iş yüklerini desteklemek amacıyla Amazon Web Services ile iki milyar doları aşan bir anlaşmaya imza attı."
 category: ekonomi
 date: 2026-10-26T13:51:04.362Z

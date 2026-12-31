@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Linus Torvalds begins using AI to develop Linux kernel code"
+title: "Linus Torvalds Begins Using AI to Develop Linux Kernel Code"
 description: "Linux creator Linus Torvalds has released his first patch series written with AI assistance to address memory cache bottlenecks."
 category: teknoloji
 date: 2026-10-17T09:50:58.218Z

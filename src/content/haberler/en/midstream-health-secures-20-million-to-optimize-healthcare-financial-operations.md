@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Midstream Health secures $20 million to optimize healthcare financial operations"
+title: "Midstream Health Secures $20 Million to Optimize Healthcare Financial Operations"
 description: "Midstream Health has raised $20 million in a Series A funding round to scale its AI-powered platform for healthcare financial operations."
 category: ekonomi
 date: 2026-10-30T13:51:58.733Z

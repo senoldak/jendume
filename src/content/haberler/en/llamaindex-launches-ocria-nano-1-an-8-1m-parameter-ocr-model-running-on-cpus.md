@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LlamaIndex launches OCRia-nano-1, an 8.1M-parameter OCR model running on CPUs"
+title: "LlamaIndex Launches OCRia-Nano-1, an 8.1M-Parameter OCR Model Running on CPUs"
 description: "LlamaIndex has released a lightweight optical character recognition model designed to process large document backlogs efficiently on standard CPUs without requiring a GPU."
 category: teknoloji
 date: 2026-11-29T05:50:48.451Z

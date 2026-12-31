@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zararlı yazılım analizi haftalardan saatlere indi"
+title: "Zararlı Yazılım Analizi Haftalardan Saatlere İndi"
 description: "SentinelOne, OpenAI teknolojilerini kullanarak karmaşık zararlı yazılımların tersine mühendislik analiz süresini haftalardan sadece saatlere düşürdü."
 category: teknoloji
 date: 2026-10-14T18:50:57.817Z

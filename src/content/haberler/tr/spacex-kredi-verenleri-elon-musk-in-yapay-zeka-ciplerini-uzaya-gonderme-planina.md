@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX kredi verenleri Elon Musk'ın yapay zekâ çiplerini uzaya gönderme planına karşı çıkıyor"
+title: "SpaceX Kredi Verenleri Elon Musk'ın Yapay Zekâ Çiplerini Uzaya Gönderme Planına Karşı Çıkıyor"
 description: "SpaceX'in 43 milyar dolarlık borç paketini finanse eden bankalar, Elon Musk'ın yapay zekâ çiplerini uzaya fırlatma fikrine karşı yasal engeller oluşturuyor."
 category: ekonomi
 date: 2026-11-21T17:50:54.453Z

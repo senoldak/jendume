@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Gemini 4 model source code stolen in cyberattack"
+title: "Google Gemini 4 Model Source Code Stolen in Cyberattack"
 description: "An attacker breached Google's test environment and stole source code for the Gemini 4 Hydrogen and Carbon models."
 category: teknoloji
 date: 2026-12-29T19:50:58.530Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic brings Claude chat tools to the desktop"
+title: "Anthropic Brings Claude Chat Tools to the Desktop"
 description: "Anthropic has begun beta testing a new feature that allows interactive tools created within Claude to run as standalone desktop applications on Mac and Windows."
 category: yapay-zeka
 date: 2026-11-27T15:50:49.872Z

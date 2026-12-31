@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Grand Theft Auto VI code ported to PC using AI coding agents"
+title: "Grand Theft Auto VI Code Ported to PC Using AI Coding Agents"
 description: "AI coding tools are dramatically accelerating the process of porting console games to PC, shaking up traditional business models in the gaming industry."
 category: teknoloji
 date: 2026-11-27T15:50:49.872Z

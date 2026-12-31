@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "FoodMarble secures funding to advance AI-driven gut health analysis"
+title: "FoodMarble Secures Funding to Advance AI-Driven Gut Health Analysis"
 description: "Digestive health startup FoodMarble has raised $8.9 million to expand its breath-testing technology and AI-powered personalized health platform."
 category: bilim
 date: 2026-12-01T15:51:08.780Z

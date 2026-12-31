@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sources cover different events · 26 October, closing"
+title: "Sources Cover Different Events · 26 October, Closing"
 description: "Puente Hills Mall is proposed for a data center conversion, while Nace AI launches Drex for Search to enhance AI agent document retrieval."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

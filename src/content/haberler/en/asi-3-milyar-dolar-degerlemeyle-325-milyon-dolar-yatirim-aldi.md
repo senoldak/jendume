@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ASI hits a $3bn valuation after raising $325 million in Series C"
+title: "ASI Hits a $3bn Valuation After Raising $325 Million in Series C"
 description: "Boston-based AI company ASI has closed a new funding round to expand its software for modeling air traffic and power grids."
 category: ekonomi
 date: 2026-10-20T21:50:54.756Z

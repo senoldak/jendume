@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sosyal medyada diyet takviyeleri satan sahte yapay zekâ avatarları üretiliyor"
+title: "Sosyal Medyada Diyet Takviyeleri Satan Sahte Yapay Zekâ Avatarları Üretiliyor"
 description: "Yazar yirmi dakikada yapay zekâ avatarları üreterek sosyal medyada diyet takviyesi satan sahte reklamlar hazırladı."
 category: perspektif
 date: 2026-12-05T13:50:52.746Z

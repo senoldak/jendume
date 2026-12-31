@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NORINCO yapay zekâ destekli otonom hedefleme yapan akıllı tüfeğini tanıttı"
+title: "NORINCO Yapay Zekâ Destekli Otonom Hedefleme Yapan Akıllı Tüfeğini Tanıttı"
 description: "Çinli savunma şirketi, yapay zekâ ve elektro-optik sensörler kullanarak hedefleri otomatik olarak tanımlayan ve kilitleyen yeni bir akıllı tüfek prototipi geliştirdi."
 category: teknoloji
 date: 2026-12-14T17:50:54.497Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Rogo bankacılık odaklı yapay zekâ araçları için 400 milyon dolar topladı"
+title: "Rogo Bankacılık Odaklı Yapay Zekâ Araçları İçin 400 Milyon Dolar Topladı"
 description: "Yatırım bankaları için yapay zekâ çözümleri geliştiren New York merkezli girişim Rogo, 3,75 milyar dolar değerlemeye ulaştı."
 category: ekonomi
 date: 2026-12-11T15:50:59.210Z

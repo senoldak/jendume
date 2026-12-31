@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPT-4o yanlış inançları değiştirmede etkili oldu"
+title: "GPT-4o Yanlış İnançları Değiştirmede Etkili Oldu"
 description: "Beş dakikalık bir yapay zekâ sohbeti katılımcıların neredeyse üçte birinin yanlış inanışlarından vazgeçmesini sağladı."
 category: bilim
 date: 2026-12-24T17:51:08.684Z

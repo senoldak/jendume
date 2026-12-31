@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SoftBank and Daiwa House test humanoid robots for construction tasks"
+title: "SoftBank and Daiwa House Test Humanoid Robots for Construction Tasks"
 description: "Humanoid robots and AI models are being developed to address labor shortages in Japan's construction sector."
 category: teknoloji
 date: 2026-12-22T15:51:06.328Z

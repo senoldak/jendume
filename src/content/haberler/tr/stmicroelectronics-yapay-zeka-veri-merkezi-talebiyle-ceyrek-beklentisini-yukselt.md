@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "STMicroelectronics yapay zekâ veri merkezi talebiyle çeyrek beklentisini yükseltti"
+title: "STMicroelectronics Yapay Zekâ Veri Merkezi Talebiyle Çeyrek Beklentisini Yükseltti"
 description: "Franco-Italian çip üreticisi STMicroelectronics, yapay zekâ veri merkezleri ve uydu üreticilerinin artan talebiyle dördüncü çeyrek gelir tahminini 4,15 milyar dolara çıkardı."
 category: ekonomi
 date: 2026-10-30T15:51:54.513Z

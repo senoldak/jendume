@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Senatosu, altyapıdaki yapay zekâ güvenlik açıklarının giderilmesini istiyor"
+title: "ABD Senatosu, Altyapıdaki Yapay Zekâ Güvenlik Açıklarının Giderilmesini İstiyor"
 description: "ABD'li senatörler, son dönemde yaşanan ulusal çaptaki teknoloji kesintilerinin ardından Beyaz Saray yapay zekâ yetkilisine mektup göndererek altyapı açıklarının kapatılmasını talep etti."
 category: dunya
 date: 2026-11-19T07:50:52.701Z

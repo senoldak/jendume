@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI araştırma projeleri için güvenlik dosyası zorunluluğu getirdi"
+title: "OpenAI Araştırma Projeleri İçin Güvenlik Dosyası Zorunluluğu Getirdi"
 description: "OpenAI, gelişmiş yapay zekâ modelleri üzerinde çalışan tüm araştırma projeleri için resmî olarak onaylanmış bir güvenlik dosyası zorunluluğu getirdiğini duyurdu."
 category: perspektif
 date: 2026-12-23T03:50:55.577Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Baidu yüzlerce sayfalık belgeleri işleyen Unlimited OCR 2 modelini çıkardı"
+title: "Baidu Yüzlerce Sayfalık Belgeleri İşleyen Unlimited OCR 2 Modelini Çıkardı"
 description: "Baidu, yüzlerce sayfalık kitap ve raporları tek istekte işleyebilen yeni açık kaynaklı görsel-dil modeli Unlimited OCR 2'yi MIT lisansıyla yayımladı."
 category: teknoloji
 date: 2026-10-27T07:50:56.978Z

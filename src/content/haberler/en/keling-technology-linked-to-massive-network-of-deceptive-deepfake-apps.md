@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "KeLing Technology linked to massive network of deceptive deepfake apps"
+title: "KeLing Technology Linked to Massive Network of Deceptive Deepfake Apps"
 description: "Researchers discover a network of over 400 apps disguised as everyday services on app stores that secretly generate sexually explicit AI deepfakes."
 category: perspektif
 date: 2026-11-02T11:50:57.538Z

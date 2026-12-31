@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uluslararası Sendikalar Konfederasyonu yapay zekâya karşı küresel düzenleme istedi"
+title: "Uluslararası Sendikalar Konfederasyonu Yapay Zekâya Karşı Küresel Düzenleme İstedi"
 description: "Dünya genelinde 200 milyon işçiyi temsil eden federasyon, yapay zekânın iş yerlerinde çalışan haklarına ve güvenliğine yönelik ciddi riskler oluşturduğu uyarısında bulundu."
 category: dunya
 date: 2026-12-08T15:50:58.437Z

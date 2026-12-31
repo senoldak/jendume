@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "New Mexico liderliğindeki eyaletler yapay zekâ şirketlerine dava açtı"
+title: "New Mexico Liderliğindeki Eyaletler Yapay Zekâ Şirketlerine Dava Açtı"
 description: "New Mexico, Rhode Island, Kentucky ve New Hampshire başsavcılıkları, önde gelen yapay zekâ laboratuvarlarını halk güvenliğini tehlikeye attıkları gerekçesiyle mahkemeye verdi."
 category: dunya
 date: 2026-12-16T21:50:56.795Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teknoloji liderleri yapay zekâ düzenlemeleri için Kongre'de ifade verecek"
+title: "Teknoloji Liderleri Yapay Zekâ Düzenlemeleri İçin Kongre'de İfade Verecek"
 description: "ABD Kongresi, yapay zekâ sektörünün önde gelen isimlerini düzenlemeleri görüşmek üzere Şubat ayında ifadeye çağırıyor."
 category: dunya
 date: 2026-12-29T17:50:57.454Z

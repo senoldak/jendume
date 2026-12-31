@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Foxconn chairman says new OpenAI tie-up is in the works"
+title: "Foxconn Chairman Says New OpenAI Tie-up Is in the Works"
 description: "Foxconn is working on a new partnership with OpenAI, according to the company's chairman Young Liu."
 category: ekonomi
 date: 2026-10-30T11:51:34.759Z

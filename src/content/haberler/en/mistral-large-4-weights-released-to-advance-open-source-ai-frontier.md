@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral Large 4 weights released to advance open-source AI frontier"
+title: "Mistral Large 4 Weights Released to Advance Open-Source AI Frontier"
 description: "French AI startup Mistral has released the weights for its 1-trillion-parameter model, Le Chonk, setting a new benchmark for open-weight coding and cybersecurity performance."
 category: yapay-zeka
 date: 2026-10-29T15:52:15.776Z

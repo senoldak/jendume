@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Automattic, WordPress için yapay zekâ tasarım aracı Miles'ı satın aldı"
+title: "Automattic, WordPress İçin Yapay Zekâ Tasarım Aracı Miles'ı Satın Aldı"
 description: "WordPress.com'un çatı şirketi Automattic, web sitesi tasarımı yapan yapay zekâ ajanı Miles'ı bünyesine kattığını duyurdu."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

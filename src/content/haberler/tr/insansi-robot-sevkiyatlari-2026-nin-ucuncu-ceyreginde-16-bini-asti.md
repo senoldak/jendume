@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İnsansı robot sevkiyatları 2026'nın üçüncü çeyreğinde 16 bini aştı"
+title: "İnsansı Robot Sevkiyatları 2026'nın Üçüncü Çeyreğinde 16 Bini Aştı"
 description: "İnsansı robotların kullanımı fabrika otomasyonundan ziyade, mağaza ve tema parkı gibi halka açık alanlarda hızla yaygınlaşıyor."
 category: teknoloji
 date: 2026-12-07T19:50:54.691Z

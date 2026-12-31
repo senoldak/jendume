@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPT-6 models advance coding in low-resource programming languages"
+title: "GPT-6 Models Advance Coding in Low-Resource Programming Languages"
 description: "New artificial intelligence models significantly improve coding and migration capabilities for critical legacy infrastructure languages like COBOL and Fortran."
 category: yapay-zeka
 date: 2026-10-20T03:50:55.572Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA introduces Nemotron-Labs-Sigma, a new approach to language model generation"
+title: "NVIDIA Introduces Nemotron-Labs-Sigma, a New Approach to Language Model Generation"
 description: "NVIDIA has released a family of 14 open-source language models that utilize \"continuous diffusion\" for text generation."
 category: yapay-zeka
 date: 2026-11-20T19:51:02.484Z

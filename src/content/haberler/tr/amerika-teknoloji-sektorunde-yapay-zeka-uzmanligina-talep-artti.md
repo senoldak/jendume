@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amerika teknoloji sektöründe yapay zekâ uzmanlığına talep arttı"
+title: "Amerika Teknoloji Sektöründe Yapay Zekâ Uzmanlığına Talep Arttı"
 description: "Amerika Birleşik Devletleri'ndeki teknoloji sektörü işe alımları, yapay zekâ ve makine öğrenimi uzmanlarına yönelik artan talebe bağlı olarak yüzde 17 oranında büyüdü."
 category: ekonomi
 date: 2026-10-21T09:50:57.022Z

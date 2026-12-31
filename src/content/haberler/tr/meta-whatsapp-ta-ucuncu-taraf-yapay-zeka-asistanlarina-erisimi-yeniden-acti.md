@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, WhatsApp'ta üçüncü taraf yapay zekâ asistanlarına erişimi yeniden açtı"
+title: "Meta, WhatsApp'ta Üçüncü Taraf Yapay Zekâ Asistanlarına Erişimi Yeniden Açtı"
 description: "Meta, Rekabet Kurumu'nun geçici tedbir kararı doğrultusunda üçüncü taraf yapay zekâ asistanlarının WhatsApp üzerinden hizmet vermesine yeniden izin verdi."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

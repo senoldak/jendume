@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Suno, Elvis Presley ve Eminem'in mirasçıları tarafından telif davasıyla karşı karşıya"
+title: "Suno, Elvis Presley ve Eminem'in Mirasçıları Tarafından Telif Davasıyla Karşı Karşıya"
 description: "Müzik üretim platformu Suno, Elvis Presley ve Eminem'in yayıncıları tarafından telif haklarını ihlal ettiği ve sanatçıların seslerini izinsiz kopyaladığı gerekçesiyle dava edildi."
 category: perspektif
 date: 2026-11-12T11:50:52.435Z

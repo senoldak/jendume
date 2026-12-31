@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New governance tools introduced for enterprise artificial intelligence agents"
+title: "New Governance Tools Introduced for Enterprise Artificial Intelligence Agents"
 description: "ServiceNow has announced AI Passport to securely govern autonomous AI agents and updated its EmployeeWorks platform to let workers build custom assistants without coding."
 category: teknoloji
 date: 2026-10-15T14:18:25.922Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Roblox launches AI-powered game creation tool in the US"
+title: "Roblox Launches AI-Powered Game Creation Tool in the US"
 description: "Roblox has expanded its Build feature to the US, allowing users to design games on mobile devices using simple natural language prompts."
 category: yapay-zeka
 date: 2026-12-09T09:50:52.279Z

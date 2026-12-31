@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NeuBird launches AI agent that joins outage calls and manages incident response"
+title: "NeuBird Launches AI Agent That Joins Outage Calls and Manages Incident Response"
 description: "AI startup NeuBird has released Incident Command, a tool that joins Zoom, Teams and Google Meet outage calls to investigate live system data and coordinate fixes under human supervision."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

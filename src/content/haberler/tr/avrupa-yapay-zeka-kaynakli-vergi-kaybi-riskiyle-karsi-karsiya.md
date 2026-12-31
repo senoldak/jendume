@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa yapay zekâ kaynaklı vergi kaybı riskiyle karşı karşıya"
+title: "Avrupa Yapay Zekâ Kaynaklı Vergi Kaybı Riskiyle Karşı Karşıya"
 description: "Uzmanlar, yapay zekânın iş gücünü otomatize etmesiyle Avrupa'nın gelir vergisi tabanının daralabileceği ve kamu bütçelerinin zorlanabileceği konusunda uyarıyor."
 category: ekonomi
 date: 2026-12-20T15:51:07.117Z

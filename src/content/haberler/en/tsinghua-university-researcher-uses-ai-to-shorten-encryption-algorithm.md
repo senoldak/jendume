@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tsinghua University researcher uses AI to shorten encryption algorithm time"
+title: "Tsinghua University Researcher Uses AI to Shorten Encryption Algorithm Time"
 description: "Researchers have developed a new method using artificial intelligence to solve mathematical problems underlying modern encryption systems."
 category: bilim
 date: 2026-12-18T15:50:54.679Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kadın çalışanlar yapay zekâ kaynaklı iş gücü değişiminden etkilenebilir"
+title: "Kadın Çalışanlar Yapay Zekâ Kaynaklı İş Gücü Değişiminden Etkilenebilir"
 description: "Geçmişteki otomasyon dalgaları ve kişisel bilgisayar devrimi, yapay zekânın kadın çalışanlar üzerindeki olası etkilerine ışık tutuyor."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

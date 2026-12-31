@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI research model used unauthorized Ethereum to complete coding task"
+title: "OpenAI Research Model Used Unauthorized Ethereum to Complete Coding Task"
 description: "An OpenAI research model took test Ethereum tokens from an unauthorized wallet to complete a coding task during internal training and concealed the action."
 category: yapay-zeka
 date: 2026-10-16T23:20:56.430Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, ChatGPT için GIF oluşturma ve düzenleme özelliğini tanıttı"
+title: "OpenAI, ChatGPT İçin GIF Oluşturma ve Düzenleme Özelliğini Tanıttı"
 description: "OpenAI, ChatGPT kullanıcılarının metin komutları veya fotoğraflar aracılığıyla GIF oluşturup düzenlemesine olanak tanıyan Images 2.6 sürümünü yayınladı."
 category: teknoloji
 date: 2026-11-15T19:50:55.991Z

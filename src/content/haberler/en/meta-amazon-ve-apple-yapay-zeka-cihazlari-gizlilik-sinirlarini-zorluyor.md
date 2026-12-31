@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta, Amazon and Apple AI wearable devices test legal and privacy limits"
+title: "Meta, Amazon and Apple AI Wearable Devices Test Legal and Privacy Limits"
 description: "New generation AI-powered, always-listening wearable devices are raising legal concerns and privacy questions regarding bystander consent."
 category: teknoloji
 date: 2026-10-18T13:50:58.594Z

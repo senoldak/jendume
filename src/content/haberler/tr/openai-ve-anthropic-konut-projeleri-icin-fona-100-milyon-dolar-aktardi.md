@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Anthropic konut projeleri için fona 100 milyon dolar aktardı"
+title: "OpenAI ve Anthropic Konut Projeleri İçin Fona 100 Milyon Dolar Aktardı"
 description: "OpenAI ve Anthropic, San Francisco'daki duran konut projelerini finanse etmek amacıyla kurulan fona 100'er milyon dolar taahhüt etti."
 category: ekonomi
 date: 2026-12-10T21:50:56.718Z

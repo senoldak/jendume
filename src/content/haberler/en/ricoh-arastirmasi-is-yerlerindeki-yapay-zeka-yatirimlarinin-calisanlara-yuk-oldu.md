@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ricoh research finds corporate AI investments create friction and extra work for staff"
+title: "Ricoh Research Finds Corporate AI Investments Create Friction and Extra Work for Staff"
 description: "While executives remain confident in workplace artificial intelligence, over half of employees say the tools add extra work and lower overall productivity."
 category: ekonomi
 date: 2026-10-22T13:51:02.891Z

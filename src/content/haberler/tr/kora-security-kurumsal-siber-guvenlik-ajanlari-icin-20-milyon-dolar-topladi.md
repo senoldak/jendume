@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kora Security kurumsal siber güvenlik ajanları için 20 milyon dolar topladı"
+title: "Kora Security Kurumsal Siber Güvenlik Ajanları İçin 20 Milyon Dolar Topladı"
 description: "Tel Aviv merkezli Kora Security, kurumsal güvenlik ekipleri için yapay zekâ ajanları geliştirmek amacıyla 20 milyon dolarlık tohum yatırımı aldı."
 category: ekonomi
 date: 2026-12-07T19:50:54.691Z

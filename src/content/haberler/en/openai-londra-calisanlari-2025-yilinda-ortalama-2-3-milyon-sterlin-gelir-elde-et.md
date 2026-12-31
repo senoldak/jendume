@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI London staff averaged £2.3m each in compensation during 2025"
+title: "OpenAI London Staff Averaged £2.3m Each in Compensation During 2025"
 description: "OpenAI employees in London received an average of about £2.3m each in salaries and shares throughout 2025."
 category: ekonomi
 date: 2026-10-17T17:50:57.078Z

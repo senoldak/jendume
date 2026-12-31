@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Grok Bot can now make phone calls on behalf of users"
+title: "Grok Bot Can Now Make Phone Calls on Behalf of Users"
 description: "Elon Musk announced that the Grok Bot AI assistant can now call people or businesses for users, make requests, and provide conversation summaries."
 category: teknoloji
 date: 2026-10-25T17:50:59.053Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin insansı robotlar için duygu kapatma düğmesi önerdi"
+title: "Çin İnsansı Robotlar İçin Duygu Kapatma Düğmesi Önerdi"
 description: "Çin, kullanıcıların robotlara duygusal bağımlılığını önlemek amacıyla yeni etik standartlar ve zorunlu 'duygu modu' kapatma düğmesi teklif etti."
 category: teknoloji
 date: 2026-12-03T15:50:54.967Z

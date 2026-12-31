@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hitachi ve Sakana AI altyapı sistemlerini korumak için iş birliği yapıyor"
+title: "Hitachi ve Sakana AI Altyapı Sistemlerini Korumak İçin İş Birliği Yapıyor"
 description: "Hitachi ve Sakana AI, demiryolları ve enerji şebekeleri gibi kritik altyapılardaki güvenlik açıklarını tespit edip onaracak bir yapay zekâ sistemi geliştiriyor."
 category: teknoloji
 date: 2026-12-11T19:50:55.961Z

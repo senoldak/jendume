@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Suno launches new tool to generate visuals and videos for music tracks"
+title: "Suno Launches New Tool to Generate Visuals and Videos for Music Tracks"
 description: "Suno has introduced \"Visuals,\" a tool that allows users to create 15-second videos and images that synchronize with their music."
 category: yapay-zeka
 date: 2026-11-18T07:51:00.288Z

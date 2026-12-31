@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları tarımda zararlı otlarla mücadele için üretken yapay zekâ geliştiriyor"
+title: "MIT Araştırmacıları Tarımda Zararlı Otlarla Mücadele İçin Üretken Yapay Zekâ Geliştiriyor"
 description: "Amerika Birleşik Devletleri'nde tarım ilaçlarına karşı direnç geliştiren yabani otlarla mücadele ve insan sağlığını korumak amacıyla üretken yapay zekâ modelleri tasarlanıyor."
 category: bilim
 date: 2026-11-10T05:50:51.528Z

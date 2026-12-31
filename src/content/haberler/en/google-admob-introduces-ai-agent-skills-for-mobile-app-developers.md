@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google AdMob introduces AI agent skills for mobile app developers"
+title: "Google AdMob Introduces AI Agent Skills for Mobile App Developers"
 description: "Google has launched new agent skills and a Gemini-powered assistant to help mobile app developers automate their advertising workflows."
 category: teknoloji
 date: 2026-11-16T19:13:24.746Z

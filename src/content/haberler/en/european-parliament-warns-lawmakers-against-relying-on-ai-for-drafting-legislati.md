@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European Parliament warns lawmakers against relying on AI for drafting legislation"
+title: "European Parliament Warns Lawmakers Against Relying on AI for Drafting Legislation"
 description: "European Parliament President Roberta Metsola has cautioned MEPs that AI cannot replace human judgment and debate in the legislative process."
 category: dunya
 date: 2026-11-05T11:50:53.328Z

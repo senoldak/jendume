@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nexos.ai verilerine göre çalışanların %59u onaysız araçlar kullanıyor"
+title: "Nexos.ai Verilerine Göre Çalışanların %59u Onaysız Araçlar Kullanıyor"
 description: "Nexos.ai tarafından yapılan araştırma, ABD'li çalışanların büyük çoğunluğunun iş yerinde onaylanmamış yapay zekâ araçlarını kullandığını ortaya koydu."
 category: ekonomi
 date: 2026-12-16T17:50:57.300Z

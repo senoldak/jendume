@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa Birliği yapay zekâ ve kuantum teknolojileri için 50 milyar euroluk fon kuruyor"
+title: "Avrupa Birliği Yapay Zekâ ve Kuantum Teknolojileri İçin 50 Milyar Euroluk Fon Kuruyor"
 description: "Avrupa Komisyonu, kıtadaki yapay zekâ ve kuantum şirketlerini desteklemek ve dışa bağımlılığı azaltmak amacıyla 50 milyar euroluk dev bir yatırım fonu oluşturmayı planlıyor."
 category: ekonomi
 date: 2026-11-25T09:51:01.441Z

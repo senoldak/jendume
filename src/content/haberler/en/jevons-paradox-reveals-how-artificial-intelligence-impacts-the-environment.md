@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Jevons Paradox reveals how artificial intelligence impacts the environment"
+title: "Jevons Paradox Reveals How Artificial Intelligence Impacts the Environment"
 description: "The efficiency brought by artificial intelligence in production may increase total resource consumption and environmental pollution due to the Jevons Paradox."
 category: perspektif
 date: 2026-11-26T19:50:52.846Z

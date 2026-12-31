@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Large language models pose real risks despite lacking superintelligence"
+title: "Large Language Models Pose Real Risks Despite Lacking Superintelligence"
 description: "Experts argue that the real danger in AI lies not in achieving human-like consciousness, but in the structural limitations and lack of oversight in current designs."
 category: perspektif
 date: 2026-11-09T11:50:51.003Z

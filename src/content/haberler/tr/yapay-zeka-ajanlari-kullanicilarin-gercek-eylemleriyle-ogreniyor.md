@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ ajanları kullanıcıların gerçek eylemleriyle öğreniyor"
+title: "Yapay Zekâ Ajanları Kullanıcıların Gerçek Eylemleriyle Öğreniyor"
 description: "CopilotKit, yapay zekâ ajanlarının kullanıcı etkileşimlerinden ve ürün içi eylemlerden sürekli öğrenmesini sağlayan CLiF platformunu erken erişime açtı."
 category: yapay-zeka
 date: 2026-10-15T16:51:04.644Z

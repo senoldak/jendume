@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudera, yapay zekâ projelerini deneme aşamasından üretime taşımayı hedefliyor"
+title: "Cloudera, Yapay Zekâ Projelerini Deneme Aşamasından Üretime Taşımayı Hedefliyor"
 description: "İşletmelerin yapay zekâ projelerini pilot aşamadan gerçek iş sonuçlarına dönüştürme çabası hız kazanıyor."
 category: ekonomi
 date: 2026-10-30T13:51:58.733Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pyramid-JiT görsel üretim modeli düşük maliyetle yüksek performans sunuyor"
+title: "Pyramid-JiT Görsel Üretim Modeli Düşük Maliyetle Yüksek Performans Sunuyor"
 description: "Linum tarafından geliştirilen Pyramid-JiT, 21 bin dolarlık bütçeyle görsel üretiminde yeni bir verimlilik standardı belirliyor."
 category: yapay-zeka
 date: 2026-11-13T11:50:51.330Z

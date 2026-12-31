@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TCL unveils 5G AI CPE X5 router at Network X"
+title: "TCL Unveils 5G AI CPE X5 Router at Network X"
 description: "TCL introduced its flagship 5G AI CPE X5 router at Network X 2026, bringing automated network optimization and self-troubleshooting to home users."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

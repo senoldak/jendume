@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kriptografi dünyası yapay zekâ kaynaklı şifreleme kırılma söylentileriyle çalkalanıyor"
+title: "Kriptografi Dünyası Yapay Zekâ Kaynaklı Şifreleme Kırılma Söylentileriyle Çalkalanıyor"
 description: "İnternet güvenliğinin temel taşı olan RSA şifrelemesinin, yapay zekâ modelleri tarafından çözülebileceğine dair iddialar teknoloji dünyasında büyük yankı uyandırdı."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

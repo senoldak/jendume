@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic bulut kapasitesi temin etmekte zorlanıyor"
+title: "Anthropic Bulut Kapasitesi Temin Etmekte Zorlanıyor"
 description: "Anthropic, AWS, Google ve Microsoft gibi sağlayıcılardan yeterli bulut kapasitesi almakta zorlanırken, devasa harcamaları ve mali verileri dikkat çekiyor."
 category: ekonomi
 date: 2026-10-20T21:50:54.756Z

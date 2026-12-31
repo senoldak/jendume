@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Personal AI agents are auditing bills and securing refunds"
+title: "Personal AI Agents Are Auditing Bills and Securing Refunds"
 description: "Personal AI agents are helping users review financial records, spot unused subscriptions, and successfully demand refunds."
 category: yapay-zeka
 date: 2026-11-30T19:50:52.133Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic bilimsel keşiflerde yapay zekânın rolünü öngörüyor"
+title: "Anthropic Bilimsel Keşiflerde Yapay Zekânın Rolünü Öngörüyor"
 description: "Anthropic baş bilim insanı Jared Kaplan, gelecekteki bilimsel keşiflerin neredeyse tamamında yapay zekânın aktif bir rol oynayacağını belirtiyor."
 category: bilim
 date: 2026-12-11T13:50:51.998Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Paysend CEO'su yapay zekâ araçlarına erişimi en iyi performans gösteren çalışanlarla sınırlandırıyor"
+title: "Paysend CEO'su Yapay Zekâ Araçlarına Erişimi En İyi Performans Gösteren Çalışanlarla Sınırlandırıyor"
 description: "Londra merkezli ödeme teknolojisi şirketi Paysend, yapay zekâ araçlarını her çalışana vermek yerine sadece en yüksek performans gösterenlere ve kanıtlanmış başarılara göre dağıtıyor."
 category: ekonomi
 date: 2026-10-17T05:50:56.104Z

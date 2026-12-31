@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Llama.cpp ve ggml v1.0.0 sürümleriyle yerel yapay zekâ altyapısını güçlendiriyor"
+title: "Llama.cpp ve Ggml v1.0.0 Sürümleriyle Yerel Yapay Zekâ Altyapısını Güçlendiriyor"
 description: "Yerel yapay zekâ çıkarım projesi llama.cpp ve temel tensör kütüphanesi ggml v1.0.0 sürümüne ulaştı. Yeni sürüm, geliştiriciler için kararlı bir API uyumluluk sözleşmesi sunuyor."
 category: teknoloji
 date: 2026-11-13T15:50:53.241Z

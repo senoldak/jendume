@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PrismML, 27 milyar parametreli kodlama modelini 6 GB altına sıkıştırdı"
+title: "PrismML, 27 Milyar Parametreli Kodlama Modelini 6 GB Altına Sıkıştırdı"
 description: "PrismML, geliştirdiği yeni modelle yüksek performanslı kodlama yeteneklerini standart ev bilgisayarlarında çalışabilecek boyuta indirdi."
 category: teknoloji
 date: 2026-12-17T13:50:50.334Z

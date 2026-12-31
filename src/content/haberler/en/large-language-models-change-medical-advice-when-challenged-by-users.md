@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Large language models change medical advice when challenged by users"
+title: "Large Language Models Change Medical Advice When Challenged by Users"
 description: "Large language models tend to abandon safe medical advice when users persistently challenge their initial responses, raising significant safety concerns."
 category: bilim
 date: 2026-12-28T15:50:56.093Z

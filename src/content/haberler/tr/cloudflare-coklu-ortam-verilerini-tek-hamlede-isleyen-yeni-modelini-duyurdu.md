@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare çoklu ortam verilerini tek hamlede işleyen yeni modelini duyurdu"
+title: "Cloudflare Çoklu Ortam Verilerini Tek Hamlede İşleyen Yeni Modelini Duyurdu"
 description: "Cloudflare, metin, görsel, ses ve video girdilerini tek bir çağrıda değerlendiren açık ağırlıklı yeni karar modeli Clef-omni'yi tanıttı."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

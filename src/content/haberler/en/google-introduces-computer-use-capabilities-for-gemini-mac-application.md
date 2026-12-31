@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google introduces computer use capabilities for Gemini Mac application"
+title: "Google Introduces Computer Use Capabilities for Gemini Mac Application"
 description: "Google deployed an updated Mac client for Gemini featuring the ability to work directly with other software on the user machine."
 category: teknoloji
 date: 2026-11-20T05:50:51.530Z

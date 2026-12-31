@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta hakkında WhatsApp yapay zekâ asistanları nedeniyle soruşturma başlatıldı"
+title: "Meta Hakkında WhatsApp Yapay Zekâ Asistanları Nedeniyle Soruşturma Başlatıldı"
 description: "İngiltere'nin rekabet otoritesi, WhatsApp'ta rakip yapay zekâ asistanlarının dışlandığı gerekçesiyle Meta hakkında soruşturma başlattı."
 category: dunya
 date: 2026-12-10T13:50:52.129Z

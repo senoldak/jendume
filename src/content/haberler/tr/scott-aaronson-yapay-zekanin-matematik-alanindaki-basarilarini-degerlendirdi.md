@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Scott Aaronson yapay zekânın matematik alanındaki başarılarını değerlendirdi"
+title: "Scott Aaronson Yapay Zekânın Matematik Alanındaki Başarılarını Değerlendirdi"
 description: "Eski OpenAI araştırmacısı Scott Aaronson, yapay zekânın matematiksel kanıtlar üretmesinin günlük hayatımız ve bilim için ne anlama geldiğini kaleme aldı."
 category: bilim
 date: 2026-11-26T19:50:52.846Z

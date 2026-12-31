@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Grok Voice 3.0 claims top spot in speech-to-speech AI benchmarks"
+title: "Grok Voice 3.0 Claims Top Spot in Speech-to-Speech AI Benchmarks"
 description: "SpaceXSI has released Grok Voice 3.0, a new speech-to-speech AI model that outperformed competitors from OpenAI and Google in independent benchmark testing."
 category: yapay-zeka
 date: 2026-10-14T22:51:09.586Z

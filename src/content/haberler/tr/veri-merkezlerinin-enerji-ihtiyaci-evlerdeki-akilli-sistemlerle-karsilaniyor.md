@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerinin enerji ihtiyacı evlerdeki akıllı sistemlerle karşılanıyor"
+title: "Veri Merkezlerinin Enerji İhtiyacı Evlerdeki Akıllı Sistemlerle Karşılanıyor"
 description: "Yapay zekâ modellerinin artan enerji talebi, evlerdeki akıllı cihazları birer sanal güç santraline dönüştüren yeni bir enerji çözümünü zorunlu kılıyor."
 category: ekonomi
 date: 2026-11-16T11:50:57.530Z

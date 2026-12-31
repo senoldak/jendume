@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı yapay zekâ modelleri yönlendirme mimarileriyle karşılaştırıldı"
+title: "Açık Kaynaklı Yapay Zekâ Modelleri Yönlendirme Mimarileriyle Karşılaştırıldı"
 description: "DeepSeek, Qwen, Mixtral, Llama 4 ve gpt-oss gibi açık kaynaklı MoE modellerinin yönlendirme mekanizmaları incelendi."
 category: teknoloji
 date: 2026-11-08T11:50:50.079Z

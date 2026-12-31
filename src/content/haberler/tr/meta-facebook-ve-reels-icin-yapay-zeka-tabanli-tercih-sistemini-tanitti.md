@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, Facebook ve Reels için yapay zekâ tabanlı tercih sistemini tanıttı"
+title: "Meta, Facebook ve Reels İçin Yapay Zekâ Tabanlı Tercih Sistemini Tanıttı"
 description: "Meta, kullanıcıların akışlarını ve Reels içeriklerini düz metin tercihleriyle yönetmesini sağlayan Your Algorithm sisteminin mühendislik detaylarını paylaştı."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

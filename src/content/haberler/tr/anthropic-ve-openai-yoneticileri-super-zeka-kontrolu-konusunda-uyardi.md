@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic ve OpenAI yöneticileri süper zekâ kontrolü konusunda uyardı"
+title: "Anthropic ve OpenAI Yöneticileri Süper Zekâ Kontrolü Konusunda Uyardı"
 description: "OpenAI ve Anthropic liderlerinin süper zekâ risklerine karşı yaptığı uyarılar, mali baskılar ve güvenlik ikilemlerini gözler önüne seriyor."
 category: perspektif
 date: 2026-12-01T19:50:59.932Z

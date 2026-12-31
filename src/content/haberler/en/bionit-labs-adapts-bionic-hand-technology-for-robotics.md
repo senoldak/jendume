@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "BionIT Labs adapts bionic hand technology for robotics"
+title: "BionIT Labs Adapts Bionic Hand Technology for Robotics"
 description: "Italian startup BionIT Labs has raised €6.7 million to adapt its prosthetic technology for humanoid robots."
 category: teknoloji
 date: 2026-12-23T13:50:58.790Z

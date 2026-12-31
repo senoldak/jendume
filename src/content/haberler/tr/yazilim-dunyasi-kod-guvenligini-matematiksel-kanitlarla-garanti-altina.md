@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yazılım dünyası kod güvenliğini matematiksel kanıtlarla garanti altına alıyor"
+title: "Yazılım Dünyası Kod Güvenliğini Matematiksel Kanıtlarla Garanti Altına Alıyor"
 description: "Yapay zekâ modelleri, yazılım kodlarının doğruluğunu ve güvenliğini matematiksel olarak kanıtlayan biçimsel doğrulama sürecini hızlandırıyor."
 category: yapay-zeka
 date: 2026-12-16T17:50:57.300Z

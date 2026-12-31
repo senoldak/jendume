@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reddit shares decline following Google artificial intelligence summaries"
+title: "Reddit Shares Decline Following Google Artificial Intelligence Summaries"
 description: "Reddit shares dropped significantly as Google's artificial intelligence search summaries reduced web traffic to the platform."
 category: ekonomi
 date: 2026-11-01T19:51:02.737Z

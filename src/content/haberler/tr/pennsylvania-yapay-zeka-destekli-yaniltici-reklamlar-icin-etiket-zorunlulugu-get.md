@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pennsylvania yapay zekâ destekli yanıltıcı reklamlar için etiket zorunluluğu getirdi"
+title: "Pennsylvania Yapay Zekâ Destekli Yanıltıcı Reklamlar İçin Etiket Zorunluluğu Getirdi"
 description: "Pennsylvania eyaletinde, yapay zekâ ile üretilmiş veya değiştirilmiş içerik barındıran yanıltıcı reklamlar için etiket zorunluluğu getiren yasa onaylandı."
 category: dunya
 date: 2026-10-26T17:51:09.812Z

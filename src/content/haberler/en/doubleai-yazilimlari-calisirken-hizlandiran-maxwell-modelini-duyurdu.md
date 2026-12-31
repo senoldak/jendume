@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "doubleAI launches Maxwell to speed up running software"
+title: "doubleAI Launches Maxwell to Speed Up Running Software"
 description: "Amnon Shashua's startup doubleAI has introduced Maxwell, a new AI model that optimizes machine code while software runs without altering the original source code."
 category: teknoloji
 date: 2026-10-19T15:51:16.207Z

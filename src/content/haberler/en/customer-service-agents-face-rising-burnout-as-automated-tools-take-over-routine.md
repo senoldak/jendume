@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Customer service agents face rising burnout as automated tools take over routine tasks"
+title: "Customer Service Agents Face Rising Burnout as Automated Tools Take Over Routine Tasks"
 description: "While AI promises to reduce administrative burdens in contact centers, human agents are increasingly left to handle only the most stressful and complex calls."
 category: ekonomi
 date: 2026-10-24T05:51:05.193Z

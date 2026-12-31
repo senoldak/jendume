@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Flock employees resign over police misuse of AI surveillance tech"
+title: "Flock Employees Resign over Police Misuse of AI Surveillance Tech"
 description: "Employees at AI-powered license plate reader company Flock are resigning due to widespread police abuse of their surveillance technology and growing ethical concerns."
 category: perspektif
 date: 2026-12-27T11:50:56.597Z

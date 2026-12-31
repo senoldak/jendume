@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia expands AI investments in Germany by backing four new startups"
+title: "Nvidia Expands AI Investments in Germany by Backing Four New Startups"
 description: "Nvidia announced new investments in four German startups at a Berlin summit, while the German chancellor urged businesses to embrace artificial intelligence."
 category: ekonomi
 date: 2026-10-20T03:50:55.572Z

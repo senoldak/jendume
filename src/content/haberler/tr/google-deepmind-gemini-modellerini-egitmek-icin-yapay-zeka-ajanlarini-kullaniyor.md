@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind, Gemini modellerini eğitmek için yapay zekâ ajanlarını kullanıyor"
+title: "Google DeepMind, Gemini Modellerini Eğitmek İçin Yapay Zekâ Ajanlarını Kullanıyor"
 description: "Google DeepMind, yeni nesil Gemini modellerinin geliştirilme sürecinde deneyleri yönetmeleri için yapay zekâ ajanlarına yetki veriyor."
 category: yapay-zeka
 date: 2026-11-25T13:50:54.850Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia and AMD to invest 4 billion dollars in Meta for AI infrastructure"
+title: "Nvidia and AMD to Invest 4 Billion Dollars in Meta for AI Infrastructure"
 description: "Nvidia and AMD are partnering with Meta to invest a total of 4 billion dollars in stock purchases and expand AI infrastructure cooperation."
 category: ekonomi
 date: 2026-10-28T07:51:31.580Z

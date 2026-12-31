@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz dosyasında varoluşsal risklere dikkat çekti"
+title: "Anthropic Halka Arz Dosyasında Varoluşsal Risklere Dikkat Çekti"
 description: "Anthropic şirketinin S-1 halka arz izahnamesi, yapay zekânın geleceğine dair çarpıcı riskleri ve şirketin rekabet baskılarını gözler önüne seriyor."
 category: perspektif
 date: 2026-10-26T17:51:09.812Z

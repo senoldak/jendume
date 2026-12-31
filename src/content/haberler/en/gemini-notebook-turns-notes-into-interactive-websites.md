@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini Notebook turns notes into interactive websites"
+title: "Gemini Notebook Turns Notes into Interactive Websites"
 description: "Google has added a new feature to Gemini Notebook that allows users to instantly turn their notes and documents into interactive websites."
 category: teknoloji
 date: 2026-11-17T11:51:04.290Z

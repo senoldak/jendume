@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Morgan Stanley ve JPMorgan, yapay zekâ ajanlarına karşı güvenlik önlemlerini artırıyor"
+title: "Morgan Stanley ve JPMorgan, Yapay Zekâ Ajanlarına Karşı Güvenlik Önlemlerini Artırıyor"
 description: "ABD'nin dev bankaları, müşteri hesaplarına bağlanan otonom yapay zekâ ajanlarının güvenlik riskleri yaratabileceği endişesiyle kısıtlamalara gidiyor."
 category: ekonomi
 date: 2026-10-22T21:50:57.813Z

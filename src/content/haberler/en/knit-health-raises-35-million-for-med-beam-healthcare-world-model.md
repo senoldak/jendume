@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Knit Health raises $35 million for Med-BEAM healthcare world model"
+title: "Knit Health Raises $35 Million for Med-BEAM Healthcare World Model"
 description: "Knit Health secured new funding to deploy Med-BEAM, an AI model designed to predict patient care needs by learning from billions of clinical decisions."
 category: bilim
 date: 2026-11-16T18:50:58.163Z

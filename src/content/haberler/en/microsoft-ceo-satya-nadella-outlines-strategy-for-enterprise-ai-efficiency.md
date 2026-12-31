@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft CEO Satya Nadella outlines strategy for enterprise AI efficiency"
+title: "Microsoft CEO Satya Nadella Outlines Strategy for Enterprise AI Efficiency"
 description: "Satya Nadella argues that companies should prioritize cost-effective AI solutions tailored to specific tasks rather than defaulting to the most powerful models."
 category: ekonomi
 date: 2026-12-06T17:50:54.522Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workplace AI adoption transforms roles rather than replacing jobs"
+title: "Workplace AI Adoption Transforms Roles Rather than Replacing Jobs"
 description: "The impact of AI in 2026 resulted in a fundamental shift in how work is performed rather than the predicted mass job losses."
 category: perspektif
 date: 2026-12-22T15:51:06.328Z

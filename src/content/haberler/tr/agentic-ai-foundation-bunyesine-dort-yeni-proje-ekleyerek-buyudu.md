@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Agentic AI Foundation bünyesine dört yeni proje ekleyerek büyüdü"
+title: "Agentic AI Foundation Bünyesine Dört Yeni Proje Ekleyerek Büyüdü"
 description: "San Jose'deki AGNTCon + MCPCon etkinliğinde Agentic AI Foundation bünyesine dört yeni proje katılırken, yapay zekâ ajanları ve güvenlik standartları ele alındı."
 category: yapay-zeka
 date: 2026-10-27T03:50:58.522Z

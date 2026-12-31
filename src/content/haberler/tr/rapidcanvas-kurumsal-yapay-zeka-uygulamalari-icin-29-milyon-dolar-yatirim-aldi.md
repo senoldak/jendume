@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "RapidCanvas kurumsal yapay zekâ uygulamaları için 29 milyon dolar yatırım aldı"
+title: "RapidCanvas Kurumsal Yapay Zekâ Uygulamaları İçin 29 Milyon Dolar Yatırım Aldı"
 description: "Şirketler için yapay zekâ tabanlı iş uygulamaları geliştiren RapidCanvas, B serisi yatırım turunda 29 milyon dolar topladı."
 category: ekonomi
 date: 2026-10-16T23:20:56.430Z

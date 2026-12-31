@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Neuralink beyin sinyalleriyle üretilen konuşmayı telefon aramalarına taşıdı"
+title: "Neuralink Beyin Sinyalleriyle Üretilen Konuşmayı Telefon Aramalarına Taşıdı"
 description: "Neuralink, beyin bilgisayar arayüzü teknolojisini geliştirerek düşünceyle üretilen konuşmayı doğrudan iPhone aramalarına aktaran yeni bir prototip denedi."
 category: teknoloji
 date: 2026-10-30T09:51:59.673Z

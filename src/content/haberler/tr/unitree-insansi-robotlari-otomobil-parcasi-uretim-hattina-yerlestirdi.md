@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Unitree insansı robotları otomobil parçası üretim hattına yerleştirdi"
+title: "Unitree İnsansı Robotları Otomobil Parçası Üretim Hattına Yerleştirdi"
 description: "Unitree Robotics, G1-D model çift kollu insansı robotlarının bir otomobil koltuğu üreticisinin fabrikasında ön denemelerden geçtiğini duyurdu."
 category: teknoloji
 date: 2026-12-25T03:50:54.083Z

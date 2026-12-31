@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Shield deploys GPT-6 Astra agents to automate legacy IT support tasks"
+title: "Shield Deploys GPT-6 Astra Agents to Automate Legacy IT Support Tasks"
 description: "Shield has integrated OpenAI's GPT-6 Astra into its Forge platform, enabling AI agents to navigate legacy portals and complete IT support tasks autonomously."
 category: teknoloji
 date: 2026-11-14T03:50:52.888Z

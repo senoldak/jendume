@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Suno updates its music generation model to improve audio fidelity"
+title: "Suno Updates Its Music Generation Model to Improve Audio Fidelity"
 description: "Suno releases its v6.1 model, addressing audio quality issues and introducing new features for better melodic variety and stem separation."
 category: yapay-zeka
 date: 2026-12-14T17:50:54.497Z

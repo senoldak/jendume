@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT is directing frustrated users to journalists for technical support"
+title: "ChatGPT Is Directing Frustrated Users to Journalists for Technical Support"
 description: "AI chatbots are increasingly suggesting that users struggling with technical issues contact newsrooms, leading to a flood of AI-generated requests."
 category: perspektif
 date: 2026-10-27T09:50:59.615Z

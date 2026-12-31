@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Lumbra, yüksek güvenlikli yapay zekâ ajanları geliştirmek için 25 milyon dolar yatırım aldı"
+title: "Lumbra, Yüksek Güvenlikli Yapay Zekâ Ajanları Geliştirmek İçin 25 Milyon Dolar Yatırım Aldı"
 description: "Lumbra, istihbarat ve ulusal güvenlik gibi kritik alanlarda otonom ajanların güvenli çalışmasını sağlayan platformu için yatırım topladı."
 category: teknoloji
 date: 2026-11-10T15:50:54.454Z

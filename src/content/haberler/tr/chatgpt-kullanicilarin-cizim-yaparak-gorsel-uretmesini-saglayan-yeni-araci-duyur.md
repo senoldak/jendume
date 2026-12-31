@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT kullanıcıların çizim yaparak görsel üretmesini sağlayan yeni aracı duyurdu"
+title: "ChatGPT Kullanıcıların Çizim Yaparak Görsel Üretmesini Sağlayan Yeni Aracı Duyurdu"
 description: "ChatGPT, kullanıcıların karmaşık metin komutları yerine kaba taslaklar çizerek tam olarak istedikleri görseli üretmelerine olanak tanıyan Sketch aracını kullanıma sundu."
 category: yapay-zeka
 date: 2026-10-17T09:50:58.218Z

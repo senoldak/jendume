@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT profesörü Paris Smaragdis makinelerin duymasını ve anlamasını sağlayan yapay zekâ sistemleri geliştiriyor"
+title: "MIT Profesörü Paris Smaragdis Makinelerin Duymasını ve Anlamasını Sağlayan Yapay Zekâ Sistemleri Geliştiriyor"
 description: "MIT profesörü Paris Smaragdis, yapay zekâ ve makine öğrenmesi kullanarak makinelerin insanlardan bile daha iyi sesleri duyup anlamasını sağlayan teknolojiler geliştiriyor."
 category: bilim
 date: 2026-10-28T05:51:31.027Z

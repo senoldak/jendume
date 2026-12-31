@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gallup and Boston Childrens Hospital study shows 33 percent of Gen Z rely on AI for friendship"
+title: "Gallup and Boston Childrens Hospital Study Shows 33 Percent of Gen Z Rely on AI for Friendship"
 description: "A new research report reveals that more than a third of Gen Z young people rely on artificial intelligence for companionship."
 category: perspektif
 date: 2026-11-18T05:50:49.522Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OmniHuman 2.0 launched to generate videos up to five minutes from a single image"
+title: "OmniHuman 2.0 Launched to Generate Videos up to Five Minutes from a Single Image"
 description: "ByteDance has released OmniHuman 2.0, an AI-powered video generation model that creates realistic digital character videos up to five minutes long from a single image and audio clip."
 category: yapay-zeka
 date: 2026-10-15T14:51:08.933Z

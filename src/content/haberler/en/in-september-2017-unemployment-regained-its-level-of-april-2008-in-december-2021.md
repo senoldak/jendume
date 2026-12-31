@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "issizlik-iki-toparlanma"
 uretim: yazi-isleri
-title: "In September 2017, unemployment regained its level of April 2008; in December 2021, its level of February 2020"
+title: "In September 2017, Unemployment Regained Its Level of April 2008; in December 2021, Its Level of February 2020"
 description: "The unemployment rate rose 2.9 points in the first episode and stayed high for years after the peak; in the second it rose 3.6 points and fell below its starting level within two years."
 category: ekonomi
 why_matters: "The same aggregate rate returned to its old level at very different speeds after two separate shocks. That is the reason to look not only at how high unemployment peaks but at the path after the peak."
@@ -24,7 +24,7 @@ In the first episode the rate took twenty-one months to reach its peak and came 
 
 Both lines in the chart start from the peak. Two years after the peak the first line is at 8.0% and the second at 5.0%. Five years after it, the first is at 7.1% and the second at 4.9%.
 
-## How did we set up the comparison?
+## How Did We Set Up the Comparison?
 
 To compare two episodes, three things had to be decided: where to start, what the peak is, and what the old level means.
 
@@ -34,7 +34,7 @@ We took the starting level, not the height of the peak, as the yardstick because
 
 To define the return to the old level, we looked for the first month after the peak in which the rate was equal to or lower than the reference value. Rates were compared at one decimal. In the first episode that month is September 2017; in August 2017 the rate was 5.9%. In the second it is December 2021; in November 2021 the rate was 5.5%.
 
-## First episode: a short climb, a long decline
+## First Episode: A Short Climb, a Long Decline
 
 Between April 2008 and January 2010 the rate went from 5.8% to 8.7%. The climb took twenty-one months and totalled 2.9 points.
 
@@ -49,7 +49,7 @@ By January 2014 the rate had fallen to 7.7%, and by January 2015 to 7.1%. So eve
 
 Columns are tallest at the peak and shrink slowly after it. In January 2013 the column is taller than the one before: the fall is interrupted there. The countries inside the aggregate may have moved at different times; below we look inside the aggregate.
 
-## Second episode: a jump in two months, a return in twenty
+## Second Episode: A Jump in Two Months, a Return in Twenty
 
 Start with February 2020: the OECD-wide rate was 5.3%. In April 2020 it was 8.9%. The rise is 3.6 points and took only two months. The first episode's rise of 2.9 points had taken twenty-one months.
 
@@ -64,7 +64,7 @@ As of August 2026 the rate is 5.0%, which is 0.3 points below the 5.3% of Februa
 ![Bar chart: Some countries stand above their level of February 2020 in August 2026, and some below: Difference: OECD-wide: −0.3, United States: 0.6, Canada: 0.6, Japan: 0.1, France: 0.3, Korea: −0.7, Australia: −0.4, Türkiye: −4.8.](/grafik/issizlik-iki-toparlanma/graf-7.svg)
 *Difference between the unemployment rate of August 2026 and that of February 2020, points. Source: OECD.*
 
-## The same aggregate, different countries
+## The Same Aggregate, Different Countries
 
 An aggregate figure should not be read as one average; it combines the movements of individual countries. An eight-row table shows this. For each country we computed the rise from the reference month to the highest monthly value inside the episode's window. The first window runs from May 2008 to December 2011, the second from March 2020 to December 2021.
 
@@ -76,7 +76,7 @@ How large a rise is and how high the rate stands are separate things. In France 
 
 Rises of 2.9 and 3.6 points in the aggregate are a blend of these movements. The difference in the aggregate, the higher peak of the second episode, is consistent with the large rises in the United States and Canada in this table; but it does not come from two countries alone, and we did not decompose the aggregate by country.
 
-## Where do countries stand against the reference in August 2026?
+## Where Do Countries Stand Against the Reference in August 2026?
 
 One last question: in the last month common to the series, where do rates stand against the reference level of the second episode, February 2020? In all eight rows we selected the data run to August 2026, and we answer with that month.
 
@@ -89,7 +89,7 @@ Türkiye's rate fell from 12.6% in February 2020 to 7.8% in August 2026: 4.8 poi
 ![Column chart: In the first episode the rate was above its starting level even five years after the peak: Difference: Peak: 2.9, Six months: 2.7, One year: 2.4, Eighteen months: 2.3, Two years: 2.2, Thirty months: 2.3, Three years: 2.5, Four years: 1.9, Five years: 1.3.](/grafik/issizlik-iki-toparlanma/graf-8.svg)
 *Difference of the OECD-wide rate from its level in April 2008, points; time since the peak month. Source: OECD.*
 
-## A counter-reading: what does the OECD-wide figure hide?
+## A Counter-Reading: What Does the OECD-Wide Figure Hide?
 
 An aggregate need not peak at the same time as the groups inside it. One example is the euro area (EA) aggregate, which the OECD publishes separately. In that aggregate the rate was 7.4% in April 2008 and reached its highest value between May 2008 and December 2014, 12.3%, in February 2013. The rise is 4.9 points. The OECD-wide peak was in January 2010. So the peak dates of the two aggregates are more than three years apart.
 
@@ -101,7 +101,7 @@ Third, a reading on the cause of the difference between the episodes. This serie
 
 Fourth, the windows. We took the peak as the highest monthly value in the episode. Some countries may peak near the end of a window, and a longer window would have enlarged the rise in some countries. The euro-area example shows this.
 
-## Measurement limits: monthly, adjusted and estimated
+## Measurement Limits: Monthly, Adjusted and Estimated
 
 Our series is the OECD's monthly unemployment rate set. The rate is computed for the population aged 15 and over and is adjusted for seasonal and calendar effects. The OECD flags the observations of the aggregate series as estimated values.
 
@@ -113,7 +113,7 @@ Releases from national statistical offices may show values different from this O
 
 Put the two episodes side by side and what shows is this: an aggregate can return to the same level by very different paths. In the first episode the rate waited seven years and eight months after its peak to return to its starting level, in the second twenty months. This comparison describes the path of the two episodes; it does not say which episode was better or worse.
 
-## How we calculated
+## How We Calculated
 
 - We pulled the monthly unemployment rate series from the OECD's monthly unemployment rates data flow: the share of the labour force that is unemployed, aged 15 and over, women and men together, adjusted for seasonal and calendar effects. We used the same query for the countries and for the OECD-wide aggregate.
 - The reference month is April 2008 for the first episode and February 2020 for the second. We rounded values to one decimal.

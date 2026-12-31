@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, yapay zekâyı yasaklayan okullarda arama motorunu engelliyor"
+title: "Google, Yapay Zekâyı Yasaklayan Okullarda Arama Motorunu Engelliyor"
 description: "New York City belediye başkanı Zohran Mamdani, yapay zekâ özelliklerini kısıtlayan okullarda arama motorunu kapatma kararı alan Google'ı eleştirdi."
 category: yapay-zeka
 date: 2026-11-08T13:50:49.374Z

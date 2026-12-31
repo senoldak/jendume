@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Northwood and Tutor investments shift funds to physical infrastructure"
+title: "Northwood and Tutor Investments Shift Funds to Physical Infrastructure"
 description: "Investment rounds announced on the first business day of November 2026 reached 466 million dollars, as capital shifted toward physical infrastructure and hardware."
 category: ekonomi
 date: 2026-11-04T19:50:54.161Z

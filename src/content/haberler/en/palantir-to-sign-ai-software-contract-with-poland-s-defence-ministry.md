@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Palantir to sign AI software contract with Poland's defence ministry"
+title: "Palantir to Sign AI Software Contract with Poland's Defence Ministry"
 description: "Poland's defence ministry is set to sign a contract with Palantir Technologies to supply AI-powered decision-support software for the armed forces."
 category: dunya
 date: 2026-11-26T17:50:53.913Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Grafana Labs sistem gözlemi ve ajan denetimi için açık modellerini yayımladı"
+title: "Grafana Labs Sistem Gözlemi ve Ajan Denetimi İçin Açık Modellerini Yayımladı"
 description: "Grafana Labs, sistem verilerini analiz eden ve yapay zekâ ajanlarının görev başarısını denetleyen iki yeni açık ağırlıklı model ailesini kullanıma sundu."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

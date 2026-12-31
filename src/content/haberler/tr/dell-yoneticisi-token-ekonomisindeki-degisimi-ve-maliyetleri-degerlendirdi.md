@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dell yöneticisi token ekonomisindeki değişimi ve maliyetleri değerlendirdi"
+title: "Dell Yöneticisi Token Ekonomisindeki Değişimi ve Maliyetleri Değerlendirdi"
 description: "Şirketler yapay zekâ maliyetlerini düşürmek için açık modelleri tercih ederken, hibrit altyapı stratejileri öne çıkıyor."
 category: ekonomi
 date: 2026-10-23T21:51:00.408Z

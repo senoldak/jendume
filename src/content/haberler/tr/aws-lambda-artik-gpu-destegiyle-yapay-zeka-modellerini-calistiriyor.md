@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS Lambda artık GPU desteğiyle yapay zekâ modellerini çalıştırıyor"
+title: "AWS Lambda Artık GPU Desteğiyle Yapay Zekâ Modellerini Çalıştırıyor"
 description: "AWS, sunucusuz bilgi işlem platformuna GPU desteği ekleyerek yapay zekâ modellerinin devreye alınmasını kolaylaştırdı."
 category: teknoloji
 date: 2026-11-22T07:50:47.978Z

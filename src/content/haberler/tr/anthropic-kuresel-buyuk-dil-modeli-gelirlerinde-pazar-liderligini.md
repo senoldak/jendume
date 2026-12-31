@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic küresel büyük dil modeli gelirlerinde pazar liderliğini pekiştiriyor"
+title: "Anthropic Küresel Büyük Dil Modeli Gelirlerinde Pazar Liderliğini Pekiştiriyor"
 description: "Anthropic, kullanıcı sayısında rakiplerinin gerisinde kalsa da kurumsal odaklı iş modeliyle küresel LLM gelirlerinde zirveye yerleşti."
 category: ekonomi
 date: 2026-12-21T09:51:00.381Z

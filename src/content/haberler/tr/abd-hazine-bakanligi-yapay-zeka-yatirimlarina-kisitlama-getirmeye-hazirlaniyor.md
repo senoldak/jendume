@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Hazine Bakanlığı yapay zekâ yatırımlarına kısıtlama getirmeye hazırlanıyor"
+title: "ABD Hazine Bakanlığı Yapay Zekâ Yatırımlarına Kısıtlama Getirmeye Hazırlanıyor"
 description: "ABD Hazine Bakanlığı, Çin, Rusya ve Kuzey Kore gibi ülkelere yönelik ileri teknoloji ve yapay zekâ yatırımlarını sıkılaştıran yeni bir kural teklif etti."
 category: dunya
 date: 2026-10-23T17:51:01.150Z

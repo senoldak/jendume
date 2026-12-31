@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, gelişmiş Siri özellikli HomeView akıllı ev cihazını tanıttı"
+title: "Apple, Gelişmiş Siri Özellikli HomeView Akıllı Ev Cihazını Tanıttı"
 description: "Apple, duvarlara asılabilen veya masalarda kullanılabilen, yenilenmiş Siri asistanına sahip yeni akıllı ev merkezi HomeView'u duyurdu."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

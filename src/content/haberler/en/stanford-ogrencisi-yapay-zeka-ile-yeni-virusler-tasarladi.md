@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Stanford researcher designs new viruses using AI"
+title: "Stanford Researcher Designs New Viruses Using AI"
 description: "Stanford University PhD student Samuel King has used generative AI models to create genetic blueprints for microscopic viruses."
 category: bilim
 date: 2026-10-13T18:52:55.320Z

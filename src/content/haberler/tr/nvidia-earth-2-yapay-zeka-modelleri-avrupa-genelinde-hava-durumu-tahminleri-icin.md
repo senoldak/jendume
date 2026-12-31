@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Earth-2 yapay zekâ modelleri Avrupa genelinde hava durumu tahminleri için kullanılmaya başlandı"
+title: "NVIDIA Earth-2 Yapay Zekâ Modelleri Avrupa Genelinde Hava Durumu Tahminleri İçin Kullanılmaya Başlandı"
 description: "Avrupa genelindeki araştırmacılar ve kurumlar, hava durumu ve iklim tahminlerini güçlendirmek için NVIDIA Earth-2 açık yapay zekâ modellerini entegre ediyor."
 category: bilim
 date: 2026-10-22T05:50:54.282Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SuperDial ends the era of healthcare bots calling each other"
+title: "SuperDial Ends the Era of Healthcare Bots Calling Each Other"
 description: "Healthcare administrative AI agents are shifting from making phone calls to smarter digital data exchange to reduce industry inefficiencies."
 category: yapay-zeka
 date: 2026-11-17T13:50:57.134Z

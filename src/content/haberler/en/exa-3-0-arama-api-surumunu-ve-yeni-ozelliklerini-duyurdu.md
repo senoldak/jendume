@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Exa 3.0 launches with upgraded search API and lower costs"
+title: "Exa 3.0 Launches with Upgraded Search API and Lower Costs"
 description: "Exa has released Exa 3.0, upgrading its web search API for AI agents with a larger embedding model and a cheaper search tier."
 category: teknoloji
 date: 2026-10-20T09:50:56.012Z

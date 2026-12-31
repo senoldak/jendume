@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Superintelligence term sparks debate in tech industry"
+title: "Superintelligence Term Sparks Debate in Tech Industry"
 description: "Some tech giants are replacing the term AI with superintelligence, raising concerns about conceptual ambiguity and user trust."
 category: perspektif
 date: 2026-11-01T09:51:00.812Z

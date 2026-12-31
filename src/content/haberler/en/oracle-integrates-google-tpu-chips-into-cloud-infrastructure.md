@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle integrates Google TPU chips into cloud infrastructure"
+title: "Oracle Integrates Google TPU Chips into Cloud Infrastructure"
 description: "Oracle announced at its Las Vegas event that it will incorporate Google's AI chips into its cloud platform and expand its partnership with OpenAI."
 category: teknoloji
 date: 2026-10-28T03:52:26.757Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere iç istihbarat teşkilatı MI5 yapay zekâ tehdit merkezini kurdu"
+title: "İngiltere İç İstihbarat Teşkilatı MI5 Yapay Zekâ Tehdit Merkezini Kurdu"
 description: "İngiltere'nin iç istihbarat teşkilatı MI5, yapay zekâ kaynaklı tehditlerle mücadele etmek amacıyla yeni bir değerlendirme merkezi kurduğunu açıkladı. Aynı dönemde parlamentoda düzenlenen oturumda yapay zekâ şirketlerinin güvenlik önlemleri tartışıldı."
 category: perspektif
 date: 2026-10-16T23:20:56.430Z

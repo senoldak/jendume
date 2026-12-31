@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ters oyun teorisi yapay zekâ modellerini denetlemek için yeni bir yol sunuyor"
+title: "Ters Oyun Teorisi Yapay Zekâ Modellerini Denetlemek İçin Yeni Bir Yol Sunuyor"
 description: "Araştırmacılar, yapay zekâ modellerinin iç işleyişini anlamak yerine kurallara uymayı en mantıklı seçenek hâline getiren teşvik sistemleri tasarlamayı öneriyor."
 category: perspektif
 date: 2026-11-03T11:50:58.091Z

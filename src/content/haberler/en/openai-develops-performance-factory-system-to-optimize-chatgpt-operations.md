@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI develops Performance Factory system to optimize ChatGPT operations"
+title: "OpenAI Develops Performance Factory System to Optimize ChatGPT Operations"
 description: "OpenAI has unveiled Performance Factory, a Codex-powered system designed to automatically detect and resolve performance issues in ChatGPT."
 category: yapay-zeka
 date: 2026-11-20T09:50:53.760Z

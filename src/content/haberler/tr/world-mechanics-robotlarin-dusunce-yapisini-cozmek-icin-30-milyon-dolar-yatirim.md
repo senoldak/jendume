@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "World Mechanics robotların \"düşünce\" yapısını çözmek için 30 milyon dolar yatırım aldı"
+title: "World Mechanics Robotların \"Düşünce\" Yapısını Çözmek İçin 30 Milyon Dolar Yatırım Aldı"
 description: "Robotları ve fiziksel makineleri kontrol eden yapay zekâ modellerinin iç dünyasını anlamayı hedefleyen World Mechanics, 30 milyon dolarlık yatırım turunu tamamladı."
 category: yapay-zeka
 date: 2026-12-09T21:50:49.330Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fish Audio releases Live 3, a full-duplex voice model with real-time responsiveness"
+title: "Fish Audio Releases Live 3, a Full-Duplex Voice Model with Real-Time Responsiveness"
 description: "Fish Audio has launched Live 3, a full-duplex voice model designed for real-time voice agents that listens and speaks simultaneously."
 category: teknoloji
 date: 2026-11-11T05:50:53.134Z

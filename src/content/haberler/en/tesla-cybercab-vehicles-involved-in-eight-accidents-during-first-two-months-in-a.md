@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla Cybercab vehicles involved in eight accidents during first two months in Austin"
+title: "Tesla Cybercab Vehicles Involved in Eight Accidents During First Two Months in Austin"
 description: "Tesla’s robotaxi service, Cybercab, has reported eight traffic accidents since beginning operations in Austin, Texas."
 category: teknoloji
 date: 2026-11-18T09:50:52.538Z

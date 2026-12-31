@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DatologyAI 1 milyar dolar değerlemeyle 100 milyon dolar yatırım aldı"
+title: "DatologyAI 1 Milyar Dolar Değerlemeyle 100 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ modelleri için eğitim verisi hazırlayan DatologyAI, B serisi turda 100 milyon dolar yatırım alarak değerini 1 milyar dolara taşıdı."
 category: ekonomi
 date: 2026-12-07T21:50:59.741Z

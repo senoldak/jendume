@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Güvenlik günlükleri yapay zekâ sistemlerini yanıltabiliyor"
+title: "Güvenlik Günlükleri Yapay Zekâ Sistemlerini Yanıltabiliyor"
 description: "Yapay zekâ destekli güvenlik araçlarının, doğrulanmamış veri kaynakları nedeniyle hatalı tehdit tespitleri yapabileceği ortaya çıktı."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

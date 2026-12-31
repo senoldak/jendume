@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Daydream, moda alışverişini kişiselleştiren yeni yapay zekâ asistanını kullanıma sundu"
+title: "Daydream, Moda Alışverişini Kişiselleştiren Yeni Yapay Zekâ Asistanını Kullanıma Sundu"
 description: "Daydream, kullanıcıların dolaplarını ve takvimlerini analiz ederek kişisel stilist gibi çalışan yeni yapay zekâ asistanını tanıttı."
 category: yapay-zeka
 date: 2026-11-17T21:50:49.204Z

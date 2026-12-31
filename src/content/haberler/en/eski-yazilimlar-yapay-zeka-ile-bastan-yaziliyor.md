@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Legacy software systems are being rebuilt by AI"
+title: "Legacy Software Systems Are Being Rebuilt by AI"
 description: "BotMan AI has introduced a new approach that uses knowledge graphs to migrate and re-architect legacy software systems autonomously."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

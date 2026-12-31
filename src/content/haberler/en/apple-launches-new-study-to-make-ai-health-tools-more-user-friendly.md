@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple launches new study to make AI health tools more user-friendly"
+title: "Apple Launches New Study to Make AI Health Tools More User-Friendly"
 description: "Apple has unveiled a new research study and app to learn how people use AI health tools and make them more effective."
 category: bilim
 date: 2026-11-16T07:51:02.348Z

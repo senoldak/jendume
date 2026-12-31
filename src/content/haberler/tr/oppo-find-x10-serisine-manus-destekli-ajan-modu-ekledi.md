@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OPPO Find X10 serisine Manus destekli Ajan Modu ekledi"
+title: "OPPO Find X10 Serisine Manus Destekli Ajan Modu Ekledi"
 description: "OPPO, Find X10 ve Find X10 Pro Max modellerindeki AI Mind Pilot sistemine Manus destekli Ajan Modu entegre etti."
 category: teknoloji
 date: 2026-11-19T11:50:52.244Z

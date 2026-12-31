@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elton John and Australian artists launch campaign against unauthorized AI training"
+title: "Elton John and Australian Artists Launch Campaign Against Unauthorized AI Training"
 description: "Elton John made a surprise appearance at the 2026 Aria Awards to back a campaign demanding protection for artists against AI data scraping."
 category: dunya
 date: 2026-11-18T09:50:52.538Z

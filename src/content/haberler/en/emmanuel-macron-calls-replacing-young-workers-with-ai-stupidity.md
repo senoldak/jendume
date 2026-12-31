@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Emmanuel Macron calls replacing young workers with AI stupidity"
+title: "Emmanuel Macron Calls Replacing Young Workers with AI Stupidity"
 description: "French President Emmanuel Macron has urged companies to continue hiring young workers despite the adoption of AI."
 category: ekonomi
 date: 2026-12-03T13:50:52.747Z

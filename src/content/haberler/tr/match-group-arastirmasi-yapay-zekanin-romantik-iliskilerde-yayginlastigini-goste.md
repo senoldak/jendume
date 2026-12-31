@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Match Group araştırması yapay zekânın romantik ilişkilerde yaygınlaştığını gösteriyor"
+title: "Match Group Araştırması Yapay Zekânın Romantik İlişkilerde Yaygınlaştığını Gösteriyor"
 description: "Tinder ve Hinge’in sahibi Match Group tarafından yayımlanan araştırma, İngiliz bekarların önemli bir bölümünün flört sürecinde yapay zekâdan destek aldığını ortaya koydu."
 category: yapay-zeka
 date: 2026-10-31T13:52:04.963Z

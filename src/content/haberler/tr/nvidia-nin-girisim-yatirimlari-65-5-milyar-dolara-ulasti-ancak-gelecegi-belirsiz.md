@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia'nın girişim yatırımları 65,5 milyar dolara ulaştı ancak geleceği belirsiz"
+title: "Nvidia'nın Girişim Yatırımları 65,5 Milyar Dolara Ulaştı Ancak Geleceği Belirsiz"
 description: "Nvidia'nın özel şirketlerdeki hisse değeri 65,5 milyar dolara yükseldi, ancak yönetim değişikliği sonrası bu yatırımların devamlılığı soru işareti yarattı."
 category: ekonomi
 date: 2026-11-18T03:50:52.651Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Thinking Machines, gerçek zamanlı modeli Inkling Interaction'ı ön izlemeye açtı"
+title: "Thinking Machines, Gerçek Zamanlı Modeli Inkling Interaction'ı Ön İzlemeye Açtı"
 description: "Mira Murati liderliğindeki Thinking Machines Lab, ses, video ve ekran paylaşımı yapabilen yeni yapay zekâ modeli Inkling Interaction'ın sınırlı ön izlemesini başlattı."
 category: yapay-zeka
 date: 2026-12-18T03:51:19.476Z

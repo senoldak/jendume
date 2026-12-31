@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Michael Dell bellek arzı sıkıntısının önümüzdeki yıllarda sürebileceğini belirtti"
+title: "Michael Dell Bellek Arzı Sıkıntısının Önümüzdeki Yıllarda Sürebileceğini Belirtti"
 description: "Michael Dell, yapay zekâ talebinin etkisiyle bellek arzındaki sıkıntının sürebileceğini ve yeni fabrika yatırımlarının yıllar alabileceğini söyledi."
 category: ekonomi
 date: 2026-10-18T21:50:54.409Z

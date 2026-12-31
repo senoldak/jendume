@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Putin yabancı yapay zekâya bağımlılığa karşı uyardı"
+title: "Putin Yabancı Yapay Zekâya Bağımlılığa Karşı Uyardı"
 description: "Moskova'daki AI Journey 2026 konferansında konuşan Vladimir Putin, yabancı teknolojilere bağımlılığın risklerine dikkat çekti ve yerli yapay zekâ stratejisini güncellemeyi hedefliyor."
 category: dunya
 date: 2026-11-26T19:50:52.846Z

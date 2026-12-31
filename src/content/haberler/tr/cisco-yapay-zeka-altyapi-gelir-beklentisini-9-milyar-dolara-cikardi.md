@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cisco yapay zekâ altyapı gelir beklentisini 9 milyar dolara çıkardı"
+title: "Cisco Yapay Zekâ Altyapı Gelir Beklentisini 9 Milyar Dolara Çıkardı"
 description: "Cisco, ağ donanımlarına olan yapay zekâ talebi sayesinde ilk çeyrek finansal sonuçlarında beklentileri aşarak yapay zekâ altyapı gelir hedefini ikiye katladı."
 category: ekonomi
 date: 2026-11-12T21:50:50.960Z

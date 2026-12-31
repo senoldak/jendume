@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "1Password yapay zekâ ajanlarının şifreleri görmeden hesaplara girmesini sağlıyor"
+title: "1Password Yapay Zekâ Ajanlarının Şifreleri Görmeden Hesaplara Girmesini Sağlıyor"
 description: "1Password, otonom yapay zekâ asistanlarının şifreleri açıkça öğrenmeden internet sitelerine giriş yapmasına imkân tanıyan yeni sistemini duyurdu."
 category: teknoloji
 date: 2026-10-22T13:51:02.891Z

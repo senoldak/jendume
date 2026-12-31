@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Town, yapay zekâ asistanlarının ekip olarak çalışması için 108 milyon dolar yatırım aldı"
+title: "Town, Yapay Zekâ Asistanlarının Ekip Olarak Çalışması İçin 108 Milyon Dolar Yatırım Aldı"
 description: "San Francisco merkezli Town, çalışanların bireysel yapay zekâ asistanlarını birbirleriyle koordine eden yeni ekosistemi için 108 milyon dolarlık B Serisi yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-10-19T15:51:16.207Z

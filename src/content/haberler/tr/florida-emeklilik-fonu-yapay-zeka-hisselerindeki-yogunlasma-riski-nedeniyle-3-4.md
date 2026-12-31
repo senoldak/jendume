@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Florida emeklilik fonu, yapay zekâ hisselerindeki yoğunlaşma riski nedeniyle 3,4 milyar dolarlık satış yaptı"
+title: "Florida Emeklilik Fonu, Yapay Zekâ Hisselerindeki Yoğunlaşma Riski Nedeniyle 3,4 Milyar Dolarlık Satış Yaptı"
 description: "ABD'nin en büyük kamu emeklilik fonlarından biri, teknoloji şirketlerine olan aşırı bağımlılığı azaltmak için portföyünde değişikliğe gitti."
 category: ekonomi
 date: 2026-12-07T21:50:59.741Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google expands AI Mode ads as Alphabet shares drop sharply"
+title: "Google Expands AI Mode Ads as Alphabet Shares Drop Sharply"
 description: "Google is expanding ads for its AI Mode search experience globally, but weaker-than-expected third-quarter earnings and lower ad revenue per query triggered a sharp decline in Alphabet shares."
 category: ekonomi
 date: 2026-10-30T07:51:38.387Z

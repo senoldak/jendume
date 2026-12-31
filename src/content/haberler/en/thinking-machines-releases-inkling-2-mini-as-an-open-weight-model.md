@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Thinking Machines releases Inkling 2 Mini as an open-weight model"
+title: "Thinking Machines Releases Inkling 2 Mini as an Open-Weight Model"
 description: "Thinking Machines has released Inkling 2 Mini, which uses a looped transformer architecture to run agentic coding models locally on 32GB systems."
 category: yapay-zeka
 date: 2026-11-21T13:50:50.702Z

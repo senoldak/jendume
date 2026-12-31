@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Reflection Beam modeli artık daha az donanımla çalışıyor"
+title: "Reflection Beam Modeli Artık Daha Az Donanımla Çalışıyor"
 description: "Reflection AI, Beam adlı büyük dil modelini optimize ederek donanım gereksinimlerini yarıya indirdi ve işlem hızını artırdı."
 category: teknoloji
 date: 2026-12-28T21:50:58.258Z

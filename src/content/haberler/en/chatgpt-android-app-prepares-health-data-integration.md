@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT Android app prepares health data integration"
+title: "ChatGPT Android App Prepares Health Data Integration"
 description: "The Health Connect integration discovered in the ChatGPT Android app code points to upcoming access for health data like weight and sleep."
 category: teknoloji
 date: 2026-11-03T03:50:56.971Z

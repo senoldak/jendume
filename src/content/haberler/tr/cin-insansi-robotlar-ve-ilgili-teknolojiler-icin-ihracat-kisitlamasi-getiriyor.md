@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin insansı robotlar ve ilgili teknolojiler için ihracat kısıtlaması getiriyor"
+title: "Çin İnsansı Robotlar ve İlgili Teknolojiler İçin İhracat Kısıtlaması Getiriyor"
 description: "Çin Ticaret Bakanlığı ve Gümrük İdaresi, ulusal güvenlik gerekçesiyle güçlü insansı robotlar ile özel teknolojilerin ihracatına yeni sınırlamalar getirileceğini açıkladı."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

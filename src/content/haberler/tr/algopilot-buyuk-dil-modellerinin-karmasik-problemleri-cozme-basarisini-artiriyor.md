@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AlgoPilot büyük dil modellerinin karmaşık problemleri çözme başarısını artırıyor"
+title: "AlgoPilot Büyük Dil Modellerinin Karmaşık Problemleri Çözme Başarısını Artırıyor"
 description: "Araştırmacılar, büyük dil modellerinin en doğru problem çözme stratejisini ve mühendislik araçlarını seçmesini sağlayan AlgoPilot sistemini geliştirdi."
 category: bilim
 date: 2026-12-10T05:50:50.623Z

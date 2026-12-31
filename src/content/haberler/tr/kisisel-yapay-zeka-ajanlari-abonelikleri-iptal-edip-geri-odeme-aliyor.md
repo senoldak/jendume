@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kişisel yapay zekâ ajanları abonelikleri iptal edip geri ödeme alıyor"
+title: "Kişisel Yapay Zekâ Ajanları Abonelikleri İptal Edip Geri Ödeme Alıyor"
 description: "Kişisel yapay zekâ ajanları, kullanıcıların finansal kayıtlarını inceleyerek gereksiz abonelikleri tespit ediyor ve para iadesi alınmasını sağlıyor."
 category: yapay-zeka
 date: 2026-11-30T19:50:52.133Z

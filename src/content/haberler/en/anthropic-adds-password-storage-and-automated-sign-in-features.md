@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic adds password storage and automated sign-in features to Claude"
+title: "Anthropic Adds Password Storage and Automated Sign-in Features to Claude"
 description: "Anthropic has introduced a new feature allowing Claude to store user passwords and sign in to websites automatically. The beta feature is rolling out to paid plan users in the United States."
 category: teknoloji
 date: 2026-12-25T19:50:56.128Z

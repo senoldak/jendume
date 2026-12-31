@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cerebras ve Nvidia yapay zekâ ajanlarını hızlandırmak için iş birliği yaptı"
+title: "Cerebras ve Nvidia Yapay Zekâ Ajanlarını Hızlandırmak İçin İş Birliği Yaptı"
 description: "Cerebras ve Nvidia, yapay zekâ ajanlarının hızını artırmak ve işlem süreçlerini bölmek amacıyla çok yıllık bir ortaklık duyurdu."
 category: teknoloji
 date: 2026-12-01T13:50:56.124Z

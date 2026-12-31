@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA unveils new open models and agent tools at GTC Washington D.C"
+title: "NVIDIA Unveils New Open Models and Agent Tools at GTC Washington D.C"
 description: "NVIDIA's Kari Briski discussed a fundamental shift in software development during her GTC keynote, introducing new open-source models and risk evaluation tools."
 category: teknoloji
 date: 2026-12-02T03:51:01.226Z

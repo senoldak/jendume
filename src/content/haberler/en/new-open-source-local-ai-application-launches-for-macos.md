@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New open source local AI application launches for macOS"
+title: "New Open Source Local AI Application Launches for macOS"
 description: "A new open source tool brings text generation, speech recognition, and text-to-speech capabilities directly to Mac devices through a single hotkey."
 category: teknoloji
 date: 2026-12-21T19:50:59.825Z

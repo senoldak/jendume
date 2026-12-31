@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK government sets up AI unit to detect and fight wildfires faster"
+title: "UK Government Sets Up AI Unit to Detect and Fight Wildfires Faster"
 description: "The UK government is establishing a dedicated wildfire artificial intelligence unit following record-breaking summer heatwaves to spot and fight fires more efficiently."
 category: bilim
 date: 2026-10-23T13:51:03.338Z

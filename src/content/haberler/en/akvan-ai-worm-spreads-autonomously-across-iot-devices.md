@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Akvan AI worm spreads autonomously across IoT devices"
+title: "Akvan AI Worm Spreads Autonomously Across IoT Devices"
 description: "Researchers have developed Akvan, a decentralized AI-powered worm that learns and replicates without a central server, posing new cybersecurity risks."
 category: yapay-zeka
 date: 2026-12-15T15:50:53.045Z

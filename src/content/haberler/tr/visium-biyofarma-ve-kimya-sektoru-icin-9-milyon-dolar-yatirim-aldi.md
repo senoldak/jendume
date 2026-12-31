@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Visium, biyofarma ve kimya sektörü için 9 milyon dolar yatırım aldı"
+title: "Visium, Biyofarma ve Kimya Sektörü İçin 9 Milyon Dolar Yatırım Aldı"
 description: "İsviçreli yapay zekâ girişimi Visium, laboratuvar ve üretim süreçlerini otomatikleştiren otonom ajanlarını ölçeklendirmek için ilk kez dış yatırım aldı."
 category: ekonomi
 date: 2026-12-01T07:50:52.558Z

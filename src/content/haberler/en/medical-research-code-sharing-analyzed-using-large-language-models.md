@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Medical research code sharing analyzed using large language models"
+title: "Medical Research Code Sharing Analyzed Using Large Language Models"
 description: "Researchers from MIT and Dana-Farber used AI to analyze the transparency of clinical prediction models in medical research. Examining nearly 4,000 papers, the team revealed significant gaps in code sharing practices."
 category: bilim
 date: 2026-11-20T03:50:53.631Z

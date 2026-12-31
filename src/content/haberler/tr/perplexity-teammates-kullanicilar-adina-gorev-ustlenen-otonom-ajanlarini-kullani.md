@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity Teammates, kullanıcılar adına görev üstlenen otonom ajanlarını kullanıma sundu"
+title: "Perplexity Teammates, Kullanıcılar Adına Görev Üstlenen Otonom Ajanlarını Kullanıma Sundu"
 description: "Perplexity, komut beklemeden arka planda çalışan ve Slack üzerinden iş arkadaşlarıyla iletişim kurabilen otonom ajanlarını Max aboneleri için erişime açtı."
 category: yapay-zeka
 date: 2026-11-05T19:50:51.809Z

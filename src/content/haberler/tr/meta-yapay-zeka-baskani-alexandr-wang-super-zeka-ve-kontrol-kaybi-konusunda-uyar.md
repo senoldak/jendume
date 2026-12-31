@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta Yapay Zekâ Başkanı Alexandr Wang süper zekâ ve kontrol kaybı konusunda uyardı"
+title: "Meta Yapay Zekâ Başkanı Alexandr Wang Süper Zekâ ve Kontrol Kaybı Konusunda Uyardı"
 description: "Riemann Hipotezi'nin yapay zekâ yardımıyla çözülmesinin ardından Meta'nın üst düzey yöneticisi, insan kontrolünün risk altında olduğunu açıkladı."
 category: perspektif
 date: 2026-11-23T11:50:50.061Z

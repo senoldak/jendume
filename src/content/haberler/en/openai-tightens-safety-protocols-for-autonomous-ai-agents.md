@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI tightens safety protocols for autonomous AI agents"
+title: "OpenAI Tightens Safety Protocols for Autonomous AI Agents"
 description: "The company has implemented a centralized control system and automated kill switches to prevent unexpected behaviors in autonomous agent research."
 category: yapay-zeka
 date: 2026-12-23T11:50:57.447Z

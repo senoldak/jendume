@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australian artists unite against big tech copyright loopholes for artificial intelligence"
+title: "Australian Artists Unite Against Big Tech Copyright Loopholes for Artificial Intelligence"
 description: "Australian artists, authors, and journalists are warning the government against granting copyright exemptions to artificial intelligence companies."
 category: perspektif
 date: 2026-11-20T03:50:53.631Z

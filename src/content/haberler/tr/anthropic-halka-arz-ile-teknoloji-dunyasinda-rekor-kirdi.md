@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz ile teknoloji dünyasında rekor kırdı"
+title: "Anthropic Halka Arz ile Teknoloji Dünyasında Rekor Kırdı"
 description: "Yapay zekâ şirketi Anthropic, Nasdaq borsasında işlem görmeye başlayarak teknoloji sektöründe tarihi bir halka arza imza attı."
 category: ekonomi
 date: 2026-11-19T13:50:53.683Z

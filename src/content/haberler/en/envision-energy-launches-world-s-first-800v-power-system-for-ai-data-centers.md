@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Envision Energy launches world's first 800V power system for AI data centers"
+title: "Envision Energy Launches World's First 800V Power System for AI Data Centers"
 description: "Chinese energy company Envision Energy has deployed the world's first commercial integrated 800-volt DC power system for artificial intelligence data centers in Inner Mongolia."
 category: teknoloji
 date: 2026-11-04T09:52:44.183Z

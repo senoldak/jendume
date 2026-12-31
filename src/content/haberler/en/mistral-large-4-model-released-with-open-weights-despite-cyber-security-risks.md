@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral Large 4 model released with open weights despite cyber security risks"
+title: "Mistral Large 4 Model Released with Open Weights Despite Cyber Security Risks"
 description: "Mistral AI has released its trillion-parameter model, Mistral Large 4, as open weights despite warnings regarding potential cyber security risks."
 category: yapay-zeka
 date: 2026-10-30T13:51:58.733Z

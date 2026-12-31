@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ireland advances enterprise strategies to strengthen its AI ecosystem"
+title: "Ireland Advances Enterprise Strategies to Strengthen Its AI Ecosystem"
 description: "Ireland is taking active steps to boost AI adoption, support local startups, and prepare its workforce for technological transformation."
 category: dunya
 date: 2026-10-22T09:51:00.926Z

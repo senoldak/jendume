@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Lean programlama dili yapay zekâ destekli matematiksel kanıtları doğruluyor"
+title: "Lean Programlama Dili Yapay Zekâ Destekli Matematiksel Kanıtları Doğruluyor"
 description: "Yapay zekâ modelleri karmaşık matematiksel problemleri çözerken, sonuçların doğruluğunu kanıtlamak için Lean adlı özel bir programlama dili kullanılıyor."
 category: bilim
 date: 2026-12-22T11:51:06.747Z

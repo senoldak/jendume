@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI targets 2027 demonstration for humanoid robot project"
+title: "OpenAI Targets 2027 Demonstration for Humanoid Robot Project"
 description: "OpenAI CEO Sam Altman stated that the company aims to hold a demonstration for its humanoid robot project in 2027."
 category: teknoloji
 date: 2026-10-18T17:50:55.522Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US state unemployment systems targeted by artificial intelligence attacks"
+title: "US State Unemployment Systems Targeted by Artificial Intelligence Attacks"
 description: "Artificial intelligence-driven cyberattacks targeted unemployment insurance systems across at least 17 US states, forcing multiple states to take their portals offline."
 category: perspektif
 date: 2026-12-10T03:50:52.172Z

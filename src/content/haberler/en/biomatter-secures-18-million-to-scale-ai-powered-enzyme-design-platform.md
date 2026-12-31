@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Biomatter secures $18 million to scale AI-powered enzyme design platform"
+title: "Biomatter Secures $18 Million to Scale AI-Powered Enzyme Design Platform"
 description: "The Lithuania-based biotechnology startup has raised new funding to expand its AI platform, which accelerates enzyme design from weeks to days."
 category: bilim
 date: 2026-11-12T11:50:52.435Z

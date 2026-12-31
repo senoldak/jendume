@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI strengthens defenses to protect reasoning processes in latest models"
+title: "OpenAI Strengthens Defenses to Protect Reasoning Processes in Latest Models"
 description: "New updates significantly bolster protections against attacks aimed at extracting the internal logic and reasoning methods of AI models."
 category: yapay-zeka
 date: 2026-11-20T21:50:51.541Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modeli teorik bilgisayar biliminde on yıllardır çözülemeyen bir problemi çözdü"
+title: "OpenAI Modeli Teorik Bilgisayar Biliminde On Yıllardır Çözülemeyen Bir Problemi Çözdü"
 description: "OpenAI tarafından geliştirilen bir yapay zekâ modeli, matris çarpımı üzerine çalışırken bilgisayar biliminin en zorlu problemlerinden birini farkında olmadan çözdü."
 category: bilim
 date: 2026-12-04T15:50:49.231Z

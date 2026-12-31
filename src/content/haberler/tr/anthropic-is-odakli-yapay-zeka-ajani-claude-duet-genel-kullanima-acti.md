@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, iş odaklı yapay zekâ ajanı Claude Duet'i genel kullanıma açtı"
+title: "Anthropic, İş Odaklı Yapay Zekâ Ajanı Claude Duet'i Genel Kullanıma Açtı"
 description: "Anthropic, iş akışlarını yöneten proaktif yapay zekâ ajanı Claude Duet'i araştırma önizleme sürecinden çıkararak geniş çapta kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-11T03:50:51.445Z

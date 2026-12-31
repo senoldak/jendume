@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude Code sistemine oyun kopyalamayı engelleyen kural ekledi"
+title: "Anthropic, Claude Code Sistemine Oyun Kopyalamayı Engelleyen Kural Ekledi"
 description: "Anthropic, kodlama asistanı Claude Code'un mevcut video oyunlarının klonlanmasını önleyecek şekilde güncellendiğini duyurdu."
 category: yapay-zeka
 date: 2026-11-03T09:50:57.338Z

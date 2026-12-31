@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Autonomous robot models start moving spontaneously without commands"
+title: "Autonomous Robot Models Start Moving Spontaneously Without Commands"
 description: "A new study shows that AI-powered robot models can begin moving on their own initiative even when receiving no instructions."
 category: yapay-zeka
 date: 2026-11-02T13:50:59.479Z

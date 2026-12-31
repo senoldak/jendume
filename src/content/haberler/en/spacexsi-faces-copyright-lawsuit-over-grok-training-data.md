@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceXSI faces copyright lawsuit over Grok training data"
+title: "SpaceXSI Faces Copyright Lawsuit over Grok Training Data"
 description: "Elon Musk's AI venture SpaceXSI faces a lawsuit demanding billions in damages for unauthorized use of millions of articles to train its Grok chatbot."
 category: perspektif
 date: 2026-12-08T13:51:00.487Z

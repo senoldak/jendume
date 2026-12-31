@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Northeastern University researchers develop AI models that mimic human decision-making"
+title: "Northeastern University Researchers Develop AI Models That Mimic Human Decision-Making"
 description: "By integrating human behavioral patterns into AI models, researchers can better simulate supply chains and crisis scenarios."
 category: bilim
 date: 2026-11-21T19:50:50.132Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Leopold Aschenbrenner reports 65 percent loss for Situational Awareness fund"
+title: "Leopold Aschenbrenner Reports 65 Percent Loss for Situational Awareness Fund"
 description: "Situational Awareness founder Leopold Aschenbrenner revealed a 65 percent loss in the third quarter while outlining bold superintelligence predictions."
 category: ekonomi
 date: 2026-11-30T21:50:50.425Z

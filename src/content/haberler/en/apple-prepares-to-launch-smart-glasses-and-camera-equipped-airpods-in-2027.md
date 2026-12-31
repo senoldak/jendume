@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple prepares to launch smart glasses and camera-equipped AirPods in 2027"
+title: "Apple Prepares to Launch Smart Glasses and Camera-Equipped AirPods in 2027"
 description: "Apple is developing new AI-powered wearables; camera-equipped AirPods and smart glasses are expected to arrive in 2027."
 category: teknoloji
 date: 2026-11-12T09:50:49.333Z

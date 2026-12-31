@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple Intelligence expands to iPads and Macs in China"
+title: "Apple Intelligence Expands to iPads and Macs in China"
 description: "Apple's AI service has received regulatory approval to operate on iPads and Macs in China."
 category: teknoloji
 date: 2026-11-09T15:50:50.985Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX, Google, Meta, Nvidia, OpenAI, and Anthropic agree to external safety audits"
+title: "SpaceX, Google, Meta, Nvidia, OpenAI, and Anthropic Agree to External Safety Audits"
 description: "Six major tech companies have committed to hiring external safety auditors by the end of the year as part of a US government AI accord."
 category: dunya
 date: 2026-12-06T17:50:54.522Z

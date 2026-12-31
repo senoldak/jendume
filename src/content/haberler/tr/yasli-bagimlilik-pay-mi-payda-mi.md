@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "the-old-age-dependency-ratio-rose-from-10-9-to-15-4-over-2000-2023-the-numerator"
 uretim: yazi-isleri
-title: "Yaşlı bağımlılık oranı 2000–2023 arasında %10,9'dan %15,4'e çıktı; pay büyüdü, payda da büyüdü"
+title: "Yaşlı Bağımlılık Oranı 2000–2023 Arasında %10,9'dan %15,4'e Çıktı; Pay Büyüdü, Payda da Büyüdü"
 description: "Dünyada 65 yaş ve üstü nüfus %91,1, çalışma çağı nüfusu %35,4 arttı; Japonya, Almanya ve İtalya'da ise çalışma çağı nüfusu azaldı."
 category: dunya
 why_matters: "Oranın yükselmesi tek bir bileşene indirgenmiyor: dünyada yükselişi yaşlı sayısındaki büyüme taşıyor, bazı ülkelerde ise küçülen çalışma çağı nüfusu da işin içinde. İkisini ayırmak, aynı rakamın farklı ülkelerde farklı şey söylediğini gösteriyor."
@@ -21,7 +21,7 @@ Bu oran, yaşlı bağımlılık oranı adıyla biliniyor. Bir kesir: üstte yaş
 
 Veri, Dünya Bankası'nın Dünya Kalkınma Göstergeleri tablosundan geliyor. Dünya Bankası nüfus yaş yapısı serilerini Birleşmiş Milletler (BM) Nüfus Bölümü'nün Dünya Nüfus Beklentileri çalışmasından alıyor. Seriler Creative Commons Atıf (CC BY) lisansıyla yayımlanıyor.
 
-## Oran tam olarak neyi ölçüyor?
+## Oran Tam Olarak Neyi Ölçüyor?
 
 Dünya Bankası oranı şöyle tanımlıyor: 64 yaşından büyük kişilerin sayısının, 15–64 yaş arasındaki nüfusa oranı, yüz ile çarpılmış. Biz de oranı aynı biçimde, kendi hesabımızla yeniden kurduk ve Dünya Bankası'nın hazır oran serisiyle karşılaştırdık; 2000 yılı ve 2023 yılı değerlerinin hepsinde sonuç aynı çıktı.
 
@@ -34,7 +34,7 @@ Veriler 2000–2023 dönemini kapsıyor. Dünya Bankası'nın serileri daha sonr
 ![Rakam kutusu: Dünyada çalışma çağındaki her yüz kişiye düşen yaşlı sayısı arttı: Dünya: Dünya, 2023 yılında: %15,4; Karşılaştırma: Türkiye: %14,7, Japonya: %50,3, Hindistan: %10,2.](/grafik/yasli-bagimlilik-pay-mi-payda-mi/graf-1.svg)
 *Yaşlı nüfusun çalışma çağı nüfusuna oranı, yüzde. Kaynak: World Bank.*
 
-## Payda küçülüyor mu?
+## Payda Küçülüyor mu?
 
 Genel tabloda hayır. Çalışma çağındaki nüfus 2000 yılında 3.868.030.547 kişiydi, 2023 yılında 5.238.831.212 kişi oldu; %35,4 arttı. Mutlak sayıyla bakınca bu artış 1.370.800.665 kişi.
 
@@ -42,7 +42,7 @@ Yaşlı nüfus ise 2000 yılında 421.192.302 kişiden 2023 yılında 804.797.25
 
 Bir kesir ancak payı paydadan daha hızlı büyüyorsa yükselir. Burada pay %91,1, payda %35,4 büyüdü; ikisi de arttı, ama farklı hızlarla. Bu yüzden dünya düzeyinde oranın yükselmesi için çalışma çağı nüfusunun küçülmesi gerekmiyor. Ülke düzeyinde ise küçülme de görülüyor; bunu aşağıda ayrıca ele alıyoruz.
 
-## Pay mı çoğalıyor?
+## Pay mı Çoğalıyor?
 
 Evet, ve bu artış aralıksız. 2000 yılını 100 kabul edersek, 2023 yılında yaşlı nüfus 191, çalışma çağı nüfusu 135 düzeyinde. Yaşlı nüfus endeksi her beş yıllık noktada çalışma çağı endeksinin üzerinde kaldı ve aradaki fark açıldı.
 
@@ -51,7 +51,7 @@ Evet, ve bu artış aralıksız. 2000 yılını 100 kabul edersek, 2023 yılınd
 
 Beş yıllık noktalarda yaşlı nüfus endeksi 2005 yılında 113, 2010 yılında 126, 2015 yılında 146, 2020 yılında 174 oldu. Çalışma çağı endeksi aynı yıllarda 109, 118, 125 ve 132 idi. Oran da bu noktalarda %11,3, %11,6, %12,7 ve %14,4 olarak ölçüldü; yani her beş yıllık adımda yükseldi.
 
-## Dört buçuk puanı ikiye böldük
+## Dört Buçuk Puanı İkiye Böldük
 
 Oranın 4,5 puanlık artışını, pay ve paydanın katkısı olarak ayırabiliriz. Bu bir hesap alıştırması, gerçekleşmiş bir değer değil: önce paydayı 2000 yılı düzeyinde sabit tutuyoruz. Bu durumda yalnız yaşlı nüfusun artışıyla oran %20,8 olurdu; yani 9,9 puan yükselirdi. Sonra paydanın gerçek büyümesini ekliyoruz: çalışma çağı nüfusu büyüdüğü için payda katkısı eksi 5,4 puan oluyor. Net sonuç 4,5 puan.
 
@@ -60,7 +60,7 @@ Oranın 4,5 puanlık artışını, pay ve paydanın katkısı olarak ayırabilir
 
 Ayrıştırmanın bir sırası var. Sırayı ters çevirirsek, önce yaşlı nüfusu 2000 yılında sabit tutup paydayı büyütürsek, payda katkısı eksi 2,8 puan, pay katkısı 7,3 puan çıkıyor. Yön aynı, büyüklükler değişiyor. Bu yüzden katkıları kesin bir pay dağılımı olarak okumuyoruz; yalnız hangi tarafın katkısının artı, hangisinin eksi olduğunu söylüyoruz.
 
-## On iki ülkede tablo nasıl değişiyor?
+## On İki Ülkede Tablo Nasıl Değişiyor?
 
 Ortalama ülkeleri gizliyor. Aşağıda on iki ülkenin yaşlı nüfus ve çalışma çağı nüfus değişimi ile iki yıldaki oranı var. Listeyi biz seçtik: Türkiye ve farklı yaş yapılarını gösteren ülkeler. Dünya sıralaması değildir.
 
@@ -88,7 +88,7 @@ On iki ülkenin hepsinde oran arttı. Bu ölçüde en yüksek değer 2023 yılı
 
 Sıralamaya bakınca tablo kısmen değişiyor. 2000 yılında on iki ülke arasında oran en yüksek İtalya'daydı (%27,0); Japonya ikinciydi (%25,6). 2023 yılında Japonya birinci, İtalya ikinci sırada. Güney Kore'nin sırası 2000 yılında dokuzuncu, 2023 yılında sekizinci; Çin'in sırası sekizinci ve dokuzuncu. Brezilya ile Türkiye'nin sırası yer değiştirdi: 2000 yılında Türkiye Brezilya'nın üstündeydi, 2023 yılında Brezilya Türkiye'nin üstünde. Türkiye'nin oranı %9,1'den %14,7'ye, Brezilya'nın oranı %7,9'dan %15,3'e çıktı.
 
-## Paydanın küçüldüğü yerlerde ne oluyor?
+## Paydanın Küçüldüğü Yerlerde Ne Oluyor?
 
 On iki ülkeden üçünde çalışma çağı nüfusu Japonya'da %15,4 azaldı, Almanya'da %5,5 azaldı, İtalya'da %2,4 azaldı. Bu üçünde payda katkısı artıya döndü: Japonya'da 7,7 puan, Almanya'da 2 puan, İtalya'da 0,9 puan. Yazıdaki ayrıştırma sırasında Japonya'nın pay katkısı 17,0 puan, payda katkısı 7,7 puan; toplam 24,7 puan.
 
@@ -104,7 +104,7 @@ Güney Kore ayrı bir örnek. Yaşlı nüfus %184,4 arttı, çalışma çağı n
 
 Sorunun iki yanı da doğru: dünya düzeyinde oranın yükselmesinde yaşlı sayısındaki büyüme belirleyici, bazı ülkelerde ise küçülen çalışma çağı nüfusu da işin içinde. Yazıdaki ayrıştırma sırasında dünyada ve on iki ülkenin hepsinde pay katkısı payda katkısından büyük; ülkeden ülkeye değişen, payda katkısının işareti ve büyüklüğü. Bu yüzden oranı yalnız tek bir bileşenle okumak eksik kalır; pay ile paydayı ayrı ayrı izlemek gerekiyor.
 
-## Aynı veri başka nasıl okunabilir?
+## Aynı Veri Başka Nasıl Okunabilir?
 
 Birinci okuma, yüzdeyle sayıyı ayırmak. Yüzde olarak yaşlı nüfus daha hızlı artıyor; sayı olarak çalışma çağı nüfusu dünyada daha çok arttı. İki okuma da doğru, ama farklı şey söylüyor.
 
@@ -114,7 +114,7 @@ Birinci okuma, yüzdeyle sayıyı ayırmak. Yüzde olarak yaşlı nüfus daha h�
 
 Dördüncü okuma, yaş sınırlarıyla ilgili. 65 yaşı yaşlılığın başlangıcı sayan bir tanım kullanıyoruz; sınır başka yerde olsaydı oran ve katkılar başka çıkardı. Bu seriyi tanımlayan Dünya Bankası'nın ölçütüne bağlı kalıyoruz.
 
-## Bu oran neyi ölçmüyor?
+## Bu Oran Neyi Ölçmüyor?
 
 Oran yaş yapısını ölçer; kimin çalıştığını, kimin geçimini kimin sağladığını ölçmez. Bu yazı yaş yapısındaki değişimin nedenlerini de anlatmıyor. Veri, yaşlı nüfusun neden arttığını ya da çalışma çağı nüfusunun neden küçüldüğünü söylemiyor.
 
@@ -124,7 +124,7 @@ Dünya Bankası, serinin beş yıllık yaş gruplarına dayandığını ve yıll
 
 Son olarak, on iki ülke bir seçkidir. Bu yüzden onlardan çıkan genellemeler bütün ülkeler için geçerli sayılmamalı.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Bütün değerler Dünya Bankası'nın Dünya Kalkınma Göstergeleri API'sinden tek ülke ve tek yıl sorgusuyla çekildi.
 

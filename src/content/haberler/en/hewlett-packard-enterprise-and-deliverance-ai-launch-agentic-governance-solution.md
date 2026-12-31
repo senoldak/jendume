@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hewlett Packard Enterprise and Deliverance AI launch agentic governance solution"
+title: "Hewlett Packard Enterprise and Deliverance AI Launch Agentic Governance Solution"
 description: "Hewlett Packard Enterprise and Deliverance AI have introduced the Agentic Knowledge Solution to help enterprises safely manage multi-step autonomous AI workflows."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

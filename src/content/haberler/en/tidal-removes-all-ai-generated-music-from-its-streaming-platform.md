@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tidal removes all AI-generated music from its streaming platform"
+title: "Tidal Removes All AI-Generated Music from Its Streaming Platform"
 description: "The streaming service will purge millions of AI-generated tracks starting December 9, 2026."
 category: yapay-zeka
 date: 2026-11-24T19:50:52.484Z

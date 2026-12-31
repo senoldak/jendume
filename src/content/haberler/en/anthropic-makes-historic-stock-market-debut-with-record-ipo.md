@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic makes historic stock market debut with record IPO"
+title: "Anthropic Makes Historic Stock Market Debut with Record IPO"
 description: "AI company Anthropic has successfully launched its initial public offering on the Nasdaq, defying challenging market conditions to secure a massive valuation."
 category: ekonomi
 date: 2026-11-20T11:50:51.570Z

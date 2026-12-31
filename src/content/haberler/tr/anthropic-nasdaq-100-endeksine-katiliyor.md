@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Nasdaq 100 endeksine katılıyor"
+title: "Anthropic Nasdaq 100 Endeksine Katılıyor"
 description: "Yapay zekâ şirketi Anthropic, Nasdaq 100 endeksinin yıllık değişiminde endeks üyesi oluyor."
 category: ekonomi
 date: 2026-12-12T11:50:51.232Z

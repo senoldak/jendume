@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Vercel Labs open-sources agent-desktop for AI agent computer use"
+title: "Vercel Labs Open-Sources Agent-Desktop for AI Agent Computer Use"
 description: "Vercel Labs has released agent-desktop, an open-source tool that allows AI agents to operate desktop applications using operating system accessibility trees instead of screenshots."
 category: teknoloji
 date: 2026-10-31T11:51:55.401Z

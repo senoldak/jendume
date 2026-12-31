@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral AI launches Voxtral 3 model family for real-time voice agents"
+title: "Mistral AI Launches Voxtral 3 Model Family for Real-Time Voice Agents"
 description: "Mistral AI has introduced the Voxtral 3 model family and voice agent SDK to streamline real-time voice assistant development."
 category: yapay-zeka
 date: 2026-10-20T17:50:55.962Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Neel Nanda leaves Google DeepMind citing AI safety concerns"
+title: "Neel Nanda Leaves Google DeepMind Citing AI Safety Concerns"
 description: "Google DeepMind researcher Neel Nanda has resigned, warning that the pace of AI development is outpacing necessary safety measures."
 category: perspektif
 date: 2026-12-21T19:50:59.825Z

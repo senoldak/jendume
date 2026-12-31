@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Süper zeka terimi teknoloji dünyasında tartışma yaratıyor"
+title: "Süper Zeka Terimi Teknoloji Dünyasında Tartışma Yaratıyor"
 description: "Bazı teknoloji devleri yapay zeka yerine süper zeka ifadesini kullanmaya başlarken, bu durum kavramsal bir belirsizliği ve güven sorunlarını beraberinde getiriyor."
 category: perspektif
 date: 2026-11-01T09:51:00.812Z

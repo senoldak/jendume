@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Entry-level job roles evolve as companies demand higher-level skills"
+title: "Entry-Level Job Roles Evolve as Companies Demand Higher-Level Skills"
 description: "As AI automates routine tasks, employers are raising expectations for junior staff, requiring them to handle complex responsibilities and strategic decision-making earlier in their careers."
 category: ekonomi
 date: 2026-12-22T17:51:01.881Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz ile 1,4 trilyon dolarlık değerlemeye ulaşmayı hedefliyor"
+title: "Anthropic Halka Arz ile 1,4 Trilyon Dolarlık Değerlemeye Ulaşmayı Hedefliyor"
 description: "Anthropic, 18 Kasım'da fiyatlandırılacak halka arz süreciyle teknoloji dünyasının en büyüklerinden birine hazırlanıyor."
 category: ekonomi
 date: 2026-11-11T03:50:50.939Z

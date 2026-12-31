@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google AdMob, yazılımcılar için yapay zekâ destekli reklam araçlarını kullanıma sundu"
+title: "Google AdMob, Yazılımcılar İçin Yapay Zekâ Destekli Reklam Araçlarını Kullanıma Sundu"
 description: "Google, mobil uygulama geliştiricilerinin reklam süreçlerini otomatikleştirmelerini sağlayan yeni ajan becerilerini ve Gemini tabanlı asistanını duyurdu."
 category: teknoloji
 date: 2026-11-16T19:13:24.746Z

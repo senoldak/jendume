@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI sürekli çalışan ChatGPT dot asistanını Plus kullanıcılarıyla test ediyor"
+title: "OpenAI Sürekli Çalışan ChatGPT Dot Asistanını Plus Kullanıcılarıyla Test Ediyor"
 description: "OpenAI, bağımsız olarak görev yapabilen ve 4 binden fazla uygulamaya bağlanabilen yapay zekâ asistanı Dots'u ChatGPT Plus aboneleri için test etmeye başladı."
 category: yapay-zeka
 date: 2026-11-20T07:51:02.465Z

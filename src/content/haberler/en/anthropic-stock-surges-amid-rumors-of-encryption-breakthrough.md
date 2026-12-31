@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic stock surges amid rumors of encryption breakthrough"
+title: "Anthropic Stock Surges amid Rumors of Encryption Breakthrough"
 description: "Anthropic shares spiked as rumors spread that the AI lab is preparing a groundbreaking announcement regarding encryption technology."
 category: ekonomi
 date: 2026-11-30T21:50:50.425Z

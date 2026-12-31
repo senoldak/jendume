@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "The shift in AI infrastructure: Moving from models to data"
+title: "The Shift in AI Infrastructure: Moving from Models to Data"
 description: "As the AI market navigates shifting public sentiment, industry experts note a strategic pivot from model training toward operational infrastructure and proprietary data."
 category: ekonomi
 date: 2026-10-13T14:55:16.237Z

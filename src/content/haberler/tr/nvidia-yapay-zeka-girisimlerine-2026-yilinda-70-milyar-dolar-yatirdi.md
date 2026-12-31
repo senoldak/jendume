@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia yapay zekâ girişimlerine 2026 yılında 70 milyar dolar yatırdı"
+title: "Nvidia Yapay Zekâ Girişimlerine 2026 Yılında 70 Milyar Dolar Yatırdı"
 description: "Yapay zekâ dünyasının en büyük çip üreticisi Nvidia, 2026 yılında sektördeki şirketlere 70 milyar dolar aktararak ekosistemin finans merkezi haline geldi."
 category: ekonomi
 date: 2026-12-23T15:50:55.193Z

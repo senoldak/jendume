@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Carnegie Mellon Üniversitesi araştırmacıları Amerikan futbolunu yapay zekâya öğretiyor"
+title: "Carnegie Mellon Üniversitesi Araştırmacıları Amerikan Futbolunu Yapay Zekâya Öğretiyor"
 description: "NFL ile iş birliği yapan araştırmacılar, devasa video ve oyuncu takip verilerini kullanarak oyunun inceliklerini anlayan ve stratejik tahminler yürüten temel modeller geliştiriyor."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

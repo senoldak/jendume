@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tolan secures $30 million in funding for its AI companion application"
+title: "Tolan Secures $30 Million in Funding for Its AI Companion Application"
 description: "Tolan, an AI companion designed to help users navigate daily life and emotions, has raised $30 million in a new funding round."
 category: ekonomi
 date: 2026-10-19T19:50:59.833Z

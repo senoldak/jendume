@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Apple arasında gizli ürün planları krizi derinleşiyor"
+title: "OpenAI ve Apple Arasında Gizli Ürün Planları Krizi Derinleşiyor"
 description: "OpenAI, şirketten ayrılıp Apple'a geçen eski bir çalışanın henüz piyasaya çıkmamış ürünlere ait gizli dosyaları taşıdığını ve üst düzey yöneticilere sunduğunu iddia ediyor."
 category: teknoloji
 date: 2026-10-15T12:50:59.336Z

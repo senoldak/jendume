@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google AI Mode introduces temporary threads for enhanced user privacy"
+title: "Google AI Mode Introduces Temporary Threads for Enhanced User Privacy"
 description: "Google is rolling out a 'Temporary Threads' feature for its AI-powered search experience, allowing users to engage in chats that are not saved to their history."
 category: yapay-zeka
 date: 2026-11-19T09:50:58.427Z

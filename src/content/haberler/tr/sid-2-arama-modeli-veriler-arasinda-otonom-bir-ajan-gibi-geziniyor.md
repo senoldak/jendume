@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SID-2 arama modeli veriler arasında otonom bir ajan gibi geziniyor"
+title: "SID-2 Arama Modeli Veriler Arasında Otonom Bir Ajan Gibi Geziniyor"
 description: "SID AI tarafından geliştirilen yeni SID-2 modeli, geleneksel sabit arama yöntemleri yerine verileri okuyup bir sonraki adımı kendisi belirleyen otonom bir yapı sunuyor."
 category: yapay-zeka
 date: 2026-11-18T07:51:00.288Z

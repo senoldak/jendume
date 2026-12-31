@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Stagwell launches advertising platform for AI agents"
+title: "Stagwell Launches Advertising Platform for AI Agents"
 description: "Marketing group Stagwell has integrated Mobian's Agent Ads into its Media Machine platform, allowing brands to target AI agents."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

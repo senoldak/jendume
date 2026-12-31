@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic researcher Levent Alpöge faces boycott over AI math proofs"
+title: "Anthropic Researcher Levent Alpöge Faces Boycott over AI Math Proofs"
 description: "The release of millions of lines of obfuscated AI-generated code for mathematical proofs has prompted a debate on ethics and transparency."
 category: perspektif
 date: 2026-12-24T09:50:55.253Z

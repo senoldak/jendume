@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA introduces new CUDA-X libraries to accelerate scientific discovery"
+title: "NVIDIA Introduces New CUDA-X Libraries to Accelerate Scientific Discovery"
 description: "NVIDIA has released expanded CUDA-X libraries to help researchers across astrophysics, fusion energy, drug discovery, and biology process massive datasets faster."
 category: bilim
 date: 2026-11-16T19:13:24.746Z

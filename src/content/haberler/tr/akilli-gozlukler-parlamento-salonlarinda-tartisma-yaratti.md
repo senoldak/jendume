@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Akıllı gözlükler parlamento salonlarında tartışma yarattı"
+title: "Akıllı Gözlükler Parlamento Salonlarında Tartışma Yarattı"
 description: "Politikacıların konuşma sırasında yapay zekâ destekli akıllı gözlük kullanması, parlamento salonlarında gizlilik ve güvenlik endişelerini beraberinde getirdi."
 category: perspektif
 date: 2026-10-14T16:51:03.626Z

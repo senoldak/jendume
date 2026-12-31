@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Smart glasses spark debate inside parliamentary chambers"
+title: "Smart Glasses Spark Debate Inside Parliamentary Chambers"
 description: "Politicians using AI-enabled smart glasses during speeches have triggered urgent calls for bans and stricter security reviews in Westminster."
 category: perspektif
 date: 2026-10-14T16:51:03.626Z

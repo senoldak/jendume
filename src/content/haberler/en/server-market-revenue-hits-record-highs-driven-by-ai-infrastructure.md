@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Server market revenue hits record highs driven by AI infrastructure"
+title: "Server Market Revenue Hits Record Highs Driven by AI Infrastructure"
 description: "Global server revenue reached a record 227.6 billion dollars in the third quarter, fueled by the massive demand for AI-capable hardware."
 category: teknoloji
 date: 2026-12-16T17:50:57.300Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Nemotron 3.5 Super VL modeli Amazon SageMaker platformuna eklendi"
+title: "NVIDIA Nemotron 3.5 Super VL Modeli Amazon SageMaker Platformuna Eklendi"
 description: "NVIDIA'nın yeni çok modlu yapay zekâ modeli, metin, görsel ve video verilerini işleme yeteneğiyle SageMaker kullanıcılarına sunuldu."
 category: yapay-zeka
 date: 2026-11-09T21:50:51.242Z

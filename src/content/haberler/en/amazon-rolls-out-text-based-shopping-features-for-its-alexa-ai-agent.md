@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon rolls out text-based shopping features for its Alexa AI agent"
+title: "Amazon Rolls Out Text-Based Shopping Features for Its Alexa AI Agent"
 description: "Amazon is launching a new texting feature for its Alexa for Shopping AI agent, allowing select users in the US to place orders and search for products directly via text messages."
 category: teknoloji
 date: 2026-11-06T17:50:53.223Z

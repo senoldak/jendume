@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Desert Ant Labs raises 21 million euros for on-device AI model development"
+title: "Desert Ant Labs Raises 21 Million Euros for On-Device AI Model Development"
 description: "The Amsterdam-based startup secured seed funding to build small, task-specific AI models that run locally on phones and laptops instead of relying on cloud servers."
 category: ekonomi
 date: 2026-12-21T09:51:00.381Z

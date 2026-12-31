@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Second Nature CEO'su Ariel Hitron yapay zekâ avatarlarını değerlendirdi"
+title: "Second Nature CEO'su Ariel Hitron Yapay Zekâ Avatarlarını Değerlendirdi"
 description: "Yapay zekâ sohbet botlarına insan yüzü eklenmesi kullanıcı güvenini nasıl etkiliyor? Uzmanlar görünümün değil, anlaşılmanın daha önemli olduğunu belirtiyor."
 category: yapay-zeka
 date: 2026-10-20T09:50:56.012Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hewlett Packard Enterprise and Daxa strengthen data governance for AI agents"
+title: "Hewlett Packard Enterprise and Daxa Strengthen Data Governance for AI Agents"
 description: "As enterprises grant AI agents access to sensitive data, Hewlett Packard Enterprise and Daxa are working to enforce governance directly at the data layer."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

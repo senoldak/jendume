@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Unitree H2-X humanoid robot unveiled with high physical capabilities"
+title: "Unitree H2-X Humanoid Robot Unveiled with High Physical Capabilities"
 description: "Unitree's new humanoid robot H2-X showcases car-lifting strength and martial arts skills, though technical details remain scarce."
 category: teknoloji
 date: 2026-10-26T11:50:59.153Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GitHub kodlama ajanı maliyetini düşüren yeni sistemini tanıttı"
+title: "GitHub Kodlama Ajanı Maliyetini Düşüren Yeni Sistemini Tanıttı"
 description: "GitHub, yapay zekâ kodlama ajanlarının performansını artırırken maliyetleri önemli ölçüde düşüren Copilot Fusion sistemini duyurdu."
 category: teknoloji
 date: 2026-12-20T19:50:58.393Z

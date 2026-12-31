@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Max Planck Institute study highlights human learning as key to AI collaboration"
+title: "Max Planck Institute Study Highlights Human Learning as Key to AI Collaboration"
 description: "Researchers at the Max Planck Institute for Human Development demonstrate that learning processes and feedback are critical for successful human-AI teamwork."
 category: bilim
 date: 2026-10-17T03:50:54.401Z

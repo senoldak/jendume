@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reports 16.8 billion dollar revenue in the third quarter"
+title: "Anthropic Reports 16.8 Billion Dollar Revenue in the Third Quarter"
 description: "Preparing for an initial public offering, artificial intelligence company Anthropic significantly increased its third-quarter revenue and achieved profitability for the first time."
 category: ekonomi
 date: 2026-10-15T06:50:52.295Z

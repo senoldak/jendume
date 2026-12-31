@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI matematik, bilgisayar bilimi ve fizik alanlarında üç yeni keşif duyurdu"
+title: "OpenAI Matematik, Bilgisayar Bilimi ve Fizik Alanlarında Üç Yeni Keşif Duyurdu"
 description: "OpenAI, yapay zekâ modellerinin matematik, bilgisayar bilimi ve fizik alanlarında önemli keşiflere imza attığını duyurarak akademik topluluklarla iş birliği süreci başlattı."
 category: bilim
 date: 2026-10-26T21:50:59.976Z

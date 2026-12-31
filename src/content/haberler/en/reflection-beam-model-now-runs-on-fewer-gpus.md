@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reflection Beam model now runs on fewer GPUs"
+title: "Reflection Beam Model Now Runs on Fewer GPUs"
 description: "Reflection AI has optimized its Beam large language model, significantly reducing hardware requirements and increasing processing speed."
 category: teknoloji
 date: 2026-12-28T21:50:58.258Z

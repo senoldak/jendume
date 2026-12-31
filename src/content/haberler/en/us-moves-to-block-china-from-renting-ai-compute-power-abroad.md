@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US moves to block China from renting AI compute power abroad"
+title: "US Moves to Block China from Renting AI Compute Power Abroad"
 description: "The US Commerce Department is closing loopholes that allowed Chinese firms to access advanced Nvidia AI chips via overseas cloud data centers."
 category: dunya
 date: 2026-11-17T17:50:56.283Z

@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "in-the-eu-in-2025-38-6-of-solar-photovoltaic-electricity-was-generated-in-summer"
 uretim: yazi-isleri
-title: "AB'de 2025 yılında fotovoltaik güneş elektriğinin %38,6'sı yaz aylarında, %10,8'i kış aylarında üretildi"
+title: "AB'de 2025 Yılında Fotovoltaik Güneş Elektriğinin %38,6'sı Yaz Aylarında, %10,8'i Kış Aylarında Üretildi"
 description: "Haziran–Ağustos payı Finlandiya'da %50,3, İspanya'da %36,1. Yıllık üretim 2019–2025 arasında 3,02 katına çıktı; aylara dağılımın biçimi büyük ölçüde aynı kaldı."
 category: bilim
 why_matters: "Güneş panellerinden (fotovoltaik) üretilen elektrik 2025 yılında AB'nin net elektrik üretiminin %12,9'unu oluşturdu; ama bu pay yıl içinde %4,1 ile %22,0 arasında gidip geldi. Yıllık toplam bu dalgayı gizliyor; aylık veri onu görünür kılıyor."
@@ -21,7 +21,7 @@ Aynı veride ikinci bir karşılaştırma var. Haziranda güneşin payı AB'nin 
 
 Yazının konusu mevsim farkının büyüklüğü. Önce altı ülkenin 2025 yılına, sonra AB toplamına bakıyoruz. Ardından 2017–2026 arasında kronolojik bir çizgi izleyip yıllık toplam büyürken aylık biçimin değişip değişmediğini soruyoruz. Metinde “yaz” Haziran–Ağustos'u, “kış” ise Ocak, Şubat ve Aralık'ı anlatıyor; bu tanımı yöntem bölümünde açıklıyoruz. Net üretim, Eurostat'ın veri tanımına göre santralin kendi kullanımı düşüldükten sonra kalan elektriktir.
 
-## Altı ülkede bir yılın seyri
+## Altı Ülkede Bir Yılın Seyri
 
 Ocak ayından başlayalım. Aşağıdaki küçük grafikler altı ülkenin 2025 yılını gösteriyor. Her panelde bir ayın değeri, o ülkenin yıllık güneş elektriği toplamına bölünmüş. Yani panellerde ülkenin büyüklüğü değil, yılın biçimi karşılaştırılıyor. Bu altı ülke bir sıralama ya da tam liste değil; güneydeki üç ülkeyi, ortadaki bir büyük üreticiyi ve iki kuzey ülkesini yan yana koymak için derlendi.
 
@@ -34,7 +34,7 @@ Almanya'da eğri daha dik. En yüksek ay haziran ve payı %14,0; aralıkta pay %
 
 Güneş santrali güneş ışığıyla çalışır ve ışık yıl içinde değişir; yani bir mevsim farkı beklenir. Ama beklenti ile ölçü aynı şey değil. Bu yazı sebep aramıyor, verinin gösterdiği büyüklüğü yazıyor. Panellerin dikey ekseni ortak ve sıfırdan başlamıyor; eksen bütün değerlerin en küçüğü ile en büyüğü arasında kuruluyor. Bir panelde yüksek görünen eğri, gerçekten daha yüksek bir paya karşılık geliyor.
 
-## AB toplamında ay ay: 2025 yılı
+## AB Toplamında Ay Ay: 2025 Yılı
 
 Ülkeleri üst üste koyunca AB toplamı ortaya çıkıyor. Ocak 2025'te AB'nin güneş santralleri 10.409 GWh üretti. Martta değer 28.158 GWh'ye çıktı. Mayıs 41.298 GWh ile bunu izledi ve haziran 45.625 GWh ile tepeyi gördü. Eylülde değer 32.275 GWh'ye indi; kasımda 14.236, aralıkta 10.113 GWh oldu.
 
@@ -43,7 +43,7 @@ Güneş santrali güneş ışığıyla çalışır ve ışık yıl içinde deği
 
 Grafikte iki şey öne çıkıyor. Birincisi, yaz zirvesi tek bir ay değil, geniş bir plato: haziran, temmuz ve ağustos birlikte yıllık üretimin %38,6'sını taşıyor. İkincisi, kış çukuru da geniş: ocak, şubat ve aralık birlikte yalnızca %10,8 tutuyor. İki pay arasındaki fark 27,9 puan. Yılı altı aylık iki yarıya bölmek de aynı şeyi gösteriyor: nisandan eylüle kadar olan altı ay yıllık üretimin %70,5'ini taşıdı. Yani üretim yıl içine eşit yayılmıyor; yılın ortasındaki aylar, başındaki ve sonundaki aylardan belirgin biçimde daha fazla pay alıyor.
 
-## Toplam üç katına çıktı, biçim yerinde kaldı
+## Toplam Üç Katına Çıktı, Biçim Yerinde Kaldı
 
 Şimdi zamanda geri gidelim. 2019 yılında AB'nin güneş elektriği toplamı 113.753 GWh idi. 2025 yılında 343.137 GWh'ye ulaştı; yıllık üretim 3,02 katına çıktı. Mevsimsellik bu büyümeyle azaldı mı, arttı mı? Bunu görmek için her ayın payına bakıyoruz: ayın üretimini o yılın toplamına bölüyoruz ve iki yılı yan yana koyuyoruz.
 
@@ -54,7 +54,7 @@ Grafikte iki şey öne çıkıyor. Birincisi, yaz zirvesi tek bir ay değil, gen
 
 Mutlak değerlere bakınca da büyüme görülüyor: haziran ayı 2019 yılında 15.448 GWh iken 2025 yılında 45.625 GWh oldu; aralık ayı 3.620 GWh'den 10.113 GWh'ye çıktı. Her iki ay da büyüdü, ama büyüme ayları birbirine yaklaştırmadı. Bu bulgu önemli bir ayrımı gösteriyor. Toplam üretim üç katına çıkabilir, ama o üretimin yıl içine dağılımı aynı kalabilir. Veri kapasiteyi ya da yatırımı ölçmüyor; yalnızca üretimin hangi aylarda gerçekleştiğini söylüyor.
 
-## Dokuz yılın tepe ve dip ayı
+## Dokuz Yılın Tepe ve Dip Ayı
 
 Bu biçimin yalnızca 2025 yılına özgü olup olmadığını anlamak için 2017–2025 arasında her yılın en yüksek ve en düşük ayını bulduk ve ikisinin oranını hesapladık. Sonuç dar bir aralıkta: oran her yıl 4,39 ile 5,55 kat arasında kaldı. En düşük oran 2024 yılında (4,39 kat), en yüksek oran 2022 yılında (5,55 kat) görüldü. 2025 yılında oran 4,51 kat. Yıl yıl oranlar şöyle: 2017 yılında 4,73, 2018 yılında 5,00, 2019 yılında 4,47, 2020 yılında 5,38, 2021 yılında 5,30, 2022 yılında 5,55, 2023 yılında 5,08, 2024 yılında 4,39 ve 2025 yılında 4,51 kat. Dokuz yılın ilkinde, 2017 yılında, tepe ay haziran (12.995 GWh), dip ay aralık (2.746 GWh) idi.
 
@@ -62,7 +62,7 @@ Tepe ay beş yılda haziran, dört yılda temmuz oldu. Dip ay altı yılda aral�
 
 Güneşin AB'nin toplam net elektrik üretimindeki yıllık payı da aynı sürede büyüdü: 2017 yılında %3,6, 2021 yılında %5,7, 2025 yılında %12,9. Pay büyüdü, oran sabit kaldı; payın büyümesi yıl içindeki biçimi değiştirmedi.
 
-## Gösterdiğimiz altı ülkede güneyden kuzeye: oran ve yaz–kış farkı
+## Gösterdiğimiz Altı Ülkede Güneyden Kuzeye: Oran ve Yaz–kış Farkı
 
 Ülkelere dönersek, gösterdiğimiz altı ülkede iki ölçü aynı sıralamayı veriyor: Yunanistan, İspanya, İtalya, Almanya, İsveç, Finlandiya. Birincisi tepe ay ile dip ay oranı. İkincisi yaz payı ile kış payı arasındaki fark. Tabloda ikisi yan yana duruyor; satırlar bu sıraya göre dizildi, AB toplamı sıranın ortasına, Türkiye ise ölçü olarak en sona konuldu.
 
@@ -79,19 +79,19 @@ Eurostat aynı seriyi Türkiye için de yayımlıyor. 2025 yılında Türkiye'de
 
 Yunanistan'da dip ayın aralık değil kasım olması da bir ayrıntı. Kasımda 457,8 GWh, aralıkta 504,0 GWh üretildi. “En düşük ay” her ülkede aynı takvim ayı değil; bu yüzden oranı hesaplarken her ülkenin kendi en düşük ayını aldık.
 
-## Ocak–Temmuz 2026: ilk yedi ay
+## Ocak–Temmuz 2026: İlk Yedi Ay
 
 Veri 2026 yılına da uzanıyor. Ocak–Temmuz 2026 döneminde AB'nin güneş elektriği 254.863 GWh oldu. Aynı yedi ay 2025 yılında 221.791 GWh idi; fark %14,9. Temmuz 2026'nın değeri 54.352 GWh; bu, 2025 yılında en yüksek ay olan haziranın (45.625 GWh) üzerinde. Temmuz ayını kendi geçen yılıyla karşılaştırırsak, 2025 yılında 44.215 GWh olan değer %22,9 artmış.
 
 Bunu bir tahmine çevirmiyoruz. Yılın geri kalanı için düzey ya da yön yazmak bu yazının işi değil. Yalnızca şunu söylüyoruz: Ocak–Temmuz toplamı bir önceki yılın aynı dönemini aştı. Yılın aylık biçimini ise 2026 yılı tamamlandığında 2017–2025 çizgisiyle yeniden karşılaştırmak mümkün olacak.
 
-## Karşı okuma: bu pay neyi söylemiyor
+## Karşı Okuma: Bu Pay Neyi Söylemiyor
 
 Verinin yanlış okunabileceği üç yer var. Birincisi, aylık pay biçimi gösterir, düzeyi göstermez. Finlandiya'nın 2025 yılı toplamı 978 GWh, İtalya'nınki 44.323 GWh; Finlandiya'nın yaz payı daha yüksek olsa da üretimi çok daha küçük. İkincisi, Eurostat'ın serisi ülkelerin bildirdiği değerlerin derlemesidir; ülkelerin kapsamı (örneğin çatı sistemlerinin ne ölçüde sayıldığı) bu veri setinden tek başına anlaşılamıyor. Üçüncüsü, tepe/dip oranı yalnızca iki aya dayanır; tek bir ayın değeri değişirse oran da değişir. Bir de ağırlık meselesi var: AB toplamındaki 2025 yılı üretiminin %25,5'i Almanya'dan, %14,6'sı İspanya'dan, %12,9'u İtalya'dan geliyor. AB eğrisi bu yüzden kuzey ve güney eğrilerinin eşit bir karışımı değil; ağırlığı büyük üreticilerin biçimi belirliyor.
 
 Bir başka okuma mevsimselliği bir sorun gibi çerçeveler. Biz bunu yapmıyoruz. Güneş üretiminin yaz tepeli olması verinin gösterdiği bir olgu; bunun iyi ya da kötü olduğuna dair bir değerlendirme veri setinde yok ve bizim de yazacağımız bir şey değil. Şebeke, depolama ya da talep konuları kapsam dışında.
 
-## Veri kesin değil: revizyon ve küçük değerler
+## Veri Kesin Değil: Revizyon ve Küçük Değerler
 
 Eurostat'ın aylık serisi güncellenebilir. Veri seti 22 Ekim 2026'da güncellenmişti; sonraki sürümlerde geçmiş aylar revize edilebilir. Kullandığımız değerler arasında yalnızca İspanya'nın 2025 yılı değerleri Eurostat tarafından tahmin (estimated) bayrağıyla yayımlanıyor; yani kesinleşmiş değer olmayabilir. İspanya rakamlarının kesinleşmiş değerlerden bir miktar ayrılması mümkün.
 
@@ -99,7 +99,7 @@ Küçük değerler yuvarlamaya duyarlı. Finlandiya'nın aralık ayı 3 GWh, oca
 
 Son olarak, bu yazı yalnızca güneş fotovoltaik üretimini ele alıyor. Toplam net üretim yalnızca güneşin payını hesaplamak için kullanıldı.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Veriyi Eurostat'ın aylık net elektrik üretimi tablosundan (yakıt türüne göre) çektik. Güneş için “güneş fotovoltaik” yakıt kodunu, toplam için “toplam” kodunu, birim olarak gigavatsaati seçtik. AB için birleşik seriyi, ülkeler için İspanya, İtalya, Yunanistan, Almanya, İsveç ve Finlandiya serilerini aldık.
 

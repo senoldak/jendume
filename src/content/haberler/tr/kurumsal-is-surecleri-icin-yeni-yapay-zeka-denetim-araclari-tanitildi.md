@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal iş süreçleri için yeni yapay zekâ denetim araçları tanıtıldı"
+title: "Kurumsal İş Süreçleri İçin Yeni Yapay Zekâ Denetim Araçları Tanıtıldı"
 description: "ServiceNow, yapay zekâ ajanlarının şirket içinde güvenli ve denetimli çalışmasını sağlayan AI Passport sistemini ve çalışanlara kod yazmadan asistan geliştirme imkânı sunan yeni araçlarını duyurdu."
 category: teknoloji
 date: 2026-10-15T14:18:25.922Z

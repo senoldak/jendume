@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "KeLing Technology, zararlı yapay zekâ deepfake içerik ağı kurmakla suçlanıyor"
+title: "KeLing Technology, Zararlı Yapay Zekâ Deepfake İçerik Ağı Kurmakla Suçlanıyor"
 description: "Araştırmacılar, Apple ve Google mağazalarında sıradan hizmetler gibi gizlenen yüzlerce uygulamanın cinsel içerikli yapay zekâ deepfake görselleri ürettiğini ortaya çıkardı."
 category: perspektif
 date: 2026-11-02T11:50:57.538Z

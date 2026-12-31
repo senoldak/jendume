@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yeni yapay zekâ destekli moda uygulaması Style Sketch'i tanıttı"
+title: "Meta Yeni Yapay Zekâ Destekli Moda Uygulaması Style Sketch'i Tanıttı"
 description: "Meta, kullanıcıların mevcut kıyafetlerini dijital bir gardıroba dönüştüren ve yapay zekâ ile kombin önerileri sunan Style Sketch uygulamasını sessizce kullanıma sundu."
 category: yapay-zeka
 date: 2026-10-29T19:51:47.673Z

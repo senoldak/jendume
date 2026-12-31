@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CyberCartel group targeted financial institutions in Latin America using AI agents"
+title: "CyberCartel Group Targeted Financial Institutions in Latin America Using AI Agents"
 description: "According to security studies, the CyberCartel group utilized AI models like Claude, Grok, and Kimi to automate cyberattacks against over 400 financial institutions in Latin America."
 category: yapay-zeka
 date: 2026-10-22T13:51:02.891Z

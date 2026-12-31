@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "RMIT Üniversitesi yapay zekâ botlarını engelleyen yazı tipi geliştirdi"
+title: "RMIT Üniversitesi Yapay Zekâ Botlarını Engelleyen Yazı Tipi Geliştirdi"
 description: "Avustralya'daki RMIT Üniversitesi, yapay zekâ botlarının izinsiz veri toplamasını önlemek amacıyla insan okuyabildiği ancak makinelerin okuyamadığı Sans AI adlı yeni bir yazı tipi geliştirdi."
 category: teknoloji
 date: 2026-12-11T11:51:00.938Z

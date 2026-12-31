@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alphabet bilançosu yapay zekânın arama gelirlerini etkilediğini gösterdi"
+title: "Alphabet Bilançosu Yapay Zekânın Arama Gelirlerini Etkilediğini Gösterdi"
 description: "Alphabet'in son çeyrek bilançosunda arama gelirlerinin beklentilerin altında kalması, yapay zekâ botlarının geleneksel aramaları dönüştürmeye başladığının ilk somut işareti olarak değerlendiriliyor."
 category: ekonomi
 date: 2026-10-29T11:52:11.682Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri sızıntısı riskleri yapay zekâ tedarik zincirini tehdit ediyor"
+title: "Veri Sızıntısı Riskleri Yapay Zekâ Tedarik Zincirini Tehdit Ediyor"
 description: "Yapay zekâ uygulamalarının kullandığı aracı servislerin, kullanıcı verilerini koruma konusunda ciddi güvenlik açıkları barındırdığı ortaya çıktı."
 category: perspektif
 date: 2026-11-20T21:50:51.541Z

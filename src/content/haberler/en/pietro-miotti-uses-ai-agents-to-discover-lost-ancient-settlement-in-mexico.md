@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pietro Miotti uses AI agents to discover lost ancient settlement in Mexico"
+title: "Pietro Miotti Uses AI Agents to Discover Lost Ancient Settlement in Mexico"
 description: "Researcher Pietro Miotti deployed AI agents and NASA LiDAR data to uncover the traces of a previously unrecorded ancient site in Mexico."
 category: bilim
 date: 2026-11-11T05:50:53.134Z

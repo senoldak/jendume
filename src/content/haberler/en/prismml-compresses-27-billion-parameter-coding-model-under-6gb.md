@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PrismML compresses 27-billion parameter coding model under 6GB"
+title: "PrismML Compresses 27-Billion Parameter Coding Model Under 6GB"
 description: "PrismML brings high-performance coding capabilities to consumer hardware with a new, highly compressed model."
 category: teknoloji
 date: 2026-12-17T13:50:50.334Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Statista sacrifices search traffic to protect proprietary data from AI scrapers"
+title: "Statista Sacrifices Search Traffic to Protect Proprietary Data from AI Scrapers"
 description: "The company moved its content behind a registration wall to prevent AI models from scraping its data without authorization."
 category: ekonomi
 date: 2026-11-26T13:50:51.299Z

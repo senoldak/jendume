@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Skyfall AI introduces SKY-001 for physical engineering design"
+title: "Skyfall AI Introduces SKY-001 for Physical Engineering Design"
 description: "Skyfall AI has announced SKY-001, a new engineering AI model designed to plan and assemble physical products piece by piece."
 category: yapay-zeka
 date: 2026-10-27T05:51:02.005Z

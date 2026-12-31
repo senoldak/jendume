@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Agile Robots, SoftBank liderliğindeki yatırımla 8,5 milyar dolar değerlemeye ulaştı"
+title: "Agile Robots, SoftBank Liderliğindeki Yatırımla 8,5 Milyar Dolar Değerlemeye Ulaştı"
 description: "Münih merkezli robotik şirketi Agile Robots, insansı robot üretimini ve küresel operasyonlarını genişletmek için 500 milyon dolarlık yeni yatırım aldı."
 category: ekonomi
 date: 2026-11-12T09:50:49.333Z

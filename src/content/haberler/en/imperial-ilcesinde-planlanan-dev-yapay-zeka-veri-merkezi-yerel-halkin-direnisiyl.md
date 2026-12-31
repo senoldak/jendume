@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Imperial county massive AI datacenter project faces fierce community resistance"
+title: "Imperial County Massive AI Datacenter Project Faces Fierce Community Resistance"
 description: "A proposed massive artificial intelligence datacenter in California's Imperial county, led by a developer, has hit roadblocks due to local lawsuits and environmental concerns."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

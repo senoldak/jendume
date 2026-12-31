@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elon Musk and Mark Zuckerberg adopt super intelligence terminology on earnings calls"
+title: "Elon Musk and Mark Zuckerberg Adopt Super Intelligence Terminology on Earnings Calls"
 description: "Elon Musk and Mark Zuckerberg have started using the term super intelligence instead of artificial intelligence during earnings calls following government directives."
 category: dunya
 date: 2026-10-30T11:51:34.759Z

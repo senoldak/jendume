@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity improves agent task efficiency by pairing strong and cheap models"
+title: "Perplexity Improves Agent Task Efficiency by Pairing Strong and Cheap Models"
 description: "Perplexity demonstrated that a strong AI model delegating subtasks to a cheaper model outperforms automatic routing systems in agent-based tasks."
 category: yapay-zeka
 date: 2026-12-15T11:50:54.824Z

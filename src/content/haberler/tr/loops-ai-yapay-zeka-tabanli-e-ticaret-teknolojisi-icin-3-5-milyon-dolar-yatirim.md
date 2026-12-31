@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Loops AI, yapay zekâ tabanlı e-ticaret teknolojisi için 3,5 milyon dolar yatırım aldı"
+title: "Loops AI, Yapay Zekâ Tabanlı E-Ticaret Teknolojisi İçin 3,5 Milyon Dolar Yatırım Aldı"
 description: "Türk yapay zekâ girişimi Loops AI, e-ticarette arama kutusu dönemini kapatan teknolojisini uluslararası pazara taşımak için 3,5 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-10-17T09:50:58.218Z

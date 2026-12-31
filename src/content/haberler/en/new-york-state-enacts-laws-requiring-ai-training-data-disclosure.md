@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New York state enacts laws requiring AI training data disclosure and labeling"
+title: "New York State Enacts Laws Requiring AI Training Data Disclosure and Labeling"
 description: "New York state has signed two new laws requiring developers to publish summaries of AI training datasets and mandate metadata for AI-generated content."
 category: dunya
 date: 2026-12-21T19:50:59.825Z

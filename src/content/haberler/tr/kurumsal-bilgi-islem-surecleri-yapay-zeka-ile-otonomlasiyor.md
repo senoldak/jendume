@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal bilgi işlem süreçleri yapay zekâ ile otonomlaşıyor"
+title: "Kurumsal Bilgi İşlem Süreçleri Yapay Zekâ ile Otonomlaşıyor"
 description: "LogicMonitor etkinliğinde tanıtılan yapay zekâ tabanlı gözlemlenebilirlik araçları, şirketlerin karmaşık altyapılarını yönetme ve olaylara müdahale etme biçimini değiştiriyor."
 category: teknoloji
 date: 2026-10-16T00:51:14.401Z

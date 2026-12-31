@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK puts 130 million pounds into AI cyber defence as part of massive package"
+title: "UK Puts 130 Million Pounds into AI Cyber Defence as Part of Massive Package"
 description: "The UK government has allocated over 600 million pounds for artificial intelligence initiatives, featuring a 130 million pound investment in AI-driven cyber defence."
 category: dunya
 date: 2026-10-26T19:51:00.942Z

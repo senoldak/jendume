@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Malware analysis drops from weeks to hours"
+title: "Malware Analysis Drops from Weeks to Hours"
 description: "SentinelOne has drastically cut the time required for reverse-engineering sophisticated malware from weeks down to mere hours using OpenAI technology."
 category: teknoloji
 date: 2026-10-14T18:50:57.817Z

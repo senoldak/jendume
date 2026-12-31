@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Longer videos and voice filmmaking arrive for creators"
+title: "Longer Videos and Voice Filmmaking Arrive for Creators"
 description: "Higgsfield AI pushes video generation limits beyond ten minutes, empowering creators with advanced visual and text-rendering models."
 category: yapay-zeka
 date: 2026-10-13T20:51:04.486Z

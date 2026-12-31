@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia hisseleri veri merkezi endişeleriyle sert düştü"
+title: "Nvidia Hisseleri Veri Merkezi Endişeleriyle Sert Düştü"
 description: "ABD borsalarında yapay zekâ altyapı sağlayıcıları ve çip üreticileri, veri merkezlerine yönelik siyasi tepkiler ve seçim sonuçlarının ardından ayların en büyük düşüşünü yaşadı."
 category: ekonomi
 date: 2026-11-06T09:50:52.381Z

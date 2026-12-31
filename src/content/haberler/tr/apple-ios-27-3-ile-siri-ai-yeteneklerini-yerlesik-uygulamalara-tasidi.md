@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, iOS 27.3 ile Siri AI yeteneklerini yerleşik uygulamalara taşıdı"
+title: "Apple, iOS 27.3 ile Siri AI Yeteneklerini Yerleşik Uygulamalara Taşıdı"
 description: "Apple, yeni güncellemesiyle Siri AI'ın Safari, Mesajlar ve Notlar gibi uygulamalarda 30'dan fazla işlemi doğrudan gerçekleştirmesini sağlıyor."
 category: teknoloji
 date: 2026-12-15T17:51:02.539Z

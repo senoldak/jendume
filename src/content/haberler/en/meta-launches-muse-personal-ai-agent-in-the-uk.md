@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta launches Muse personal AI agent in the UK"
+title: "Meta Launches Muse Personal AI Agent in the UK"
 description: "Meta has introduced its autonomous AI assistant, Muse, to the UK market, enabling users to automate shopping and daily task management."
 category: yapay-zeka
 date: 2026-11-24T07:50:51.886Z

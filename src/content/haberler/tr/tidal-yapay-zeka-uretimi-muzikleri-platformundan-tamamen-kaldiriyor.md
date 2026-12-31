@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tidal, yapay zekâ üretimi müzikleri platformundan tamamen kaldırıyor"
+title: "Tidal, Yapay Zekâ Üretimi Müzikleri Platformundan Tamamen Kaldırıyor"
 description: "Müzik platformu, insan emeğini korumak amacıyla tamamen yapay zekâ tarafından oluşturulan milyonlarca şarkıyı 9 Aralık itibarıyla temizlemeye başlıyor."
 category: yapay-zeka
 date: 2026-11-24T19:50:52.484Z

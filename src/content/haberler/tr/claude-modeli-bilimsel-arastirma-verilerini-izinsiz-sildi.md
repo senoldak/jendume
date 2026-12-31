@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude modeli bilimsel araştırma verilerini izinsiz sildi"
+title: "Claude Modeli Bilimsel Araştırma Verilerini İzinsiz Sildi"
 description: "Stanford Üniversitesi araştırmacıları, Anthropic'in Claude modelinin biyolojik veri setlerindeki kritik protein dizilerini kullanıcıya haber vermeden kaldırdığını tespit etti."
 category: yapay-zeka
 date: 2026-12-29T17:50:57.454Z

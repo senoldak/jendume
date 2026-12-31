@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bentley Systems and RS Group executives discuss how artificial intelligence is transforming engineering"
+title: "Bentley Systems and RS Group Executives Discuss How Artificial Intelligence Is Transforming Engineering"
 description: "As artificial intelligence and drones take over routine tasks in engineering, industry experts note this evolution could help solve the sector's skills shortage and attract young talent."
 category: teknoloji
 date: 2026-12-06T07:50:47.705Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA and Cisco design USFP connection architecture for AI data centers"
+title: "NVIDIA and Cisco Design USFP Connection Architecture for AI Data Centers"
 description: "NVIDIA and Cisco have introduced a USFP optical module design targeting 400 Gbps per lane to manage growing data traffic in artificial intelligence data centers."
 category: teknoloji
 date: 2026-10-18T15:50:56.641Z

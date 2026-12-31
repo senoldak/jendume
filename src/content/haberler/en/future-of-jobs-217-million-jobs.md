@@ -4,7 +4,7 @@ uretim: ajan
 yaziTuru: analiz
 lang: en
 esId: "isin-gelecegi-217-milyon-is"
-title: "AI will create and destroy the most jobs; employers expect its net effect to be close to zero"
+title: "AI Will Create and Destroy the Most Jobs; Employers Expect Its Net Effect to Be Close to Zero"
 description: "In the World Economic Forum's new report, employers expect a net gain of 89 million jobs by 2032. Most of that gain comes from population, climate and trade."
 category: ekonomi
 dizi:
@@ -24,13 +24,13 @@ The World Economic Forum's (WEF) Future of Jobs Report 2027, published on 3 Dece
 
 The finding that will draw the most attention concerns AI. Sixty per cent of employers think AI will transform their business more than anything else, and in the report's estimate AI both creates and destroys more jobs than any other trend. Because the two effects almost cancel out, however, AI's net contribution comes to only 0.4 million jobs. Most of the net gain comes from elsewhere: population, climate and trade.
 
-## Whose expectations?
+## Whose Expectations?
 
 The figures come from a survey the WEF carried out between May and September 2026 among more than 1,500 large employers. These companies employ more than 24 million people across 55 economies. Only companies with at least 500 employees worldwide could take part, so small businesses and the informal economy are outside its scope.
 
 The report does not present these figures as a forecast; it stresses that they reflect how large employers see the future. The WEF converts occupation-level expectations into job numbers by combining them with employment data from the International Labour Organization (ILO). The occupations covered by the calculation account for roughly half of global employment, 1.48 billion workers; every job count in this article refers to that segment.
 
-## About a quarter of jobs change hands
+## About a Quarter of Jobs Change Hands
 
 Over five years, the jobs created and lost together amount to 23% of covered employment. The report divides this movement among five families of trends:
 
@@ -46,7 +46,7 @@ The remaining 19 million net jobs could not be attributed to a single family, be
 
 The table shows that technology and population make similar net contributions while causing very different amounts of upheaval. Technology moves 127 million jobs to add a net 23 million, whereas demographic change delivers roughly the same net gain with a third as much movement. The report itself describes technology's effect as shifting jobs from one occupation to another more than creating new ones.
 
-## The two faces of AI
+## The Two Faces of AI
 
 The largest movement within the technology family comes from generative and agentic AI. Employers expect this trend to create 19 million jobs by 2032 and to eliminate 18 million. Compared with the report two years ago, the change employers attribute to AI has nearly doubled, yet the net effect is still close to zero.
 
@@ -56,11 +56,11 @@ The gains gather elsewhere, in narrow technical specialisms such as information 
 
 On robots, expectations have reversed. The 2025 report saw robots and autonomous systems as the trend taking away the most jobs; this year physical automation and robotics, while still taking jobs from factory work, add close to 2 million jobs on net.
 
-## The report treats its own figures with caution
+## The Report Treats Its Own Figures with Caution
 
 The report suggests reading employers' expectations alongside what has actually happened so far, and acknowledges that the evidence is mixed. A study matching AI use with administrative records in Denmark found no measurable effect on earnings or hours worked. In the United States, no systematic rise in unemployment has been seen in the occupations most exposed to AI since ChatGPT's release in late 2022. Whether the expected movement materializes at this scale depends, in the report's words, on the path of the technology and on the decisions companies take in the coming years.
 
-## Where the net jobs really come from: population, climate, trade
+## Where the Net Jobs Really Come From: Population, Climate, Trade
 
 Among individual trends, the one adding the most net jobs is a growing working-age and youth population, at 11.2 million. Employers who consider this trend important for their company number only about a quarter, and the report writes that population may change job numbers more than perceived. Rising migration and labour mobility add a further net 8 million jobs. Population ageing, for its part, is the biggest driver of growth in nursing and in social work and counselling.
 
@@ -68,11 +68,11 @@ Climate and energy get less attention in this edition, but this is the family wh
 
 The only family that loses jobs is the macroeconomic one. Low growth and high interest rates and cost of capital together take away about 3 million net jobs, hitting consumer-facing workers such as shop salespeople, cashiers and waiting staff the hardest.
 
-## What the net figure does not show
+## What the Net Figure Does Not Show
 
 The report's own warning points the same way: how a worker will be affected by these trends depends on whether their own occupation is among the jobs being created or those being lost, which the global net figure does not show. Technology trends therefore deserve more attention than their net effect suggests, because they will force many workers to move from one occupation to another. The next two articles in the series look at both ends of that divide, the shrinking and the growing occupations.
 
-## How we read it
+## How We Read It
 
 - All figures are from the WEF's Future of Jobs Report 2027: key findings (pp. 6–8), introduction (pp. 10–11), Chapter 1 (pp. 12–13), and sections 2.2 and 2.3 (pp. 27–33).
 - The "created" and "lost" job figures are the WEF's estimates, combining employers' occupation-level expectations with ILO employment data. The method is described in the report's annex (p. 107).

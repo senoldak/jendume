@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kubernetes gets a second act as AI agents drive massive inference demand"
+title: "Kubernetes Gets a Second Act as AI Agents Drive Massive Inference Demand"
 description: "The rise of agentic AI systems turning single prompts into thousands of inference calls is giving the open-source orchestration platform a vital new role."
 category: teknoloji
 date: 2026-11-12T21:50:50.960Z

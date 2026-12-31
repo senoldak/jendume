@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Baseten, joey-1 modeliyle yapay zekâ kararlarını ucuzlatıyor"
+title: "Baseten, Joey-1 Modeliyle Yapay Zekâ Kararlarını Ucuzlatıyor"
 description: "Baseten, metin yazmak yerine sadece karar veren ve milyon token başına 0,01 dolar maliyetle çalışan yeni küçük dil modeli joey-1'i tanıttı."
 category: teknoloji
 date: 2026-10-29T19:51:47.673Z

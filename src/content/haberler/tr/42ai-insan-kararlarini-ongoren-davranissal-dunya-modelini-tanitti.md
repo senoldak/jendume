@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "42AI insan kararlarını öngören davranışsal dünya modelini tanıttı"
+title: "42AI İnsan Kararlarını Öngören Davranışsal Dünya Modelini Tanıttı"
 description: "Tel Aviv merkezli 42AI, bireylerin farklı koşullar altında nasıl kararlar alacağını öngörebilen yeni bir davranışsal dünya modeli geliştirdi."
 category: yapay-zeka
 date: 2026-11-02T17:51:00.306Z

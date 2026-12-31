@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Salesforce yeni araştırması tüketicilerin %74'ünün alışverişte yapay zekâ ajanlarına güvendiğini ortaya koydu"
+title: "Salesforce Yeni Araştırması Tüketicilerin %74'ünün Alışverişte Yapay Zekâ Ajanlarına Güvendiğini Ortaya Koydu"
 description: "Yeni bir araştırmaya göre tatil alışverişi yapanların %20'si yapay zekâ ajanlarını tavsiye için kullanırken, kullanıcılar henüz ödeme yetkisini yapay zekâya devretmeye çekiniyor."
 category: ekonomi
 date: 2026-11-19T07:50:52.701Z

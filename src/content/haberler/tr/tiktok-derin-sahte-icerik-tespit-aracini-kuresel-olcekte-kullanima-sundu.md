@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TikTok derin sahte içerik tespit aracını küresel ölçekte kullanıma sundu"
+title: "TikTok Derin Sahte İçerik Tespit Aracını Küresel Ölçekte Kullanıma Sundu"
 description: "TikTok, içerik üreticilerinin izinsiz oluşturulan yapay zekâ videolarını bulmasını sağlayan Likeness Detection aracını dünya genelinde erişime açtı."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

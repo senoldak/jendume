@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezleri 10 ABD eyaletinde yerel seçim gündeminde"
+title: "Veri Merkezleri 10 ABD Eyaletinde Yerel Seçim Gündeminde"
 description: "ABD'de 10 eyaletteki seçmenler, yapay zekâ veri merkezlerinin inşasını kısıtlayan veya düzenleyen 41 yerel oylama üzerinde karar veriyor."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

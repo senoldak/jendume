@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT reklam harcamaları küresel ölçekte hızla yükseliyor"
+title: "ChatGPT Reklam Harcamaları Küresel Ölçekte Hızla Yükseliyor"
 description: "Yapay zekâ platformlarındaki reklam harcamaları, özellikle ABD pazarında Nisan ayından bu yana %127 oranında artış gösterdi."
 category: ekonomi
 date: 2026-11-20T03:50:53.631Z

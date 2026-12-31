@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Clark Gable's digital likeness stars in an AI-generated drama series"
+title: "Clark Gable's Digital Likeness Stars in an AI-Generated Drama Series"
 description: "Hollywood legend Clark Gable returns to the screen in a 20-episode microdrama series created using artificial intelligence technology."
 category: yapay-zeka
 date: 2026-12-17T13:50:50.334Z

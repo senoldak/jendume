@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin merkezli yapay zekâ modelleri güvenlik ve veri gizliliği tartışmalarını tetikliyor"
+title: "Çin Merkezli Yapay Zekâ Modelleri Güvenlik ve Veri Gizliliği Tartışmalarını Tetikliyor"
 description: "Birleşik Krallık merkezli uzmanlar, düşük maliyetli Çin yapay zekâ modellerinin olası veri sızıntıları ve siyasi sansür riskleri barındırdığı konusunda uyarıda bulunuyor."
 category: perspektif
 date: 2026-10-17T15:50:56.276Z

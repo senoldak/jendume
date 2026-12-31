@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI launches Skydive feature for Mac to enable voice-controlled computer use"
+title: "OpenAI Launches Skydive Feature for Mac to Enable Voice-Controlled Computer Use"
 description: "OpenAI has introduced the Skydive interface, allowing Mac users to control their computers through voice commands."
 category: yapay-zeka
 date: 2026-12-15T09:50:56.122Z

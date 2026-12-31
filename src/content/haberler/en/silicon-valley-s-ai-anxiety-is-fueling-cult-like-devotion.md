@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Silicon Valley's AI anxiety is fueling cult-like devotion"
+title: "Silicon Valley's AI Anxiety Is Fueling Cult-like Devotion"
 description: "A growing sense of existential dread regarding AI is driving tech workers toward fringe spiritual groups and religious-like practices."
 category: perspektif
 date: 2026-11-21T17:50:54.453Z

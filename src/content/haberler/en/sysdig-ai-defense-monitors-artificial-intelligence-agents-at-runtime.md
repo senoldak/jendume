@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sysdig AI Defense monitors artificial intelligence agents at runtime"
+title: "Sysdig AI Defense Monitors Artificial Intelligence Agents at Runtime"
 description: "Sysdig has announced Sysdig AI Defense, a new solution designed to monitor AI agents in live environments and block risky actions."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

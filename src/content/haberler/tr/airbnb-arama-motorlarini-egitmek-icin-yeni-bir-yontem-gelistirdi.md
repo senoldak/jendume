@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Airbnb arama motorlarını eğitmek için yeni bir yöntem geliştirdi"
+title: "Airbnb Arama Motorlarını Eğitmek İçin Yeni Bir Yöntem Geliştirdi"
 description: "Airbnb, doğal dil arama modellerindeki veri eksikliği sorununu çözmek için yapay zekâ destekli yeni bir çerçeve kullanmaya başladı."
 category: teknoloji
 date: 2026-11-16T13:50:53.047Z

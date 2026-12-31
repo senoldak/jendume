@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Airbnb seyahat planlama ve rezervasyon için yapay zekâ ajanı geliştiriyor"
+title: "Airbnb Seyahat Planlama ve Rezervasyon İçin Yapay Zekâ Ajanı Geliştiriyor"
 description: "Airbnb, kullanıcıların seyahatlerini planlamasına ve rezervasyon yapmasına yardımcı olacak özel bir yapay zekâ ajanını 2027 yılının ilk yarısında sunmaya hazırlanıyor."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Video oyunu pazarı yapay zekâyla üretilen kopyalarla dolup taşıyor"
+title: "Video Oyunu Pazarı Yapay Zekâyla Üretilen Kopyalarla Dolup Taşıyor"
 description: "Üretken yapay zekâ araçları video oyunlarının hızla kopyalanmasını sağlarken, bağımsız geliştiriciler projelerini erken paylaşmaktan çekiniyor."
 category: yapay-zeka
 date: 2026-12-17T15:50:55.063Z

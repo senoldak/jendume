@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia CEO'su Jensen Huang yapay zekâ güvenliği için Kongre'de ifade veriyor"
+title: "Nvidia CEO'su Jensen Huang Yapay Zekâ Güvenliği İçin Kongre'de İfade Veriyor"
 description: "Nvidia'nın lideri Washington'da sorgulanırken, yapay zekâ modelleri şifreleme standartlarını kırıyor ve matematik tarihinin en büyük problemlerini çözüyor."
 category: teknoloji
 date: 2026-12-01T15:51:08.780Z

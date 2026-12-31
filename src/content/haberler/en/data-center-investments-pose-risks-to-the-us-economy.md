@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center investments pose risks to the US economy"
+title: "Data Center Investments Pose Risks to the US Economy"
 description: "Senator Bernie Sanders argues that unchecked spending on AI infrastructure is creating an economic bubble that threatens financial stability."
 category: ekonomi
 date: 2026-12-04T17:51:03.442Z

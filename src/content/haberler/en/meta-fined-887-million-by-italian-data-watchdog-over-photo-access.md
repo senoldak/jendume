@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta fined $887 million by Italian data watchdog over photo access"
+title: "Meta Fined $887 Million by Italian Data Watchdog over Photo Access"
 description: "The Italian Data Protection Authority has fined Meta 805 million euros for failing to obtain specific consent for accessing user photos and videos."
 category: dunya
 date: 2026-11-15T17:50:53.819Z

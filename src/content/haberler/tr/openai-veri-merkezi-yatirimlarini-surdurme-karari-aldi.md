@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, veri merkezi yatırımlarını sürdürme kararı aldı"
+title: "OpenAI, Veri Merkezi Yatırımlarını Sürdürme Kararı Aldı"
 description: "OpenAI, ABD seçimlerinde veri merkezlerine karşı oluşan seçmen tepkisine rağmen altyapı yatırımlarına devam edeceğini açıkladı."
 category: dunya
 date: 2026-11-07T17:50:51.988Z

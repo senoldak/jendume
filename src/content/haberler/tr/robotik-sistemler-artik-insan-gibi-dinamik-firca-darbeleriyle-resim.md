@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robotik sistemler artık insan gibi dinamik fırça darbeleriyle resim yapıyor"
+title: "Robotik Sistemler Artık İnsan Gibi Dinamik Fırça Darbeleriyle Resim Yapıyor"
 description: "Çin Bilimler Akademisi araştırmacıları, insan sanatçıların fırça tekniğini taklit edebilen çoklu yapay zekâ ajanlarından oluşan yeni bir robotik sistem geliştirdi."
 category: bilim
 date: 2026-12-14T15:50:50.912Z

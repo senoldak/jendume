@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google metin üretmeyen yeni karar modeli Gemini Decision 1'i tanıttı"
+title: "Google Metin Üretmeyen Yeni Karar Modeli Gemini Decision 1'i Tanıttı"
 description: "Google, içerik üretmek yerine verileri sınıflandırmaya ve puanlamaya odaklanan yeni yapay zekâ modeli Gemini Decision 1'i kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-18T17:50:55.889Z

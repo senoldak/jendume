@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nick Clegg calls for urgent rules to protect children from AI chatbots"
+title: "Nick Clegg Calls for Urgent Rules to Protect Children from AI Chatbots"
 description: "Former deputy prime minister Nick Clegg has warned that children and vulnerable adults risk being duped by personal AI chatbots."
 category: perspektif
 date: 2026-12-08T19:50:54.853Z

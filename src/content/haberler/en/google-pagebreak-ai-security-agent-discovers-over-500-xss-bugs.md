@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google PageBreak AI security agent discovers over 500 XSS bugs"
+title: "Google PageBreak AI Security Agent Discovers over 500 XSS Bugs"
 description: "Google has detailed PageBreak, an AI-powered security agent utilizing Gemini models that has uncovered more than 500 XSS vulnerabilities."
 category: teknoloji
 date: 2026-10-31T07:51:56.336Z

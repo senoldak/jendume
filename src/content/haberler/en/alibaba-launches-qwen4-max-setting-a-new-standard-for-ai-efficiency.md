@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba launches Qwen4-Max, setting a new standard for AI efficiency"
+title: "Alibaba Launches Qwen4-Max, Setting a New Standard for AI Efficiency"
 description: "Alibaba has unveiled its latest AI model, Qwen4-Max, which offers higher performance at significantly lower costs. The model is capable of autonomously performing complex tasks ranging from game development to molecular discovery."
 category: yapay-zeka
 date: 2026-11-16T13:50:53.047Z

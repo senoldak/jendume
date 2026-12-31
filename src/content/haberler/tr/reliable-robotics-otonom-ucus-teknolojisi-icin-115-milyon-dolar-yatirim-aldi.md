@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Reliable Robotics otonom uçuş teknolojisi için 115 milyon dolar yatırım aldı"
+title: "Reliable Robotics Otonom Uçuş Teknolojisi İçin 115 Milyon Dolar Yatırım Aldı"
 description: "Otonom uçuş sistemleri geliştiren Reliable Robotics, D serisi yatırım turunu genişleterek 115 milyon dolar yeni finansman sağladı."
 category: teknoloji
 date: 2026-10-20T19:50:57.434Z

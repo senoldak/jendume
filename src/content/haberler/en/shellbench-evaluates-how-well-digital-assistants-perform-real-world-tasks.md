@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ShellBench evaluates how well digital assistants perform real-world tasks"
+title: "ShellBench Evaluates How Well Digital Assistants Perform Real-World Tasks"
 description: "Digital assistants are being tested on their knowledge and on their ability to complete complex, secure, and reliable tasks in everyday scenarios."
 category: yapay-zeka
 date: 2026-11-26T15:51:02.368Z

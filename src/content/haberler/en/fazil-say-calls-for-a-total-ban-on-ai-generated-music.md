@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fazıl Say calls for a total ban on AI-generated music"
+title: "Fazıl Say Calls for a Total Ban on AI-Generated Music"
 description: "Renowned pianist Fazıl Say has criticized the use of AI-generated music in public spaces, arguing that it undermines human artistry and calls for a complete ban."
 category: perspektif
 date: 2026-12-01T11:50:54.374Z

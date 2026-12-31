@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dell expands its AI data platform for enterprise agents"
+title: "Dell Expands Its AI Data Platform for Enterprise Agents"
 description: "Dell Technologies is updating its infrastructure and data platform to help enterprise AI agents access data securely and efficiently."
 category: teknoloji
 date: 2026-12-03T03:50:50.559Z

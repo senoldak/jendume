@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "World launches identity verification tools for banks to combat AI fraud"
+title: "World Launches Identity Verification Tools for Banks to Combat AI Fraud"
 description: "World introduced a new identity verification suite designed to help financial institutions prevent deepfake fraud in live video calls and AI agent interactions."
 category: teknoloji
 date: 2026-10-19T05:50:52.852Z

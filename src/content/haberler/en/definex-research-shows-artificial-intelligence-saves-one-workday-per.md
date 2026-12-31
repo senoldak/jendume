@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DefineX research shows artificial intelligence saves one workday per week"
+title: "DefineX Research Shows Artificial Intelligence Saves One Workday per Week"
 description: "Technology professionals save an average of 8 hours per week with artificial intelligence, yet the effort required to verify AI-generated work is increasing significantly."
 category: teknoloji
 date: 2026-12-14T09:50:51.992Z

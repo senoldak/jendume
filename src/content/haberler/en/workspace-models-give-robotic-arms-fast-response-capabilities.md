@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workspace Models give robotic arms fast response capabilities"
+title: "Workspace Models Give Robotic Arms Fast Response Capabilities"
 description: "Researchers have created Workspace Models, a new memory approach that enables robotic arms to respond to environmental changes in milliseconds."
 category: teknoloji
 date: 2026-12-01T21:50:52.612Z

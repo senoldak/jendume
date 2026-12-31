@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini API yeni Tool Retrieval özelliği ile araç yönetimini kolaylaştırıyor"
+title: "Gemini API Yeni Tool Retrieval Özelliği ile Araç Yönetimini Kolaylaştırıyor"
 description: "Google, Gemini API için geliştirdiği Tool Retrieval özelliğini önizlemeye açarak yapay zekâ ajanlarının büyük araç kütüphanelerini daha verimli yönetmesini sağlıyor."
 category: teknoloji
 date: 2026-11-20T03:50:53.631Z

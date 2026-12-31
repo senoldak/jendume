@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI launches GPT-Live-1.2 with simultaneous voice and vision capabilities"
+title: "OpenAI Launches GPT-Live-1.2 with Simultaneous Voice and Vision Capabilities"
 description: "OpenAI has rolled out GPT-Live-1.2 for ChatGPT, enabling full-duplex voice interactions alongside camera and screen sharing support."
 category: yapay-zeka
 date: 2026-12-19T13:51:14.248Z

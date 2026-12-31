@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GPT-6.2 Astra ve Sol modelleri daha kısa ve doğrudan yanıtlar veriyor"
+title: "GPT-6.2 Astra ve Sol Modelleri Daha Kısa ve Doğrudan Yanıtlar Veriyor"
 description: "OpenAI'ın yeni modelleri Astra ve Sol, ayrıntılı yapılandırmalar yerine hıza ve doğrudan sonuca odaklanan bir iletişim tarzına geçti."
 category: yapay-zeka
 date: 2026-11-22T09:50:52.202Z

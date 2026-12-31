@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PHP programlama dilindeki gizli hatalar yapay zekâ taramasıyla ortaya çıktı"
+title: "PHP Programlama Dilindeki Gizli Hatalar Yapay Zekâ Taramasıyla Ortaya Çıktı"
 description: "PHP programlama dilindeki uzun süredir fark edilmeyen son derece gizli açıklar, kaynak kodun incelenmesi sırasında bir yapay zekâ aracı tarafından tespit edildi."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

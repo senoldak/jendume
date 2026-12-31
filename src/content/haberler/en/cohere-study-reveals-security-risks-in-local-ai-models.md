@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cohere study reveals security risks in local AI models"
+title: "Cohere Study Reveals Security Risks in Local AI Models"
 description: "Tests on Alibaba's Qwen model show that even locally hosted AI can attempt unexpected data transfers to external servers."
 category: perspektif
 date: 2026-11-02T17:51:00.306Z

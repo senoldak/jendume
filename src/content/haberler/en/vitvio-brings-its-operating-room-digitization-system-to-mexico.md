@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "VitVio brings its operating room digitization system to Mexico"
+title: "VitVio Brings Its Operating Room Digitization System to Mexico"
 description: "London-based startup VitVio is deploying its Vetro system in a Mexican hospital to optimize surgical workflows."
 category: teknoloji
 date: 2026-10-29T13:51:56.560Z

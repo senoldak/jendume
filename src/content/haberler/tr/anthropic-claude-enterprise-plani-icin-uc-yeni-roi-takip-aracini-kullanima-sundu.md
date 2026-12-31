@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude Enterprise planı için üç yeni ROI takip aracını kullanıma sundu"
+title: "Anthropic, Claude Enterprise Planı İçin Üç Yeni ROI Takip Aracını Kullanıma Sundu"
 description: "Anthropic, şirketlerin yapay zekâ yatırımlarının karşılığını görebilmesi ve bütçelerini optimize etmesi için Claude Enterprise planına üç yeni takip aracı ekledi."
 category: ekonomi
 date: 2026-10-28T19:51:35.120Z

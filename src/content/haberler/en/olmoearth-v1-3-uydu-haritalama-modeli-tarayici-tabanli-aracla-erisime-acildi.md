@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OlmoEarth v1.3 satellite mapping model launches with browser-based tool"
+title: "OlmoEarth v1.3 Satellite Mapping Model Launches with Browser-Based Tool"
 description: "The Allen Institute for Artificial Intelligence has released OlmoEarth v1.3 alongside a new browser-based tool for global satellite mapping."
 category: bilim
 date: 2026-10-22T13:51:02.891Z

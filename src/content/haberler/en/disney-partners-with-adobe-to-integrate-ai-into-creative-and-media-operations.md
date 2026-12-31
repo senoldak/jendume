@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Disney partners with Adobe to integrate AI into creative and media operations"
+title: "Disney Partners with Adobe to Integrate AI into Creative and Media Operations"
 description: "Disney has launched a multiyear AI collaboration with Adobe to enhance its animation and media production workflows."
 category: teknoloji
 date: 2026-11-09T19:50:52.824Z

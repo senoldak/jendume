@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Finans kuruluşları yapay zekâyı ölçeklendirirken güvenlik ve yönetişim zorluklarıyla karşılaşıyor"
+title: "Finans Kuruluşları Yapay Zekâyı Ölçeklendirirken Güvenlik ve Yönetişim Zorluklarıyla Karşılaşıyor"
 description: "Bankalar ve sigorta şirketleri yapay zekâyı deneme aşamasından üretim süreçlerine taşırken, güvenlik ve uyumluluk standartlarını sağlamakta zorlanıyor."
 category: ekonomi
 date: 2026-11-11T03:50:50.939Z

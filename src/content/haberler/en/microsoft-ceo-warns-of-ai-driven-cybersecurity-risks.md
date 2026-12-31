@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft CEO warns of AI-driven cybersecurity risks"
+title: "Microsoft CEO Warns of AI-Driven Cybersecurity Risks"
 description: "Microsoft CEO Satya Nadella warns that AI tools are identifying software flaws faster than companies can patch them, leading to more frequent system outages."
 category: teknoloji
 date: 2026-11-21T19:50:50.132Z

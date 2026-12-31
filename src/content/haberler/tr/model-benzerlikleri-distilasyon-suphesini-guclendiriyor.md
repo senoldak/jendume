@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Model benzerlikleri distilasyon şüphesini güçlendiriyor"
+title: "Model Benzerlikleri Distilasyon Şüphesini Güçlendiriyor"
 description: "Araştırmacılar, 131 farklı yapay zekâ modelini inceleyerek bazı sistemlerin diğer gelişmiş modellerin çıktılarıyla eğitilmiş olabileceğine dair bulgular elde etti."
 category: yapay-zeka
 date: 2026-12-18T19:51:19.476Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Intel introduces new D series data center accelerator with high capacity"
+title: "Intel Introduces New D Series Data Center Accelerator with High Capacity"
 description: "Intel has shared technical details about its new data center accelerator codenamed Crescent Island."
 category: teknoloji
 date: 2026-10-19T11:50:54.213Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom yapay zekâ ajanları tıbbi görüntüleme yazılımındaki açığı dakikalar içinde keşfetti"
+title: "Otonom Yapay Zekâ Ajanları Tıbbi Görüntüleme Yazılımındaki Açığı Dakikalar İçinde Keşfetti"
 description: "Siber saldırganlar tarafından kullanılan yapay zekâ ajanları, tıbbi görüntüleme yazılımındaki bir güvenlik açığını kendi başlarına tespit edip istismar etti. ABD siber güvenlik birimleri, bu kritik gelişme üzerine acil yama çağrısında bulundu."
 category: yapay-zeka
 date: 2026-11-24T19:50:52.484Z

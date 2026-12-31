@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Greptile automates bug detection and application testing with GPT-6 Astra"
+title: "Greptile Automates Bug Detection and Application Testing with GPT-6 Astra"
 description: "Greptile scales its software testing and code reliability efforts using GPT-6 Astra's computer use capabilities."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Watch modelleri için Live Rewind ve Siri Recap özellikleri duyuruldu"
+title: "Apple Watch Modelleri İçin Live Rewind ve Siri Recap Özellikleri Duyuruldu"
 description: "Apple, akıllı saatleri için geliştirdiği yeni ses ve yapay zekâ tabanlı özellikleri tanıttı."
 category: teknoloji
 date: 2026-11-04T13:50:51.290Z

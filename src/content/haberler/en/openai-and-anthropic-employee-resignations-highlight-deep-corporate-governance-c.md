@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Anthropic employee resignations highlight deep corporate governance crisis in AI sector"
+title: "OpenAI and Anthropic Employee Resignations Highlight Deep Corporate Governance Crisis in AI Sector"
 description: "Resignations of safety researchers at leading AI labs reveal how autocratic corporate cultures undermine safety guardrails."
 category: perspektif
 date: 2026-11-19T09:50:58.427Z

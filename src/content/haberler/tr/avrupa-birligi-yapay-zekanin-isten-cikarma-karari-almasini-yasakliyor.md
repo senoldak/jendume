@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa Birliği yapay zekânın işten çıkarma kararı almasını yasaklıyor"
+title: "Avrupa Birliği Yapay Zekânın İşten Çıkarma Kararı Almasını Yasaklıyor"
 description: "Avrupa Birliği, yapay zekâ ve otomatik sistemlerin işçileri işten çıkarmasını veya disiplin cezası vermesini yasaklayan yeni kurallar önerdi."
 category: dunya
 date: 2026-12-15T19:50:54.813Z

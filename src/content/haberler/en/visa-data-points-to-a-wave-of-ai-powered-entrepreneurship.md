@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Visa data points to a wave of AI-powered entrepreneurship"
+title: "Visa Data Points to a Wave of AI-Powered Entrepreneurship"
 description: "A new report suggests a growing number of people are using artificial intelligence tools as they try their hand at building businesses."
 category: ekonomi
 date: 2026-12-08T17:50:53.505Z

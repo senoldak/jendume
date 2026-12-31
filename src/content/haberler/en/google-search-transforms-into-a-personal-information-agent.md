@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Search transforms into a personal information agent"
+title: "Google Search Transforms into a Personal Information Agent"
 description: "Google plans to transform its Search service into a personal information agent that understands user context and takes action."
 category: yapay-zeka
 date: 2026-12-01T21:50:52.612Z

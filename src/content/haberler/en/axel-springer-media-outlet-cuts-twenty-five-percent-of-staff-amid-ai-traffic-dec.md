@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Axel Springer media outlet cuts twenty-five percent of staff amid AI traffic decline"
+title: "Axel Springer Media Outlet Cuts Twenty-Five Percent of Staff amid AI Traffic Decline"
 description: "The publication, owned by German media group Axel Springer, is laying off 25 percent of its workforce as search engine AI overviews diminish web traffic to news sites."
 category: ekonomi
 date: 2026-12-03T05:50:53.763Z

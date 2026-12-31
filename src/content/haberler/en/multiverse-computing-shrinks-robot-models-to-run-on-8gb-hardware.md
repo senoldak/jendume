@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Multiverse Computing shrinks robot models to run on 8GB hardware"
+title: "Multiverse Computing Shrinks Robot Models to Run on 8GB Hardware"
 description: "Multiverse Computing has compressed Physical Intelligence's π0.5 model into the new Ash series, enabling robot operation on 8GB edge devices."
 category: yapay-zeka
 date: 2026-12-04T17:51:03.442Z

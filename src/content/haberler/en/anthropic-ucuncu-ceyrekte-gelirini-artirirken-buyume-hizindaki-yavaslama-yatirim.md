@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reports revenue growth as slowing expansion rates spark investor caution"
+title: "Anthropic Reports Revenue Growth as Slowing Expansion Rates Spark Investor Caution"
 description: "While artificial intelligence companies continue to boost their revenues, a noticeable slowdown in growth rates and rising costs are prompting investors to reassess market valuations."
 category: ekonomi
 date: 2026-10-19T19:50:59.833Z

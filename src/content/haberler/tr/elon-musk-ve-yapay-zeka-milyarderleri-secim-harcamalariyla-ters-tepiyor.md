@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elon Musk ve yapay zekâ milyarderleri seçim harcamalarıyla ters tepiyor"
+title: "Elon Musk ve Yapay Zekâ Milyarderleri Seçim Harcamalarıyla Ters Tepiyor"
 description: "Yapay zekâ milyarderlerinin ABD seçimlerini etkilemek için harcadığı milyarlarca dolar, seçmenlerin teknoloji sektörüne yönelik olumsuz tutumu nedeniyle ters tepiyor."
 category: perspektif
 date: 2026-10-24T13:51:01.006Z

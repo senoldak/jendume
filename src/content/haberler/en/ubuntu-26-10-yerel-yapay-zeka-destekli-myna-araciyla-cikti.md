@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ubuntu 26.10 released with on-device AI speech tool Myna"
+title: "Ubuntu 26.10 Released with On-Device AI Speech Tool Myna"
 description: "Canonical has launched Ubuntu 26.10 with GNOME 51 and Linux 7.3, introducing an early preview of Myna, an on-device speech-to-text tool."
 category: teknoloji
 date: 2026-10-18T17:50:55.522Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ByteDance brings its Seed AI lab under direct control of CEO Liang Rubo"
+title: "ByteDance Brings Its Seed AI Lab Under Direct Control of CEO Liang Rubo"
 description: "ByteDance is restructuring its operations by placing its Seed AI lab directly under CEO Liang Rubo to accelerate development. The move aims to close the technological gap with global competitors."
 category: ekonomi
 date: 2026-12-09T21:50:49.330Z

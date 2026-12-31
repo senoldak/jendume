@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Applied Compute reaches 3.25 billion dollar valuation in new funding round"
+title: "Applied Compute Reaches 3.25 Billion Dollar Valuation in New Funding Round"
 description: "The valuation and revenue gap among artificial intelligence and tech companies came under scrutiny following November funding rounds."
 category: ekonomi
 date: 2026-11-08T13:50:49.374Z

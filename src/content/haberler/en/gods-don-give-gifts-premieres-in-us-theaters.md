@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gods Don’t Give Gifts premieres in US theaters"
+title: "Gods Don’t Give Gifts Premieres in US Theaters"
 description: "The first fully AI generated feature film to hit US theaters has received largely negative reviews from critics."
 category: yapay-zeka
 date: 2026-12-12T11:50:51.232Z

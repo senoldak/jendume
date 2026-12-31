@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI introduces Skydive interface to let users control computers with speech"
+title: "OpenAI Introduces Skydive Interface to Let Users Control Computers with Speech"
 description: "OpenAI announced Skydive, a new interface that allows users to control a computer by speaking, view screens, and navigate across desktop apps."
 category: yapay-zeka
 date: 2026-12-14T21:50:51.557Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers create a system to fix errors in robot memory"
+title: "MIT Researchers Create a System to Fix Errors in Robot Memory"
 description: "The new UQ-DAAAM system prevents robots from misidentifying objects by enabling real-time memory correction in physical environments."
 category: teknoloji
 date: 2026-11-05T05:50:51.118Z

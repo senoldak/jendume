@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK Security Service MI5 launches new centre to counter artificial intelligence threats"
+title: "UK Security Service MI5 Launches New Centre to Counter Artificial Intelligence Threats"
 description: "The UK Security Service MI5 has established a dedicated centre to assess artificial intelligence threats as lawmakers question major tech executives over safety measures."
 category: perspektif
 date: 2026-10-16T23:20:56.430Z

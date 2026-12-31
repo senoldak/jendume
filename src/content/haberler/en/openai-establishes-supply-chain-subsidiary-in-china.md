@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI establishes supply chain subsidiary in China"
+title: "OpenAI Establishes Supply Chain Subsidiary in China"
 description: "OpenAI has officially registered a new supply chain management entity in Shanghai to support its hardware development operations."
 category: ekonomi
 date: 2026-12-11T13:50:51.998Z

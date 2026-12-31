@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google researchers simplify reasoning model training with commitment tuning"
+title: "Google Researchers Simplify Reasoning Model Training with Commitment Tuning"
 description: "A new training method called \"commitment tuning\" enables AI models to learn complex reasoning from input-output pairs alone, eliminating the need for annotated reasoning traces."
 category: yapay-zeka
 date: 2026-12-04T17:51:03.442Z

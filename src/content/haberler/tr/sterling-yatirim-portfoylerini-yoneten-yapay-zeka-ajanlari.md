@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sterling, yatırım portföylerini yöneten yapay zekâ ajanları için yatırım aldı"
+title: "Sterling, Yatırım Portföylerini Yöneten Yapay Zekâ Ajanları İçin Yatırım Aldı"
 description: "Sterling, kullanıcıların portföylerini otonom şekilde yönetecek yapay zekâ ajanları geliştirmek için yatırım aldı."
 category: ekonomi
 date: 2026-12-22T03:51:10.132Z

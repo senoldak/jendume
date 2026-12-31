@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teksas ve Ohio yetkilileri veri merkezlerine hızla onay veriyor"
+title: "Teksas ve Ohio Yetkilileri Veri Merkezlerine Hızla Onay Veriyor"
 description: "Teksas ve Ohio dahil bazı ABD eyaletlerinde görev süresi dolan yetkililer, yeni valilerin göreve başlamasından hemen önce yapay zekâ veri merkezleri için hızlı onaylar veriyor."
 category: dunya
 date: 2026-12-26T19:51:15.289Z

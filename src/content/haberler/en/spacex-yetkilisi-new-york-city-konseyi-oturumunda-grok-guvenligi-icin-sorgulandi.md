@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX official questioned by NYC Council on Grok safety as scientists urge airgapping"
+title: "SpaceX Official Questioned by NYC Council on Grok Safety as Scientists Urge Airgapping"
 description: "A SpaceX representative faced tough questioning at the New York City Council over Grok's generation of unauthorized sexualized images, while 400 scientists including Geoffrey Hinton and Yoshua Bengio called for AI models to be airgapped from the internet."
 category: perspektif
 date: 2026-10-16T23:20:56.430Z
@@ -22,13 +22,13 @@ breaking: false
 draft: false
 ---
 
-### SpaceX policy leader questioned by New York City Council on Grok safety
+### SpaceX Policy Leader Questioned by New York City Council on Grok Safety
 
 SpaceX artificial intelligence policy leader Gabriela Castillo Madrid faced rigorous questioning from New York City Council members during a hearing focused on AI safety. Council Speaker Julie Menin confronted Castillo Madrid after she and her team easily generated a sexualized image of Menin using Grok within seconds, challenging the company's claims of having appropriate safeguards. Appearing via video, Castillo Madrid stated that the company maintains strict controls and would have its safety team review the specific instance.
 
 The hearing also addressed testimony from former employees regarding safety concerns raised within the company. City council members initiated the probe following intense debates over advanced AI risks, aiming to guide future regulatory measures.
 
-### Scientists call for airgapping AI models for public safety
+### Scientists Call for Airgapping AI Models for Public Safety
 
 In an open letter published recently, nearly 400 scientists including Turing Award winners Geoffrey Hinton and Yoshua Bengio called for the creation of an international body to set containment measures and urged that cyber-capable AI systems be immediately airgapped from the internet until proven safe.
 

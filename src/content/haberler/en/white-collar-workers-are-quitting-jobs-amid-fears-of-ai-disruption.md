@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "White-collar workers are quitting jobs amid fears of AI disruption"
+title: "White-Collar Workers Are Quitting Jobs amid Fears of AI Disruption"
 description: "Fearing automation and industry changes, white-collar professionals are voluntarily leaving established careers for new paths."
 category: ekonomi
 date: 2026-11-06T15:50:52.638Z

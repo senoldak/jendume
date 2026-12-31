@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oakland University researchers design magnetic artificial neuron"
+title: "Oakland University Researchers Design Magnetic Artificial Neuron"
 description: "Researchers at Oakland University have designed an electronic neuron combining a transistor and a magnetic tunnel junction to reproduce biological neuron behaviors."
 category: bilim
 date: 2026-11-18T07:51:00.288Z

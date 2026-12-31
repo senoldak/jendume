@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic and Silicon Valley’s search for machine \"consciousness\" faces criticism"
+title: "Anthropic and Silicon Valley’s Search for Machine \"Consciousness\" Faces Criticism"
 description: "Tech companies' efforts to find a \"soul\" in artificial intelligence models are facing backlash for reducing human existence to utility."
 category: perspektif
 date: 2026-11-21T13:50:50.702Z

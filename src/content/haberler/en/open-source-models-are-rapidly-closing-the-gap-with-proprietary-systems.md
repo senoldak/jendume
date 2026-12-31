@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Open-source models are rapidly closing the gap with proprietary systems"
+title: "Open-Source Models Are Rapidly Closing the Gap with Proprietary Systems"
 description: "A new industry report reveals that open-source models are gaining ground in coding and robotics, narrowing the performance gap with commercial rivals to just a few months."
 category: teknoloji
 date: 2026-12-04T17:51:03.442Z

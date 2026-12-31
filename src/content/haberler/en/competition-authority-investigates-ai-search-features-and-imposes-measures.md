@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Competition Authority investigates AI search features and imposes measures"
+title: "Competition Authority Investigates AI Search Features and Imposes Measures"
 description: "The Competition Authority launched an official investigation and enacted interim measures regarding Google's generative AI search functionalities."
 category: ekonomi
 date: 2026-11-02T15:51:02.238Z

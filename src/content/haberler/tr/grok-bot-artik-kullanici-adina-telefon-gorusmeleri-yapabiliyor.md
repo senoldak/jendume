@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Grok Bot artık kullanıcı adına telefon görüşmeleri yapabiliyor"
+title: "Grok Bot Artık Kullanıcı Adına Telefon Görüşmeleri Yapabiliyor"
 description: "Elon Musk, yapay zekâ asistanı Grok Bot'un kişileri veya işletmeleri kullanıcı adına arayıp talepleri iletebildiğini ve görüşme özetini ilettiğini duyurdu."
 category: teknoloji
 date: 2026-10-25T17:50:59.053Z

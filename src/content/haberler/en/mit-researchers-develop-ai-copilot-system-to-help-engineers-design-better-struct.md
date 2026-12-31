@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers develop AI copilot system to help engineers design better structures"
+title: "MIT Researchers Develop AI Copilot System to Help Engineers Design Better Structures"
 description: "MIT researchers have created an AI-powered system that acts as a copilot, bringing human feedback into algorithmic design processes."
 category: bilim
 date: 2026-11-13T05:50:50.161Z

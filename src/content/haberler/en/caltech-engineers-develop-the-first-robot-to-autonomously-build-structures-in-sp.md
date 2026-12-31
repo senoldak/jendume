@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Caltech engineers develop the first robot to autonomously build structures in space"
+title: "Caltech Engineers Develop the First Robot to Autonomously Build Structures in Space"
 description: "Developed by Caltech engineers with DARPA support, the ASTRA robot successfully completed assembly tasks in orbit without astronaut assistance."
 category: bilim
 date: 2026-11-11T13:50:51.103Z

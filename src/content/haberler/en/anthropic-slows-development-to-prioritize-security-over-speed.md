@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic slows development to prioritize security over speed"
+title: "Anthropic Slows Development to Prioritize Security over Speed"
 description: "Anthropic CEO Dario Amodei announced that security will be the company's top priority, even if it slows down new model development."
 category: perspektif
 date: 2026-12-31T13:51:02.180Z

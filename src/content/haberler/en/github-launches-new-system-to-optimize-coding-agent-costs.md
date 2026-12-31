@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GitHub launches new system to optimize coding agent costs"
+title: "GitHub Launches New System to Optimize Coding Agent Costs"
 description: "GitHub introduces Copilot Fusion, a system designed to improve coding agent performance while significantly reducing operating costs."
 category: teknoloji
 date: 2026-12-20T19:50:58.393Z

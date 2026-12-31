@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, veri merkezi yatırımlarının seçim sonuçlarından etkilenebileceği konusunda uyardı"
+title: "Meta, Veri Merkezi Yatırımlarının Seçim Sonuçlarından Etkilenebileceği Konusunda Uyardı"
 description: "Meta yönetimi, ara seçimlerde veri merkezlerine karşı oluşan siyasi tepkilerin yapay zekâ altyapısının genişletilmesini zorlaştırabileceğini belirtti."
 category: dunya
 date: 2026-11-05T19:50:51.809Z

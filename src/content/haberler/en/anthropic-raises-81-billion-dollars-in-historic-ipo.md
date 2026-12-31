@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic raises 81 billion dollars in historic IPO"
+title: "Anthropic Raises 81 Billion Dollars in Historic IPO"
 description: "Anthropic completed a historic initial public offering, securing 81 billion dollars and reaching a valuation of 1.5 trillion dollars."
 category: ekonomi
 date: 2026-11-24T11:50:52.477Z

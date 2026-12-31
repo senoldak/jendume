@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Lyria 4 introduces structural control to music generation"
+title: "Lyria 4 Introduces Structural Control to Music Generation"
 description: "Google's new music model enables users to plan song structures and independently edit vocal and instrumental layers."
 category: yapay-zeka
 date: 2026-12-16T07:50:56.663Z

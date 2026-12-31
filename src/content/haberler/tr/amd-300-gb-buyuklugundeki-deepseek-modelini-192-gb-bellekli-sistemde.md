@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AMD, 300 GB büyüklüğündeki DeepSeek modelini 192 GB bellekli sistemde çalıştırdı"
+title: "AMD, 300 GB Büyüklüğündeki DeepSeek Modelini 192 GB Bellekli Sistemde Çalıştırdı"
 description: "AMD, devasa bir yapay zekâ modelini daha düşük bellek kapasitesine sahip bir sistemde çalıştırmak için yeni bir optimizasyon yöntemi denedi."
 category: teknoloji
 date: 2026-12-20T17:50:58.202Z

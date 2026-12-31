@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia yeni nesil açık kaynaklı yapay zekâ modellerini duyurdu"
+title: "Nvidia Yeni Nesil Açık Kaynaklı Yapay Zekâ Modellerini Duyurdu"
 description: "Şirket, uzun süreli kodlama ve bilgi işleme görevleri için tasarlanan yeni Nemotron 4 model ailesini ve kurumsal güvenlik test aracını tanıttı."
 category: yapay-zeka
 date: 2026-12-01T17:51:05.276Z

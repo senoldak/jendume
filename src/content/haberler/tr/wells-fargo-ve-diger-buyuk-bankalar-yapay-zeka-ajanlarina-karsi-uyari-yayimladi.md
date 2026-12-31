@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Wells Fargo ve diğer büyük bankalar yapay zekâ ajanlarına karşı uyarı yayımladı"
+title: "Wells Fargo ve Diğer Büyük Bankalar Yapay Zekâ Ajanlarına Karşı Uyarı Yayımladı"
 description: "ABD'li büyük bankalar, kullanıcıların hesaplarına erişen üçüncü taraf yapay zekâ ajanlarının kullanımına karşı yeni uyarı ve kısıtlamalar getiriyor."
 category: teknoloji
 date: 2026-11-22T11:50:54.272Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MatMul-free LM mimarisi enerji tüketimini %96 düşürüyor"
+title: "MatMul-Free LM Mimarisi Enerji Tüketimini %96 Düşürüyor"
 description: "Araştırmacılar, dil modellerindeki matris çarpımı işlemini ortadan kaldırarak enerji tüketimini %96'dan fazla azaltan yeni bir yaklaşım geliştirdi."
 category: bilim
 date: 2026-12-21T11:50:56.615Z

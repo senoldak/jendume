@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kyutai, CADRE video otomatik kodlayıcı ailesiyle model gecikmesini düşürdü"
+title: "Kyutai, CADRE Video Otomatik Kodlayıcı Ailesiyle Model Gecikmesini Düşürdü"
 description: "Kyutai, interaktif dünya modelleri için geliştirdiği CADRE adlı açık kaynaklı video otomatik kodlayıcı ailesini duyurdu."
 category: yapay-zeka
 date: 2026-10-24T03:50:57.892Z

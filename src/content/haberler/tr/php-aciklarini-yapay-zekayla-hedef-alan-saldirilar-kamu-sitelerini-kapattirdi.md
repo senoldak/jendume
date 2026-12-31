@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PHP açıklarını yapay zekâyla hedef alan saldırılar kamu sitelerini kapattırdı"
+title: "PHP Açıklarını Yapay Zekâyla Hedef Alan Saldırılar Kamu Sitelerini Kapattırdı"
 description: "Yapay zekâ araçlarının yazılım açıklarını hızla bulup kötüye kullanması, Hollanda ve Finlandiya gibi ülkelerde resmi web sitelerinin kapatılmasına yol açtı."
 category: perspektif
 date: 2026-10-22T13:51:02.891Z

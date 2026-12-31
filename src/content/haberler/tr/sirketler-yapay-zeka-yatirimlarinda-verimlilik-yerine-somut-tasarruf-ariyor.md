@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Şirketler yapay zekâ yatırımlarında verimlilik yerine somut tasarruf arıyor"
+title: "Şirketler Yapay Zekâ Yatırımlarında Verimlilik Yerine Somut Tasarruf Arıyor"
 description: "İşletmeler, yapay zekâ harcamalarının bütçelerine etkisini sorguluyor ve sadece kullanım hacmine değil, gerçek maliyet düşüşüne odaklanıyor."
 category: ekonomi
 date: 2026-11-20T11:50:51.570Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, Siri yapay zekâsını güncel haberlerle güçlendirmek için lisans anlaşmaları yaptı"
+title: "Apple, Siri Yapay Zekâsını Güncel Haberlerle Güçlendirmek İçin Lisans Anlaşmaları Yaptı"
 description: "Apple, Siri'nin güncel sorulara doğru yanıtlar verebilmesi için dünyanın önde gelen haber yayıncılarıyla ticari lisans anlaşmaları imzaladı."
 category: teknoloji
 date: 2026-11-30T19:50:52.133Z

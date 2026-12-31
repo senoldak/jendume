@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hücreler arası iletişimin şifresini çözen yapay zekâ modeli geliştirildi"
+title: "Hücreler Arası İletişimin Şifresini Çözen Yapay Zekâ Modeli Geliştirildi"
 description: "Araştırmacılar, embriyo gelişim sürecinde hücresel sinyalleri tespit eden IRIS adlı yapay zekâ modelini geliştirdi."
 category: bilim
 date: 2026-10-15T22:50:58.489Z

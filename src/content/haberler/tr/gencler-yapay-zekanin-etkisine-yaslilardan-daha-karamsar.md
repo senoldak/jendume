@@ -10,7 +10,7 @@ dizi:
   sira: 2
   toplam: 4
 uretim: yazi-isleri
-title: Gençler yapay zekânın etkisine yaşlılardan daha karamsar bakıyor
+title: Gençler Yapay Zekânın Etkisine Yaşlılardan Daha Karamsar Bakıyor
 description: Pew Research Center'ın Aralık 2026 raporuna göre ABD'de genç yetişkinler, sorulan on alanın tamamında yapay zekânın etkisine yaşlılardan daha olumsuz bakıyor.
 category: yapay-zeka
 why_matters: Yaş grupları arasındaki algı farkının iki yılda nasıl büyüdüğünü ve kararsızlık payının bu farkı ne ölçüde etkilediğini bilmek, kamuoyu eğilimlerini doğru okumaya yardım ediyor.
@@ -26,7 +26,7 @@ Pew Research Center'ın Aralık 2026'da yayımladığı rapora göre ABD'de gen�
 
 Raporda bu dönüşüm şu cümleyle özetleniyor: “Two years ago, age differences on these questions were far more modest.” Yani iki yıl önce aynı sorulardaki yaş farkları çok daha sınırlıydı. Dizinin ilk bölümünde genel tablonun çevre odağında nasıl sertleştiğini ele almıştık; burada aynı verileri yaş kırılımıyla okuyoruz.
 
-## Yaş farkı en çok çevre ile sanat ve eğlencede açılıyor
+## Yaş Farkı En Çok Çevre ile Sanat ve Eğlencede Açılıyor
 
 Ekim 2026 verilerinde en genç ve en yaşlı grup arasındaki farklar alanlara göre belirgin bir sıralama oluşturuyor. En üstte 39 puanlık farkla çevre yer alıyor; genç yetişkinlerin olumsuz beklenti oranı yaşlıların yaklaşık 2,1 katına karşılık geliyor. Çevreyi sanat ve eğlence izliyor: Bu alanda gençlerin %69'u, yaşlıların ise %40'ı olumsuz beklenti bildiriyor; iki grup arasındaki makas 29 puan.
 
@@ -39,7 +39,7 @@ Diğer alanlarda makas daha dar, fakat yön değişmiyor: Ceza adaleti sistemi i
 
 Genel toplum değerlendirmesi de aynı örüntüyü destekliyor. Raporun Ekim 2026 ölçümüne göre, yetişkinlerin tamamında yapay zekânın önümüzdeki yirmi yılda topluma olumsuz etki edeceğini söyleyenler %45, kendisine kişisel olarak olumsuz etki edeceğini düşünenler ise %36. Yaş kırılımında toplumsal etkiye olumsuz bakanların payı gençlerde %54 iken yaşlılarda %39'a iniyor; iki uç arasında 15 puanlık bir fark oluşuyor.
 
-## İki yılda olumsuz beklenti en çok gençlerde arttı
+## İki Yılda Olumsuz Beklenti En Çok Gençlerde Arttı
 
 Geniş fark, 2024 yılındaki başlangıç noktasıyla yan yana konduğunda daha net okunuyor. Pew Research Center'ın belirttiğine göre: “Adults under age 30 have grown more negative about AI’s impact in all 10 areas we asked about, but nowhere more than on the environment.” Rapor bu cümleyle, otuz yaş altındaki yetişkinlerin sorulan on alanın tamamında daha olumsuz hâle geldiğini ve en büyük artışın çevrede yaşandığını kayda geçiriyor.
 
@@ -52,7 +52,7 @@ Benzer bir asimetri öteki yüksek fark alanlarında da görülüyor. Okul eğit
 
 Kişisel ilişkilerde iki uç arasındaki ayrışma daha da keskinleşti. Genç yetişkinlerde olumsuz beklenti %48'den %65'e çıkarak 17 puan yükselirken yaşlılarda oran %39'dan %44'e yalnız 5 puan arttı. Sağlık hizmetinde ve işlerin yapılış biçiminde de her iki yaş grubunda artış görüldü. İş dünyasının başka bir yüzünü, [istihdamda gençlerin payındaki değişimi](/tr/haber/yapay-zeka-genc-istihdami-genc-payi/) ayrı bir yazıda ele aldık.
 
-## Yaş arttıkça olumsuz beklenti kademeli düşüyor, ekonomi istisna kalıyor
+## Yaş Arttıkça Olumsuz Beklenti Kademeli Düşüyor, Ekonomi İstisna Kalıyor
 
 Yalnız en genç ve en yaşlı uçlara bakmak, aradaki iki büyük grubun nasıl konumlandığını gizleyebilir. Raporun dört yaş kırılımını birlikte veren 2026 yılı tablosunda, çoğu alanda yaş büyüdükçe olumsuz beklentinin düzenli biçimde azaldığı görülüyor. Çevre konusunda en genç grup %74 ile zirvedeyken otuz ile kırk dokuz yaş aralığında oran %55'e, elli ile altmış dört yaş aralığında %47'ye ve en yaşlı grupta %35'e iniyor.
 
@@ -65,7 +65,7 @@ Kademeli düşüş kuralını bozan tek başlık ekonomi. Raporun 2026 yılı ta
 
 Bu dağılım, yapay zekâya yönelik olumsuz beklentinin bütün yaşlarda aynı eğriyi izlemediğini hatırlatıyor. Orta yaş grupları çevre ve sanat gibi konularda gençlerle yaşlıların arasında dururken ekonomi başlığında aynı sıra izlenmiyor. Raporun dört yaş kırılımını on alanın tamamı için yayımladığı 2026 yılı tablosunda, diğer dokuz başlığın hepsinde olumsuz beklenti yaş arttıkça kademeli olarak düşüyor.
 
-## Haberlerde iki yılda fark açıldı, sağlıkta dar kaldı
+## Haberlerde İki Yılda Fark Açıldı, Sağlıkta Dar Kaldı
 
 İki yıllık değişim her başlıkta aynı hızda ya da aynı yönde ilerlemedi. Özellikle insanların aldığı haberlerin geleceğinde iki yaş grubu 2024 yılında birbirine yakındı: Genç yetişkinlerin %52'si olumsuz etki beklerken yaşlılarda bu oran %48'di.
 
@@ -73,7 +73,7 @@ Bu dağılım, yapay zekâya yönelik olumsuz beklentinin bütün yaşlarda ayn�
 
 Sağlık hizmeti ise yaş gruplarının en az ayrıştığı ve olumsuz beklentinin mutlak olarak en düşük kaldığı alanlardan biri olmayı sürdürdü. İki yıl önce gençlerde %21 ve yaşlılarda %16 olan olumsuz beklenti, 2026 yılında sırasıyla %31 ve %20 oldu. Bu başlıkta her iki grupta da artış görülse de oranlar çevre ya da kişisel ilişkilerdeki düzeylerin altında kaldı. Ceza adaleti sisteminde yaşlıların oranı 2024 yılındaki %28'den 2026 yılında %30'a çıkarak neredeyse sabit kaldı; gençlerde oran %39'dan %47'ye yükseldi.
 
-## Büyük zarar sorusunda gençlerdeki artışla fark açıldı
+## Büyük Zarar Sorusunda Gençlerdeki Artışla Fark Açıldı
 
 Tekil alanlardaki beklentilerin yanında rapor, yapay zekânın insanlara büyük zarar verme olasılığına verilen yanıtları da yaşa göre ayırıyor. 2024 yılında bu ihtimali çok ya da aşırı olası görenlerin payı genç yetişkinlerde %31, yaşlılarda %34'tü.
 
@@ -84,7 +84,7 @@ Aradan geçen iki yılda tablo bu soruda da değişti. Genç yetişkinlerde büy
 
 Rapor bu eğilimin neden yaşandığına dair bir açıklama ya da neden-sonuç bağı kurmuyor. Anket, insanların belirli bir tarihte ne düşündüğünü kaydediyor; gençlerin tutumunu iki yılda hangi deneyimlerin ya da tartışmaların değiştirdiğini bu verilerden bilemiyoruz. Yapay zekâ risklerinin hukukta nasıl sınıflandırıldığı ise [AB Yapay Zekâ Yasası'nın risk sınıfları](/tr/haber/ab-yapay-zeka-yasasi-risk-siniflari/) yazısının konusu.
 
-## Yaşlılar emin olmadıklarını daha sık söylüyor
+## Yaşlılar Emin Olmadıklarını Daha Sık Söylüyor
 
 Yaş grupları arasındaki olumsuz beklenti farklarını okurken, olumsuz yanıt vermeyen herkesin olumlu düşündüğünü varsaymamak gerekiyor. Raporun s. 4'teki metodolojik notu, sorulan on alanda emin olmadığını söyleyenlerin payının %8 ile %24 arasında değiştiğini ve belirsizliğin en yüksek olduğu alanın ceza adaleti sistemi olduğunu belirtiyor.
 
@@ -94,7 +94,7 @@ Yaşlılardaki daha düşük olumsuz beklenti oranlarını okurken bu grubun emi
 
 Örneklem büyüklüğü ve hata payı da küçük farkları temkinli okumayı gerektiriyor. Ekim 2026 ölçümünde 5.273 kişilik toplam örneklemin hata payı 1,5 puan. Alt kırılımlara inildiğinde genç yetişkinler 835 kişiyle 4,2 puanlık, yaşlılar ise 1.314 kişiyle 2,9 puanlık hata payına sahip. Bu nedenle çevre için 39 puanlık ya da sanat ve eğlence için 29 puanlık farklar istatistiksel açıdan geniş ve belirgin görünüyor. 2024 yılında çevredeki 3 puanlık fark gibi küçük farkları ise tek yönlü bir eğilim değil, iki grubun birbirine yakın olduğunun işareti saymak daha güvenli.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Bu bölüm, Pew Research Center'ın 9 Aralık 2026 tarihli raporunun basılı s. 4, s. 6, s. 12, s. 13, s. 20 ve s. 21'deki metin, tablo ve metodoloji notlarına dayanıyor. Anket, Ekim 2026'da Pew Research Center'ın American Trends Panel adlı paneliyle yürütüldü; toplam ağırlıksız örneklem 5.273 kişi ve AAPOR RR1 yanıt oranı %88, kümülatif yanıt oranı %3 olarak raporlandı.
 

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches autonomous AI agents for enterprise workflows"
+title: "Google Launches Autonomous AI Agents for Enterprise Workflows"
 description: "The company is rolling out new AI agents and \"mini\" co-workers capable of handling ongoing tasks and working in the background like human employees."
 category: yapay-zeka
 date: 2026-12-09T15:51:06.574Z

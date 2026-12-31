@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kyutai REKI robot kontrolü için hafıza özellikli modeli tanıttı"
+title: "Kyutai REKI Robot Kontrolü İçin Hafıza Özellikli Modeli Tanıttı"
 description: "Kyutai, Inria ve École des Ponts ile birlikte robot manipülasyonu için 2,4 milyar parametreli REKI modelini duyurdu."
 category: yapay-zeka
 date: 2026-10-17T21:50:56.220Z

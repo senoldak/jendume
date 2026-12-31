@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nikon video contest winner disqualified over artificial intelligence use"
+title: "Nikon Video Contest Winner Disqualified over Artificial Intelligence Use"
 description: "The first-place winner of the Nikon Small World in Motion video competition has been disqualified for violating rules regarding AI use."
 category: bilim
 date: 2026-10-14T00:50:25.740Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI launches feature to generate layered stereo audio from text prompts"
+title: "OpenAI Launches Feature to Generate Layered Stereo Audio from Text Prompts"
 description: "ChatGPT and Codex now enable users to generate realistic sound effects, ambient sounds, and instrumental music for creative projects using text descriptions."
 category: yapay-zeka
 date: 2026-12-24T09:50:55.253Z

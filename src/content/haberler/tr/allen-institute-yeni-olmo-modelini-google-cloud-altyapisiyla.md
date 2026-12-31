@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Allen Institute yeni Olmo modelini Google Cloud altyapısıyla geliştiriyor"
+title: "Allen Institute Yeni Olmo Modelini Google Cloud Altyapısıyla Geliştiriyor"
 description: "Allen Institute for AI, şeffaflığı ön planda tutan yeni açık kaynaklı dil modelini Google Cloud iş birliğiyle eğitiyor."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

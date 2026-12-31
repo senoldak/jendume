@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia CEO'su Jensen Huang'a ABD Kongresi'nden casusluk bağlantısı sorgusu"
+title: "Nvidia CEO'su Jensen Huang'a ABD Kongresi'nden Casusluk Bağlantısı Sorgusu"
 description: "ABD Kongre üyeleri, Nvidia CEO'su Jensen Huang'a Çin bağlantılı casusluk iddialarını yanıtlaması için mektup gönderdi."
 category: dunya
 date: 2026-11-07T11:50:51.244Z

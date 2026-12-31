@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Booking.com security chief warns AI chains old software bugs into fraud attacks"
+title: "Booking.com Security Chief Warns AI Chains Old Software Bugs into Fraud Attacks"
 description: "Marnie Wilking, Chief Security Officer at Booking.com, revealed that AI can now identify and link years-old minor software flaws to create sophisticated cyberattacks and fraudulent schemes."
 category: perspektif
 date: 2026-11-25T09:51:01.441Z

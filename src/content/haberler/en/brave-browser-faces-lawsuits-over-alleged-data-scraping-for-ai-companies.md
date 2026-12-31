@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Brave browser faces lawsuits over alleged data scraping for AI companies"
+title: "Brave Browser Faces Lawsuits over Alleged Data Scraping for AI Companies"
 description: "A group of media organizations has sued the Brave browser, alleging it scrapes copyrighted content to supply data to AI companies."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

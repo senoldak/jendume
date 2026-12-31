@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla Full Self-Driving software fails to follow traffic laws in European tests"
+title: "Tesla Full Self-Driving Software Fails to Follow Traffic Laws in European Tests"
 description: "Tests by Johanna.be reveal that Tesla's Full Self-Driving software frequently exceeds speed limits and performs illegal maneuvers on cycle streets."
 category: teknoloji
 date: 2026-11-14T17:50:51.807Z

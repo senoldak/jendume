@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "qwenGPU, Qwen3.5-2B modeline derlenmiş GPU katmanları ekleyerek CUDA çalıştırıyor"
+title: "qwenGPU, Qwen3.5-2B Modeline Derlenmiş GPU Katmanları Ekleyerek CUDA Çalıştırıyor"
 description: "Geliştiriciler, Qwen3.5-2B modeline derlenmiş GPU katmanları ekleyerek doğrudan model ağırlıkları içinde gerçek CUDA çalıştırmayı başaran deneysel qwenGPU'yu tanıttı."
 category: teknoloji
 date: 2026-11-02T09:51:00.411Z

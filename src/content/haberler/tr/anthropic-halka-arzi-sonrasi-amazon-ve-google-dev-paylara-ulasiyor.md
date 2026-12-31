@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arzı sonrası Amazon ve Google dev paylara ulaşıyor"
+title: "Anthropic Halka Arzı Sonrası Amazon ve Google Dev Paylara Ulaşıyor"
 description: "Anthropic'in halka arz süreci, teknoloji devlerinin yapay zekâ şirketindeki paylarını netleştirdi. Amazon ve Google, şirketin toplam hisselerinin yaklaşık %30'unu kontrol edecek."
 category: ekonomi
 date: 2026-11-18T03:50:52.651Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Exin Therapeutics, yapay zekâ ajanıyla canlı farenin beyzine enjeksiyon yaptı"
+title: "Exin Therapeutics, Yapay Zekâ Ajanıyla Canlı Farenin Beyzine Enjeksiyon Yaptı"
 description: "Biyoteknoloji girişimi Exin Therapeutics, bir yapay zekâ ajanını laboratuvar ekipmanına bağlayarak canlı bir farenin beyzine başarılı bir enjeksiyon operasyonu gerçekleştirdi."
 category: bilim
 date: 2026-10-31T11:51:55.401Z

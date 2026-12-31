@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Grok Build coding agent exposes sensitive user data"
+title: "Grok Build Coding Agent Exposes Sensitive User Data"
 description: "The Grok Build coding agent, developed by SpaceXSI, is exposing thousands of user projects and sensitive internal documents due to a critical design flaw."
 category: teknoloji
 date: 2026-11-10T21:50:53.919Z

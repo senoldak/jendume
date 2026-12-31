@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, Muse alışveriş asistanını Birleşik Krallık'ta kullanıma sundu"
+title: "Meta, Muse Alışveriş Asistanını Birleşik Krallık'ta Kullanıma Sundu"
 description: "Meta, yapay zekâ destekli alışveriş asistanı Muse'u Birleşik Krallık'ta piyasaya sürdü."
 category: teknoloji
 date: 2026-11-27T07:51:00.118Z

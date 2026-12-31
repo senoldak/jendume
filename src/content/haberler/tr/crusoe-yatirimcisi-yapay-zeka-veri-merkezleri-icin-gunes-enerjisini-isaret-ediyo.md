@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Crusoe yatırımcısı yapay zekâ veri merkezleri için güneş enerjisini işaret ediyor"
+title: "Crusoe Yatırımcısı Yapay Zekâ Veri Merkezleri İçin Güneş Enerjisini İşaret Ediyor"
 description: "G2 Venture Partners, yapay zekâ veri merkezlerinin artan enerji ihtiyacını karşılamak için şebekeden bağımsız güneş enerjisi ve uzun süreli depolama çözümlerini öneriyor."
 category: ekonomi
 date: 2026-11-25T09:51:01.441Z

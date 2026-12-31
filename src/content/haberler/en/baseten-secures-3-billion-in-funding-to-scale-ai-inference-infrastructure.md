@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Baseten secures $3 billion in funding to scale AI inference infrastructure"
+title: "Baseten Secures $3 Billion in Funding to Scale AI Inference Infrastructure"
 description: "AI inference platform Baseten has raised $3 billion in a new funding round, pushing its valuation to $30 billion."
 category: ekonomi
 date: 2026-12-04T11:50:51.576Z

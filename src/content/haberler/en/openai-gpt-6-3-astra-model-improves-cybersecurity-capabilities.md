@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI GPT-6.3 Astra model improves cybersecurity capabilities"
+title: "OpenAI GPT-6.3 Astra Model Improves Cybersecurity Capabilities"
 description: "OpenAI has launched GPT-6.3 Astra, a new model with significantly enhanced code execution and vulnerability detection capabilities."
 category: yapay-zeka
 date: 2026-12-11T19:50:55.961Z

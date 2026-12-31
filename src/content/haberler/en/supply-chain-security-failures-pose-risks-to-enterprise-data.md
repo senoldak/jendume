@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Supply chain security failures pose risks to enterprise data"
+title: "Supply Chain Security Failures Pose Risks to Enterprise Data"
 description: "Many companies developing AI services are failing to meet basic security standards, creating significant vulnerabilities for the businesses that adopt them."
 category: perspektif
 date: 2026-11-10T13:50:53.026Z

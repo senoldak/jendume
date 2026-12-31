@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Shield AI radar üreticisi Echodyne'ı 5,3 milyar dolara satın alıyor"
+title: "Shield AI Radar Üreticisi Echodyne'ı 5,3 Milyar Dolara Satın Alıyor"
 description: "Yapay zekâ tabanlı otonom savunma sistemleri geliştiren Shield AI, radar üreticisi Echodyne'ı 5,3 milyar dolara bünyesine katmak için anlaştı."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

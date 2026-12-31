@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI 2027 yılı işlemci faturası için devasa harcama tahminleriyle karşılaşıyor"
+title: "OpenAI 2027 Yılı İşlemci Faturası İçin Devasa Harcama Tahminleriyle Karşılaşıyor"
 description: "OpenAI şirketinin bilgi işlem giderleri önümüzdeki yıllarda hızla artabilir ve şirket yeni finansman yolları arayabilir."
 category: ekonomi
 date: 2026-12-24T15:50:55.482Z

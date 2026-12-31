@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Ulusal İstihbarat Direktörü Clayton yabancı casusluk riskine karşı uyardı"
+title: "ABD Ulusal İstihbarat Direktörü Clayton Yabancı Casusluk Riskine Karşı Uyardı"
 description: "ABD Ulusal İstihbarat Direktörü Jay Clayton, yapay zekâ yarışında yabancı casusluk tehditlerine karşı özel sektörün ve hükümetin dikkatli olması gerektiğini belirtti."
 category: dunya
 date: 2026-10-16T23:20:56.430Z

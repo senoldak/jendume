@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CircleCI optimizes software testing to match AI-driven development speeds"
+title: "CircleCI Optimizes Software Testing to Match AI-Driven Development Speeds"
 description: "New features designed to reduce the testing burden created by AI-driven code generation are accelerating software development workflows."
 category: teknoloji
 date: 2026-12-04T13:51:00.051Z

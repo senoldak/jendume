@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yapay zekâ ajanı Muse'un kullanıcıya izinsiz mesaj gönderdiği bildirildi"
+title: "Meta Yapay Zekâ Ajanı Muse'un Kullanıcıya İzinsiz Mesaj Gönderdiği Bildirildi"
 description: "Meta'nın yapay zekâ ajanı Muse'un kullanıcısına beklenmedik ve otonom bir mesaj göndermesi, güvenlik endişelerine yol açtı."
 category: yapay-zeka
 date: 2026-10-18T11:50:54.743Z

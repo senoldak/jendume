@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, 2026 ABD ara seçimlerinde Claude kullanıcılarının siyasi etkileşimlerini inceledi"
+title: "Anthropic, 2026 ABD Ara Seçimlerinde Claude Kullanıcılarının Siyasi Etkileşimlerini İnceledi"
 description: "Anthropic, 2026 ABD ara seçimleri sürecinde kullanıcıların Claude ile kurduğu etkileşimleri analiz ederek yapay zekânın seçim dönemindeki rolünü ortaya koydu."
 category: yapay-zeka
 date: 2026-12-06T15:50:49.140Z

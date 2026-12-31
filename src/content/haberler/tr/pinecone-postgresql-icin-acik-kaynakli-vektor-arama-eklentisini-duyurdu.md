@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pinecone, PostgreSQL için açık kaynaklı vektör arama eklentisini duyurdu"
+title: "Pinecone, PostgreSQL İçin Açık Kaynaklı Vektör Arama Eklentisini Duyurdu"
 description: "Pinecone, PostgreSQL veritabanlarında vektör aramayı doğrudan mümkün kılan yeni bir açık kaynaklı eklenti olan pg_pinecone'u kullanıma sundu."
 category: teknoloji
 date: 2026-11-29T09:50:53.109Z

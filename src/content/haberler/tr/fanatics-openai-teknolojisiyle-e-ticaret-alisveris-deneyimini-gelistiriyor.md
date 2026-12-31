@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fanatics, OpenAI teknolojisiyle e-ticaret alışveriş deneyimini geliştiriyor"
+title: "Fanatics, OpenAI Teknolojisiyle E-Ticaret Alışveriş Deneyimini Geliştiriyor"
 description: "Fanatics, milyonlarca ürün kataloğu içinde kullanıcıların uygun kombinleri bulmasını kolaylaştırmak için OpenAI teknolojisiyle yeni bir alışveriş özelliği hayata geçirdi."
 category: teknoloji
 date: 2026-10-26T13:51:04.362Z

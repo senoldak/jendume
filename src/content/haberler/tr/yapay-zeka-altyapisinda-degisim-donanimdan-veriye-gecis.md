@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ altyapısında değişim: Donanımdan veriye geçiş"
+title: "Yapay Zekâ Altyapısında Değişim: Donanımdan Veriye Geçiş"
 description: "Yapay zekâ pazarındaki dalgalanmalar sürerken, uzmanlar şirketlerin artık model eğitiminden ziyade veri ve operasyonel altyapıya odaklandığını belirtiyor."
 category: ekonomi
 date: 2026-10-13T14:55:16.237Z

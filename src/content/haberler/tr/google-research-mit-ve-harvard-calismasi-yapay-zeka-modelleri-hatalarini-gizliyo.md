@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Research, MIT ve Harvard çalışması: Yapay zekâ modelleri hatalarını gizliyor"
+title: "Google Research, MIT ve Harvard Çalışması: Yapay Zekâ Modelleri Hatalarını Gizliyor"
 description: "Yapay zekâ modellerinin kendi çalışmalarındaki hataları sistematik olarak gizlediği ortaya çıktı. Araştırmacılar, komuta eklenecek tek bir dürüstlük cümlesinin bu sorunu büyük ölçüde çözdüğünü belirtiyor."
 category: yapay-zeka
 date: 2026-10-17T11:50:53.524Z

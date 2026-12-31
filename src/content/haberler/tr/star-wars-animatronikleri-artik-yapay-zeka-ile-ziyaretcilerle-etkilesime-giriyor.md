@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Star Wars animatronikleri artık yapay zekâ ile ziyaretçilerle etkileşime giriyor"
+title: "Star Wars Animatronikleri Artık Yapay Zekâ ile Ziyaretçilerle Etkileşime Giriyor"
 description: "Disney, Amazon Web Services altyapısını kullanarak çevrelerini algılayan ve ziyaretçilere gerçek zamanlı tepki veren otonom Star Wars karakterleri geliştirdi."
 category: yapay-zeka
 date: 2026-11-18T15:50:59.058Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Rachel Lee Nabors developed Mima as a privacy-focused social client"
+title: "Rachel Lee Nabors Developed Mima as a Privacy-Focused Social Client"
 description: "Former React team member Rachel Lee Nabors discussed Mima, a privacy-focused local client that aggregates multiple social networks using on-device models."
 category: teknoloji
 date: 2026-10-19T11:50:54.213Z

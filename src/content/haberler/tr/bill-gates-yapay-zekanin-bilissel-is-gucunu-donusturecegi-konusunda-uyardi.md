@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bill Gates yapay zekânın bilişsel iş gücünü dönüştüreceği konusunda uyardı"
+title: "Bill Gates Yapay Zekânın Bilişsel İş Gücünü Dönüştüreceği Konusunda Uyardı"
 description: "Bill Gates, yapay zekânın önceki teknolojik devrimlerden farklı olarak insan zihninin işlevlerine odaklandığını belirterek, iş gücü piyasası için yeni düzenlemeler önerdi."
 category: perspektif
 date: 2026-12-04T15:50:49.231Z

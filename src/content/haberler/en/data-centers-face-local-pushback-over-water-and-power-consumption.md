@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data centers face local pushback over water and power consumption"
+title: "Data Centers Face Local Pushback over Water and Power Consumption"
 description: "Massive data centers powering AI models are facing local restrictions due to their high water and energy consumption."
 category: teknoloji
 date: 2026-11-05T13:50:50.475Z

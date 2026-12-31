@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia introduces Nemotron 4 and GR00T 2 open models"
+title: "Nvidia Introduces Nemotron 4 and GR00T 2 Open Models"
 description: "Nvidia announced its new open-weight artificial intelligence models, including Nemotron 4 and GR00T 2, aimed at coding and autonomous agents."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

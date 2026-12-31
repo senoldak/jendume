@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic modeli Claude akrep zehirlerine karşı protein tasarladı"
+title: "Anthropic Modeli Claude Akrep Zehirlerine Karşı Protein Tasarladı"
 description: "Anthropic geliştiricileri, Claude yapay zekâ modelini kullanarak akrep nörotoksinlerini hedef alan yeni protein bağlayıcılar tasarladı."
 category: bilim
 date: 2026-10-21T09:50:57.022Z

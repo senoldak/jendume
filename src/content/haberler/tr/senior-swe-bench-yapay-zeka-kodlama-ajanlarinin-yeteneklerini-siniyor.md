@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Senior SWE-bench yapay zekâ kodlama ajanlarının yeteneklerini sınıyor"
+title: "Senior SWE-Bench Yapay Zekâ Kodlama Ajanlarının Yeteneklerini Sınıyor"
 description: "ICLR 2027'de yayımlanan Senior SWE-bench, yapay zekâ kodlama ajanlarını gerçekçi ve kısıtlı talimatlarla test ederek modellerin yazılım geliştirme becerilerini ölçüyor."
 category: yapay-zeka
 date: 2026-12-28T19:50:59.865Z

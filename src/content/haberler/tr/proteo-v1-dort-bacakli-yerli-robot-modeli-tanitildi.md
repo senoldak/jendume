@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PROTEO V1 dört bacaklı yerli robot modeli tanıtıldı"
+title: "PROTEO V1 Dört Bacaklı Yerli Robot Modeli Tanıtıldı"
 description: "Hyperever'in geliştirdiği dört bacaklı robot PROTEO V1, aktüatöründen bataryasına kadar yerli bileşenlerle görücüye çıktı."
 category: teknoloji
 date: 2026-12-13T11:50:51.701Z

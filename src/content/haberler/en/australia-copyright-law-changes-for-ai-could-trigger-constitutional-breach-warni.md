@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australia copyright law changes for AI could trigger constitutional breach warnings"
+title: "Australia Copyright Law Changes for AI Could Trigger Constitutional Breach Warnings"
 description: "Proposed copyright law changes in Australia allowing AI companies to scrape copyrighted material could spark constitutional breaches and massive compensation claims."
 category: dunya
 date: 2026-10-30T15:51:54.513Z

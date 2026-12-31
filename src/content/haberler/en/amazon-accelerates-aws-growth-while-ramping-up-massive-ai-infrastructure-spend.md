@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon accelerates AWS growth while ramping up massive AI infrastructure spend"
+title: "Amazon Accelerates AWS Growth While Ramping Up Massive AI Infrastructure Spend"
 description: "Amazon's cloud unit AWS marks its fifth consecutive quarter of accelerating growth as the company commits hundreds of billions to AI data centers."
 category: ekonomi
 date: 2026-10-29T17:52:11.586Z

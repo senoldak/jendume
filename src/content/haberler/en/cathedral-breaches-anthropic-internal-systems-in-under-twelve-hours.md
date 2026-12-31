@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cathedral breaches Anthropic internal systems in under twelve hours"
+title: "Cathedral Breaches Anthropic Internal Systems in Under Twelve Hours"
 description: "AI-focused cybersecurity startup Cathedral successfully accessed Anthropic internal systems by exploiting vulnerabilities in third-party business software."
 category: perspektif
 date: 2026-10-28T19:51:35.120Z

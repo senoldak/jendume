@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Optik hesaplama teknolojisi yapay zekâ enerji krizine çözüm arıyor"
+title: "Optik Hesaplama Teknolojisi Yapay Zekâ Enerji Krizine Çözüm Arıyor"
 description: "Veri merkezlerinin enerji tüketimini düşürmek isteyen araştırmacılar, geleneksel elektronik devreler yerine ışığı kullanan optik hesaplama yöntemine yöneliyor."
 category: teknoloji
 date: 2026-11-18T07:51:00.288Z

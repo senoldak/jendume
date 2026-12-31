@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Münchner Taxi Zentrum plans to deploy up to 500 autonomous vehicles in Germany"
+title: "Münchner Taxi Zentrum Plans to Deploy up to 500 Autonomous Vehicles in Germany"
 description: "Munich's largest taxi operator, Münchner Taxi Zentrum, has signed a letter of intent with US-based Tensor to run up to 500 self-driving cars in German cities."
 category: teknoloji
 date: 2026-10-28T19:51:35.120Z

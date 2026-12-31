@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bayer Crop Science tarımsal karar süreçleri için yapay zekâ tabanlı ajan sistemi geliştirdi"
+title: "Bayer Crop Science Tarımsal Karar Süreçleri İçin Yapay Zekâ Tabanlı Ajan Sistemi Geliştirdi"
 description: "Bayer, Amazon Bedrock AgentCore altyapısını kullanarak bitki ıslahı ve veri analitiğini kolaylaştıran çoklu ajan mimarisine sahip Agentic Decision Engine sistemini devreye soktu."
 category: teknoloji
 date: 2026-10-23T17:51:01.150Z

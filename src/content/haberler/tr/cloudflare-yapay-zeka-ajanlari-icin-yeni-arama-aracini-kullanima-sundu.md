@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare yapay zekâ ajanları için yeni arama aracını kullanıma sundu"
+title: "Cloudflare Yapay Zekâ Ajanları İçin Yeni Arama Aracını Kullanıma Sundu"
 description: "Cloudflare, yapay zekâ ajanlarının web sitelerini sayfa sayfa taramak yerine doğrudan arayabilmesini sağlayan yeni bir aracı beta sürümüyle başlattı."
 category: teknoloji
 date: 2026-11-25T19:50:51.179Z

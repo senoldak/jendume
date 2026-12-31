@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pope Leo calls for a ban on lethal autonomous weapons"
+title: "Pope Leo Calls for a Ban on Lethal Autonomous Weapons"
 description: "Pope Leo XIV urged states to ban lethal autonomous weapons, emphasizing that decisions regarding human life and the use of force must remain under human oversight."
 category: perspektif
 date: 2026-10-31T21:51:58.385Z

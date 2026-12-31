@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI süper zekâ gelişimi için ortak sınır ve güvenlik standartları talep etti"
+title: "OpenAI Süper Zekâ Gelişimi İçin Ortak Sınır ve Güvenlik Standartları Talep Etti"
 description: "OpenAI yöneticileri, insan kontrolünü kaybetmemek adına süper zekâ geliştirme sürecinde ortak ve kademeli sınırların belirlenmesini önerdi."
 category: perspektif
 date: 2026-11-30T19:50:52.133Z

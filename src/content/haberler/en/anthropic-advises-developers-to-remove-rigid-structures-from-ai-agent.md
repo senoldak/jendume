@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic advises developers to remove rigid structures from AI agent harnesses"
+title: "Anthropic Advises Developers to Remove Rigid Structures from AI Agent Harnesses"
 description: "Complex and rigid control structures for AI agents are often unnecessary, increasing costs without improving performance as modern models become more capable."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reclassifies artificial intelligence catastrophe risk as uncertain"
+title: "Anthropic Reclassifies Artificial Intelligence Catastrophe Risk as Uncertain"
 description: "Anthropic has reclassified the catastrophe risk of advanced AI models generating their own successors from low to uncertain."
 category: perspektif
 date: 2026-12-11T21:50:52.612Z

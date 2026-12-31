@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Meet brings video tile pairing feature to mobile devices"
+title: "Google Meet Brings Video Tile Pairing Feature to Mobile Devices"
 description: "Google Meet is rolling out its video tile pairing feature to mobile devices, improving accessibility for sign language interpreters."
 category: teknoloji
 date: 2026-10-26T15:51:37.096Z

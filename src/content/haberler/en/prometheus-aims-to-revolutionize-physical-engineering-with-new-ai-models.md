@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Prometheus aims to revolutionize physical engineering with new AI models"
+title: "Prometheus Aims to Revolutionize Physical Engineering with New AI Models"
 description: "Co-founded by Jeff Bezos, Prometheus is moving beyond text-based models to automate complex engineering and manufacturing processes through physical AI."
 category: yapay-zeka
 date: 2026-11-18T21:50:51.394Z

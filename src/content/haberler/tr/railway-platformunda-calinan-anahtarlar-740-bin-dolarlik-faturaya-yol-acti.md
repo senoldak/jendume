@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Railway platformunda çalınan anahtarlar 740 bin dolarlık faturaya yol açtı"
+title: "Railway Platformunda Çalınan Anahtarlar 740 Bin Dolarlık Faturaya Yol Açtı"
 description: "Railway, müşterilerine ait yapay zekâ anahtarlarının çalınması sonucu oluşan yetkisiz kullanımın 740 bin dolarlık bir maliyet yarattığını duyurdu."
 category: teknoloji
 date: 2026-11-11T15:50:50.732Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Accenture işe alım süreçlerinde yapay zeka ajanlarını devreye aldı"
+title: "Accenture İşe Alım Süreçlerinde Yapay Zeka Ajanlarını Devreye Aldı"
 description: "Şirket, işe alım ve çalışan adaptasyon süreçlerini hızlandırmak için yapay zeka ajanlarını kullanmaya başladı."
 category: yapay-zeka
 date: 2026-10-30T13:51:58.733Z

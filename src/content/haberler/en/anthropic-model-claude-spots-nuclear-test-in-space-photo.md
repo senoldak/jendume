@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic model Claude spots nuclear test in space photo"
+title: "Anthropic Model Claude Spots Nuclear Test in Space Photo"
 description: "Researchers say an AI model found what appears to be a 1968 Chinese nuclear test hidden in an Apollo 8 Earth photo."
 category: bilim
 date: 2026-12-25T19:50:56.128Z

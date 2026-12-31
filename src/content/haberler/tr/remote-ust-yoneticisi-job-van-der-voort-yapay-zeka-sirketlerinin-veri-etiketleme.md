@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Remote üst yöneticisi Job van der Voort yapay zekâ şirketlerinin veri etiketleme için doktoraları işe aldığını açıkladı"
+title: "Remote Üst Yöneticisi Job Van Der Voort Yapay Zekâ Şirketlerinin Veri Etiketleme İçin Doktoraları İşe Aldığını Açıkladı"
 description: "Remote üst yöneticisi Job van der Voort, yapay zekâ şirketlerinin modellerini eğitmek ve geri bildirim sağlamak amacıyla doktora derecesine sahip uzmanlara ve bağımsız yüklenicilere yöneldiğini belirtti."
 category: ekonomi
 date: 2026-10-27T11:51:06.014Z

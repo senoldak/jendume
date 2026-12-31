@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yazılımcı yapay zekâ ajanıyla üniversite diploması aldı"
+title: "Yazılımcı Yapay Zekâ Ajanıyla Üniversite Diploması Aldı"
 description: "Bir yazılımcı, 22 ders ve 22 sözlü sınav boyunca yapay zekâ kullanarak üniversite diploması almayı başardı."
 category: yapay-zeka
 date: 2026-12-15T11:50:54.824Z

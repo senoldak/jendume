@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Moonshot AI launches low-cost Kimi K3.2 Flash model"
+title: "Moonshot AI Launches Low-Cost Kimi K3.2 Flash Model"
 description: "Chinese startup Moonshot AI introduced Kimi K3.2 Flash, a new language model designed to significantly reduce the cost of high-volume data processing tasks."
 category: yapay-zeka
 date: 2026-12-23T15:50:55.193Z

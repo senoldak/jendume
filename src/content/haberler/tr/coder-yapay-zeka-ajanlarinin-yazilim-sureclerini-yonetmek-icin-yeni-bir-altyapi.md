@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Coder, yapay zekâ ajanlarının yazılım süreçlerini yönetmek için yeni bir altyapı sunuyor"
+title: "Coder, Yapay Zekâ Ajanlarının Yazılım Süreçlerini Yönetmek İçin Yeni Bir Altyapı Sunuyor"
 description: "Yapay zekâ destekli kod yazma araçları, şirketlerin mevcut denetim süreçlerini hızla geride bırakıyor; Coder, bu sorunu çözmek için model seviyesinin altında bir yönetim katmanı öneriyor."
 category: teknoloji
 date: 2026-12-05T03:50:49.798Z

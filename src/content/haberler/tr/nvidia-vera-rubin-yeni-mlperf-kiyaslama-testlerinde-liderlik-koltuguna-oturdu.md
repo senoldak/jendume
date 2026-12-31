@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Vera Rubin yeni MLPerf kıyaslama testlerinde liderlik koltuğuna oturdu"
+title: "NVIDIA Vera Rubin Yeni MLPerf Kıyaslama Testlerinde Liderlik Koltuğuna Oturdu"
 description: "NVIDIA, Vera Rubin platformunun ilk MLPerf kıyaslama testi sonuçlarında eğitim ve ajan tabanlı çıkarımda çığır açan performans sunduğunu açıkladı."
 category: teknoloji
 date: 2026-11-16T19:50:52.954Z

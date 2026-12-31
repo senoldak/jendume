@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude ve GPT modelleri Shakespeare'e ait bilinmeyen bir belge buldu"
+title: "Claude ve GPT Modelleri Shakespeare'e Ait Bilinmeyen Bir Belge Buldu"
 description: "Yapay zekâ modelleri, 1593 yılına ait dijital arşivleri tarayarak William Shakespeare'in adının geçtiği daha önce keşfedilmemiş bir mahkeme kaydını gün yüzüne çıkardı."
 category: bilim
 date: 2026-12-17T15:50:55.063Z

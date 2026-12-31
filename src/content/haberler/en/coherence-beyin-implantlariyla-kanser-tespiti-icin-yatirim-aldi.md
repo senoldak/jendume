@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Coherence secures funding for brain implants to detect cancer"
+title: "Coherence Secures Funding for Brain Implants to Detect Cancer"
 description: "AI-focused startup Coherence has raised a $45 million seed funding round to develop brain implants that decode neural signals to detect cancer."
 category: bilim
 date: 2026-10-21T11:50:54.930Z

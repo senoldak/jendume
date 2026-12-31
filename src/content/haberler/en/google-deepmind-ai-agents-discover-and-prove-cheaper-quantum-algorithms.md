@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind AI agents discover and prove cheaper quantum algorithms"
+title: "Google DeepMind AI Agents Discover and Prove Cheaper Quantum Algorithms"
 description: "Google DeepMind and Google Quantum AI used Gemini 4 agents to find and verify more efficient quantum algorithms for fusion, chemistry, and drug design."
 category: bilim
 date: 2026-11-24T03:50:48.950Z

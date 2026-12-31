@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Seçim döneminde yapay zekâ sohbet botlarına güvenmek risk taşıyor"
+title: "Seçim Döneminde Yapay Zekâ Sohbet Botlarına Güvenmek Risk Taşıyor"
 description: "Pew Research verilerine göre seçmenlerin bir kısmı adaylar hakkında bilgi almak için yapay zekâ botlarını kullanıyor, ancak araştırmalar bu araçların sık sık hatalı veya yanıltıcı bilgiler ürettiğini gösteriyor."
 category: perspektif
 date: 2026-11-03T15:50:53.072Z

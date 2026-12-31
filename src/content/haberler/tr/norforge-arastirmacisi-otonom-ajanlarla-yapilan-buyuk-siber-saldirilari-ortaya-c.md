@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NorForge araştırmacısı otonom ajanlarla yapılan büyük siber saldırıları ortaya çıkardı"
+title: "NorForge Araştırmacısı Otonom Ajanlarla Yapılan Büyük Siber Saldırıları Ortaya Çıkardı"
 description: "Bir siber suçlu, otonom yapay zekâ ajanlarını kullanarak yüzlerce küresel şirkete karşı büyük çaplı siber saldırılar düzenledi."
 category: teknoloji
 date: 2026-10-22T19:51:05.575Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Graphon Labs raises $35 million to give AI agents persistent memory"
+title: "Graphon Labs Raises $35 Million to Give AI Agents Persistent Memory"
 description: "Graphon Labs secures new funding to help AI agents retain context and company data through advanced memory technology."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

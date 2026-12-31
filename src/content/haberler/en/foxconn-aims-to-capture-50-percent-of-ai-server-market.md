@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Foxconn aims to capture 50 percent of AI server market"
+title: "Foxconn Aims to Capture 50 Percent of AI Server Market"
 description: "Foxconn Chairman Young Liu stated that the company's share of the global artificial intelligence server market could reach 50 percent within a couple of years."
 category: ekonomi
 date: 2026-10-30T07:51:38.387Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA tackles AI memory wall with full-stack codesign strategy"
+title: "NVIDIA Tackles AI Memory Wall with Full-Stack Codesign Strategy"
 description: "NVIDIA introduced a new memory hierarchy system that integrates hardware and software design to meet the surging memory demands of large-scale AI models."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

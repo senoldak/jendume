@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Walmart ve ABD perakende sektöründe yapay zekâ tabanlı gözetim tartışmaları büyüyor"
+title: "Walmart ve ABD Perakende Sektöründe Yapay Zekâ Tabanlı Gözetim Tartışmaları Büyüyor"
 description: "ABD'li perakende devlerinin iş yerlerinde yapay zekâ araçlarını artırması, çalışanlar ve sendikalar arasında iş güvenliği, vardiya yönetimi ve denetim endişelerine yol açıyor."
 category: ekonomi
 date: 2026-11-27T10:44:51.033Z

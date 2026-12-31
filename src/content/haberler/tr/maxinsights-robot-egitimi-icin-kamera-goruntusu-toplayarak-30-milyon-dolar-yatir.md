@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Maxinsights robot eğitimi için kamera görüntüsü toplayarak 30 milyon dolar yatırım aldı"
+title: "Maxinsights Robot Eğitimi İçin Kamera Görüntüsü Toplayarak 30 Milyon Dolar Yatırım Aldı"
 description: "Santa Clara merkezli girişim Maxinsights, ev ve iş yerlerindeki günlük işleri kaydederek robotlar için eğitim verisi sağlayan bir platform geliştirdi ve bu alanda önemli bir yatırım turunu tamamladı."
 category: teknoloji
 date: 2026-10-23T11:51:02.167Z

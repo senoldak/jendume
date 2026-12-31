@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uber ChatGPT Work kullanımını yaklaşık 30 bin çalışana çıkarıyor"
+title: "Uber ChatGPT Work Kullanımını Yaklaşık 30 Bin Çalışana Çıkarıyor"
 description: "Uber, 1.000 kişilik pilot çalışmanın ardından ChatGPT Work kullanımını küresel ölçekte yaklaşık 30 bin çalışanına açıyor."
 category: ekonomi
 date: 2026-10-22T21:50:57.813Z

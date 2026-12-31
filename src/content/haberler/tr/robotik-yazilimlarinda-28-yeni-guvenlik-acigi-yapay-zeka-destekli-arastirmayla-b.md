@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robotik yazılımlarında 28 yeni güvenlik açığı yapay zekâ destekli araştırmayla bulundu"
+title: "Robotik Yazılımlarında 28 Yeni Güvenlik Açığı Yapay Zekâ Destekli Araştırmayla Bulundu"
 description: "Robotik ekosistemini destekleyen yazılımlarda, yapay zekâ yardımıyla iki günden kısa sürede 28 kritik güvenlik açığı tespit edildi."
 category: teknoloji
 date: 2026-11-16T13:50:53.047Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Factory releases Droid 1.0 coding agent harness with script mode"
+title: "Factory Releases Droid 1.0 Coding Agent Harness with Script Mode"
 description: "Factory has launched Droid 1.0, featuring programmatic tool calling by default and model-independent coding support."
 category: teknoloji
 date: 2026-10-31T13:52:04.963Z

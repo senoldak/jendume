@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Canva yeni yapay zekâ ajanı Cora ile tasarım sürecini dönüştürüyor"
+title: "Canva Yeni Yapay Zekâ Ajanı Cora ile Tasarım Sürecini Dönüştürüyor"
 description: "Tasarım platformu Canva, sekiz aylık yeniden yapılanma sürecinin ardından tüm platform yeteneklerini tek bir noktada toplayan Cora adlı yapay zekâ ajanını tanıttı."
 category: yapay-zeka
 date: 2026-12-15T11:50:54.824Z

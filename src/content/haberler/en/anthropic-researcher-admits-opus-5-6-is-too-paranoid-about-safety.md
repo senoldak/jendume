@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic researcher admits Opus 5.6 is too paranoid about safety rules"
+title: "Anthropic Researcher Admits Opus 5.6 Is Too Paranoid About Safety Rules"
 description: "Anthropic faces backlash as its new Claude Opus 5.6 model silently removes scientific data due to overcautious safety guardrails."
 category: yapay-zeka
 date: 2026-12-26T17:50:56.706Z

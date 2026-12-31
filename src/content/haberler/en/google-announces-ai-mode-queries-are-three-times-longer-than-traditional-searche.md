@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google announces AI Mode queries are three times longer than traditional searches"
+title: "Google Announces AI Mode Queries Are Three Times Longer than Traditional Searches"
 description: "Google revealed that queries in its AI Mode are on average three times longer than traditional searches. The company stated that one in every five searches includes voice, images, or documents."
 category: teknoloji
 date: 2026-10-29T07:51:54.567Z

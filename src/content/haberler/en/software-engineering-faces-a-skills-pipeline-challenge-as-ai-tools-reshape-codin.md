@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Software engineering faces a skills pipeline challenge as AI tools reshape coding"
+title: "Software Engineering Faces a Skills Pipeline Challenge as AI Tools Reshape Coding"
 description: "While AI coding assistants boost daily productivity and generate significant portions of code, they threaten the traditional learning ladder for junior developers."
 category: teknoloji
 date: 2026-10-30T11:51:34.759Z

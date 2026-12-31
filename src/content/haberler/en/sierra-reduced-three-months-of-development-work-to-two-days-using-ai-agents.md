@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sierra reduced three months of development work to two days using AI agents"
+title: "Sierra Reduced Three Months of Development Work to Two Days Using AI Agents"
 description: "The company transformed its internal operations by using AI agents to build and scale a platform that automates daily employee tasks."
 category: yapay-zeka
 date: 2026-12-05T03:50:49.798Z

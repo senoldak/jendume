@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dell, yapay zekâ fabrikaları için sıvı soğutmalı depolama çözümleri geliştirdi"
+title: "Dell, Yapay Zekâ Fabrikaları İçin Sıvı Soğutmalı Depolama Çözümleri Geliştirdi"
 description: "Yapay zekâ sistemlerinin artan veri işleme ve soğutma ihtiyaçlarına yanıt veren Dell, tamamen sıvı soğutmalı depolama birimlerini tanıttı."
 category: teknoloji
 date: 2026-11-18T07:51:00.288Z

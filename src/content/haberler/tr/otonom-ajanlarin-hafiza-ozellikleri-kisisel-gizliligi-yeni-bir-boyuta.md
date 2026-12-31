@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom ajanların hafıza özellikleri kişisel gizliliği yeni bir boyuta taşıyor"
+title: "Otonom Ajanların Hafıza Özellikleri Kişisel Gizliliği Yeni Bir Boyuta Taşıyor"
 description: "Otonom ajanların e-posta ve dosyalarla entegre çalışarak kullanıcılar hakkında detaylı profiller oluşturması, dijital mahremiyet sınırlarını zorluyor."
 category: perspektif
 date: 2026-12-30T11:50:54.989Z

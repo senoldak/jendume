@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reliable Robotics secures 115 million dollars in new funding for autonomous flight"
+title: "Reliable Robotics Secures 115 Million Dollars in New Funding for Autonomous Flight"
 description: "Reliable Robotics has raised 115 million dollars in an extension of its Series D financing round to develop autonomous flight systems."
 category: teknoloji
 date: 2026-10-20T19:50:57.434Z

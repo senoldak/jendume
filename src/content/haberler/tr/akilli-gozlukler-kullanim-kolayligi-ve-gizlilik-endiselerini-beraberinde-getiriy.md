@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Akıllı gözlükler kullanım kolaylığı ve gizlilik endişelerini beraberinde getiriyor"
+title: "Akıllı Gözlükler Kullanım Kolaylığı ve Gizlilik Endişelerini Beraberinde Getiriyor"
 description: "Yapay zekâ destekli akıllı gözlükler günlük yaşamda yaygınlaşırken, sunduğu faydalar ile gizlilik kaygıları ve göz yorgunluğu gibi dezavantajlar arasında denge aranıyor."
 category: teknoloji
 date: 2026-11-08T19:50:53.736Z

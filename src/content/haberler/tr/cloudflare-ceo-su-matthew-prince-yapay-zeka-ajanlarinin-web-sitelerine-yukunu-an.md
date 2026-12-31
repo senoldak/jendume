@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare CEO'su Matthew Prince yapay zekâ ajanlarının web sitelerine yükünü anlattı"
+title: "Cloudflare CEO'su Matthew Prince Yapay Zekâ Ajanlarının Web Sitelerine Yükünü Anlattı"
 description: "Cloudflare üçüncü çeyrek toplantısında yapay zekâ ajanlarının web siteleri üzerindeki maliyet yükü ve trafik etkisi masaya yatırıldı."
 category: teknoloji
 date: 2026-11-06T07:50:49.694Z

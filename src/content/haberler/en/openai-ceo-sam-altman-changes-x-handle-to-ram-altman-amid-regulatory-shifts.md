@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI CEO Sam Altman changes X handle to 'Ram Altman' amid regulatory shifts"
+title: "OpenAI CEO Sam Altman Changes X Handle to 'Ram Altman' amid Regulatory Shifts"
 description: "Following the U.S. midterm elections, incoming regulatory scrutiny on data centers is prompting a sudden shift in tech industry dynamics."
 category: ekonomi
 date: 2026-11-04T11:50:50.153Z

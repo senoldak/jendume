@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia CEO Jensen Huang urges U.S.-China dialogue on AI safety"
+title: "Nvidia CEO Jensen Huang Urges U.S.-China Dialogue on AI Safety"
 description: "Nvidia CEO Jensen Huang stated that the chipmaker must work with Chinese artificial intelligence companies to monitor and manage potential technology risks safely."
 category: dunya
 date: 2026-10-16T22:50:54.432Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta ordered by UK CMA to allow third-party AI agents on WhatsApp"
+title: "Meta Ordered by UK CMA to Allow Third-Party AI Agents on WhatsApp"
 description: "The UK competition regulator has told Meta to permit third-party AI agents on WhatsApp after a policy restriction blocked rival tools."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

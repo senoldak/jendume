@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bruce Schneier analyzes AI breakthroughs in cryptographic mathematics"
+title: "Bruce Schneier Analyzes AI Breakthroughs in Cryptographic Mathematics"
 description: "Cryptographer Bruce Schneier evaluates how recent AI advancements in cryptanalysis impact the future of digital security and infrastructure agility."
 category: perspektif
 date: 2026-12-08T13:51:00.487Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude platformunu kapsamlı bir iş birliği merkezine dönüştürüyor"
+title: "Anthropic, Claude Platformunu Kapsamlı Bir İş Birliği Merkezine Dönüştürüyor"
 description: "Anthropic, Claude uygulamasına elektronik tablolar, beyaz tahtalar ve veri görselleştirme araçları ekleyerek onu tam teşekküllü bir çalışma alanına çeviriyor."
 category: yapay-zeka
 date: 2026-11-10T19:50:55.357Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, OpenAI, Cloudflare ve Google güvenlik taraması için yapay zekâ ajanları geliştirdi"
+title: "Anthropic, OpenAI, Cloudflare ve Google Güvenlik Taraması İçin Yapay Zekâ Ajanları Geliştirdi"
 description: "Dört büyük teknoloji laboratuvarı, kaynak kodlarındaki güvenlik açıklarını bulmak ve doğrulamak için benzer çoklu ajan mimarisine sahip yapay zekâ araçları tanıttı."
 category: teknoloji
 date: 2026-10-30T19:51:35.637Z

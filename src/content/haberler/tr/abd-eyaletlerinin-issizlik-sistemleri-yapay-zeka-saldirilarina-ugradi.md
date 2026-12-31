@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD eyaletlerinin işsizlik sistemleri yapay zekâ saldırılarına uğradı"
+title: "ABD Eyaletlerinin İşsizlik Sistemleri Yapay Zekâ Saldırılarına Uğradı"
 description: "Yapay zekâ tabanlı siber saldırılar en az 17 ABD eyaletinin işsizlik sigortası sistemlerini hedef aldı ve bazı eyaletler web sitelerini çevrimdışı konuma getirdi."
 category: perspektif
 date: 2026-12-10T03:50:52.172Z

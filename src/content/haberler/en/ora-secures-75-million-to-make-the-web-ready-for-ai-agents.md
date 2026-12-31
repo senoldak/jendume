@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ora secures $75 million to make the web ready for AI agents"
+title: "Ora Secures $75 Million to Make the Web Ready for AI Agents"
 description: "San Francisco-based startup Ora emerged from stealth with backing from Sequoia and Index Ventures to optimize websites for autonomous AI agents."
 category: ekonomi
 date: 2026-12-02T13:50:51.924Z

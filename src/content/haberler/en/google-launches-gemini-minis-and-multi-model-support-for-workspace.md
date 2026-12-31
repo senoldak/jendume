@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Gemini Minis and multi-model support for Workspace"
+title: "Google Launches Gemini Minis and Multi-Model Support for Workspace"
 description: "Google is introducing task-oriented \"Minis\" assistants and multi-model support to its Gemini business agents for Workspace users."
 category: yapay-zeka
 date: 2026-12-09T19:51:04.273Z

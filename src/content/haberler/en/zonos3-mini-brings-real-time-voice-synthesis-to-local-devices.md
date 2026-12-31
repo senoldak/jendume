@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ZONOS3-Mini brings real-time voice synthesis to local devices"
+title: "ZONOS3-Mini Brings Real-Time Voice Synthesis to Local Devices"
 description: "Zyphra has released an open-source text-to-speech model capable of running on browsers and personal devices with a low active parameter count."
 category: yapay-zeka
 date: 2026-11-10T17:50:51.161Z

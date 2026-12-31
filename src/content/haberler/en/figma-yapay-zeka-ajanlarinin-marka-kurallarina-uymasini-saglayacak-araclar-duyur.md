@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Figma introduces new tools to guide AI agents with design rules"
+title: "Figma Introduces New Tools to Guide AI Agents with Design Rules"
 description: "Design platform Figma has announced a new Markdown-based editor that helps companies define their brand rules and design languages for AI agents to follow."
 category: teknoloji
 date: 2026-10-15T06:50:52.295Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS introduces new service to secure enterprise AI agents"
+title: "AWS Introduces New Service to Secure Enterprise AI Agents"
 description: "AI agents are replacing human developers as the primary cloud customers, bringing new security challenges. AWS is addressing this with a new service designed to mathematically enforce boundaries and ensure enterprise trust."
 category: teknoloji
 date: 2026-12-05T03:50:49.798Z

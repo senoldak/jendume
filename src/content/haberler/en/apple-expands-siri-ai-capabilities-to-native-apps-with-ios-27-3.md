@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple expands Siri AI capabilities to native apps with iOS 27.3"
+title: "Apple Expands Siri AI Capabilities to Native Apps with iOS 27.3"
 description: "Apple's latest update enables Siri AI to perform over 30 actions directly within native apps like Safari, Messages, and Notes."
 category: teknoloji
 date: 2026-12-15T17:51:02.539Z

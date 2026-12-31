@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Müşteri hizmetleri entegrasyonlarında yapay zekâ halüsinasyon vergisi riski yaratıyor"
+title: "Müşteri Hizmetleri Entegrasyonlarında Yapay Zekâ Halüsinasyon Vergisi Riski Yaratıyor"
 description: "Yapay zekâ destekli müşteri hizmetlerinin hatalı yanıtları, kurumlar için görünmez operasyonel maliyetler ve gizli kayıplar doğuruyor."
 category: perspektif
 date: 2026-10-19T13:50:58.281Z

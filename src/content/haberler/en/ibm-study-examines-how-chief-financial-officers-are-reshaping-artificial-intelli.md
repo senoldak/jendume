@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IBM study examines how chief financial officers are reshaping artificial intelligence investments"
+title: "IBM Study Examines How Chief Financial Officers Are Reshaping Artificial Intelligence Investments"
 description: "Chief financial officers are taking on broader leadership roles to manage artificial intelligence investments and transform enterprise workflows."
 category: ekonomi
 date: 2026-12-02T19:50:58.025Z

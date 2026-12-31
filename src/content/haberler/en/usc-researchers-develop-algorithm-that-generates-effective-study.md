@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "USC researchers develop algorithm that generates effective study questions"
+title: "USC Researchers Develop Algorithm That Generates Effective Study Questions"
 description: "The new algorithm, Quest, identifies and generates questions designed to improve learning outcomes by simulating student exam performance."
 category: bilim
 date: 2026-12-18T15:50:54.679Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve ThinkYoung araştırması eğitimde yapay zekâ rehberlik açığını ortaya koydu"
+title: "OpenAI ve ThinkYoung Araştırması Eğitimde Yapay Zekâ Rehberlik Açığını Ortaya Koydu"
 description: "Yeni bir araştırmaya göre öğrencilerin yüzde 79'u ev ödevleri için yapay zekâ kullanırken, yalnızca yüzde 47'sine bu araçların nasıl kullanılacağı gösterildi."
 category: yapay-zeka
 date: 2026-11-10T09:50:52.381Z

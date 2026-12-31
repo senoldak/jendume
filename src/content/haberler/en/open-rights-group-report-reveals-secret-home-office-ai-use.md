@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Open Rights Group report reveals secret Home Office AI use"
+title: "Open Rights Group Report Reveals Secret Home Office AI Use"
 description: "A new report by the Open Rights Group reveals that the UK Home Office has been secretly embedding artificial intelligence across immigration and border security processes."
 category: dunya
 date: 2026-10-27T03:50:58.522Z

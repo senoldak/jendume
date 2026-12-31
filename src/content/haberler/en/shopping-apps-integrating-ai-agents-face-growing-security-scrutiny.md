@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Shopping apps integrating AI agents face growing security scrutiny"
+title: "Shopping Apps Integrating AI Agents Face Growing Security Scrutiny"
 description: "A new report from NowSecure reveals that the integration of Siri and AI tools into popular shopping apps introduces significant security and privacy concerns for consumers."
 category: teknoloji
 date: 2026-12-04T13:51:00.051Z

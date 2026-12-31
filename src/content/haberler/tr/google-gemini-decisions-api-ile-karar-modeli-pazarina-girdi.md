@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Gemini Decisions API ile karar modeli pazarına girdi"
+title: "Google, Gemini Decisions API ile Karar Modeli Pazarına Girdi"
 description: "Google, kullanıcı sorularına daha düşük maliyetle ve kısa yanıtlar veren Gemini Decisions API hizmetini duyurdu. Yeni servis, Gemini Decision 1 adlı dar odaklı yapay zekâ modelini temel alıyor."
 category: teknoloji
 date: 2026-11-12T03:50:53.286Z

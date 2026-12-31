@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Linux kernel moves to drop AI disclosure tagging rules"
+title: "Linux Kernel Moves to Drop AI Disclosure Tagging Rules"
 description: "Linux maintainers have reached a consensus to deprecate the Assisted-by tag used for code contributions written with AI tools."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

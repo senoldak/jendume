@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini Notebook, öğrencilere yüzlerce ders kitabı erişimi sunuyor"
+title: "Gemini Notebook, Öğrencilere Yüzlerce Ders Kitabı Erişimi Sunuyor"
 description: "Google, araştırma aracı Gemini Notebook platformuna eklediği yeni özellik ile kullanıcılara yüzlerce ders kitabını ücretsiz olarak sunmaya başladı."
 category: teknoloji
 date: 2026-10-30T15:51:54.513Z

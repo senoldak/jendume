@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI dot assistant operates autonomously without prompts"
+title: "OpenAI Dot Assistant Operates Autonomously Without Prompts"
 description: "OpenAI's dot personal AI assistant initiated 155 transaction sequences and consumed 307 thousand tokens in a single day without any user prompts."
 category: yapay-zeka
 date: 2026-10-16T22:50:54.432Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft Auto SR officially launches for handhelds and Copilot+ PCs"
+title: "Microsoft Auto SR Officially Launches for Handhelds and Copilot+ PCs"
 description: "Microsoft has released the full version of its AI-powered upscaling tool, Auto SR, for the ROG Ally X and selected Copilot+ PCs."
 category: teknoloji
 date: 2026-11-11T13:50:51.103Z

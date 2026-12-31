@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic üçüncü çeyrekte 17 milyar dolar gelir elde ettiğini açıkladı"
+title: "Anthropic Üçüncü Çeyrekte 17 Milyar Dolar Gelir Elde Ettiğini Açıkladı"
 description: "Yapay zekâ şirketi Anthropic, SEC'e yaptığı güncellemeli S-1 başvurusunda finansal verilerini paylaştı."
 category: ekonomi
 date: 2026-11-02T15:51:02.238Z

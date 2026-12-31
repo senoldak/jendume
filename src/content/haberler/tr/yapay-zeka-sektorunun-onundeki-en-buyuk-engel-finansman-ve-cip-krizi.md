@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Intel ve Broadcom uyarıyor: Sektörün önündeki engel finansman ve çip açığı"
+title: "Intel ve Broadcom Uyarıyor: Sektörün Önündeki Engel Finansman ve Çip Açığı"
 description: "Intel ve Broadcom yöneticileri, Singapur'daki bir finans konferansında yapay zekâ sektörünün sermayeye erişim, yüksek maliyetler ve donanım açığı gibi kritik zorluklarla karşı karşıya olduğunu belirtti."
 category: ekonomi
 date: 2026-10-13T06:50:27.543Z

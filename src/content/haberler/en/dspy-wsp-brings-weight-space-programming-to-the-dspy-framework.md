@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "dspy-wsp brings weight-space programming to the DSPy framework"
+title: "Dspy-Wsp Brings Weight-Space Programming to the DSPy Framework"
 description: "A new prototype optimizer named dspy-wsp has been launched to enable frontier language models to edit the weights of other AI models directly."
 category: yapay-zeka
 date: 2026-11-14T19:50:50.670Z

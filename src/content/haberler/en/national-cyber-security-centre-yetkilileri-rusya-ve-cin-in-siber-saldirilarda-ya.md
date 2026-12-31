@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "National Cyber Security Centre officials report Russia and China use artificial intelligence for cyberattacks"
+title: "National Cyber Security Centre Officials Report Russia and China Use Artificial Intelligence for Cyberattacks"
 description: "UK cyber security officials state that Russia and China are deploying artificial intelligence to launch relentless cyberattacks against the nation."
 category: perspektif
 date: 2026-10-17T05:50:56.104Z

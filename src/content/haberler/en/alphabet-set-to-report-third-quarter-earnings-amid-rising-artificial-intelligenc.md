@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alphabet set to report third-quarter earnings amid rising artificial intelligence costs"
+title: "Alphabet Set to Report Third-Quarter Earnings amid Rising Artificial Intelligence Costs"
 description: "Alphabet is preparing to release its third-quarter financial results as investors closely monitor the mounting costs of artificial intelligence infrastructure."
 category: ekonomi
 date: 2026-10-28T17:51:38.873Z

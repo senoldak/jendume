@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic shortens bug disclosure window to 30 days"
+title: "Anthropic Shortens Bug Disclosure Window to 30 Days"
 description: "The rapid speed at which AI models identify software flaws has forced Anthropic to reduce its vulnerability disclosure timelines."
 category: teknoloji
 date: 2026-11-16T21:50:54.664Z

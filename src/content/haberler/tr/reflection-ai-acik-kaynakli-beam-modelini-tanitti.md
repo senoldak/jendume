@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Reflection AI açık kaynaklı Beam modelini tanıttı"
+title: "Reflection AI Açık Kaynaklı Beam Modelini Tanıttı"
 description: "Reflection AI kurucu ortağı ve CEO'su Misha Laskin, Batı'nın açık kaynaklı yapay zekâ rekabetindeki konumunu ve yeni çıkardıkları Beam modelini anlattı."
 category: yapay-zeka
 date: 2026-11-29T11:50:52.956Z

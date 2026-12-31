@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Robotik sistemler orta ölçekli üreticiler için erişilebilir hale geliyor"
+title: "Robotik Sistemler Orta Ölçekli Üreticiler İçin Erişilebilir Hale Geliyor"
 description: "Gelişmiş robotik çözümler, büyük fabrikalara özgü hassas üretim yeteneklerini artık orta ölçekli işletmelerin kullanımına sunuyor."
 category: teknoloji
 date: 2026-11-07T15:50:48.226Z

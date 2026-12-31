@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Ulusal Güvenlik Ajansı yapay zekâ destekli kriptografi araştırmalarına sınır getirmeyi değerlendiriyor"
+title: "ABD Ulusal Güvenlik Ajansı Yapay Zekâ Destekli Kriptografi Araştırmalarına Sınır Getirmeyi Değerlendiriyor"
 description: "ABD Ulusal Güvenlik Ajansı, yapay zekâ yardımıyla internet şifrelemelerini kırma potansiyeli taşıyan araştırmalar için yeni kısıtlamalar ve güvenlik incelemeleri planlıyor."
 category: dunya
 date: 2026-12-07T09:50:54.506Z

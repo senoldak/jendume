@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezleri yapay zekâ büyümesiyle karbon emisyonlarını %70 artıracak"
+title: "Veri Merkezleri Yapay Zekâ Büyümesiyle Karbon Emisyonlarını %70 Artıracak"
 description: "Uluslararası Enerji Ajansı'nın raporuna göre, yapay zekâ teknolojilerinin yaygınlaşması veri merkezlerinin enerji ihtiyacını ve karbon ayak izini kritik seviyelere taşıyor."
 category: teknoloji
 date: 2026-11-19T05:50:50.376Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Jonathan Reynolds rejects calls for new law to regulate artificial intelligence"
+title: "Jonathan Reynolds Rejects Calls for New Law to Regulate Artificial Intelligence"
 description: "UK Business Secretary Jonathan Reynolds has rejected calls for a new artificial intelligence law, warning it could jeopardize British access to cutting-edge technology."
 category: dunya
 date: 2026-12-06T11:50:59.866Z

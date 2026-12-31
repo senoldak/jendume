@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Patchwork Health streamlines hospital shift scheduling with artificial intelligence"
+title: "Patchwork Health Streamlines Hospital Shift Scheduling with Artificial Intelligence"
 description: "Artificial intelligence solutions are tackling healthcare administrative burdens by making shift planning more flexible and reducing clinician burnout."
 category: teknoloji
 date: 2026-11-29T07:50:50.408Z

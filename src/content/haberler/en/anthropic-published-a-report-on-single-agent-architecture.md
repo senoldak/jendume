@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic published a report on single agent architecture"
+title: "Anthropic Published a Report on Single Agent Architecture"
 description: "A new report from Anthropic reveals that advanced language models can now handle complex tasks on their own, making multi-subagent systems obsolete."
 category: yapay-zeka
 date: 2026-10-26T09:51:01.440Z

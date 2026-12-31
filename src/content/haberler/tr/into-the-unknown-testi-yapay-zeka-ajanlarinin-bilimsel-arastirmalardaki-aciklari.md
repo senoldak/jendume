@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Into the Unknown testi, yapay zekâ ajanlarının bilimsel araştırmalardaki açıklarını ortaya koydu"
+title: "Into the Unknown Testi, Yapay Zekâ Ajanlarının Bilimsel Araştırmalardaki Açıklarını Ortaya Koydu"
 description: "Carnegie Mellon Üniversitesi öncülüğünde geliştirilen yeni test, dokuz yapay zekâ ajanını ABD ulusal laboratuvarlarının çözülmemiş araştırma sorularıyla sınadı ve hibrit modellerin henüz uzman seviyesine ulaşamadığını gösterdi."
 category: bilim
 date: 2026-11-07T11:50:51.244Z

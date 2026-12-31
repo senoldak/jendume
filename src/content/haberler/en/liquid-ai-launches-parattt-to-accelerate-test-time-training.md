@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Liquid AI launches ParaTTT to accelerate test-time training"
+title: "Liquid AI Launches ParaTTT to Accelerate Test-Time Training"
 description: "Liquid AI has introduced ParaTTT, a new method that speeds up the training process for AI models. This technology enhances memory performance while significantly reducing training time."
 category: yapay-zeka
 date: 2026-12-19T09:50:58.424Z

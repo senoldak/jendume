@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve SpaceX yeni anlaşmayla GPT-6 modellerini Grok Build platformuna taşıyor"
+title: "OpenAI ve SpaceX Yeni Anlaşmayla GPT-6 Modellerini Grok Build Platformuna Taşıyor"
 description: "OpenAI, Elon Musk'ın sahibi olduğu SpaceX ile yeni bir anlaşmaya vararak GPT-6 modellerinin Grok Build platformunda kullanılmasına karar verdi."
 category: ekonomi
 date: 2026-12-03T15:50:54.967Z

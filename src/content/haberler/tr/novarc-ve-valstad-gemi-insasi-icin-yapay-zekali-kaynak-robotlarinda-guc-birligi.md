@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Novarc ve Valstad gemi inşası için yapay zekâlı kaynak robotlarında güç birliği yapıyor"
+title: "Novarc ve Valstad Gemi İnşası İçin Yapay Zekâlı Kaynak Robotlarında Güç Birliği Yapıyor"
 description: "Vancouver merkezli Novarc, yapay zekâ destekli kaynak yazılımını Valstad'ın robotik sistemlerine entegre etmek için mutabakat zaptı imzaladı."
 category: teknoloji
 date: 2026-12-02T19:50:58.025Z

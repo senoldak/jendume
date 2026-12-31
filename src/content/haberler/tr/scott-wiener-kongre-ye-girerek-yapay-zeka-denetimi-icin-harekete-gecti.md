@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Scott Wiener Kongre'ye girerek yapay zekâ denetimi için harekete geçti"
+title: "Scott Wiener Kongre'ye Girerek Yapay Zekâ Denetimi İçin Harekete Geçti"
 description: "Nancy Pelosi'nin eski koltuğunu kazanan Kaliforniyalı siyasetçi Scott Wiener, gelişmiş yapay zekâ modelleri için federal düzeyde acil denetim ve düzenleme çağrısı yaptı."
 category: dunya
 date: 2026-11-09T17:50:54.175Z

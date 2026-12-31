@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "HammerHAI yapay zekâ fabrikası KOBİ'ler ve girişimler için kapılarını açıyor"
+title: "HammerHAI Yapay Zekâ Fabrikası KOBİ'ler ve Girişimler İçin Kapılarını Açıyor"
 description: "Stuttgart Yüksek Başarımlı Bilişim Merkezi, Avrupa'daki KOBİ'ler ve girişimler için süper bilgisayar gücünde yapay zekâ altyapısı sunuyor."
 category: teknoloji
 date: 2026-11-21T21:50:48.300Z

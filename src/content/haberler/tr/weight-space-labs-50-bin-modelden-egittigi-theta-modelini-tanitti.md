@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Weight Space Labs 50 bin modelden eğittiği Theta modelini tanıttı"
+title: "Weight Space Labs 50 Bin Modelden Eğittiği Theta Modelini Tanıttı"
 description: "İsviçreli Weight Space Labs, diğer yapay zekâ modellerinin ağırlıklarıyla eğitilen ve sinir ağlarını sıkıştıran Theta modelini duyurdu."
 category: yapay-zeka
 date: 2026-12-10T13:50:52.129Z

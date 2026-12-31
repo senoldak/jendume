@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yeni kamu yararı fonu için hisse devrine hazırlanıyor"
+title: "Anthropic Yeni Kamu Yararı Fonu İçin Hisse Devrine Hazırlanıyor"
 description: "Yapay zekâ şirketlerinin yarattığı yeni servet dalgası, Andrew Carnegie ve John D. Rockefeller döneminden bu yana görülen en büyük hayırseverlik fonlarını tetikleyebilir. Anthropic, olası hisse değeri üzerinden büyük bir kısmı kamu yararına ayırmayı taahhüt ediyor."
 category: ekonomi
 date: 2026-10-26T11:50:59.153Z

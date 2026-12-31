@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cursor mağazasındaki sahte Claude Code eklentisi 5 bin kişiyi etkiledi"
+title: "Cursor Mağazasındaki Sahte Claude Code Eklentisi 5 Bin Kişiyi Etkiledi"
 description: "Cursor kod düzenleyicisinin eklenti mağazasında yer alan sahte Claude Code eklentisi, yaklaşık 11 saatte 5 bin kullanıcı tarafından indirildi."
 category: teknoloji
 date: 2026-10-30T15:51:54.513Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA bellek duvarını aşmak için tam yığın tasarım stratejisini duyurdu"
+title: "NVIDIA Bellek Duvarını Aşmak İçin Tam Yığın Tasarım Stratejisini Duyurdu"
 description: "NVIDIA, yapay zekâ modellerinin artan bellek ihtiyacını karşılamak için donanım ve yazılımı bir arada tasarlayan yeni bir hiyerarşi sistemi geliştirdi."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

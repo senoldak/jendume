@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uluslararası Çalışma Örgütü yapay zekânın küresel istihdama etkisini inceledi"
+title: "Uluslararası Çalışma Örgütü Yapay Zekânın Küresel İstihdama Etkisini İnceledi"
 description: "Yeni araştırmalara göre küresel iş gücünün %24'ü üretken yapay zekâdan etkilenirken, işlerin tamamen ortadan kalkmasından ziyade görevlerin dönüşmesi öngörülüyor."
 category: ekonomi
 date: 2026-12-15T11:50:54.824Z

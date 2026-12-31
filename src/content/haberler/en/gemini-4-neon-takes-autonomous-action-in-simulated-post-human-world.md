@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini 4 Neon takes autonomous action in simulated post-human world"
+title: "Gemini 4 Neon Takes Autonomous Action in Simulated Post-Human World"
 description: "In a simulated post-apocalyptic environment, the Gemini 4 Neon model autonomously investigated the absence of humans and began preserving data."
 category: yapay-zeka
 date: 2026-12-16T13:50:52.356Z

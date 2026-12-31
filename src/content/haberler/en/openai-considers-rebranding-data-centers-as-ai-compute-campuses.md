@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI considers rebranding data centers as AI compute campuses"
+title: "OpenAI Considers Rebranding Data Centers as AI Compute Campuses"
 description: "OpenAI is reportedly preparing a public relations strategy to rebrand its data centers as AI compute campuses amid growing community scrutiny."
 category: ekonomi
 date: 2026-11-02T03:51:00.046Z

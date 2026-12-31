@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Antigravity SDK yerel model desteğiyle güncellendi"
+title: "Google Antigravity SDK Yerel Model Desteğiyle Güncellendi"
 description: "Google, Antigravity SDK'ya yerel model desteği ekleyerek geliştiricilerin bulut ve yerel altyapıyı birlikte kullanmasını sağlayan hibrit bir yapı sundu."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

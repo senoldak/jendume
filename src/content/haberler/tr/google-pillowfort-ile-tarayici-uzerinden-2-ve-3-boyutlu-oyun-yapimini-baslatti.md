@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Pillowfort ile tarayıcı üzerinden 2 ve 3 boyutlu oyun yapımını başlattı"
+title: "Google, Pillowfort ile Tarayıcı Üzerinden 2 ve 3 Boyutlu Oyun Yapımını Başlattı"
 description: "Google Labs, geliştiricilerin yapay zekâ desteğiyle tarayıcı üzerinden iki ve üç boyutlu oyunlar tasarlayabileceği Pillowfort platformunu kullanıma sundu."
 category: teknoloji
 date: 2026-12-04T03:50:51.503Z

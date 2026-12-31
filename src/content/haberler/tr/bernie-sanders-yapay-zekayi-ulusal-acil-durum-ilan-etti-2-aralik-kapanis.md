@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bernie Sanders yapay zekâyı ulusal acil durum ilan etti · 2 Aralık, kapanış"
+title: "Bernie Sanders Yapay Zekâyı Ulusal Acil Durum İlan Etti · 2 Aralık, Kapanış"
 description: "ABD'li senatör Bernie Sanders yapay zekâyı ulusal acil durum ilan ederken, uzmanlar ve teknoloji dünyasından isimler risklere karşı uyarıda bulunuyor."
 category: perspektif
 date: 2026-12-03T03:50:50.559Z

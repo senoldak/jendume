@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yöneticileri Ukraynalı yetkili kılığına giren komedyenler tarafından kandırıldı"
+title: "OpenAI Yöneticileri Ukraynalı Yetkili Kılığına Giren Komedyenler Tarafından Kandırıldı"
 description: "OpenAI ulusal güvenlik ve stratejik girişim liderleri, kendilerini Ukraynalı yetkili olarak tanıtan Rus komedyenlerin görüntülü aramasına katıldı."
 category: perspektif
 date: 2026-11-13T17:50:54.274Z

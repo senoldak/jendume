@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Concept, yapay zekâ ajanlarını \"çalışan\" gibi eğitmek için 18 milyon dolar yatırım aldı"
+title: "Concept, Yapay Zekâ Ajanlarını \"Çalışan\" Gibi Eğitmek İçin 18 Milyon Dolar Yatırım Aldı"
 description: "Concept adlı girişim, yapay zekâ ajanlarının kurumsal ortama uyum sağlaması ve bir ekip arkadaşı gibi çalışabilmesi için geliştirdiği \"Operator\" ürünüyle 18 milyon dolar tohum yatırımı topladı."
 category: yapay-zeka
 date: 2026-12-08T21:50:53.808Z

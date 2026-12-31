@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Opmed raises $30M to automate hospital scheduling with AI agents"
+title: "Opmed Raises $30M to Automate Hospital Scheduling with AI Agents"
 description: "Boston-based health tech firm Opmed secured $30 million in Series B funding to expand its AI agents that manage hospital workflows and surgical scheduling."
 category: bilim
 date: 2026-12-08T15:50:58.437Z

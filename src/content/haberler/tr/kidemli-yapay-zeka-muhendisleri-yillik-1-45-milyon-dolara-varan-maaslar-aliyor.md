@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kıdemli yapay zekâ mühendisleri yıllık 1,45 milyon dolara varan maaşlar alıyor"
+title: "Kıdemli Yapay Zekâ Mühendisleri Yıllık 1,45 Milyon Dolara Varan Maaşlar Alıyor"
 description: "Yeni bir araştırmaya göre, kıdemli yapay zekâ dağıtım mühendisleri üst düzey yönetici maaşlarına yaklaşan kazançlar elde ediyor."
 category: ekonomi
 date: 2026-11-04T19:50:54.161Z

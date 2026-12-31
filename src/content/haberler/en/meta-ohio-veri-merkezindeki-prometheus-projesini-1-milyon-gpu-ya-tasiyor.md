@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta details Prometheus supercluster in Ohio aiming for 1 million GPUs"
+title: "Meta Details Prometheus Supercluster in Ohio Aiming for 1 Million GPUs"
 description: "Meta detailed plans to grow its Prometheus data centre cluster in New Albany, Ohio, to about 1 million Nvidia GPUs."
 category: teknoloji
 date: 2026-10-20T21:50:54.756Z

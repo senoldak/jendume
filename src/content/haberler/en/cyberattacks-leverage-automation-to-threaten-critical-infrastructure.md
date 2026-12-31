@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cyberattacks leverage automation to threaten critical infrastructure"
+title: "Cyberattacks Leverage Automation to Threaten Critical Infrastructure"
 description: "AI-powered cyberattacks are increasing in speed and scale, targeting critical infrastructure and daily operations with low-cost automation."
 category: teknoloji
 date: 2026-12-24T07:50:55.123Z

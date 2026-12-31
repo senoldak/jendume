@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sydney Üniversitesi yapay zekâ tehdidine karşı sözlü savunma zorunluluğu getirdi"
+title: "Sydney Üniversitesi Yapay Zekâ Tehdidine Karşı Sözlü Savunma Zorunluluğu Getirdi"
 description: "Yapay zekânın yazılı ödevleri güvenilmez kılmasının ardından Sydney Üniversitesi, onur derecesi programlarındaki tüm öğrencilere tez savunması için sözlü sınav zorunluluğu getirdi."
 category: yapay-zeka
 date: 2026-11-25T19:50:51.179Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SAP yapay zekâ araçlarına erişimi bulut taahhüdü şartına bağlıyor"
+title: "SAP Yapay Zekâ Araçlarına Erişimi Bulut Taahhüdü Şartına Bağlıyor"
 description: "SAP, yapay zekâ platformu Joule Studio 2.0'ı şirket içi sistem kullanan müşterilerine açarken, bu erişimi bulut dönüşüm programı RISE ile sınırlandırıyor."
 category: ekonomi
 date: 2026-11-19T05:50:50.376Z

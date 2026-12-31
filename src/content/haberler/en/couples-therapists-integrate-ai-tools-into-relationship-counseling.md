@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Couples therapists integrate AI tools into relationship counseling sessions"
+title: "Couples Therapists Integrate AI Tools into Relationship Counseling Sessions"
 description: "Therapists are incorporating AI tools into their professional practice to support patients' emotional processes and provide guidance between sessions."
 category: yapay-zeka
 date: 2026-12-17T11:50:55.518Z

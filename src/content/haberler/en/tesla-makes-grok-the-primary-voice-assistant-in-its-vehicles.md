@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla makes Grok the primary voice assistant in its vehicles"
+title: "Tesla Makes Grok the Primary Voice Assistant in Its Vehicles"
 description: "Tesla updates its in-car voice system, making Grok the central assistant and simplifying access for drivers."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

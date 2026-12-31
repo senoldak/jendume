@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DoorDash, yapay zekâ arama maliyetlerini %98 oranında düşüren yeni bir yöntem geliştirdi"
+title: "DoorDash, Yapay Zekâ Arama Maliyetlerini %98 Oranında Düşüren Yeni Bir Yöntem Geliştirdi"
 description: "DoorDash mühendisleri, büyük dil modellerinin internet araması yaparken harcadığı maliyeti %98'den fazla azaltan yeni bir mimari geliştirdi."
 category: teknoloji
 date: 2026-12-01T09:51:04.218Z

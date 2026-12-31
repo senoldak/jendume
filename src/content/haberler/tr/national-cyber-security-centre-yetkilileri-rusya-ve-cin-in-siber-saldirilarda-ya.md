@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "National Cyber Security Centre yetkilileri Rusya ve Çin'in siber saldırılarda yapay zekâ kullandığını belirtti"
+title: "National Cyber Security Centre Yetkilileri Rusya ve Çin'in Siber Saldırılarda Yapay Zekâ Kullandığını Belirtti"
 description: "İngiltere Ulusal Siber Güvenlik Merkezi yetkilileri, Rusya ve Çin gibi ülkelerin siber saldırılarda yapay zekâyı yoğun olarak kullandığını belirtti."
 category: perspektif
 date: 2026-10-17T05:50:56.104Z

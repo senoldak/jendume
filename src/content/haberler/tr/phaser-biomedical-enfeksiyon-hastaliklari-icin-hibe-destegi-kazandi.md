@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PhaSER Biomedical enfeksiyon hastalıkları için hibe desteği kazandı"
+title: "PhaSER Biomedical Enfeksiyon Hastalıkları İçin Hibe Desteği Kazandı"
 description: "İskoç biyoteknoloji şirketi PhaSER Biomedical, tüberküloz ve sıtma gibi hastalıklar için yeni ilaçlar geliştirmek amacıyla Gates Vakfı'ndan 2,7 milyon dolar hibe kazandı."
 category: bilim
 date: 2026-11-09T09:50:49.271Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral Cloud adds Z.ai flagship GLM-5.4 model on day zero"
+title: "Mistral Cloud Adds Z.ai Flagship GLM-5.4 Model on Day Zero"
 description: "Z.ai's latest coding and agentic model GLM-5.4 has launched on Mistral Cloud, bringing advanced reasoning and visual input support to European infrastructure."
 category: yapay-zeka
 date: 2026-12-02T17:50:59.325Z

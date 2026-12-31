@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin, insansı robot ve robot köpeklerden oluşan askeri sistemini tanıttı"
+title: "Çin, İnsansı Robot ve Robot Köpeklerden Oluşan Askeri Sistemini Tanıttı"
 description: "Çin, 16. Uluslararası Havacılık ve Uzay Fuarı'nda insan hareketlerini kopyalayan insansı robotunu ve onunla koordineli çalışan robot köpeklerini sergiledi."
 category: teknoloji
 date: 2026-12-03T21:50:54.475Z

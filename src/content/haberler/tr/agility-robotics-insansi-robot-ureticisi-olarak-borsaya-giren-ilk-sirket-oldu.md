@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Agility Robotics, insansı robot üreticisi olarak borsaya giren ilk şirket oldu"
+title: "Agility Robotics, İnsansı Robot Üreticisi Olarak Borsaya Giren İlk Şirket Oldu"
 description: "İnsansı robot teknolojisinde ticari kullanıma odaklanan Agility Robotics, Nasdaq borsasında halka arz edilerek bu alanda bir ilke imza attı."
 category: teknoloji
 date: 2026-11-05T13:50:50.475Z

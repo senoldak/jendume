@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Baseten slashes AI decision costs with joey-1 model"
+title: "Baseten Slashes AI Decision Costs with Joey-1 Model"
 description: "Baseten has released joey-1, a small 2B-parameter decision model that costs just $0.01 per million tokens and focuses on returning probabilities instead of text."
 category: teknoloji
 date: 2026-10-29T19:51:47.673Z

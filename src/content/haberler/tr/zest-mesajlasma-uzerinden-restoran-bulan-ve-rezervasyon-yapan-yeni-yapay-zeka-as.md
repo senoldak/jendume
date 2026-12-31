@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zest, mesajlaşma üzerinden restoran bulan ve rezervasyon yapan yeni yapay zekâ asistanını tanıttı"
+title: "Zest, Mesajlaşma Üzerinden Restoran Bulan ve Rezervasyon Yapan Yeni Yapay Zekâ Asistanını Tanıttı"
 description: "Restoran keşif uygulaması Zest, kullanıcıların kısa mesajlar yoluyla restoran bulmasını ve rezervasyon yaptırmasını sağlayan yapay zekâ destekli bir asistanı kullanıma sundu."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

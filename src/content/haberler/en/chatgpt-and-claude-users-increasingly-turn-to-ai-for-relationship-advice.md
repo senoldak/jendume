@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT and Claude users increasingly turn to AI for relationship advice"
+title: "ChatGPT and Claude Users Increasingly Turn to AI for Relationship Advice"
 description: "People are seeking life and relationship guidance from AI models, raising concerns about the accuracy and emotional impact of automated advice."
 category: perspektif
 date: 2026-11-30T13:50:57.559Z

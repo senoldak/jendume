@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI Jony Ive ortaklığıyla geliştirilen cihazın tanıtımını erteledi"
+title: "OpenAI Jony Ive Ortaklığıyla Geliştirilen Cihazın Tanıtımını Erteledi"
 description: "OpenAI ve eski Apple tasarım şefi Jony Ive ortaklığıyla geliştirilen ilk tüketici cihazının tanıtımı tedarik sorunları nedeniyle 2027 yılına ertelendi."
 category: teknoloji
 date: 2026-12-14T11:50:52.777Z

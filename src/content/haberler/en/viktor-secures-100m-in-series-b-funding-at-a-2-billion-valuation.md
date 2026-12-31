@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Viktor secures $100M in Series B funding at a $2 billion valuation"
+title: "Viktor Secures $100M in Series B Funding at a $2 Billion Valuation"
 description: "AI employee startup Viktor has closed a massive funding round just 10 months after its founding, pushing its valuation to $2 billion."
 category: ekonomi
 date: 2026-12-08T05:50:59.120Z

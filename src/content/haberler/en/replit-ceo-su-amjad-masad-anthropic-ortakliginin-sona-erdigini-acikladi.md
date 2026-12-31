@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Replit CEO Amjad Masad announces the end of partnership with Anthropic"
+title: "Replit CEO Amjad Masad Announces the End of Partnership with Anthropic"
 description: "AI coding platform Replit has reportedly stopped working with Anthropic, citing performance, cost, and partnership preferences."
 category: teknoloji
 date: 2026-10-16T22:50:54.432Z

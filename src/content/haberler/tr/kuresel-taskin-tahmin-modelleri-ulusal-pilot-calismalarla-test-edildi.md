@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Küresel taşkın tahmin modelleri ulusal pilot çalışmalarla test edildi"
+title: "Küresel Taşkın Tahmin Modelleri Ulusal Pilot Çalışmalarla Test Edildi"
 description: "Dünya Meteoroloji Örgütü ve dört ülkenin ulusal ajanslarıyla yürütülen çalışmada yapay zekâ tabanlı nehir taşkın tahminleri değerlendirildi."
 category: bilim
 date: 2026-12-09T03:50:55.608Z

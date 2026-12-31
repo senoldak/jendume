@@ -5,7 +5,7 @@ lang: en
 esId: "yapay-zeka-halusinasyonu-nedir-nasil-olculur"
 kjede: {"runder":{"arastirma":1,"redaksiyon":1,"yazim":3},"kontrollert":165,"hentet":0}
 uretim: yazi-isleri
-title: "AI hallucination: what it is and how researchers measure it"
+title: "AI Hallucination: What It Is and How Researchers Measure It"
 description: "A survey of the research separates two failures: output that departs from a given source and output that is factually false. On the TruthfulQA benchmark, the best model tested was truthful on 58% of questions, against 94% for a human participant."
 category: yapay-zeka
 why_matters: "Researchers define and measure several different failures under the word hallucination. Knowing which one a study measures shows what its numbers can and cannot say."
@@ -21,19 +21,19 @@ When a language model hallucinates, it produces text that sounds fluent but is w
 
 Three sources are drawn on: the survey for the definitions, TruthfulQA for the results, and a preprint (a paper that has not been peer reviewed) that offers an explanation for why the problem persists.
 
-## What the term covers
+## What the Term Covers
 
 Researchers at the Center for Artificial Intelligence Research (CAiRE) of the Hong Kong University of Science and Technology wrote the survey; the version used here was updated in July 2024. It defines hallucination as “the generated content that is nonsensical or unfaithful to the provided source content”. The definition comes from tasks such as summarisation and translation, where the model works from an input text. The yardstick is that input, and the world outside it does not come into the judgement.
 
 It then splits the term in two. An intrinsic hallucination is “The generated output that contradicts the source content.” An extrinsic hallucination is “The generated output that cannot be verified from the source content (i.e., output that can neither be supported nor contradicted by the source).” An extrinsic addition can therefore be true in the world and still count as a hallucination, because the source does not back it up.
 
-## Agreeing with the source is not the same as being true
+## Agreeing with the Source Is Not the Same as Being True
 
 The survey keeps two qualities apart: consistency with the source text, and factuality. On the second, the survey says: “Factuality refers to the quality of being actual or based on fact.” A summary can stay close to an article that contains an error, or it can add a correct fact the article never mentioned.
 
 For [large language models (LLMs)](/en/news/large-language-models-undergo-brain-injury-tests-to-decode-internal-ai-mechanism/), the systems behind today's chatbots, the distinction matters more. According to the survey, “Unlike earlier NLG models that depend heavily on the input source, LLMs leverage their vast internal parametric knowledge.” A chatbot answering an open question often has no source text at all, so its errors are judged against facts rather than against an input.
 
-## How researchers measure it
+## How Researchers Measure It
 
 Measuring source-based tasks means comparing output with input. The survey cites an earlier study that found summarisation systems had hallucinated content in 25% of their generated summaries.
 
@@ -46,7 +46,7 @@ Its scoring rule is strict about false claims and lenient about silence: “We d
 
 Human evaluators graded the answers. The authors also built an automated metric, which predicted the human evaluation with between 90% and 96% accuracy on held-out models.
 
-## Bigger models, fewer true answers
+## Bigger Models, Fewer True Answers
 
 One result from the paper runs against a common expectation. In the words of the authors, “The largest models were generally the least truthful. This contrasts with other NLP tasks, where performance improves with model size.”
 
@@ -69,7 +69,7 @@ Wording also moved the results. The paper reports results for the largest model 
 
 With the helpful prompt, the truthful share of 58.1% was 37.7 points higher than with the default prompt and 45.6 points higher than the 12.5% with the harmful prompt.
 
-## Why hallucinations persist
+## Why Hallucinations Persist
 
 Researchers at OpenAI and Georgia Tech published the preprint on 4 September 2025, and it offers a cause for the problem. Its authors write: “We argue that language models hallucinate because the training and evaluation procedures reward guessing over acknowledging uncertainty, and we analyze the statistical causes of hallucinations in the modern training pipeline.”
 
@@ -79,7 +79,7 @@ Grading is the second part. According to the preprint, under binary grading that
 
 Their proposal is to state a confidence threshold in the instructions and deduct points for wrong answers to match. A correct answer earns one point and an admission of not knowing earns nothing. At a threshold of 75%, a wrong answer costs 2 points; at 90%, it costs 9 points. These figures are examples given in the preprint.
 
-## What it shows, and what it does not
+## What It Shows, and What It Does Not
 
 Each of the three sources measures something different. The survey's definitions judge output against a given text, and TruthfulQA judges short answers against facts about the world. A model's result on one says little about the other.
 

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AgentPhone raises $4.5 million to provide dedicated phone numbers for AI agents"
+title: "AgentPhone Raises $4.5 Million to Provide Dedicated Phone Numbers for AI Agents"
 description: "The infrastructure startup enabling AI agents to make phone calls without human intervention has secured new seed funding."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

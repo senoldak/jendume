@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Anthropic models disprove computer science exponential time hypothesis"
+title: "OpenAI and Anthropic Models Disprove Computer Science Exponential Time Hypothesis"
 description: "OpenAI and Anthropic models have disproved the exponential time hypothesis, shaking decades of computer science and biology research."
 category: bilim
 date: 2026-10-30T11:51:34.759Z

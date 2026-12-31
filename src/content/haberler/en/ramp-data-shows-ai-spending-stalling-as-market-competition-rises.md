@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ramp data shows AI spending stalling as market competition rises"
+title: "Ramp Data Shows AI Spending Stalling as Market Competition Rises"
 description: "While AI token volumes continue to rise, spending has flatlined due to fierce price competition and smarter enterprise budgeting."
 category: ekonomi
 date: 2026-11-06T17:50:53.223Z

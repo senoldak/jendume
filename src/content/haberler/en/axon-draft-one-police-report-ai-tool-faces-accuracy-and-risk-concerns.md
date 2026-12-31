@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Axon Draft One police report AI tool faces accuracy and risk concerns"
+title: "Axon Draft One Police Report AI Tool Faces Accuracy and Risk Concerns"
 description: "AI-powered police report writing tools are being adopted by law enforcement agencies, but experts warn of significant accuracy risks and errors."
 category: perspektif
 date: 2026-12-03T19:50:53.303Z

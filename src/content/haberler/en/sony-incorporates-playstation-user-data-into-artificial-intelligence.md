@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sony incorporates PlayStation user data into artificial intelligence training"
+title: "Sony Incorporates PlayStation User Data into Artificial Intelligence Training"
 description: "Sony has updated its privacy policy to allow the use of player data and in-game activity for training artificial intelligence models."
 category: teknoloji
 date: 2026-12-29T13:50:57.906Z

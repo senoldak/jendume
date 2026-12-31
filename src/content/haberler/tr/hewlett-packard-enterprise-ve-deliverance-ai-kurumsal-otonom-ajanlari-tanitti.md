@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hewlett Packard Enterprise ve Deliverance AI kurumsal otonom ajanları tanıttı"
+title: "Hewlett Packard Enterprise ve Deliverance AI Kurumsal Otonom Ajanları Tanıttı"
 description: "Hewlett Packard Enterprise ve Deliverance AI, şirketlerin çok adımlı operasyonları güvenli bir şekilde yönetmesini sağlayan Agentic Knowledge Solution çözümünü duyurdu."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

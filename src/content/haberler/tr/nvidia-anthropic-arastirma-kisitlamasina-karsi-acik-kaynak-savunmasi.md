@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, Anthropic'in araştırma kısıtlamasına karşı açık kaynak savunması yaptı"
+title: "Nvidia, Anthropic'in Araştırma Kısıtlamasına Karşı Açık Kaynak Savunması Yaptı"
 description: "Anthropic'in yeni modelinde ön eğitim araştırmalarını kısıtlama kararı, Nvidia ve teknoloji dünyasında tepkiyle karşılandı."
 category: perspektif
 date: 2026-12-20T17:50:58.202Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Eğitim odaklı sohbet robotları kullanan gençlerin bilişsel becerileri düşüyor"
+title: "Eğitim Odaklı Sohbet Robotları Kullanan Gençlerin Bilişsel Becerileri Düşüyor"
 description: "Yeni bir araştırma, eğitim amaçlı yapay zekâ araçlarını kullanan gençlerin bilişsel testlerde daha düşük performans sergilediğini ortaya koyuyor."
 category: yapay-zeka
 date: 2026-12-18T15:50:54.679Z

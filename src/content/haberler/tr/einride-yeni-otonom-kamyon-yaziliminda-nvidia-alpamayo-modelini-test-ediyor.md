@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Einride yeni otonom kamyon yazılımında Nvidia Alpamayo modelini test ediyor"
+title: "Einride Yeni Otonom Kamyon Yazılımında Nvidia Alpamayo Modelini Test Ediyor"
 description: "Einride, Nvidia’nın Alpamayo yapay zekâ modelini otonom kamyon yazılımında değerlendirmek üzere iş birliğini genişletiyor."
 category: teknoloji
 date: 2026-10-22T05:50:54.282Z

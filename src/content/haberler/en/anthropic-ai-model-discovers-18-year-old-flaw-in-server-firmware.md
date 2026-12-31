@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic AI model discovers 18-year-old flaw in server firmware"
+title: "Anthropic AI Model Discovers 18-Year-Old Flaw in Server Firmware"
 description: "An unreleased internal AI model developed by Anthropic has discovered a critical 18-year-old vulnerability in server firmware code and successfully written a patch."
 category: teknoloji
 date: 2026-11-30T19:50:52.133Z

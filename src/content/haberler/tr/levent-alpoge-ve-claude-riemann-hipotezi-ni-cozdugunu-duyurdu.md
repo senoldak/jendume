@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Levent Alpöge ve Claude, Riemann Hipotezi'ni çözdüğünü duyurdu"
+title: "Levent Alpöge ve Claude, Riemann Hipotezi'ni Çözdüğünü Duyurdu"
 description: "Anthropic matematikçisi Levent Alpöge, Claude adlı yapay zekâ modelini kullanarak Riemann Hipotezi'ni kanıtladığını açıkladı. Bu gelişmenin ardından Stanford matematikçileri, tamamen insan emeğiyle yazılmış rakip bir taslak yayımladı."
 category: bilim
 date: 2026-11-21T11:50:50.943Z

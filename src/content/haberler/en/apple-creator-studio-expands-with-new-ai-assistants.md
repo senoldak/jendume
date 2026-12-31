@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple Creator Studio expands with new AI assistants"
+title: "Apple Creator Studio Expands with New AI Assistants"
 description: "Apple Creator Studio subscription is updating with new AI assistants, MotionVFX content, and generative image editing tools."
 category: teknoloji
 date: 2026-10-27T15:51:07.146Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Agile Deliberation, öznel görsel kavramları tanımlamayı kolaylaştırıyor"
+title: "Agile Deliberation, Öznel Görsel Kavramları Tanımlamayı Kolaylaştırıyor"
 description: "Google, yapay zekânın 'sağlıklı yemek' gibi sınırları belirsiz kavramları daha iyi anlamasını sağlayan yeni bir çerçeve yayımladı."
 category: yapay-zeka
 date: 2026-11-05T07:50:59.692Z

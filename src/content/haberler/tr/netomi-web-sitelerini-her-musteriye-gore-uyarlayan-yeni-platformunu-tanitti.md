@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Netomi, web sitelerini her müşteriye göre uyarlayan yeni platformunu tanıttı"
+title: "Netomi, Web Sitelerini Her Müşteriye Göre Uyarlayan Yeni Platformunu Tanıttı"
 description: "Müşteri deneyimi girişimi Netomi, büyük işletmelerin web sitelerini ve uygulamalarını her müşteriye göre gerçek zamanlı olarak uyarlamasını sağlayan Agentic Digital Experience Studio platformunu duyurdu."
 category: teknoloji
 date: 2026-12-01T15:51:08.780Z

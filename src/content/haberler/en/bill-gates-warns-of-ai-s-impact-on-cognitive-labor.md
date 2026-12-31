@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bill Gates warns of AI's impact on cognitive labor"
+title: "Bill Gates Warns of AI's Impact on Cognitive Labor"
 description: "Bill Gates argues that AI differs from past technological shifts by targeting cognitive tasks, urging for new labor market regulations."
 category: perspektif
 date: 2026-12-04T15:50:49.231Z

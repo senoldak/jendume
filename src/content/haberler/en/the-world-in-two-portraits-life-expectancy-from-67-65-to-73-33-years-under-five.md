@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "dunya-iki-portre"
 uretim: yazi-isleri
-title: "The world in two portraits: life expectancy from 67.65 to 73.33 years, under-five deaths per thousand births from 76.7 to 38.3"
+title: "The World in Two Portraits: Life Expectancy from 67.65 to 73.33 Years, Under-Five Deaths per Thousand Births from 76.7 to 38.3"
 description: "Two portraits of the world on the same World Bank measures: all six shares rose, but the pace differs widely from measure to measure; Türkiye's values are set alongside."
 category: perspektif
 why_matters: "Setting two years side by side on identical measures makes the size of change visible, and shows in which areas it was fast and in which slow."
@@ -21,7 +21,7 @@ This article puts the two portraits side by side. The measures come from the Wor
 
 Definitions come first. Most of the shares show the part of the world population that has access to a service or lives in a certain condition. A point is the difference between two shares; a percentage change is that difference as a proportion of the first value. They say different things, and much of the article is spent on that difference.
 
-## Two portraits of six shares
+## Two Portraits of Six Shares
 
 We chose the measures by one rule: the world total has a published value at both ends of 2000–2023, the World Bank metadata shows an open licence, and the indicator concerns a wide part of the population. The rule left out some familiar measures; we say why in the limits section.
 
@@ -34,7 +34,7 @@ In points, the largest rise is in cooking with clean fuels: from 47.76% to 74.52
 
 In per cent the order changes. Sanitation shows 84.7%, cooking with clean fuels 56.0%, secondary enrolment 29.9%, the urban population 22.4%, drinking water 17.5% and electricity 17.1%. A measure that starts from a low value shows a larger percentage change for the same point increase, so the two orderings do not measure the same thing. Points tell us how large a share of the population gained something new; the percentage change tells us how far we have come relative to the start.
 
-## Electricity and clean fuels over the years
+## Electricity and Clean Fuels over the Years
 
 To see the road between the two portraits, look at the years in between. Access to electricity was 80.70% in 2005, 83.45% in 2010, 86.93% in 2015 and 90.40% in 2020. The share cooking with clean fuels in the same years was 52.08%, 56.70%, 63.94% and 71.31%.
 
@@ -47,7 +47,7 @@ The other shares show the same direction in the years between. Safely managed sa
 
 One point of caution in reading the two together: access to electricity and cooking with clean fuels measure different things. One is whether a household has a service; the other is which fuel is mainly used for cooking.
 
-## Longer lives, fewer child deaths
+## Longer Lives, Fewer Child Deaths
 
 Life expectancy at birth shows how many years a newborn would live if the death rates of that year stayed the same. For the world this value was 67.65 years in 2000, and 73.33 years in 2023. The difference is 5.68 years, or 8.4% in per cent.
 
@@ -63,7 +63,7 @@ Under-five mortality shows a sharper fall. Of every thousand children born alive
 
 At each step the rate is lower than the one before, but the size of the fall shrinks: 14.4 over 2000–2005 and 3.7 over 2015–2020. Over 2020–2023 it is only 0.9. The slowdown may also reflect the fact that absolute differences get smaller as values near lower levels; this data does not separate the two.
 
-## Population, cities and output
+## Population, Cities and Output
 
 World population rose from 6.16 billion to 8.06 billion over the two years: 30.9%. The share living in cities went from 46.84% to 57.31% in the same period. What counts as a city varies by country: each country uses the definition of its own statistical office, and the UN Population Division collects and smooths these data. So this share is built from national definitions, not from one common measure.
 
@@ -71,7 +71,7 @@ Births per woman fell from 2.73 to 2.20, a decline of 19.4%. GDP per person, tha
 
 Internet use could not enter this portrait. The World Bank's series on the share of internet users, for the world total, starts in 2005: 15.6% that year and 69.2% in 2023, a difference of 53.6 points. But since no world value is published for the year 2000, we left this measure out of the common set of the two portraits.
 
-## The same measures in Türkiye
+## The Same Measures in Türkiye
 
 Four measures for Türkiye are given in this section: life expectancy, safely managed sanitation, cooking with clean fuels and GDP per person. The World Bank also has both years for Türkiye for other measures; at the end of the section we say which ones we left out and why. Life expectancy at birth was 71.93 years in 2000, and 77.16 years in 2023; the rise is 5.23 years. In the same year the world value is 73.33 years, so Türkiye's value is 3.83 years higher.
 
@@ -83,7 +83,7 @@ GDP per person at constant prices of the year 2015 rose in Türkiye from 6,326.2
 
 Left out are these measures. Access to electricity: the share in Türkiye was 99.9% and 100% in the two years, which adds no information to the comparison. Urban population share: the definition of a city varies by country, so it is not directly comparable. Secondary gross enrolment: a gross ratio can exceed the whole, so it is not directly comparable. Under-five mortality: in 2023 the series contains a one-year jump that departs from the earlier years; we found a single-year comparison misleading and did not take it. Fertility and population: this article focuses on access to services and on health measures, so we did not take them. No drinking water series is published for Türkiye.
 
-## Counter-reading: what does an average hide?
+## Counter-Reading: What Does an Average Hide?
 
 First, what the average is. The World Bank defines the world total in the indicator metadata as a weighted average; for access to electricity it is population-weighted. What exactly the weight is can differ from indicator to indicator, and we did not verify it separately for the six indicators. Countries with larger weights pull the average harder. So saying that access to electricity is 91.60% in the world does not mean that access is at that level in every country. This article does not look at the distribution across countries; below the average, very different values can be found.
 
@@ -95,7 +95,7 @@ Third, the distinction between points and per cent. A rise of 84.7% in the sanit
 
 Fourth, the measures do not weigh equally; the change in one indicator can describe a heavier or lighter phenomenon than the change in another. Life expectancy squeezes a great deal into a single number, while the sanitation share counts the presence of one specific service. Reading them on the same line would weigh different things on the same scale.
 
-## Limits of the measurement
+## Limits of the Measurement
 
 First, models. Life expectancy, fertility and population come from the UN Population Division's World Population Prospects. Annual values are produced by interpolating five-year period data. The under-five mortality rate rests more on surveys and indirect estimation than on national registration systems; a UN inter-agency group prepares the common estimate.
 
@@ -105,7 +105,7 @@ Third, selection. The same database contains series whose methodological notes d
 
 Fourth, period. The two portraits do not describe the years in between or the differences in them. There are only two cross-sections.
 
-## How we calculated
+## How We Calculated
 
 Values of the six measures, life expectancy, the under-five mortality rate, fertility, population and GDP per person, for the world (WLD) and Türkiye (TUR), were pulled from the World Bank's WDI database, each with a separate query for one country and one year. The selected years run at five-year steps over 2000–2023; for population, fertility and GDP per person only the two ends of the span. The metadata of each indicator lists the licence of the World Bank series as open (CC BY). The one exception is the clean cooking series: its original source is published under a licence that allows non-commercial use (CC BY-NC); since this site is non-profit, we used the series.
 

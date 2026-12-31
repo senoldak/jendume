@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Turkcell boosts software development efficiency with its Saka platform"
+title: "Turkcell Boosts Software Development Efficiency with Its Saka Platform"
 description: "Turkcell now generates 92 percent of its production code using AI through its internal platform, Saka."
 category: teknoloji
 date: 2026-12-21T09:51:00.381Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic, OpenAI and Meta disrupt Russian military recruitment network"
+title: "Anthropic, OpenAI and Meta Disrupt Russian Military Recruitment Network"
 description: "Tech giants uncover a covert Russian operation that used artificial intelligence tools to lure job seekers into frontline military service."
 category: perspektif
 date: 2026-12-16T15:50:55.660Z

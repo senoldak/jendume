@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modellerinin ön eğitim kaybı verileri gelişim hızındaki ivmelenmeyi gösteriyor"
+title: "OpenAI Modellerinin Ön Eğitim Kaybı Verileri Gelişim Hızındaki İvmelenmeyi Gösteriyor"
 description: "OpenAI, GPT-3.5 sonrası geliştirdiği 13 modele ait ön eğitim kaybı verilerini paylaşarak yapay zekâ gelişimindeki çarpıcı hızlanmayı ortaya koydu."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

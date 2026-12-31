@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI models help banks migrate from legacy programs"
+title: "OpenAI Models Help Banks Migrate from Legacy Programs"
 description: "OpenAI announced that its models have improved at working with legacy programming languages like COBOL and migrating them to modern languages."
 category: yapay-zeka
 date: 2026-10-20T13:50:57.703Z

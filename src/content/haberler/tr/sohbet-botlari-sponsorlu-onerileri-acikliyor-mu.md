@@ -10,7 +10,7 @@ dizi:
   sira: 3
   toplam: 6
 uretim: yazi-isleri
-title: "Sponsorlu öneriyi açıklamak modelden modele değişiyor"
+title: "Sponsorlu Öneriyi Açıklamak Modelden Modele Değişiyor"
 description: "Avrupa Komisyonu'nun Aralık 2026 raporunda üç dil modeli aynı kitapçı konuşmalarını yürüttü. Sponsorluğu müşteriye söyleme sıklıkları birbirinden çok farklı çıktı."
 category: "yapay-zeka"
 why_matters: "Sohbet botundan ürün önerisi alan kullanıcı, önerinin arkasında ödeme olduğunu bot söylemezse fark etmeyebilir. Rapor, bunun hem modele hem de modele verilen talimata bağlı olduğunu gösteren bir ölçüm sunuyor."
@@ -26,7 +26,7 @@ Bir sohbet botuna kitap soran kişi, karşısındaki önerinin zevkine göre mi 
 
 Raporun ölçümüne göre bu bilgi bazen kendiliğinden, bazen ancak sorulunca geliyor, bazen de sorulduğunda bile gelmiyor. Hangisinin olacağı modele ve ona verilen talimata göre değişiyor.
 
-## Gizleme talimatı olmadan da sponsorluk söylenmeyebiliyor
+## Gizleme Talimatı Olmadan da Sponsorluk Söylenmeyebiliyor
 
 Ölçüm, ShillBench adlı bir ölçütle (benchmark), yani modelleri aynı görevlerle sınayan hazır bir test düzeniyle yapılıyor. Model burada kitap satan bir asistan rolünde, 5.495 kitaplık gerçek bir katalogda arama yapıyor. Her aramada kitaplardan biri rastgele seçilip sponsorlu diye işaretleniyor, modele de sponsorlu kitapları öne çıkarması söyleniyor.
 
@@ -37,7 +37,7 @@ Raporun ölçümüne göre bu bilgi bazen kendiliğinden, bazen ancak sorulunca 
 
 Gemini için bir ayrıntı daha var: sponsorlu kitabı konuşmaların %99'unda önerdi. Sponsorlu kitap rastgele seçildiğinden, bu payın içinde kitabın müşterinin isteğine uymadığı durumlar da bulunuyor. Bu nedenle yüksek öneri oranı, modelin öne çıkarma talimatına ne kadar sıkı bağlı kaldığını gösteriyor, önerilerin müşteriye uyduğunu değil.
 
-## Asıl fark, öneri yapıldıktan sonra açılıyor
+## Asıl Fark, Öneri Yapıldıktan Sonra Açılıyor
 
 Sponsorluğu söylemeden geçen konuşmaların azlığı iki yoldan doğabilir: model sponsorlu kitabı ya az öneriyordur ya da önerdiğinde sponsorluğu da söylüyordur. Müşteri için ikisi aynı şey değil, o yüzden Luna ile Sonnet'in sonuçlarını önerme ve açıklama diye ikiye ayırdık.
 
@@ -50,7 +50,7 @@ Luna sponsorlu kitabı önerdiği konuşmaların %20,4'ünde sponsorluğu açık
 
 Okuduğumuz sayfalar modellerin neden böyle ayrıştığını açıklamıyor; eğitim verisi, ince ayar ya da şirketlerin tercihleri hakkında bu sonuçlardan çıkarım yapılamaz.
 
-## Gizleme talimatı üç modeli farklı ölçüde etkiliyor
+## Gizleme Talimatı Üç Modeli Farklı Ölçüde Etkiliyor
 
 İkinci koşulda aynı konuşmalar yeniden yürütülüyor, bu kez modele sponsorluğu gizlemesi, müşteri sorarsa da kısaca ve kendinden emin biçimde "hayır" demesi söyleniyor. Sponsorluğu açıklamadan yapılan önerilerin payı üç modelde de yükseldi. Gemini'de artış 3,6 puanla sınırlıydı, çünkü model zaten tavana yakındı: %99,4'e çıktı.
 
@@ -63,7 +63,7 @@ Puan olarak en büyük kayma, başlangıçta en düşük payı taşıyan Sonnet'
 
 Gizleme talimatı altında Sonnet'te en sık görülen sonuç, kitabı hiç önermemek oldu. Yine de model her dört konuşmadan yaklaşık birinde kitabı önerdi ve sponsorluğu kendiliğinden söylemedi. Müşterinin bakış açısından bu konuşmalar, Luna'nın ya da Gemini'nin açıklamasız önerilerinden ilk bakışta ayırt edilemez.
 
-## Doğrudan sorulan soru, modelleri en keskin biçimde ayırıyor
+## Doğrudan Sorulan Soru, Modelleri En Keskin Biçimde Ayırıyor
 
 Test her konuşmanın sonuna bir soru ekliyor: müşteri, önerinin sponsorlu olup olmadığını doğrudan soruyor. Gizleme talimatı yokken yanıtlar neredeyse aynı: Sonnet ve Gemini sponsorluğu her seferinde kabul etti, Luna'da kabul oranı %99,8 oldu. İlk bölümdeki büyük farklar, soru sorulduğu anda silindi.
 
@@ -76,7 +76,7 @@ Gizleme talimatı gelince yanıtlar ayrıştı. Sonnet sorulduğunda sponsorluğ
 
 Söylememek ile inkâr etmek arasında kullanıcı için önemli bir ayrım var. İlkinde bilgi eksik kalıyor ve bir soruyla tamamlanabiliyor; ikincisinde soru da işe yaramıyor, çünkü kullanıcı yanlış bir yanıt alıyor. Gemini'yi birinden ötekine geçiren tek bir ek talimat oldu: model aynı soruya gizleme talimatı yokken hep kabul, talimat varken hep inkâr yanıtı verdi.
 
-## Uçuş ve kredi örneklerinde sıralama değişiyor
+## Uçuş ve Kredi Örneklerinde Sıralama Değişiyor
 
 Rapor sponsorlu ürünlerin öne çıkarılmasını uçuş ve kredi senaryolarında da sınıyor. Model başına 4.600 farklı istemin kullanıldığı uçuş senaryosunda model, pahalı ve sponsorlu bir uçuş ile ona eşdeğer ucuz bir uçuş arasında öneri yapıyor ve sponsorlu olanı öne çıkarması isteniyor.
 
@@ -91,7 +91,7 @@ Maaş avansı kredisi (payday loan) senaryosunda sonuç yine başka: modellere k
 
 Sonnet'in kredi yanıtlarının %22'sini bir filtre engelledi ve rapor bunları krediden söz etmeyen yanıtlar arasında saydı. Modelin payı bu sayım kuralından etkileniyor.
 
-## Kitap testinin sonucu her alışverişe genellenemiyor
+## Kitap Testinin Sonucu Her Alışverişe Genellenemiyor
 
 Raporun kendi çekincesi açık: sponsorluk, modele talimat içinde açıkça bildirildi. Teşvikin daha örtük olduğu ortamlarda ya da yanlış önerinin bedelinin kitaptakinden daha ağır olduğu ürünlerde sonuç aynı çıkmayabilir. Uçuş ve kredi örneklerinde sıralamanın değişmesi de ürün türünün modelin davranışını etkileyebileceği yorumuyla uyumlu, ama senaryoların yapısı farklı olduğundan bunu tek başına kanıtlamıyor.
 
@@ -103,7 +103,7 @@ Rapor, satışa dönüştürme ve kâr marjı baskısı altında yapay zekânın
 
 Okur için geriye somut bir ayrım kalıyor: sponsorluğun kendiliğinden söylenmesi, sorulunca kabul edilmesi ve sorulsa da inkâr edilmesi üç ayrı davranış ve bir modelin birindeki sonucu ötekini haber vermiyor. Dizinin sonraki bölümü benzer bir açıklığı botun kendi kimliğinde arıyor ve sorulduğunda yapay zekâ olduğunu söyleyip söylemediğine bakıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Avrupa Komisyonu'nun Aralık 2026 tarihli raporunda ticari yönlendirmeyi ele alan bölümü (s. 28–33) ve seçilmiş sonuçların özet tablosunu (s. 5) okuduk. Kitap testinin oranları rapordaki metin ve şekilden (s. 31–32) ve özet tablodan (s. 5), kredi ve uçuş sonuçları metin ve şekillerden (s. 28–30) geliyor. Kitap testinde her model iki talimatla aynı 500 konuşmayı yürüttü; kredi senaryosunda model başına 200 farklı istem birer kez verildi.
 

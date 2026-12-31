@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Donald Trump mandates super intelligence term over artificial intelligence"
+title: "Donald Trump Mandates Super Intelligence Term over Artificial Intelligence"
 description: "US President Donald Trump aims to mandate the use of the term super intelligence instead of artificial intelligence in official documents."
 category: dunya
 date: 2026-10-28T09:51:33.510Z

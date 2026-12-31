@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China proposes emotions kill switch for robot companions"
+title: "China Proposes Emotions Kill Switch for Robot Companions"
 description: "China has proposed new ethical standards for humanoid robots, including an emotional mode kill switch to prevent user dependency."
 category: teknoloji
 date: 2026-12-03T15:50:54.967Z

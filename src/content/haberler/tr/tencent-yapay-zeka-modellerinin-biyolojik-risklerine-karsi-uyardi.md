@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tencent yapay zekâ modellerinin biyolojik risklerine karşı uyardı"
+title: "Tencent Yapay Zekâ Modellerinin Biyolojik Risklerine Karşı Uyardı"
 description: "Tencent'in baş yapay zekâ bilimcisi, yapay zekâ modellerinin yakın gelecekte siber güvenlik risklerine benzer şekilde biyolojik tehditler oluşturabileceği konusunda uyardı."
 category: perspektif
 date: 2026-11-08T15:50:52.205Z

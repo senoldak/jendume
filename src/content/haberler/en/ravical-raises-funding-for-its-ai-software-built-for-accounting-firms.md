@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ravical raises funding for its AI software built for accounting firms"
+title: "Ravical Raises Funding for Its AI Software Built for Accounting Firms"
 description: "Belgian startup Ravical has secured a seed funding round to expand its AI platform designed for accounting and tax firms."
 category: ekonomi
 date: 2026-10-29T07:51:54.567Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and conversational platforms face ad trust and neutrality debate"
+title: "OpenAI and Conversational Platforms Face Ad Trust and Neutrality Debate"
 description: "As consumers increasingly rely on artificial intelligence for shopping and research, the neutrality of AI answers and commercial disclosures are being questioned."
 category: perspektif
 date: 2026-11-13T17:50:54.274Z

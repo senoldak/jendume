@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz sürecinde yapay zekânın kendi kendini geliştirdiği bir model sunuyor"
+title: "Anthropic Halka Arz Sürecinde Yapay Zekânın Kendi Kendini Geliştirdiği Bir Model Sunuyor"
 description: "Anthropic, halka arz sürecinde yatırımcılara sadece bir yazılım şirketi değil, kendi teknolojisini geliştiren otonom bir yapı vaat ediyor."
 category: ekonomi
 date: 2026-11-18T11:50:50.424Z

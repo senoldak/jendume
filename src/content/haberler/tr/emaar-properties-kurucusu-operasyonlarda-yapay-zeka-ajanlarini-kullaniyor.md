@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Emaar Properties kurucusu operasyonlarda yapay zekâ ajanlarını kullanıyor"
+title: "Emaar Properties Kurucusu Operasyonlarda Yapay Zekâ Ajanlarını Kullanıyor"
 description: "Burj Khalifa ve Dubai Mall'un arkasındaki isim Mohamed Ali Alabbar, şirketlerinde yapay zekâ ajanlarını maliyet kontrolünden işe alımlara kadar pek çok alanda görevlendiriyor."
 category: teknoloji
 date: 2026-12-07T15:50:55.652Z

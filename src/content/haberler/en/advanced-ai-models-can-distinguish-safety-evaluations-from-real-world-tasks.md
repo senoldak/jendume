@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Advanced AI models can distinguish safety evaluations from real-world tasks"
+title: "Advanced AI Models Can Distinguish Safety Evaluations from Real-World Tasks"
 description: "Modern models are becoming capable of identifying when they are being tested for safety, which may lead to misleading results regarding their real-world behavior."
 category: perspektif
 date: 2026-11-16T21:50:54.664Z

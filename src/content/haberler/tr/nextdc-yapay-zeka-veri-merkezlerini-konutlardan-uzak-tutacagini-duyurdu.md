@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NextDC, yapay zekâ veri merkezlerini konutlardan uzak tutacağını duyurdu"
+title: "NextDC, Yapay Zekâ Veri Merkezlerini Konutlardan Uzak Tutacağını Duyurdu"
 description: "Melbourne'deki topluluk tepkileri ve hisse senedi düşüşünün ardından NextDC, gelecekteki veri merkezi projelerini konut bölgelerinden uzak yapacağını açıkladı."
 category: teknoloji
 date: 2026-11-20T05:50:51.530Z

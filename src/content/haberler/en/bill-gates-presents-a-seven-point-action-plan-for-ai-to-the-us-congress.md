@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bill Gates presents a seven-point action plan for AI to the US Congress"
+title: "Bill Gates Presents a Seven-Point Action Plan for AI to the US Congress"
 description: "The Microsoft co-founder has proposed a concrete roadmap to prioritize artificial intelligence policy in the upcoming legislative session."
 category: dunya
 date: 2026-12-06T15:50:49.140Z

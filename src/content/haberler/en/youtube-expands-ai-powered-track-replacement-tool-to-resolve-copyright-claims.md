@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "YouTube expands AI-powered track replacement tool to resolve copyright claims"
+title: "YouTube Expands AI-Powered Track Replacement Tool to Resolve Copyright Claims"
 description: "YouTube has rolled out a new AI feature that generates royalty-free instrumental tracks to replace copyrighted music in videos."
 category: teknoloji
 date: 2026-11-04T07:50:56.541Z

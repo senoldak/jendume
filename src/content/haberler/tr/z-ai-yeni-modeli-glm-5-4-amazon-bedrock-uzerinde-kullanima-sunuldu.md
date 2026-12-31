@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Z.ai'ın yeni modeli GLM 5.4 Amazon Bedrock üzerinde kullanıma sunuldu"
+title: "Z.ai'ın Yeni Modeli GLM 5.4 Amazon Bedrock Üzerinde Kullanıma Sunuldu"
 description: "Z.ai tarafından geliştirilen GLM 5.4, döngüsel mimarisi ve görsel işleme yetenekleriyle Amazon Bedrock platformuna eklendi."
 category: yapay-zeka
 date: 2026-12-18T19:51:19.476Z

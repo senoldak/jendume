@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Georgia Tech and Dolby introduce new audio world models that anchor sound sources in 3D scenes"
+title: "Georgia Tech and Dolby Introduce New Audio World Models That Anchor Sound Sources in 3D Scenes"
 description: "Researchers have developed new AI models that anchor sound sources to realistic spatial positions in 3D environments rather than just what is visible on screen."
 category: bilim
 date: 2026-12-01T21:50:52.612Z

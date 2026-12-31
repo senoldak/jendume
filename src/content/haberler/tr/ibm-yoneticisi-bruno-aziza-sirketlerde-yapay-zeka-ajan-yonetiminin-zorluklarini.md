@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IBM yöneticisi Bruno Aziza, şirketlerde yapay zekâ ajan yönetiminin zorluklarını anlattı"
+title: "IBM Yöneticisi Bruno Aziza, Şirketlerde Yapay Zekâ Ajan Yönetiminin Zorluklarını Anlattı"
 description: "Kurumsal yapay zekâ kullanımında pilot aşama geride kalırken çalışanların hızla çoğalttığı ajanların yönetimi ve maliyeti en büyük zorluk olarak öne çıkıyor."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

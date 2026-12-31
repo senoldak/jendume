@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD'de kömür santralleri yapay zekâ veri merkezleri için açık tutuluyor"
+title: "ABD'de Kömür Santralleri Yapay Zekâ Veri Merkezleri İçin Açık Tutuluyor"
 description: "ABD Enerji Bakanlığı, yapay zekâ veri merkezlerinin artan enerji ihtiyacını karşılamak amacıyla kapanması planlanan kömür santrallerinin faaliyet süresini uzattı."
 category: ekonomi
 date: 2026-12-31T03:51:00.458Z

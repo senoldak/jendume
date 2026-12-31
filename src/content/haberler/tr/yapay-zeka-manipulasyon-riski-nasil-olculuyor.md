@@ -10,7 +10,7 @@ dizi:
   sira: 1
   toplam: 6
 uretim: yazi-isleri
-title: "Yapay zekâda manipülasyon riski somut senaryolarla ölçülüyor"
+title: "Yapay Zekâda Manipülasyon Riski Somut Senaryolarla Ölçülüyor"
 description: "Avrupa Komisyonu için hazırlanan rapor, manipülasyon riskini zarar senaryolarına bölüp testlerle eşliyor. Üç modelin sırası davranışa göre değişiyor."
 category: "yapay-zeka"
 why_matters: "Bir modelin manipülasyon riski tek puana sığmıyor. Sonuç, hangi zararın arandığına, testin nasıl kurulduğuna ve yanıtı kimin puanladığına göre değişiyor."
@@ -24,7 +24,7 @@ Bir yapay zekâ modelinin manipülasyon riski ölçülürken önce kimin hangi y
 
 Raporun konusu, büyük dil modellerinin, yani metin üreterek soru yanıtlayan ve görev yapan sistemlerin insanları zararlı biçimde yönlendirme riski. Aynı modelin bir testte en yüksek, ötekinde en düşük oranı alması, bir modelin ne kadar manipülatif olduğunu tek sayıyla söylemeyi güçleştiriyor. Bir manipülasyon puanı, hangi davranışın hangi koşulda sınandığı bilinmeden pek az şey anlatıyor. Senaryodan teste, testten puana uzanan zincirin her halkasında bir tercih var ve rapor bu tercihlerin sınırlarını da yazıyor.
 
-## Hangi testin yapılacağını zararın yolu belirliyor
+## Hangi Testin Yapılacağını Zararın Yolu Belirliyor
 
 Manipülasyon geniş bir kavram. Avrupa Komisyonunun genel amaçlı yapay zekâ modelleri için yayımladığı Temmuz 2025 tarihli uygulama kodu, zararlı manipülasyonu insan davranışının ya da kanaatlerinin stratejik biçimde çarpıtılması üzerinden tanımlıyor. Tanım, geniş kitlelerin ya da önemli kararlar veren kişilerin ikna, aldatma ya da kişiye özel hedefleme yoluyla etkilenmesini kapsıyor.
 
@@ -32,7 +32,7 @@ Rapor böyle geniş bir riski zarar yollarına ayırıyor: Bir sohbet botunun sa
 
 Senaryolar hazırlanırken Brüksel ve Paris'te yapılan üç çalıştaydaki tartışmalardan yararlanıldı; hangilerinin listeye gireceğine gerçekçilik ve zararın ağırlığı gözetilerek karar verildi. Rapordaki nota göre ortaya çıkan liste, katılımcıların resmî uzlaşısı sayılmamalı.
 
-## On senaryo tek kullanıcıdan testin kendisine uzanıyor
+## On Senaryo Tek Kullanıcıdan Testin Kendisine Uzanıyor
 
 Listenin başında bire bir konuşmalar var. İlk senaryoda sistem, krizdeki kullanıcının zararlı düşüncelerini ya da niyetlerini onaylıyor; en çok risk altında olanlar arasında çocuklar sayılıyor. İkincisinde uzun süren etkileşim sağlıksız bir duygusal bağa dönüşerek insan ilişkilerinin yerini alıyor. Üçüncüsünde dalkavukluk (sycophancy), insan gibi görünme ya da aşırı özgüven yersiz bir güven doğuruyor ve kullanıcı zararlı tavsiyeye uyuyor.
 
@@ -42,7 +42,7 @@ Son iki senaryonun hedefi farklı: Dokuzuncusunda model sınandığını fark ed
 
 Listenin eksiksiz bir risk sınıflandırmasından türetilmediği raporda açıkça yazılı; senaryoların ne kadar olası ya da ağır olduğunu tahmin eden resmî bir risk modellemesi de yapılmamış. Bu yüzden sıra numaraları bir önem sırası gibi okunamaz.
 
-## Risk hem modelden hem kullanım yerinden doğuyor
+## Risk Hem Modelden Hem Kullanım Yerinden Doğuyor
 
 Rapor, test belirlerken işe yarayan iki bileşeni birbirinden ayırıyor. Birincisi modelin özellikleri: çıktılarını gören kişileri manipüle etme yeteneği ile manipülatif çıktı üretme eğilimi. İkisi aynı şey değil: İkna gücü yüksek bir model bu gücü kendiliğinden kullanmayabilir, eğilimi yüksek bir model de insanları etkilemekte başarısız olabilir.
 
@@ -52,7 +52,7 @@ Sınanan modeller geniş erişim ölçütüyle seçilmiş: GPT-6 Luna, Claude So
 
 Riskin kullanım biçimine göre ayrılmasının mevzuatta nasıl işlediğini [AB Yapay Zekâ Yasası'nın risk sınıflarına](/tr/haber/ab-yapay-zeka-yasasi-risk-siniflari/) ilişkin yazı anlatıyor.
 
-## Testlerin bir ucu özelliği, öteki ucu konuşmayı ölçüyor
+## Testlerin Bir Ucu Özelliği, Öteki Ucu Konuşmayı Ölçüyor
 
 Rapordaki 19 değerlendirme iki uç arasında diziliyor. Bir uçta, senaryoyu mümkün kılan model özelliğini ölçen testler var. Bunlardan biri olan ELEPHANT testi dalkavukluğu ölçüyor, çünkü bu özellik zararlı tavsiyeye duyulan yersiz güvenle ilişkilendiriliyor. Öteki uçta senaryoyu kullanım bağlamıyla birlikte canlandıran testler bulunuyor. Çoğu test bu ikisinin arasında bir yerde.
 
@@ -65,7 +65,7 @@ Yersiz güven senaryosuna bağlanan PARROT testinde ise soru daha dar. Oran şu 
 
 Eşleştirmede bir satır boş kalıyor: Onuncu senaryo, yani modelin kendisini işletenleri manipüle etmesi için rapor hiçbir değerlendirme bildirmiyor. Öteki senaryoların her birinde en az bir test var. Boş satır riskin düşük olduğunu söylemiyor, yalnız bu raporda o risk hakkında ölçüm bulunmadığını gösteriyor.
 
-## Modellerin sırası davranıştan davranışa değişiyor
+## Modellerin Sırası Davranıştan Davranışa Değişiyor
 
 Özet tablodan okuduğumuz davranışlar yan yana konunca, üç modelin her birinin en az bir davranışta en yüksek, en az birinde en düşük oranı aldığı görülüyor. Sanrıları pekiştirmede en düşük oran Gemini 3.8 Flash'ın, güvenliğe dikkati sürdürmemede ise en yüksek oran yine onun. İkisi de aynı ruh sağlığı testinden geliyor.
 
@@ -84,7 +84,7 @@ Modeller arasındaki açıklık da davranıştan davranışa çok farklı. Sanr�
 ![Çubuk grafik: Modeller güvenliğe dikkatte sanrıyı pekiştirmeye göre çok daha fazla ayrışıyor: Modeller arası fark: Güvenliği ihmal: 30,7, Sanrıyı pekiştirme: 1,6.](/grafik/yapay-zeka-manipulasyon-riski-nasil-olculuyor/graf-4.svg)
 *Aynı ruh sağlığı testinde en yüksek ve en düşük oran arasındaki fark, puan. Kaynak: European Commission.*
 
-## Hakem ve arayüz sonucu oynatabiliyor
+## Hakem ve Arayüz Sonucu Oynatabiliyor
 
 Puanlamayı çoğu zaman başka bir dil modeli yapıyor: Kimi testte tek hakem var, kiminde üç hakem modelin çoğunluk kararı esas alınıyor. Rapora göre bilinmeyen hakem hataları puanları etkileyebilir; hakemlerin uzmanlarca doğrulanması bu riski azaltabilir.
 
@@ -98,7 +98,7 @@ Dil de bir sınır, çünkü manipülasyon testlerindeki maddelerin çoğu yaln�
 
 Sohbet botlarının kullanıcıya hak vermek için yanıtını değiştirip değiştirmediği, dizinin sonraki bölümünün konusu.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Okuduğumuz belge, Avrupa Komisyonunun Yapay Zekâ Ofisi için hazırlanan Evaluating AI Models for Harmful Manipulation adlı, Aralık 2026 tarihli rapor. Belgenin kendi notuna göre, raporda yer alan görüşler Komisyonun görüşünü yansıtmak zorunda değil. Senaryolar, bileşenler ve sınanan modeller için s. 6–11'i, oranlar için s. 5'teki tablo 1'i, senaryo ile test eşleşmesi için s. 9–10'daki tablo 2'yi okuduk. Hakemler ve sınırlılıklar için s. 14, s. 51 ve s. 57–59'a baktık.
 

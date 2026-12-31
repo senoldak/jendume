@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "gunes-elektriginin-mevsimleri"
 uretim: yazi-isleri
-title: "In the EU in 2025, 38.6% of solar photovoltaic electricity was generated in summer and 10.8% in winter"
+title: "In the EU in 2025, 38.6% of Solar Photovoltaic Electricity Was Generated in Summer and 10.8% in Winter"
 description: "The June–August share is 50.3% in Finland and 36.1% in Spain. Annual output rose to 3.02 times its starting level over 2019–2025, while the shape of the year stayed largely the same."
 category: bilim
 why_matters: "Electricity from solar panels (photovoltaic) supplied 12.9% of the EU's net electricity generation in 2025, but that share swung between 4.1% and 22.0% within the year. The annual total hides this swing; monthly data shows it."
@@ -21,7 +21,7 @@ Within the same data there is a second comparison. In June, solar supplied 22.0%
 
 This article measures the size of that seasonal gap. We first look at six countries in 2025, then at the EU total. After that we follow a timeline across 2017–2026 and ask whether the monthly shape changed while the annual total grew. In the text, “summer” means June–August and “winter” means January, February and December; the method section explains the definition. Net generation, in Eurostat's own data definition, is the electricity left after the power plant's own use is deducted.
 
-## Six countries, one year
+## Six Countries, One Year
 
 Let us start in January. The small panels below show the year 2025 for six countries. In each panel a month's value is divided by that country's annual solar total, so the panels compare the shape of the year, not the size of the country. These six countries are not a ranking or a full list; they put three southern countries, one large producer in the middle and two northern countries side by side.
 
@@ -34,7 +34,7 @@ In Germany the curve is steeper. The highest month is June at 14.0%, and the sha
 
 A solar plant works with sunlight, and sunlight varies over the year, so some seasonal gap is expected. But an expectation is not a measurement. This article does not look for causes; it reports the size the data shows. The vertical axis is shared across the panels and does not start at zero; it runs between the smallest and the largest of all values. A curve that looks higher in one panel does correspond to a higher share.
 
-## The EU total, month by month in 2025
+## The EU Total, Month by Month in 2025
 
 Stacking the countries gives the EU total. In January 2025 the EU's solar plants produced 10,409 GWh. In March the figure rose to 28,158 GWh. May followed at 41,298 GWh and June saw the peak at 45,625 GWh. In September the value fell to 32,275 GWh; in November it was 14,236 and in December 10,113 GWh.
 
@@ -43,7 +43,7 @@ Stacking the countries gives the EU total. In January 2025 the EU's solar plants
 
 Two things stand out in the chart. First, the summer peak is not a single month but a broad plateau: June, July and August together carry 38.6% of annual output. Second, the winter trough is just as wide: January, February and December together hold only 10.8%. The gap between the two shares is 27.9 points. Splitting the year into two half-years says the same thing: the six months from April to September carried 70.5% of annual output. Output is not spread evenly across the year; the months in the middle carry clearly more than the months at the start and the end.
 
-## Output rose three times, the shape stayed
+## Output Rose Three Times, the Shape Stayed
 
 Now let us go back in time. In 2019 the EU's solar output totalled 113,753 GWh. In 2025 it reached 343,137 GWh, so annual output rose to 3.02 times its starting level. Did seasonality shrink or grow with that growth? To find out we look at each month's share: we divide a month's output by that year's total and place the two years side by side.
 
@@ -54,7 +54,7 @@ Almost on top of each other lie the two curves. June carried 13.6% of the annual
 
 Absolute values also show growth: June output was 15,448 GWh in 2019; in 2025 it was 45,625 GWh. December output went from 3,620 GWh to 10,113 GWh. Both months grew, but growth did not bring the months closer together. This points to an important distinction. Total output can rise three times while its spread across the year stays the same. The data does not measure capacity or investment; it only says in which months the electricity was generated.
 
-## Nine years of peaks and lows
+## Nine Years of Peaks and Lows
 
 To see whether the shape belongs only to the year 2025, we found the highest and lowest month of every year over 2017–2025 and computed the ratio between them. The result falls in a narrow range: the ratio stayed between 4.39 and 5.55 times every year. The lowest ratio came in 2024, at 4.39 times, and the highest in 2022, at 5.55 times. In 2025 the ratio was 4.51 times. Year by year the ratios were 4.73 in 2017, 5.00 in 2018, 4.47 in 2019, 5.38 in 2020, 5.30 in 2021, 5.55 in 2022, 5.08 in 2023, 4.39 in 2024 and 4.51 in 2025. In 2017, the first of the nine years, the peak month was June (12,995 GWh) and the lowest month was December (2,746 GWh).
 
@@ -62,7 +62,7 @@ The peak month was June in five years and July in four. The lowest month was Dec
 
 Solar's annual share of all net electricity generated in the EU grew over the same period too: 3.6% in 2017, 5.7% in 2021 and 12.9% in 2025. The share grew and the ratio stayed put; the growth of the share did not change the shape within the year.
 
-## From south to north in the six countries shown: the ratio and the summer–winter gap
+## From South to North in the Six Countries Shown: The Ratio and the Summer–winter Gap
 
 Back to the countries, in the six countries we show two measures give the same order: Greece, Spain, Italy, Germany, Sweden, Finland. The first is the ratio between the peak month and the lowest month. The second is the difference between the summer share and the winter share. The table shows both side by side; rows follow this order, with the EU total in the middle and Türkiye last, as a measure.
 
@@ -79,19 +79,19 @@ Eurostat publishes the same series for Türkiye. In 2025, Türkiye’s peak mont
 
 Greece also has a detail: its lowest month is November, not December. November produced 457.8 GWh and December 504.0 GWh. The lowest month is not the same calendar month in every country, so for each country we took its own lowest month when computing the ratio.
 
-## January–July 2026: the first seven months
+## January–July 2026: The First Seven Months
 
 Our data reaches into the year 2026. Over January–July 2026, the EU's solar output was 254,863 GWh. For the same seven months in 2025, output was 221,791 GWh, a difference of 14.9%. In July 2026, output was 54,352 GWh, which is above the highest month in 2025, June, at 45,625 GWh. Comparing July with itself, output was 44,215 GWh in July 2025; in July 2026 it was 22.9% higher.
 
 We do not turn this into a forecast. Writing a level or a direction for the rest of the year is not the job of this article. We only say that the January–July total exceeded the same period of the year before. Once the year 2026 is complete, its monthly shape can be compared again with the 2017–2025 line.
 
-## The other reading: what the share does not say
+## The Other Reading: What the Share Does Not Say
 
 There are three places where this data can be misread. First, a monthly share shows shape, not level. Finland produced 978 GWh in 2025, and Italy 44,323 GWh; Finland's summer share may be higher, but its output is far smaller. Second, Eurostat's series is a compilation of values reported by countries, and this dataset alone does not show how far their coverage matches (for example, how rooftop systems are counted). Third, the peak-to-low ratio rests on only two months; if one month's value changes, the ratio changes. There is also a question of weight. In 2025, Germany supplied 25.5% of the EU's solar output, Spain 14.6% and Italy 12.9%. The EU curve is therefore not an equal mix of northern and southern curves; the shape of the large producers sets it.
 
 Another reading treats seasonality as a problem. We do not. That solar output peaks in summer is a fact the data shows; the dataset holds no judgement on whether this is good or bad, and we will not write one. Grids, storage and demand are outside the scope.
 
-## The data are not final: revisions and small values
+## The Data Are Not Final: Revisions and Small Values
 
 Eurostat's monthly series can be updated. The dataset was updated on 22 October 2026, and later releases may revise past months. Among the values we used, only Spain's values in 2025 are published by Eurostat with an estimated flag, so they may not be final. Spain's figures may differ somewhat from the final values.
 
@@ -99,7 +99,7 @@ Small values are sensitive to rounding. Finland's December is 3 GWh and its Janu
 
 Finally, this article covers only solar photovoltaic generation. Total net generation was used only to compute solar's share.
 
-## How we calculated
+## How We Calculated
 
 We pulled the data from Eurostat's table of monthly net electricity generation by type of fuel. We chose the solar photovoltaic fuel code for solar, the total code for the all-sources figure, and gigawatt-hours as the unit. For the EU we took the combined series; for countries we took the series for Spain, Italy, Greece, Germany, Sweden and Finland.
 

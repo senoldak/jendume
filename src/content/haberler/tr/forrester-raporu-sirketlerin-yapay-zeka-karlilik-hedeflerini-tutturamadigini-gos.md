@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Forrester raporu şirketlerin yapay zekâ kârlılık hedeflerini tutturamadığını gösterdi"
+title: "Forrester Raporu Şirketlerin Yapay Zekâ Kârlılık Hedeflerini Tutturamadığını Gösterdi"
 description: "Yeni bir araştırma, şirketlerin yapay zekâ bütçelerini artırmasına rağmen liderlerin yarısından fazlasının kârlılık beklentilerini karşılayamayacağını ortaya koydu."
 category: ekonomi
 date: 2026-10-22T12:36:58.580Z

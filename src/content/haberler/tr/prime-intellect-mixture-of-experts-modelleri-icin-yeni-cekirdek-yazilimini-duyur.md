@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Prime Intellect, Mixture-of-Experts modelleri için yeni çekirdek yazılımını duyurdu"
+title: "Prime Intellect, Mixture-Of-Experts Modelleri İçin Yeni Çekirdek Yazılımını Duyurdu"
 description: "Prime Intellect, DeepSeek'in Mega MoE çekirdeğini geliştirerek yapay zekâ modellerinin eğitimini hızlandıran yeni bir sistem yayımladı."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

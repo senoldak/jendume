@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tencent yeni Hy4 modelini görüntü işleme ve bilgisayar kullanım yetenekleriyle tanıttı"
+title: "Tencent Yeni Hy4 Modelini Görüntü İşleme ve Bilgisayar Kullanım Yetenekleriyle Tanıttı"
 description: "Çinli teknoloji devi Tencent, yazılımları otonom olarak kontrol edebilen ve karmaşık görselleri analiz edebilen yeni yapay zekâ modeli Hy4'ü duyurdu."
 category: yapay-zeka
 date: 2026-11-05T17:50:52.539Z

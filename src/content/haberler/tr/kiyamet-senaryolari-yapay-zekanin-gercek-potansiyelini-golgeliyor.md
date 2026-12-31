@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kıyamet senaryoları yapay zekânın gerçek potansiyelini gölgeliyor"
+title: "Kıyamet Senaryoları Yapay Zekânın Gerçek Potansiyelini Gölgeliyor"
 description: "Cerebras CEO'su Andrew Feldman, sektör liderlerinin sürekli insanlığın sonundan bahsetmesinin yapay zekânın sunduğu devasa sağlık ve yaşam kalitesi fırsatlarını arka plana ittiğini belirtti."
 category: perspektif
 date: 2026-10-13T22:51:05.691Z

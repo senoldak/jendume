@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Figma yapay zekâ entegrasyonu için yirmi yeni ortak duyurdu"
+title: "Figma Yapay Zekâ Entegrasyonu İçin Yirmi Yeni Ortak Duyurdu"
 description: "Figma, yapay zekâ araçlarına yönelik Model Context Protocol bağlantılarını genişleterek yirmi yeni ortak eklediğini açıkladı."
 category: teknoloji
 date: 2026-10-20T19:50:57.434Z

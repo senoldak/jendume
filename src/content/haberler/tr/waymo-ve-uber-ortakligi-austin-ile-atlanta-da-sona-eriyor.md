@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Waymo ve Uber ortaklığı Austin ile Atlanta'da sona eriyor"
+title: "Waymo ve Uber Ortaklığı Austin ile Atlanta'da Sona Eriyor"
 description: "Waymo ortak yöneticisi Tekedra Mawakana, Uber ile yapılan ortaklığın yolcular için tam bir kumar olduğunu belirterek Austin ve Atlanta'da özel iş birliğinin Ocak 2028'de biteceğini açıkladı."
 category: ekonomi
 date: 2026-11-06T13:50:56.034Z

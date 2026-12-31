@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European businesses accelerate shift toward agentic AI tools"
+title: "European Businesses Accelerate Shift Toward Agentic AI Tools"
 description: "A recent study shows that businesses across the European Union are moving beyond simple queries to deploy autonomous AI agents that handle complex tasks from planning to completion."
 category: ekonomi
 date: 2026-10-14T10:51:03.326Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş dünyası giriş seviyesi çalışanlardan daha fazla sorumluluk bekliyor"
+title: "İş Dünyası Giriş Seviyesi Çalışanlardan Daha Fazla Sorumluluk Bekliyor"
 description: "Yapay zekâ araçlarının rutin işleri üstlenmesiyle birlikte, şirketler yeni mezunlardan daha karmaşık görevleri yönetmelerini ve stratejik kararlar almalarını talep ediyor."
 category: ekonomi
 date: 2026-12-22T17:51:01.881Z

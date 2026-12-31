@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Android Studio Rabbit 2 supports more than 40 AI coding agents"
+title: "Android Studio Rabbit 2 Supports More than 40 AI Coding Agents"
 description: "Google's latest Android Studio update allows developers to choose and integrate their preferred AI agents directly into their workflow."
 category: teknoloji
 date: 2026-10-29T19:51:47.673Z

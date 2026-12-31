@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ravical muhasebe firmaları için geliştirdiği yapay zekâ yazılımı için yatırım aldı"
+title: "Ravical Muhasebe Firmaları İçin Geliştirdiği Yapay Zekâ Yazılımı İçin Yatırım Aldı"
 description: "Belçika merkezli girişim Ravical, muhasebe ve vergi firmalarına yönelik yapay zekâ yazılımını büyütmek amacıyla tohum turunda yatırım topladı."
 category: ekonomi
 date: 2026-10-29T07:51:54.567Z

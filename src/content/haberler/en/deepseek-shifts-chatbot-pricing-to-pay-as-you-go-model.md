@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepSeek shifts chatbot pricing to pay-as-you-go model"
+title: "DeepSeek Shifts Chatbot Pricing to Pay-as-You-Go Model"
 description: "DeepSeek is preparing to introduce a usage-based billing system for its chatbot, moving away from traditional monthly subscription plans."
 category: yapay-zeka
 date: 2026-12-21T17:50:58.881Z

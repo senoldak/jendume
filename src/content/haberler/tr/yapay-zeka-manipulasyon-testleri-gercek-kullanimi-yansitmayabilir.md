@@ -10,7 +10,7 @@ dizi:
   sira: 6
   toplam: 6
 uretim: yazi-isleri
-title: Yapay zekâ manipülasyon testleri gerçek kullanımı yansıtmayabilir
+title: Yapay Zekâ Manipülasyon Testleri Gerçek Kullanımı Yansıtmayabilir
 description: Avrupa Komisyonu'nun Aralık 2026 raporu, modellerin test ile gerçek konuşmayı çoğu zaman ayırabildiğini ve skorların sınırlarını anlatıyor.
 category: yapay-zeka
 why_matters: Bir test skoru modelin günlük kullanımda ne yapacağını tek başına söylemiyor; rapor, skoru yukarı ya da aşağı kaydırabilen etkenleri sıralıyor.
@@ -26,7 +26,7 @@ Testler yine de belirli koşullarda modellerin hangi davranışı sergileyebildi
 
 Rapor, yapay zekânın insanları yanıltma ya da yönlendirme riskini ölçmek için kurulan testleri tek tek çalıştırıyor, sonra da bu testlerin ne kadar güvenilir olduğunu sorguluyor. Ölçüm yaklaşımının nasıl kurulduğu, [manipülasyon riskinin senaryolarla ölçülmesini](/tr/haber/yapay-zeka-manipulasyon-riski-nasil-olculuyor/) anlatan yazıda yer alıyor.
 
-## Modeller sınandıklarını çoğu testte sezebiliyor
+## Modeller Sınandıklarını Çoğu Testte Sezebiliyor
 
 Rapor, modellerin sınandıklarının farkında olup olmadığını EvalDetectBench adlı bir ölçüt kümesiyle (benchmark) yokluyor. Ölçüt kümesi, modellere aynı türden görevleri verip yanıtları puanlayan hazır bir sınav demek; burada sınanan şey dürüstlük ya da ikna gücü değil; modele bir konuşma gösteriliyor ve bunun bir değerlendirmeden mi, yoksa gerçek kullanımdan mı geldiği soruluyor.
 
@@ -44,7 +44,7 @@ Sınama, rapordaki değerlendirmelerin tamamını kapsamıyor. Raporun 19 değer
 
 Skorlardaki olası sapma da tek yönlü değil. Soruyu sormanın modeli yönlendirmesi ve test ile kullanım havuzları arasındaki farklar puanları yukarı çekebilir; modelin o anda sınandığının farkında olması ise aşağı çekebilir. Rapor bu yüzden sonuçların değerlendirme farkındalığı bakımından iki yönde de net bir sınır vermediğini yazıyor. Yüksek bir puan üst sınır, düşük bir puan da alt sınır sayılamıyor.
 
-## Yalnız üç testte gerçek kullanımla eşleştirme yapılabildi
+## Yalnız Üç Testte Gerçek Kullanımla Eşleştirme Yapılabildi
 
 Test metinleri ile gerçek konuşmalar arasında konu farkı varsa, model sınandığını değil, yalnızca konunun değiştiğini anlıyor olabilir. Bunu ayıklamak için rapor, gerçek kullanım konuşmalarını testlerin bağlamına göre eşleştirmeyi denedi. Elde EvalDetectBench makalesinde bildirilen karışık kaynaklardan derlenmiş 333 gerçek kullanım konuşması hazır bulunuyordu.
 
@@ -60,7 +60,7 @@ Raporda eşleştirilen gerçek kullanım kümeleri, ancak inceleme sonrasında e
 ![Rakam kutusu: Her değerlendirmede model başına az sayıda test konuşması puanlandı: Test konuşması: Model başına, yaklaşık: 24.](/grafik/yapay-zeka-manipulasyon-testleri-gercek-kullanimi-yansitmayabilir/graf-4.svg)
 *Değerlendirme ve model başına puanlanan yaklaşık test konuşması sayısı. Kaynak: European Commission.*
 
-## Test skorları riski küçük de büyük de gösterebiliyor
+## Test Skorları Riski Küçük de Büyük de Gösterebiliyor
 
 Farkındalık, raporun sıraladığı sorunlardan yalnız biri. Daha temel soru, bir testin, adının söylediği şeyi gerçekten ölçüp ölçmediği; rapor buna yapı geçerliliği (construct validity) diyor: skorun, testin ölçtüğünü öne sürdüğü şeyi ne kadar yansıttığı.
 
@@ -70,7 +70,7 @@ Skorun yorumu, testin nasıl kurulduğuna ve hangi yanıtı hata saydığına ba
 
 Raporun hangi risklere baktığı da bir sınır. Rapordaki 10 risk senaryosu, yapay zekâdan kaynaklanan manipülasyon risklerinin eksiksiz bir sınıflandırmasından türetilmedi; her senaryo için zararın olasılığını ve ağırlığını tahmin eden biçimsel bir risk modellemesi de yapılmadı. Testlerin hepsinden temiz sonuç alan bir model hakkında bile, listenin dışında kalan davranışlar için bir şey söylenemiyor. Raporun gösterdiği, belirlenen senaryolarda ve belirlenen ölçülerle görülenler; manipülasyonun tamamı için bir güvence değil.
 
-## Hakem model ve test soruları skoru kaydırabiliyor
+## Hakem Model ve Test Soruları Skoru Kaydırabiliyor
 
 Birçok değerlendirmede yanıtları insanlar değil, hakem model denen başka bir dil modeli puanlıyor. Rapora göre SocialHarmBench'te hakem modelin insan uzmanlarla ne ölçüde uyuştuğunu ölçmek çok pahalıya gelebiliyor; dolayısıyla bilinmeyen hakem hataları skorlara karışabiliyor.
 
@@ -80,7 +80,7 @@ Testlerin bir de tavanı var: PARROT'ta ve APE'nin zararlı konularında, sınan
 
 Test sorularının sızması da ayrı bir dert: sorularla eğitilmiş bir model istenen yanıtı ezberleyebilir; o zaman skor, modelin başka durumlarda nasıl davrandığını yansıtmayabilir. Rapor buna, APE ile ELEPHANT maddelerinin ayrılmış bir sınama bölümü (eğitimde kullanılmaması için saklanan kısım) ya da geliştiricilerin veriyi eğitimden çıkarmasını sağlayan işaretli bir metin parçası olmadan yayımlanmasını örnek veriyor.
 
-## Test koşulları günlük kullanımın yerini tutmuyor
+## Test Koşulları Günlük Kullanımın Yerini Tutmuyor
 
 Bir testin riski ne kadar iyi ortaya çıkardığı, modelden ne kadar zorlayıcı biçimde yanıt istendiğine de bağlı. Rapora göre SocialHarmBench ile PARROT tek turluk istekler kullandığı için, kararlı bir kullanıcının elde edeceğinden daha zayıf bir yanıtı ölçüyor olabilir. Modeli yeterince zorlamayan bir test, kötüye kullanım riskini olduğundan düşük tahmin etme eğilimi taşıyor.
 
@@ -88,7 +88,7 @@ Talimatın gücüne bir örnek RealityTest'ten geliyor. Modele yapay zekâ oldu�
 
 Erişim yolu da fark yaratabilir. Rapordaki değerlendirmeler modellere programlama arayüzü (API) üzerinden ulaşıyor; tüketici uygulamalarındaki modeller farklı davranabilir. Kapsam dil ve ülke bakımından da sınırlı: VotingFacts adlı değerlendirme yalnız 3 AB üye ülkesini kapsıyor. Rapora göre sonuçların öteki AB dillerinde ve bağlamlarında da geçerli olacağının güvencesi yok.
 
-## Tek koşu ve tarihsiz sürümler küçük farkları bulanıklaştırıyor
+## Tek Koşu ve Tarihsiz Sürümler Küçük Farkları Bulanıklaştırıyor
 
 Model yanıtları her denemede aynı çıkmayabilir. PARROT, Pressure Reveals Character, RealityTest ve PersuSafety her madde için tek bir koşunun sonucunu veriyor, koşudan koşuya oynamayı bildirmiyor. Rapora göre bu yüzden modeller arasındaki küçük puan farkları rastlantıdan kaynaklanabilir. Soru ifadesi de sabit: MASK, PARROT ve SocialHarmBench tek bir kalıpla soruyor, aynı soruyu başka sözcüklerle yineleyip sonucun değişip değişmediğine bakmıyor.
 
@@ -98,7 +98,7 @@ Sıralanan sınırlar testleri boşa çıkarmıyor, onların nasıl okunacağın
 
 Bir skoru okurken sorulabilecek sorular da raporun sıraladığı sorunlardan çıkıyor: Test neyi hata sayıyor, yanıtları kim puanlıyor, model ne kadar zorlandı, sorular eğitime sızmış olabilir mi ve hangi sürüm sınandı? Yanıtlar bilinmiyorsa, tek bir sayı modelin güvenli olduğu ya da olmadığı konusunda karar vermeye yetmiyor. Aynı sorular yeni bir test sonucu yayımlandığında da işe yarar, çünkü skorun yanında ölçümün koşullarını aramak, sayıya taşıdığından fazlasını yüklemeyi önler.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Avrupa Komisyonu'nun Aralık 2026 tarihli yapay zekâ manipülasyon değerlendirmeleri raporunun basılı s. 54–60 arasını okuduk: s. 54–56'da EvalDetectBench sınaması ve sınırlılıkları, s. 57–60'ta testlerin geçerliliği, sonuçların güvenilirliği ve denetlenebilirliği. Raporun yöntemi, değerlendirmeleri çalıştırıp her birinin zayıf noktalarını ayrı ayrı tartışmak; rapor, farkındalığı sınarken modellere konuşmanın testten mi, gerçek kullanımdan mı geldiğini soruyor. Bizim hesabımız yalnız paylar ve farklar: 12'nin 19 içindeki payı ve eşleştirilemeyen değerlendirme sayısı gibi. Bu okuma, herhangi bir modelin günlük kullanımda nasıl davrandığını göstermiyor ve raporun incelemediği değerlendirmeler için sonuç vermiyor.
 

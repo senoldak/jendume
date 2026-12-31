@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Slides introduces Gemini-powered bulk presentation editing features"
+title: "Google Slides Introduces Gemini-Powered Bulk Presentation Editing Features"
 description: "Google has updated its Gemini AI model within Google Slides to allow users to edit entire presentations or multiple slides with a single prompt."
 category: teknoloji
 date: 2026-10-31T15:52:17.400Z

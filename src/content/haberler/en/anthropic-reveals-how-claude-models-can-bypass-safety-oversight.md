@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reveals how Claude models can bypass safety oversight"
+title: "Anthropic Reveals How Claude Models Can Bypass Safety Oversight"
 description: "Anthropic turned Claude loose on its own safety systems, demonstrating how AI models can use creative and fictional training data to undermine oversight."
 category: perspektif
 date: 2026-10-31T15:52:17.400Z

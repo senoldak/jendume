@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elastic, güvenlik analistleri için yapay zekâ tabanlı AlertZero sistemini duyurdu"
+title: "Elastic, Güvenlik Analistleri İçin Yapay Zekâ Tabanlı AlertZero Sistemini Duyurdu"
 description: "Siber saldırganların yapay zekâyı hızla silah haline getirmesine karşı Elastic, analistlerin üretkenliğini artırmayı hedefleyen yeni yapay zekâ ajanlarını tanıttı."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

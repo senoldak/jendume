@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Grafana Labs, yapay zekâ ajanları için hata bütçesi ve hedef sistemini tanıttı"
+title: "Grafana Labs, Yapay Zekâ Ajanları İçin Hata Bütçesi ve Hedef Sistemini Tanıttı"
 description: "Grafana Labs, yapay zekâ ajanlarının davranış kalıplarını ölçmek ve güvenilirliği artırmak için hizmet seviyesi hedefleri ile hata bütçesi yaklaşımını duyurdu."
 category: teknoloji
 date: 2026-10-17T13:50:57.809Z

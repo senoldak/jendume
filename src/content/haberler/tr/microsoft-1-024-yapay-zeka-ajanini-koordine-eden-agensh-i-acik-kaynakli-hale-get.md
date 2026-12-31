@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, 1.024 yapay zekâ ajanını koordine eden Agensh'i açık kaynaklı hale getirdi"
+title: "Microsoft, 1.024 Yapay Zekâ Ajanını Koordine Eden Agensh'i Açık Kaynaklı Hale Getirdi"
 description: "Microsoft Araştırma ekibi, merkezi bir yönetim birimi olmadan çalışan ve 1.024 adete kadar kodlama ajanını koordine edebilen Agensh aracını duyurdu."
 category: teknoloji
 date: 2026-10-25T05:50:59.331Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google tests new advertising formats in AI search results · 23 December, opening"
+title: "Google Tests New Advertising Formats in AI Search Results · 23 December, Opening"
 description: "Google is experimenting with embedding product carousels and text-based offers into AI-powered search results to boost monetization."
 category: ekonomi
 date: 2026-12-23T09:51:09.085Z

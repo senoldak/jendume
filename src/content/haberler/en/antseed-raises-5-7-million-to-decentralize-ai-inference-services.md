@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Antseed raises $5.7 million to decentralize AI inference services"
+title: "Antseed Raises $5.7 Million to Decentralize AI Inference Services"
 description: "Antseed, a decentralized network for AI inference, has secured $5.7 million in funding while announcing that its platform has processed over one trillion tokens."
 category: ekonomi
 date: 2026-12-01T15:51:08.780Z

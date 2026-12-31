@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Signal sohbetleri yapay zekâ taramalarından korumak için Siri AI ve Gemini'ı engelliyor"
+title: "Signal Sohbetleri Yapay Zekâ Taramalarından Korumak İçin Siri AI ve Gemini'ı Engelliyor"
 description: "Gizlilik odaklı mesajlaşma uygulaması Signal, işletim sistemlerindeki yapay zekâ asistanlarının özel sohbetleri okumasını önlemek amacıyla iOS ve Android sürümlerinde ekran görüntüsü engelleme kısıtlamaları getirdi."
 category: perspektif
 date: 2026-11-20T13:50:56.879Z

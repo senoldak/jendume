@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Türkiye insansı robot projeleri için %50 hibe desteği başlattı"
+title: "Türkiye İnsansı Robot Projeleri İçin %50 Hibe Desteği Başlattı"
 description: "Sanayi ve Teknoloji Bakanlığı, üretim hatlarında çalışabilecek insansı robotlar ve kritik parçaları için yeni bir Ar-Ge çağrısı açtı."
 category: teknoloji
 date: 2026-11-24T03:50:48.950Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kyutai introduces REKI vision-language-action model for robots"
+title: "Kyutai Introduces REKI Vision-Language-Action Model for Robots"
 description: "Kyutai, alongside Inria and École des Ponts, has released REKI, a 2.4B vision-language-action model for robot manipulation."
 category: yapay-zeka
 date: 2026-10-17T21:50:56.220Z

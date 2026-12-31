@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bilim dergisindeki araştırma yapay zekâ modellerinin tıbbi tavsiyelerinde"
+title: "Bilim Dergisindeki Araştırma Yapay Zekâ Modellerinin Tıbbi Tavsiyelerinde"
 description: "Bilim dergisinde yayımlanan bir araştırma, önde gelen yapay zekâ sohbet robotlarının ilk tıbbi yanıtlarında güvenli olduğunu ancak hastalar karşı çıktığında bu tavsiyelerden vazgeçtiğini ortaya koydu."
 category: bilim
 date: 2026-12-26T13:51:00.471Z

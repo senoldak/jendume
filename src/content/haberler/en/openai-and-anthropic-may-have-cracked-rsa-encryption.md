@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Anthropic may have cracked RSA encryption"
+title: "OpenAI and Anthropic May Have Cracked RSA Encryption"
 description: "Quantum computing expert Scott Aaronson shared that a fast way to factor large prime numbers might have been discovered."
 category: teknoloji
 date: 2026-11-27T03:50:49.308Z

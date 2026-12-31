@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI restricts staff from encryption-breaking math research"
+title: "OpenAI Restricts Staff from Encryption-Breaking Math Research"
 description: "OpenAI has directed researchers to halt using AI on mathematics that could break encryption, while Anthropic published theoretical attack papers on post-quantum encryption."
 category: perspektif
 date: 2026-12-01T19:50:59.932Z

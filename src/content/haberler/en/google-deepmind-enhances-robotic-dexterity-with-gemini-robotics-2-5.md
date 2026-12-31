@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind enhances robotic dexterity with Gemini Robotics 2.5"
+title: "Google DeepMind Enhances Robotic Dexterity with Gemini Robotics 2.5"
 description: "Google DeepMind has unveiled Gemini Robotics 2.5, a platform that brings AI-powered robots closer to human-level precision in complex physical tasks."
 category: teknoloji
 date: 2026-11-10T15:50:54.454Z

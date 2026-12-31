@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cathedral, Anthropic iç sistemlerine sızdığını duyurdu"
+title: "Cathedral, Anthropic İç Sistemlerine Sızdığını Duyurdu"
 description: "Yapay zekâ odaklı siber güvenlik girişimi Cathedral, Anthropic'in iç veri ve mesajlaşma sistemlerine on iki saatten kısa sürede sızdığını açıkladı."
 category: teknoloji
 date: 2026-10-27T19:51:01.132Z

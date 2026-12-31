@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia expands Cosmos platform with new tools for physical AI"
+title: "Nvidia Expands Cosmos Platform with New Tools for Physical AI"
 description: "Nvidia has expanded its Cosmos platform with new training tools, simulation checkpoints, and data factory blueprints to help developers build world models for physical AI systems."
 category: teknoloji
 date: 2026-10-22T05:50:54.282Z

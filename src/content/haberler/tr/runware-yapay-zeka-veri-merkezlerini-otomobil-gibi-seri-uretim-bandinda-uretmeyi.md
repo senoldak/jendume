@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Runware, yapay zekâ veri merkezlerini otomobil gibi seri üretim bandında üretmeyi hedefliyor"
+title: "Runware, Yapay Zekâ Veri Merkezlerini Otomobil Gibi Seri Üretim Bandında Üretmeyi Hedefliyor"
 description: "Yapay zekâ altyapı şirketi Runware, modüler veri merkezlerini fabrikada seri üretimle hazırlayarak kurulum sürelerini 48 saate indirmeyi planlıyor."
 category: teknoloji
 date: 2026-10-30T13:51:58.733Z

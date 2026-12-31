@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modellerin gelişimi için ortak şaşırtma metriği çağrısında bulundu"
+title: "OpenAI Modellerin Gelişimi İçin Ortak Şaşırtma Metriği Çağrısında Bulundu"
 description: "OpenAI Baş Bilim İnsanı Jakub Pachocki, yapay zekâ sistemlerinin gelişimini ve ortaya çıkan öngörülemez yeteneklerini ölçmek için dahili şaşırtma (perplexity) verilerini paylaşarak sektöre ortak güvenlik sınırları belirleme çağrısı yaptı."
 category: perspektif
 date: 2026-11-22T17:50:58.115Z

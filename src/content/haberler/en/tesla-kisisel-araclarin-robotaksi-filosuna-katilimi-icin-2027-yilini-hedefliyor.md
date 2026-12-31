@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla targets 2027 for customer vehicle integration into robotaxi fleet"
+title: "Tesla Targets 2027 for Customer Vehicle Integration into Robotaxi Fleet"
 description: "Tesla has indicated the second quarter of 2027 for customers to integrate their vehicles into the robotaxi network."
 category: teknoloji
 date: 2026-10-22T19:51:05.575Z

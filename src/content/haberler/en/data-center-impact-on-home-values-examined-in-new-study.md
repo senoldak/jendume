@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center impact on home values examined in new study"
+title: "Data Center Impact on Home Values Examined in New Study"
 description: "As AI infrastructure expands into residential neighborhoods, new research shows that nearby data centers do not necessarily decrease home values."
 category: ekonomi
 date: 2026-11-03T11:50:58.091Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Slaytlar için Gemini tabanlı toplu sunum düzenleme özelliği sunuldu"
+title: "Google Slaytlar İçin Gemini Tabanlı Toplu Sunum Düzenleme Özelliği Sunuldu"
 description: "Google, Gemini yapay zekâ modelini Slaytlar uygulamasında güncelleyerek tek bir komutla bütün sunumun düzenlenmesini sağlamaya başladı."
 category: teknoloji
 date: 2026-10-31T15:52:17.400Z

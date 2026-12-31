@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NovaAtom-Lite outperforms AlphaFold 3 in antibody-antigen tests"
+title: "NovaAtom-Lite Outperforms AlphaFold 3 in Antibody-Antigen Tests"
 description: "Developed by Geodesic Intelligence, the NovaAtom-Lite AI model surpasses AlphaFold 3 in biomolecular structure predictions, paving the way for next-generation drug discovery."
 category: bilim
 date: 2026-11-23T09:50:55.288Z

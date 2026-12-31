@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic co-founder Clark claims the singularity has begun"
+title: "Anthropic Co-Founder Clark Claims the Singularity Has Begun"
 description: "Jack Clark, co-founder of AI startup Anthropic, argues that the 'singularity' (the point where humans can no longer keep pace with AI) started this summer."
 category: perspektif
 date: 2026-12-17T15:50:55.063Z

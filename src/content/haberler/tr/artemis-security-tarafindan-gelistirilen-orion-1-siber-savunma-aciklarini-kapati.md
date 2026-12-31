@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Artemis Security tarafından geliştirilen Orion-1, siber savunma açıklarını kapatıyor"
+title: "Artemis Security Tarafından Geliştirilen Orion-1, Siber Savunma Açıklarını Kapatıyor"
 description: "ABD merkezli girişim Artemis Security, kurumsal ağlardaki siber saldırıları bağımsız olarak tespit edip yanıt verebilen Orion-1 modelini tanıttı."
 category: teknoloji
 date: 2026-10-14T14:51:01.970Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Model Context Protocol için yeni özellikler duyurdu"
+title: "Anthropic Model Context Protocol İçin Yeni Özellikler Duyurdu"
 description: "Yapay zekâ asistanlarının dış dünyayla daha bağımsız çalışmasını sağlayan protokol, yeni görev yönetimi ve veri işleme yetenekleriyle güncellendi."
 category: yapay-zeka
 date: 2026-11-24T19:50:52.484Z

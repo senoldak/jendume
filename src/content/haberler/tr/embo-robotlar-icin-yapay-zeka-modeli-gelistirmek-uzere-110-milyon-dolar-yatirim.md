@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Embo robotlar için yapay zekâ modeli geliştirmek üzere 110 milyon dolar yatırım aldı"
+title: "Embo Robotlar İçin Yapay Zekâ Modeli Geliştirmek Üzere 110 Milyon Dolar Yatırım Aldı"
 description: "Robotik yapay zekâ girişimi Embo, günlük robotları daha akıllı hale getirmek için geliştirilen dünya modeli teknolojisi için 110 milyon dolar tohum yatırımı aldı."
 category: teknoloji
 date: 2026-11-28T11:50:51.250Z

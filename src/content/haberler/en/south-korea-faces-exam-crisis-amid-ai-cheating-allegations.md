@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "South Korea faces exam crisis amid AI cheating allegations"
+title: "South Korea Faces Exam Crisis amid AI Cheating Allegations"
 description: "South Korea's high-stakes exam system faces chaos as allegations of candidates using AI smartglasses to cheat prompt strict measures and the education minister's resignation."
 category: yapay-zeka
 date: 2026-11-24T05:50:52.582Z

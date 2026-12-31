@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Samsung and Verizon deploy AI-ready 5G vRAN network in the US"
+title: "Samsung and Verizon Deploy AI-Ready 5G vRAN Network in the US"
 description: "Samsung and Verizon launched a new vRAN infrastructure powered by Intel Xeon 6 processors across live commercial 5G sites in the US."
 category: teknoloji
 date: 2026-12-11T15:50:59.210Z

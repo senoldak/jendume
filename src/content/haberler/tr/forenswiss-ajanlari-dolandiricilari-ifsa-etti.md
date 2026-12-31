@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ForenSwiss ajanları dolandırıcıları ifşa etti"
+title: "ForenSwiss Ajanları Dolandırıcıları İfşa Etti"
 description: "Araştırmacılar dolandırıcıları oyalamak ve bilgi toplamak için üretken yapay zekâ ajanlarını yem olarak sosyal medyaya saldı."
 category: yapay-zeka
 date: 2026-12-21T13:50:56.192Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI hires Dan Driscoll for national security modernization role"
+title: "OpenAI Hires Dan Driscoll for National Security Modernization Role"
 description: "Former US Army Secretary Dan Driscoll joins OpenAI as senior counselor to lead national security and cyber defense strategies."
 category: dunya
 date: 2026-11-03T15:50:53.072Z

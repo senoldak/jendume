@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "1Password for Agents allows AI assistants to log in without exposing passwords"
+title: "1Password for Agents Allows AI Assistants to Log In Without Exposing Passwords"
 description: "1Password launched a platform that lets autonomous AI agents handle online tasks on behalf of users without ever viewing vault credentials."
 category: teknoloji
 date: 2026-10-22T13:51:02.891Z

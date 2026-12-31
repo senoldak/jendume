@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, Copilot uygulamasını iş dünyasının yeni işletim sistemi haline getiriyor"
+title: "Microsoft, Copilot Uygulamasını İş Dünyasının Yeni İşletim Sistemi Haline Getiriyor"
 description: "Microsoft, Word, Excel ve PowerPoint uygulamalarını doğrudan Copilot içine entegre ederek yapay zekâ odaklı yeni bir çalışma düzenine geçiş yapıyor."
 category: yapay-zeka
 date: 2026-11-18T03:50:52.651Z

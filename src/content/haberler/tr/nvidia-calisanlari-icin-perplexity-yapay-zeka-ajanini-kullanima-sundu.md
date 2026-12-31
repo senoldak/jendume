@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, çalışanları için Perplexity yapay zekâ ajanını kullanıma sundu"
+title: "Nvidia, Çalışanları İçin Perplexity Yapay Zekâ Ajanını Kullanıma Sundu"
 description: "Nvidia, dünya genelindeki çalışanlarının Perplexity yapay zekâ ajanını kullanabileceğini salı günü duyurdu. İki milyon oturum süren pilot testin ardından sistem yaygınlaştırıldı."
 category: teknoloji
 date: 2026-12-08T17:50:53.505Z

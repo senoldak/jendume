@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cogent builds enterprise cyber defense factories using OpenAI models"
+title: "Cogent Builds Enterprise Cyber Defense Factories Using OpenAI Models"
 description: "Cogent Security has introduced AI-powered cyber defense factories designed to help enterprises automatically discover and remediate security vulnerabilities."
 category: teknoloji
 date: 2026-11-11T05:50:53.134Z

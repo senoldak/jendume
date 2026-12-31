@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA RTX Spark dizüstü bilgisayarları küresel çapta satışa sundu"
+title: "NVIDIA RTX Spark Dizüstü Bilgisayarları Küresel Çapta Satışa Sundu"
 description: "NVIDIA, yerel yapay zekâ ajanları ve yaratıcı uygulamaları destekleyen RTX Spark dizüstü bilgisayarlarını ASUS, Dell, HP, Lenovo, Microsoft ve MSI iş birliğiyle dünya genelinde piyasaya sürdü."
 category: teknoloji
 date: 2026-10-16T23:20:56.430Z

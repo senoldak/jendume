@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SWI Compute launches a major Nvidia AI factory campus in the UK"
+title: "SWI Compute Launches a Major Nvidia AI Factory Campus in the UK"
 description: "SWI Compute has ordered about $1 billion in Nvidia systems to build AI factories in Europe, starting with a large site in the UK."
 category: teknoloji
 date: 2026-10-26T19:51:00.942Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT loses market share as Gemini and Claude see rapid traffic growth"
+title: "ChatGPT Loses Market Share as Gemini and Claude See Rapid Traffic Growth"
 description: "Competition among AI chatbots is intensifying as Gemini and Claude significantly increase their user traffic, challenging ChatGPT's long-standing dominance."
 category: ekonomi
 date: 2026-12-24T05:51:06.251Z

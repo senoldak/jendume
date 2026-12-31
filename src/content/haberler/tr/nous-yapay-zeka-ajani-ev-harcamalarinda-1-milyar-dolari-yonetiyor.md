@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nous yapay zekâ ajanı ev harcamalarında 1 milyar doları yönetiyor"
+title: "Nous Yapay Zekâ Ajanı Ev Harcamalarında 1 Milyar Doları Yönetiyor"
 description: "Londra merkezli yapay zekâ ajanı Nous, hanelerin fatura ve rutin harcamalarında 1 milyar dolar sınırını aştı."
 category: yapay-zeka
 date: 2026-11-25T05:50:52.498Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Security report reveals businesses struggle to control compromised AI agents"
+title: "Security Report Reveals Businesses Struggle to Control Compromised AI Agents"
 description: "As the adoption of autonomous AI agents accelerates in the workplace, security risks are growing. A new survey shows that the majority of organizations need an hour or more to revoke access from a compromised agent."
 category: perspektif
 date: 2026-12-08T19:50:54.853Z

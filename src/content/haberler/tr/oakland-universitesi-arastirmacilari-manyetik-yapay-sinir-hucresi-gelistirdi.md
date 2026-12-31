@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oakland Üniversitesi araştırmacıları manyetik yapay sinir hücresi geliştirdi"
+title: "Oakland Üniversitesi Araştırmacıları Manyetik Yapay Sinir Hücresi Geliştirdi"
 description: "Oakland Üniversitesi ekibi, transistör ve manyetik tünel eklemini birleştirerek biyolojik nöronların çalışma prensiplerini taklit eden yeni bir yapay sinir hücresi tasarladı."
 category: bilim
 date: 2026-11-18T07:51:00.288Z

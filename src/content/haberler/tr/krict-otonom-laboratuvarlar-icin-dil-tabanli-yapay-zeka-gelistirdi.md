@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "KRICT otonom laboratuvarlar için dil tabanlı yapay zekâ geliştirdi"
+title: "KRICT Otonom Laboratuvarlar İçin Dil Tabanlı Yapay Zekâ Geliştirdi"
 description: "Koreli araştırmacılar, büyük dil modellerini kullanarak uzman bilgisini otonom deney planlamasına entegre eden yeni bir yapay zekâ çerçevesi geliştirdi."
 category: bilim
 date: 2026-10-21T11:50:54.930Z

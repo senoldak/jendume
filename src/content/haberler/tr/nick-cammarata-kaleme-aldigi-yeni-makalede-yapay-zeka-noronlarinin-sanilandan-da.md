@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nick Cammarata kaleme aldığı yeni makalede yapay zekâ nöronlarının sanılandan daha düzenli olduğunu savundu"
+title: "Nick Cammarata Kaleme Aldığı Yeni Makalede Yapay Zekâ Nöronlarının Sanılandan Daha Düzenli Olduğunu Savundu"
 description: "Yapay zekâ modellerinin iç mekanizmalarının karmaşık düğümlerden oluşmadığı, aksine daha kolay anlaşılabilir olduğu yönündeki yeni araştırma uzmanları ikiye böldü."
 category: bilim
 date: 2026-10-16T16:50:55.013Z

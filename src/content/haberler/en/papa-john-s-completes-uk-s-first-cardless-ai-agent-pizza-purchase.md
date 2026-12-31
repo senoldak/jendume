@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Papa John's completes UK's first cardless AI agent pizza purchase"
+title: "Papa John's Completes UK's First Cardless AI Agent Pizza Purchase"
 description: "An AI agent in the UK has made the first-ever cardless purchase for a customer without sharing bank security details."
 category: teknoloji
 date: 2026-11-27T10:44:51.033Z

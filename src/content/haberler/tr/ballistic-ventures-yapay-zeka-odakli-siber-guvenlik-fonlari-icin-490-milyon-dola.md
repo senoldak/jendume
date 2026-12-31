@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ballistic Ventures yapay zekâ odaklı siber güvenlik fonları için 490 milyon dolar arıyor"
+title: "Ballistic Ventures Yapay Zekâ Odaklı Siber Güvenlik Fonları İçin 490 Milyon Dolar Arıyor"
 description: "Siber güvenlik odaklı girişim sermayesi şirketi Ballistic Ventures, yapay zekâ çağındaki güvenlik tehditleri ve fırsatlar doğrultusunda iki yeni fon için toplam 490 milyon dolar toplamayı hedefliyor."
 category: ekonomi
 date: 2026-11-03T21:50:55.215Z

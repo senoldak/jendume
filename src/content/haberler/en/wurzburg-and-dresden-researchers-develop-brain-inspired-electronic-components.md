@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Würzburg and Dresden researchers develop brain-inspired electronic components"
+title: "Würzburg and Dresden Researchers Develop Brain-Inspired Electronic Components"
 description: "Researchers have created new oxide-based electronic components that mimic brain synapses and neurons to enable energy-efficient computing."
 category: bilim
 date: 2026-12-01T13:50:56.124Z

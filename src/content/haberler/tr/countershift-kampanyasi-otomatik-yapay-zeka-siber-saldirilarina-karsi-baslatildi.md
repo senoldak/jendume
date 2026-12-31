@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Countershift kampanyası otomatik yapay zekâ siber saldırılarına karşı başlatıldı"
+title: "Countershift Kampanyası Otomatik Yapay Zekâ Siber Saldırılarına Karşı Başlatıldı"
 description: "FBI, kuruluşların yapay zekâ araçlarıyla hızlanan otomatik siber saldırılara karşı savunma yapmasını sağlamak amacıyla 90 günlük Countershift kampanyasını hayata geçirdi."
 category: dunya
 date: 2026-12-01T21:50:52.612Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yayıncılar ile yapay zekâ şirketleri arasındaki lisans anlaşmaları yavaşlıyor"
+title: "Yayıncılar ile Yapay Zekâ Şirketleri Arasındaki Lisans Anlaşmaları Yavaşlıyor"
 description: "Yapay zekâ şirketlerinin içerik üreticileriyle yaptığı telif anlaşmaları yavaşlarken, sektörde tıklama başına ödemeden kullanım başına ödemeye doğru bir geçiş yaşanıyor."
 category: ekonomi
 date: 2026-10-23T17:51:01.150Z

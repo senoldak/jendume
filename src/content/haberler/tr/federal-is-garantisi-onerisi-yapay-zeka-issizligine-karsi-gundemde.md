@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Federal iş garantisi önerisi yapay zekâ işsizliğine karşı gündemde"
+title: "Federal İş Garantisi Önerisi Yapay Zekâ İşsizliğine Karşı Gündemde"
 description: "Yapay zekânın olası kitle işsizliğine yol açabileceği endişeleri üzerine, federal iş garantisi programları ve yapay zekâ vergileri yeniden tartışılıyor."
 category: ekonomi
 date: 2026-10-23T11:51:02.167Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity launches coding agent for local and cloud software development"
+title: "Perplexity Launches Coding Agent for Local and Cloud Software Development"
 description: "Moving beyond conversational search, Perplexity introduced Perplexity for Engineering, a new coding agent operating across local and cloud environments."
 category: teknoloji
 date: 2026-12-18T03:51:19.476Z

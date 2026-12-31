@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Literary world faces crisis of authenticity over AI-generated writing"
+title: "Literary World Faces Crisis of Authenticity over AI-Generated Writing"
 description: "Literary awards are facing a crisis of confidence as accusations of AI-generated content spark debates over the definition of human creativity."
 category: perspektif
 date: 2026-12-22T13:51:10.281Z

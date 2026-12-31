@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Brox hekimlerin yapay zekâ ikizlerini pazara sunuyor"
+title: "Brox Hekimlerin Yapay Zekâ İkizlerini Pazara Sunuyor"
 description: "Girişimler, ilaç şirketlerinin pazar araştırması için hekimlerin yapay zekâ ikizlerini eğitmesine olanak tanıyor ve bu süreçte doktorlara ödeme yapıyor."
 category: yapay-zeka
 date: 2026-12-14T11:50:52.777Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Block introduces Dessa, a speech model trained exclusively on human audio"
+title: "Block Introduces Dessa, a Speech Model Trained Exclusively on Human Audio"
 description: "Block's AI research lab has revealed Dessa, a full-duplex speech-to-speech model trained entirely without text."
 category: yapay-zeka
 date: 2026-10-29T09:51:34.726Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Eon yapay zekâ ajanlarının hatalarını düzeltmek için 250 milyon dolar yatırım aldı"
+title: "Eon Yapay Zekâ Ajanlarının Hatalarını Düzeltmek İçin 250 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ ajanlarının verilerde yaptığı hataları geri almaya yarayan bulut yedekleme girişimi Eon, 7 milyar dolar değerlemeyle 250 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-12-01T17:51:05.276Z

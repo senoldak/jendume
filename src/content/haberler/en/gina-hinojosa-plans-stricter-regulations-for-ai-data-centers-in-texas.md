@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gina Hinojosa plans stricter regulations for AI data centers in Texas"
+title: "Gina Hinojosa Plans Stricter Regulations for AI Data Centers in Texas"
 description: "Texas Governor-elect Gina Hinojosa stated that the era of unregulated expansion for AI data centers is over and promised to introduce new protective laws."
 category: dunya
 date: 2026-11-10T03:50:57.410Z

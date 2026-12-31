@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI calls for regulations to address growing artificial intelligence security risks"
+title: "OpenAI Calls for Regulations to Address Growing Artificial Intelligence Security Risks"
 description: "AI security risks are rising as autonomous agents and shadow AI threaten corporate data and governance."
 category: perspektif
 date: 2026-10-22T12:36:58.580Z

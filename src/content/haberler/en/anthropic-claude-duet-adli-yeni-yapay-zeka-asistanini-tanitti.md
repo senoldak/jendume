@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic announces Claude Duet personal AI agent"
+title: "Anthropic Announces Claude Duet Personal AI Agent"
 description: "Anthropic has introduced Claude Duet, a new personal AI agent designed to compete with similar offerings from Meta and OpenAI."
 category: yapay-zeka
 date: 2026-10-21T21:50:56.854Z

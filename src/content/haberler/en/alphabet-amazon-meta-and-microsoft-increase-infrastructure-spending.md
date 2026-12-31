@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alphabet, Amazon, Meta and Microsoft increase infrastructure spending"
+title: "Alphabet, Amazon, Meta and Microsoft Increase Infrastructure Spending"
 description: "Big Tech companies outline massive AI infrastructure spending plans, raising investor concerns over soaring costs and mounting debt."
 category: ekonomi
 date: 2026-10-30T21:52:07.228Z

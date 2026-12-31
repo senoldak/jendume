@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Open-weight artificial intelligence models match closed systems in cyber tests"
+title: "Open-Weight Artificial Intelligence Models Match Closed Systems in Cyber Tests"
 description: "Research by Vals shows that open-weight AI models that anyone can download are beginning to match the cyber capabilities of restricted, closed laboratory systems."
 category: teknoloji
 date: 2026-11-06T19:50:51.853Z

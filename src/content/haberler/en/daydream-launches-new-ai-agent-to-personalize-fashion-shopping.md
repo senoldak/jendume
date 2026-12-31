@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Daydream launches new AI agent to personalize fashion shopping"
+title: "Daydream Launches New AI Agent to Personalize Fashion Shopping"
 description: "Daydream has introduced a new AI assistant that acts as a personal stylist by analyzing users' closets and calendars."
 category: yapay-zeka
 date: 2026-11-17T21:50:49.204Z

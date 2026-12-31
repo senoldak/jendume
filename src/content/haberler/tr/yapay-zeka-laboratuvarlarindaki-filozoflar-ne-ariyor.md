@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Filozof Henry Shevlin Google DeepMind’a katıldı"
+title: "Filozof Henry Shevlin Google DeepMind’a Katıldı"
 description: "Cambridge Üniversitesi'nden filozof Henry Shevlin, Google DeepMind bünyesine katılarak yapay zekâ etiği ve insan ilişkileri üzerine çalışmaya başladı."
 category: perspektif
 date: 2026-10-13T13:02:16.306Z

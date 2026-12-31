@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Massachusetts Institute of Technology araştırmacıları yapay zekâ insan iş birliğini modelleyen yeni bir çerçeve geliştirdi"
+title: "Massachusetts Institute of Technology Araştırmacıları Yapay Zekâ İnsan İş Birliğini Modelleyen Yeni Bir Çerçeve Geliştirdi"
 description: "Massachusetts Institute of Technology araştırmacıları, insan ve yapay zekâ iş birliğinin ne zaman başarılı olacağını ya da başarısızlığa uğrayacağını öngören yeni bir matematiksel çerçeve geliştirdi."
 category: bilim
 date: 2026-11-30T15:50:55.983Z

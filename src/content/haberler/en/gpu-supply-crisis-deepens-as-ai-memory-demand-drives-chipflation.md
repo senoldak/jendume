@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPU supply crisis deepens as AI memory demand drives chipflation"
+title: "GPU Supply Crisis Deepens as AI Memory Demand Drives Chipflation"
 description: "AI data centers are rapidly absorbing global memory supplies, causing steep price hikes for consumer electronics and hardware components."
 category: ekonomi
 date: 2026-11-07T21:50:51.442Z

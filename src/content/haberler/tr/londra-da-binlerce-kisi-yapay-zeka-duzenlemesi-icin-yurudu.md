@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Londra'da binlerce kişi yapay zekâ düzenlemesi için yürüdü"
+title: "Londra'da Binlerce Kişi Yapay Zekâ Düzenlemesi İçin Yürüdü"
 description: "Londra'da toplanan binlerce eylemci, yapay zekâ teknolojilerinin ve dev veri merkezlerinin denetlenmesi için hükûmete çağrıda bulundu."
 category: dunya
 date: 2026-12-05T15:50:54.053Z

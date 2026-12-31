@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zenzap, iş yeri içi iletişim asistanı için 44 milyon dolar yatırım aldı"
+title: "Zenzap, İş Yeri İçi İletişim Asistanı İçin 44 Milyon Dolar Yatırım Aldı"
 description: "WhatsApp ve benzeri kişisel mesajlaşma uygulamalarının iş yerindeki güvenlik açıklarını kapatmayı hedefleyen yapay zekâ destekli mesajlaşma girişimi Zenzap, 44 milyon dolarlık yatırım topladı."
 category: ekonomi
 date: 2026-10-14T16:51:03.626Z

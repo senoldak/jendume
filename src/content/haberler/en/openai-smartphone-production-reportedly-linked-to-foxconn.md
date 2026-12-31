@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI smartphone production reportedly linked to Foxconn"
+title: "OpenAI Smartphone Production Reportedly Linked to Foxconn"
 description: "OpenAI is reportedly partnering with Foxconn to manufacture its first AI-focused smartphone, aiming to integrate advanced intelligence directly into hardware."
 category: teknoloji
 date: 2026-11-20T13:50:56.879Z

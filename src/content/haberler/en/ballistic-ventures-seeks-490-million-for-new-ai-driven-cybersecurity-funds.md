@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ballistic Ventures seeks $490 million for new AI-driven cybersecurity funds"
+title: "Ballistic Ventures Seeks $490 Million for New AI-Driven Cybersecurity Funds"
 description: "Cybersecurity-focused venture capital firm Ballistic Ventures is looking to raise $490 million across two new funds amid a boom in AI-driven cybersecurity threats and opportunities."
 category: ekonomi
 date: 2026-11-03T21:50:55.215Z

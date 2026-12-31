@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon tightens safety rules for AI-powered children's toys"
+title: "Amazon Tightens Safety Rules for AI-Powered Children's Toys"
 description: "Amazon has mandated a pre-approval process for AI-powered children's toys following reports of inappropriate content being shared with young users."
 category: teknoloji
 date: 2026-12-03T21:50:54.475Z

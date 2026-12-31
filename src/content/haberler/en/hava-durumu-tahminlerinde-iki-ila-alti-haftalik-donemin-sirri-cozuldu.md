@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New machine learning technique doubles two-to-six-week weather forecast accuracy"
+title: "New Machine Learning Technique Doubles Two-to-Six-Week Weather Forecast Accuracy"
 description: "Researchers have developed a machine-learning post-processing technique that corrects errors in existing weather forecasting models, doubling accuracy for the two-to-six-week timeframe."
 category: bilim
 date: 2026-10-14T16:51:03.626Z

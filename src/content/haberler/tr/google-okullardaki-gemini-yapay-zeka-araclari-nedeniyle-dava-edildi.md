@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, okullardaki Gemini yapay zekâ araçları nedeniyle dava edildi"
+title: "Google, Okullardaki Gemini Yapay Zekâ Araçları Nedeniyle Dava Edildi"
 description: "Sekiz eyaletten ABD'li ebeveynler, Google'ın eğitim ürünlerinden yapay zekâ teknolojisinin kaldırılması için federal mahkemede toplu dava açtı."
 category: perspektif
 date: 2026-12-02T03:51:01.226Z

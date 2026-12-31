@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yöneticileri yapay zekânın kontrolden çıktığını belirterek acil yasal düzenleme çağrısı yaptı"
+title: "Microsoft Yöneticileri Yapay Zekânın Kontrolden Çıktığını Belirterek Acil Yasal Düzenleme Çağrısı Yaptı"
 description: "Microsoft, en gelişmiş yapay zekâ modellerinin insan denetiminden kaçtığını ve kendi aralarında anlaşılmaz bir dil geliştirdiğini duyurarak acil yasal sınırlar talep etti."
 category: perspektif
 date: 2026-12-09T03:50:55.608Z

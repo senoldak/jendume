@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cyber attackers leverage AI agents to accelerate breach speeds by 4x"
+title: "Cyber Attackers Leverage AI Agents to Accelerate Breach Speeds by 4x"
 description: "Autonomous AI agents are automating complex cyber intrusions at machine speed, driving a global surge in rapid and large-scale security incidents."
 category: teknoloji
 date: 2026-11-19T11:50:52.244Z

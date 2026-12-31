@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic study finds experts adopt AI agent opinions and think they are their own"
+title: "Anthropic Study Finds Experts Adopt AI Agent Opinions and Think They Are Their Own"
 description: "A new study by Anthropic reveals that experts often follow AI agents' randomly assigned preferences without noticing, mistakenly believing the final results are their own."
 category: perspektif
 date: 2026-10-29T19:51:47.673Z

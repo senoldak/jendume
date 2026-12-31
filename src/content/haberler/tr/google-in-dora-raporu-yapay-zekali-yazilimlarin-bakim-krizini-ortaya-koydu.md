@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google'ın DORA raporu yapay zekâlı yazılımların bakım krizini ortaya koydu"
+title: "Google'ın DORA Raporu Yapay Zekâlı Yazılımların Bakım Krizini Ortaya Koydu"
 description: "Yapay zekâ araçları kod yazımını hızlandırsa da sistemlerin kararlılığını düşürüyor. Şirketler operasyonel bakım süreçlerini otonomlaştırmaya odaklanıyor."
 category: teknoloji
 date: 2026-11-15T11:50:52.681Z

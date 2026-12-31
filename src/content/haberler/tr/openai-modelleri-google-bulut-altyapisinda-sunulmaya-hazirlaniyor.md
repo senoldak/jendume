@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modelleri Google bulut altyapısında sunulmaya hazırlanıyor"
+title: "OpenAI Modelleri Google Bulut Altyapısında Sunulmaya Hazırlanıyor"
 description: "OpenAI, yapay zekâ modellerini Google bulut platformu üzerinden geliştiricilerin erişimine açacağını duyurdu. Bu hamleyle şirketin teknolojisi üç büyük bulut sağlayıcısının tamamında yer alacak."
 category: teknoloji
 date: 2026-10-21T13:50:57.835Z

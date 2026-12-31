@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI negotiates 30 billion dollar funding round ahead of potential IPO"
+title: "OpenAI Negotiates 30 Billion Dollar Funding Round Ahead of Potential IPO"
 description: "Artificial intelligence leader OpenAI is reportedly in talks to raise up to 30 billion dollars in a new private funding round."
 category: ekonomi
 date: 2026-10-23T03:50:56.832Z

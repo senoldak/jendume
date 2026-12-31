@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dumfries House Principles set 10 rules for human-centred AI"
+title: "Dumfries House Principles Set 10 Rules for Human-Centred AI"
 description: "Following a private summit hosted by King Charles, a new 10-point framework establishes ethical boundaries and human control for artificial intelligence."
 category: dunya
 date: 2026-12-04T13:51:00.051Z

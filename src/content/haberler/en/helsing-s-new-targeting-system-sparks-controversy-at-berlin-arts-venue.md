@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Helsing’s new targeting system sparks controversy at Berlin arts venue"
+title: "Helsing’s New Targeting System Sparks Controversy at Berlin Arts Venue"
 description: "The launch of a new AI-powered targeting platform by German defense startup Helsing at an arts venue has triggered backlash within Berlin's cultural scene."
 category: perspektif
 date: 2026-11-22T07:50:47.978Z

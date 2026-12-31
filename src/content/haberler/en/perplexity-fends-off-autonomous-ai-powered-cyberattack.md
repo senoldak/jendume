@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity fends off autonomous AI-powered cyberattack"
+title: "Perplexity Fends Off Autonomous AI-Powered Cyberattack"
 description: "Perplexity successfully blocked an autonomous AI hacker trying to steal tokens and gain access to its Amazon Bedrock account during November."
 category: teknoloji
 date: 2026-12-02T19:50:58.025Z

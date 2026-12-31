@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Snapchat, Claude Code ve Codex entegrasyonlu Easy Lens CLI aracını tanıttı"
+title: "Snapchat, Claude Code ve Codex Entegrasyonlu Easy Lens CLI Aracını Tanıttı"
 description: "Snapchat, geliştiricilerin kod yazmadan yapay zekâ asistanlarıyla artırılmış gerçeklik filtreleri ve oyunlar oluşturmasını sağlayan Easy Lens CLI aracını duyurdu."
 category: teknoloji
 date: 2026-11-19T11:50:52.244Z

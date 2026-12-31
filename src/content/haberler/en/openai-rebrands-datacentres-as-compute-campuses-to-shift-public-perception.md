@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI rebrands datacentres as \"compute campuses\" to shift public perception"
+title: "OpenAI Rebrands Datacentres as \"Compute Campuses\" to Shift Public Perception"
 description: "Facing growing backlash over resource consumption, OpenAI is adopting a new terminology for its massive artificial intelligence infrastructure."
 category: perspektif
 date: 2026-11-03T17:51:01.548Z

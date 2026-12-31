@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Colin Fairweather examines how artificial intelligence impacts the human soul"
+title: "Colin Fairweather Examines How Artificial Intelligence Impacts the Human Soul"
 description: "In a published letter, a priest discusses how artificial intelligence, despite lacking consciousness, can serve as a thinking partner that deepens human thought and values."
 category: perspektif
 date: 2026-11-29T19:50:49.941Z

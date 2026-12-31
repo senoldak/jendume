@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA and Nordic countries collaborate to advance large-scale artificial intelligence infrastructure"
+title: "NVIDIA and Nordic Countries Collaborate to Advance Large-Scale Artificial Intelligence Infrastructure"
 description: "Nordic countries are emerging as a leading European hub for artificial intelligence, driven by abundant renewable energy and robust computing ecosystems."
 category: teknoloji
 date: 2026-10-17T05:50:56.104Z

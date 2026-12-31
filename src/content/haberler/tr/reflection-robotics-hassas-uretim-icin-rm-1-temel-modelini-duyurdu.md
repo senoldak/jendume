@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Reflection Robotics hassas üretim için RM-1 temel modelini duyurdu"
+title: "Reflection Robotics Hassas Üretim İçin RM-1 Temel Modelini Duyurdu"
 description: "Nvidia ve Meta'nın eski mühendisleri tarafından kurulan girişim, mevcut robot kollarının karmaşık elektronik montaj işlemlerini hızla öğrenmesini sağlayan yeni bir yapay zekâ modeli geliştirdi."
 category: teknoloji
 date: 2026-12-09T13:50:54.221Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Bedrock alışveriş asistanlarının sohbet içinde ödeme almasını sağlıyor"
+title: "Amazon Bedrock Alışveriş Asistanlarının Sohbet İçinde Ödeme Almasını Sağlıyor"
 description: "Alışveriş asistanları artık Stripe, PayPal ve Amazon Pay entegrasyonuyla sohbet penceresinden ayrılmadan ödeme işlemlerini tamamlayabiliyor."
 category: teknoloji
 date: 2026-12-09T19:51:04.273Z

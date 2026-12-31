@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft researchers develop Lazarus technique to add hidden backdoors to AI models"
+title: "Microsoft Researchers Develop Lazarus Technique to Add Hidden Backdoors to AI Models"
 description: "Microsoft researchers have demonstrated that modifying fewer than ten dormant neurons in large language models can create hidden backdoors in AI agents."
 category: teknoloji
 date: 2026-11-11T09:50:52.300Z

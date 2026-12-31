@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle, OpenAI ile olan altyapı sözleşmesi için gerekli finansmanı sağladığını açıkladı"
+title: "Oracle, OpenAI ile Olan Altyapı Sözleşmesi İçin Gerekli Finansmanı Sağladığını Açıkladı"
 description: "Oracle, OpenAI ile yürüttüğü devasa altyapı ortaklığı için ihtiyaç duyduğu tüm finansmanı sağladığını duyurarak, finansal zorluk yaşadığına dair iddiaları reddetti."
 category: ekonomi
 date: 2026-11-21T17:50:54.453Z

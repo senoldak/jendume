@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LiteLLM secures $24.7 million to streamline enterprise AI spending and management"
+title: "LiteLLM Secures $24.7 Million to Streamline Enterprise AI Spending and Management"
 description: "LiteLLM, a gateway platform that helps enterprises manage fragmented AI subscriptions and costs, has secured new funding to scale its operations."
 category: ekonomi
 date: 2026-12-09T19:51:04.273Z

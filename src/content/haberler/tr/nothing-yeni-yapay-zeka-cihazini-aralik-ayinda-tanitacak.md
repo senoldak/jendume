@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nothing yeni yapay zekâ cihazını aralık ayında tanıtacak"
+title: "Nothing Yeni Yapay Zekâ Cihazını Aralık Ayında Tanıtacak"
 description: "Akıllı telefon ve kulaklık üreticisi Nothing, ekransız veya farklı bir form faktörüne sahip olabileceği konuşulan ilk yapay zekâ cihazını duyurmaya hazırlanıyor."
 category: teknoloji
 date: 2026-11-06T13:50:56.034Z

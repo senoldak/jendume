@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Netflix and German voice actors split over AI training deal"
+title: "Netflix and German Voice Actors Split over AI Training Deal"
 description: "A new agreement between Netflix and the German actors' union BFFS has caused a rift in the dubbing industry over unresolved AI training rights."
 category: perspektif
 date: 2026-12-26T15:50:54.333Z

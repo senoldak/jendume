@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Goldman Sachs allocates 500 million dollars for small-business AI"
+title: "Goldman Sachs Allocates 500 Million Dollars for Small-Business AI"
 description: "Goldman Sachs has launched a new AI institute for small businesses in partnership with Anthropic, Google, Meta, and OpenAI."
 category: ekonomi
 date: 2026-10-26T13:51:04.362Z

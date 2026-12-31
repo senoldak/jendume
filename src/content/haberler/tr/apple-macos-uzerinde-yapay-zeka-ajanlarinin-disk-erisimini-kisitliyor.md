@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, macOS üzerinde yapay zekâ ajanlarının disk erişimini kısıtlıyor"
+title: "Apple, macOS Üzerinde Yapay Zekâ Ajanlarının Disk Erişimini Kısıtlıyor"
 description: "Apple, macOS beta sürümünde yapay zekâ uygulamalarının tüm dosyalara erişimini daha şeffaf ve kontrollü hale getiren yeni güvenlik uyarılarını devreye aldı."
 category: teknoloji
 date: 2026-11-17T07:50:49.574Z

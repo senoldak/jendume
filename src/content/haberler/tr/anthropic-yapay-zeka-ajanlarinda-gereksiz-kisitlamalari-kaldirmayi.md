@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ ajanlarında gereksiz kısıtlamaları kaldırmayı öneriyor"
+title: "Anthropic Yapay Zekâ Ajanlarında Gereksiz Kısıtlamaları Kaldırmayı Öneriyor"
 description: "Yapay zekâ ajanlarını yönetmek için kullanılan karmaşık ve katı komut yapıları, modellerin performansını artırmadığı gibi maliyetleri de gereksiz yere yükseltiyor."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Research yöneticisi James Manyika bilimsel yapay zekâ çalışmalarının değerinin yeterince anlaşılmadığını belirtti"
+title: "Google Research Yöneticisi James Manyika Bilimsel Yapay Zekâ Çalışmalarının Değerinin Yeterince Anlaşılmadığını Belirtti"
 description: "Google Research kıdemli yöneticisi James Manyika, yapay zekânın bilimsel ilerlemedeki rolünün ve toplumsal etkilerinin sıklıkla göz ardı edildiğini açıkladı."
 category: bilim
 date: 2026-10-16T23:20:56.430Z

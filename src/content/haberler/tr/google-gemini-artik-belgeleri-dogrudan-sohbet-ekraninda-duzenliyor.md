@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini artık belgeleri doğrudan sohbet ekranında düzenliyor"
+title: "Google Gemini Artık Belgeleri Doğrudan Sohbet Ekranında Düzenliyor"
 description: "Google, Gemini üzerinden oluşturulan PDF, doküman ve kod dosyalarının uygulama dışına çıkmadan düzenlenmesine olanak tanıyan yeni özelliklerini kullanıma sundu."
 category: teknoloji
 date: 2026-10-30T13:51:58.733Z

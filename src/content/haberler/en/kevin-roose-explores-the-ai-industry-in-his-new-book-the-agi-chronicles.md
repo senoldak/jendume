@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kevin Roose explores the AI industry in his new book The AGI Chronicles"
+title: "Kevin Roose Explores the AI Industry in His New Book the AGI Chronicles"
 description: "Journalist Kevin Roose discusses his new book, which examines the rapid transformation of the AI industry and the culture behind the race for AGI."
 category: perspektif
 date: 2026-10-26T15:51:37.096Z

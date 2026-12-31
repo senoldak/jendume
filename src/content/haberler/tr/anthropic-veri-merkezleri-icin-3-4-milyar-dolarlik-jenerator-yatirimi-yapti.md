@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic veri merkezleri için 3,4 milyar dolarlık jeneratör yatırımı yaptı"
+title: "Anthropic Veri Merkezleri İçin 3,4 Milyar Dolarlık Jeneratör Yatırımı Yaptı"
 description: "Yapay zekâ şirketi Anthropic, veri merkezlerinin enerji ihtiyacını karşılamak amacıyla 1,7 gigavatlık devasa bir gaz jeneratörü alımı gerçekleştirdi."
 category: ekonomi
 date: 2026-11-08T15:50:52.205Z

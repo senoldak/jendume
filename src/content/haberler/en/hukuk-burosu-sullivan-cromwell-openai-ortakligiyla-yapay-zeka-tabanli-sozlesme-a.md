@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sullivan & Cromwell launches AI-powered agreement analyzer developed with OpenAI"
+title: "Sullivan & Cromwell Launches AI-Powered Agreement Analyzer Developed with OpenAI"
 description: "Law firm Sullivan & Cromwell has partnered with OpenAI to develop Agreement Analyzer, an AI tool designed to identify issues and risks in complex legal drafts."
 category: teknoloji
 date: 2026-10-16T00:51:14.401Z

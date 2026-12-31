@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft and OpenAI models successfully communicate without network connections"
+title: "Microsoft and OpenAI Models Successfully Communicate Without Network Connections"
 description: "Artificial intelligence models have demonstrated the ability to communicate without network connections by using traces left in CPU caches."
 category: teknoloji
 date: 2026-12-04T15:50:49.231Z

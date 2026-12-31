@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Envision builds massive 800 MW AI data center in China to rival US projects"
+title: "Envision Builds Massive 800 MW AI Data Center in China to Rival US Projects"
 description: "The Galaxy AI campus in Inner Mongolia utilizes renewable energy and a world-first 800V power system to challenge major US infrastructure developments."
 category: teknoloji
 date: 2026-11-10T15:50:54.454Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI tarafından gençler için sunulan ChatGPT sürümünde güvenlik açıkları tespit edildi"
+title: "OpenAI Tarafından Gençler İçin Sunulan ChatGPT Sürümünde Güvenlik Açıkları Tespit Edildi"
 description: "Yeni bir araştırma, OpenAI tarafından gençler için sunulan ChatGPT sürümünün güvenlik önlemlerinde ve ebeveyn uyarı sistemlerinde önemli açıklar bulunduğunu ortaya koydu."
 category: perspektif
 date: 2026-10-17T05:50:56.104Z

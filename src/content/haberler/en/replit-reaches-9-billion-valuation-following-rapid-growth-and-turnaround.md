@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Replit reaches $9 billion valuation following rapid growth and turnaround"
+title: "Replit Reaches $9 Billion Valuation Following Rapid Growth and Turnaround"
 description: "AI coding platform Replit has surged to a $9 billion valuation, driven by its natural-language programming environment."
 category: ekonomi
 date: 2026-11-19T05:50:50.376Z

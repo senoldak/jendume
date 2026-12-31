@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon launches SageMaker HyperPod Global Inference Gateway for cross-Region routing"
+title: "Amazon Launches SageMaker HyperPod Global Inference Gateway for Cross-Region Routing"
 description: "AWS introduced a new gateway that unifies AI clusters across multiple regions into a single managed endpoint for better resource utilization."
 category: teknoloji
 date: 2026-11-21T03:50:51.800Z

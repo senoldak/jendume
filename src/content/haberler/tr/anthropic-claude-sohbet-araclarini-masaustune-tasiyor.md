@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude sohbet araçlarını masaüstüne taşıyor"
+title: "Anthropic, Claude Sohbet Araçlarını Masaüstüne Taşıyor"
 description: "Anthropic, Claude üzerinde üretilen etkileşimli araçların Mac ve Windows üzerinde ayrı masaüstü uygulamaları olarak açılmasını sağlayan yeni bir özelliği beta olarak sunmaya başladı."
 category: yapay-zeka
 date: 2026-11-27T15:50:49.872Z

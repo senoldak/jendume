@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI begins rolling out GPT-6.2 model to ChatGPT users"
+title: "OpenAI Begins Rolling Out GPT-6.2 Model to ChatGPT Users"
 description: "OpenAI is gradually rolling out the GPT-6.2 Sol-based model within the ChatGPT chat tab for subscribers worldwide."
 category: yapay-zeka
 date: 2026-11-24T05:50:52.582Z

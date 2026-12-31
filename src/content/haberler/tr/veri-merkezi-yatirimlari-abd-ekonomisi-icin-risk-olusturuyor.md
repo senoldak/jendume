@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezi yatırımları ABD ekonomisi için risk oluşturuyor"
+title: "Veri Merkezi Yatırımları ABD Ekonomisi İçin Risk Oluşturuyor"
 description: "Senatör Bernie Sanders, yapay zekâ altyapısına yapılan kontrolsüz harcamaların ekonomiyi bir balon riskiyle karşı karşıya bıraktığını savunuyor."
 category: ekonomi
 date: 2026-12-04T17:51:03.442Z

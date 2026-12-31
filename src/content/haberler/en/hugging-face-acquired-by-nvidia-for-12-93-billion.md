@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hugging Face acquired by Nvidia for $12.93 billion"
+title: "Hugging Face Acquired by Nvidia for $12.93 Billion"
 description: "Open-source AI platform Hugging Face was acquired by Nvidia for $12.93 billion in September. CEO Clément Delangue emphasizes that open-source models remain vital for AI security, transparency, and independence."
 category: ekonomi
 date: 2026-11-17T11:51:04.290Z

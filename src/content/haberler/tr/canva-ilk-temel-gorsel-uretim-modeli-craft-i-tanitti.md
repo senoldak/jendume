@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Canva ilk temel görsel üretim modeli Craft'ı tanıttı"
+title: "Canva İlk Temel Görsel Üretim Modeli Craft'ı Tanıttı"
 description: "Canva, doğrudan görüntü oluşturmadan önce ayrıntılı bir kompozisyon ve metin planı hazırlayan ilk temel görsel üretim modeli Craft'ı kullanıma açtı."
 category: yapay-zeka
 date: 2026-10-23T05:50:59.570Z

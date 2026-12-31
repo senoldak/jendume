@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "HackerOne ve yazılım ekipleri yapay zekâ kaynaklı hata raporu akınıyla boğuşuyor"
+title: "HackerOne ve Yazılım Ekipleri Yapay Zekâ Kaynaklı Hata Raporu Akınıyla Boğuşuyor"
 description: "Yapay zekâ modellerinin gelişmesiyle birlikte siber güvenlik araştırmacıları, yazılım açıklarını tespit edip raporlamak için bu araçları kullanarak sistemlerde iş yükü oluşturuyor."
 category: perspektif
 date: 2026-12-20T15:51:07.117Z

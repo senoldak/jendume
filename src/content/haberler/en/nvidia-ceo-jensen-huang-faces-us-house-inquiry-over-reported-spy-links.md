@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia CEO Jensen Huang faces US House inquiry over reported spy links"
+title: "Nvidia CEO Jensen Huang Faces US House Inquiry over Reported Spy Links"
 description: "US House committee chairs have asked Nvidia CEO Jensen Huang to address reported ties to China in a formal letter."
 category: dunya
 date: 2026-11-07T11:50:51.244Z

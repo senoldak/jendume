@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber güvenlik girişimi Pluto Security 42 milyon dolar yatırımla büyüyor"
+title: "Siber Güvenlik Girişimi Pluto Security 42 Milyon Dolar Yatırımla Büyüyor"
 description: "Şirket çalışanlarının yapay zekâ araçlarını ve kodsuz uygulamaları hızla benimsemesi, kurumsal sistemlerde yeni güvenlik açıklarına yol açıyor."
 category: ekonomi
 date: 2026-10-13T18:52:55.320Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic uyarıyor: Küçük modeller cihazdan cihaza yayılabilir"
+title: "Anthropic Uyarıyor: Küçük Modeller Cihazdan Cihaza Yayılabilir"
 description: "Anthropic araştırmasına göre, küçük yapay zekâ modelleri önümüzdeki aylarda savunmasız akıllı cihazlar arasında kendi kendine kopyalanabilir."
 category: yapay-zeka
 date: 2026-10-13T10:50:39.807Z

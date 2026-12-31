@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Open Rights Group raporu Home Office yapay zekâ kullanımını eleştirdi"
+title: "Open Rights Group Raporu Home Office Yapay Zekâ Kullanımını Eleştirdi"
 description: "Open Rights Group tarafından yayımlanan yeni bir rapor, İngiltere İçişleri Bakanlığı'nın göçmenlik ve sınır süreçlerinde gizli yapay zekâ araçları kullandığını ortaya koydu."
 category: dunya
 date: 2026-10-27T03:50:58.522Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tencent launches Hy4 model with visual reasoning and computer control capabilities"
+title: "Tencent Launches Hy4 Model with Visual Reasoning and Computer Control Capabilities"
 description: "Tencent has launched Hy4, a new open-source AI model equipped with visual data processing and computer interface management capabilities."
 category: yapay-zeka
 date: 2026-11-05T21:50:50.749Z

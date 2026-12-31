@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Riverlane, kuantum bilgisayarların hata düzeltme teknolojisi için 140 milyon dolar yatırım aldı"
+title: "Riverlane, Kuantum Bilgisayarların Hata Düzeltme Teknolojisi İçin 140 Milyon Dolar Yatırım Aldı"
 description: "Kuantum bilgisayarların en büyük engeli olan hata payını çözmeye odaklanan Riverlane, Nvidia ve AMD'nin de katıldığı turda değerlemesini 1,2 milyar doların üzerine taşıdı."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

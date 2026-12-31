@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Munich startup builds spatial memory layer for physical robots"
+title: "Munich Startup Builds Spatial Memory Layer for Physical Robots"
 description: "Munich-based startup Spranic is developing a spatial memory layer to help physical AI and robots interpret their surroundings and adapt to changing environments."
 category: teknoloji
 date: 2026-10-13T16:56:53.981Z

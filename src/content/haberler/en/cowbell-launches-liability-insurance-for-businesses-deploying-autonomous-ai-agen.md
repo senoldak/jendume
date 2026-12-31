@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cowbell launches liability insurance for businesses deploying autonomous AI agents"
+title: "Cowbell Launches Liability Insurance for Businesses Deploying Autonomous AI Agents"
 description: "A new insurance policy for small and midsized businesses covers financial losses and legal liabilities arising from the actions of autonomous AI agents."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

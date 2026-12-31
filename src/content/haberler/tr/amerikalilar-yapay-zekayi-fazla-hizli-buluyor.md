@@ -10,7 +10,7 @@ dizi:
   sira: 4
   toplam: 4
 uretim: yazi-isleri
-title: "Çoğu Amerikalı yapay zekâyı fazla hızlı buluyor, kontrol istiyor"
+title: "Çoğu Amerikalı Yapay Zekâyı Fazla Hızlı Buluyor, Kontrol İstiyor"
 description: "Pew Research Center'a göre Ekim 2026'da ABD'li yetişkinlerin %72'si yapay zekânın fazla hızlı ilerlediğini düşünüyor, %60'ı ise hayatındaki kullanımı üzerinde daha fazla kontrol istiyor."
 category: "yapay-zeka"
 why_matters: "Hız ve kontrol soruları, yapay zekâya yönelik tutumun iki ayrı yüzünü gösteriyor: Amerikalıların gidişatı nasıl gördüğü ve kendi hayatlarında kendilerini ne kadar söz sahibi hissettiği."
@@ -27,7 +27,7 @@ Amerikalıların büyük bölümü yapay zekânın hızından yakınıyor, yava�
 ![Kare grafik: Amerikalıların çoğu yapay zekâyı fazla hızlı buluyor: Ekim 2026: Fazla hızlı: %72, Doğru hızda: %15, Fazla yavaş: %2, Emin değil: %11.](/grafik/amerikalilar-yapay-zekayi-fazla-hizli-buluyor/graf-1.svg)
 *Yapay zekânın ilerleme hızına ilişkin yanıtlar, ABD'li yetişkinlerin yüzdesi, Ekim 2026. Kaynak: Pew Research Center.*
 
-## Hız sorusunda ağırlık tek tarafta
+## Hız Sorusunda Ağırlık Tek Tarafta
 
 Hız sorusunun dört yanıtı var (fazla hızlı, yaklaşık doğru hızda, fazla yavaş, emin değil) ve Ekim 2026'da ağırlık açık biçimde ilkinde. Teknolojinin yaklaşık doğru hızda ilerlediğini düşünenlerin payı %15, yani fazla hızlı diyenlerin yanında küçük bir kesim. Emin olmadığını söyleyenler %11 oldu.
 
@@ -40,7 +40,7 @@ Bu tablo yine de aynı kişilerin fikir değiştirdiğini kanıtlamaz; toplam da
 ![Eğim grafiği: Büyüyen tek yanıt yapay zekânın fazla hızlı ilerlediği oldu: Şub 2026: Fazla hızlı: %63, Doğru hızda: %19, Emin değil: %16, Fazla yavaş: %2; Eki 2026: Fazla hızlı: %72, Doğru hızda: %15, Emin değil: %11, Fazla yavaş: %2.](/grafik/amerikalilar-yapay-zekayi-fazla-hizli-buluyor/graf-2.svg)
 *Yapay zekânın ilerleme hızına ilişkin yanıtlar, ABD'li yetişkinlerin yüzdesi. Kaynak: Pew Research Center.*
 
-## Kararsızlar azaldı, yaş grupları birbirine yakın
+## Kararsızlar Azaldı, Yaş Grupları Birbirine Yakın
 
 Emin olmayanların payındaki küçülme ayrı bir bilgi. Ekim 2026'da hız hakkında bir görüş bildirenlerin payı, Şubat 2026 ölçümüne göre daha yüksek. Kararsız yanıtlarda 5 puanlık gerileme, fazla hızlı yanıtındaki 9 puanlık artıştan küçük; dolayısıyla artışın tamamını kararsızlardan gelen geçişle açıklamak mümkün görünmüyor. Doğru hızda yanıtının da küçülmesi bu okumayı destekliyor.
 
@@ -48,7 +48,7 @@ Artışın nedenini ise elimizdeki veriler göstermiyor. Anket soruları iki öl
 
 Yaş kırılımında ise rapor, dört yaş grubunun yapay zekânın fazla hızlı ilerlediği düşüncesinde birbirine yakın olduğunu yazıyor. Grup yüzdeleri verilmediği için farkın büyüklüğünü karşılaştıramıyoruz. Yine de hız kaygısının belirli bir kuşağa özgü olmadığı, yayıncının bu cümlesinden anlaşılıyor.
 
-## Kontrol duygusu zayıf, ama eskisi kadar değil
+## Kontrol Duygusu Zayıf, Ama Eskisi Kadar Değil
 
 İkinci soru kişinin kendisine dönüyor: yapay zekânın hayatında kullanılıp kullanılmayacağı üzerinde ne kadar kontrolü olduğunu düşündüğünü soruyor. Yanıt seçenekleri, çok fazla kontrolden hiç kontrol olmamasına kadar uzanıyor. Ekim 2026'da katılımcıların %31'i bir miktar kontrolü olduğunu söyledi; %36 çok az, %15 ise hiç dedi.
 
@@ -66,7 +66,7 @@ Bu düzelmeye rağmen Ekim 2026'da bile yetişkinlerin yaklaşık yarısı söz 
 ![Sütun grafik: Kontrolü yok ya da çok az diyenler azaldı: Hiç ya da çok az: Ağu 2024: %59, Haz 2025: %57, Eki 2026: %51.](/grafik/amerikalilar-yapay-zekayi-fazla-hizli-buluyor/graf-4.svg)
 *Hiç ya da çok az kontrolü olduğunu söyleyen ABD'li yetişkinlerin yüzdesi. Kaynak: Pew Research Center.*
 
-## Daha fazla kontrol isteği yüksek kaldı
+## Daha Fazla Kontrol İsteği Yüksek Kaldı
 
 Kontrol hissi ile kontrol isteği aynı şey değil, anket de bu ikisini ayrı soruyor. Üçüncü soruda katılımcılar, mevcut kontrol düzeyini rahat karşılama, daha fazlasını isteme ve emin olmama seçeneklerinden birini işaretliyor. Ekim 2026'da daha fazla kontrol isteyenler %60, mevcut düzeyi rahat karşılayanlar %23, emin olmayanlar %17.
 
@@ -79,7 +79,7 @@ Rahat olanların payındaki artış, kontrol duygusundaki toparlanmayla birlikte
 ![Çizgi grafik: Daha fazla kontrol isteyenler rahat olanlardan hep kalabalık: Daha fazla kontrol: Ağu 2024: %55, Haz 2025: %61, Eki 2026: %60; Düzeyden rahat: Ağu 2024: %19, Haz 2025: %17, Eki 2026: %23.](/grafik/amerikalilar-yapay-zekayi-fazla-hizli-buluyor/graf-5.svg)
 *Yapay zekânın kendi hayatındaki kullanımında kontrol isteği, ABD'li yetişkinlerin yüzdesi. Kaynak: Pew Research Center.*
 
-## İki soru yan yana ne söylüyor
+## İki Soru Yan Yana Ne Söylüyor
 
 Hız ve kontrol yanıtları aynı yöne akmıyor. Hızdan yakınanların payı Şubat 2026'dan Ekim 2026'ya büyürken, kontrolsüzlük hissi daha uzun bir aralıkta geriledi. Ölçüm tarihleri de örtüşmüyor: hız sorusu bu karşılaştırmada iki dalgaya, kontrol soruları ise üç ayrı dalgaya dayanıyor. Bu yüzden ikisini tek bir eğri gibi okumak yanıltıcı olur.
 
@@ -89,7 +89,7 @@ Sorulan şey de sınırlı. Kontrol soruları, yapay zekânın kişinin hayatın
 
 Fazla hızlı yanıtıyla neyin kastedildiği de açık uçlu kalıyor. Bir katılımcı yeni ürünlerin çıkış temposunu, bir başkası işyerindeki değişimi, bir üçüncüsü kuralların yetişememesini düşünmüş olabilir. Anket bu ayrımı sormadığı için %72'lik pay, tek bir şikâyetin değil, farklı kaygıları aynı kutuya koyan bir yanıtın büyüklüğü olarak okunmalı.
 
-## Ölçümün göstermedikleri
+## Ölçümün Göstermedikleri
 
 Sonuçlar bir örneklem anketinden geliyor. Ekim 2026 dalgasında 5.273 panelist yanıt verdi; dalga düzeyinde yanıt oranı %88. Panele alım ve sonradan ayrılmalar da hesaba katıldığında ise kümülatif yanıt oranı %3'e iniyor ve iki oran arasındaki bu mesafe ölçümün sınırlarından biri.
 
@@ -97,7 +97,7 @@ ABD'li yetişkinlerin tamamı için verilen hata payı, Ekim 2026 ölçümünde 
 
 Yayıncı ayrıca soru ifadesinin ve anketi yürütmenin pratik güçlüklerinin sonuçlara hata ya da yanlılık katabileceğini not ediyor. Bulgular ABD'li yetişkinlere ilişkin; başka ülkelerde insanların ne düşündüğü hakkında bir şey söylemiyor. Anket görüşleri ölçüyor, bu görüşlerin davranışa dönüşüp dönüşmediğini ise ölçmüyor. Daha fazla kontrol istediğini söyleyen birinin bir aracı kullanmayı bırakıp bırakmadığı ya da bir ayarı değiştirip değiştirmediği bu rakamlarda yer almıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Kaynağımız Pew Research Center'ın Aralık 2026 tarihli *Americans’ Views of AI Turned More Negative in 2026* raporu. Rapordaki basılı numaralarıyla s. 9 (yaş kırılımı), s. 10 (kontrol duygusu), s. 15 (yöntem), s. 22 (hata payı), s. 23 (kontrol sorularının sonuç tablosu) ve s. 24 (hız sorusunun sonuç tablosu) okundu; yayıncının çekince notu da hata payı tablosunun çevresinden alındı. Yayıncıya göre anket, ABD'li yetişkinlerden oluşan bir panelle yürütüldü ve Ekim 2026 dalgasında yukarıda verilen sayıda kişi yanıt verdi. Puan farkları ile Haziran 2025'in hiç ya da çok az toplamı ve Ağustos 2024'ün çok ya da epey toplamı, tablodaki yuvarlanmış yüzdelerden yaptığımız hesaplardır. Sonuçlar görüşleri gösterir; neden açıklamaz, kişilerin tek tek nasıl değiştiğini ve iki soruya verilen yanıtların aynı kişilerde ne ölçüde örtüştüğünü göstermez.
 

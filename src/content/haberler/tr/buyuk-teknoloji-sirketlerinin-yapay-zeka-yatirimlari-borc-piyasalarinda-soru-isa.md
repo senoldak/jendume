@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük teknoloji şirketlerinin yapay zekâ yatırımları borç piyasalarında soru işaretleri yaratıyor"
+title: "Büyük Teknoloji Şirketlerinin Yapay Zekâ Yatırımları Borç Piyasalarında Soru İşaretleri Yaratıyor"
 description: "Teknoloji devlerinin yapay zekâ altyapısına yönelik devasa harcamaları, yatırımcıların borç piyasalarında daha seçici davranmasına ve getirileri sorgulamasına neden oluyor."
 category: ekonomi
 date: 2026-11-25T07:50:51.398Z

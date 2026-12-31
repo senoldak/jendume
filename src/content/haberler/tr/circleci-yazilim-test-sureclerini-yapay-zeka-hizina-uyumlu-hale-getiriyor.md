@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CircleCI yazılım test süreçlerini yapay zekâ hızına uyumlu hale getiriyor"
+title: "CircleCI Yazılım Test Süreçlerini Yapay Zekâ Hızına Uyumlu Hale Getiriyor"
 description: "Yapay zekâ destekli kod üretiminin yarattığı test yükünü azaltmak için geliştirilen yeni özellikler, yazılım geliştirme süreçlerini hızlandırıyor."
 category: teknoloji
 date: 2026-12-04T13:51:00.051Z

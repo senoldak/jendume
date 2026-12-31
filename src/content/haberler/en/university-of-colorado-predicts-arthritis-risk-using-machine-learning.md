@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "University of Colorado predicts arthritis risk using machine learning"
+title: "University of Colorado Predicts Arthritis Risk Using Machine Learning"
 description: "Researchers at the University of Colorado Anschutz are developing artificial intelligence methods to detect rheumatoid arthritis years before clinical symptoms appear."
 category: bilim
 date: 2026-12-15T13:51:00.045Z

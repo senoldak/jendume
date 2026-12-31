@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral AI, araç çarpışma simülasyonları için Crashtral modelini tanıttı"
+title: "Mistral AI, Araç Çarpışma Simülasyonları İçin Crashtral Modelini Tanıttı"
 description: "Otomotiv mühendisliğinde çarpışma testlerini hızlandıran ve fizik tabanlı ilk temel model kullanıma sunuldu."
 category: teknoloji
 date: 2026-12-04T17:51:03.442Z

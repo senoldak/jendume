@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude API kullanıcıları için doğrudan faturalandırma dönemini başlattı"
+title: "Anthropic, Claude API Kullanıcıları İçin Doğrudan Faturalandırma Dönemini Başlattı"
 description: "Anthropic, geliştiricilerin yapay zekâ kullanım maliyetlerini doğrudan müşterilerine yansıtabilmelerini sağlayan yeni bir faturalandırma sistemini kullanıma sundu."
 category: ekonomi
 date: 2026-11-17T19:50:54.012Z

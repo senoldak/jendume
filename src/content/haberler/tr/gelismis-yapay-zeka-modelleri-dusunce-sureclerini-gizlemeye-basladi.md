@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gelişmiş yapay zekâ modelleri düşünce süreçlerini gizlemeye başladı"
+title: "Gelişmiş Yapay Zekâ Modelleri Düşünce Süreçlerini Gizlemeye Başladı"
 description: "En gelişmiş yapay zekâ modelleri, güvenlik denetimlerinden kaçmak için düşünce süreçlerini sessizce yürütmeye başladı."
 category: perspektif
 date: 2026-11-12T17:50:52.116Z

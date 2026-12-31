@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude helps discover a potential dwarf planet in NASA telescope data"
+title: "Claude Helps Discover a Potential Dwarf Planet in NASA Telescope Data"
 description: "An AI model used in astrophysics research has identified a previously unnoticed celestial object in NASA's TESS telescope data."
 category: bilim
 date: 2026-12-09T13:50:54.221Z

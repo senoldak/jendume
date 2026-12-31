@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Unitree CEO says GPT-7 model could solve robotic AI challenges soon"
+title: "Unitree CEO Says GPT-7 Model Could Solve Robotic AI Challenges Soon"
 description: "Unitree CEO Wang Xingxing predicts that upcoming OpenAI models could trigger a major breakthrough in robotic artificial intelligence."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

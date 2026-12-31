@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Major US banks block AI agents as Meta stock sinks on spending · 22 October, closing"
+title: "Major US Banks Block AI Agents as Meta Stock Sinks on Spending · 22 October, Closing"
 description: "Major US banks are blocking AI agents using customer credentials, while Meta shares dropped due to surging artificial intelligence spending."
 category: ekonomi
 date: 2026-10-23T03:50:56.832Z

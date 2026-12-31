@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI Dots ve Meta Muse gibi asistanlar gün boyunca test edildi"
+title: "OpenAI Dots ve Meta Muse Gibi Asistanlar Gün Boyunca Test Edildi"
 description: "Altı farklı yapay zekâ ajanı, tarayıcı kontrolü ve görev takibi gibi yetenekler için test sürecinden geçirildi."
 category: yapay-zeka
 date: 2026-10-27T09:50:59.615Z

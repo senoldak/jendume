@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PJM Interconnection veri merkezlerine elektrik kesintisi uyarısı yaptı"
+title: "PJM Interconnection Veri Merkezlerine Elektrik Kesintisi Uyarısı Yaptı"
 description: "ABD'nin en büyük elektrik şebekesi işletmecisi PJM Interconnection, yapay zekâ veri merkezlerinin enerji talebi nedeniyle 2027 yazında kesintiler yaşanabileceğini duyurdu."
 category: ekonomi
 date: 2026-12-20T13:50:56.692Z

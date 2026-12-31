@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber güvenlik ekipleri yapay zekâ ile iş tanımlarını yeniden şekillendiriyor"
+title: "Siber Güvenlik Ekipleri Yapay Zekâ ile İş Tanımlarını Yeniden Şekillendiriyor"
 description: "Yapay zekâ siber güvenlik sektöründe işten çıkarmalardan ziyade, mevcut rollerin dönüşümüne ve yeni denetim süreçlerine odaklanıyor."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

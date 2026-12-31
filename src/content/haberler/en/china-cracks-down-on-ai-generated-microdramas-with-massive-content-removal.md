@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China cracks down on AI-generated microdramas with massive content removal"
+title: "China Cracks Down on AI-Generated Microdramas with Massive Content Removal"
 description: "China has launched a significant crackdown on AI-generated short-form videos, removing hundreds of thousands of pieces of content."
 category: dunya
 date: 2026-12-06T17:50:54.522Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AutoArk modeli iPhone üzerinde düşük bellek tüketimiyle çalıştırıldı"
+title: "AutoArk Modeli iPhone Üzerinde Düşük Bellek Tüketimiyle Çalıştırıldı"
 description: "Şanghay'da düzenlenen yapay zekâ mühendisliği buluşmasında, büyük modellerin mobil cihazlardaki performansı ve yerel ekosistemin pratik yaklaşımı sergilendi."
 category: teknoloji
 date: 2026-11-18T09:50:52.538Z

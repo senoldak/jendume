@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cohere completes AISLE acquisition to launch Cohere Cyber"
+title: "Cohere Completes AISLE Acquisition to Launch Cohere Cyber"
 description: "Canadian artificial intelligence company Cohere has completed the acquisition of Prague-based AISLE, establishing Cohere Cyber."
 category: ekonomi
 date: 2026-11-11T07:50:52.763Z

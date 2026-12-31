@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Earthborne Rangers benchmarks show AI models achieving human-like learning capabilities"
+title: "Earthborne Rangers Benchmarks Show AI Models Achieving Human-like Learning Capabilities"
 description: "AI models are increasingly demonstrating the ability to learn from practice. Gemini 4 Carbon has reached 80% of the median human learning gain, marking a significant milestone."
 category: yapay-zeka
 date: 2026-12-07T21:50:59.741Z

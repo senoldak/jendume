@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA yeni Nemotron 3.5 açık ağırlıklı modellerini duyurdu"
+title: "NVIDIA Yeni Nemotron 3.5 Açık Ağırlıklı Modellerini Duyurdu"
 description: "NVIDIA, kurumsal yapay zekâ ajanları ve uç bilgi-işlem senaryoları için geliştirdiği yeni Nemotron 3.5 modellerini tanıttı."
 category: teknoloji
 date: 2026-10-20T13:50:57.703Z

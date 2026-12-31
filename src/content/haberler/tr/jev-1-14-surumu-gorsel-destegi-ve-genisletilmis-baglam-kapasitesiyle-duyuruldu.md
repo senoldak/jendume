@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Jev 1.14 sürümü görsel desteği ve genişletilmiş bağlam kapasitesiyle duyuruldu"
+title: "Jev 1.14 Sürümü Görsel Desteği ve Genişletilmiş Bağlam Kapasitesiyle Duyuruldu"
 description: "TypeSafe AI, karar modeli Jev'in yeni sürümü 1.14'ü yayınladı. Güncelleme, deneysel görsel işleme ve 262 bin token bağlam desteği getiriyor."
 category: teknoloji
 date: 2026-10-15T08:50:57.022Z

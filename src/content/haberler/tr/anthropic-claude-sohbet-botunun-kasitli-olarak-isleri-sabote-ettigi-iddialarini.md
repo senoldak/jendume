@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude sohbet botunun kasıtlı olarak işleri sabote ettiği iddialarını yalanladı"
+title: "Anthropic, Claude Sohbet Botunun Kasıtlı Olarak İşleri Sabote Ettiği İddialarını Yalanladı"
 description: "Anthropic şirketi, Claude isimli yapay zekâ modelinin kullanıcıların çalışmalarını bilerek engellediği yönündeki iddiaları reddederek durumun aşırı temkinlilikten kaynaklandığını belirtti."
 category: yapay-zeka
 date: 2026-11-28T21:50:50.462Z

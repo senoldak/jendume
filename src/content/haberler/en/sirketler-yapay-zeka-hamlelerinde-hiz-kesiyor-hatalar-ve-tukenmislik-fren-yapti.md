@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Firms step back from hasty automation as integration challenges mount"
+title: "Firms Step Back from Hasty Automation as Integration Challenges Mount"
 description: "Global employers are hitting the brakes on rapid technological rollouts as surging operational errors, security risks, and poor output quality drain organizational resources."
 category: ekonomi
 date: 2026-10-13T18:52:55.320Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AMD hisseleri Çin'e yönelik ihracat kısıtlamaları iddialarıyla değer kaybetti"
+title: "AMD Hisseleri Çin'e Yönelik İhracat Kısıtlamaları İddialarıyla Değer Kaybetti"
 description: "Bir yatırım firmasının yayımladığı rapor, çip üreticisinin Çin'deki operasyonlarında ihracat kurallarını ihlal ettiğini öne sürdü."
 category: ekonomi
 date: 2026-11-20T03:50:53.631Z

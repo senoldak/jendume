@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Güneydoğu Asya'ya yapay zekâ sunucusu sevkiyatını durdurdu"
+title: "NVIDIA Güneydoğu Asya'ya Yapay Zekâ Sunucusu Sevkiyatını Durdurdu"
 description: "NVIDIA, ABD'nin ihracat kurallarını sıkılaştırması ve yeni denetimler getirmesinin ardından Malezya, Singapur, Tayland ve Endonezya'ya yapay zekâ sunucusu sevkiyatlarını durdurdu."
 category: ekonomi
 date: 2026-11-26T19:50:52.846Z

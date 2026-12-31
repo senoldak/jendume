@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta and Nvidia shares drop amid artificial intelligence funding concerns"
+title: "Meta and Nvidia Shares Drop amid Artificial Intelligence Funding Concerns"
 description: "Concerns over funding massive artificial intelligence infrastructure and Meta's cash flow disclosure shook market sentiment."
 category: ekonomi
 date: 2026-10-24T17:51:00.859Z

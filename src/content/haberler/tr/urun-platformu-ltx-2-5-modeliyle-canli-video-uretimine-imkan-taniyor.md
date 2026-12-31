@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "uRun platformu LTX-2.5 modeliyle canlı video üretimine imkân tanıyor"
+title: "uRun Platformu LTX-2.5 Modeliyle Canlı Video Üretimine İmkân Tanıyor"
 description: "San Francisco merkezli uRun, LTX-2.5 video modelini platformuna ekleyerek kullanıcıların video akışı sırasında yönlendirme yapmasına olanak sağlıyor."
 category: teknoloji
 date: 2026-12-15T19:50:54.813Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sohbet ajanları iletişimde insanlar gibi ortak kısaltmalar geliştiremiyor"
+title: "Sohbet Ajanları İletişimde İnsanlar Gibi Ortak Kısaltmalar Geliştiremiyor"
 description: "İnsanlar etkileşim sırasında zamanla daha verimli bir dil geliştirirken, yapay zekâ modelleri aynı iletişimsel uyumu sergilemekte zorlanıyor."
 category: bilim
 date: 2026-12-18T15:50:54.679Z

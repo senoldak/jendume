@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "International talks on regulating autonomous weapons collapse in Geneva"
+title: "International Talks on Regulating Autonomous Weapons Collapse in Geneva"
 description: "Efforts to establish a legally binding international treaty to control autonomous weapons have failed at a UN conference in Geneva."
 category: dunya
 date: 2026-11-21T13:50:50.702Z

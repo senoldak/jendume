@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SafeWorld ve Nvidia yapay zekâ destekli robotlar için güvenlik standardı başlattı"
+title: "SafeWorld ve Nvidia Yapay Zekâ Destekli Robotlar İçin Güvenlik Standardı Başlattı"
 description: "SafeWorld ve Nvidia, robotların insanlarla güvenli bir şekilde çalışabilmesi için sanal ortamda test edilebileceği yeni bir güvenlik standardı geliştirdi."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

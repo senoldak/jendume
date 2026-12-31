@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta launches Muse, an autonomous AI assistant for daily tasks"
+title: "Meta Launches Muse, an Autonomous AI Assistant for Daily Tasks"
 description: "Meta has rolled out Muse, an AI assistant capable of autonomously handling shopping, bookings, and negotiations in several countries."
 category: yapay-zeka
 date: 2026-11-26T11:50:50.466Z

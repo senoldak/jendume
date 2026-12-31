@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia donates $250 million to UK for AI safety research"
+title: "Nvidia Donates $250 Million to UK for AI Safety Research"
 description: "The world's most valuable company, Nvidia, is pledging $250 million worth of computing power over five years to support artificial intelligence safety research in the UK."
 category: dunya
 date: 2026-10-14T10:51:03.326Z

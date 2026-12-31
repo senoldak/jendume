@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI warns employees against honey trap intelligence tactics and espionage risks"
+title: "OpenAI Warns Employees Against Honey Trap Intelligence Tactics and Espionage Risks"
 description: "OpenAI has warned its staff against foreign intelligence gathering tactics, including romantic approaches and honey traps, to protect technological secrets."
 category: perspektif
 date: 2026-10-17T11:50:53.524Z

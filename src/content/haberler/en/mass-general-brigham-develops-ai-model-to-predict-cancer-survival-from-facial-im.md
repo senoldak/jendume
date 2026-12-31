@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mass General Brigham develops AI model to predict cancer survival from facial images"
+title: "Mass General Brigham Develops AI Model to Predict Cancer Survival from Facial Images"
 description: "Researchers at Mass General Brigham have developed AI models trained on millions of facial images to assess biological age and predict cancer patient survival."
 category: bilim
 date: 2026-10-23T07:51:01.084Z

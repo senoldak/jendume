@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Unitree H2-X insansı robotu güç gösterisiyle tanıtıldı"
+title: "Unitree H2-X İnsansı Robotu Güç Gösterisiyle Tanıtıldı"
 description: "Unitree firmasının yeni insansı robotu H2-X, otomobil kaldırabilen gücü ve kung-fu hareketleriyle dikkat çekerken, teknik detayları henüz netleşmedi."
 category: teknoloji
 date: 2026-10-26T11:50:59.153Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alex Stamos yapay zekâ ajanlarına finansal şifreleri vermenin tehlikelerine dikkat çekti"
+title: "Alex Stamos Yapay Zekâ Ajanlarına Finansal Şifreleri Vermenin Tehlikelerine Dikkat Çekti"
 description: "Meta'nın eski güvenlik şefi Alex Stamos, kullanıcıların yapay zekâ ajanlarına finansal hesap şifrelerini vermesini tamamen çılgınlık olarak nitelendirdi."
 category: perspektif
 date: 2026-11-04T11:50:50.153Z

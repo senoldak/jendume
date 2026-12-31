@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude expands Microsoft 365 integration for business users"
+title: "Claude Expands Microsoft 365 Integration for Business Users"
 description: "Anthropic is enabling Claude's Microsoft 365 write tools, such as email and calendar management, for Team and Enterprise customers by default."
 category: yapay-zeka
 date: 2026-12-09T19:51:04.273Z

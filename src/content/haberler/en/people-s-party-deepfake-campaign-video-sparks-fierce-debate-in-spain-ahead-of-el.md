@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "People’s party deepfake campaign video sparks fierce debate in Spain ahead of elections"
+title: "People’s Party Deepfake Campaign Video Sparks Fierce Debate in Spain Ahead of Elections"
 description: "An opposition party's AI-generated political ad featuring deepfakes of high-profile figures has triggered a major backlash and ignited ethical debates in Spain."
 category: perspektif
 date: 2026-10-23T17:51:01.150Z

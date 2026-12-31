@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mass General Brigham, yüz fotoğraflarından kanser sağkalımını tahmin eden yapay zekâ modeli geliştirdi"
+title: "Mass General Brigham, Yüz Fotoğraflarından Kanser Sağkalımını Tahmin Eden Yapay Zekâ Modeli Geliştirdi"
 description: "Mass General Brigham araştırmacıları, kanser hastalarının sağkalım süresini ve biyolojik yaşını yüz fotoğraflarından tahmin eden yapay zekâ modelleri geliştirdi."
 category: bilim
 date: 2026-10-23T07:51:01.084Z

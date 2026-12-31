@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "International Monetary Fund warns that artificial intelligence bubble could impact global economy"
+title: "International Monetary Fund Warns That Artificial Intelligence Bubble Could Impact Global Economy"
 description: "The International Monetary Fund warned in its latest financial stability report that soaring artificial intelligence investments and elusive profits could trigger a massive market correction."
 category: ekonomi
 date: 2026-10-19T19:50:59.833Z

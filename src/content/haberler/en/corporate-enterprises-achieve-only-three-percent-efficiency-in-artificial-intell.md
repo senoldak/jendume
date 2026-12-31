@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Corporate enterprises achieve only three percent efficiency in artificial intelligence"
+title: "Corporate Enterprises Achieve Only Three Percent Efficiency in Artificial Intelligence"
 description: "Research data reveals that only a tiny fraction of enterprise companies have achieved their targeted efficiency and cost-saving results from technology investments."
 category: ekonomi
 date: 2026-10-27T17:51:02.057Z

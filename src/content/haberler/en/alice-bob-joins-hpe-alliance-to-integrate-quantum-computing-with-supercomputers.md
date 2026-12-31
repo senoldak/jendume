@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alice & Bob joins HPE alliance to integrate quantum computing with supercomputers"
+title: "Alice & Bob Joins HPE Alliance to Integrate Quantum Computing with Supercomputers"
 description: "Quantum startup Alice & Bob has joined HPE's Quantum Scaling Alliance to integrate its error-resistant cat qubits with supercomputing and AI infrastructure."
 category: teknoloji
 date: 2026-12-03T09:50:56.018Z

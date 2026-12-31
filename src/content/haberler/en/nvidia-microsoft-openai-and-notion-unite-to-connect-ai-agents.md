@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia, Microsoft, OpenAI, and Notion unite to connect AI agents"
+title: "Nvidia, Microsoft, OpenAI, and Notion Unite to Connect AI Agents"
 description: "Tech leaders are launching a new initiative to enable AI agents across different platforms to communicate and share data."
 category: teknoloji
 date: 2026-12-08T07:50:53.510Z

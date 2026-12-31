@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Signals Corps reveals indirect prompt injection threats in web headers"
+title: "Signals Corps Reveals Indirect Prompt Injection Threats in Web Headers"
 description: "An analysis of 217 million HTTP page responses by Signals Corps revealed that several websites are using HTTP headers to attempt indirect prompt injection attacks on artificial intelligence agents."
 category: perspektif
 date: 2026-10-16T14:50:56.066Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Humyn Labs raises $47 million to fuel robotics training data"
+title: "Humyn Labs Raises $47 Million to Fuel Robotics Training Data"
 description: "The India-based startup has secured $47 million in Series A funding to collect the real-world data necessary for training robots."
 category: ekonomi
 date: 2026-11-18T11:50:50.424Z

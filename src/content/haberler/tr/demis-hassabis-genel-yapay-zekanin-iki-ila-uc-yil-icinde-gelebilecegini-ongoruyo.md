@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Demis Hassabis genel yapay zekânın iki ila üç yıl içinde gelebileceğini öngörüyor"
+title: "Demis Hassabis Genel Yapay Zekânın İki İla Üç Yıl İçinde Gelebileceğini Öngörüyor"
 description: "Google DeepMind kurucu ortağı Demis Hassabis, yapay genel zekânın iki ila üç yıl içinde gelebileceğini ve 2028 yılına kadar insan seviyesinde yapay zekânın mümkün olabileceğini belirtti."
 category: perspektif
 date: 2026-10-22T15:51:01.964Z

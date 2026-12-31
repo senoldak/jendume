@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta's automated content moderation faces legal challenge in India"
+title: "Meta's Automated Content Moderation Faces Legal Challenge in India"
 description: "India's main opposition party has sued Meta over its AI-driven automated content removal system, alleging it suppresses political expression."
 category: dunya
 date: 2026-11-26T11:50:50.466Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Baidu releases ERNIE 5.5 Flash Base, a 280-billion parameter MoE model"
+title: "Baidu Releases ERNIE 5.5 Flash Base, a 280-Billion Parameter MoE Model"
 description: "Baidu has launched ERNIE 5.5 Flash Base, a sparse Mixture-of-Experts language model featuring 280 billion total parameters and 14 billion active parameters per token."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

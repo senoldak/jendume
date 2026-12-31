@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GridCraft and open-source tools disrupt the software market"
+title: "GridCraft and Open-Source Tools Disrupt the Software Market"
 description: "Free and open-source alternatives to Adobe and Microsoft Office applications have been developed using autonomous AI agents."
 category: teknoloji
 date: 2026-10-18T09:50:55.409Z

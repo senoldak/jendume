@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPT-Ada helps physicists solve complex theoretical problems"
+title: "GPT-Ada Helps Physicists Solve Complex Theoretical Problems"
 description: "Physicists are using GPT-Ada to advance research on cosmic expansion and fundamental particle simulations, overcoming long-standing theoretical hurdles."
 category: bilim
 date: 2026-12-21T15:51:01.417Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elon Musk’ın kredi kartı bilgilerini paylaşmasıyla yapay zekâ asistanı Grok'un güvenlik açıkları tartışma yarattı"
+title: "Elon Musk’ın Kredi Kartı Bilgilerini Paylaşmasıyla Yapay Zekâ Asistanı Grok'un Güvenlik Açıkları Tartışma Yarattı"
 description: "Elon Musk, xAI'ın geliştirdiği Grok isimli yapay zekâ asistanının kredi kartı yönetme yeteneğini göstermek isterken kişisel bilgilerini açıkta bıraktı ve sosyal medyada olay oldu."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

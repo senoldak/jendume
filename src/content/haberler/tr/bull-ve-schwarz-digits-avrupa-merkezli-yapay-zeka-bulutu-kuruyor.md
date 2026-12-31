@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bull ve Schwarz Digits Avrupa merkezli yapay zekâ bulutu kuruyor"
+title: "Bull ve Schwarz Digits Avrupa Merkezli Yapay Zekâ Bulutu Kuruyor"
 description: "Fransız teknoloji şirketi Bull ve Lidl'ın çatı kuruluşu Schwarz Group'un bilişim kolu, Avrupa'nın veri egemenliğini korumayı amaçlayan yeni bir yapay zekâ altyapısı için ortaklık kurdu."
 category: teknoloji
 date: 2026-11-03T15:50:53.072Z

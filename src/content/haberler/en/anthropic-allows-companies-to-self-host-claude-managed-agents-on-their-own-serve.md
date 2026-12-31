@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic allows companies to self-host Claude Managed Agents on their own servers"
+title: "Anthropic Allows Companies to Self-Host Claude Managed Agents on Their Own Servers"
 description: "Anthropic now enables enterprise customers to run AI agents within their own cloud infrastructure, enhancing data control."
 category: yapay-zeka
 date: 2026-11-12T19:50:51.471Z

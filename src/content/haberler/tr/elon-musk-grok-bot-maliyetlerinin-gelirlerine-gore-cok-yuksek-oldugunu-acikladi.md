@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elon Musk Grok Bot maliyetlerinin gelirlerine göre çok yüksek olduğunu açıkladı"
+title: "Elon Musk Grok Bot Maliyetlerinin Gelirlerine Göre Çok Yüksek Olduğunu Açıkladı"
 description: "Elon Musk, SpaceX tarafından sunulan Grok Bot maliyetlerinin sürdürülemez düzeyde yüksek olduğunu ve kullanıcı kullanım haklarının erken tükenmesine yol açtığını belirtti."
 category: teknoloji
 date: 2026-11-02T15:51:02.238Z

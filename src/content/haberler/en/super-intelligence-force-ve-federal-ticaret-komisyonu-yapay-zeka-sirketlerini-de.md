@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Super Intelligence Force and Federal Trade Commission launch investigations into AI labs"
+title: "Super Intelligence Force and Federal Trade Commission Launch Investigations into AI Labs"
 description: "The US administration warned AI labs over safety risks and security breaches, while the Federal Trade Commission subpoenaed OpenAI and Anthropic."
 category: dunya
 date: 2026-10-16T22:50:54.432Z

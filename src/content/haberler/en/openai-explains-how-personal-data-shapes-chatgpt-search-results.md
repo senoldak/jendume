@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI explains how personal data shapes ChatGPT search results"
+title: "OpenAI Explains How Personal Data Shapes ChatGPT Search Results"
 description: "OpenAI outlines how relevance, freshness, search intent, and user memory determine how ChatGPT finds and ranks web results."
 category: teknoloji
 date: 2026-12-25T15:50:53.429Z

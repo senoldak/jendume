@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "IEEE ethical standards, Amazon autonomous commerce and Meta privacy issues · 20 November, opening"
+title: "IEEE Ethical Standards, Amazon Autonomous Commerce and Meta Privacy Issues · 20 November, Opening"
 description: "As the AI world celebrates a decade of ethical design principles, autonomous agents are gaining commercial capabilities while facing deepening data privacy concerns."
 category: perspektif
 date: 2026-11-20T09:50:53.760Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic life sciences job postings grow · 11 December, closing"
+title: "Anthropic Life Sciences Job Postings Grow · 11 December, Closing"
 description: "Anthropic expanded its open roles across life sciences, healthcare, and biosecurity, showing workforce growth in specialized research fields."
 category: ekonomi
 date: 2026-12-12T03:50:49.706Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Foundation Future Industries unveils its new humanoid robot Phantom MKII"
+title: "Foundation Future Industries Unveils Its New Humanoid Robot Phantom MKII"
 description: "An Eric Trump-backed startup has introduced a weather-resistant humanoid robot powered by a new artificial intelligence system designed for heavy industry and defense."
 category: teknoloji
 date: 2026-11-18T19:50:53.615Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "xAI data center pollution lawsuit allowed to move forward"
+title: "xAI Data Center Pollution Lawsuit Allowed to Move Forward"
 description: "A federal judge denied a motion by xAI to dismiss a lawsuit accusing the company of operating gas turbines at its Colossus data center without required permits."
 category: teknoloji
 date: 2026-10-31T21:51:58.385Z

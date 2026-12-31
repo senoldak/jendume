@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yeni temel dil modeli MAI-Base-2 ile verimlilik çıtasını yükseltiyor"
+title: "Microsoft Yeni Temel Dil Modeli MAI-Base-2 ile Verimlilik Çıtasını Yükseltiyor"
 description: "Microsoft, iki trilyon parametreye sahip yeni temel yapay zekâ modeli MAI-Base-2'yi tanıttı. Model, rakiplerine kıyasla donanım verimliliğinde on iki kata kadar artış sunuyor."
 category: teknoloji
 date: 2026-10-17T03:50:54.401Z

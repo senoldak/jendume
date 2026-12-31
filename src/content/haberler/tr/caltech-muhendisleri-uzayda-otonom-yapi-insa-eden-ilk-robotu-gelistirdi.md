@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Caltech mühendisleri uzayda otonom yapı inşa eden ilk robotu geliştirdi"
+title: "Caltech Mühendisleri Uzayda Otonom Yapı İnşa Eden İlk Robotu Geliştirdi"
 description: "Caltech mühendislerinin DARPA desteğiyle geliştirdiği ASTRA adlı robot, astronotlara ihtiyaç duymadan yörüngede parça birleştirerek bir ilke imza attı."
 category: bilim
 date: 2026-11-11T13:50:51.103Z

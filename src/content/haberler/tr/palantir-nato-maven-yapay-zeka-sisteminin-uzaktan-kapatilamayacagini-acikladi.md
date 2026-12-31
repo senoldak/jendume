@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Palantir, NATO Maven yapay zekâ sisteminin uzaktan kapatılamayacağını açıkladı"
+title: "Palantir, NATO Maven Yapay Zekâ Sisteminin Uzaktan Kapatılamayacağını Açıkladı"
 description: "Palantir yöneticisi Louis Mosley, şirketin ve ABD hükümetinin NATO'nun kullandığı Maven yapay zekâ sistemini uzaktan kapatamayacağını ve sistemin kapatma düğmesi barındırmadığını belirtti."
 category: dunya
 date: 2026-10-22T07:51:00.585Z

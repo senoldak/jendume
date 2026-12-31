@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Artex tabanlı siber saldırılar küresel çapta yayılıyor"
+title: "Artex Tabanlı Siber Saldırılar Küresel Çapta Yayılıyor"
 description: "Açık kaynaklı siber güvenlik test çerçevesi Artex, dünya genelinde şirketleri ve devlet kurumlarını hedef alan yapay zekâ destekli saldırılarda kullanılmaya başlandı."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

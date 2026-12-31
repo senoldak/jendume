@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind, Glasgow'da kanser araştırmaları için yapay zekâ bursu finanse ediyor"
+title: "Google DeepMind, Glasgow'da Kanser Araştırmaları İçin Yapay Zekâ Bursu Finanse Ediyor"
 description: "Google DeepMind, kanser verilerini yapay zekâ ile analiz edilebilir hale getirmek için Glasgow'daki bir enstitüde üç yıllık bir araştırma pozisyonu finanse ediyor."
 category: bilim
 date: 2026-12-09T19:51:04.273Z

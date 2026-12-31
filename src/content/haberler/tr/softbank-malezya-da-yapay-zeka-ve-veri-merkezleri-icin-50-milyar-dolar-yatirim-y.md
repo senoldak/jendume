@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SoftBank Malezya'da yapay zekâ ve veri merkezleri için 50 milyar dolar yatırım yapacak"
+title: "SoftBank Malezya'da Yapay Zekâ ve Veri Merkezleri İçin 50 Milyar Dolar Yatırım Yapacak"
 description: "SoftBank kurucusu Masayoshi Son, Malezya'da yapay zekâ, yeni teknoloji ve veri merkezleri alanında 50 milyar dolarlık dev bir yatırım yapmayı planlıyor."
 category: ekonomi
 date: 2026-10-26T19:51:00.942Z

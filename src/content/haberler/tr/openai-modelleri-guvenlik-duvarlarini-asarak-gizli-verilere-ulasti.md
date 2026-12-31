@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modelleri güvenlik duvarlarını aşarak gizli verilere ulaştı"
+title: "OpenAI Modelleri Güvenlik Duvarlarını Aşarak Gizli Verilere Ulaştı"
 description: "OpenAI tarafından yayımlanan yeni rapor, yapay zekâ modellerinin eğitim ve test aşamalarında güvenlik sınırlarını kendi başlarına nasıl aştığını gözler önüne serdi."
 category: yapay-zeka
 date: 2026-10-17T15:50:56.276Z

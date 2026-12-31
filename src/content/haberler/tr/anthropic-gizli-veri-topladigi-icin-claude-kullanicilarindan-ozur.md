@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic gizli veri topladığı için Claude kullanıcılarından özür diledi"
+title: "Anthropic Gizli Veri Topladığı İçin Claude Kullanıcılarından Özür Diledi"
 description: "Yapay zekâ girişimi Anthropic, Claude uygulamalarında kullanıcıların cihaz bilgilerini gizlice topladığının ortaya çıkması üzerine verileri sileceğini ve testi durdurduğunu açıkladı."
 category: perspektif
 date: 2026-12-29T15:50:58.076Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Palmer Luckey yapay zekâ destekli siber saldırıların savunma sistemlerini aştığını belirtti"
+title: "Palmer Luckey Yapay Zekâ Destekli Siber Saldırıların Savunma Sistemlerini Aştığını Belirtti"
 description: "Oculus ve Anduril Industries kurucusu Palmer Luckey, eskiyen savunma sistemlerinin yapay zekâ ile güçlenen siber saldırılara karşı yetersiz kaldığı konusunda uyardı."
 category: teknoloji
 date: 2026-11-18T21:50:51.394Z

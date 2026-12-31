@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kubernetes provides a secure foundation for AI agents"
+title: "Kubernetes Provides a Secure Foundation for AI Agents"
 description: "Broadcom has announced new open-source initiatives to ensure AI agents run securely and portably across different cloud environments."
 category: teknoloji
 date: 2026-11-11T17:50:49.675Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI sistem açıklarını tespit etmek için Hacktron ile iş birliği yapıyor"
+title: "OpenAI Sistem Açıklarını Tespit Etmek İçin Hacktron ile İş Birliği Yapıyor"
 description: "OpenAI, yapay zekâ modellerinin üçüncü taraf hizmetlerle olan bağlantılarını güçlendirmek ve güvenlik açıklarını belirlemek için Hacktron ile ortaklık kurdu."
 category: teknoloji
 date: 2026-11-06T19:50:51.853Z

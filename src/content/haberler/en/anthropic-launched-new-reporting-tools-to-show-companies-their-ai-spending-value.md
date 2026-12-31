@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launched new reporting tools to show companies their AI spending value"
+title: "Anthropic Launched New Reporting Tools to Show Companies Their AI Spending Value"
 description: "Anthropic released new reporting tools designed to give enterprise customers granular visibility into the value of their AI token spending."
 category: ekonomi
 date: 2026-10-28T19:51:35.120Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Samsung Galaxy Ring yapay zekâ destekli uyku apnesi tespiti için FDA onayı aldı"
+title: "Samsung Galaxy Ring Yapay Zekâ Destekli Uyku Apnesi Tespiti İçin FDA Onayı Aldı"
 description: "Samsung'un akıllı yüzüğü ve saati, uyku sırasında yaşanan nefes kesintilerini yapay zekâ ile takip ederek kullanıcıları uyku apnesi riskine karşı uyaracak."
 category: teknoloji
 date: 2026-11-03T15:50:53.072Z

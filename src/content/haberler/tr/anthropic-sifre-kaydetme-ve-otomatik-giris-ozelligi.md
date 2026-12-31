@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic'ten şifre kaydetme ve otomatik giriş özelliği"
+title: "Anthropic'ten Şifre Kaydetme ve Otomatik Giriş Özelliği"
 description: "Anthropic, Claude modeline kullanıcıların web sitesi şifrelerini kaydetme ve otomatik giriş yapma özelliği ekledi. Beta aşamasındaki yenilik Amerika Birleşik Devletleri'ndeki ücretli plan kullanıcılarına sunuluyor."
 category: teknoloji
 date: 2026-12-25T19:50:56.128Z

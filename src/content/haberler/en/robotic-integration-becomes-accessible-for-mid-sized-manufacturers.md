@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robotic integration becomes accessible for mid-sized manufacturers"
+title: "Robotic Integration Becomes Accessible for Mid-Sized Manufacturers"
 description: "Advanced robotic solutions are bringing precision manufacturing capabilities, once exclusive to large factories, to mid-sized businesses."
 category: teknoloji
 date: 2026-11-07T15:50:48.226Z

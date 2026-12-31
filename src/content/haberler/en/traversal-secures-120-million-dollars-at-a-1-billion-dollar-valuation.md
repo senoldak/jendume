@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Traversal secures 120 million dollars at a 1 billion dollar valuation"
+title: "Traversal Secures 120 Million Dollars at a 1 Billion Dollar Valuation"
 description: "Traversal, an AI-powered SRE startup, raised 120 million dollars in a Series B funding round."
 category: ekonomi
 date: 2026-11-04T05:50:51.859Z

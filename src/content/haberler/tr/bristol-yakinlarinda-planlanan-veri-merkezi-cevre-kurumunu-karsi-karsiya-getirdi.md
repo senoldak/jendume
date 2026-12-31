@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bristol yakınlarında planlanan veri merkezi çevre kurumunu karşı karşıya getirdi"
+title: "Bristol Yakınlarında Planlanan Veri Merkezi Çevre Kurumunu Karşı Karşıya Getirdi"
 description: "İngiltere'de planlanan 40MW kapasiteli bir yapay zekâ veri merkezi, koruma altındaki kuş türleri ve sel riski nedeniyle çevre kurumlarının itirazına yol açtı."
 category: teknoloji
 date: 2026-11-27T07:51:00.118Z

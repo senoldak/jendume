@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Cloud and Artificial Intelligence Competence Academy in Turkey"
+title: "Google Launches Cloud and Artificial Intelligence Competence Academy in Turkey"
 description: "Funded by a Google Cloud grant, the academy aims to issue over a thousand official certificates in its first year."
 category: teknoloji
 date: 2026-10-28T07:51:31.580Z

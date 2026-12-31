@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Shield AI to acquire radar maker Echodyne in $5.3B transaction"
+title: "Shield AI to Acquire Radar Maker Echodyne in $5.3B Transaction"
 description: "Defense tech firm Shield AI has agreed to buy radar maker Echodyne for $5.3 billion, raising $2.5 billion in funding at a $28.8 billion valuation."
 category: teknoloji
 date: 2026-11-05T17:50:52.539Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity, güçlü ve ekonomik modelleri birleştirerek verimliliği artırdı"
+title: "Perplexity, Güçlü ve Ekonomik Modelleri Birleştirerek Verimliliği Artırdı"
 description: "Perplexity, karmaşık görevlerde güçlü bir yapay zekâ modelinin alt görevleri daha düşük maliyetli bir modele devretmesinin, otomatik yönlendiricilerden daha iyi sonuç verdiğini ortaya koydu."
 category: yapay-zeka
 date: 2026-12-15T11:50:54.824Z

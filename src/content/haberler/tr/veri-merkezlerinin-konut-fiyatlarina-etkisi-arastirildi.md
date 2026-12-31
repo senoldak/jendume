@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Veri merkezlerinin konut fiyatlarına etkisi araştırıldı"
+title: "Veri Merkezlerinin Konut Fiyatlarına Etkisi Araştırıldı"
 description: "Yapay zekâ altyapısının yayılmasıyla birlikte veri merkezlerinin mahallelere etkisi merak ediliyor. Yapılan araştırmalar, yeni tesislerin ev değerlerini hemen düşürmediğini gösteriyor."
 category: ekonomi
 date: 2026-11-03T11:50:58.091Z

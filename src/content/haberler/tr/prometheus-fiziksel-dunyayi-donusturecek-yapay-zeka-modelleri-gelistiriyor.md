@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Prometheus fiziksel dünyayı dönüştürecek yapay zekâ modelleri geliştiriyor"
+title: "Prometheus Fiziksel Dünyayı Dönüştürecek Yapay Zekâ Modelleri Geliştiriyor"
 description: "Jeff Bezos'un kurucu ortağı olduğu Prometheus, metin tabanlı modellerin ötesine geçerek mühendislik ve üretim süreçlerini otomatikleştirmeyi hedefliyor."
 category: yapay-zeka
 date: 2026-11-18T21:50:51.394Z

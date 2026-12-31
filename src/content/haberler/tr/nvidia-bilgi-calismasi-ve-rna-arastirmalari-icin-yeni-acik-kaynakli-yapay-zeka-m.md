@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, bilgi çalışması ve RNA araştırmaları için yeni açık kaynaklı yapay zekâ modellerini tanıttı"
+title: "Nvidia, Bilgi Çalışması ve RNA Araştırmaları İçin Yeni Açık Kaynaklı Yapay Zekâ Modellerini Tanıttı"
 description: "Nvidia, Washington D.C.'deki GTC etkinliğinde bilgi çalışması, karar verme süreçleri ve RNA molekülü araştırmaları için optimize edilen yeni açık kaynaklı yapay zekâ modellerini duyurdu."
 category: teknoloji
 date: 2026-12-01T21:50:52.612Z

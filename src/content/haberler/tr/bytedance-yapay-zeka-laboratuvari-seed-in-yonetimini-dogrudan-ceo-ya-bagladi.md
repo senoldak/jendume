@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ByteDance, yapay zekâ laboratuvarı Seed'in yönetimini doğrudan CEO'ya bağladı"
+title: "ByteDance, Yapay Zekâ Laboratuvarı Seed'in Yönetimini Doğrudan CEO'ya Bağladı"
 description: "ByteDance, yapay zekâ modellerini geliştiren Seed laboratuvarını doğrudan CEO Liang Rubo'nun yönetimine alarak şirket içi yapısını kökten değiştiriyor. Bu hamle, şirketin küresel rakipleriyle arasındaki teknolojik farkı kapatma stratejisinin bir parçası."
 category: ekonomi
 date: 2026-12-09T21:50:49.330Z

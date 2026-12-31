@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere'de yargı sistemi yapay zekâ ile dönüşüm sürecinde"
+title: "İngiltere'de Yargı Sistemi Yapay Zekâ ile Dönüşüm Sürecinde"
 description: "İngiltere'nin kıdemli yargıçlarından Geoffrey Vos, yapay zekânın mahkemelerde ve hukuk davalarında kullanımının kaçınılmaz olduğunu belirtiyor."
 category: perspektif
 date: 2026-10-28T07:51:31.580Z

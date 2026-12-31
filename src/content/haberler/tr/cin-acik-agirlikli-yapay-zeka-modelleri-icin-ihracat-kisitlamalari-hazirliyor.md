@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin açık ağırlıklı yapay zekâ modelleri için ihracat kısıtlamaları hazırlıyor"
+title: "Çin Açık Ağırlıklı Yapay Zekâ Modelleri İçin İhracat Kısıtlamaları Hazırlıyor"
 description: "Çin ticaret ve bilim bakanlıkları, kritik yapay zekâ teknolojileri ve açık ağırlıklı modeller için yeni ihracat kontrol taslağı yayınladı."
 category: dunya
 date: 2026-10-16T18:50:55.872Z

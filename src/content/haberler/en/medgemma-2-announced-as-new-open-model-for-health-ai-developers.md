@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MedGemma 2 announced as new open model for health AI developers"
+title: "MedGemma 2 Announced as New Open Model for Health AI Developers"
 description: "Google Research has announced MedGemma 2, its most capable open model tailored for health AI developers."
 category: bilim
 date: 2026-12-03T17:50:53.622Z

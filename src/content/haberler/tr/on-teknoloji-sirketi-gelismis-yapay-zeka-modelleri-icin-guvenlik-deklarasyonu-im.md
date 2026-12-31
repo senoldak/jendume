@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "On teknoloji şirketi gelişmiş yapay zekâ modelleri için güvenlik deklarasyonu imzaladı"
+title: "On Teknoloji Şirketi Gelişmiş Yapay Zekâ Modelleri İçin Güvenlik Deklarasyonu İmzaladı"
 description: "On teknoloji şirketi ve altı ülke, gelişmiş yapay zekâ modellerinin güvenliğini artırmak ve riskleri yönetmek için ortak bir deklarasyona imza attı."
 category: dunya
 date: 2026-11-10T21:50:53.919Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic study suggests AI model has developed global workspace akin to human mind"
+title: "Anthropic Study Suggests AI Model Has Developed Global Workspace Akin to Human Mind"
 description: "During an exclusive workshop in the Galapagos Islands, philosophers and neuroscientists discussed whether AI chatbots could be developing forms of artificial consciousness."
 category: perspektif
 date: 2026-10-17T09:50:58.218Z

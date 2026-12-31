@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Coral Hart publishes hundreds of romance novels using AI tools"
+title: "Coral Hart Publishes Hundreds of Romance Novels Using AI Tools"
 description: "A South African author has produced hundreds of novels by combining different AI models, averaging one book every 1.75 days."
 category: yapay-zeka
 date: 2026-11-15T15:50:49.624Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Databricks launches autonomous AI coworker Genie for enterprise tasks"
+title: "Databricks Launches Autonomous AI Coworker Genie for Enterprise Tasks"
 description: "Databricks has introduced an autonomous AI agent capable of managing complex, multi-step business workflows without constant supervision."
 category: yapay-zeka
 date: 2026-11-11T15:50:50.732Z

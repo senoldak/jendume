@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reflection Robotics unveils RM-1 foundation model for precision assembly"
+title: "Reflection Robotics Unveils RM-1 Foundation Model for Precision Assembly"
 description: "Founded by former Nvidia and Meta engineers, the startup introduced a new AI model that enables existing robot arms to learn complex electronics manufacturing tasks quickly."
 category: teknoloji
 date: 2026-12-09T13:50:54.221Z

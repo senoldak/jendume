@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hyphenate otonom finans platformu için 45 milyon dolar yatırım aldı"
+title: "Hyphenate Otonom Finans Platformu İçin 45 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı otonom finans platformu Hyphenate, Nexus Venture Partners liderliğinde 45 milyon dolar A serisi yatırım topladı."
 category: ekonomi
 date: 2026-10-27T13:51:00.538Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic predicts AI role in future scientific discoveries"
+title: "Anthropic Predicts AI Role in Future Scientific Discoveries"
 description: "Anthropic's chief scientist Jared Kaplan predicts that AI will play an active role in almost all future scientific discoveries."
 category: bilim
 date: 2026-12-11T13:50:51.998Z

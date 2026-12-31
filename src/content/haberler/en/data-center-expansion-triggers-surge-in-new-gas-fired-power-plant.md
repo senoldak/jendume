@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center expansion triggers surge in new gas-fired power plant projects"
+title: "Data Center Expansion Triggers Surge in New Gas-Fired Power Plant Projects"
 description: "The rapid growth of infrastructure in the US is driving plans for 130 new gas-fired power plants, raising significant climate and public health concerns."
 category: perspektif
 date: 2026-12-16T11:50:53.675Z

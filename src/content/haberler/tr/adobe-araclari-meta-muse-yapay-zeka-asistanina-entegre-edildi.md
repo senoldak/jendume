@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Adobe araçları Meta Muse yapay zekâ asistanına entegre edildi"
+title: "Adobe Araçları Meta Muse Yapay Zekâ Asistanına Entegre Edildi"
 description: "Adobe; Photoshop, Acrobat ve Lightroom özelliklerini Meta'nın yapay zekâ asistanı Muse üzerinden doğrudan erişilebilir hâle getirdi."
 category: teknoloji
 date: 2026-12-11T09:51:02.943Z

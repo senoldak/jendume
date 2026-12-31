@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Palo Alto Networks siber güvenlik girişimi Terra Security'yi satın alıyor"
+title: "Palo Alto Networks Siber Güvenlik Girişimi Terra Security'yi Satın Alıyor"
 description: "Siber güvenlik devi Palo Alto Networks, yapay zekâ destekli saldırılara karşı savunmasını güçlendirmek amacıyla İsrailli Terra Security'yi bünyesine katıyor."
 category: teknoloji
 date: 2026-12-24T03:51:08.407Z

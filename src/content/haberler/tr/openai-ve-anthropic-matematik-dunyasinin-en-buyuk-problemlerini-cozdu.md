@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Anthropic matematik dünyasının en büyük problemlerini çözdü"
+title: "OpenAI ve Anthropic Matematik Dünyasının En Büyük Problemlerini Çözdü"
 description: "Yapay zekâ modelleri, Riemann hipotezi ve Navier-Stokes denklemi gibi yüzyıllardır çözülemeyen matematiksel problemleri beklenenden çok daha kısa sürede aşmayı başardı."
 category: bilim
 date: 2026-11-26T09:50:50.635Z

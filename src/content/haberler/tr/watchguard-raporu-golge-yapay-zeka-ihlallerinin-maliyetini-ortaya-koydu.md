@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "WatchGuard raporu gölge yapay zeka ihlallerinin maliyetini ortaya koydu"
+title: "WatchGuard Raporu Gölge Yapay Zeka İhlallerinin Maliyetini Ortaya Koydu"
 description: "Çalışanların izinsiz yapay zeka kullanımı kurumlarda büyük güvenlik açıklarına yol açarken, bu ihlallerin ortalama maliyeti milyonlarca doları buluyor."
 category: perspektif
 date: 2026-10-30T15:51:54.513Z

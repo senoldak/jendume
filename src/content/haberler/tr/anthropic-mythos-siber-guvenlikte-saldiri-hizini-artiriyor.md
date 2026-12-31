@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Mythos siber güvenlikte saldırı hızını artırıyor"
+title: "Anthropic Mythos Siber Güvenlikte Saldırı Hızını Artırıyor"
 description: "Anthropic'in Mythos modeli, yazılım açıklarını hızla tespit ederek güvenlik ekiplerine yardım ediyor ve saldırganların işini kolaylaştırarak siber tehditlerin hızını artırıyor."
 category: teknoloji
 date: 2026-12-23T11:50:57.447Z

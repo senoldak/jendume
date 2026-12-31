@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PJM elektrik şebekesi yapay zekâ veri merkezleri nedeniyle kesinti uyarısı yaptı"
+title: "PJM Elektrik Şebekesi Yapay Zekâ Veri Merkezleri Nedeniyle Kesinti Uyarısı Yaptı"
 description: "ABD'nin büyük şebeke operatörlerinden PJM, yapay zekâ veri merkezlerinin artan enerji talebi nedeniyle 2027 yazında elektrik kesintileri yaşanabileceğini duyurdu."
 category: teknoloji
 date: 2026-12-18T13:50:58.078Z

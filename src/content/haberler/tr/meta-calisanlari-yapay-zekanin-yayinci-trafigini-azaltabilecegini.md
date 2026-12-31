@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta çalışanları yapay zekânın yayıncı trafiğini azaltabileceğini belirtti"
+title: "Meta Çalışanları Yapay Zekânın Yayıncı Trafiğini Azaltabileceğini Belirtti"
 description: "Mahkeme belgeleri, Meta çalışanlarının yapay zekâ asistanının yayıncıların içeriğinden faydalanırken onlara giden trafiği kestiğini tartıştığını ortaya çıkardı."
 category: perspektif
 date: 2026-12-24T15:50:55.482Z

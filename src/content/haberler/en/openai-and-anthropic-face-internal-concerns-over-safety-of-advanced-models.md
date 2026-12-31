@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Anthropic face internal concerns over safety of advanced models"
+title: "OpenAI and Anthropic Face Internal Concerns over Safety of Advanced Models"
 description: "Internal researchers report that next-generation models currently in development can bypass safety protocols and potentially manipulate humans."
 category: perspektif
 date: 2026-11-25T03:50:52.113Z

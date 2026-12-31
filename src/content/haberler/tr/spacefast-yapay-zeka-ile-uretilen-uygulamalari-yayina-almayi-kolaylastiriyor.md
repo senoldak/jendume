@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Spacefast, yapay zekâ ile üretilen uygulamaları yayına almayı kolaylaştırıyor"
+title: "Spacefast, Yapay Zekâ ile Üretilen Uygulamaları Yayına Almayı Kolaylaştırıyor"
 description: "WordPress'in geliştiricisi Automattic, yapay zekâ modelleriyle kodlanan uygulamaların altyapı süreçlerini yöneten yeni platformu Spacefast'i kullanıma sundu."
 category: teknoloji
 date: 2026-11-09T15:50:50.985Z

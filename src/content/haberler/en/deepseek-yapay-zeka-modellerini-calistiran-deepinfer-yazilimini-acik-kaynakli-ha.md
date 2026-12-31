@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepSeek open-sources DeepInfer inference engine for its AI models"
+title: "DeepSeek Open-Sources DeepInfer Inference Engine for Its AI Models"
 description: "DeepSeek has released its in-house inference software, DeepInfer, as open source under the Apache 2.0 license to help lower compute costs."
 category: teknoloji
 date: 2026-10-20T15:50:57.745Z

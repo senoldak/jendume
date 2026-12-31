@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Datadog enables real-world performance testing for AI agents"
+title: "Datadog Enables Real-World Performance Testing for AI Agents"
 description: "Datadog has introduced a new experimentation platform that allows teams to measure AI agent performance against live user traffic instead of relying solely on static datasets."
 category: teknoloji
 date: 2026-11-17T13:50:57.134Z

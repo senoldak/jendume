@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LlamaIndex, CPU üzerinde çalışan 8,1 milyon parametreli OCR modeli OCRia-nano-1'i duyurdu"
+title: "LlamaIndex, CPU Üzerinde Çalışan 8,1 Milyon Parametreli OCR Modeli OCRia-Nano-1'i Duyurdu"
 description: "LlamaIndex, grafik işlemciye ihtiyaç duymadan işlemci üzerinde çalışan ve belgeleri işleyebilen yeni OCR modelini kullanıma sundu."
 category: teknoloji
 date: 2026-11-29T05:50:48.451Z

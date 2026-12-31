@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Bending Spoons accelerates software acquisitions backed by Berkshire"
+title: "Bending Spoons Accelerates Software Acquisitions Backed by Berkshire"
 description: "Milan-based tech firm Bending Spoons is snapping up legacy software startups displaced by the AI boom, securing a major investment from Berkshire Hathaway."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

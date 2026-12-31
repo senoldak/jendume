@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Automattic acquires AI design tool Miles for WordPress"
+title: "Automattic Acquires AI Design Tool Miles for WordPress"
 description: "WordPress.com parent company Automattic announced the acquisition of Miles, an AI design agent tool built for WordPress."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Laptop-sized models now match frontier AI performance"
+title: "Laptop-Sized Models Now Match Frontier AI Performance"
 description: "Personal computers can now run open-weight AI models locally that match the performance of massive, cloud-hosted models."
 category: teknoloji
 date: 2026-12-22T21:50:57.277Z

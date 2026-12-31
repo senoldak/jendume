@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic gelirini 16,8 milyar dolara yükselterek yüzde 45 büyüme kaydetti"
+title: "Anthropic Gelirini 16,8 Milyar Dolara Yükselterek Yüzde 45 Büyüme Kaydetti"
 description: "Claude modellerinin geliştiricisi Anthropic, çeyreklik gelirini 16,8 milyar dolara çıkararak 2 trilyon doları aşan değerleme hedeflediğini açıkladı."
 category: ekonomi
 date: 2026-10-16T22:50:54.432Z

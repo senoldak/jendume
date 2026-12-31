@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Riemann Hypothesis solved by artificial intelligence systems"
+title: "Riemann Hypothesis Solved by Artificial Intelligence Systems"
 description: "AI models have solved complex problems in theoretical mathematics, including the Riemann Hypothesis, which has been unsolved since 1859."
 category: bilim
 date: 2026-12-18T11:51:13.031Z

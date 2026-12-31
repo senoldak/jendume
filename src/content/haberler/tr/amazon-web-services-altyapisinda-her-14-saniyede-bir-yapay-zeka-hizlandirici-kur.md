@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Web Services altyapısında her 14 saniyede bir yapay zekâ hızlandırıcı kuruluyor"
+title: "Amazon Web Services Altyapısında Her 14 Saniyede Bir Yapay Zekâ Hızlandırıcı Kuruluyor"
 description: "Amazon Web Services, yapay zekâ altyapısındaki devasa talebi karşılamak için her 14 saniyede bir yeni bir yapay zekâ hızlandırıcı kurulumu gerçekleştiriyor."
 category: teknoloji
 date: 2026-10-30T07:51:38.387Z

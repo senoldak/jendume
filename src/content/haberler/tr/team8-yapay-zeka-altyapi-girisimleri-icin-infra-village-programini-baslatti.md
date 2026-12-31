@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Team8 yapay zekâ altyapı girişimleri için Infra Village programını başlattı"
+title: "Team8 Yapay Zekâ Altyapı Girişimleri İçin Infra Village Programını Başlattı"
 description: "Yatırım firması Team8, kurucuları ve kurumsal yapay zekâ yöneticilerini bir araya getiren yeni bir girişim başlattı."
 category: ekonomi
 date: 2026-11-24T03:50:48.950Z

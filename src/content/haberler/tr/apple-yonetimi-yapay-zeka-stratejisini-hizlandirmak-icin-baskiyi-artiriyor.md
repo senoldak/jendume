@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple yönetimi yapay zekâ stratejisini hızlandırmak için baskıyı artırıyor"
+title: "Apple Yönetimi Yapay Zekâ Stratejisini Hızlandırmak İçin Baskıyı Artırıyor"
 description: "Apple üst yönetimi, Siri'nin yeteneklerini genişletmek ve rakiplerine karşı daha rekabetçi bir yapay zekâ stratejisi izlemek için yazılım ekibine baskı yapıyor."
 category: teknoloji
 date: 2026-11-09T19:50:52.824Z

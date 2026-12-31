@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Eon raises $250 million at a $7 billion valuation to fix AI agent errors"
+title: "Eon Raises $250 Million at a $7 Billion Valuation to Fix AI Agent Errors"
 description: "Cloud backup startup Eon has raised $250 million at a $7 billion valuation to help companies undo mistakes made by AI agents."
 category: ekonomi
 date: 2026-12-01T17:51:05.276Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic raises AI safety risk level to undefined"
+title: "Anthropic Raises AI Safety Risk Level to Undefined"
 description: "AI startup Anthropic has moved its safety risk assessment to the 'undefined' category as its models gain capabilities at an accelerating pace."
 category: perspektif
 date: 2026-12-11T15:50:59.210Z

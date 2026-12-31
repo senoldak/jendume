@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Punggol Dijital Bölgesi otonom robotlar için yaşayan bir laboratuvara dönüşüyor"
+title: "Punggol Dijital Bölgesi Otonom Robotlar İçin Yaşayan Bir Laboratuvara Dönüşüyor"
 description: "Singapur'da kurulan Punggol Dijital Bölgesi, temizlikten güvenliğe kadar birçok alanda otonom robotların gerçek şehir ortamında test edildiği dev bir merkez haline geldi."
 category: teknoloji
 date: 2026-11-26T09:50:50.635Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Getac B360X series enables on-device AI without internet connection"
+title: "Getac B360X Series Enables On-Device AI Without Internet Connection"
 description: "Getac introduces new rugged laptops designed for harsh field conditions, featuring local AI processing capabilities without relying on cloud connectivity."
 category: teknoloji
 date: 2026-11-10T11:50:50.385Z

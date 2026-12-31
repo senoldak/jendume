@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA's 2020 agreement with Chinese regulators revealed deeper conditions"
+title: "NVIDIA's 2020 Agreement with Chinese Regulators Revealed Deeper Conditions"
 description: "New reporting on NVIDIA's acquisition of Mellanox shows confidential conditions agreed upon with Chinese regulators, casting doubt on CEO Jensen Huang's testimony."
 category: ekonomi
 date: 2026-12-08T05:50:59.120Z

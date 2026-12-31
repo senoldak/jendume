@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Open-source AI backers plan Washington push against ID checks for models"
+title: "Open-Source AI Backers Plan Washington Push Against ID Checks for Models"
 description: "Supporters of open-source artificial intelligence are organising to influence the US Congress against tracking downloads."
 category: dunya
 date: 2026-12-25T21:50:52.874Z

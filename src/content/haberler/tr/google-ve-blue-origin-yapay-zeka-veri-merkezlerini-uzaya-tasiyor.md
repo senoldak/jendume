@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google ve Blue Origin yapay zekâ veri merkezlerini uzaya taşıyor"
+title: "Google ve Blue Origin Yapay Zekâ Veri Merkezlerini Uzaya Taşıyor"
 description: "Google, Project Suncatcher kapsamında yapay zekâ çiplerini yörüngeye fırlatmak için Jeff Bezos'un uzay şirketi Blue Origin ile anlaştı."
 category: teknoloji
 date: 2026-11-19T19:50:52.630Z

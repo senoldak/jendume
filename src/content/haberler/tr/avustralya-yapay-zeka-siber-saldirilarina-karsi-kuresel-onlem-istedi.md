@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya yapay zekâ siber saldırılarına karşı küresel önlem istedi"
+title: "Avustralya Yapay Zekâ Siber Saldırılarına Karşı Küresel Önlem İstedi"
 description: "Avustralya Başbakanı Anthony Albanese, yapay zekâ araçlarıyla düzenlenen veri sızıntıları ve siber saldırılara karşı küresel iş birliği çağrısı yaptı."
 category: dunya
 date: 2026-12-10T17:50:54.840Z

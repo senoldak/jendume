@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia Cosmos platformunu fiziksel yapay zekâ için genişletti"
+title: "Nvidia Cosmos Platformunu Fiziksel Yapay Zekâ İçin Genişletti"
 description: "Nvidia, fiziksel yapay zekâ sistemlerinin gerçek dünyayı anlamasını ve simüle etmesini sağlayan Cosmos platformunu yeni eğitim araçları, simülasyon kontrol noktaları ve veri fabrikası taslaklarıyla güncelledi."
 category: teknoloji
 date: 2026-10-22T05:50:54.282Z

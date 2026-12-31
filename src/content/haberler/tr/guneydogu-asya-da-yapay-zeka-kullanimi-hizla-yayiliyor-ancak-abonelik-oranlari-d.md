@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Güneydoğu Asya'da yapay zekâ kullanımı hızla yayılıyor ancak abonelik oranları düşük"
+title: "Güneydoğu Asya'da Yapay Zekâ Kullanımı Hızla Yayılıyor Ancak Abonelik Oranları Düşük"
 description: "Güneydoğu Asya'da yapay zekâ benimseme oranı üç yıldan kısa sürede 243 milyon kişiye ulaşırken, doğrudan abonelik ödeyenlerin oranı yüzde 1 ile 2 arasında kalıyor."
 category: ekonomi
 date: 2026-10-22T03:50:54.679Z

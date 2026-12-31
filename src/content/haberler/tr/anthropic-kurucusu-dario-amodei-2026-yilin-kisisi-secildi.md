@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic kurucusu Dario Amodei 2026 Yılın Kişisi seçildi"
+title: "Anthropic Kurucusu Dario Amodei 2026 Yılın Kişisi Seçildi"
 description: "Time dergisi, yapay zekâ alanındaki tarihi rolü ve liderliği nedeniyle Anthropic kurucusu ve CEO'su Dario Amodei'yi 2026 Yılın Kişisi ilan etti."
 category: yapay-zeka
 date: 2026-12-10T17:50:54.840Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Gemini için kişiselleştirme ve uygulama entegrasyon merkezini kullanıma sundu"
+title: "Google, Gemini İçin Kişiselleştirme ve Uygulama Entegrasyon Merkezini Kullanıma Sundu"
 description: "Google, kullanıcıların tekrarlayan görevler için tercih belirlemesine ve harici uygulamaları bağlamasına olanak tanıyan Gemini Özelleştir merkezini küresel olarak dağıtmaya başladığını duyurdu."
 category: teknoloji
 date: 2026-10-26T15:51:37.096Z

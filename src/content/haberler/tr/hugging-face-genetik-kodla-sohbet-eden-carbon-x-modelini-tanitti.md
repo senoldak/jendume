@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hugging Face genetik kodla sohbet eden Carbon-X modelini tanıttı"
+title: "Hugging Face Genetik Kodla Sohbet Eden Carbon-X Modelini Tanıttı"
 description: "Hugging Face, araştırmacıların DNA dizileriyle doğal dilde etkileşim kurmasını sağlayan Carbon-X yapay zekâ modelini duyurdu."
 category: bilim
 date: 2026-10-23T07:51:01.084Z

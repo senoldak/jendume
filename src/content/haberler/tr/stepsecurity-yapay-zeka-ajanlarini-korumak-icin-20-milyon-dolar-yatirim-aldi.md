@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "StepSecurity, yapay zekâ ajanlarını korumak için 20 milyon dolar yatırım aldı"
+title: "StepSecurity, Yapay Zekâ Ajanlarını Korumak İçin 20 Milyon Dolar Yatırım Aldı"
 description: "Yazılım geliştirme süreçlerini ve yapay zekâ ajanlarını siber saldırılardan korumaya odaklanan StepSecurity, 20 milyon dolarlık Seri A yatırımıyla toplam fonlamasını 23 milyon dolara çıkardı."
 category: teknoloji
 date: 2026-11-20T19:51:02.484Z

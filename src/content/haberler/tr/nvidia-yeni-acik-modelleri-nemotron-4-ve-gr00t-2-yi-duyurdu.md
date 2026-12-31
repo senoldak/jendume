@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia yeni açık modelleri Nemotron 4 ve GR00T 2'yi duyurdu"
+title: "Nvidia Yeni Açık Modelleri Nemotron 4 ve GR00T 2'yi Duyurdu"
 description: "Nvidia, kodlama ve otonom ajanlar için geliştirdiği yeni açık ağırlıklı yapay zekâ modelleri Nemotron 4 ve GR00T 2'yi tanıttı."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

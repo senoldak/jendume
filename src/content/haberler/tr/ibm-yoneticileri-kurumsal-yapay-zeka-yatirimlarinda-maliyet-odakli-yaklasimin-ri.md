@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IBM yöneticileri kurumsal yapay zekâ yatırımlarında maliyet odaklı yaklaşımın risklerine dikkat çekti"
+title: "IBM Yöneticileri Kurumsal Yapay Zekâ Yatırımlarında Maliyet Odaklı Yaklaşımın Risklerine Dikkat Çekti"
 description: "IBM finans ve operasyon liderleri, yapay zekâ yatırımlarında maliyet kısmak yerine iş süreçlerinin yeniden tasarlanmasına ve değer yaratılmasına odaklanılması gerektiğini belirtti."
 category: ekonomi
 date: 2026-12-02T17:50:59.325Z

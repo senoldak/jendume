@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA launches RTX Spark laptops with local AI agent support"
+title: "NVIDIA Launches RTX Spark Laptops with Local AI Agent Support"
 description: "NVIDIA has released its RTX Spark laptops globally in partnership with major manufacturers, bringing local AI agents and creative workflows to portable PCs."
 category: teknoloji
 date: 2026-10-16T23:20:56.430Z

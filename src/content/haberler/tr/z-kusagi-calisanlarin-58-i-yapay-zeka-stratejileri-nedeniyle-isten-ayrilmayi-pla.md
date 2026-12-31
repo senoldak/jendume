@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Z kuşağı çalışanların %58'i yapay zekâ stratejileri nedeniyle işten ayrılmayı planlıyor"
+title: "Z Kuşağı Çalışanların %58'i Yapay Zekâ Stratejileri Nedeniyle İşten Ayrılmayı Planlıyor"
 description: "Şirketlerin yanlış yapay zekâ entegrasyonu, ön saflardaki Z kuşağı çalışanlarının işten ayrılmasına yol açabilir. Araştırma, yöneticiler ile çalışanlar arasındaki büyük uçurumu gözler önüne seriyor."
 category: ekonomi
 date: 2026-12-07T19:50:54.691Z

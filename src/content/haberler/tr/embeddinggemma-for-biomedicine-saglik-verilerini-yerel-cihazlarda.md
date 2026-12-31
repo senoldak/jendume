@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "EmbeddingGemma for Biomedicine sağlık verilerini yerel cihazlarda işliyor"
+title: "EmbeddingGemma for Biomedicine Sağlık Verilerini Yerel Cihazlarda İşliyor"
 description: "Google DeepMind, sağlık verilerini hastane sunucularında veya çevrimdışı cihazlarda güvenli şekilde işleyebilen yeni açık kaynaklı modelini kullanıma sundu."
 category: bilim
 date: 2026-12-17T17:51:01.720Z

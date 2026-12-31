@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic shares fall as market volatility impacts AI sector debut"
+title: "Anthropic Shares Fall as Market Volatility Impacts AI Sector Debut"
 description: "AI developer Anthropic saw its shares drop more than 10% on its second day of trading. The decline follows a broader market sell-off and investor concerns regarding the AI industry's future profitability."
 category: ekonomi
 date: 2026-11-20T13:50:56.879Z

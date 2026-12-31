@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TÜBİTAK yerli Türkçe büyük dil modeli ailesi BİLGE'yi yayımladı"
+title: "TÜBİTAK Yerli Türkçe Büyük Dil Modeli Ailesi BİLGE'yi Yayımladı"
 description: "TÜBİTAK BİLGEM, Türkçenin dil yapısına ve kültürel bağlamına odaklanan açık ağırlıklı yapay zekâ modeli ailesi BİLGE'yi erişime açtı."
 category: yapay-zeka
 date: 2026-12-11T09:51:02.943Z

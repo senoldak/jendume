@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches new workplace features to transform video meetings into action plans"
+title: "Anthropic Launches New Workplace Features to Transform Video Meetings into Action Plans"
 description: "New assistant features that join video calls as participants automate note-taking, planning, and data analysis during meetings."
 category: yapay-zeka
 date: 2026-11-10T17:50:51.161Z

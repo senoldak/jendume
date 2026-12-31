@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Visa and Tencent partner to integrate AI agents into shopping experiences"
+title: "Visa and Tencent Partner to Integrate AI Agents into Shopping Experiences"
 description: "Visa and Tencent have signed a strategic partnership to enable AI agents to assist users in shopping, from product discovery to payment processing."
 category: yapay-zeka
 date: 2026-10-29T19:51:47.673Z

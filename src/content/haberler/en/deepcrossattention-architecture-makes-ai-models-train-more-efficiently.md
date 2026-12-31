@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepCrossAttention architecture makes AI models train more efficiently"
+title: "DeepCrossAttention Architecture Makes AI Models Train More Efficiently"
 description: "Researchers have developed a new architecture that prevents information loss in AI models and accelerates the training process."
 category: yapay-zeka
 date: 2026-11-24T03:50:48.950Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kendi kendini geliştiren yapay zekâ henüz uzak bir ihtimal"
+title: "Kendi Kendini Geliştiren Yapay Zekâ Henüz Uzak Bir İhtimal"
 description: "Google mühendisleri, yazılım kodlarının büyük bölümünün yapay zekâ tarafından yazılmasına rağmen, sistemin kendi kendini geliştirme yeteneğinden hâlâ çok uzakta olduğunu belirtiyor."
 category: yapay-zeka
 date: 2026-10-14T20:50:17.929Z

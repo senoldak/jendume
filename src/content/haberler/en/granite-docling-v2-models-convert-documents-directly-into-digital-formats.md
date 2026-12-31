@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Granite Docling V2 models convert documents directly into digital formats"
+title: "Granite Docling V2 Models Convert Documents Directly into Digital Formats"
 description: "IBM introduced Granite Docling V2, a family of open-source vision-language models designed to convert page images into structured documents."
 category: teknoloji
 date: 2026-12-02T13:50:51.924Z

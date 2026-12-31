@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Block, yapay zekâ ajanlarını ortak çalışma alanlarına taşıyan Builderlab platformunu tanıttı"
+title: "Block, Yapay Zekâ Ajanlarını Ortak Çalışma Alanlarına Taşıyan Builderlab Platformunu Tanıttı"
 description: "Block Inc., yapay zekâ ajanlarının insan çalışanlarla birlikte ortak çalışma alanlarında görev yapmasını sağlayan Builderlab platformunu ve Buzz aracını duyurdu."
 category: yapay-zeka
 date: 2026-11-12T21:50:50.960Z

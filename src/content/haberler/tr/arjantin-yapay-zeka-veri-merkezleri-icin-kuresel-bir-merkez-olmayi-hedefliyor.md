@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Arjantin yapay zekâ veri merkezleri için küresel bir merkez olmayı hedefliyor"
+title: "Arjantin Yapay Zekâ Veri Merkezleri İçin Küresel Bir Merkez Olmayı Hedefliyor"
 description: "Arjantin Devlet Başkanı Javier Milei, ülkesini yapay zekâ veri merkezleri için kuralsız ve cazip bir cazibe merkezi haline getirmeyi amaçlıyor."
 category: ekonomi
 date: 2026-11-02T15:51:02.238Z

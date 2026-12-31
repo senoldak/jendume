@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoSToM yöntemi yapay zekânın insan niyetini kavramasını sağlıyor"
+title: "CoSToM Yöntemi Yapay Zekânın İnsan Niyetini Kavramasını Sağlıyor"
 description: "Araştırmacılar, büyük dil modellerinin insan zihnini ve inançlarını uzun komutlara gerek kalmadan kavramasını sağlayan CoSToM yöntemini geliştirdi."
 category: yapay-zeka
 date: 2026-11-30T21:50:50.425Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elektrikli araçlar gelecekte dış yapay zekâ asistanlarıyla donatılacak"
+title: "Elektrikli Araçlar Gelecekte Dış Yapay Zekâ Asistanlarıyla Donatılacak"
 description: "Elektrikli araç üreticisi Rivian, araç içi yazılımlarına dışarıdan yapay zekâ ajanları entegre etmeyi planlıyor."
 category: teknoloji
 date: 2026-10-15T16:51:04.644Z

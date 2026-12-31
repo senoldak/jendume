@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta AI chief Alexandr Wang warns of superintelligence and loss of human control"
+title: "Meta AI Chief Alexandr Wang Warns of Superintelligence and Loss of Human Control"
 description: "Following the AI-assisted proof of the Riemann Hypothesis, Meta's AI head argues that human oversight of advanced systems is at critical risk."
 category: perspektif
 date: 2026-11-23T11:50:50.061Z

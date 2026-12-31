@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches new Gemini AI agent in four countries"
+title: "Google Launches New Gemini AI Agent in Four Countries"
 description: "Google begins the free rollout of its proactive Gemini agent in the US, Canada, Australia, and South Korea, enabling cross-app task management."
 category: yapay-zeka
 date: 2026-12-14T17:50:54.497Z

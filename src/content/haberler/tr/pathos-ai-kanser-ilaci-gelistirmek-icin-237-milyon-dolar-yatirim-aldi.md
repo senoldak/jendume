@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pathos AI, kanser ilacı geliştirmek için 237 milyon dolar yatırım aldı"
+title: "Pathos AI, Kanser İlacı Geliştirmek İçin 237 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ tabanlı ilaç geliştirme şirketi Pathos AI, Bristol Myers Squibb liderliğindeki C serisi yatırım turunda 237 milyon dolar topladı ve değerlemesini 3 milyar dolara çıkardı."
 category: bilim
 date: 2026-10-23T21:51:00.408Z

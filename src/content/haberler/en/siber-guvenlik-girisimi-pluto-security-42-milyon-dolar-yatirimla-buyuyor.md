@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cybersecurity startup Pluto Security secures $42 million in funding"
+title: "Cybersecurity Startup Pluto Security Secures $42 Million in Funding"
 description: "The rapid adoption of AI tools and no-code applications by employees is creating new security vulnerabilities for enterprise systems."
 category: ekonomi
 date: 2026-10-13T18:52:55.320Z

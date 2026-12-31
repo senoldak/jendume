@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Serbest çalışma dünyası yapay zekâ ile yeniden şekilleniyor"
+title: "Serbest Çalışma Dünyası Yapay Zekâ ile Yeniden Şekilleniyor"
 description: "Yapay zekâ, serbest çalışanların üstlendiği projelerin kapsamını ve bütçelerini değiştiriyor; işverenler artık daha karmaşık ve çok yönlü görevler talep ediyor."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

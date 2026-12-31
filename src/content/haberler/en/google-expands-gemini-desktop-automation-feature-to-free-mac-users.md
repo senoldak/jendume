@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google expands Gemini's desktop automation feature to free Mac users"
+title: "Google Expands Gemini's Desktop Automation Feature to Free Mac Users"
 description: "Google has expanded its \"Computer Use\" feature, which allows Gemini to perform repetitive desktop tasks like clicking and typing, to free Mac users."
 category: teknoloji
 date: 2026-12-16T03:50:51.217Z

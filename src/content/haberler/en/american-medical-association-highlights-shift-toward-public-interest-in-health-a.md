@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "American Medical Association highlights shift toward public interest in health AI"
+title: "American Medical Association Highlights Shift Toward Public Interest in Health AI"
 description: "With over 80% of US physicians now using AI, medical experts demand that healthcare technology serve public health priorities rather than market-driven billing optimization."
 category: perspektif
 date: 2026-12-04T13:51:00.051Z

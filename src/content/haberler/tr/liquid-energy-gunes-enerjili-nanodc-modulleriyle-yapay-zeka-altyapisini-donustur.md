@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Liquid Energy güneş enerjili NanoDC modülleriyle yapay zekâ altyapısını dönüştürüyor"
+title: "Liquid Energy Güneş Enerjili NanoDC Modülleriyle Yapay Zekâ Altyapısını Dönüştürüyor"
 description: "Liquid Energy, yapay zekâ çıkarım işlemleri için güneş enerjisiyle çalışan ve şebekeden bağımsız NanoDC modülleri geliştirdiğini duyurdu."
 category: teknoloji
 date: 2026-11-06T07:50:49.694Z

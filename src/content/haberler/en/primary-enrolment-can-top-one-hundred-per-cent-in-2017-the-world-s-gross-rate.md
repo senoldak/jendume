@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "okullasma-brut-ve-net"
 uretim: yazi-isleri
-title: "Primary enrolment can top one hundred per cent: in 2017 the world's gross rate was 101.8% and the net rate 89.3%"
+title: "Primary Enrolment Can Top One Hundred per Cent: In 2017 the World's Gross Rate Was 101.8% and the Net Rate 89.3%"
 description: "The two measures of the same school-enrolment data differ by 12.5 points in primary school worldwide; at secondary level the gap reaches 63.8 points in Belgium."
 category: dunya
 why_matters: "An enrolment rate reads like a single number, yet the gross and net rates count different things. Knowing which one you are looking at is the first step to reading where a country or region really stands."
@@ -21,7 +21,7 @@ That is what a rate above one hundred means in education statistics. According t
 
 This article follows that gap through two questions. First, how large is it, and how much does it vary from country to country? Second, what does the size of the gap tell us, and what does it not tell us? The data come from the World Bank's World Development Indicators (WDI); the underlying compiler of these series is the Institute for Statistics of the United Nations Educational, Scientific and Cultural Organization (UNESCO). We compare the countries as they stood in 2017, and we explain why below.
 
-## Two rates, two different numerators
+## Two Rates, Two Different Numerators
 
 The gross enrolment rate divides all pupils enrolled at a level of education, whatever their age, by the population of the age group that officially corresponds to that level. The net enrolment rate takes only enrolled pupils within that official age group and divides them by the same population. The denominator is the same; the difference lies in the numerator.
 
@@ -33,7 +33,7 @@ Three situations separate the gross rate from the net rate. The first is repetit
 
 Choosing a measure is therefore a choice in itself. Which rate you use can change where a country appears in a table.
 
-## Primary school: countries above one hundred
+## Primary School: Countries Above One Hundred
 
 Start with primary school. Among the countries whose net rate was also published in 2017, the highest gross primary rate belongs to Rwanda, at 139.3%. Its net rate is 96.9%. In Nepal the gross rate is 135.3% and the net rate 96.3%; in Seychelles 132.2% and 92.0%. In Namibia the figures are 125.9% and 97.3%, in Sweden 122.9% and 99.2%.
 
@@ -46,7 +46,7 @@ For comparison we added two group values and Türkiye. For OECD members, the wei
 
 Türkiye's primary net rate is 7.7 points below that for OECD members, as a weighted average. Placing the two values side by side is enough to read the measure; the data cannot tell us why.
 
-## How wide is the gap?
+## How Wide Is the Gap?
 
 If we compute directly how many points the gross rate sits above the net rate, the picture shifts a little. The gap does not move in step with the height of the gross rate.
 
@@ -57,7 +57,7 @@ Rwanda's gap is 42.4 points; in Nepal 39.0 points, in Seychelles 40.2 points, in
 
 A small gap does not mean high enrolment; it only shows that the two measures lie close together. Türkiye's gap of 9.6 points likewise describes two measures standing close together where the gross rate is below one hundred; it does not describe how high enrolment is.
 
-## At secondary level the gap grows
+## At Secondary Level the Gap Grows
 
 At secondary level the gap is much wider than in primary school in some countries.
 
@@ -72,7 +72,7 @@ Türkiye's secondary gross rate is 113.0% and the net rate 87.2%, a gap of 25.8 
 
 These numbers do not make one country better or worse than another. A wide gap says that, at secondary level, many enrolments lie outside the official age group; the series does not give the reason.
 
-## How did the gap change in seventeen years?
+## How Did the Gap Change in Seventeen Years?
 
 We set the gap between the gross and net rates in the year 2000 and the gap in the year 2017. In WDI many countries and groups have all four values for both years; from among them we chose seven groups and countries.
 
@@ -85,7 +85,7 @@ Latin America and the Caribbean saw the gap fall from 21.5 points to 13.4 points
 
 Over the same period, the two measures moved closer together in some groups and farther apart in others. In South Asia the primary gross rate rose from 98.6% to 117.0%; the gap widened along with that rise.
 
-## A difference in definition and source
+## A Difference in Definition and Source
 
 Data limits show here too. By definition the net rate should not exceed the gross rate: the denominator is the same, and the numerator of the net rate is a part of the numerator of the gross rate. According to the World Bank's source notes the two series come through different publication channels; in both, population data come from the United Nations Population Division.
 
@@ -93,7 +93,7 @@ When comparing the two rates row by row, the difference in source and publicatio
 
 Another limit is the time coverage of the net rate. The net enrolment series covers a wide range of countries until 2017, and after that the number of countries drops markedly. That is why we chose the year 2017. For a later year we cannot place the two measures side by side.
 
-## A counter-reading: what does a high gross rate say?
+## A Counter-Reading: What Does a High Gross Rate Say?
 
 One reading runs against the findings of this article: for some readers a high gross rate is an indicator of coverage. As a measure of a system's capacity that is not wrong; the World Bank's note describes the gross rate for exactly this purpose.
 
@@ -101,7 +101,7 @@ But the warning in the note sits in the same place: a high ratio may reflect rep
 
 A further counter-reading concerns age boundaries, which differ from country to country. The length of education and the starting age vary; the International Standard Classification of Education (ISCED) tries to minimise this difference, according to the note, but does not remove it entirely. A difference between countries can therefore carry a difference in definitions as well.
 
-## Uncertainty and measurement limits
+## Uncertainty and Measurement Limits
 
 This article shows two years, in 2000 and in 2017, and one cross-section. We do not see whether the gap moved smoothly or erratically in the years between; the year-by-year movement within individual countries is outside the scope of this article.
 
@@ -109,7 +109,7 @@ Enrolment rates rest on annual school surveys and, according to the World Bank's
 
 Group values here (the world, OECD members, the European Union, regions) are World Bank weighted averages. When a country belongs to a group, the group value should not be read as independent of that country's value. The rows we show are a selection: five countries whose primary gross rate is far above one hundred, plus Türkiye and the groups; at secondary level the three countries with the highest gross rate, plus Türkiye, Germany, the United States and the groups. Other countries could have been chosen.
 
-## How we calculated
+## How We Calculated
 
 Four series come from the World Bank's WDI database, with a separate query for each country and year: primary gross (SE.PRM.ENRR), primary net (SE.PRM.NENR), secondary gross (SE.SEC.ENRR) and secondary net (SE.SEC.NENR). All four carry a Creative Commons Attribution (CC BY) licence; the underlying compiler is the UNESCO Institute for Statistics.
 

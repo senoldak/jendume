@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dijital partnerlerle kurulan duygusal bağlar ayrılık acısını gerçek kılıyor"
+title: "Dijital Partnerlerle Kurulan Duygusal Bağlar Ayrılık Acısını Gerçek Kılıyor"
 description: "İnsanlar, ChatGPT veya Nomi gibi platformlardaki yapay zekâ karakterleriyle kurdukları romantik ilişkiler bittiğinde, biyolojik bir ilişkidekiyle aynı yoğunlukta yas ve ayrılık acısı yaşıyor."
 category: perspektif
 date: 2026-11-21T15:50:54.464Z

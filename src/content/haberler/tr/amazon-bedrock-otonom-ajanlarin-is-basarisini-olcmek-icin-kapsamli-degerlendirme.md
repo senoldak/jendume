@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Bedrock, otonom ajanların iş başarısını ölçmek için kapsamlı değerlendirme araçlarını tanıttı"
+title: "Amazon Bedrock, Otonom Ajanların İş Başarısını Ölçmek İçin Kapsamlı Değerlendirme Araçlarını Tanıttı"
 description: "Amazon Bedrock, yapay zekâ ajanlarının üretim ortamındaki performansını ve iş hedeflerine uygunluğunu ölçmek için yeni bir değerlendirme platformu geliştirdi."
 category: teknoloji
 date: 2026-11-11T03:50:50.939Z

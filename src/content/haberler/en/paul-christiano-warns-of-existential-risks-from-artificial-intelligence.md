@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Paul Christiano warns of existential risks from artificial intelligence"
+title: "Paul Christiano Warns of Existential Risks from Artificial Intelligence"
 description: "OpenAI safety committee member Paul Christiano warns that the risk of losing control over artificial intelligence systems could reach critical levels in the near future."
 category: perspektif
 date: 2026-11-13T11:50:51.330Z

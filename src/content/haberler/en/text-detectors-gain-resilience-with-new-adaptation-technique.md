@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Text detectors gain resilience with new adaptation technique"
+title: "Text Detectors Gain Resilience with New Adaptation Technique"
 description: "Researchers have developed a new method that allows AI detection tools to adapt to evolving writing styles and deceptive content, significantly improving their accuracy."
 category: yapay-zeka
 date: 2026-11-18T05:50:49.522Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle yeni stratejiyle Google TPU çiplerini bulut platformuna taşıyor"
+title: "Oracle Yeni Stratejiyle Google TPU Çiplerini Bulut Platformuna Taşıyor"
 description: "Oracle, Las Vegas’taki etkinliğinde Google’ın yapay zekâ çiplerini bulut altyapısına dahil edeceğini ve OpenAI ortaklığını derinleştirdiğini açıkladı."
 category: teknoloji
 date: 2026-10-28T03:52:26.757Z

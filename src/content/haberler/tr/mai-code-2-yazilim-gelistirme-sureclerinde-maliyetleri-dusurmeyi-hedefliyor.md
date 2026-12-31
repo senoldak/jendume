@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MAI Code 2, yazılım geliştirme süreçlerinde maliyetleri düşürmeyi hedefliyor"
+title: "MAI Code 2, Yazılım Geliştirme Süreçlerinde Maliyetleri Düşürmeyi Hedefliyor"
 description: "Yeni nesil kodlama modelleri, yüksek performans sunarken kurumsal yapay zekâ maliyetlerini düşürmeyi amaçlıyor."
 category: teknoloji
 date: 2026-11-19T19:50:52.630Z

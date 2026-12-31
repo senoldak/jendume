@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "International Labour Organization analyzes AI impact on global jobs"
+title: "International Labour Organization Analyzes AI Impact on Global Jobs"
 description: "Studies show that generative AI exposes 24% of global jobs, driving task transformation rather than complete role elimination."
 category: ekonomi
 date: 2026-12-15T11:50:54.824Z

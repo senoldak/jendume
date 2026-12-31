@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Unreal Engine 6 is redesigning its architecture to adapt to AI coding tools"
+title: "Unreal Engine 6 Is Redesigning Its Architecture to Adapt to AI Coding Tools"
 description: "Epic Games is removing visual scripting tools in Unreal Engine 6 as AI models increasingly favor text-based code over graphical interfaces."
 category: yapay-zeka
 date: 2026-11-19T09:50:58.427Z

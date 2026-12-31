@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic restricts pretraining research assistance in next Claude Opus model"
+title: "Anthropic Restricts Pretraining Research Assistance in Next Claude Opus Model"
 description: "The company is blocking its next model from assisting with pretraining research to prevent the spread of sensitive algorithmic techniques."
 category: yapay-zeka
 date: 2026-12-20T17:50:58.202Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Thermosphr secures 9 million euros to scale its AI-powered building energy autopilot"
+title: "Thermosphr Secures 9 Million Euros to Scale Its AI-Powered Building Energy Autopilot"
 description: "The Berlin-based startup aims to reduce energy consumption by 30% with its system that automates energy management for commercial buildings."
 category: teknoloji
 date: 2026-12-02T09:50:59.395Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches three new ROI tracking tools for Claude Enterprise"
+title: "Anthropic Launches Three New ROI Tracking Tools for Claude Enterprise"
 description: "Anthropic has released three new tracking features for Claude Enterprise to help businesses measure their artificial intelligence return on investment and optimize budgets."
 category: ekonomi
 date: 2026-10-28T19:51:35.120Z

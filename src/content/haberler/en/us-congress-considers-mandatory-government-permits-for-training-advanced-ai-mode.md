@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US Congress considers mandatory government permits for training advanced AI models"
+title: "US Congress Considers Mandatory Government Permits for Training Advanced AI Models"
 description: "Democratic lawmakers in the US are proposing legislation to require government authorization for developing advanced AI models, marking a significant shift in regulatory oversight."
 category: dunya
 date: 2026-11-11T15:50:50.732Z

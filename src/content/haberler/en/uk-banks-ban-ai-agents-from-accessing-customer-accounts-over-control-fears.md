@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK banks ban AI agents from accessing customer accounts over control fears"
+title: "UK Banks Ban AI Agents from Accessing Customer Accounts over Control Fears"
 description: "Major UK banks have restricted AI agents from accessing customer accounts due to concerns over unpredictable behavior and unclear liability."
 category: ekonomi
 date: 2026-11-09T13:50:55.991Z

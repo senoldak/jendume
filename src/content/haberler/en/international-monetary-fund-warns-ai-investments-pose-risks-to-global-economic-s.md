@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "International Monetary Fund warns AI investments pose risks to global economic stability"
+title: "International Monetary Fund Warns AI Investments Pose Risks to Global Economic Stability"
 description: "IMF Managing Director Kristalina Georgieva warns that the global economy is becoming dangerously dependent on AI, creating potential financial instability."
 category: ekonomi
 date: 2026-11-16T21:50:54.664Z

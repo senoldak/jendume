@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Texas A&M Üniversitesi yapay zekâ araştırmaları için devasa süper bilgisayar kümeleri kuruyor"
+title: "Texas A&M Üniversitesi Yapay Zekâ Araştırmaları İçin Devasa Süper Bilgisayar Kümeleri Kuruyor"
 description: "Texas A&M Üniversitesi, moleküler keşif ve malzeme mühendisliği gibi alanlarda araştırmaları hızlandırmak için bulut sağlayıcı ölçeğinde süper bilgisayar altyapıları inşa ediyor."
 category: teknoloji
 date: 2026-11-18T19:50:53.615Z

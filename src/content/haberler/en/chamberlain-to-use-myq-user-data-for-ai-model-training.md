@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chamberlain to use myQ user data for AI model training"
+title: "Chamberlain to Use myQ User Data for AI Model Training"
 description: "Chamberlain Group has updated its terms of service for myQ smart home devices, announcing that user video and audio recordings will be used to train its AI systems."
 category: perspektif
 date: 2026-12-05T15:50:54.053Z

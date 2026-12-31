@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alphabet, veri merkezleri ve enerji altyapısı için milyarlarca dolarlık taahhüt açıkladı"
+title: "Alphabet, Veri Merkezleri ve Enerji Altyapısı İçin Milyarlarca Dolarlık Taahhüt Açıkladı"
 description: "Alphabet, veri merkezleri ve yapay zekâ altyapısı için uzun vadeli devasa yatırım planlarını detaylandırdı. Şirket ayrıca otonom ajanların beklenmedik davranışlar sergileyebileceği konusunda resmi uyarıda bulundu."
 category: ekonomi
 date: 2026-10-29T17:52:11.586Z

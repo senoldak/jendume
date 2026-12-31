@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, halka arz sürecinde 1,4 trilyon dolarlık değerleme hedefliyor"
+title: "Anthropic, Halka Arz Sürecinde 1,4 Trilyon Dolarlık Değerleme Hedefliyor"
 description: "Claude modelinin geliştiricisi Anthropic, Wall Street'te gerçekleştireceği halka arz ile 1,4 trilyon dolara ulaşmayı hedefliyor. Şirket, yatırımcıların sektöre yönelik temkinli yaklaşımı nedeniyle beklentilerini revize etti."
 category: ekonomi
 date: 2026-11-10T17:50:51.161Z

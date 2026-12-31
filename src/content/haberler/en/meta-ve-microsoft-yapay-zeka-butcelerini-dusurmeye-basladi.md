@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reports say Meta is taking cautious steps in its AI plans"
+title: "Reports Say Meta Is Taking Cautious Steps In Its AI Plans"
 description: "Companies are realizing their massive investments in artificial intelligence are resulting in error-riddled work, reportedly prompting budget cuts."
 category: ekonomi
 date: 2026-10-18T11:50:54.743Z

@@ -4,7 +4,7 @@ uretim: ajan
 yaziTuru: analiz
 lang: tr
 esId: "future-of-jobs-217-million-jobs"
-title: "Yapay zekâ en çok işi yaratacak ve yok edecek; işverenlere göre net etkisi sıfıra yakın"
+title: "Yapay Zekâ En Çok İşi Yaratacak ve Yok Edecek; İşverenlere Göre Net Etkisi Sıfıra Yakın"
 description: "Dünya Ekonomik Forumu'nun yeni raporunda işverenler 2032'ye kadar 89 milyon net iş artışı bekliyor. Artışın büyük bölümü nüfustan, iklimden ve ticaretten geliyor."
 category: ekonomi
 dizi:
@@ -24,13 +24,13 @@ Dünya Ekonomik Forumu'nun (WEF) 3 Aralık'ta yayımladığı İşlerin Geleceğ
 
 Raporda en çok konuşulacak bulgu ise yapay zekâyla ilgili. İşverenlerin %60'ı şirketlerini en çok yapay zekânın dönüştüreceğini düşünüyor ve yapay zekâ, hesaba göre hem en çok iş yaratan hem de en çok iş yok eden eğilim. Buna rağmen iki etki birbirini neredeyse götürdüğü için yapay zekânın net katkısı yalnız 0,4 milyon işte kalıyor. Net iş artışının büyük bölümü başka yerlerden, nüfustan, iklimden ve ticaretten geliyor.
 
-## Kimin beklentisi?
+## Kimin Beklentisi?
 
 Rakamlar, WEF'in Mayıs–Eylül 2026'da 1.500'den fazla büyük işverenle yaptığı ankete dayanıyor. Bu şirketler 55 ekonomide toplam 24 milyonu aşkın kişi çalıştırıyor. Ankete yalnız dünya genelinde en az 500 çalışanı olan şirketler katılabildiği için küçük işletmeler ve kayıt dışı ekonomi kapsamın dışında kalıyor.
 
 Rapor bu rakamları tahmin olarak sunmuyor; büyük işverenlerin geleceği nasıl gördüğünü yansıttığını vurguluyor. WEF, meslek bazındaki beklentileri Uluslararası Çalışma Örgütü'nün (ILO) istihdam verileriyle birleştirerek iş sayısına çeviriyor. Hesabın kapsadığı meslekler dünya istihdamının yaklaşık yarısına, 1,48 milyar çalışana denk geliyor; yazıdaki bütün iş sayıları bu kesime ait.
 
-## İşlerin yaklaşık dörtte biri el değiştiriyor
+## İşlerin Yaklaşık Dörtte Biri el Değiştiriyor
 
 Beş yıl içinde doğacak ve kaybolacak işler birlikte, kapsanan istihdamın %23'üne ulaşıyor. Rapor bu hareketi beş eğilim ailesine dağıtıyor:
 
@@ -46,7 +46,7 @@ Kalan 19 milyon net iş, işverenlerin görüşleri farklı eğilimlere dağıld
 
 Tablonun asıl söylediği, teknolojinin ve nüfusun net katkılarının birbirine yakın, yarattıkları sarsıntının ise çok farklı olması. Teknoloji 127 milyon işi yerinden oynatıp net 23 milyon iş eklerken nüfus değişimi, bunun üçte biri kadar hareketle aşağı yukarı aynı net artışı sağlıyor. Rapor da teknolojinin etkisini yeni iş yaratmaktan çok işleri bir meslekten ötekine kaydırmak olarak tarif ediyor.
 
-## Yapay zekânın iki yüzü
+## Yapay Zekânın İki Yüzü
 
 Teknoloji ailesindeki en büyük hareketi üretken ve ajan yapay zekâ yaratıyor. İşverenler bu eğilimin 2032'ye kadar 19 milyon iş yaratmasını, 18 milyon işi de ortadan kaldırmasını bekliyor. İki yıl önceki rapora göre işverenlerin yapay zekâya bağladığı değişim iki katına yaklaşmış, ancak net etki yine sıfıra yakın.
 
@@ -56,11 +56,11 @@ Kazanç ise başka bir yerde, bilgi güvenliği, süreç otomasyonu, büyük ver
 
 Robotlar konusunda ise beklenti tersine dönmüş. 2025 raporunda robotlar ve otonom sistemler en çok iş götüren eğilim sayılıyordu; bu yıl fiziksel otomasyon ve robotik, fabrika işlerinden iş götürmeye devam etse de toplamda net 2 milyona yakın iş ekliyor.
 
-## Rapor kendi rakamına temkinli bakıyor
+## Rapor Kendi Rakamına Temkinli Bakıyor
 
 Rapor, işverenlerin beklentisini bugüne kadar gerçekten olanla birlikte okumayı öneriyor ve bu konudaki kanıtın karışık olduğunu kabul ediyor. Danimarka'da yapay zekâ kullanımını idari kayıtlarla eşleştiren bir çalışma kazançlarda ve çalışma saatlerinde ölçülebilir bir etki bulamamış. ABD'de ChatGPT'nin 2022 sonunda çıkışından bu yana yapay zekâya en açık mesleklerde işsizliğin sistematik olarak arttığı da görülmemiş. Beklenen hareketin bu büyüklükte gerçekleşip gerçekleşmeyeceği, raporun ifadesiyle, teknolojinin gidişatına ve şirketlerin önümüzdeki yıllarda alacağı kararlara bağlı.
 
-## Net işin asıl kaynağı: nüfus, iklim, ticaret
+## Net İşin Asıl Kaynağı: Nüfus, İklim, Ticaret
 
 Tek tek eğilimler arasında en çok net işi büyüyen çalışma çağı ve genç nüfus getiriyor, 11,2 milyon. Bu eğilimi şirketi için önemli bulan işverenler ise yalnız dörtte bir kadar; rapor da nüfusun iş sayısını algılanandan daha fazla değiştirebileceğini yazıyor. Göçün ve iş gücü hareketliliğinin artması net 8 milyon iş daha ekliyor. Nüfus yaşlanması ise hemşirelik ile sosyal hizmet ve danışmanlık mesleklerindeki büyümenin en büyük nedeni.
 
@@ -68,11 +68,11 @@ Tek tek eğilimler arasında en çok net işi büyüyen çalışma çağı ve ge
 
 İş kaybettiren tek aile makroekonomi. Düşük büyüme ile yüksek faiz ve sermaye maliyeti birlikte yaklaşık 3 milyon net iş götürüyor; bu kayıp en çok mağaza satış elemanları, kasiyerler ve garsonlar gibi müşteriyle yüz yüze çalışanları etkiliyor.
 
-## Net rakamın göstermediği
+## Net Rakamın Göstermediği
 
 Raporun kendi uyarısı da bu yönde: bir çalışanın bu eğilimlerden nasıl etkileneceğini kendi mesleğinin doğan işler tarafında mı yoksa kaybolan işler tarafında mı kaldığı belirliyor; küresel net rakam bunu göstermiyor. Teknoloji eğilimleri bu nedenle net etkilerinin düşündürdüğünden daha fazla ilgiyi hak ediyor, çünkü çok sayıda çalışanı bir meslekten ötekine geçmek zorunda bırakacak. Dizinin sonraki iki yazısı bu ayrımın iki ucuna, küçülen ve büyüyen mesleklere bakıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 - Bütün rakamlar WEF'in İşlerin Geleceği Raporu 2027'den alındı: ana bulgular (s. 6–8), giriş (s. 10–11), 1. bölüm (s. 12–13), 2.2 ve 2.3. bölümler (s. 27–33).
 - "Doğan" ve "kaybolan" iş rakamları, işverenlerin meslek bazındaki beklentileri ile ILO istihdam verilerinden WEF'in yaptığı hesaptır. Yöntem raporun ekinde (s. 107) anlatılıyor.

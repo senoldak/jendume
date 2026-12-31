@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SK hynix ABD'de veri merkezi SSD üretimi için yeni fabrika kuruyor"
+title: "SK Hynix ABD'de Veri Merkezi SSD Üretimi İçin Yeni Fabrika Kuruyor"
 description: "SK hynix, yapay zekâ veri merkezlerinin artan depolama ihtiyacını karşılamak amacıyla ABD'de yeni bir fabrika kurma kararı aldı. Şirket, bu yatırımı finanse etmek için Solidigm'ın halka arz planlarını ise askıya aldı."
 category: teknoloji
 date: 2026-10-26T09:51:01.440Z

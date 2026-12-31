@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Control plane developed to route artificial intelligence workloads across clouds"
+title: "Control Plane Developed to Route Artificial Intelligence Workloads Across Clouds"
 description: "Seismora is developing a control plane that optimizes and distributes artificial intelligence tasks across devices, edge infrastructure, and cloud providers."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

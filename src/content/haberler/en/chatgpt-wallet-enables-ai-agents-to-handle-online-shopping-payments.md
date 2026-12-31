@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT Wallet enables AI agents to handle online shopping payments"
+title: "ChatGPT Wallet Enables AI Agents to Handle Online Shopping Payments"
 description: "OpenAI has introduced ChatGPT Wallet, a feature that allows users to securely make purchases through their AI agents."
 category: teknoloji
 date: 2026-11-13T19:50:51.882Z

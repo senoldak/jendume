@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mansa faces backlash over AI-generated microdrama project"
+title: "Mansa Faces Backlash over AI-Generated Microdrama Project"
 description: "Mansa's fully AI-generated microdrama has sparked intense social media debate, with critics arguing the technology threatens jobs for Black artists in Hollywood."
 category: yapay-zeka
 date: 2026-11-13T11:50:51.330Z

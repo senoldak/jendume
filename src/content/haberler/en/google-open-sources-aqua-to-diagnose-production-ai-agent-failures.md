@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google open-sources AQuA to diagnose production AI agent failures"
+title: "Google Open-Sources AQuA to Diagnose Production AI Agent Failures"
 description: "Google has open-sourced AQuA, a reference implementation designed to analyze production AI agent sessions and investigate root causes of silent failures."
 category: teknoloji
 date: 2026-11-13T15:50:53.241Z

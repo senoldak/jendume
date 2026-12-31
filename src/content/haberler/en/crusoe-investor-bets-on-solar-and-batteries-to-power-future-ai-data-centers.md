@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Crusoe investor bets on solar and batteries to power future AI data centers"
+title: "Crusoe Investor Bets on Solar and Batteries to Power Future AI Data Centers"
 description: "G2 Venture Partners suggests that off-grid solar power and long-duration energy storage are the most scalable solutions for the massive energy demands of AI."
 category: ekonomi
 date: 2026-11-25T09:51:01.441Z

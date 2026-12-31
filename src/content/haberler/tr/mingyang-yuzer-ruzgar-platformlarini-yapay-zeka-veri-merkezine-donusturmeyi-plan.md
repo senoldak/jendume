@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mingyang yüzer rüzgar platformlarını yapay zekâ veri merkezine dönüştürmeyi planlıyor"
+title: "Mingyang Yüzer Rüzgar Platformlarını Yapay Zekâ Veri Merkezine Dönüştürmeyi Planlıyor"
 description: "Mingyang, OceanX yüzer rüzgar platformlarına yapay zekâ iş yükleri için bilgi işlem kapasitesi eklemeyi araştırıyor."
 category: teknoloji
 date: 2026-10-20T19:50:57.434Z

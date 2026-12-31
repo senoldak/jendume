@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic CEO Dario Amodei yapay zekâ modellerinin çalışma prensibini açıkladı"
+title: "Anthropic CEO Dario Amodei Yapay Zekâ Modellerinin Çalışma Prensibini Açıkladı"
 description: "Anthropic CEO'su Dario Amodei, yapay zekâ modellerinin iç işleyişinin tam olarak anlaşılamadığını belirterek teknolojinin öngörülemez doğasına dikkat çekti."
 category: perspektif
 date: 2026-12-14T09:50:51.992Z

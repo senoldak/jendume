@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center memory bottlenecks are being solved with photonics"
+title: "Data Center Memory Bottlenecks Are Being Solved with Photonics"
 description: "Memory bottlenecks in AI infrastructure are being addressed through photonic-based shared memory solutions, improving energy efficiency."
 category: teknoloji
 date: 2026-11-18T19:50:53.615Z

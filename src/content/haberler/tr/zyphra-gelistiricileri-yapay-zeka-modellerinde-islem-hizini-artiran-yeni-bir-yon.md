@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zyphra geliştiricileri, yapay zekâ modellerinde işlem hızını artıran yeni bir yöntem tanıttı"
+title: "Zyphra Geliştiricileri, Yapay Zekâ Modellerinde İşlem Hızını Artıran Yeni Bir Yöntem Tanıttı"
 description: "Zyphra, devasa metin bağlamlarında işlem süresini ve maliyetini azaltan Zyphra Hierarchical Attention (ZHA) adlı yeni bir seyrek dikkat yöntemini duyurdu."
 category: teknoloji
 date: 2026-11-03T03:50:56.971Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic adopts super intelligence term in IPO filing following SEC request"
+title: "Anthropic Adopts Super Intelligence Term in IPO Filing Following SEC Request"
 description: "The US Securities and Exchange Commission asked Anthropic to use Donald Trump's preferred terminology in its record share sale prospectus."
 category: ekonomi
 date: 2026-12-24T13:50:55.348Z

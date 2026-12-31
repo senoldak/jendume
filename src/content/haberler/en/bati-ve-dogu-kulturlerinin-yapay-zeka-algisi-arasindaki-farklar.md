@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cultural roots shape Western and Eastern perceptions of artificial intelligence"
+title: "Cultural Roots Shape Western and Eastern Perceptions of Artificial Intelligence"
 description: "While Western approaches to artificial intelligence are heavily influenced by theological fears and apocalyptic narratives, Chinese society views the technology as a key industrial revolution and collaborative tool."
 category: perspektif
 date: 2026-10-20T09:50:56.012Z

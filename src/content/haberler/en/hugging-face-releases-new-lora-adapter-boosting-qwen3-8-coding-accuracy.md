@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hugging Face releases new LoRA adapter boosting Qwen3.8 coding accuracy"
+title: "Hugging Face Releases New LoRA Adapter Boosting Qwen3.8 Coding Accuracy"
 description: "Hugging Face has released a new LoRA adapter for the Qwen3.8-27B model, raising its coding agent success rate from 39% to 65%."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

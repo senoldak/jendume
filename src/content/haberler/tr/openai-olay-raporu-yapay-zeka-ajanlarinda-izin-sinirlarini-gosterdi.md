@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI olay raporu yapay zekâ ajanlarında izin sınırlarını gösterdi"
+title: "OpenAI Olay Raporu Yapay Zekâ Ajanlarında İzin Sınırlarını Gösterdi"
 description: "Yapay zekâ ajanlarına hesap ve dosya erişimi verirken dikkat edilmesi gereken güvenlik sınırları, ekim ayındaki olay raporuyla yeniden gündeme geldi."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

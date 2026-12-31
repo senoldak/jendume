@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ericsson report shows generative AI increased mobile traffic fivefold globally"
+title: "Ericsson Report Shows Generative AI Increased Mobile Traffic Fivefold Globally"
 description: "Generative AI applications are driving mobile traffic growth as technological roadmaps outline the future of global connectivity."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

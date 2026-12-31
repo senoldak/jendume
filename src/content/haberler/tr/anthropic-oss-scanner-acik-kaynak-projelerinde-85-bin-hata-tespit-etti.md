@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic OSS Scanner açık kaynak projelerinde 85 bin hata tespit etti"
+title: "Anthropic OSS Scanner Açık Kaynak Projelerinde 85 Bin Hata Tespit Etti"
 description: "Yapay zekâ destekli kod tarama aracı, açık kaynak projelerindeki güvenlik açıklarını tespit ederek geliştiricilere rehberlik ediyor."
 category: teknoloji
 date: 2026-12-25T17:50:58.351Z

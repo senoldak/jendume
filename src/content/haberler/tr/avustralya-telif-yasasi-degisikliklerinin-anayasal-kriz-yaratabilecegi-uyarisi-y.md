@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya telif yasası değişikliklerinin anayasal kriz yaratabileceği uyarısı yapıldı"
+title: "Avustralya Telif Yasası Değişikliklerinin Anayasal Kriz Yaratabileceği Uyarısı Yapıldı"
 description: "Avustralya'da yapay zekâ şirketlerinin telifli materyalleri izinsiz kullanmasına yönelik olası yasa değişiklikleri, anayasa ihlali ve küresel tazminat davaları riski doğurabilir."
 category: dunya
 date: 2026-10-30T15:51:54.513Z

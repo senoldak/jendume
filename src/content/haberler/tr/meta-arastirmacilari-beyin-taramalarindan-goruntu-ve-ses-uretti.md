@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta araştırmacıları beyin taramalarından görüntü ve ses üretti"
+title: "Meta Araştırmacıları Beyin Taramalarından Görüntü ve Ses Üretti"
 description: "Meta FAIR ekibi, film izleyen kişilerin fMRI taramalarından yaklaşık görüntü ve ses elde eden bir deney yayımladı."
 category: bilim
 date: 2026-12-13T21:50:51.136Z

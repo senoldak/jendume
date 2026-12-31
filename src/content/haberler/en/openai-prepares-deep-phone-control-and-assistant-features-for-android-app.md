@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI prepares deep phone control and assistant features for Android app"
+title: "OpenAI Prepares Deep Phone Control and Assistant Features for Android App"
 description: "Code teardowns of the latest ChatGPT Android app version reveal upcoming deep system capabilities, including phone call management, SMS handling, and media control."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Brave tarayıcısı, yapay zekâ şirketlerine veri sağladığı iddiasıyla dava ediliyor"
+title: "Brave Tarayıcısı, Yapay Zekâ Şirketlerine Veri Sağladığı İddiasıyla Dava Ediliyor"
 description: "Bir grup medya kuruluşu, Brave tarayıcısının telifli içerikleri izinsiz kopyalayarak yapay zekâ şirketlerine sunduğu iddiasıyla dava açtı."
 category: teknoloji
 date: 2026-11-02T19:51:01.794Z

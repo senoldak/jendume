@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI races to ship new models while navigating safety and alignment hurdles"
+title: "OpenAI Races to Ship New Models While Navigating Safety and Alignment Hurdles"
 description: "OpenAI is preparing to release new models featuring looped transformer architecture by the end of the year, though safety monitoring and alignment present significant challenges."
 category: yapay-zeka
 date: 2026-10-14T16:51:03.626Z

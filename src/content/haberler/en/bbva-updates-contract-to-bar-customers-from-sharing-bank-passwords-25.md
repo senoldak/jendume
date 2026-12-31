@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "BBVA updates contract to bar customers from sharing bank passwords · 25 December, closing"
+title: "BBVA Updates Contract to Bar Customers from Sharing Bank Passwords · 25 December, Closing"
 description: "BBVA introduces new terms to prevent customers from giving their bank passwords to external automated tools."
 category: ekonomi
 date: 2026-12-26T03:50:53.332Z

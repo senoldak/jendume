@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, arama verilerinin yapay zekâ eğitiminde kullanılmasını engelleyen yeni ayarlar sunuyor"
+title: "Google, Arama Verilerinin Yapay Zekâ Eğitiminde Kullanılmasını Engelleyen Yeni Ayarlar Sunuyor"
 description: "Google, kullanıcıların arama geçmişini silmeden gelecekteki arama verilerinin yapay zekâ eğitimine dahil edilmesini engelleyecek yeni bir kontrol seçeneği getiriyor."
 category: teknoloji
 date: 2026-11-30T21:50:50.425Z

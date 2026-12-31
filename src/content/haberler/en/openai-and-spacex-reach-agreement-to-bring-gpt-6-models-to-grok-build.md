@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and SpaceX reach agreement to bring GPT-6 models to Grok Build"
+title: "OpenAI and SpaceX Reach Agreement to Bring GPT-6 Models to Grok Build"
 description: "OpenAI has reached an agreement with SpaceX to allow the use of GPT-6 models on the Grok Build platform."
 category: ekonomi
 date: 2026-12-03T15:50:54.967Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Android Auto için Gemini Kişisel Zeka özelliği sunuluyor"
+title: "Android Auto İçin Gemini Kişisel Zeka Özelliği Sunuluyor"
 description: "Google, Android Auto ve yerleşik araç sistemleri için Gemini Kişisel Zeka özelliğini kademeli olarak dağıtmaya başladığını duyurdu."
 category: teknoloji
 date: 2026-10-21T07:50:55.213Z

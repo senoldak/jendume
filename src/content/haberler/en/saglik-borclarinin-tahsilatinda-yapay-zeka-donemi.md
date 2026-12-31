@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Artificial intelligence takes over medical debt collection in US"
+title: "Artificial Intelligence Takes Over Medical Debt Collection in US"
 description: "Rising medical debt and recent healthcare reforms in the US are driving hospitals and insurers to adopt artificial intelligence for billing and collection."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

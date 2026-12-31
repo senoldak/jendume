@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic launches Claude Fable 5.2 and Mythos 5.2 models"
+title: "Anthropic Launches Claude Fable 5.2 and Mythos 5.2 Models"
 description: "Anthropic has released its latest models optimized for complex technical tasks. Fable 5.2 offers faster and more cost-effective performance, while Mythos 5.2 focuses on enhanced security for specialized use cases."
 category: yapay-zeka
 date: 2026-11-09T19:50:52.824Z

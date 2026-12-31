@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TSMC ve veri merkezleri Arizona'nın su kaynaklarını zorluyor"
+title: "TSMC ve Veri Merkezleri Arizona'nın Su Kaynaklarını Zorluyor"
 description: "Arizona'daki devasa çip üretim tesisleri ve yeni veri merkezi projeleri, eyaletin kısıtlı su kaynakları üzerinde ciddi bir baskı oluşturuyor."
 category: teknoloji
 date: 2026-10-29T13:51:56.560Z

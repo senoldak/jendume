@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yeni yapay zekâ veri toplama şartları nedeniyle tepki çekti"
+title: "Meta Yeni Yapay Zekâ Veri Toplama Şartları Nedeniyle Tepki Çekti"
 description: "Meta, işletme hesaplarının web sitelerini yapay zekâ modellerini eğitmek amacıyla tarayabilmesine olanak tanıyan hizmet şartlarını güncelledi ve ardından gelen tepkiler üzerine geri adım atmak zorunda kaldı."
 category: perspektif
 date: 2026-10-27T09:50:59.615Z

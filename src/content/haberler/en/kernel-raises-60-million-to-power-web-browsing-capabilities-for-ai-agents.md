@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "KERNEL raises $60 million to power web browsing capabilities for AI agents"
+title: "KERNEL Raises $60 Million to Power Web Browsing Capabilities for AI Agents"
 description: "KERNEL, a platform enabling AI agents to navigate the web like humans, has raised $60 million, reaching a $600 million valuation."
 category: teknoloji
 date: 2026-12-01T17:51:05.276Z

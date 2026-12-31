@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teknoloji elitleri zekâyı altın gibi istifliyor"
+title: "Teknoloji Elitleri Zekâyı Altın Gibi İstifliyor"
 description: "Yapay zekâ dünyasındaki güç odaklarının, zekâyı kıt bir kaynak olarak görüp kontrol etmeye çalışması merkantilist bir yaklaşıma benzetiliyor."
 category: perspektif
 date: 2026-11-02T19:51:01.794Z

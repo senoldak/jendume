@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers find human brains process languages with a shared neural code"
+title: "MIT Researchers Find Human Brains Process Languages with a Shared Neural Code"
 description: "MIT researchers used artificial intelligence models to reveal that human brains share a common neural code across 21 different languages."
 category: bilim
 date: 2026-11-24T05:50:52.582Z

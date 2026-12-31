@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Grok Imagine ile üretilen yedi dakikalık Odyssey ilk bölümü yayınlandı"
+title: "Grok Imagine ile Üretilen Yedi Dakikalık Odyssey İlk Bölümü Yayınlandı"
 description: "Elon Musk'ın yapay zekâ video aracı Grok Imagine kullanılarak hazırlanan epik Odyssey uyarlamasının ilk bölümü X üzerinde izleyicilerle buluştu."
 category: yapay-zeka
 date: 2026-10-28T15:52:39.784Z

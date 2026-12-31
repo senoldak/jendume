@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia Run ai deal faces reversal by European court ruling"
+title: "Nvidia Run Ai Deal Faces Reversal by European Court Ruling"
 description: "Europe’s second-highest court has annulled the European Commission's decision to review Nvidia's acquisition of AI startup Run:ai."
 category: dunya
 date: 2026-12-16T09:50:52.779Z

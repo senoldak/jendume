@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Uygulama mağazalarındaki yapay zekâ filtreleri çocukların güvenliğini koruyamıyor"
+title: "Uygulama Mağazalarındaki Yapay Zekâ Filtreleri Çocukların Güvenliğini Koruyamıyor"
 description: "Tech Transparency Project tarafından hazırlanan yeni bir rapor, Apple ve Google mağazalarındaki ebeveyn denetimlerinin çocukların yapay zekâ tabanlı müstehcen içerik uygulamalarına erişmesini engelleyemediğini ortaya koydu."
 category: perspektif
 date: 2026-10-19T11:50:54.213Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SAP yapay zekâ alanını büyütmek için Pigment şirketini satın alıyor"
+title: "SAP Yapay Zekâ Alanını Büyütmek İçin Pigment Şirketini Satın Alıyor"
 description: "Yazılım devi SAP, yapay zekâ ve iş planlama yeteneklerini güçlendirmek amacıyla Paris merkezli yazılım girişimi Pigment ile özel görüşmeler yürütüyor."
 category: ekonomi
 date: 2026-12-22T07:50:54.913Z

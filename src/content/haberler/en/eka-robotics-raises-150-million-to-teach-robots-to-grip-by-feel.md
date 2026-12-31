@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Eka Robotics raises $150 million to teach robots to grip by feel"
+title: "Eka Robotics Raises $150 Million to Teach Robots to Grip by Feel"
 description: "Cambridge-based AI startup Eka Robotics has raised a $150 million Series A funding round to develop robots that handle objects through touch and force feedback."
 category: teknoloji
 date: 2026-10-23T13:51:03.338Z

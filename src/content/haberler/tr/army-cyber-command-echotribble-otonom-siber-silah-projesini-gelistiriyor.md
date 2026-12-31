@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Army Cyber Command ECHOTRIBBLE otonom siber silah projesini geliştiriyor"
+title: "Army Cyber Command ECHOTRIBBLE Otonom Siber Silah Projesini Geliştiriyor"
 description: "ABD ordusunun siber birimi, ağlar arasında kendi başına yayılarak hedefleri etkisiz hale getirebilecek otonom yapay zekâ ajanları geliştirmek için çalışıyor."
 category: perspektif
 date: 2026-10-20T13:50:57.703Z

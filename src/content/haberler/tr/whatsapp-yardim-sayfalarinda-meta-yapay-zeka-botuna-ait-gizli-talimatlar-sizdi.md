@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "WhatsApp yardım sayfalarında Meta yapay zekâ botuna ait gizli talimatlar sızdı"
+title: "WhatsApp Yardım Sayfalarında Meta Yapay Zekâ Botuna Ait Gizli Talimatlar Sızdı"
 description: "WhatsApp'ın destek sayfalarında Meta'nın sohbet botuna verilen gizli talimatlar ve yönlendirmeler kaynak kodlarında ortaya çıktı."
 category: teknoloji
 date: 2026-10-19T17:50:57.903Z

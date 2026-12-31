@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Darmok yapay zekâ modeli bulmacada insan şampiyonları geride bıraktı"
+title: "Darmok Yapay Zekâ Modeli Bulmacada İnsan Şampiyonları Geride Bıraktı"
 description: "Darmok adlı yapay zekâ programı, bulmaca yarışmasının finalini en genç insandan daha hızlı bitirdi."
 category: bilim
 date: 2026-10-20T19:50:57.434Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Blackstone executive Jas Khaira says fears over AI infrastructure debt are overblown"
+title: "Blackstone Executive Jas Khaira Says Fears over AI Infrastructure Debt Are Overblown"
 description: "Private equity giant Blackstone executive Jas Khaira argued that market concerns regarding accumulated debt in AI buildouts are exaggerated, emphasizing strong backing from reliable tech giants."
 category: ekonomi
 date: 2026-10-22T03:50:54.679Z

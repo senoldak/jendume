@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft offers voluntary buyouts to 60,000 employees amid AI investments"
+title: "Microsoft Offers Voluntary Buyouts to 60,000 Employees amid AI Investments"
 description: "Microsoft has launched a voluntary exit program for about 60,000 employees as the company ramps up investments in artificial intelligence infrastructure."
 category: ekonomi
 date: 2026-10-27T03:50:58.522Z

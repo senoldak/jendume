@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI introduces Pando Git backend to cut latency and scale AI development"
+title: "OpenAI Introduces Pando Git Backend to Cut Latency and Scale AI Development"
 description: "OpenAI has unveiled Pando, a new Git-compatible server backend designed to handle massive parallel workloads from AI coding agents and engineers."
 category: teknoloji
 date: 2026-11-03T07:51:00.640Z

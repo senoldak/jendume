@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Applied Compute secures 350 million dollars in funding at a valuation of 3.25 billion dollars"
+title: "Applied Compute Secures 350 Million Dollars in Funding at a Valuation of 3.25 Billion Dollars"
 description: "US-based artificial intelligence startup Applied Compute has raised 350 million dollars in a funding round led by Elad Gil, bringing its valuation to 3.25 billion dollars."
 category: ekonomi
 date: 2026-11-03T11:50:58.091Z

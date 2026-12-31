@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Healthcare systems adopt computer-use AI agents to automate administrative tasks"
+title: "Healthcare Systems Adopt Computer-Use AI Agents to Automate Administrative Tasks"
 description: "New AI agents capable of navigating software interfaces are streamlining complex healthcare workflows, from patient records to insurance authorizations."
 category: yapay-zeka
 date: 2026-11-16T19:13:24.746Z

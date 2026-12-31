@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple develops autonomous AI agent to control devices and apps"
+title: "Apple Develops Autonomous AI Agent to Control Devices and Apps"
 description: "Apple is developing an autonomous AI agent capable of managing apps, writing code, and navigating devices on behalf of users. Simultaneously, the company is implementing stricter security measures that limit third-party AI access on macOS."
 category: teknoloji
 date: 2026-11-20T15:51:01.496Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cohere, Transcribe 2 modelini ve yeni Nano sürümünü tanıttı"
+title: "Cohere, Transcribe 2 Modelini ve Yeni Nano Sürümünü Tanıttı"
 description: "Cohere, ses tanıma teknolojisinde çıtayı yükselten Transcribe 2 modelini ve cihaz üzerinde çalışabilen Nano sürümünü piyasaya sürdü."
 category: yapay-zeka
 date: 2026-12-07T19:50:54.691Z

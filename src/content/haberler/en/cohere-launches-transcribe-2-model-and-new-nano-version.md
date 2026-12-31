@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cohere launches Transcribe 2 model and new Nano version"
+title: "Cohere Launches Transcribe 2 Model and New Nano Version"
 description: "Cohere has released Transcribe 2, an upgraded transcription model, alongside a new Nano version designed to run on consumer hardware."
 category: yapay-zeka
 date: 2026-12-07T19:50:54.691Z

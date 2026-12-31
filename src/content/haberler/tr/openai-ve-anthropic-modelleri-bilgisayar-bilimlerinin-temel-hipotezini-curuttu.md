@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Anthropic modelleri bilgisayar bilimlerinin temel hipotezini çürüttü"
+title: "OpenAI ve Anthropic Modelleri Bilgisayar Bilimlerinin Temel Hipotezini Çürüttü"
 description: "OpenAI ve Anthropic modelleri, bilgisayar bilimleri ile biyolojide onlarca yıldır kabul gören üstel zaman hipotezini geçersiz kıldı."
 category: bilim
 date: 2026-10-30T11:51:34.759Z

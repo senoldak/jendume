@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Aramco finalizes acquisition of 49 percent stake in HUMAIN"
+title: "Aramco Finalizes Acquisition of 49 Percent Stake in HUMAIN"
 description: "Saudi oil giant Aramco has completed the acquisition of a 49 percent stake in artificial intelligence company HUMAIN, injecting cash and digital assets."
 category: ekonomi
 date: 2026-11-02T05:51:01.881Z

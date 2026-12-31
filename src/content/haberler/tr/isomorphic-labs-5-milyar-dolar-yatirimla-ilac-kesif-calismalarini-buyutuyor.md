@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Isomorphic Labs 5 milyar dolar yatırımla ilaç keşif çalışmalarını büyütüyor"
+title: "Isomorphic Labs 5 Milyar Dolar Yatırımla İlaç Keşif Çalışmalarını Büyütüyor"
 description: "Yapay zekâ destekli biyoteknoloji girişimi Isomorphic Labs, C serisi yatırım turunda 5 milyar dolar finansman sağladı."
 category: ekonomi
 date: 2026-11-17T13:50:57.134Z

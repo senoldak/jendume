@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Turkey artificial intelligence startups surpass the 500 milestone"
+title: "Turkey Artificial Intelligence Startups Surpass the 500 Milestone"
 description: "The latest ecosystem map shows the number of AI startups in Turkey has reached 504."
 category: ekonomi
 date: 2026-10-17T11:50:53.524Z

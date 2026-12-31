@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA, Nemotron-Labs-Sigma modelleriyle dil işleme teknolojisinde yeni bir yöntem sunuyor"
+title: "NVIDIA, Nemotron-Labs-Sigma Modelleriyle Dil İşleme Teknolojisinde Yeni Bir Yöntem Sunuyor"
 description: "NVIDIA, metin üretiminde \"sürekli difüzyon\" yöntemini kullanan 14 farklı açık kaynaklı dil modelini kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-20T19:51:02.484Z

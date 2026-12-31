@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Exa Labs raises $500 million to advance search technologies for AI applications"
+title: "Exa Labs Raises $500 Million to Advance Search Technologies for AI Applications"
 description: "Exa Labs, which develops search tools for AI applications, has reached a $7 billion valuation following its latest funding round."
 category: ekonomi
 date: 2026-12-09T21:50:49.330Z

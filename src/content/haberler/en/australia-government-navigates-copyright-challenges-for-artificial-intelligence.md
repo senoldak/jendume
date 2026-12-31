@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australia government navigates copyright challenges for artificial intelligence models"
+title: "Australia Government Navigates Copyright Challenges for Artificial Intelligence Models"
 description: "The Australian government faces a critical crossroads in balancing the rapid advancement of AI models with the protection of intellectual property and creative industries."
 category: perspektif
 date: 2026-11-11T03:50:50.939Z

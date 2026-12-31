@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI Dots and Meta Muse tested in real-world scenarios"
+title: "OpenAI Dots and Meta Muse Tested in Real-World Scenarios"
 description: "Six major AI agents were tested over a 24-hour period to evaluate their browser control and task-following capabilities."
 category: yapay-zeka
 date: 2026-10-27T09:50:59.615Z

@@ -5,7 +5,7 @@ lang: en
 esId: "olcekleme-yasalari-nedir"
 kjede: {"runder":{"grafik":1,"redaksiyon":2},"kontrollert":169,"hentet":0}
 uretim: yazi-isleri
-title: "Scaling laws: how model size, data and compute shape loss"
+title: "Scaling Laws: How Model Size, Data and Compute Shape Loss"
 description: "The loss of language models follows a power law in model size, data and compute, according to a preprint from January 2020. Its rule for splitting a compute budget was revised in March 2022, after tests on over 400 models."
 category: yapay-zeka
 why_matters: "Scaling laws decide how a fixed training budget is split between a bigger model and more training text. Three preprints, from January 2020, March 2022 and April 2024, gave different answers to that question, and the answer changes what a well-trained model looks like."
@@ -19,19 +19,19 @@ Making a language model bigger, giving it more text or spending more computing p
 
 All three papers are available as arXiv versions, and an arXiv preprint has not been peer reviewed. The findings below belong to their authors.
 
-## What does a scaling law measure?
+## What Does a Scaling Law Measure?
 
 Every scaling law is built on one quantity, loss: a number that says how badly a model predicts the next token, the small piece of text a language model reads and writes. Lower is better. The authors of the first paper, researchers at OpenAI and Johns Hopkins University, summed up their result in one sentence: “The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude.”
 
 In a power law, each multiplication of the input buys the same fraction of improvement; it does not buy a fixed amount. The paper gives three exponents: 0.076 for the number of parameters, 0.095 for the size of the training data and 0.050 for compute. The 0.95 factor comes from the first of these, the exponent for parameters, and it applies again with each further doubling of model size. The models in that study ranged from 768 parameters to 1.5 billion, not counting the embedding layer.
 
-## How the first paper split the budget
+## How the First Paper Split the Budget
 
 For a fixed compute budget, the first paper found that the best model size grows with compute to the power 0.73, and the data needed grows only to the power 0.27. Its authors put it this way: “Larger models are significantly more sample-efficient, such that optimally compute-efficient training involves training very large models on a relatively modest amount of data and stopping significantly before convergence.”
 
 That paper also reports a rule for overfitting, the point where a model memorises its training text instead of learning from it: every time model size grows 8 times, data needs to grow only about 5 times to avoid it. As the second paper summarised it in March 2022, the first paper's rule for splitting compute meant that with 10 times more compute, the model should grow 5.5 times and the training data only 1.8 times.
 
-## Why the second paper grew model and data together
+## Why the Second Paper Grew Model and Data Together
 
 Researchers at DeepMind set out to “investigate the optimal model size and number of tokens for training a transformer language model under a given compute budget.” They trained over 400 language models, from 70 million to over 16 billion parameters, and estimated the answer with three separate methods.
 
@@ -56,11 +56,11 @@ On the MMLU benchmark, [a fixed set of test questions](/en/news/uk-ai-security-i
 ![Bar chart: The smaller Chinchilla scored higher than Gopher on MMLU: MMLU accuracy: Gopher: 60.0%, Chinchilla: 67.6%.](/grafik/olcekleme-yasalari-nedir/graf-5.svg)
 *MMLU average accuracy, per cent. Source: arXiv (Training Compute-Optimal Large Language Models, 2203.15556v1).*
 
-## Why were models trained on so little data?
+## Why Were Models Trained on So Little Data?
 
 According to the authors of the second paper, published in March 2022, large models had been built under the earlier rule: “We find that current large language models are significantly undertrained, a consequence of the recent focus on scaling language models whilst keeping the amount of training data constant.”
 
-## What the replication found in April 2024
+## What the Replication Found in April 2024
 
 Researchers at Epoch AI tried to reproduce the third method of the second paper, the formula that models loss directly from model size and data. To do so, they extracted data points from a figure in that paper and fitted the formula again. Their summary: “We find that the reported estimates are inconsistent with their first two estimation methods, fail at fitting the extracted data, and report implausibly narrow confidence intervals”.
 
@@ -80,7 +80,7 @@ For the share of compute that should go to model size, a third exponent that the
 
 The fits also disagree on the number of training tokens per parameter. According to the replication from April 2024, the rule derived from the published parameters does not match the ratio actually used to train Chinchilla, while its own fit does.
 
-## What it shows, and what it does not
+## What It Shows, and What It Does Not
 
 Scaling laws describe how loss, an average prediction error on text, changes with model size, data and compute within the range the authors tested. These fits to experiments are not laws of nature, and the largest model sizes in this article are projections from them.
 

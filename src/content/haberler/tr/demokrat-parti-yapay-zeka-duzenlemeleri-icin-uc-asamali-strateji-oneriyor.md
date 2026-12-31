@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Demokrat Parti yapay zekâ düzenlemeleri için üç aşamalı strateji öneriyor"
+title: "Demokrat Parti Yapay Zekâ Düzenlemeleri İçin Üç Aşamalı Strateji Öneriyor"
 description: "Demokrat Parti, büyük teknoloji şirketlerinin gücünü sınırlamayı ve yapay zekâyı kamu yararına dönüştürmeyi hedefleyen yeni bir politika stratejisi sunuyor."
 category: dunya
 date: 2026-11-25T13:50:54.850Z

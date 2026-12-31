@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş yerlerinde yapay zekâ kullanımı çalışanlara olan güveni zedeliyor"
+title: "İş Yerlerinde Yapay Zekâ Kullanımı Çalışanlara Olan Güveni Zedeliyor"
 description: "Şirketlerin çalışanlarını yapay zekâ araçlarını kullanmaya zorlaması, beklenmedik bir güven krizine yol açıyor. Yeni araştırmalar, yapay zekâ desteği alan çalışanların yöneticileri tarafından daha az güvenilir bulunduğunu ortaya koyuyor."
 category: perspektif
 date: 2026-11-07T17:50:51.988Z

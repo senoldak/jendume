@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI executive Chris Lehane says AI will dominate the 2028 US presidential election"
+title: "OpenAI Executive Chris Lehane Says AI Will Dominate the 2028 US Presidential Election"
 description: "According to a memo by OpenAI Chief Global Affairs Officer Chris Lehane, artificial intelligence will be the top issue in the 2028 US presidential election."
 category: dunya
 date: 2026-11-02T15:51:02.238Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Artificial neural networks can build their own learning machinery"
+title: "Artificial Neural Networks Can Build Their Own Learning Machinery"
 description: "MIT researchers demonstrate that artificial neural networks can organize themselves and build their own learning machinery without the guiding hand of an external developer."
 category: bilim
 date: 2026-10-13T22:51:05.691Z

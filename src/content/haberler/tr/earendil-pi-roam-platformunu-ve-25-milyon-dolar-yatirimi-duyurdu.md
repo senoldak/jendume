@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Earendil, Pi Roam platformunu ve 25 milyon dolar yatırımı duyurdu"
+title: "Earendil, Pi Roam Platformunu ve 25 Milyon Dolar Yatırımı Duyurdu"
 description: "Viyana merkezli yapay zekâ girişimi Earendil, çok oyunculu yapay zekâ ajanları geliştirmeye olanak tanıyan açık kaynaklı platformu Pi Roam'u duyurdu ve 25 milyon dolar tohum yatırımı aldı."
 category: teknoloji
 date: 2026-12-21T17:50:58.881Z

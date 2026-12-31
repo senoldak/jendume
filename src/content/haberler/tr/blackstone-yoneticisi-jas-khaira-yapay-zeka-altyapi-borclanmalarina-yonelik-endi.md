@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Blackstone yöneticisi Jas Khaira yapay zekâ altyapı borçlanmalarına yönelik endişelerin abartılı olduğunu belirtti"
+title: "Blackstone Yöneticisi Jas Khaira Yapay Zekâ Altyapı Borçlanmalarına Yönelik Endişelerin Abartılı Olduğunu Belirtti"
 description: "Özel sermaye devi Blackstone'un yöneticisi Jas Khaira, yapay zekâ altyapı projelerinin birikmiş borçlarına dair endişelerin yersiz olduğunu savunarak sistemin sağlam şirketlere dayandığını vurguladı."
 category: ekonomi
 date: 2026-10-22T03:50:54.679Z

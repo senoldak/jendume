@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Araştırma şirketlerin yapay zekâ ajanlarını kontrol etmekte zorlandığını gösteriyor"
+title: "Araştırma Şirketlerin Yapay Zekâ Ajanlarını Kontrol Etmekte Zorlandığını Gösteriyor"
 description: "Yapay zekâ ajanlarının iş dünyasında kullanımı hızla artarken güvenlik riskleri de büyüyor. Yeni bir araştırma, şirketlerin çoğunun tehlikeye giren bir ajanın erişimini bir saatten uzun sürede kesebildiğini ortaya koyuyor."
 category: perspektif
 date: 2026-12-08T19:50:54.853Z

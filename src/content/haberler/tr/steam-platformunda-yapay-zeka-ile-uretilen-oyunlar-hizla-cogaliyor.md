@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Steam platformunda yapay zekâ ile üretilen oyunlar hızla çoğalıyor"
+title: "Steam Platformunda Yapay Zekâ ile Üretilen Oyunlar Hızla Çoğalıyor"
 description: "Yapay zekâ kodlama araçları, video oyunlarının hızla kopyalanmasını ve benzerlerinin piyasaya sürülmesini sağlayarak bağımsız geliştiricileri zor durumda bırakıyor."
 category: teknoloji
 date: 2026-12-19T17:50:52.305Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google MedGemma 2 modelleri internete bağlanmadan çalışabiliyor"
+title: "Google MedGemma 2 Modelleri İnternete Bağlanmadan Çalışabiliyor"
 description: "Google'ın yeni tıp odaklı yapay zekâ modelleri MedGemma 2, gizliliğe önem veren kullanıcılar için internet bağlantısına ihtiyaç duymadan yerel cihazlarda çalışabiliyor."
 category: teknoloji
 date: 2026-12-08T07:50:53.510Z

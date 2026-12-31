@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Barclays yapay zekâ odaklı yapılanma ile 5 bin kişiyi işten çıkarıyor"
+title: "Barclays Yapay Zekâ Odaklı Yapılanma ile 5 Bin Kişiyi İşten Çıkarıyor"
 description: "Londra merkezli banka Barclays, yapay zekâ destekli yeniden yapılanma ve dijital dönüşüm hamlesi kapsamında 5 bin çalışanıyla yolları ayırıyor."
 category: ekonomi
 date: 2026-10-23T03:50:56.832Z

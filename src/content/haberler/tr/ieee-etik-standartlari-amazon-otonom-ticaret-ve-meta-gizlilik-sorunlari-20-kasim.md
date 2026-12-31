@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IEEE etik standartları, Amazon otonom ticaret ve Meta gizlilik sorunları · 20 Kasım, açılış"
+title: "IEEE Etik Standartları, Amazon Otonom Ticaret ve Meta Gizlilik Sorunları · 20 Kasım, Açılış"
 description: "Yapay zekâ dünyasında etik tasarım ilkelerinin onuncu yılı kutlanırken, otonom ajanların ticari yetenekleri artıyor ve veri gizliliği sorunları derinleşiyor."
 category: perspektif
 date: 2026-11-20T09:50:53.760Z

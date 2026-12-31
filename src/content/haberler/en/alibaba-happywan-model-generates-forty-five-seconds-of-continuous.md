@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba HappyWan model generates forty-five seconds of continuous video"
+title: "Alibaba HappyWan Model Generates Forty-Five Seconds of Continuous Video"
 description: "Alibaba's new model HappyWan enables forty-five seconds of continuous video generation and advanced editing capabilities in a single pass."
 category: yapay-zeka
 date: 2026-12-14T17:50:54.497Z

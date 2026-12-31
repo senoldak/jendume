@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Robotic systems now paint with dynamic brushstrokes like human artists"
+title: "Robotic Systems Now Paint with Dynamic Brushstrokes like Human Artists"
 description: "Researchers at the Chinese Academy of Sciences have developed a multi-agent robotic system capable of mimicking the intricate brushwork of human artists."
 category: bilim
 date: 2026-12-14T15:50:50.912Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Allen Institute releases Molmo 3 with spatial understanding capabilities"
+title: "Allen Institute Releases Molmo 3 with Spatial Understanding Capabilities"
 description: "The Allen Institute has released Molmo 3 in four-billion and eight-billion parameter versions, making its code, weights, and training data fully open source."
 category: teknoloji
 date: 2026-12-12T13:50:55.455Z

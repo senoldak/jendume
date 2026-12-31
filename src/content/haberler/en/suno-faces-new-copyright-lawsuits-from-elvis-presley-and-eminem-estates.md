@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Suno faces new copyright lawsuits from Elvis Presley and Eminem estates"
+title: "Suno Faces New Copyright Lawsuits from Elvis Presley and Eminem Estates"
 description: "Music generation platform Suno is being sued by the estates of Elvis Presley and Eminem's publisher for alleged copyright infringement and unauthorized vocal replication."
 category: perspektif
 date: 2026-11-12T11:50:52.435Z

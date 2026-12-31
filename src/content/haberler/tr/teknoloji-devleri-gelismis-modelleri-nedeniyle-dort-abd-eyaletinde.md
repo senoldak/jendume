@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teknoloji devleri gelişmiş modelleri nedeniyle dört ABD eyaletinde dava edildi"
+title: "Teknoloji Devleri Gelişmiş Modelleri Nedeniyle Dört ABD Eyaletinde Dava Edildi"
 description: "Dört ABD eyaletinin başsavcısı, yapay zekâ modellerini nükleer silahlarla kıyaslayarak şirketlere karşı kapsamlı bir yasal süreç başlattı."
 category: dunya
 date: 2026-12-16T21:50:56.795Z

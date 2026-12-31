@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Abdul El-Sayed proposes public control plan for AI companies"
+title: "Abdul El-Sayed Proposes Public Control Plan for AI Companies"
 description: "Michigan Senate candidate Abdul El-Sayed has introduced a reform plan aimed at increasing public oversight in AI governance and limiting the influence of tech giants over the sector."
 category: dunya
 date: 2026-10-29T13:51:56.560Z

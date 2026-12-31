@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Runtime governance becomes critical as enterprise AI agents spread"
+title: "Runtime Governance Becomes Critical as Enterprise AI Agents Spread"
 description: "As companies deploy around-the-clock autonomous AI agents, ensuring proper runtime governance and data security has emerged as a major enterprise challenge."
 category: teknoloji
 date: 2026-10-13T08:50:26.774Z

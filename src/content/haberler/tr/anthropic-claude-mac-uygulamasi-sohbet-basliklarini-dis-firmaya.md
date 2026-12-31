@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Claude Mac uygulaması sohbet başlıklarını dış firmaya gönderdi"
+title: "Anthropic Claude Mac Uygulaması Sohbet Başlıklarını Dış Firmaya Gönderdi"
 description: "Araştırmacılar, yapay zekâ asistanı Claude'un Mac uygulamasının özel sohbet başlıklarını dolandırıcılık tespiti yapan Sift adlı dış firmaya ilettiğini ortaya koydu."
 category: perspektif
 date: 2026-12-31T13:51:02.180Z

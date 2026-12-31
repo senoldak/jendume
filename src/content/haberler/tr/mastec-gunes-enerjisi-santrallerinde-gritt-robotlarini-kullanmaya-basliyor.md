@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MasTec, güneş enerjisi santrallerinde Gritt robotlarını kullanmaya başlıyor"
+title: "MasTec, Güneş Enerjisi Santrallerinde Gritt Robotlarını Kullanmaya Başlıyor"
 description: "Güneş enerjisi santrallerinin kurulumu, yapay zekâ destekli robotik kollarla hızlanıyor. İnşaat devi, panel yerleştirme sürecini otomatize etmek için yeni bir iş birliğine gitti."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude Managed Agents hizmetini şirketlerin kendi sunucularında çalıştırmasına izin veriyor"
+title: "Anthropic, Claude Managed Agents Hizmetini Şirketlerin Kendi Sunucularında Çalıştırmasına İzin Veriyor"
 description: "Anthropic, kurumsal müşterilerine yapay zekâ ajanlarını kendi bulut altyapılarında barındırma imkânı sunarak veri kontrolünü artırıyor."
 category: yapay-zeka
 date: 2026-11-12T19:50:51.471Z

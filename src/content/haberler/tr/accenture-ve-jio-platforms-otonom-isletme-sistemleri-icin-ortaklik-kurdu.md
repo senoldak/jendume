@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Accenture ve Jio Platforms otonom işletme sistemleri için ortaklık kurdu"
+title: "Accenture ve Jio Platforms Otonom İşletme Sistemleri İçin Ortaklık Kurdu"
 description: "Accenture ve Hindistan merkezli Jio Platforms, ABD ile Avrupa pazarlarını hedefleyen 480 milyon dolarlık bir yapay zekâ girişimi başlattı."
 category: ekonomi
 date: 2026-12-02T13:50:51.924Z

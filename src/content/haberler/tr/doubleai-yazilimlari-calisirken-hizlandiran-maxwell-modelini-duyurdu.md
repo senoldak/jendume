@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "doubleAI, yazılımları çalışırken hızlandıran Maxwell modelini duyurdu"
+title: "doubleAI, Yazılımları Çalışırken Hızlandıran Maxwell Modelini Duyurdu"
 description: "Amnon Shashua'nın girişimi doubleAI, yazılımların kaynak koduna dokunmadan makine kodunu optimize eden ve işlemci gücünü azaltan Maxwell adlı yeni yapay zekâ modelini tanıttı."
 category: teknoloji
 date: 2026-10-19T15:51:16.207Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Los Angeles okul bölgesi öğrenci cihazlarında Google yapay zekâ özetlerini devre dışı bıraktı"
+title: "Los Angeles Okul Bölgesi Öğrenci Cihazlarında Google Yapay Zekâ Özetlerini Devre Dışı Bıraktı"
 description: "Los Angeles Birleşik Okul Bölgesi, öğrencilerin kullandığı cihazlarda Google arama sonuçlarındaki yapay zekâ özetlerini kapattı. Okullar ve teknoloji devi arasında yapay zekâ gerilimi yaşanıyor."
 category: yapay-zeka
 date: 2026-11-27T17:50:53.335Z

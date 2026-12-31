@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta yapay zekâ eğitimi için korsan kitap arşivlerini kullandı"
+title: "Meta Yapay Zekâ Eğitimi İçin Korsan Kitap Arşivlerini Kullandı"
 description: "Meta'nın Llama modellerini eğitirken korsan kitap arşivlerinden yüzlerce terabayt veri indirdiği ve bu verileri ağ üzerinden paylaştığı ortaya çıktı."
 category: perspektif
 date: 2026-12-22T09:50:58.546Z

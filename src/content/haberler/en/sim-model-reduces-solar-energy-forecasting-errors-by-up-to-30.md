@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SIM model reduces solar energy forecasting errors by up to 30%"
+title: "SIM Model Reduces Solar Energy Forecasting Errors by up to 30%"
 description: "Researchers in Athens and India have developed a new AI model that improves solar energy production forecasts by analyzing historical weather patterns."
 category: bilim
 date: 2026-12-09T21:50:49.330Z

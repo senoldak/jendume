@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic files S-1 document for US stock market public listing"
+title: "Anthropic Files S-1 Document for US Stock Market Public Listing"
 description: "AI research lab Anthropic has released its first public financial disclosures and S-1 filing ahead of a potential US stock market listing."
 category: ekonomi
 date: 2026-10-27T05:51:02.005Z

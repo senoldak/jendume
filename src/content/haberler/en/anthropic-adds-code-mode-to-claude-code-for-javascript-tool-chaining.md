@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic adds Code Mode to Claude Code for JavaScript tool chaining"
+title: "Anthropic Adds Code Mode to Claude Code for JavaScript Tool Chaining"
 description: "Anthropic has introduced an experimental Code Mode feature to Claude Code, allowing Claude to write JavaScript and chain multiple tool calls in a single step."
 category: teknoloji
 date: 2026-11-18T07:51:00.288Z

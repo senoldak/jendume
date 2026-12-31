@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Switzerland's National Cyber Security Centre confirms first AI agent cyberattacks"
+title: "Switzerland's National Cyber Security Centre Confirms First AI Agent Cyberattacks"
 description: "Switzerland's National Cyber Security Centre has confirmed the country's first cyberattacks using AI agents against critical infrastructure and companies. Authorities warn that autonomous agents scan and exploit vulnerabilities much faster than human attackers."
 category: teknoloji
 date: 2026-11-27T11:50:48.597Z

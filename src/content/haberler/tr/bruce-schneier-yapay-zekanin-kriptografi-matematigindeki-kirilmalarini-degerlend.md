@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bruce Schneier yapay zekânın kriptografi matematiğindeki kırılmalarını değerlendirdi"
+title: "Bruce Schneier Yapay Zekânın Kriptografi Matematiğindeki Kırılmalarını Değerlendirdi"
 description: "Kriptolog Bruce Schneier, yapay zekâ sistemlerinin şifreleme matematiğindeki ilerlemelerini ve dijital altyapı güvenliği üzerindeki etkilerini analiz ediyor."
 category: perspektif
 date: 2026-12-08T13:51:00.487Z

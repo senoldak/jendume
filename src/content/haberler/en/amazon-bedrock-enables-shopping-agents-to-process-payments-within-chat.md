@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Bedrock enables shopping agents to process payments within chat"
+title: "Amazon Bedrock Enables Shopping Agents to Process Payments Within Chat"
 description: "Shopping agents can now complete transactions without leaving the chat window, thanks to new integrations with Stripe, PayPal, and Amazon Pay."
 category: teknoloji
 date: 2026-12-09T19:51:04.273Z

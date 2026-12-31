@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS Quick, yapay zekâ ajanlarını yönetmek için işletim sistemi geliştirdi"
+title: "AWS Quick, Yapay Zekâ Ajanlarını Yönetmek İçin İşletim Sistemi Geliştirdi"
 description: "Yapay zekâ ajanlarının kesintisiz ve kararlı çalışmasını sağlayan yeni bir işletim sistemi katmanı geliştirildi."
 category: yapay-zeka
 date: 2026-12-07T19:50:54.691Z

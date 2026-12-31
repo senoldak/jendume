@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral, Vibe kodlama asistanında güvenlik ihlali yaşandığını doğruladı"
+title: "Mistral, Vibe Kodlama Asistanında Güvenlik İhlali Yaşandığını Doğruladı"
 description: "Fransız yapay zekâ girişimi Mistral, Kasım ayının başında kodlama ve ofis asistanı Vibe'ın bulut sistemlerine yetkisiz erişim sağlandığını açıkladı."
 category: perspektif
 date: 2026-12-28T09:50:58.993Z

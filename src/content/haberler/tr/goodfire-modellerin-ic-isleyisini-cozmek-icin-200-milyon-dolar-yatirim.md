@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Goodfire modellerin iç işleyişini çözmek için 200 milyon dolar yatırım aldı"
+title: "Goodfire Modellerin İç İşleyişini Çözmek İçin 200 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ modellerinin karar verme süreçlerini şeffaflaştırmaya odaklanan Goodfire, 2,1 milyar dolar değerlemeye ulaştı."
 category: yapay-zeka
 date: 2026-12-15T19:50:54.813Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SoftBank reports $7 billion loss amid AI infrastructure investment risks"
+title: "SoftBank Reports $7 Billion Loss amid AI Infrastructure Investment Risks"
 description: "SoftBank, a major investor in AI infrastructure, has posted a significant quarterly loss, marking its first financial decline in two years."
 category: ekonomi
 date: 2026-11-12T13:50:50.442Z

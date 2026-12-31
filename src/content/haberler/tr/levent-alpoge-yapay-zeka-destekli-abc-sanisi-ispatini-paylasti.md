@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Levent Alpöge yapay zekâ destekli ABC sanısı ispatını paylaştı"
+title: "Levent Alpöge Yapay Zekâ Destekli ABC Sanısı İspatını Paylaştı"
 description: "Anthropic araştırmacısı Levent Alpöge ve çalışma arkadaşları, 41 yıllık ABC sanısı için yapay zekâ destekli ispat dosyalarını ve Lean doğrulamalarını kamuoyuyla paylaştı."
 category: bilim
 date: 2026-12-21T11:50:56.615Z

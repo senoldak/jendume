@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Rivian yeni sürücüsüz D2 robotaksi modelini ve asistanını tanıttı"
+title: "Rivian Yeni Sürücüsüz D2 Robotaksi Modelini ve Asistanını Tanıttı"
 description: "Rivian, Tesla Cybercab'e rakip olarak geliştirdiği sürücüsüz D2 robotaksisini ve Point to Point sürüş asistanını duyurdu."
 category: teknoloji
 date: 2026-12-10T11:51:06.838Z

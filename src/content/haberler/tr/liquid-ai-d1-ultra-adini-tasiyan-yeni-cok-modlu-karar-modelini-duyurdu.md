@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Liquid AI, d1-ultra adını taşıyan yeni çok modlü karar modelini duyurdu"
+title: "Liquid AI, d1-Ultra Adını Taşıyan Yeni Çok Modlü Karar Modelini Duyurdu"
 description: "Liquid AI, metin ve görselleri işleyerek çıktı tokeni üretmeden olasılık temelli yanıtlar veren yeni çok modlü karar modeli d1-ultra'yı tanıttı."
 category: teknoloji
 date: 2026-10-16T08:50:53.507Z

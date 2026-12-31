@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba, 1 milyon bağlam penceresine sahip yeni yapay zekâ modelini yayımladı"
+title: "Alibaba, 1 Milyon Bağlam Penceresine Sahip Yeni Yapay Zekâ Modelini Yayımladı"
 description: "Alibaba, metin, görüntü ve video işleyebilen, yüksek verimliliğe sahip yeni açık ağırlıklı yapay zekâ modeli Qwen4-35B-A3B'yi kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-04T11:50:51.576Z

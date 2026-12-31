@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Beyaz yakalı çalışanlar yapay zekâ kaygısıyla kariyerlerini değiştiriyor"
+title: "Beyaz Yakalı Çalışanlar Yapay Zekâ Kaygısıyla Kariyerlerini Değiştiriyor"
 description: "Yapay zekânın iş hayatını dönüştüreceği endişesi, beyaz yakalı profesyonelleri istifaya ve yeni mesleklere yöneltiyor."
 category: ekonomi
 date: 2026-11-06T15:50:52.638Z

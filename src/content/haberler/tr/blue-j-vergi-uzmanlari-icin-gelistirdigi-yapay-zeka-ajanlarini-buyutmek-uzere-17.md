@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Blue J, vergi uzmanları için geliştirdiği yapay zekâ ajanlarını büyütmek üzere 176 milyon dolar yatırım aldı"
+title: "Blue J, Vergi Uzmanları İçin Geliştirdiği Yapay Zekâ Ajanlarını Büyütmek Üzere 176 Milyon Dolar Yatırım Aldı"
 description: "Toronto merkezli Blue J, vergi süreçlerini otomatikleştiren yapay zekâ ajanlarını geliştirmek için 176 milyon dolarlık yeni bir yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-11-10T17:50:51.161Z

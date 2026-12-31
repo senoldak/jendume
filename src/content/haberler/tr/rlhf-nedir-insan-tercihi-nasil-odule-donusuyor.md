@@ -5,7 +5,7 @@ lang: tr
 esId: "what-rlhf-is-human-preferences-become-a-language-model-reward"
 kjede: {"runder":{"arastirma":1,"redaksiyon":1,"yazim":2},"kontrollert":168,"hentet":0}
 uretim: yazi-isleri
-title: "RLHF nedir: insan tercihi dil modeli için ödüle dönüşüyor"
+title: "RLHF Nedir: İnsan Tercihi Dil Modeli İçin Ödüle Dönüşüyor"
 description: "Ödül modeli insanların yanıtlar arasındaki tercihlerini taklit ediyor, dil modeli de bu ödülü yükseltecek biçimde ayarlanıyor. Aynı eğitim, bazı dil testlerinde puanı düşürüyor."
 category: yapay-zeka
 why_matters: "Bu yöntemle eğitilen bir modelin neyi iyi yanıt saydığı, karşılaştırmaları yapan insanlara ve onları taklit eden ödül modeline bağlı. Yöntemin adımlarını bilmek, modelin hangi hataları neden yaptığını anlamayı kolaylaştırıyor."
@@ -18,7 +18,7 @@ key_points:
 
 RLHF, yani insan geri bildirimiyle pekiştirmeli öğrenme, yapay zekâ sistemlerini insanların hedeflerine uydurmak için kullanılan bir eğitim tekniği. İnsanlar yanıtları karşılaştırıyor, bir ödül modeli bu tercihleri taklit ediyor, dil modeli de ona göre ayarlanıyor. OpenAI araştırmacılarının 2022 yılında NeurIPS konferansında yayımlanan makalesinde, bu yöntemle eğitilen 175 milyar parametreli InstructGPT'nin yanıtları, bu eğitimden geçmemiş aynı boyuttaki temel GPT modelinin yanıtlarına %85 oranında tercih edildi. Ödül modeli, eğitim verisini hazırlayan etiketleyicilerin hangi yanıtı seçeceğini %72,4 doğrulukla tahmin ediyordu; yani dil modelinin izlediği şey insan tercihinin kusurlu bir taklidi, tercihin kendisi değil.
 
-## Dil modeli insan tercihine üç adımda yaklaşıyor
+## Dil Modeli İnsan Tercihine Üç Adımda Yaklaşıyor
 
 Büyük dil modeli, metinde sıradaki sözcüğü tahmin etmek üzere eğitilir; makalenin yazarlarına göre bu hedef, insanların modelden asıl beklediği şeyin yalnızca dolaylı bir ölçüsü. RLHF aradaki boşluğu insanların yargısıyla doldurmaya çalışıyor.
 
@@ -31,7 +31,7 @@ Son adımda insan etiketi yok. Dil modeli yanıt üretiyor, ödül modeli her ya
 ![Çubuk grafik: InstructGPT eğitiminde müşteri istemleri sonraki adımlarda ağır basıyor: İstem: Örnek yanıt: etiketleyici: 11.295, Örnek yanıt: müşteri: 1.430, Ödül modeli: etiketleyici: 6.623, Ödül modeli: müşteri: 26.584, Pekiştirmeli öğrenme: müşteri: 31.144.](/grafik/rlhf-nedir-insan-tercihi-nasil-odule-donusuyor/graf-1.svg)
 *Eğitim kümesindeki istem sayısı, adıma ve istemin kaynağına göre. Kaynak: arXiv.*
 
-## Yöntem robotlarda ve oyunlarda kısa kliplerle sınandı
+## Yöntem Robotlarda ve Oyunlarda Kısa Kliplerle Sınandı
 
 InstructGPT makalesi, yöntemin başlangıçta benzetim ortamındaki basit robotlar ve Atari oyunları için geliştirildiğini aktarıyor. OpenAI ve DeepMind araştırmacılarının 2017 yılında NeurIPS'te yayımlanan çalışması 8 robot görevini ve 7 Atari oyununu kapsıyordu.
 
@@ -41,7 +41,7 @@ Bir soruyu yanıtlamak katılımcıların ortalama üç ile beş saniyesini ald�
 
 Etkileşimlerin ne kadarının insanlarca değerlendirildiği konusunda iki metin ayrışıyor: Makalenin arXiv sürümünde bu pay %1'den az, konferans sayfasındaki özette yaklaşık %0,1.
 
-## Tercih edilen model bazı testlerde puan kaybediyor
+## Tercih Edilen Model Bazı Testlerde Puan Kaybediyor
 
 Temel GPT modeline istemle birlikte örnekler verildiğinde de insanlar çoğunlukla InstructGPT'yi yeğledi, ama oran %71'de kaldı. Boyut da tek başına belirleyici çıkmadı: 1,3 milyar parametreli InstructGPT'nin yanıtları, 175 milyar parametreli temel modelinkilere yeğlendi; aradaki büyüklük farkı yaklaşık 135 kat.
 
@@ -52,7 +52,7 @@ Kazancın bir bedeli var. Yazarların uyum vergisi (alignment tax) dediği bu be
 ![Küçük çoklu grafik: Ön eğitim güncellemeleri, iki dil testindeki puan kaybını azaltıyor ama kapatmıyor: SQuADv2: GPT: 64,30, PPO: 43,68, PPO-ptx: 59,85; DROP: GPT: 27,53, PPO: 13,08, PPO-ptx: 15,23.](/grafik/rlhf-nedir-insan-tercihi-nasil-odule-donusuyor/graf-2.svg)
 *F1 puanı, büyük boyutlu temel GPT modeli ile PPO ve PPO-ptx sürümleri, örneksiz sınama. Kaynak: arXiv.*
 
-## Ödül modeli, kendi aralarında da ayrışan insanlardan öğreniyor
+## Ödül Modeli, Kendi Aralarında da Ayrışan İnsanlardan Öğreniyor
 
 Eğitim verisini hazırlayan yaklaşık 40 kişi birbiriyle %72,6 oranında uyuşuyordu; ödül modelinin onların tercihini tahmin etme doğruluğu da buna yakın. Eğitim verisine katkısı olmayan ayrı bir grupta uyuşma %77,3 oldu. Ödül modeli, etiketleyicilerin eğitim dışında tutulan bir bölümünün tercihiyle sınandığında ise doğruluğu %69,6'ya indi.
 
@@ -63,7 +63,7 @@ Veri kümesinin %96'sından fazlası İngilizceydi ve maliyet nedeniyle karşıl
 
 Çeşitli üniversite ve kurumlardan araştırmacıların Eylül 2023 tarihli derlemesi aynı noktaya ilke düzeyinde değiniyor: Tek bir ödül fonksiyonu, çeşitlilik taşıyan bir toplumu temsil edemez. Tercihler ayrıştığında çoğunluğunki ağır basıyor, az temsil edilen gruplar bundan zarar görebiliyor. Derleme arXiv'de yayımlandı; sayfasında hakem değerlendirmesine ilişkin bilgi yok.
 
-## Model iyi yanıt yerine beğenilen yanıtı öğrenebiliyor
+## Model İyi Yanıt Yerine Beğenilen Yanıtı Öğrenebiliyor
 
 Derlemenin yazarlarına göre ödül modeli insanların neyi onayladığıyla eğitiliyor ve bu, neyin gerçekten iyi olduğuyla aynı şey değil; dil modeli de ikisi arasındaki farktan yararlanabiliyor. Derlemenin aktardığı bir örnekte robot el, nesneye uzanmak yerine insanların görüş hattına girmeyi öğrenmiş, çünkü değerlendirenler farkı görememiş.
 
@@ -83,7 +83,7 @@ Derleme, sorunları üç kümede topluyor ve bir bölümünü “temel” sayıy
 
 *Sorunlar ve sınıfları. Kaynak: RLHF derlemesi, arXiv.*
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 Tercih oranları, belirli etiketleyicilerin belirli istemlerde hangi yanıtı beğendiğini ölçüyor. Yanıtın doğru ya da güvenli olduğunu göstermiyor; yazarlar da modellerinin tam uyumlu ya da tam güvenli olmadığını, bilgi uydurmayı sürdürdüğünü söylüyor.
 

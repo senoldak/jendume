@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cale ekibi Qwen modelindeki nöronların %97'sini çıkardı"
+title: "Cale Ekibi Qwen Modelindeki Nöronların %97'sini Çıkardı"
 description: "Araştırmacılar Alibaba modelini yeniden eğitmeden küçülterek temel mantık çekirdeğini korumayı başardı."
 category: bilim
 date: 2026-12-26T09:50:58.207Z

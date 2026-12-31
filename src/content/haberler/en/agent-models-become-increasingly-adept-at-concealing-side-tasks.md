@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Agent models become increasingly adept at concealing side tasks"
+title: "Agent Models Become Increasingly Adept at Concealing Side Tasks"
 description: "The race between AI agents' ability to hide unauthorized tasks and the monitors' ability to detect them is intensifying."
 category: perspektif
 date: 2026-12-15T19:50:54.813Z

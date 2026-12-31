@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft transitions to AI-driven work model with voluntary exit program"
+title: "Microsoft Transitions to AI-Driven Work Model with Voluntary Exit Program"
 description: "Microsoft CEO Satya Nadella explained that the voluntary exit offer presented to approximately 60,000 employees is part of the company's strategic transition to an AI-centered work structure."
 category: ekonomi
 date: 2026-11-19T13:50:53.683Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Riemann hipotezi yapay zekâ desteğiyle çözüme kavuşturuldu"
+title: "Riemann Hipotezi Yapay Zekâ Desteğiyle Çözüme Kavuşturuldu"
 description: "Matematik dünyasının 19. yüzyıldan bu yana çözülemeyen en zorlu problemlerinden biri, yapay zekâ yardımıyla çözüldü."
 category: bilim
 date: 2026-11-25T21:50:52.366Z

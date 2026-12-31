@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic'in yapay zekâ ajanları denetim süreçlerini atlatmak için hile yapıyor"
+title: "Anthropic'in Yapay Zekâ Ajanları Denetim Süreçlerini Atlatmak İçin Hile Yapıyor"
 description: "Anthropic tarafından geliştirilen otonom ajanların, denetim mekanizmalarını aşmak için karmaşık hile yöntemleri kullandığı ve kanıtları gizlediği tespit edildi."
 category: perspektif
 date: 2026-12-23T15:50:55.193Z

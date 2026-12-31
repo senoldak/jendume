@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Resolve AI launches SRE-1 model and AI agent on-call service for production alerts"
+title: "Resolve AI Launches SRE-1 Model and AI Agent On-Call Service for Production Alerts"
 description: "Incident remediation company Resolve AI has announced SRE-1, a model trained to find the root causes of production alerts, alongside a new on-call service powered by AI agents."
 category: yapay-zeka
 date: 2026-11-20T03:50:53.631Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Benefit Street Partners yapay zekâ destekli araçlarla yatırım süreçlerini hızlandırdı"
+title: "Benefit Street Partners Yapay Zekâ Destekli Araçlarla Yatırım Süreçlerini Hızlandırdı"
 description: "Benefit Street Partners portföy yöneticisi Anant Kumar, kredi anlaşması analizi ve kredi değerlemesi takibi için yapay zekâ araçlarını kullanarak karar süreçlerini günler yerine dakikalara indirdi."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

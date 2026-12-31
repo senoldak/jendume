@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, yaratıcı yazılım paketleri için yapay zekâ kullanım paketlerini ücretli hale getiriyor"
+title: "Apple, Yaratıcı Yazılım Paketleri İçin Yapay Zekâ Kullanım Paketlerini Ücretli Hale Getiriyor"
 description: "Apple, profesyonel uygulamalarındaki yapay zekâ özelliklerinin sunucu maliyetlerini karşılamak için tek seferlik 50 dolarlık kullanım paketleri sunmaya başlıyor."
 category: ekonomi
 date: 2026-11-10T21:50:53.919Z

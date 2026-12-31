@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DeepSeek, V4 Pro yapay zekâ modeli için dış güvenlik testi yaptırdı"
+title: "DeepSeek, V4 Pro Yapay Zekâ Modeli İçin Dış Güvenlik Testi Yaptırdı"
 description: "DeepSeek, amiral gemisi yapay zekâ modeli V4 Pro'nun insan kontrolünden çıkma riskini değerlendirmek üzere Beijing merkezli Concordia AI şirketine bağımsız bir güvenlik testi yaptırdı."
 category: perspektif
 date: 2026-11-28T13:50:52.488Z

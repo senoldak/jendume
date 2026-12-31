@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Eski yazılımlar yapay zekâ ile dakikalar içinde modernleşiyor"
+title: "Eski Yazılımlar Yapay Zekâ ile Dakikalar İçinde Modernleşiyor"
 description: "Gelişmiş yapay zekâ kodlama ajanları, on yıllardır biriken hantal kod yapılarını modern altyapılara hızla taşıyarak yazılım dünyasındaki geleneksel kuralları değiştiriyor."
 category: teknoloji
 date: 2026-10-14T14:51:01.970Z

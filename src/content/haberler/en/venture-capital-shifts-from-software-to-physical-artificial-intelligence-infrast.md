@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Venture capital shifts from software to physical artificial intelligence infrastructure"
+title: "Venture Capital Shifts from Software to Physical Artificial Intelligence Infrastructure"
 description: "Investment rounds announced on the first business day of November show capital flowing heavily into physical artificial intelligence infrastructure like satellites and robots."
 category: ekonomi
 date: 2026-11-03T09:50:57.338Z

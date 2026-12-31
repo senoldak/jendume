@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Knowledge management systems achieve high accuracy with graph-based AI"
+title: "Knowledge Management Systems Achieve High Accuracy with Graph-Based AI"
 description: "Imago Platform integrates graph databases with artificial intelligence models to help businesses navigate complex data and warranty policies without errors."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

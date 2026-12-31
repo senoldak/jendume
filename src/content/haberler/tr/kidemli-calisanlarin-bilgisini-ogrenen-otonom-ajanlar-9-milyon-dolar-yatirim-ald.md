@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kıdemli çalışanların bilgisini öğrenen otonom ajanlar 9 milyon dolar yatırım aldı"
+title: "Kıdemli Çalışanların Bilgisini Öğrenen Otonom Ajanlar 9 Milyon Dolar Yatırım Aldı"
 description: "Evos adlı girişim, imalat ve lojistik gibi sektörlerdeki işletmelerin deneyimli çalışanlarının tecrübelerini öğrenerek iş süreçlerini otomatikleştiren yapay zekâ platformu için 9 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-10-14T12:51:04.391Z

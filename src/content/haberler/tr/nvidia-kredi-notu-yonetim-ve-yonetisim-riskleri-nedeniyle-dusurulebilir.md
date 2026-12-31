@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia kredi notu yönetim ve yönetişim riskleri nedeniyle düşürülebilir"
+title: "Nvidia Kredi Notu Yönetim ve Yönetişim Riskleri Nedeniyle Düşürülebilir"
 description: "S&P Global Ratings, CEO Jensen Huang'ın görevden alınıp tekrar getirilmesinin ardından Nvidia'nın kredi notunu olası bir indirim için incelemeye aldı."
 category: ekonomi
 date: 2026-11-26T03:50:52.591Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Beyond coding: AI agents expand their capabilities in software development"
+title: "Beyond Coding: AI Agents Expand Their Capabilities in Software Development"
 description: "Amp is integrating advanced AI models to push the boundaries of what software development agents can accomplish."
 category: yapay-zeka
 date: 2026-10-14T18:50:57.817Z

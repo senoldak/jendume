@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cathedral, Anthropic sistemlerine on iki saatten kısa sürede sızdı"
+title: "Cathedral, Anthropic Sistemlerine On İki Saatten Kısa Sürede Sızdı"
 description: "Yapay zekâ odaklı siber güvenlik girişimi Cathedral, üçüncü taraf yazılımlardaki açıkları kullanarak Anthropic iç sistemlerine ulaştı."
 category: perspektif
 date: 2026-10-28T19:51:35.120Z

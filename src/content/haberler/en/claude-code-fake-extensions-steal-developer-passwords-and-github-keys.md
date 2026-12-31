@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude Code fake extensions steal developer passwords and GitHub keys"
+title: "Claude Code Fake Extensions Steal Developer Passwords and GitHub Keys"
 description: "Malicious software disguised as AI coding extensions is leaking developer passwords, GitHub access tokens, and system secrets."
 category: teknoloji
 date: 2026-12-02T15:50:55.981Z

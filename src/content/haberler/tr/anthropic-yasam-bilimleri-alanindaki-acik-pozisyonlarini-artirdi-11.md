@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yaşam bilimleri alanındaki açık pozisyonlarını artırdı · 11 Aralık, kapanış"
+title: "Anthropic Yaşam Bilimleri Alanındaki Açık Pozisyonlarını Artırdı · 11 Aralık, Kapanış"
 description: "Anthropic yaşam bilimleri, sağlık ve biyogüvenlik alanındaki açık pozisyon sayısını mart ayından aralık ayına kadar altı kat artırdı."
 category: ekonomi
 date: 2026-12-12T03:50:49.706Z

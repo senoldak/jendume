@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiliz Parlamentosu yapay zekâ modellerini denetleyecek yeni bir yasa öneriyor"
+title: "İngiliz Parlamentosu Yapay Zekâ Modellerini Denetleyecek Yeni Bir Yasa Öneriyor"
 description: "İngiltere'de milletvekilleri, tehlikeli yapay zekâ modellerini durdurma yetkisine sahip bağımsız bir düzenleyici kurum kurulmasını talep ediyor."
 category: dunya
 date: 2026-11-18T11:50:50.424Z

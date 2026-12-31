@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta Muse uygulaması ilk ayında 5 milyon kez indirildi"
+title: "Meta Muse Uygulaması İlk Ayında 5 Milyon Kez İndirildi"
 description: "Kişisel yapay zekâ ajanlarının internet trafiğini hızla artırması, web sitelerinin bu araçları engellemesine ve internetin geleceği üzerine tartışmalara yol açıyor."
 category: yapay-zeka
 date: 2026-10-19T19:50:59.833Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teknoloji devleri post-quantum kriptografi standartlarına geçiş çağrısı yaptı"
+title: "Teknoloji Devleri Post-Quantum Kriptografi Standartlarına Geçiş Çağrısı Yaptı"
 description: "Yapay zekâdaki gelişmelerin mevcut şifreleme yöntemlerini tehdit edebileceği endişesiyle, büyük teknoloji şirketleri ve güvenlik kurumları yeni nesil güvenlik standartlarına geçişi hızlandırıyor."
 category: perspektif
 date: 2026-12-03T09:50:56.018Z

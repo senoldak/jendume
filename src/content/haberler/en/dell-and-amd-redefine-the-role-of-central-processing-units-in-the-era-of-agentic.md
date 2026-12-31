@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dell and AMD redefine the role of central processing units in the era of agentic AI"
+title: "Dell and AMD Redefine the Role of Central Processing Units in the Era of Agentic AI"
 description: "The rise of agentic artificial intelligence is shifting focus back to central processing units as data centers face strict power constraints."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ericsson raporu üretken yapay zekânın mobil veri trafiğini beş katına çıkardığını duyurdu"
+title: "Ericsson Raporu Üretken Yapay Zekânın Mobil Veri Trafiğini Beş Katına Çıkardığını Duyurdu"
 description: "Üretken yapay zekâ uygulamalarının mobil internet trafiği içindeki payı artarken, yeni nesil mobil iletişim teknolojileri için tarihler açıklandı."
 category: teknoloji
 date: 2026-12-03T19:50:53.303Z

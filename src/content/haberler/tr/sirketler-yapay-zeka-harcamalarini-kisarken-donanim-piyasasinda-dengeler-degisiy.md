@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Şirketler yapay zekâ harcamalarını kısarken donanım piyasasında dengeler değişiyor"
+title: "Şirketler Yapay Zekâ Harcamalarını Kısarken Donanım Piyasasında Dengeler Değişiyor"
 description: "Yapay zekâ altyapısına yönelik devasa yatırımların beklenen verimliliği sağlamaması, teknoloji devlerini bütçelerini kısıtlamaya ve stratejilerini gözden geçirmeye itiyor."
 category: ekonomi
 date: 2026-10-30T13:51:58.733Z

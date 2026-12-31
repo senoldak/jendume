@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave yapay zekâ altyapısı büyümesini finanse etmek için ön ödemelere yöneliyor"
+title: "CoreWeave Yapay Zekâ Altyapısı Büyümesini Finanse Etmek İçin Ön Ödemelere Yöneliyor"
 description: "Yapay zekâ bulut sağlayıcısı CoreWeave, büyümesini finanse etmek amacıyla müşteri ön ödemelerine, sözleşme bazlı kredilere ve daha kısa vadeli anlaşmalara odaklanıyor."
 category: ekonomi
 date: 2026-11-11T21:50:56.696Z

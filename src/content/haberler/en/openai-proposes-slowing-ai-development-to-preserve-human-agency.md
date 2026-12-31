@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI proposes slowing AI development to preserve human agency"
+title: "OpenAI Proposes Slowing AI Development to Preserve Human Agency"
 description: "OpenAI warns that AI could erode human decision-making and advocates for slower progress to ensure systems remain under human control."
 category: perspektif
 date: 2026-12-16T17:50:57.300Z

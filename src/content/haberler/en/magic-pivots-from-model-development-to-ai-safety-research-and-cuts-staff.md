@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Magic pivots from model development to AI safety research and cuts staff"
+title: "Magic Pivots from Model Development to AI Safety Research and Cuts Staff"
 description: "AI startup Magic has announced a strategic pivot to focus entirely on artificial intelligence alignment and safety, laying off about a third of its staff in the process."
 category: perspektif
 date: 2026-12-10T05:50:50.623Z

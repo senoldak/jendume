@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kenya voice AI assistants struggle with everyday spoken languages"
+title: "Kenya Voice AI Assistants Struggle with Everyday Spoken Languages"
 description: "While AI models handle formal Swahili text well, spontaneous local speech, slang, and code-switching pose major hurdles for voice recognition systems."
 category: yapay-zeka
 date: 2026-11-25T05:50:52.498Z

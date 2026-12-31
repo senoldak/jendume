@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI reports $10.9 billion operating loss in third quarter"
+title: "OpenAI Reports $10.9 Billion Operating Loss in Third Quarter"
 description: "OpenAI has revealed that its operating losses reached $10.9 billion in the third quarter, despite a significant increase in revenue."
 category: ekonomi
 date: 2026-11-12T17:50:52.116Z

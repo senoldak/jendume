@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş gücünde yapay zekâ kullanımı verimlilik farklarını derinleştiriyor"
+title: "İş Gücünde Yapay Zekâ Kullanımı Verimlilik Farklarını Derinleştiriyor"
 description: "Yeni bir araştırma, yapay zekânın iş yerindeki verimlilik vaadinin çalışanlar arasında eşitsiz dağıldığını ve eğitim seviyesinin belirleyici olduğunu ortaya koyuyor."
 category: ekonomi
 date: 2026-12-09T13:50:54.221Z

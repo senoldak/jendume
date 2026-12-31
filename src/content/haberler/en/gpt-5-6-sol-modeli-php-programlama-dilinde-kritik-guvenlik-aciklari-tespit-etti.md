@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPT-5.6 Sol model uncovers critical security vulnerabilities in PHP programming language"
+title: "GPT-5.6 Sol Model Uncovers Critical Security Vulnerabilities in PHP Programming Language"
 description: "Critical flaws in the PHP programming language were discovered using the GPT-5.6 Sol AI model, prompting a coordinated global response."
 category: teknoloji
 date: 2026-10-21T15:51:28.381Z

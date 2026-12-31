@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Vercel launches new UI library designed specifically for coding agents"
+title: "Vercel Launches New UI Library Designed Specifically for Coding Agents"
 description: "Vercel Labs has introduced an open-source UI SDK designed to help coding agents interact more efficiently with user interfaces."
 category: teknoloji
 date: 2026-11-14T09:50:54.981Z

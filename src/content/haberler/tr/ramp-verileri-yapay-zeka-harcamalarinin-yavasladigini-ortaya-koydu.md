@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ramp verileri yapay zekâ harcamalarının yavaşladığını ortaya koydu"
+title: "Ramp Verileri Yapay Zekâ Harcamalarının Yavaşladığını Ortaya Koydu"
 description: "Şirketlerin yapay zekâ kullanım hacmi artarken harcamaların düzleşmesi, pazar rekabeti ve fiyat indirimlerinin gelirleri baskıladığını gösteriyor."
 category: ekonomi
 date: 2026-11-06T17:50:53.223Z

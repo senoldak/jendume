@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic dominates global large language model revenue share"
+title: "Anthropic Dominates Global Large Language Model Revenue Share"
 description: "Despite having fewer users than tech giants, Anthropic leads the global LLM revenue market through its enterprise and API-focused business model."
 category: ekonomi
 date: 2026-12-21T09:51:00.381Z

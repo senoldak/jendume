@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Reddit arama trafiğindeki düşüş nedeniyle zorunlu üye girişi sistemine geçiyor"
+title: "Reddit Arama Trafiğindeki Düşüş Nedeniyle Zorunlu Üye Girişi Sistemine Geçiyor"
 description: "Google'ın yapay zekâ tabanlı arama özelliklerinin trafik düşüşüne yol açmasının ardından Reddit, içeriklerini yalnızca kayıtlı kullanıcılara açmaya hazırlanıyor."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

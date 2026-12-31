@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI adds live preview for iPhone apps to Codex Cloud"
+title: "OpenAI Adds Live Preview for iPhone Apps to Codex Cloud"
 description: "OpenAI has introduced a live preview feature to its Codex Cloud platform, allowing users to test iPhone and iPad apps directly in their browsers during development."
 category: yapay-zeka
 date: 2026-12-29T09:50:56.421Z

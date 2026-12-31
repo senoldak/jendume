@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Social network experiences can now be built with AI"
+title: "Social Network Experiences Can Now Be Built with AI"
 description: "Bluesky is expanding its AI-powered Attie tool to let users build games, polls, and websites directly."
 category: yapay-zeka
 date: 2026-10-15T20:51:00.086Z

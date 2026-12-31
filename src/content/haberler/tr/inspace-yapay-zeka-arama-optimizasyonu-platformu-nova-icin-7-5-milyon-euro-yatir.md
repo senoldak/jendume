@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "InSpace, yapay zekâ arama optimizasyonu platformu Nova için 7,5 milyon euro yatırım aldı"
+title: "InSpace, Yapay Zekâ Arama Optimizasyonu Platformu Nova İçin 7,5 Milyon Euro Yatırım Aldı"
 description: "Hollanda merkezli teknoloji şirketi InSpace, KOBİ'lerin arama motorları ve yapay zekâ yanıtlarındaki görünürlüğünü artıran Nova platformunu büyütmek amacıyla 7,5 milyon euro yatırım topladı."
 category: ekonomi
 date: 2026-12-04T13:51:00.051Z

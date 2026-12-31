@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NORINCO launches AI-powered smart rifle with autonomous target acquisition"
+title: "NORINCO Launches AI-Powered Smart Rifle with Autonomous Target Acquisition"
 description: "A Chinese defense firm has developed a smart rifle prototype that uses AI and electro-optical sensors to automatically identify and lock onto targets."
 category: teknoloji
 date: 2026-12-14T17:50:54.497Z

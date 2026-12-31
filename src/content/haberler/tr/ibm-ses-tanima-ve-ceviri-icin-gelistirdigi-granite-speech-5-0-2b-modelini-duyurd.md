@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IBM ses tanıma ve çeviri için geliştirdiği Granite Speech 5.0 2B modelini duyurdu"
+title: "IBM Ses Tanıma ve Çeviri İçin Geliştirdiği Granite Speech 5.0 2B Modelini Duyurdu"
 description: "IBM, altı farklı dilde sesli içerikleri metne dönüştüren ve Apache 2.0 lisansıyla yayımlanan yeni açık kaynaklı ses dil modeli Granite Speech 5.0 2B'yi tanıttı."
 category: yapay-zeka
 date: 2026-10-22T07:31:36.476Z

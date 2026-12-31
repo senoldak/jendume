@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amerikan Sivil Özgürlükler Birliği polisin yapay zekâ tabanlı plaka takibini raporladı"
+title: "Amerikan Sivil Özgürlükler Birliği Polisin Yapay Zekâ Tabanlı Plaka Takibini Raporladı"
 description: "Amerikan Sivil Özgürlükler Birliği, polisin seyahat alışkanlıklarını inceleyen yapay zekâ araçlarıyla masum sürücüleri durdurduğunu açıkladı."
 category: perspektif
 date: 2026-10-28T07:51:31.580Z

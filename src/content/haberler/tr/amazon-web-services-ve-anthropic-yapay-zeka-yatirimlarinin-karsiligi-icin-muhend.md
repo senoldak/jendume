@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Web Services ve Anthropic yapay zekâ yatırımlarının karşılığı için mühendis eğitiyor"
+title: "Amazon Web Services ve Anthropic Yapay Zekâ Yatırımlarının Karşılığı İçin Mühendis Eğitiyor"
 description: "Yapay zekâ şirketleri ve teknoloji devleri, müşterilerinin sistemlerine bu teknolojiyi entegre edebilmesi için milyarlarca dolarlık özel mühendislik yatırımları ve eğitim programları hayata geçiriyor."
 category: ekonomi
 date: 2026-10-16T23:20:56.430Z

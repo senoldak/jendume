@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "E(3)-Pose model resolves motion tracking challenges in fetal brain MRIs"
+title: "E(3)-Pose Model Resolves Motion Tracking Challenges in Fetal Brain MRIs"
 description: "Researchers have developed E(3)-Pose, a deep learning model that helps capture high-resolution MRI images of moving fetuses."
 category: bilim
 date: 2026-10-19T19:50:59.833Z

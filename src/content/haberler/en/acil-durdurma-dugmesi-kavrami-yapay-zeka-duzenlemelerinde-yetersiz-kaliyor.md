@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kill switch proposals fail to address complex artificial intelligence infrastructure"
+title: "Kill Switch Proposals Fail to Address Complex Artificial Intelligence Infrastructure"
 description: "The concept of an emergency kill switch for artificial intelligence overlooks the distributed infrastructure and human responsibility involved."
 category: perspektif
 date: 2026-10-21T09:50:57.022Z

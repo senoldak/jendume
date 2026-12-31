@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google uzay veri merkezi uydusunu yörüngeye yerleştirdi ve yapay zekâ modeli çalıştırdı"
+title: "Google Uzay Veri Merkezi Uydusunu Yörüngeye Yerleştirdi ve Yapay Zekâ Modeli Çalıştırdı"
 description: "Google’ın Suncatcher adlı prototip uzay veri merkezi uydusu yörüngede aktif hale geldi ve yapay zekâ modeliyle ilk şiirini yazdı."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

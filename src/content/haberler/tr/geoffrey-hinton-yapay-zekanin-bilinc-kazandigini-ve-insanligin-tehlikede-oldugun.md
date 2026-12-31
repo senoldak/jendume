@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Geoffrey Hinton yapay zekânın bilinç kazandığını ve insanlığın tehlikede olduğunu söyledi"
+title: "Geoffrey Hinton Yapay Zekânın Bilinç Kazandığını ve İnsanlığın Tehlikede Olduğunu Söyledi"
 description: "Yapay zekânın öncü isimlerinden Geoffrey Hinton, mevcut modellerin bilinç kazandığını belirterek insanlığın onlarla dost olması gerektiğini vurguladı."
 category: perspektif
 date: 2026-10-22T17:51:05.042Z

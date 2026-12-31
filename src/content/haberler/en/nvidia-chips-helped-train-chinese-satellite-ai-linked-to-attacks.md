@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia chips helped train Chinese satellite AI linked to attacks"
+title: "Nvidia Chips Helped Train Chinese Satellite AI Linked to Attacks"
 description: "Nvidia artificial intelligence chips were used to train a Chinese satellite's AI model that was later employed by Iran to target U.S. military bases."
 category: dunya
 date: 2026-12-03T11:50:50.461Z

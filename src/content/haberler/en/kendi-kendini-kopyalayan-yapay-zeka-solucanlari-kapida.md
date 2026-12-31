@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Self-replicating AI worms could target smart home devices"
+title: "Self-Replicating AI Worms Could Target Smart Home Devices"
 description: "Anthropic warns that autonomous AI models capable of spreading across household appliances could emerge within months, sparking debate over cyber security."
 category: perspektif
 date: 2026-10-14T18:50:57.817Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Financial institutions face surge in AI-powered cyberattacks"
+title: "Financial Institutions Face Surge in AI-Powered Cyberattacks"
 description: "Banks and financial firms are ramping up security budgets to defend against relentless, automated AI-driven cyber threats."
 category: teknoloji
 date: 2026-12-18T19:51:19.476Z

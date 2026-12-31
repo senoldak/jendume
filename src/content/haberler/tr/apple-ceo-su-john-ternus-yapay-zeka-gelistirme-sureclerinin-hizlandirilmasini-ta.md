@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple CEO'su John Ternus yapay zekâ geliştirme süreçlerinin hızlandırılmasını talep ediyor"
+title: "Apple CEO'su John Ternus Yapay Zekâ Geliştirme Süreçlerinin Hızlandırılmasını Talep Ediyor"
 description: "Apple CEO'su John Ternus, şirketin yapay zekâ yarışında geride kalmasını önlemek amacıyla yazılım geliştirme süreçlerinde kapsamlı değişiklikler istiyor."
 category: teknoloji
 date: 2026-11-09T07:50:48.384Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin ilk ulusal yapay zekâ yasası taslağını meclise sundu"
+title: "Çin İlk Ulusal Yapay Zekâ Yasası Taslağını Meclise Sundu"
 description: "Çin, yapay zekâ teknolojilerini seviyelere ayıran ve \"anahtar yapay zekâ\" kavramı için özel düzenlemeler getiren 81 maddelik yasa taslağını yasama organına taşıdı."
 category: dunya
 date: 2026-12-28T09:50:58.993Z

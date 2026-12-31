@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Geoffrey Hinton warns of a Chernobyl level disaster by 2027"
+title: "Geoffrey Hinton Warns of a Chernobyl Level Disaster by 2027"
 description: "Nobel laureate Geoffrey Hinton called for a ban on open weights of powerful models and mandatory safety tests similar to drug approvals."
 category: perspektif
 date: 2026-12-28T11:50:57.099Z

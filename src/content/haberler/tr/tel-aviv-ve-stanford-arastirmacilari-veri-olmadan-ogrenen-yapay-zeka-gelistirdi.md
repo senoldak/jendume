@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tel Aviv ve Stanford araştırmacıları veri olmadan öğrenen yapay zekâ geliştirdi"
+title: "Tel Aviv ve Stanford Araştırmacıları Veri Olmadan Öğrenen Yapay Zekâ Geliştirdi"
 description: "Bilim insanları, dış dünyadan hiçbir veri almadan kendi ürettiği matematiksel dizilerle genel öğrenme yeteneği kazanan yeni bir yapay zekâ eğitim yöntemi keşfetti."
 category: bilim
 date: 2026-11-05T17:50:52.539Z

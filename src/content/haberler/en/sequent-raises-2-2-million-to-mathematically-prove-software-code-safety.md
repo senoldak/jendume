@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sequent raises $2.2 million to mathematically prove software code safety"
+title: "Sequent Raises $2.2 Million to Mathematically Prove Software Code Safety"
 description: "London-based startup Sequent has raised funding to develop \"Alan,\" an AI-powered tool that uses mathematical proofs to ensure software code safety."
 category: teknoloji
 date: 2026-11-25T07:50:51.398Z

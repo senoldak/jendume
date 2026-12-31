@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, yapay zekâ ile kuantum sonrası şifreleme standartlarında açıklar buldu"
+title: "Anthropic, Yapay Zekâ ile Kuantum Sonrası Şifreleme Standartlarında Açıklar Buldu"
 description: "Anthropic, henüz yayımlanmamış Claude modellerini kullanarak geleceğin şifreleme standartlarında teorik zayıflıklar tespit etti."
 category: teknoloji
 date: 2026-12-01T09:51:04.218Z

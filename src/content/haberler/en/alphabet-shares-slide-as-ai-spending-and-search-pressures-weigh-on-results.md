@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alphabet shares slide as AI spending and search pressures weigh on results"
+title: "Alphabet Shares Slide as AI Spending and Search Pressures Weigh on Results"
 description: "Alphabet shares dropped over 10% in premarket trading as search revenue faced pressure from AI chat tools and heavy capital expenditures."
 category: ekonomi
 date: 2026-10-29T11:52:11.682Z

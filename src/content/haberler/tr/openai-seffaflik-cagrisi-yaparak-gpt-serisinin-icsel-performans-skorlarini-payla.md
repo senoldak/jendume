@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI şeffaflık çağrısı yaparak GPT serisinin içsel performans skorlarını paylaştı"
+title: "OpenAI Şeffaflık Çağrısı Yaparak GPT Serisinin İçsel Performans Skorlarını Paylaştı"
 description: "OpenAI baş bilim insanı Jakub Pachocki, GPT modellerinin gelişimini ölçmek için perplexity skorlarını yayınladı ve sektörde ortak güvenlik standartları kurulmasını istedi."
 category: yapay-zeka
 date: 2026-11-24T03:50:48.950Z

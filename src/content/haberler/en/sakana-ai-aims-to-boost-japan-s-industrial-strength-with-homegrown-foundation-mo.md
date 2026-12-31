@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sakana AI aims to boost Japan's industrial strength with homegrown foundation model Sawara"
+title: "Sakana AI Aims to Boost Japan's Industrial Strength with Homegrown Foundation Model Sawara"
 description: "Japanese AI startup Sakana AI is developing its own foundation model, Sawara, to support the country's manufacturing, industrial, and cybersecurity sectors."
 category: yapay-zeka
 date: 2026-11-28T15:50:49.336Z

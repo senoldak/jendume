@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple will use artificial intelligence only where it improves user experience"
+title: "Apple Will Use Artificial Intelligence Only Where It Improves User Experience"
 description: "Apple CEO John Ternus defined the company's AI strategy based on user-centricity, emphasizing that technology is a tool rather than an end in itself."
 category: teknoloji
 date: 2026-11-01T09:51:00.812Z

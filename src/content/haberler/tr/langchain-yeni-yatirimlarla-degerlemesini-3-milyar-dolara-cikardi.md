@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "LangChain yeni yatırımlarla değerlemesini 3 milyar dolara çıkardı"
+title: "LangChain Yeni Yatırımlarla Değerlemesini 3 Milyar Dolara Çıkardı"
 description: "Yapay zekâ ajanları geliştirme araçları sunan LangChain, Alphabet bünyesindeki CapitalG liderliğinde 300 milyon dolar yatırım aldı ve değerlemesini 3 milyar dolara yükseltti."
 category: ekonomi
 date: 2026-11-13T03:50:51.222Z

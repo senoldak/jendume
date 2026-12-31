@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Inception releases Mercury 3 diffusion language model with 1,068 tokens per second"
+title: "Inception Releases Mercury 3 Diffusion Language Model with 1,068 Tokens per Second"
 description: "Inception has introduced Mercury 3, a new diffusion language model that writes answers in parallel. The model achieves 1,068 tokens per second and features a 1-million-token context window."
 category: yapay-zeka
 date: 2026-10-20T05:50:54.227Z

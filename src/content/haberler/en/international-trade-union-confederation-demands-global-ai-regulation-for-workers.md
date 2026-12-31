@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "International Trade Union Confederation demands global AI regulation for workers"
+title: "International Trade Union Confederation Demands Global AI Regulation for Workers"
 description: "Representing 200 million workers globally, the federation warned that algorithmic management poses severe threats to labor rights and workplace safety."
 category: dunya
 date: 2026-12-08T15:50:58.437Z

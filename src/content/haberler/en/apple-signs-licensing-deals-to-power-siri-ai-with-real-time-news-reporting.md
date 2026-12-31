@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple signs licensing deals to power Siri AI with real-time news reporting"
+title: "Apple Signs Licensing Deals to Power Siri AI with Real-Time News Reporting"
 description: "Apple has secured commercial licensing deals with major global news publishers to enable Siri AI to provide real-time, verified news updates."
 category: teknoloji
 date: 2026-11-30T19:50:52.133Z

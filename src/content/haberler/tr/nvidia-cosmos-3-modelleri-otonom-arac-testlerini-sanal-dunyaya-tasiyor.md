@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA Cosmos 3 modelleri otonom araç testlerini sanal dünyaya taşıyor"
+title: "NVIDIA Cosmos 3 Modelleri Otonom Araç Testlerini Sanal Dünyaya Taşıyor"
 description: "NVIDIA, otonom araçlar ve robotlar için gerçekçi test ortamları oluşturan dört yeni açık ağırlıklı yapay zekâ modelini tanıttı."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Magibu AI, Türkçe odaklı 34,3 milyar parametreli yeni modelini kullanıma sundu"
+title: "Magibu AI, Türkçe Odaklı 34,3 Milyar Parametreli Yeni Modelini Kullanıma Sundu"
 description: "İstanbul merkezli girişim, Türkçe dil yeteneklerini merkeze alan ve özgün hibrit mimariyle geliştirilen Magibu Melez modelini tanıttı."
 category: yapay-zeka
 date: 2026-12-28T07:51:01.365Z

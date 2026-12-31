@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralyalı sanatçılar hükümetin yapay zekâ telif düzenlemesine karşı birleşti"
+title: "Avustralyalı Sanatçılar Hükümetin Yapay Zekâ Telif Düzenlemesine Karşı Birleşti"
 description: "Avustralya hükümetinin yapay zekâ şirketlerine veri kazıma izni vermeyi planlaması, ülkenin yaratıcı sektöründe büyük tepki topladı."
 category: dunya
 date: 2026-10-31T19:51:49.435Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Seedream 5.5 brings pixel-level consistency to generative image editing"
+title: "Seedream 5.5 Brings Pixel-Level Consistency to Generative Image Editing"
 description: "ByteDance's new model solves the quality loss issue during successive image edits, streamlining professional design workflows."
 category: teknoloji
 date: 2026-11-23T21:50:49.839Z

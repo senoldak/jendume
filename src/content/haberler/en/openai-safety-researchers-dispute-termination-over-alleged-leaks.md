@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI safety researchers dispute termination over alleged leaks"
+title: "OpenAI Safety Researchers Dispute Termination over Alleged Leaks"
 description: "Three former OpenAI safety researchers who were fired over alleged leaks deny sharing confidential information and argue their termination stems from their advocacy for transparent AI systems."
 category: perspektif
 date: 2026-10-24T15:50:58.846Z

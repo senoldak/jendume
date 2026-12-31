@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK civil service reform sparks debate on artificial intelligence"
+title: "UK Civil Service Reform Sparks Debate on Artificial Intelligence"
 description: "UK cabinet leadership called for embracing artificial intelligence in civil service reform, while experts warn technology alone cannot solve systemic issues."
 category: perspektif
 date: 2026-11-15T17:50:53.819Z

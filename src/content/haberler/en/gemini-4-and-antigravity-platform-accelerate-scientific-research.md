@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini 4 and Antigravity platform accelerate scientific research"
+title: "Gemini 4 and Antigravity Platform Accelerate Scientific Research"
 description: "The Gemini 4 model and Antigravity platform are accelerating scientific research from quantum physics to protein design, reducing weeks of work to days."
 category: bilim
 date: 2026-12-15T17:51:02.539Z

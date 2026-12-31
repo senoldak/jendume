@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Democratic Party proposes three-point strategy for AI regulation"
+title: "Democratic Party Proposes Three-Point Strategy for AI Regulation"
 description: "The Democratic Party is introducing a new policy strategy aimed at curbing the power of big tech companies and transforming AI into a public utility."
 category: dunya
 date: 2026-11-25T13:50:54.850Z

@@ -1,6 +1,6 @@
 // JEN DUME — kelimelerin ötesinde
 // İki dilli (TR, EN) haber botu ortak yardımcıları.
-import { araBasliklariDuzenle, cumleDuzeni } from './baslik-duzeni.mjs';
+import { araBasliklariHarfle, baslikHarfleri } from './baslik-harf.mjs';
 import { haberAdresi } from './haber-adresi.mjs';
 import { mkdir, readFile, readdir, writeFile, access } from 'node:fs/promises';
 import path from 'node:path';
@@ -322,12 +322,9 @@ export async function ucDilliHaberYaz(rot, paket) {
     // Model gövdeyi tek blok döndürdüyse cümle sınırlarından bölünür; eş dil paragraflıysa onun oranları izlenir.
     const hamBody = tipografi(guvenli(icerik.body));
     const bolunmus = paragraflaraBol(hamBody, paragrafOranlari(paket[dil === 'tr' ? 'en' : 'tr']?.body));
-    // TR ara başlıklar cümle düzenine iner; EN'de "Title Case" İngilizce başlık geleneği olduğu için dokunulmaz.
-    const body = dil === 'tr' ? araBasliklariDuzenle(bolunmus, icerik.description ?? '') : bolunmus;
-    // Türkçe başlıkta "Her Kelimesi Büyük" alışkanlığı cümle düzenine iner; özel adlar metinden okunur.
-    const hamBaslik = tipografi(guvenli(icerik.title), { baslik: true });
-    const title = dil === 'tr' ? cumleDuzeni(hamBaslik, `${description}
-${body}`) : hamBaslik;
+    // Başlık ve ara başlıklar iki dilde de büyük harfli (TDK ve Chicago; bkz. baslik-harf.mjs).
+    const body = araBasliklariHarfle(bolunmus, dil);
+    const title = baslikHarfleri(tipografi(guvenli(icerik.title), { baslik: true }), { dil });
     const bolge = icerik.bolge || paket.bolge;
     // Kısa okur alanları temizlenir; kurtarılamayan alan yazılmaz (ozetAlaniTemizle, 26 Kasım 2026).
     const perspektif = ozetAlaniTemizle(icerik.perspektif || paket.perspektif);

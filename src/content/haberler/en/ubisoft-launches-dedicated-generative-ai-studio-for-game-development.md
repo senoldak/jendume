@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ubisoft launches dedicated generative AI studio for game development"
+title: "Ubisoft Launches Dedicated Generative AI Studio for Game Development"
 description: "Ubisoft has announced the establishment of Motherbrain, a new subsidiary focused on integrating generative AI into video game development."
 category: teknoloji
 date: 2026-11-20T17:50:53.802Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekânın 'hayır' deme mekanizmaları ne kadar güvenilir?"
+title: "Yapay Zekânın 'Hayır' Deme Mekanizmaları Ne Kadar Güvenilir?"
 description: "Modern yapay zekâ modellerinin zararlı istekleri reddetmek üzere eğitilmesi, güvenlik için kritik bir duvar oluştururken aynı zamanda sansür ve kontrol tartışmalarını da beraberinde getiriyor."
 category: perspektif
 date: 2026-10-14T00:50:25.740Z

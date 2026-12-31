@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Workplace AI adoption threatens skill development for junior employees"
+title: "Workplace AI Adoption Threatens Skill Development for Junior Employees"
 description: "New research reveals that companies are prioritizing short-term efficiency over long-term strategy in AI adoption, negatively impacting the skill development of junior workers."
 category: ekonomi
 date: 2026-11-17T11:51:04.290Z

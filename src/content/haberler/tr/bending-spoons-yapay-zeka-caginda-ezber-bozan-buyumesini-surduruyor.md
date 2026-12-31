@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bending Spoons, yapay zekâ çağında ezber bozan büyümesini sürdürüyor"
+title: "Bending Spoons, Yapay Zekâ Çağında Ezber Bozan Büyümesini Sürdürüyor"
 description: "Yapay zekâ devriminin gölgesinde değer kaybeden eski yazılım şirketlerini bünyesine katan Bending Spoons, Berkshire Hathaway'den aldığı dev yatırımla dikkat çekiyor."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

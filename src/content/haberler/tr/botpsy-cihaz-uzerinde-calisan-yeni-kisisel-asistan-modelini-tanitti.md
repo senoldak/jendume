@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "BotPsy, cihaz üzerinde çalışan yeni kişisel asistan modelini tanıttı"
+title: "BotPsy, Cihaz Üzerinde Çalışan Yeni Kişisel Asistan Modelini Tanıttı"
 description: "Tether AI Research, internet bağlantısına ihtiyaç duymadan cihaz üzerinde çalışan ve 0,8 milyar parametreye sahip yeni ajan modelini duyurdu."
 category: yapay-zeka
 date: 2026-11-11T05:50:53.134Z

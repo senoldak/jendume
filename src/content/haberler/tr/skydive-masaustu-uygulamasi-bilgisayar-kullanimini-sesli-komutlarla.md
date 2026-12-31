@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Skydive masaüstü uygulaması bilgisayar kullanımını sesli komutlarla yönetiyor"
+title: "Skydive Masaüstü Uygulaması Bilgisayar Kullanımını Sesli Komutlarla Yönetiyor"
 description: "OpenAI, kullanıcıların bilgisayar işletim sistemlerini sesli komutlarla kontrol etmelerini sağlayan yeni masaüstü uygulaması Skydive'ı tanıttı."
 category: yapay-zeka
 date: 2026-12-15T17:51:02.539Z

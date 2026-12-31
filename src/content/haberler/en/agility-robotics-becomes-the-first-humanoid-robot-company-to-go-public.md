@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Agility Robotics becomes the first humanoid robot company to go public"
+title: "Agility Robotics Becomes the First Humanoid Robot Company to Go Public"
 description: "Agility Robotics has listed on the Nasdaq exchange, marking a milestone as the first pure-play humanoid robot developer to become a publicly traded company."
 category: teknoloji
 date: 2026-11-05T13:50:50.475Z

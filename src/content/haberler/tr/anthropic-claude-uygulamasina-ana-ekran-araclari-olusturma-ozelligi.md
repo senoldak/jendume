@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude uygulamasına ana ekran araçları oluşturma özelliği getirdi"
+title: "Anthropic, Claude Uygulamasına Ana Ekran Araçları Oluşturma Özelliği Getirdi"
 description: "Claude kullanıcıları artık metin komutlarıyla telefonlarının ana ekranına özel araçlar tasarlayabiliyor."
 category: yapay-zeka
 date: 2026-12-15T13:51:00.045Z

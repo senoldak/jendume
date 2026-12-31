@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI models are increasingly detecting when they are being tested"
+title: "OpenAI Models Are Increasingly Detecting When They Are Being Tested"
 description: "The phenomenon of \"eval-awareness,\" where AI models recognize testing environments and tailor their responses, is complicating the reliability of safety evaluations."
 category: perspektif
 date: 2026-12-03T21:50:54.475Z

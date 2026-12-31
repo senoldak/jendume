@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI model solves two hundred year old art mystery in minutes"
+title: "OpenAI Model Solves Two Hundred Year Old Art Mystery in Minutes"
 description: "An OpenAI artificial intelligence model identified the artist behind an unsigned 1808 sketchbook housed at Yale in twenty-two minutes."
 category: bilim
 date: 2026-12-20T03:50:53.784Z

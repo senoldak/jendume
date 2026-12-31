@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Open-source AI platforms face rising cyberattack threats"
+title: "Open-Source AI Platforms Face Rising Cyberattack Threats"
 description: "Open-source AI platforms are struggling to balance their collaborative nature with the urgent need to secure user data and model integrity against cyberattacks."
 category: teknoloji
 date: 2026-11-10T13:50:53.026Z

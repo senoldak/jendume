@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google and Meta open-source TorchTPU for native PyTorch on TPUs"
+title: "Google and Meta Open-Source TorchTPU for Native PyTorch on TPUs"
 description: "Google and Meta have open-sourced TorchTPU, enabling native PyTorch execution on Google Tensor Processing Units."
 category: teknoloji
 date: 2026-10-25T19:50:57.673Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudera launches new platform to integrate AI agents into enterprise workflows"
+title: "Cloudera Launches New Platform to Integrate AI Agents into Enterprise Workflows"
 description: "Enterprises are prioritizing data governance over model selection to safely deploy AI agents in production."
 category: teknoloji
 date: 2026-10-30T13:51:58.733Z

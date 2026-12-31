@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI bağımsız güvenlik değerlendiricileriyle anlaşmalar imzaladı"
+title: "OpenAI Bağımsız Güvenlik Değerlendiricileriyle Anlaşmalar İmzaladı"
 description: "OpenAI, yapay zekâ modellerinin güvenliğini artırmak ve tarafsız denetim sağlamak amacıyla dört bağımsız araştırma kuruluşuyla pilot anlaşmalar yaptı."
 category: perspektif
 date: 2026-11-16T18:50:58.163Z

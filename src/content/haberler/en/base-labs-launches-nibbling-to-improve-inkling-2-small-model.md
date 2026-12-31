@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Base Labs launches Nibbling to improve Inkling 2 Small model efficiency"
+title: "Base Labs Launches Nibbling to Improve Inkling 2 Small Model Efficiency"
 description: "Base Labs has introduced Nibbling, a post-trained version of Inkling 2 Small that reduces output tokens by 35% while maintaining performance."
 category: yapay-zeka
 date: 2026-12-16T03:50:51.217Z

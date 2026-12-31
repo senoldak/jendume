@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Magibu AI launches a 34.3-billion parameter model optimized for Turkish"
+title: "Magibu AI Launches a 34.3-Billion Parameter Model Optimized for Turkish"
 description: "The Istanbul-based startup has introduced Magibu Melez, a new model focused on Turkish language capabilities with a unique hybrid architecture."
 category: yapay-zeka
 date: 2026-12-28T07:51:01.365Z

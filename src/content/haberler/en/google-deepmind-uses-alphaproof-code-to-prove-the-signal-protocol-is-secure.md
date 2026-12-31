@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind uses AlphaProof Code to prove the Signal protocol is secure"
+title: "Google DeepMind Uses AlphaProof Code to Prove the Signal Protocol Is Secure"
 description: "Google DeepMind researchers have mathematically validated the cryptographic security of the Signal protocol using a new AI framework."
 category: bilim
 date: 2026-11-10T05:50:51.528Z

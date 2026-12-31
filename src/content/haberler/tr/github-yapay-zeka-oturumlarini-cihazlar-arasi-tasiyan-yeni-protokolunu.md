@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "GitHub, yapay zekâ oturumlarını cihazlar arası taşıyan yeni protokolünü duyurdu"
+title: "GitHub, Yapay Zekâ Oturumlarını Cihazlar Arası Taşıyan Yeni Protokolünü Duyurdu"
 description: "Geliştiricilerin yapay zekâ asistanlarını masaüstü, mobil ve bulut ortamlarında kesintisiz kullanmasını sağlayan yeni bir standart geliştirildi."
 category: teknoloji
 date: 2026-12-16T17:50:57.300Z

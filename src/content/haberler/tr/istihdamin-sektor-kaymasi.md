@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "according-to-ilo-estimates-agriculture-s-share-of-world-employment-fell-17-1"
 uretim: yazi-isleri
-title: "ILO kestirimlerine göre tarımın dünya istihdamındaki payı 1991–2025 arasında 17,1 puan düştü"
+title: "ILO Kestirimlerine Göre Tarımın Dünya İstihdamındaki Payı 1991–2025 Arasında 17,1 Puan Düştü"
 description: "Hizmetlerin payı aynı dönemde 15,2 puan, sanayinin payı 1,9 puan arttı; tarım payındaki düşüş 2010–2015 arasında 4,02 puan, 2015–2020 arasında 1,35 puan oldu."
 category: ekonomi
 why_matters: "İşlerin hangi alanda toplandığı bir ülkenin gelir düzeyini ve işgücü piyasasının biçimini yansıtır. ILO'nun modellenmiş kestirimlerine göre 2025 yılında tarımın payı yüksek gelirli ülkelerde %2,9, düşük gelirli ülkelerde %59,4."
@@ -24,7 +24,7 @@ Bu yazıda pay, çalışan her yüz kişiden kaçının hangi alanda çalıştı
 ![Pay grafiği: Dünyada çalışanların yarısından fazlası hizmetlerde: Pay: Tarım: %25,8, Sanayi: %23,7, Hizmetler: %50,6.](/grafik/istihdamin-sektor-kaymasi/graf-1.svg)
 *İstihdamın sektörlere dağılımı, dünya, 2025 yılında, ILO modellenmiş kestirimi, yüzde. Kaynak: World Bank.*
 
-## 1991'de tarım en büyük istihdam alanıydı
+## 1991'de Tarım En Büyük İstihdam Alanıydı
 
 Başlangıç noktasından başlayalım. 1991'de dünyada çalışanların %42,8'i tarımda, %35,4'ü hizmetlerde, %21,8'i sanayide çalışıyordu. Üç payın toplamı her yıl yüzdür: biri artınca öbürlerinin toplamı azalır.
 
@@ -32,7 +32,7 @@ Başlangıç noktasından başlayalım. 1991'de dünyada çalışanların %42,8'
 
 Tek bir dünya rakamı çok farklı bölgelerin ortalamasıdır. Aynı yıl Güney Asya'da çalışanların %63,15'i, Sahra Altı Afrika'da %60,23'ü tarımdaydı; Kuzey Amerika'da bu pay %2,99'du. Gelir gruplarına göre bakınca düşük gelirli ülkelerde %66,74, yüksek gelirli ülkelerde %8,19. Dünya ortalaması bu uçların arasında kalıyor ve hiçbir bölgenin gündelik hayatını tam olarak anlatmıyor.
 
-## Hizmetler 2001'den bu yana tarımın önünde
+## Hizmetler 2001'den Bu Yana Tarımın Önünde
 
 Doksanlı yıllarda hizmetlerin payı kademeli arttı: 1995'te %38,0'a, 2000'de %39,3'e ulaştı. Aynı yıllarda tarımın payı %40,57'den %39,35'e indi. 1999'da %39,58'e karşı %39,50 ile hizmetler önde, 2000 yılında tarım 0,06 puan önündeydi; iki pay neredeyse eşitti. 2001 yılında hizmetler %40,2'ye karşı %39,0 ile, yani 1,2 puan farkla öne geçti ve 2001'den bu yana her yıl önde kaldı.
 
@@ -41,7 +41,7 @@ Sonrasında fark açıldı. 2010 yılında hizmetler %44,6, tarım %32,6'ydı. 2
 ![Nokta grafik: Hizmetlerin istihdam payı tarımı geçti ve fark açıldı: Hizmetler: 1991 yılında %35,4, 1995 yılında %38,0, 2000 yılında %39,3, 2005 yılında %42,3, 2010 yılında %44,6, 2015 yılında %48,1, 2020 yılında %49,5, 2025 yılında %50,6; Tarım: 1991 yılında %42,8, 1995 yılında %40,6, 2000 yılında %39,4, 2005 yılında %36,3, 2010 yılında %32,6, 2015 yılında %28,5, 2020 yılında %27,2, 2025 yılında %25,8.](/grafik/istihdamin-sektor-kaymasi/graf-2.svg)
 *İstihdam içindeki pay, dünya, ILO modellenmiş kestirimi, yüzde. Kaynak: World Bank.*
 
-## Beş yıllık pencerelerde hız hep aynı değildi
+## Beş Yıllık Pencerelerde Hız Hep Aynı Değildi
 
 Toplam düşüş tek bir rakam olarak yanıltıcı olabilir, çünkü kayma düzgün bir çizgi izlemedi. Tarımın payındaki düşüşü beş yıllık dilimlere bölünce üç dönem görünüyor.
 
@@ -61,7 +61,7 @@ Doksanlı yılların ilk yarısında düşüş 2,25 puan, ikinci yarısında 1,2
 
 2019–2020 arasındaki bir ayrıntı bu yavaşlamanın içinde duruyor. 2019'da tarımın payı %26,3'tü; 2020'de %27,2'ye çıktı, yani 0,9 puan arttı. Aynı yıl hizmetlerin payı 0,7 puan azaldı. Bu, pandemi dönemine (2020–2021) denk geliyor; bu seride neden böyle olduğunu söyleyemeyiz, yalnızca iki şeyin aynı yılda olduğunu görüyoruz. 2015–2019 arasında düşüş 2,26 puandı, 2019–2025 arasında yalnız 0,52 puan.
 
-## Kayma nerede yoğunlaştı?
+## Kayma Nerede Yoğunlaştı?
 
 Dünya ortalaması, bölgelerin ve gelir gruplarının bir karışımı. Aşağıda Dünya Bankası'nın altı bölge toplamına bakıyoruz; sonuçlar yalnız bu altı bölgeyi kapsıyor. Bu altı bölgenin hepsinde tarımın payı 1991–2025 arasında geriledi, ama hızı çok farklı.
 
@@ -83,7 +83,7 @@ Doğu Asya ve Pasifik'te pay %52,79'dan %21,65'e indi. Güney Asya'da %63,15'ten
 
 Doğu Asya ve Pasifik'te düşüş her dilimde bir öncekinden küçük. Güney Asya'da 2015–2020 diliminde pay 0,2 puan arttı; sonra 2,44 puan düştü. Latin Amerika ve Karayipler'de de 2015–2020 diliminde pay arttı (0,78 puan). Avrupa ve Orta Asya'da düşüş her dilimde bir öncekinden biraz büyük: 0,78, 1,02 ve 1,2 puan. Kuzey Amerika'da pay çok düşük olduğundan hareketler küçük kalıyor. Sahra Altı Afrika'da 2020–2025 düşüşü (2,79 puan) 2010–2015 düşüşüne (2,75 puan) yakın. Doğu Asya ve Pasifik'te ve Güney Asya'da 2020–2025 düşüşü, 2010–2015 düşüşünün yarısından az. Bu bölgelerin dünya istihdamındaki ağırlığını bu seriler vermediği için, dünya ortalamasındaki yavaşlamanın ne kadarının bölge içindeki yavaşlamadan, ne kadarının bölgelerin ağırlık değişiminden geldiğini ayıramıyoruz.
 
-## Payı kaybeden ve kazanan sektörler gruplara göre nasıl dağıldı?
+## Payı Kaybeden ve Kazanan Sektörler Gruplara Göre Nasıl Dağıldı?
 
 Gelir gruplarına bakınca üç ayrı hikâye var. 1991–2025 arasında tarımın payı üst orta gelirli ülkelerde %49,82'den %19,84'e, yani 29,98 puan düştü. Alt orta gelirli ülkelerde %58,66'dan %39,77'ye, yani 18,89 puan. Düşük gelirli ülkelerde %66,74'ten %59,37'ye, yani yalnız 7,37 puan. Yüksek gelirli ülkelerde başlangıç zaten düşüktü: %8,19'dan %2,89'a, 5,3 puan. Düşüş en çok orta gelirli gruplarda; en az düşük gelirli ve yüksek gelirli gruplarda.
 
@@ -103,13 +103,13 @@ Payların el değiştirme biçimi gruptan gruba değişiyor.
 
 Orta gelirli iki grupta hem sanayi hem hizmetler pay kazandı: sanayi 7,3 ve 6,6 puan, hizmetler 11,6 ve 23,4 puan. Yüksek gelirli grupta tarım zaten küçüktü; orada sanayinin payı 9,6 puan azaldı ve hizmetler 14,9 puan kazandı. Düşük gelirli grupta tarımın payı 7,4 puan, sanayinin payı 1,7 puan geriledi; hizmetlerin payı 9,0 puan arttı. Dünya ölçeğinde sanayinin payındaki 1,9 puanlık küçük artışın arkasında, gruplarda zıt yönlü hareketler var. Bu veriyle nedenlerini söylemiyoruz; yalnız gruplar arasında örüntünün aynı olmadığını görüyoruz.
 
-## Türkiye'nin değeri bu ölçüde
+## Türkiye'nin Değeri Bu Ölçüde
 
 Türkiye'nin serisi aynı kaynaktan geliyor. Bu ölçüde Türkiye'nin değeri 1991'de %46,06, 2025'te %14,22; düşüş 31,84 puan. Dünya değeri 2025'te %25,76. Aynı dönemde Türkiye'de hizmetlerin payı %31,13'ten %58,49'a çıktı, 27,4 puan; sanayinin payı %22,81'den %27,29'a, 4,5 puan. 2025'te hizmetlerin payı Türkiye'de dünya değerinin 7,9 puan, sanayinin payı 3,6 puan üzerinde; tarımın payı 11,5 puan altında.
 
 Türkiye'nin sayılarını ülkeler arasında sıralama için kullanmıyoruz; bu yüzden gelir gruplarının grafiğinde de yer almıyorlar. Veri tabanının kendi açıklaması, eksik gözlemlerin modelle tamamlandığını ve bu tamamlanmış gözlemlerin ülke karşılaştırması ya da sıralaması için kullanılmaması gerektiğini söylüyor. Bu yüzden Türkiye'nin değerini yalnız dünya değeriyle ve gelir gruplarıyla aynı ölçüde yan yana koyduk, başka tek bir ülkeyi yazıya almadık.
 
-## Karşı okuma: payın söylemediği şeyler
+## Karşı Okuma: Payın Söylemediği Şeyler
 
 Payın düşmesi, tarımda çalışanların sayısının azaldığı anlamına gelmez. Toplam istihdam hızla artarsa, tarımda çalışan sayısı sabit kalsa ya da biraz artsa bile payı düşer. Bu yazıdaki seriler pay veriyor, kişi sayısı vermiyor; bu yüzden tarımdan insanlar çıktı demek yerine tarımın payı azaldı demek doğrudur.
 
@@ -119,7 +119,7 @@ Payın düşmesi, tarımda çalışanların sayısının azaldığı anlamına g
 
 Dördüncü nokta gelir grupları. Gruplara hangi ülkenin girdiği Dünya Bankası'nın sınıflandırmasına bağlı ve ülkeler zamanla bir gruptan ötekine geçebiliyor. Grup rakamlarının okunuşunda bu hareketin payı olabilir; bu veriyle onu ayıramıyoruz.
 
-## Modelden gelen yıllar ne kadar sağlam?
+## Modelden Gelen Yıllar Ne Kadar Sağlam?
 
 Dünya Bankası bu serileri ILO modellenmiş kestirimi olarak adlandırıyor ve bu bir ayrıntı değil. Veri tabanının açıklamasına göre seri, ülkelerin bildirdiği gözlemlerle, verisi eksik ülkeler için modelle tamamlanmış gözlemleri bir araya getiriyor; amacı bölgesel ve küresel eğilimleri tutarlı bir ülke kapsamıyla yakalamak. Aynı açıklama, modellerin eksik gözlemleri tamamlamanın yanında projeksiyon için de kullanıldığını, tamamlanmış gözlemlerin yüksek belirsizlik taşıdığını söylüyor. Dünya Bankası veri tabanı 8 Ekim 2026'da güncellendi; en son yılların rakamları sonraki sürümlerde değişebilir.
 
@@ -127,7 +127,7 @@ Hangi yılların gözlem, hangilerinin model ya da projeksiyon olduğunu bu seri
 
 Son on yıldaki yavaşlamayı bu yüzden kesin bir kırılma olarak okumuyoruz. Kestirimler, 2015 yılından sonra tarımdan çıkışın daha yavaş olduğunu gösteriyor; bunun kalıcı olup olmadığını, ya da gelecekteki revizyonlarda değişip değişmeyeceğini bu veriyle söyleyemeyiz.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 Üç seriyi Dünya Bankası'nın veri tabanından aldık: tarımda, sanayide ve hizmetlerde istihdamın toplam istihdama oranı (SL.AGR.EMPL.ZS, SL.IND.EMPL.ZS, SL.SRV.EMPL.ZS). Üçü de ILO'nun modellenmiş kestirimlerinden derlenmiş. “Dünya” ve bölge değerleri Dünya Bankası'nın kendi ağırlıklı ortalama toplamlarıdır; gelir grupları da Dünya Bankası'nın sınıflandırmasındadır.
 

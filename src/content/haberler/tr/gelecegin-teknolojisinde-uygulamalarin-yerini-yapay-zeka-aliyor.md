@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Geleceğin teknolojisinde uygulamaların yerini yapay zekâ alıyor"
+title: "Geleceğin Teknolojisinde Uygulamaların Yerini Yapay Zekâ Alıyor"
 description: "Amazon cihazlar birimi başkanı Panos Panay, gelecekte akıllı cihazların uygulamalara olan ihtiyacı ortadan kaldıracağını ve arka planda sessizce çalışan yapay zekâ sistemlerinin öne çıkacağını belirtti."
 category: teknoloji
 date: 2026-10-15T20:51:00.086Z

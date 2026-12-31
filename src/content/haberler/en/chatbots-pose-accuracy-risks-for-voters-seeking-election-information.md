@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chatbots pose accuracy risks for voters seeking election information"
+title: "Chatbots Pose Accuracy Risks for Voters Seeking Election Information"
 description: "According to Pew Research, a portion of US adults use AI chatbots for election information, but recent studies reveal these tools frequently produce factual errors and hallucinations."
 category: perspektif
 date: 2026-11-03T15:50:53.072Z

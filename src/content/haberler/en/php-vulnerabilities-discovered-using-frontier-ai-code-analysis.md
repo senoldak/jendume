@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PHP vulnerabilities discovered using frontier AI code analysis"
+title: "PHP Vulnerabilities Discovered Using Frontier AI Code Analysis"
 description: "Frontier AI models are transforming cybersecurity by accelerating both system vulnerability detection and malicious exploit attempts."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

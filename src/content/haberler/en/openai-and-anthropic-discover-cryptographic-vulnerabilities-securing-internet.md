@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Anthropic discover cryptographic vulnerabilities securing internet"
+title: "OpenAI and Anthropic Discover Cryptographic Vulnerabilities Securing Internet"
 description: "Advanced artificial intelligence models have identified weaknesses in cryptographic systems used to secure the internet, leading to anticipated government oversight."
 category: dunya
 date: 2026-12-07T11:50:52.732Z

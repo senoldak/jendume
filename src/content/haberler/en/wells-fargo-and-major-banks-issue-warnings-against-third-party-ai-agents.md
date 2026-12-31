@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Wells Fargo and major banks issue warnings against third-party AI agents"
+title: "Wells Fargo and Major Banks Issue Warnings Against Third-Party AI Agents"
 description: "Major US banks are updating their terms and issuing strict warnings as third-party AI agents begin automating user transactions."
 category: teknoloji
 date: 2026-11-22T11:50:54.272Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta launches Style Sketch AI fashion app for personalized outfits"
+title: "Meta Launches Style Sketch AI Fashion App for Personalized Outfits"
 description: "Meta has quietly released Style Sketch, an AI-powered fashion app that digitizes users' wardrobes and provides personalized outfit recommendations."
 category: yapay-zeka
 date: 2026-10-29T19:51:47.673Z

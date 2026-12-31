@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "National Grid secures land on Teesside for major AI datacentre substation"
+title: "National Grid Secures Land on Teesside for Major AI Datacentre Substation"
 description: "National Grid has agreed to purchase land on Teesside to build Britain's biggest electricity substation, powering a planned AI datacentre."
 category: teknoloji
 date: 2026-11-01T17:50:58.361Z

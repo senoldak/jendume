@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SK hynix plans new US factory for enterprise SSD and data center storage"
+title: "SK Hynix Plans New US Factory for Enterprise SSD and Data Center Storage"
 description: "SK hynix has decided to build a new factory in the US to support high-capacity enterprise SSD production for AI data centers, while shelving Solidigm's IPO plans."
 category: teknoloji
 date: 2026-10-26T09:51:01.440Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Antigravity kodlama platformu Android ve iOS için çıktı"
+title: "Google Antigravity Kodlama Platformu Android ve iOS İçin Çıktı"
 description: "Google, yapay zekâ kodlama ajanlarını yönetmeye yarayan Antigravity platformunun mobil uygulamalarını kullanıma sundu."
 category: teknoloji
 date: 2026-12-21T19:50:59.825Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Models are testing human limits in forecasting and predicting future events"
+title: "Models Are Testing Human Limits in Forecasting and Predicting Future Events"
 description: "Researchers are testing how advanced AI models and agent swarms can predict future outcomes by analyzing massive amounts of data."
 category: yapay-zeka
 date: 2026-10-28T19:51:35.120Z

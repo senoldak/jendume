@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pinterest gençlerin yapay zekâ içeriklerine maruz kalmasını kısıtlayan denetimler getirdi"
+title: "Pinterest Gençlerin Yapay Zekâ İçeriklerine Maruz Kalmasını Kısıtlayan Denetimler Getirdi"
 description: "Pinterest, ebeveynlerin genç kullanıcıların karşılaştığı yapay zekâ üretimi içerikleri sınırlamasına olanak tanıyan yeni bir özellik başlattı."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

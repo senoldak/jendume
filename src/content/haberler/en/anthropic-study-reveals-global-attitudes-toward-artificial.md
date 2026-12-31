@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic study reveals global attitudes toward artificial intelligence"
+title: "Anthropic Study Reveals Global Attitudes Toward Artificial Intelligence"
 description: "Anthropic surveyed nearly half a million people across 180 countries to understand their hopes, fears, and boundaries regarding AI."
 category: perspektif
 date: 2026-12-11T07:50:57.134Z

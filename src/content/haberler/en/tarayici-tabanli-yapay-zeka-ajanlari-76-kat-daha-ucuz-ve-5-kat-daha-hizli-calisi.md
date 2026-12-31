@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Browser-based AI agents run 76x cheaper and 5x faster"
+title: "Browser-Based AI Agents Run 76x Cheaper and 5x Faster"
 description: "Asana optimized its browser agent workflow using GPT-6.1 Sol and GPT-6 Astra, dramatically reducing operational costs and boosting speed."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity Mac app imports Codex and Claude Code projects"
+title: "Perplexity Mac App Imports Codex and Claude Code Projects"
 description: "Perplexity has introduced a new feature in its Mac app allowing users to import projects, skills, and instruction files from Codex and Claude Code."
 category: teknoloji
 date: 2026-12-20T07:50:53.875Z

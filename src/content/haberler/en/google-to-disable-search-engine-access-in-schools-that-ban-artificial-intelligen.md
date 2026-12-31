@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google to disable search engine access in schools that ban artificial intelligence tools"
+title: "Google to Disable Search Engine Access in Schools That Ban Artificial Intelligence Tools"
 description: "Google announced it will completely disable search access for K-12 student accounts in schools that choose to block its artificial intelligence tools."
 category: yapay-zeka
 date: 2026-11-03T17:51:01.548Z

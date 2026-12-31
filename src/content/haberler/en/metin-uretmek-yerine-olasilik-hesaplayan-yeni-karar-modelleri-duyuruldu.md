@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New multimodal decision models calculate probabilities instead of generating text"
+title: "New Multimodal Decision Models Calculate Probabilities Instead of Generating Text"
 description: "The vLLM Semantic Router team has released Decision 3.0, a family of open-source multimodal decision models that return probabilities and scores directly."
 category: yapay-zeka
 date: 2026-10-13T22:51:05.691Z

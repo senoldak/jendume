@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ambient AI startup Ambi raises $26M to listen and assist in the background"
+title: "Ambient AI Startup Ambi Raises $26M to Listen and Assist in the Background"
 description: "Former Plaud executive Peter Mo has raised $26 million for Ambi, an ambient AI application designed to listen continuously and provide real-time assistance."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

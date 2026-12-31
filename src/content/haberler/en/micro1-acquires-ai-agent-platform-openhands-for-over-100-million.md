@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Micro1 acquires AI agent platform OpenHands for over 100 million dollars"
+title: "Micro1 Acquires AI Agent Platform OpenHands for over 100 Million Dollars"
 description: "Artificial intelligence training data provider Micro1 has agreed to acquire OpenHands for more than 100 million dollars."
 category: ekonomi
 date: 2026-12-22T03:51:10.132Z

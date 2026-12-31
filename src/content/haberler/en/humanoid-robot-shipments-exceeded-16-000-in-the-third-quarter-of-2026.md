@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Humanoid robot shipments exceeded 16,000 in the third quarter of 2026"
+title: "Humanoid Robot Shipments Exceeded 16,000 in the Third Quarter of 2026"
 description: "Humanoid robot adoption is shifting from factory automation to public-facing roles in retail and entertainment venues."
 category: teknoloji
 date: 2026-12-07T19:50:54.691Z

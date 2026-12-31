@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta Platforms launch of AI agent Muse sparks disruption fears across Wall Street banks"
+title: "Meta Platforms Launch of AI Agent Muse Sparks Disruption Fears Across Wall Street Banks"
 description: "Concerns over artificial intelligence agents disrupting bank deposits have hit financial stocks, though major banking executives argue the threat is heavily exaggerated."
 category: ekonomi
 date: 2026-10-23T15:51:04.385Z

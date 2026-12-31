@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Metis Reasoning launches in London to tackle AI reasoning limits"
+title: "Metis Reasoning Launches in London to Tackle AI Reasoning Limits"
 description: "Thore Graepel, formerly of Google DeepMind's AlphaGo team, has launched Metis Reasoning in London to address the reasoning flaws of large language models."
 category: yapay-zeka
 date: 2026-10-21T03:50:56.510Z

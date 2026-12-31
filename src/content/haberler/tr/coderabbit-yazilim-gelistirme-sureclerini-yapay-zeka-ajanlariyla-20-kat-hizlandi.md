@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CodeRabbit yazılım geliştirme süreçlerini yapay zekâ ajanlarıyla 20 kat hızlandırıyor"
+title: "CodeRabbit Yazılım Geliştirme Süreçlerini Yapay Zekâ Ajanlarıyla 20 Kat Hızlandırıyor"
 description: "Yazılım dünyasında yapay zekâ tarafından üretilen kodların yönetimi ve güvenliği, yeni nesil platformlarla daha verimli hale geliyor."
 category: teknoloji
 date: 2026-11-09T21:50:51.242Z

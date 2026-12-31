@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ destekli arama sonuçlarının reklam gelirlerini düşürdüğünü açıkladı"
+title: "Google Yapay Zekâ Destekli Arama Sonuçlarının Reklam Gelirlerini Düşürdüğünü Açıkladı"
 description: "Google'ın çatı şirketi Alphabet, yapay zekâ destekli arama deneyiminin geleneksel arama sonuçlarına kıyasla daha az gelir getirdiğini kabul etti."
 category: ekonomi
 date: 2026-10-29T17:52:11.586Z

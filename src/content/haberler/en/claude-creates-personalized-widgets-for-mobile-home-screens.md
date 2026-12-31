@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude creates personalized widgets for mobile home screens"
+title: "Claude Creates Personalized Widgets for Mobile Home Screens"
 description: "Anthropic has launched a new feature allowing Claude users to design interactive widgets that provide direct information streams to their phone home screens."
 category: yapay-zeka
 date: 2026-12-15T07:50:58.089Z

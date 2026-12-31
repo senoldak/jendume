@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT Wallet, yapay zekâ ajanlarının ödeme yapmasını sağladı"
+title: "ChatGPT Wallet, Yapay Zekâ Ajanlarının Ödeme Yapmasını Sağladı"
 description: "OpenAI, yapay zekâ ajanlarının kullanıcı adına alışveriş yapıp ödeme gerçekleştirebildiği ChatGPT Wallet özelliğini ABD'deki Pro abonelerine sundu."
 category: teknoloji
 date: 2026-11-14T05:50:53.133Z

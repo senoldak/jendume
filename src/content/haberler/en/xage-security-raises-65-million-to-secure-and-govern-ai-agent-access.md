@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Xage Security raises $65 million to secure and govern AI agent access"
+title: "Xage Security Raises $65 Million to Secure and Govern AI Agent Access"
 description: "Xage Security has closed a new funding round to expand its platform that manages the access of autonomous AI agents to critical systems."
 category: teknoloji
 date: 2026-12-09T17:50:57.287Z

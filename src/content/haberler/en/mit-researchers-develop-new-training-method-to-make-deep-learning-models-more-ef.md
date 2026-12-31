@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MIT researchers develop new training method to make deep-learning models more efficient"
+title: "MIT Researchers Develop New Training Method to Make Deep-Learning Models More Efficient"
 description: "Researchers at the Massachusetts Institute of Technology have developed a new training method that allows deep-learning models to use less memory and power while preserving performance."
 category: bilim
 date: 2026-12-09T05:50:51.455Z

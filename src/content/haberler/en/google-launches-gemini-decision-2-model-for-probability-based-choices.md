@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches Gemini Decision 2 model for probability-based choices"
+title: "Google Launches Gemini Decision 2 Model for Probability-Based Choices"
 description: "Google has introduced Gemini Decision 2, a new AI model designed to calculate probability values instead of generating text."
 category: yapay-zeka
 date: 2026-12-16T11:50:53.675Z

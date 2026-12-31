@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Physical Superintelligence solves 18-year-old quantum problem with AI"
+title: "Physical Superintelligence Solves 18-Year-Old Quantum Problem with AI"
 description: "Researchers at Physical Superintelligence (PSI) have solved an 18-year-old quantum physics problem using an advanced AI model. The startup is funding this scientific pursuit through AI-driven data center optimization."
 category: bilim
 date: 2026-11-10T19:50:55.357Z

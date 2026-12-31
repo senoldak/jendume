@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Agentcy Labs hazırladığı yeni rehber ile yapay zekâ altyapısında veri egemenliğini inceliyor"
+title: "Agentcy Labs Hazırladığı Yeni Rehber ile Yapay Zekâ Altyapısında Veri Egemenliğini İnceliyor"
 description: "Yeni bir alıcı rehberi, büyük bulut sağlayıcılarının yapay zekâ altyapısındaki veri egemenliği ve kontrol katmanlarını değerlendiriyor."
 category: perspektif
 date: 2026-11-20T03:50:53.631Z

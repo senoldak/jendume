@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Consulting industry faces fundamental shift due to artificial intelligence"
+title: "Consulting Industry Faces Fundamental Shift Due to Artificial Intelligence"
 description: "Artificial intelligence is disrupting traditional hourly billing and recruitment models within the consulting sector."
 category: ekonomi
 date: 2026-11-12T09:50:49.333Z

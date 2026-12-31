@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenMarkets raporu yapay zekâ sektöründeki borç sarmalına dikkat çekiyor"
+title: "OpenMarkets Raporu Yapay Zekâ Sektöründeki Borç Sarmalına Dikkat Çekiyor"
 description: "Washington merkezli düşünce kuruluşu OpenMarkets, yapay zekâ sektöründeki artan spekülatif borçlanmanın ve riskli finansman modellerinin 2008 krizini andıran küresel bir finansal çöküşü tetikleyebileceği konusunda uyarıyor."
 category: ekonomi
 date: 2026-10-26T19:51:00.942Z

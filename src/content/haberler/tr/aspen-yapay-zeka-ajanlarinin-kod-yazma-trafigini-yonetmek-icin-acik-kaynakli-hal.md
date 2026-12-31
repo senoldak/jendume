@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Aspen, yapay zekâ ajanlarının kod yazma trafiğini yönetmek için açık kaynaklı hale getirildi"
+title: "Aspen, Yapay Zekâ Ajanlarının Kod Yazma Trafiğini Yönetmek İçin Açık Kaynaklı Hale Getirildi"
 description: "Reason Machines, yapay zekâ ajanlarının yoğun kod yazma trafiğini yönetmek için tasarlanan açık kaynaklı Git sunucusu Aspen'i kullanıma sundu."
 category: teknoloji
 date: 2026-11-09T11:50:51.003Z

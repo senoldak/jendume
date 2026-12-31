@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European Union leaders meet in Dublin to shape artificial intelligence strategy"
+title: "European Union Leaders Meet in Dublin to Shape Artificial Intelligence Strategy"
 description: "European Union leaders gathered for their first summit dedicated to artificial intelligence, aiming to bridge the gap with the US and China while securing the bloc's technological future."
 category: dunya
 date: 2026-11-13T07:50:54.786Z

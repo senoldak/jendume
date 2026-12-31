@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Spotify yapay zekâ üretimi milyonlarca şarkıyı önerilerden kaldırdı"
+title: "Spotify Yapay Zekâ Üretimi Milyonlarca Şarkıyı Önerilerden Kaldırdı"
 description: "Spotify, platformdaki yapay zekâ kaynaklı milyonlarca parçayı önerilerden temizleyerek gerçek müzisyenlerin görünürlüğünü artırmayı hedefliyor."
 category: teknoloji
 date: 2026-10-21T03:50:56.510Z

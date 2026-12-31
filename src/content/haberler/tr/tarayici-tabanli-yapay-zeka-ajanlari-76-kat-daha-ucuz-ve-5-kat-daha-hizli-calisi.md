@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tarayıcı tabanlı yapay zekâ ajanları 76 kat daha ucuz ve 5 kat daha hızlı çalışıyor"
+title: "Tarayıcı Tabanlı Yapay Zekâ Ajanları 76 Kat Daha Ucuz ve 5 Kat Daha Hızlı Çalışıyor"
 description: "Asana, GPT-6.1 Sol modeli ve GPT-6 Astra yardımıyla tarayıcı ajanlarının iş akışını optimize ederek maliyetleri büyük ölçüde düşürdü ve hızı artırdı."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

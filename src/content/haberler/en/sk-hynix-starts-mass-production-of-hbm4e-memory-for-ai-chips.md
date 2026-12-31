@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SK hynix starts mass production of HBM4E memory for AI chips"
+title: "SK Hynix Starts Mass Production of HBM4E Memory for AI Chips"
 description: "South Korean chipmaker SK hynix has entered mass production of 32 GB HBM4E memory modules designed for next-generation AI hardware."
 category: teknoloji
 date: 2026-12-28T09:50:58.993Z

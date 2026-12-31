@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elastic addresses data management bottlenecks for enterprise AI agents"
+title: "Elastic Addresses Data Management Bottlenecks for Enterprise AI Agents"
 description: "Companies moving AI agents into production are discovering that data access and management are much bigger bottlenecks than the models themselves."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

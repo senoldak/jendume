@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Emaar, yapay zekâ ajanlarıyla ihale süreçlerinde milyonlarca avro tasarruf sağlıyor"
+title: "Emaar, Yapay Zekâ Ajanlarıyla İhale Süreçlerinde Milyonlarca Avro Tasarruf Sağlıyor"
 description: "Emaar Properties, ihale belgelerini inceleyen yapay zekâ ajanları sayesinde gereksiz harcamaların önüne geçerek ciddi maliyet tasarrufu elde ediyor."
 category: yapay-zeka
 date: 2026-12-07T11:50:52.732Z

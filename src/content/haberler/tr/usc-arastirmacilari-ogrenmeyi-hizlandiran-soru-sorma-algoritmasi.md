@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "USC araştırmacıları öğrenmeyi hızlandıran soru sorma algoritması geliştirdi"
+title: "USC Araştırmacıları Öğrenmeyi Hızlandıran Soru Sorma Algoritması Geliştirdi"
 description: "Quest adlı yeni algoritma, öğrencilerin sınav başarısını artırmak için en etkili soruları belirleyerek kişiselleştirilmiş öğrenme süreçlerini destekliyor."
 category: bilim
 date: 2026-12-18T15:50:54.679Z

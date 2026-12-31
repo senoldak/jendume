@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google loses market value as AI search queries generate less revenue"
+title: "Google Loses Market Value as AI Search Queries Generate Less Revenue"
 description: "Google experienced a decline in market value as AI-powered search queries generated lower revenue compared to traditional search, causing third-quarter search revenue to miss analyst expectations."
 category: ekonomi
 date: 2026-10-29T11:52:11.682Z

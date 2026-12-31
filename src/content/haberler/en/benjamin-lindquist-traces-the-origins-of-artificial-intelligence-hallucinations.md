@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Benjamin Lindquist traces the origins of artificial intelligence hallucinations"
+title: "Benjamin Lindquist Traces the Origins of Artificial Intelligence Hallucinations"
 description: "MIT researcher Benjamin Lindquist explains how mid-20th-century engineers intentionally injected randomness into early AI, laying the groundwork for modern hallucinations."
 category: perspektif
 date: 2026-10-23T05:50:59.570Z

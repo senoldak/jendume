@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yapay zekâ stratejisini yeniden yapılandırarak Copilot uygulamasını tek çatıda topluyor"
+title: "Microsoft Yapay Zekâ Stratejisini Yeniden Yapılandırarak Copilot Uygulamasını Tek Çatıda Topluyor"
 description: "Microsoft, yapay zekâ çalışmalarını tek bir 'süper uygulama' altında birleştirerek bağımsız ve disiplinli bir stratejiye yöneliyor."
 category: teknoloji
 date: 2026-10-28T09:51:33.510Z

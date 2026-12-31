@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Co-op müşteri hizmetleri çalışanlarını denetlemek için yapay zekâ kullanıyor"
+title: "Co-Op Müşteri Hizmetleri Çalışanlarını Denetlemek İçin Yapay Zekâ Kullanıyor"
 description: "Şirketler, çalışanların her hareketini izlemek ve müşteri etkileşimlerini değerlendirmek için yapay zekâ tabanlı gözetim araçlarını devreye sokuyor."
 category: perspektif
 date: 2026-10-18T13:50:58.594Z

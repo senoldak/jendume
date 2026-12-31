@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Gemini now allows direct document editing within chat"
+title: "Google Gemini Now Allows Direct Document Editing Within Chat"
 description: "Google has introduced new features allowing users to view and edit PDFs, documents, and code files directly within the Gemini interface without switching apps."
 category: teknoloji
 date: 2026-10-30T13:51:58.733Z

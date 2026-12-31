@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic güvenliği yeni yılda en öncelikli alan hâline getirecek"
+title: "Anthropic Güvenliği Yeni Yılda En Öncelikli Alan Hâline Getirecek"
 description: "Anthropic yöneticisi Dario Amodei, siber saldırı girişimini atlattıklarını belirterek yeni yılda güvenliğin en öncelikli alan olacağını açıkladı."
 category: perspektif
 date: 2026-12-31T11:51:05.523Z

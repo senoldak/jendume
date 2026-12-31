@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic güvenli ve hızlı yazılım üretimi için Rattle dilini geliştirdi"
+title: "Anthropic Güvenli ve Hızlı Yazılım Üretimi İçin Rattle Dilini Geliştirdi"
 description: "Anthropic, yazılımların doğruluğunu matematiksel olarak kanıtlayan ve Rust tabanlı yapılardan daha yüksek derleme hızı sunmayı amaçlayan Rattle dilini duyurdu."
 category: teknoloji
 date: 2026-12-19T13:51:14.248Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "KAIST develops MemLLM technology to accelerate on-device AI response speeds"
+title: "KAIST Develops MemLLM Technology to Accelerate On-Device AI Response Speeds"
 description: "KAIST researchers have developed a new storage technology that enables personal AI assistants to quickly analyze sensitive data directly on devices without sending it to the cloud."
 category: teknoloji
 date: 2026-11-30T21:50:50.425Z

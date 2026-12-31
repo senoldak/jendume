@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Genie 4 modeli ses ve anlık yönlendirme yetenekleriyle tanıtıldı"
+title: "Google Genie 4 Modeli Ses ve Anlık Yönlendirme Yetenekleriyle Tanıtıldı"
 description: "Google, etkileşimli dünya üretimini genişleten yeni Genie 4 modelini duyurdu. Model, görüntünün yanı sıra ortam sesi, müzik ve konuşma üretebiliyor."
 category: yapay-zeka
 date: 2026-10-27T19:51:01.132Z

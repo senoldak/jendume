@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, halka arz öncesi Amazon ve Google ortaklık oranlarını açıkladı"
+title: "Anthropic, Halka Arz Öncesi Amazon ve Google Ortaklık Oranlarını Açıkladı"
 description: "Yapay zekâ girişimi Anthropic, halka arz sürecine doğru ilerlerken teknoloji devleri Amazon ve Google ile olan hisse dağılımını paylaştı."
 category: ekonomi
 date: 2026-11-18T09:50:52.538Z

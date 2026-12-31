@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple partners with Alibaba for AI infrastructure in China"
+title: "Apple Partners with Alibaba for AI Infrastructure in China"
 description: "Apple will use Alibaba's Qwen and Tongyi Wanxiang models for its AI features in China instead of Google Gemini."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave, yapay zekâ çıkarım darboğazlarını aşmak için yeni sistemler duyurdu"
+title: "CoreWeave, Yapay Zekâ Çıkarım Darboğazlarını Aşmak İçin Yeni Sistemler Duyurdu"
 description: "Özel bulut sağlayıcısı CoreWeave, yapay zekâ modellerinin çalıştırılması ve çıkarım süreçlerinin hızlandırılması amacıyla tam yığın optimizasyonları ve yeni platformunu tanıttı."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

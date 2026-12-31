@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gartner warns 3.5 trillion dollars of AI infrastructure spending faces write-down risk"
+title: "Gartner Warns 3.5 Trillion Dollars of AI Infrastructure Spending Faces Write-down Risk"
 description: "Gartner announced that more than 3.5 trillion dollars in AI infrastructure spending could face impairment by the end of 2030 if current trends continue."
 category: ekonomi
 date: 2026-10-17T13:50:57.809Z

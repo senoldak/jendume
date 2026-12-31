@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon introduces new AI wearable wristband device"
+title: "Amazon Introduces New AI Wearable Wristband Device"
 description: "Tech companies are launching AI-powered wearables designed to record and summarize conversations, sparking widespread privacy concerns and debates over the future of public spaces."
 category: teknoloji
 date: 2026-11-03T11:50:58.091Z

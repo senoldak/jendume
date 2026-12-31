@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Harwood kasabası dev yapay zekâ veri merkezine onay veren tek yer oldu"
+title: "Harwood Kasabası Dev Yapay Zekâ Veri Merkezine Onay Veren Tek Yer Oldu"
 description: "ABD'de yapay zekâ veri merkezlerine karşı düzenlenen oylamalarda onay veren tek yer Kuzey Dakota'daki küçük Harwood kasabası oldu."
 category: teknoloji
 date: 2026-11-10T13:50:53.026Z

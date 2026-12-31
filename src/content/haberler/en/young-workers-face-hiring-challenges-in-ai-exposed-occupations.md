@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Young workers face hiring challenges in AI-exposed occupations"
+title: "Young Workers Face Hiring Challenges in AI-Exposed Occupations"
 description: "While AI has not caused widespread job losses yet, young workers entering exposed fields like software development are facing tougher employment conditions."
 category: ekonomi
 date: 2026-11-15T11:50:52.681Z

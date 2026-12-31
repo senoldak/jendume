@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Superintelligence 1 launches with 72.9 million parameters"
+title: "Superintelligence 1 Launches with 72.9 Million Parameters"
 description: "Developed by CyberTofue, this new reasoning model offers an open-source, compact tool for developers to study training recipes."
 category: yapay-zeka
 date: 2026-12-27T11:50:56.597Z

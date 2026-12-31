@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Avustralya üniversiteleri yapay zekâ odaklı mezunlar yetiştiriyor"
+title: "OpenAI ve Avustralya Üniversiteleri Yapay Zekâ Odaklı Mezunlar Yetiştiriyor"
 description: "Avustralya'nın önde gelen üniversiteleri, OpenAI ile yaptıkları iş birlikleriyle ChatGPT Edu ve gelişmiş yapay zekâ araçlarını on binlerce öğrencinin kullanımına sunuyor."
 category: yapay-zeka
 date: 2026-11-06T03:50:49.594Z

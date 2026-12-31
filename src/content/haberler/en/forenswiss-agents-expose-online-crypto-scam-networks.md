@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ForenSwiss agents expose online crypto scam networks"
+title: "ForenSwiss Agents Expose Online Crypto Scam Networks"
 description: "Researchers deployed autonomous AI personas to engage fraudsters and trace illicit cryptocurrency wallets."
 category: yapay-zeka
 date: 2026-12-21T13:50:56.192Z

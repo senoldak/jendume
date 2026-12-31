@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Omen AI, soğutma teknolojisi geliştiren Aquatic Labs'i satın aldı"
+title: "Omen AI, Soğutma Teknolojisi Geliştiren Aquatic Labs'i Satın Aldı"
 description: "Yapay zekâ veri merkezlerinin sıvı soğutma sistemlerini izleyen Omen AI, okyanus sensörleri üreten Aquatic Labs'i 16 milyon dolara bünyesine kattı."
 category: teknoloji
 date: 2026-11-04T19:50:54.161Z

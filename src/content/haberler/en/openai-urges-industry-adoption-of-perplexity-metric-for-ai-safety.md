@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI urges industry adoption of perplexity metric for AI safety"
+title: "OpenAI Urges Industry Adoption of Perplexity Metric for AI Safety"
 description: "OpenAI Chief Scientist Jakub Pachocki released internal perplexity data tracking model progress to propose shared industry safety standards and development limits."
 category: perspektif
 date: 2026-11-22T17:50:58.115Z

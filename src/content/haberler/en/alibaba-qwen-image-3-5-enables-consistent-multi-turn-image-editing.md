@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba Qwen-Image-3.5 enables consistent multi-turn image editing"
+title: "Alibaba Qwen-Image-3.5 Enables Consistent Multi-Turn Image Editing"
 description: "Alibaba has released a new image AI model capable of performing over 100 consecutive edits while maintaining visual consistency."
 category: yapay-zeka
 date: 2026-12-30T11:50:54.989Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "API tasarımları yapay zekâ ajanlarıyla birlikte kökten değişiyor"
+title: "API Tasarımları Yapay Zekâ Ajanlarıyla Birlikte Kökten Değişiyor"
 description: "Yapay zekâ ajanlarının yükselişi, yazılım dünyasının temel taşlarından olan API tasarım ilkelerini ve dokümantasyon süreçlerini yeniden şekillendiriyor."
 category: teknoloji
 date: 2026-12-04T09:50:53.730Z

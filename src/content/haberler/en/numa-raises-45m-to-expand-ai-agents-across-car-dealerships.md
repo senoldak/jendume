@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Numa raises $45M to expand AI agents across car dealerships"
+title: "Numa Raises $45M to Expand AI Agents Across Car Dealerships"
 description: "Numa, an AI startup that automates phone calls, booking visits, and sales leads for automotive dealers, secured $45 million in Series C funding."
 category: ekonomi
 date: 2026-11-16T19:13:24.746Z

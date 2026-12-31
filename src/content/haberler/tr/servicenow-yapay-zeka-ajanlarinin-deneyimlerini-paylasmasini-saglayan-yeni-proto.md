@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ServiceNow, yapay zekâ ajanlarının deneyimlerini paylaşmasını sağlayan yeni protokolü duyurdu"
+title: "ServiceNow, Yapay Zekâ Ajanlarının Deneyimlerini Paylaşmasını Sağlayan Yeni Protokolü Duyurdu"
 description: "ServiceNow, yapay zekâ ajanlarının ve insanların sorun çözerken öğrendiklerini kaydedip diğer ekiplerle paylaşmasına olanak tanıyan açık kaynaklı bir protokol geliştirdi."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

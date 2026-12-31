@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon partners with AI startup Instinct for shopping recommendations"
+title: "Amazon Partners with AI Startup Instinct for Shopping Recommendations"
 description: "Amazon has eased its restrictions on external AI agents by launching a new shopping integration with the startup Instinct."
 category: teknoloji
 date: 2026-12-21T15:51:01.417Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "New York veri merkezi kurulumlarını yasal düzenlemeyle dondurdu"
+title: "New York Veri Merkezi Kurulumlarını Yasal Düzenlemeyle Dondurdu"
 description: "New York eyaleti, büyük veri merkezlerinin kurulumuna bir yıllık kısıtlama getiren yasayı onayladı."
 category: dunya
 date: 2026-12-25T13:50:54.491Z

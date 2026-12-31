@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Qualcomm completes lab tests for its first HBC chips for Dragonfly AI250"
+title: "Qualcomm Completes Lab Tests for Its First HBC Chips for Dragonfly AI250"
 description: "Qualcomm has finished testing its first chips built with High Bandwidth Compute memory technology, advancing towards data centre AI hardware."
 category: teknoloji
 date: 2026-11-04T11:50:50.153Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Terminal X yatırım süreçlerini otomatikleştiren yapay zekâ sistemini duyurdu"
+title: "Terminal X Yatırım Süreçlerini Otomatikleştiren Yapay Zekâ Sistemini Duyurdu"
 description: "Terminal X, yatırım firmalarının karar alma süreçlerini ve kurumsal hafızasını korumak için OpenAI modelleriyle çalışan yeni bir işletim sistemi geliştirdi."
 category: ekonomi
 date: 2026-10-21T03:50:56.510Z

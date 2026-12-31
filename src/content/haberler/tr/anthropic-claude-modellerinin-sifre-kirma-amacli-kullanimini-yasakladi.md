@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude modellerinin şifre kırma amaçlı kullanımını yasakladı"
+title: "Anthropic, Claude Modellerinin Şifre Kırma Amaçlı Kullanımını Yasakladı"
 description: "Anthropic, modellerinin şifreleme sistemlerini zayıflatmak veya kırmak için kullanılmasını engelleyen yeni bir güvenlik politikası devreye aldı."
 category: yapay-zeka
 date: 2026-12-09T09:50:52.279Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Research introduces AI framework using wearables to profile cardiovascular and metabolic health risk"
+title: "Google Research Introduces AI Framework Using Wearables to Profile Cardiovascular and Metabolic Health Risk"
 description: "Researchers introduced a new machine learning framework that translates wearable signals and blood biomarkers into personalized health coaching and risk profiling."
 category: bilim
 date: 2026-11-11T21:50:56.696Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China submits its first national AI law draft to legislature"
+title: "China Submits Its First National AI Law Draft to Legislature"
 description: "China has submitted an 81-article draft law to its legislature that categorizes AI technologies and introduces specific regulations for what it defines as \"key AI.\""
 category: dunya
 date: 2026-12-28T09:50:58.993Z

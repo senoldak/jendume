@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini 4 modellerinin kodları siber saldırıyla çalındı"
+title: "Google Gemini 4 Modellerinin Kodları Siber Saldırıyla Çalındı"
 description: "Google'ın test ortamına sızan bir saldırgan, Gemini 4 Hydrogen ve Carbon modellerinin kaynak kodlarını ele geçirdi."
 category: teknoloji
 date: 2026-12-29T19:50:58.530Z

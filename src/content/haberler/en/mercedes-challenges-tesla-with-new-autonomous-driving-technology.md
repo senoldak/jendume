@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mercedes challenges Tesla with new autonomous driving technology"
+title: "Mercedes Challenges Tesla with New Autonomous Driving Technology"
 description: "The new autonomous driving system aims to compete directly with Tesla's FSD technology by offering hands-free experiences in city and highway navigation."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

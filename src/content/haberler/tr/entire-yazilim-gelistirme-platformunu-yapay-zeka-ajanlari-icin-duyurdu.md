@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Entire yazılım geliştirme platformunu yapay zekâ ajanları için duyurdu"
+title: "Entire Yazılım Geliştirme Platformunu Yapay Zekâ Ajanları İçin Duyurdu"
 description: "Eski GitHub CEO'su Thomas Dohmke tarafından kurulan Entire, yapay zekâ kodlama hızına ayak uydurmak için yeni bir geliştirici platformu başlattı."
 category: teknoloji
 date: 2026-10-26T17:51:09.812Z

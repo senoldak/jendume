@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Companies report measurable financial returns from artificial intelligence investments"
+title: "Companies Report Measurable Financial Returns from Artificial Intelligence Investments"
 description: "Global corporations are beginning to report financial benefits from artificial intelligence in their latest earnings, showing measurable returns."
 category: ekonomi
 date: 2026-11-01T07:51:00.954Z

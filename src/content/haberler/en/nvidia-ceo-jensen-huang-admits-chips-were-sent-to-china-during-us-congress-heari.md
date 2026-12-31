@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia CEO Jensen Huang admits chips were sent to China during US Congress hearing"
+title: "Nvidia CEO Jensen Huang Admits Chips Were Sent to China During US Congress Hearing"
 description: "Nvidia CEO Jensen Huang acknowledged during a closed congressional hearing that certain artificial intelligence chips have reached China."
 category: ekonomi
 date: 2026-12-02T21:50:54.189Z

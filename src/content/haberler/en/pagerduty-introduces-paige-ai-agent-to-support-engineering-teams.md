@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "PagerDuty introduces Paige AI agent to support engineering teams"
+title: "PagerDuty Introduces Paige AI Agent to Support Engineering Teams"
 description: "PagerDuty has introduced Paige, an artificial intelligence agent built to work alongside operations and engineering teams, alongside its renamed PD Reliability Platform."
 category: teknoloji
 date: 2026-11-03T13:50:48.538Z

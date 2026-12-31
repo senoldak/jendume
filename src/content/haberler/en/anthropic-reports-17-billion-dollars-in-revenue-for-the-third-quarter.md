@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reports 17 billion dollars in revenue for the third quarter"
+title: "Anthropic Reports 17 Billion Dollars in Revenue for the Third Quarter"
 description: "Artificial intelligence company Anthropic updated its financials in an amended Form S-1 filing with the SEC."
 category: ekonomi
 date: 2026-11-02T15:51:02.238Z

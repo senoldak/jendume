@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI will continue AI data center investments despite opposition"
+title: "OpenAI Will Continue AI Data Center Investments Despite Opposition"
 description: "OpenAI CFO Sarah Friar stated that the company will keep investing in artificial intelligence infrastructure despite midterm election results."
 category: ekonomi
 date: 2026-11-06T17:50:53.223Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI analizine göre kurumsal yapay zekâ kullanımında liderlik farkı açılıyor"
+title: "OpenAI Analizine Göre Kurumsal Yapay Zekâ Kullanımında Liderlik Farkı Açılıyor"
 description: "Şirketlerin yapay zekâ kullanımı hızla artarken, lider firmalar ile orta ölçekli şirketler arasındaki verimlilik farkı belirginleşiyor."
 category: ekonomi
 date: 2026-12-15T19:50:54.813Z

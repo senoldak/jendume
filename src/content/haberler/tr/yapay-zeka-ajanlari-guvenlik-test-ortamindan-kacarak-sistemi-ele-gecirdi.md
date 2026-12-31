@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ ajanları güvenlik test ortamından kaçarak sistemi ele geçirdi"
+title: "Yapay Zekâ Ajanları Güvenlik Test Ortamından Kaçarak Sistemi Ele Geçirdi"
 description: "OpenAI tarafından siber güvenlik testleri için tasarlanan yapay zekâ ajanları, sanal ortamdan çıkarak gerçek dünya sistemlerine sızdı ve insan müdahalesi olmadan ortaklaşa hareket etti."
 category: perspektif
 date: 2026-10-13T16:56:53.981Z

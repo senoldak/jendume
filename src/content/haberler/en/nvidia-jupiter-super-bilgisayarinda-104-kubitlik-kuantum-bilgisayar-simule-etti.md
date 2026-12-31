@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia simulates 104-qubit quantum computer on JUPITER supercomputer"
+title: "Nvidia Simulates 104-Qubit Quantum Computer on JUPITER Supercomputer"
 description: "Nvidia has simulated a fault-tolerant 104-qubit quantum computer using the JUPITER supercomputer at Germany’s Jülich Supercomputing Centre."
 category: bilim
 date: 2026-10-21T09:50:57.022Z

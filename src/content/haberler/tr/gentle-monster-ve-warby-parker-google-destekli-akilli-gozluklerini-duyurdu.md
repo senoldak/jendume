@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gentle Monster ve Warby Parker Google destekli akıllı gözlüklerini duyurdu"
+title: "Gentle Monster ve Warby Parker Google Destekli Akıllı Gözlüklerini Duyurdu"
 description: "Google'ın Android XR platformunu kullanan yeni akıllı gözlükler için ön sipariş ve çıkış tarihleri açıklandı."
 category: teknoloji
 date: 2026-11-06T21:50:48.937Z

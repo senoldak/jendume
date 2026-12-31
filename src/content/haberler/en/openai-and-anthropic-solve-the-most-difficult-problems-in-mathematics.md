@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI and Anthropic solve the most difficult problems in mathematics"
+title: "OpenAI and Anthropic Solve the Most Difficult Problems in Mathematics"
 description: "AI models have successfully tackled centuries-old mathematical challenges, including the Riemann hypothesis and Navier-Stokes equations, much faster than anticipated."
 category: bilim
 date: 2026-11-26T09:50:50.635Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia releases new compact AI model that runs without internet connection"
+title: "Nvidia Releases New Compact AI Model That Runs Without Internet Connection"
 description: "Nvidia has launched Nemotron 3.5 Bolt E4B, a new open AI model designed for phones and small devices that operates completely offline."
 category: teknoloji
 date: 2026-10-25T09:50:58.211Z

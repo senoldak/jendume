@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba releases OpenGuardrail as an open-source tool for AI agents"
+title: "Alibaba Releases OpenGuardrail as an Open-Source Tool for AI Agents"
 description: "Alibaba has open-sourced OpenGuardrail, a self-hosted service designed to gate risky actions performed by AI agents."
 category: teknoloji
 date: 2026-12-16T03:50:51.217Z

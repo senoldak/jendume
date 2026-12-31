@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Linux çekirdek geliştiricileri yapay zekâ önerilerini tatilde görmezden gelecek"
+title: "Linux Çekirdek Geliştiricileri Yapay Zekâ Önerilerini Tatilde Görmezden Gelecek"
 description: "Linux çekirdeği geliştiricisi Linus Torvalds, geliştiricilere tatil döneminde yapay zekâ araçlarından gelen otomatik kod inceleme uyarılarını dikkate almamalarını tavsiye etti."
 category: teknoloji
 date: 2026-12-14T19:50:54.959Z

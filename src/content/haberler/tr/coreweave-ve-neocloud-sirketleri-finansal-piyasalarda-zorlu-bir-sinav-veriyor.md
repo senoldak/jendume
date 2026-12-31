@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CoreWeave ve neocloud şirketleri finansal piyasalarda zorlu bir sınav veriyor"
+title: "CoreWeave ve Neocloud Şirketleri Finansal Piyasalarda Zorlu Bir Sınav Veriyor"
 description: "Yapay zekâ altyapısı sağlayan şirketler, yüksek borç yükleri ve değişen piyasa koşulları nedeniyle yatırımcıların artan şüpheleriyle karşı karşıya."
 category: ekonomi
 date: 2026-11-09T13:50:55.991Z

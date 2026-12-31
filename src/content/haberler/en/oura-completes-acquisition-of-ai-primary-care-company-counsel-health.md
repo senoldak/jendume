@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oura completes acquisition of AI primary care company Counsel Health"
+title: "Oura Completes Acquisition of AI Primary Care Company Counsel Health"
 description: "Smart ring maker Oura has completed its cash acquisition of AI-led primary care company Counsel Health."
 category: teknoloji
 date: 2026-12-11T21:50:52.612Z

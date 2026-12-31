@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Majority of Americans believe artificial intelligence is bad for society"
+title: "Majority of Americans Believe Artificial Intelligence Is Bad for Society"
 description: "A new poll reveals that 57 percent of Americans believe AI is bad for society."
 category: perspektif
 date: 2026-10-25T14:56:57.695Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK retail stores face backlash as faulty AI facial recognition systems accuse shoppers"
+title: "UK Retail Stores Face Backlash as Faulty AI Facial Recognition Systems Accuse Shoppers"
 description: "AI-powered facial recognition security systems in United Kingdom retail stores are leading to a troubling surge of customers being falsely accused of shoplifting."
 category: perspektif
 date: 2026-11-01T13:50:57.530Z

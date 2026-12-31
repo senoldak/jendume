@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple Intelligence enables natural language iPhone shortcuts creation"
+title: "Apple Intelligence Enables Natural Language iPhone Shortcuts Creation"
 description: "Apple Intelligence integration in the Shortcuts app allows users to create custom iPhone automations using natural language prompts."
 category: teknoloji
 date: 2026-10-17T13:50:57.809Z

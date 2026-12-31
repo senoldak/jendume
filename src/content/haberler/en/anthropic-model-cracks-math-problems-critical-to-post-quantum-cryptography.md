@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic model cracks math problems critical to post-quantum cryptography"
+title: "Anthropic Model Cracks Math Problems Critical to Post-Quantum Cryptography"
 description: "The agency urged businesses to upgrade digital systems immediately after an artificial intelligence model achieved a significant cryptographic breakthrough."
 category: perspektif
 date: 2026-12-02T21:50:54.189Z

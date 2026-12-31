@@ -3,7 +3,7 @@ date: 2026-10-22T08:00:00+03:00
 yaziTuru: aciklayici
 lang: tr
 uretim: yazi-isleri
-title: "AB Yapay Zekâ Yasası'nın ilk uyumlaştırılmış standardı kalite yönetiminde uygunluk karinesi getiriyor"
+title: "AB Yapay Zekâ Yasası'nın İlk Uyumlaştırılmış Standardı Kalite Yönetiminde Uygunluk Karinesi Getiriyor"
 description: "Standart gönüllü, ama uygulayan sağlayıcı, yasanın kalite yönetimi şartlarından standardın kapsadıklarına uygun sayılıyor. Bu, Komisyonun istediği standartların ilk yayımlananı; risk yönetimi gibi ötekiler henüz yayımlanmadı."
 category: dunya
 why_matters: "Yüksek riskli yapay zekâ sistemlerine yönelik yükümlülükler 2 Aralık 2027'den itibaren uygulanacak. Bu standart, şirketlerin kalite yönetiminde yasaya uyduklarını göstermeleri için ilk ortak teknik dili sunuyor; standardın kapsadığı kalite yönetimi şartları bakımından uygunluk karinesi, ispat yükünü de kamu makamlarına geçiriyor."
@@ -16,7 +16,7 @@ key_points:
 
 Avrupa Komisyonu 19 Ekim 2026'da, Avrupa Birliği (AB) Yapay Zekâ Yasası'nı destekleyen ilk uyumlaştırılmış standardın AB Resmî Gazetesi'nde ilan edildiğini duyurdu. Komisyona göre bu standardı uygulayan yüksek riskli sistem sağlayıcıları, yasanın kalite yönetim sistemi şartlarından standardın kapsadıklarına uygun sayılıyor. Bu, Komisyonun Avrupa Standardizasyon Komitesi (CEN) ve Avrupa Elektroteknik Standardizasyon Komitesinden (CENELEC) istediği standartların ilk yayımlananı. Uyumlaştırılmış standart şirkete yeni bir zorunluluk getirmez; ona yasaya uyduğunu göstermenin hazır bir yolunu verir.
 
-## Uyumlaştırılmış standart ne demek?
+## Uyumlaştırılmış Standart Ne Demek?
 
 Komisyonun standardizasyon sayfasına göre standartlar yasal gereklilikleri ortak bir teknik dile çeviriyor ve şirketler için uyumu kolaylaştırıyor.
 
@@ -24,7 +24,7 @@ Standardı Avrupa standardizasyon kuruluşları CEN ve CENELEC hazırlar; Komisy
 
 Bu ilk standart için Komisyonun uygulama kararı 12 Ekim 2026 tarihini taşıyor ve AB Resmî Gazetesi'nde 14 Ekim 2026'da yayımlandı.
 
-## Gönüllü ama sonuç doğuruyor
+## Gönüllü Ama Sonuç Doğuruyor
 
 Standardizasyon sayfası iki şeyi birlikte söylüyor. Birincisi, standartların uygulanması gönüllü; sağlayıcılar yasaya uyduklarını göstermek için başka herhangi bir çerçeveyi seçebiliyor. İkincisi, uyumlaştırılmış standardı uygulayan şirketler yasal şartlara uygun kabul ediliyor.
 
@@ -32,7 +32,7 @@ Bu ikinci noktanın adı uygunluk karinesi. Karine, aksi gösterilene kadar doğ
 
 Standardı uygulamayan bir sağlayıcı da yasaya uyabilir, ama uyduğunu kendi seçtiği yolla ayrıca göstermek zorundadır. Standardı uygulayan sağlayıcı ise, standardın kapsadığı şartlar bakımından baştan uygun sayılır.
 
-## Kalite yönetim sistemi neyi kapsıyor?
+## Kalite Yönetim Sistemi Neyi Kapsıyor?
 
 Yasanın kalite yönetim sistemi maddesi, yüksek riskli yapay zekâ sistemi sağlayıcılarının yasaya uyumu güvence altına alan bir kalite yönetim sistemi kurmasını şart koşuyor. Maddeye göre bu sistem, uygulanacak teknik şartnameleri ve standartları da belgelemeli. Uyumlaştırılmış standartlar tam uygulanmıyorsa ya da ilgili şartların hepsini kapsamıyorsa, sağlayıcı bu şartlara uyumu hangi yollarla sağlayacağını da yazmalı.
 
@@ -40,13 +40,13 @@ Madde bazı kolaylıklar da tanıyor. Uygulama, sağlayıcının büyüklüğüy
 
 Yeni standart, Komisyonun duyurusuna göre bu maddeyle eşleştirilmiş durumda. Standart, kuruluşun bütününü değil, yapay zekâ sisteminin yaşam döngüsünü esas alıyor. Komisyona göre standart, düzenlemeye tabi sektörlerdeki sağlayıcılara yönetim sistemlerini ayrı ayrı işletmek yerine tek sistemde birleştirme imkânı da tanıyor.
 
-## Mevcut ISO standartlarından farkı
+## Mevcut ISO Standartlarından Farkı
 
 Komisyon, yeni standardın neden gerektiğini mevcut uluslararası standartlarla karşılaştırarak anlatıyor. Sıkça sorulan sorular sayfasına göre Uluslararası Standardizasyon Örgütü ile Uluslararası Elektroteknik Komisyonunun (ISO/IEC) yapay zekâ yönetim sistemi standardı bir yönetim sistemi kurmaya yardım ediyor, ama hedefleri ve tanımları yasanın istediği kalite yönetim sistemiyle örtüşmüyor. Komisyon, yasal uyumu hedefleyen yeni bir standart istemesini bu farkla gerekçelendiriyor.
 
 Duyuruya göre standart, mevcut uluslararası standartların yerini almıyor; onlara ek bir katman olarak tasarlandı. Duyuru, standardın ek katman olacağı yapılara örnek olarak uluslararası yapay zekâ yönetim sistemi standardını ve sektörel kalite yönetim sistemlerini sayıyor. Komisyon, uygunluk karinesi taşıyan tek yapay zekâ kalite yönetimi standardının bu olduğunu da ekliyor.
 
-## Takvimde nerede duruyor?
+## Takvimde Nerede Duruyor?
 
 Komisyonun sayfalarına göre yasanın uygulama takvimi şöyle:
 
@@ -64,7 +64,7 @@ Komisyonun sayfalarına göre yasanın uygulama takvimi şöyle:
 
 Yüksek riskli sistem kurallarının tarihleri, Komisyona göre, standartlar gibi uygulamayı kolaylaştıran araçların şirketlerin elinde olacağı döneme denk getirildi. Komisyon bu yayını, yüksek riskli sistem şartları uygulanmadan önce yasanın uygulanmasında önemli bir eşik olarak niteliyor ve başka uyumlaştırılmış standartların da geleceğini söylüyor.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 Yayımlanan standart yalnız kalite yönetim sistemiyle ilgili. Karine de yalnız standardın kapsadığı kalite yönetimi şartları için geçerli; yüksek riskli bir sistemin yasaya bütünüyle uygun olduğu anlamına gelmiyor.
 

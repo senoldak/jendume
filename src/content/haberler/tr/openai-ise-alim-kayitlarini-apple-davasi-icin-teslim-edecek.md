@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI işe alım kayıtlarını Apple davası için teslim edecek"
+title: "OpenAI İşe Alım Kayıtlarını Apple Davası İçin Teslim Edecek"
 description: "Mahkeme, Apple'ın ticari sır davası kapsamında OpenAI'ın işe alım kayıtlarına ve bazı mesajlaşma geçmişlerine hızlı erişim sağlamasına karar verdi."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

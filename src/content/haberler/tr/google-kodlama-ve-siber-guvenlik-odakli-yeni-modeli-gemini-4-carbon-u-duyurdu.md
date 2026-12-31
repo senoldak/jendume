@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, kodlama ve siber güvenlik odaklı yeni modeli Gemini 4 Carbon'u duyurdu"
+title: "Google, Kodlama ve Siber Güvenlik Odaklı Yeni Modeli Gemini 4 Carbon'u Duyurdu"
 description: "Google, kodlama ve siber güvenlik görevleri için geliştirilen en güçlü modeli Gemini 4 Carbon'u tanıttı."
 category: yapay-zeka
 date: 2026-10-28T21:51:45.739Z

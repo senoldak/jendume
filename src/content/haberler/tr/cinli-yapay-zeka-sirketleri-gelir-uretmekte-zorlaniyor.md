@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çinli yapay zekâ şirketleri gelir üretmekte zorlanıyor"
+title: "Çinli Yapay Zekâ Şirketleri Gelir Üretmekte Zorlanıyor"
 description: "ABD ve Çinli yapay zekâ şirketleri arasındaki gelir farkı, iş modellerindeki stratejik farklılıklar nedeniyle giderek açılıyor."
 category: ekonomi
 date: 2026-11-12T17:50:52.116Z

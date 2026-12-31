@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Colorado Üniversitesi romatoid artrit riskini yapay zekâyla öngörüyor"
+title: "Colorado Üniversitesi Romatoid Artrit Riskini Yapay Zekâyla Öngörüyor"
 description: "Colorado Üniversitesi Anschutz Kampüsü araştırmacıları, romatoid artrit hastalığının klinik belirtileri ortaya çıkmadan yıllar önce tespit edilebilmesi için yapay zekâ destekli yöntemler geliştiriyor."
 category: bilim
 date: 2026-12-15T13:51:00.045Z

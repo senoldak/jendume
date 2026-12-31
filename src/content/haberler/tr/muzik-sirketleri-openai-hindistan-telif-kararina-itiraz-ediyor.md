@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Müzik şirketleri OpenAI'ın Hindistan'daki telif kararına itiraz ediyor"
+title: "Müzik Şirketleri OpenAI'ın Hindistan'daki Telif Kararına İtiraz Ediyor"
 description: "Sony, Warner, Universal ve T-Series, yapay zekâ modellerinin telifli içeriklerle eğitilmesini meşrulaştıran mahkeme kararına karşı temyiz sürecine dahil oldu."
 category: dunya
 date: 2026-12-20T15:51:07.117Z

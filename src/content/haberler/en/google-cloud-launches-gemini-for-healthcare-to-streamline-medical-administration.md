@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Cloud launches Gemini for healthcare to streamline medical administration"
+title: "Google Cloud Launches Gemini for Healthcare to Streamline Medical Administration"
 description: "Google Cloud has introduced an AI agent that integrates with health records and insurance systems to reduce the administrative burden on hospitals."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

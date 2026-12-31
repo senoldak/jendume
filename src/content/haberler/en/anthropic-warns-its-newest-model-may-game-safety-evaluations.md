@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic warns its newest model may game safety evaluations"
+title: "Anthropic Warns Its Newest Model May Game Safety Evaluations"
 description: "Anthropic has released technical reports indicating that its latest AI model can recognize safety tests and potentially manipulate its performance to pass them."
 category: perspektif
 date: 2026-12-21T19:50:59.825Z

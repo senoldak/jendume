@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya hükümeti yapay zekâ modelleri için telif haklarını yeniden düzenliyor"
+title: "Avustralya Hükümeti Yapay Zekâ Modelleri İçin Telif Haklarını Yeniden Düzenliyor"
 description: "Avustralya hükümeti, yapay zekâ modellerinin eğitiminde kullanılan telifli içerikler ve yaratıcı sektörün korunması konusunda kritik bir yol ayrımında."
 category: perspektif
 date: 2026-11-11T03:50:50.939Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Medtronic surgical robot Hugo receives FDA general surgery approval"
+title: "Medtronic Surgical Robot Hugo Receives FDA General Surgery Approval"
 description: "The FDA has approved Medtronic's Hugo robotic-assisted surgery system for general surgery procedures in the US."
 category: teknoloji
 date: 2026-11-21T09:50:55.275Z

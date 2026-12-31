@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "RMIT University researchers create font to block AI crawlers"
+title: "RMIT University Researchers Create Font to Block AI Crawlers"
 description: "Researchers at RMIT University in Australia have developed a new typeface called Sans AI that remains readable to humans while appearing as garbled text to automated AI scrapers."
 category: teknoloji
 date: 2026-12-11T11:51:00.938Z

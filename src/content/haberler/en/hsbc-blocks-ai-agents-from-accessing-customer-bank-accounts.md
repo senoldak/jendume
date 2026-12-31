@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "HSBC blocks AI agents from accessing customer bank accounts"
+title: "HSBC Blocks AI Agents from Accessing Customer Bank Accounts"
 description: "HSBC has implemented a block preventing AI agents from accessing customer accounts due to security and fraud concerns."
 category: ekonomi
 date: 2026-12-17T13:50:50.334Z

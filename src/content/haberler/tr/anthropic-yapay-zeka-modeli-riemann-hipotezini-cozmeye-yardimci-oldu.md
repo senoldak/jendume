@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ modeli Riemann hipotezini çözmeye yardımcı oldu"
+title: "Anthropic Yapay Zekâ Modeli Riemann Hipotezini Çözmeye Yardımcı Oldu"
 description: "Matematiğin en büyük problemlerinden biri olan Riemann hipotezi, bir yapay zekâ sohbet botunun yardımıyla çözüldü. Bu gelişme matematik dünyasında heyecan yaratırken, yapay zekânın tıp alanındaki etkileri üzerine tartışmaları da beraberinde getirdi."
 category: bilim
 date: 2026-11-30T19:50:52.133Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Signal restricts Siri AI and Gemini from scanning private user chats"
+title: "Signal Restricts Siri AI and Gemini from Scanning Private User Chats"
 description: "Privacy-focused messaging app Signal is implementing screenshot restrictions on iOS and Android to prevent operating system AI agents from reading private user messages."
 category: perspektif
 date: 2026-11-20T13:50:56.879Z

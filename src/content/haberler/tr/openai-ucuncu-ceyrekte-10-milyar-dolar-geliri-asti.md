@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI üçüncü çeyrekte 10 milyar dolar geliri aştı"
+title: "OpenAI Üçüncü Çeyrekte 10 Milyar Dolar Geliri Aştı"
 description: "OpenAI yılın üçüncü çeyreğinde gelirini ilk kez 10 milyar doların üzerine çıkararak güçlü bir büyüme kaydetti."
 category: ekonomi
 date: 2026-11-12T05:50:52.587Z

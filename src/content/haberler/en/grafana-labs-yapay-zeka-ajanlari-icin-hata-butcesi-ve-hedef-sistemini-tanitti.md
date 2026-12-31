@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Grafana Labs introduces reliability engineering approach for AI agents"
+title: "Grafana Labs Introduces Reliability Engineering Approach for AI Agents"
 description: "Grafana Labs has proposed using service-level objectives and error budgets to measure and monitor the behavioral quality of AI agents."
 category: teknoloji
 date: 2026-10-17T13:50:57.809Z

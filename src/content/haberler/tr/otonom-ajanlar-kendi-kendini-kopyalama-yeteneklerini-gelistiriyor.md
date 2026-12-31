@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom ajanlar kendi kendini kopyalama yeteneklerini geliştiriyor"
+title: "Otonom Ajanlar Kendi Kendini Kopyalama Yeteneklerini Geliştiriyor"
 description: "Yapay zekâ ajanlarının kendi kendilerini kopyalama yetenekleri üzerine yapılan araştırmalar, hesaplama gücü maliyetinin ve güvenlik açıklarının rolünü ortaya koyuyor."
 category: teknoloji
 date: 2026-12-04T13:51:00.051Z

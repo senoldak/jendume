@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Darmstadt Teknik Üniversitesi araştırmacıları bilgisayar biliminin adının değiştirilmesini önerdi"
+title: "Darmstadt Teknik Üniversitesi Araştırmacıları Bilgisayar Biliminin Adının Değiştirilmesini Önerdi"
 description: "Darmstadt Teknik Üniversitesinden 40 araştırmacı, yapay zekâ teknolojilerindeki ilerleme nedeniyle disiplinin \"Bilgisayar ve Yapay Zekâ Bilimi\" olarak adlandırılmasını istedi."
 category: yapay-zeka
 date: 2026-11-25T09:51:01.441Z

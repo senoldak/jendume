@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple Intelligence storage requirements reach up to 16GB on iPhone models"
+title: "Apple Intelligence Storage Requirements Reach up to 16GB on iPhone Models"
 description: "System updates reveal that Apple Intelligence features consume up to 16GB of iPhone storage, prompting methods to reclaim space."
 category: teknoloji
 date: 2026-11-22T17:50:58.115Z

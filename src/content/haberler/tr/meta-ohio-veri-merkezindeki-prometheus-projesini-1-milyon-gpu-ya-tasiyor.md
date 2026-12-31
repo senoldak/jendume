@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta Ohio veri merkezindeki Prometheus projesini 1 milyon GPU'ya taşıyor"
+title: "Meta Ohio Veri Merkezindeki Prometheus Projesini 1 Milyon GPU'ya Taşıyor"
 description: "Meta, New Albany, Ohio'daki Prometheus veri merkezini yaklaşık 1 milyon Nvidia GPU'ya ulaştırmayı hedefliyor."
 category: teknoloji
 date: 2026-10-20T21:50:54.756Z

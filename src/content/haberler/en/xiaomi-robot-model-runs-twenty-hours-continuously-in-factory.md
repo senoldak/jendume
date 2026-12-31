@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Xiaomi robot model runs twenty hours continuously in factory"
+title: "Xiaomi Robot Model Runs Twenty Hours Continuously in Factory"
 description: "Xiaomi's new foundational robot model successfully completed unseen tasks in factory and home environments using open-ended language instructions."
 category: teknoloji
 date: 2026-12-31T11:51:05.523Z

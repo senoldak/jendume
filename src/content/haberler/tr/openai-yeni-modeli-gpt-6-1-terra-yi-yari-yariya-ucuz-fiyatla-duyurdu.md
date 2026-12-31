@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yeni modeli GPT-6.1 Terra’yı yarı yarıya ucuz fiyatla duyurdu"
+title: "OpenAI Yeni Modeli GPT-6.1 Terra’yı Yarı Yarıya Ucuz Fiyatla Duyurdu"
 description: "OpenAI, günlük ofis işleri ve bilgisayar kontrolü için geliştirilen yeni yapay zekâ modeli GPT-6.1 Terra’yı tanıttı. Model, önceki sürüme göre yarı yarıya daha düşük API fiyatlarıyla kullanıcılarla buluşuyor."
 category: yapay-zeka
 date: 2026-10-26T21:50:59.976Z

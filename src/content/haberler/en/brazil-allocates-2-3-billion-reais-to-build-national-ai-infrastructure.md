@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Brazil allocates 2.3 billion reais to build national AI infrastructure"
+title: "Brazil Allocates 2.3 Billion Reais to Build National AI Infrastructure"
 description: "Brazil has announced an investment of 2.3 billion reais into two projects to expand its computing capacity and train its own AI systems."
 category: dunya
 date: 2026-12-07T17:50:55.792Z

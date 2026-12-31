@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia previews new open-source reasoning and RNA research models at GTC DC"
+title: "Nvidia Previews New Open-Source Reasoning and RNA Research Models at GTC DC"
 description: "Nvidia previewed a new set of open-source artificial intelligence models optimized for knowledge work, decision-making tasks, and RNA research at its GTC event in Washington, D.C."
 category: teknoloji
 date: 2026-12-01T21:50:52.612Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic and OpenAI face financial hurdles despite massive spending"
+title: "Anthropic and OpenAI Face Financial Hurdles Despite Massive Spending"
 description: "Leading frontier AI labs are generating billions in revenue, yet they face staggering infrastructure costs and immense cash burn rates."
 category: ekonomi
 date: 2026-10-28T11:51:53.694Z

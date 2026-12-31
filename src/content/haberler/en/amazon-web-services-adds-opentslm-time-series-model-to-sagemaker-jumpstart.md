@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon Web Services adds OpenTSLM time-series model to SageMaker JumpStart"
+title: "Amazon Web Services Adds OpenTSLM Time-Series Model to SageMaker JumpStart"
 description: "Amazon Web Services announced the availability of the OpenTSLM time-series language model on Amazon SageMaker JumpStart."
 category: teknoloji
 date: 2026-11-18T07:51:00.288Z

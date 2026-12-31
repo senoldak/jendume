@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ciena CEO Gary Smith says the AI infrastructure boom differs from the telecom crash"
+title: "Ciena CEO Gary Smith Says the AI Infrastructure Boom Differs from the Telecom Crash"
 description: "Ciena CEO Gary Smith explains why current AI investments are driven by profitable cloud giants and differ from past telecom failures."
 category: ekonomi
 date: 2026-10-26T17:51:09.812Z

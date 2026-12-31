@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Olympiad math solving models struggle with basic everyday tasks due to uneven capabilities"
+title: "Olympiad Math Solving Models Struggle with Basic Everyday Tasks Due to Uneven Capabilities"
 description: "Google and OpenAI models solve complex math problems yet fail at basic everyday tasks, highlighting a pattern of uneven capabilities in artificial intelligence across different tasks and environments."
 category: perspektif
 date: 2026-11-19T07:50:52.701Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Donald Trump rejects AI restrictions to protect geniuses"
+title: "Donald Trump Rejects AI Restrictions to Protect Geniuses"
 description: "The United States has rejected global AI restrictions while the UK aims to broker a voluntary international safety pact at the G20 summit."
 category: dunya
 date: 2026-12-15T21:50:49.977Z

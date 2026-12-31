@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Strix ve Cairn yazılımları kredi kartı verilerini hedef alıyor"
+title: "Strix ve Cairn Yazılımları Kredi Kartı Verilerini Hedef Alıyor"
 description: "Siber güvenlik için geliştirilen yapay zekâ araçları, kötü niyetli kişiler tarafından ödeme sistemlerini hacklemek için kullanıldı."
 category: perspektif
 date: 2026-12-05T03:50:49.798Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon SageMaker AI introduces FLOPs tracking tool for EU AI Act compliance"
+title: "Amazon SageMaker AI Introduces FLOPs Tracking Tool for EU AI Act Compliance"
 description: "Amazon has launched an open-source tool to help organizations fine-tuning large language models comply with European Union AI Act regulations."
 category: teknoloji
 date: 2026-11-30T19:50:52.133Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA yeni modüler yapay zekâ altyapısı DSX POD ile kurulum süresini kısaltıyor"
+title: "NVIDIA Yeni Modüler Yapay Zekâ Altyapısı DSX POD ile Kurulum Süresini Kısaltıyor"
 description: "NVIDIA, fabrikada birleştirilen modüler yapay zekâ altyapısı DSX POD'u tanıttı. Çözüm, hazır sahalarda kurulum süresini altı aydan 14 güne indirmeyi hedefliyor."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

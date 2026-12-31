@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI acquires Orchestra Bio to bring AI agents into drug development"
+title: "OpenAI Acquires Orchestra Bio to Bring AI Agents into Drug Development"
 description: "OpenAI has acquired drug development software startup Orchestra Bio to integrate AI agents into pharmaceutical research."
 category: bilim
 date: 2026-10-21T03:50:56.510Z

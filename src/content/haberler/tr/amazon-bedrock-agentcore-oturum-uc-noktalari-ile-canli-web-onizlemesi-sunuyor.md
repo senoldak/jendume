@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Bedrock AgentCore oturum uç noktaları ile canlı web önizlemesi sunuyor"
+title: "Amazon Bedrock AgentCore Oturum Uç Noktaları ile Canlı Web Önizlemesi Sunuyor"
 description: "Amazon, yapay zekâ kodlama ajanlarının ürettiği web uygulamalarının tarayıcıda anlık olarak önizlenmesini sağlayan yeni AgentCore runtime yeteneğini tanıttı."
 category: teknoloji
 date: 2026-10-30T21:52:07.228Z

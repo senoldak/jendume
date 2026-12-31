@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ropes & Gray partners with OpenAI to transform legal transactional diligence"
+title: "Ropes & Gray Partners with OpenAI to Transform Legal Transactional Diligence"
 description: "Global law firm Ropes & Gray is developing a proprietary AI tool in collaboration with OpenAI to automate the review of complex commercial contracts and legal documents."
 category: ekonomi
 date: 2026-10-29T17:52:11.586Z

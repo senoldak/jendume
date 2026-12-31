@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "StepFun yeni yapay zekâ modeli Step 5 Preview'u açık ağırlıklarla duyurdu"
+title: "StepFun Yeni Yapay Zekâ Modeli Step 5 Preview'u Açık Ağırlıklarla Duyurdu"
 description: "StepFun, 600 milyar toplam parametreye ve 1 milyon token bağlam penceresine sahip yeni büyük dil modelini açık ağırlıklarla geliştiricilerin erişimine sundu."
 category: yapay-zeka
 date: 2026-10-17T07:50:57.459Z

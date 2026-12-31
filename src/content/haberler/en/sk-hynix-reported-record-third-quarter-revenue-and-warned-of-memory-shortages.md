@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SK Hynix reported record third-quarter revenue and warned of memory shortages"
+title: "SK Hynix Reported Record Third-Quarter Revenue and Warned of Memory Shortages"
 description: "The South Korean company announced record revenue during the third quarter while warning that memory shortages may persist until 2030."
 category: ekonomi
 date: 2026-10-29T11:52:11.682Z

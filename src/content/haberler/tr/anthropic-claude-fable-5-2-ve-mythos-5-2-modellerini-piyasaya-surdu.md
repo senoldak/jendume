@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, Claude Fable 5.2 ve Mythos 5.2 modellerini piyasaya sürdü"
+title: "Anthropic, Claude Fable 5.2 ve Mythos 5.2 Modellerini Piyasaya Sürdü"
 description: "Anthropic, teknik ve karmaşık görevler için optimize ettiği yeni modellerini duyurdu. Fable 5.2 daha hızlı ve uygun maliyetli bir seçenek sunarken, Mythos 5.2 güvenlik odaklı kullanımıyla öne çıkıyor."
 category: yapay-zeka
 date: 2026-11-09T19:50:52.824Z

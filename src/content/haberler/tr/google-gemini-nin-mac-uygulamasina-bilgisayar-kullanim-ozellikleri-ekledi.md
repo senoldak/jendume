@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Gemini'nin Mac uygulamasına bilgisayar kullanım özellikleri ekledi"
+title: "Google, Gemini'nin Mac Uygulamasına Bilgisayar Kullanım Özellikleri Ekledi"
 description: "Google, kullanıcıların bilgisayarlarındaki diğer uygulamalarla etkileşime girebilen yeni Gemini Mac istemcisini yayınladı."
 category: teknoloji
 date: 2026-11-20T05:50:51.530Z

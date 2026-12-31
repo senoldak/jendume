@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Self-replicating AI systems face physical barriers in manufacturing"
+title: "Self-Replicating AI Systems Face Physical Barriers in Manufacturing"
 description: "Building autonomous, self-replicating machines remains a distant reality due to the immense complexity of global supply chains and energy requirements."
 category: perspektif
 date: 2026-12-11T15:50:59.210Z

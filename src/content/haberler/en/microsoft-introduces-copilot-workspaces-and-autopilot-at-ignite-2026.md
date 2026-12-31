@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft introduces Copilot Workspaces and Autopilot at Ignite 2026"
+title: "Microsoft Introduces Copilot Workspaces and Autopilot at Ignite 2026"
 description: "Microsoft introduced new AI-powered workplace tools and autonomous agent capabilities at its Ignite conference."
 category: teknoloji
 date: 2026-11-18T03:50:52.651Z

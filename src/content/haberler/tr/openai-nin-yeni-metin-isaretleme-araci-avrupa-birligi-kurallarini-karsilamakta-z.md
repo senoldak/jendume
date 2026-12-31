@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI'nin yeni metin işaretleme aracı Avrupa Birliği kurallarını karşılamakta zorlanıyor"
+title: "OpenAI'nin Yeni Metin İşaretleme Aracı Avrupa Birliği Kurallarını Karşılamakta Zorlanıyor"
 description: "OpenAI tarafından geliştirilen textGrain, yapay zekâ içeriklerini tespit etmek için tasarlandı ancak kısa metinlerde ve düzenlemelerde yetersiz kalıyor."
 category: dunya
 date: 2026-11-05T15:50:54.353Z

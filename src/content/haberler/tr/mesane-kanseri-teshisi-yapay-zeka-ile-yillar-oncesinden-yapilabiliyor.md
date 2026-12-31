@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mesane kanseri teşhisi yapay zekâ ile yıllar öncesinden yapılabiliyor"
+title: "Mesane Kanseri Teşhisi Yapay Zekâ ile Yıllar Öncesinden Yapılabiliyor"
 description: "Plymouth Üniversitesi araştırmacıları, elektronik sağlık kayıtlarını analiz ederek mesane kanseri riskini teşhisten yıllar önce tespit edebilen yeni bir yapay zekâ modeli geliştirdi."
 category: bilim
 date: 2026-11-23T03:50:50.467Z

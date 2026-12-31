@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bulut bilişim altyapısı yapay zekâ ajanları için yeniden tasarlanıyor"
+title: "Bulut Bilişim Altyapısı Yapay Zekâ Ajanları İçin Yeniden Tasarlanıyor"
 description: "Bulut bilişim dünyası, insan geliştiricilerden yapay zekâ ajanlarına geçişle birlikte \"Bulut 2.0\" dönemine giriyor. Bu dönüşüm, altyapıdan güvenliğe kadar her şeyi kökten değiştiriyor."
 category: teknoloji
 date: 2026-12-05T15:50:54.053Z

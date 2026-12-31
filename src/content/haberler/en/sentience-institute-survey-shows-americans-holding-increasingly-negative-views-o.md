@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sentience Institute survey shows Americans holding increasingly negative views on AI"
+title: "Sentience Institute Survey Shows Americans Holding Increasingly Negative Views on AI"
 description: "An annual survey conducted by the Sentience Institute reveals that public sentiment and trust regarding artificial intelligence in the United States have grown increasingly negative over the years."
 category: perspektif
 date: 2026-12-10T03:50:52.172Z

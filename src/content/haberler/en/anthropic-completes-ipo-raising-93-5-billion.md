@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic completes IPO raising $93.5 billion"
+title: "Anthropic Completes IPO Raising $93.5 Billion"
 description: "AI company Anthropic has completed its IPO, raising $93.5 billion. Including private placements, the company secured a total of $119.5 billion in funding."
 category: ekonomi
 date: 2026-11-20T15:51:01.496Z

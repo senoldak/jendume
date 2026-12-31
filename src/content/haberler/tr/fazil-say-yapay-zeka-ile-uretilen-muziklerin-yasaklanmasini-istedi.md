@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Fazıl Say yapay zekâ ile üretilen müziklerin yasaklanmasını istedi"
+title: "Fazıl Say Yapay Zekâ ile Üretilen Müziklerin Yasaklanmasını İstedi"
 description: "Dünyaca ünlü piyanist Fazıl Say, otellerde ve kamusal alanlarda kullanılan yapay zekâ üretimi müziklerin sanatın ruhuna aykırı olduğunu belirterek yasaklanmasını istedi."
 category: perspektif
 date: 2026-12-01T11:50:54.374Z

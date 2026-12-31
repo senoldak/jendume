@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sequel secures $15 million to integrate AI agents into webinar platforms"
+title: "Sequel Secures $15 Million to Integrate AI Agents into Webinar Platforms"
 description: "Sequel, a platform for hosting webinars on company websites, has raised $15 million to integrate AI agents that manage video programming and content conversion."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ten thousand autonomous agents run for days to accelerate complex research"
+title: "Ten Thousand Autonomous Agents Run for Days to Accelerate Complex Research"
 description: "Third Moment Research has built self-improving AI systems capable of running 10,000 autonomous agents simultaneously for days using advanced language models."
 category: teknoloji
 date: 2026-10-14T16:51:03.626Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Geoffrey Hinton, yapay zekanın geliştirilmemiş olmasının daha iyi olabileceğini söyledi"
+title: "Geoffrey Hinton, Yapay Zekanın Geliştirilmemiş Olmasının Daha İyi Olabileceğini Söyledi"
 description: "Nobel ödüllü bilgisayar bilimci Geoffrey Hinton, yapay zekanın finans veya enerji sistemlerinde büyük çaplı kesintilere yol açabileceği uyarısında bulundu."
 category: perspektif
 date: 2026-11-03T21:50:55.215Z

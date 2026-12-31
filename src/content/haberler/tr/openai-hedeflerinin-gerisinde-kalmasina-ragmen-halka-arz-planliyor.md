@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI hedeflerinin gerisinde kalmasına rağmen halka arz planlıyor"
+title: "OpenAI Hedeflerinin Gerisinde Kalmasına Rağmen Halka Arz Planlıyor"
 description: "OpenAI kasım ayında gelir hedeflerini tutturamazken 2027 yılının ilk yarısında halka arz gerçekleştirmeyi hedefliyor."
 category: ekonomi
 date: 2026-12-12T11:50:51.232Z

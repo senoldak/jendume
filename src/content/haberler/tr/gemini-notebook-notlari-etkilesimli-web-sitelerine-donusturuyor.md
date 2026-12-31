@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gemini Notebook notları etkileşimli web sitelerine dönüştürüyor"
+title: "Gemini Notebook Notları Etkileşimli Web Sitelerine Dönüştürüyor"
 description: "Google, yapay zekâ destekli araştırma aracı Gemini Notebook'a notları ve belgeleri etkileşimli web sitelerine dönüştüren yeni bir özellik ekledi."
 category: teknoloji
 date: 2026-11-17T11:51:04.290Z

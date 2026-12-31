@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nebius veri merkezleri ve grafik işlemciler için Citi'den 3,5 milyar dolar kredi aldı"
+title: "Nebius Veri Merkezleri ve Grafik İşlemciler İçin Citi'den 3,5 Milyar Dolar Kredi Aldı"
 description: "Amsterdam merkezli bulut bilişim şirketi Nebius, veri merkezlerini büyütmek ve yeni grafik işlemciler satın almak amacıyla Citi ile 3,5 milyar dolarlık finansman anlaşması imzaladı."
 category: ekonomi
 date: 2026-10-22T12:36:58.580Z

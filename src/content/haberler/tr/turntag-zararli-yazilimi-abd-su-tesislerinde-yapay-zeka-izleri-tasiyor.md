@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Turntag zararlı yazılımı ABD su tesislerinde yapay zekâ izleri taşıyor"
+title: "Turntag Zararlı Yazılımı ABD Su Tesislerinde Yapay Zekâ İzleri Taşıyor"
 description: "Güvenlik araştırmacıları, ABD'deki su tesislerini hedef alan ve İran destekli gruplarla ilişkilendirilen Turntag adlı zararlı yazılımın yapay zekâ yardımıyla yazıldığını tespit etti."
 category: teknoloji
 date: 2026-12-09T13:50:54.221Z

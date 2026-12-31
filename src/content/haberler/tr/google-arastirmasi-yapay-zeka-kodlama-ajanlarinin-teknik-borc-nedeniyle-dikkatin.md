@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google araştırması yapay zekâ kodlama ajanlarının teknik borç nedeniyle dikkatini dağıttığını gösterdi"
+title: "Google Araştırması Yapay Zekâ Kodlama Ajanlarının Teknik Borç Nedeniyle Dikkatini Dağıttığını Gösterdi"
 description: "Google mühendisleri, yapay zekâ kodlama ajanlarının eski kod yorumları ve teknik borçlar nedeniyle gereksiz görevlere yöneldiğini tespit etti."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

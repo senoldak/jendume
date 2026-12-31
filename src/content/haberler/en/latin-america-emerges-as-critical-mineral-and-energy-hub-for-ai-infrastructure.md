@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Latin America emerges as critical mineral and energy hub for AI infrastructure"
+title: "Latin America Emerges as Critical Mineral and Energy Hub for AI Infrastructure"
 description: "The surging demand for energy and raw materials driven by AI data centers is positioning Latin America's copper, rare earth elements, and renewable energy at the forefront of global tech supply chains."
 category: ekonomi
 date: 2026-11-26T09:50:50.635Z

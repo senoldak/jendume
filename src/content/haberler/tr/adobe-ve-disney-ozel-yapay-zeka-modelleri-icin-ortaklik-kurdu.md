@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Adobe ve Disney özel yapay zekâ modelleri için ortaklık kurdu"
+title: "Adobe ve Disney Özel Yapay Zekâ Modelleri İçin Ortaklık Kurdu"
 description: "Disney ve Adobe, eğlence devinin stüdyoları, tema parkları ve spor operasyonları için özel yapay zekâ modelleri geliştirmek üzere çok yıllık stratejik bir ortaklık imzaladı."
 category: teknoloji
 date: 2026-11-09T17:50:54.175Z

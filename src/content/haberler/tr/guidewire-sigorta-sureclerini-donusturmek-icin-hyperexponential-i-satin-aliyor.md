@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Guidewire, sigorta süreçlerini dönüştürmek için Hyperexponential'ı satın alıyor"
+title: "Guidewire, Sigorta Süreçlerini Dönüştürmek İçin Hyperexponential'ı Satın Alıyor"
 description: "Sigorta teknolojileri şirketi Guidewire, risk analizi yapan yapay zekâ girişimi Hyperexponential'ı 1,7 milyar dolara bünyesine katıyor."
 category: ekonomi
 date: 2026-10-28T13:51:34.689Z

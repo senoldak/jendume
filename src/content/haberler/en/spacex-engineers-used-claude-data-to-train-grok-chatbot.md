@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX engineers used Claude data to train Grok chatbot"
+title: "SpaceX Engineers Used Claude Data to Train Grok Chatbot"
 description: "Engineers at SpaceX reportedly used Anthropic's Claude models to train their own chatbot, Grok, for over a year."
 category: teknoloji
 date: 2026-12-30T17:51:00.811Z

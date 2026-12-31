@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ChatGPT Pro aboneliklerinde kullanım limitlerini iki katına çıkardı"
+title: "OpenAI ChatGPT Pro Aboneliklerinde Kullanım Limitlerini İki Katına Çıkardı"
 description: "OpenAI, ChatGPT Pro aboneliğinde planladığı kullanım kısıtlamasından vazgeçerek ücretli paketlerdeki günlük limitleri iki katına çıkardı ve fiyatları sabit tuttu."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

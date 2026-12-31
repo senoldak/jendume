@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Character.AI reaches privacy deals ahead of sales"
+title: "Character.AI Reaches Privacy Deals Ahead of Sales"
 description: "Bankrupt chatbot maker Character.AI has reached tentative privacy deals with state attorneys general ahead of its sale and a Disney deal."
 category: ekonomi
 date: 2026-12-16T15:50:55.660Z

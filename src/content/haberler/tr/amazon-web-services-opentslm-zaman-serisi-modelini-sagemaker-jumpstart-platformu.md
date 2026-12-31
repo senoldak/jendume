@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon Web Services, OpenTSLM zaman serisi modelini SageMaker JumpStart platformuna ekledi"
+title: "Amazon Web Services, OpenTSLM Zaman Serisi Modelini SageMaker JumpStart Platformuna Ekledi"
 description: "Amazon Web Services, Aionic Labs tarafından geliştirilen OpenTSLM zaman serisi dil modelini SageMaker JumpStart platformunda kullanıma sundu."
 category: teknoloji
 date: 2026-11-18T07:51:00.288Z

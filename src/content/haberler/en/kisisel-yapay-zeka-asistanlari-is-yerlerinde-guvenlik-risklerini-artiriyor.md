@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Personal AI agents entering the workplace introduce major security risks"
+title: "Personal AI Agents Entering the Workplace Introduce Major Security Risks"
 description: "As personal AI agents developed by major tech companies gain rapid popularity, employees connecting these tools to corporate systems are creating severe cybersecurity vulnerabilities."
 category: teknoloji
 date: 2026-10-17T03:50:54.401Z

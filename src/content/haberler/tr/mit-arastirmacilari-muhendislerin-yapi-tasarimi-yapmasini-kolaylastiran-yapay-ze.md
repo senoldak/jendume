@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "MIT araştırmacıları mühendislerin yapı tasarımı yapmasını kolaylaştıran yapay zekâ yardımcı pilot sistemi geliştirdi"
+title: "MIT Araştırmacıları Mühendislerin Yapı Tasarımı Yapmasını Kolaylaştıran Yapay Zekâ Yardımcı Pilot Sistemi Geliştirdi"
 description: "MIT ekibi, topoloji optimizasyonu süreçlerine insan müdahalesini entegre eden yapay zekâ tabanlı bir yardımcı sistem geliştirdi."
 category: bilim
 date: 2026-11-13T05:50:50.161Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mercedes, otonom sürüş teknolojisiyle Tesla'ya rakip oluyor"
+title: "Mercedes, Otonom Sürüş Teknolojisiyle Tesla'ya Rakip Oluyor"
 description: "Yeni otonom sürüş sistemi, şehir içi ve otoyol navigasyonunda sürücülere eller serbest deneyimi sunarak Tesla'nın FSD teknolojisine doğrudan rakip olmayı hedefliyor."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

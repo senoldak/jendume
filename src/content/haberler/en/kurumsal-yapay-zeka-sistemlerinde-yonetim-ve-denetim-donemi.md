@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Enterprise AI orchestration moves toward production readiness and governance"
+title: "Enterprise AI Orchestration Moves Toward Production Readiness and Governance"
 description: "IBM highlights its enterprise AI operating model and compliance infrastructure to help organizations manage agents and data securely."
 category: ekonomi
 date: 2026-10-13T22:51:05.691Z

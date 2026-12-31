@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Andy Burnham yapay zekâ için küresel eylem çağrısı yaptı"
+title: "Andy Burnham Yapay Zekâ İçin Küresel Eylem Çağrısı Yaptı"
 description: "İngiltere Başbakanı Andy Burnham, yapay zekânın ciddi zararlar doğurabileceği uyarısında bulunarak uluslararası iş birliği çağrısı yaptı. Öte yandan Anthropic, güvenlik önlemlerini artırmak amacıyla yeni modelinin geliştirme sürecini erteledi."
 category: dunya
 date: 2026-11-30T17:50:52.705Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT Chrome eklentisi açık sekmeleri okuyup işlem yapabiliyor"
+title: "ChatGPT Chrome Eklentisi Açık Sekmeleri Okuyup İşlem Yapabiliyor"
 description: "OpenAI, ChatGPT Chrome eklentisine tarayıcı sekmelerini okuma ve çok adımlı görevleri yerine getirme özellikleri ekledi."
 category: teknoloji
 date: 2026-10-16T22:50:54.432Z

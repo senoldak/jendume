@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Doğrudan Tercih Optimizasyonu yapay zekâ modellerini eğitmek için yeni bir yol sunuyor"
+title: "Doğrudan Tercih Optimizasyonu Yapay Zekâ Modellerini Eğitmek İçin Yeni Bir Yol Sunuyor"
 description: "Yapay zekâ modellerini eğitirken kullanılan geleneksel yöntemlere alternatif olan Doğrudan Tercih Optimizasyonu (DPO), süreci basitleştirerek daha verimli sonuçlar hedefliyor."
 category: yapay-zeka
 date: 2026-11-05T13:50:50.475Z

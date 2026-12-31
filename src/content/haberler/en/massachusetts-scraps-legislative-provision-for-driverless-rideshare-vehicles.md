@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Massachusetts scraps legislative provision for driverless rideshare vehicles"
+title: "Massachusetts Scraps Legislative Provision for Driverless Rideshare Vehicles"
 description: "The state government has removed a provision that would have legalized driverless rideshare operations following intense pressure from organized labor groups."
 category: dunya
 date: 2026-12-01T15:51:08.780Z

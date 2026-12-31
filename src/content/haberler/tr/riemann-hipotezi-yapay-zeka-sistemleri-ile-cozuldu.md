@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Riemann Hipotezi yapay zekâ sistemleri ile çözüldü"
+title: "Riemann Hipotezi Yapay Zekâ Sistemleri ile Çözüldü"
 description: "Yapay zekâ modelleri, 1859'dan beri çözülemeyen Riemann Hipotezi dahil olmak üzere teorik matematiğin en zorlu problemlerini çözdü."
 category: bilim
 date: 2026-12-18T11:51:13.031Z

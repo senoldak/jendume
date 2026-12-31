@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Kora Security raises $20 million for corporate cybersecurity AI agents"
+title: "Kora Security Raises $20 Million for Corporate Cybersecurity AI Agents"
 description: "Tel Aviv-based Kora Security has emerged from stealth with a $20 million seed round to build and run AI agents for corporate security teams."
 category: ekonomi
 date: 2026-12-07T19:50:54.691Z

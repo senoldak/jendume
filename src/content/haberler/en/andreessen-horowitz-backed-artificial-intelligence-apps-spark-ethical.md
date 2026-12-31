@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Andreessen Horowitz backed artificial intelligence apps spark ethical debates"
+title: "Andreessen Horowitz Backed Artificial Intelligence Apps Spark Ethical Debates"
 description: "A watchdog report reveals that venture capital firm Andreessen Horowitz has backed AI apps capable of generating unauthorized sexual images."
 category: perspektif
 date: 2026-12-25T17:50:58.351Z

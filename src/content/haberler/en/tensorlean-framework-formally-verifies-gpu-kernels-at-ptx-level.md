@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TensorLean framework formally verifies GPU kernels at PTX level"
+title: "TensorLean Framework Formally Verifies GPU Kernels at PTX Level"
 description: "Researchers have unveiled TensorLean, a new framework for formal verification of GPU kernels at the PTX level."
 category: bilim
 date: 2026-11-22T03:50:52.079Z

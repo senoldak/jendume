@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hugging Face model değerlendirmelerinin güvenilirliğini tartışmaya açtı"
+title: "Hugging Face Model Değerlendirmelerinin Güvenilirliğini Tartışmaya Açtı"
 description: "Hugging Face politika başkanı Irene Solaiman, yapay zekâ model kıyaslamalarının henüz standart bir bilim haline gelmediğini belirtti."
 category: perspektif
 date: 2026-10-20T03:50:55.572Z

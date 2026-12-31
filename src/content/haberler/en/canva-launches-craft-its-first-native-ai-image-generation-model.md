@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Canva launches Craft, its first native AI image generation model"
+title: "Canva Launches Craft, Its First Native AI Image Generation Model"
 description: "Canva has released Craft, its first foundational image generation model that plans the composition and text layout before creating visuals."
 category: yapay-zeka
 date: 2026-10-23T05:50:59.570Z

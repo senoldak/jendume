@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "China speeds up AI data rules to support legally obtained training data"
+title: "China Speeds Up AI Data Rules to Support Legally Obtained Training Data"
 description: "China's National Data Administration announced plans to accelerate policies supporting AI model training on legally obtained data."
 category: dunya
 date: 2026-12-26T15:50:54.333Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Modellerin araştırma ve geliştirme yetenekleri hızla gelişiyor"
+title: "Modellerin Araştırma ve Geliştirme Yetenekleri Hızla Gelişiyor"
 description: "Güncel yapay zekâ modelleri kod yazma ve optimizasyon görevlerinde insan uzmanları geride bırakırken, sistemlerin karmaşık süreçleri yönetme kapasitesi her geçen gün artıyor."
 category: yapay-zeka
 date: 2026-11-20T19:51:02.484Z

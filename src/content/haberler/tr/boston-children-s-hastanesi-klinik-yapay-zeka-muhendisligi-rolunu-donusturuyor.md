@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Boston Children's Hastanesi klinik yapay zekâ mühendisliği rolünü dönüştürüyor"
+title: "Boston Children's Hastanesi Klinik Yapay Zekâ Mühendisliği Rolünü Dönüştürüyor"
 description: "Boston Children's Hastanesi'nde klinik yapay zekâ mühendisi olarak görev yapan Dinesh Rai, karmaşık komut yazımının yerini sağlık sistemlerine entegrasyon çalışmalarının aldığını belirtiyor."
 category: bilim
 date: 2026-11-27T15:50:49.872Z

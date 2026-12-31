@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal yapay zekâ iş yükleri buluttan yerel veri merkezlerine taşınıyor"
+title: "Kurumsal Yapay Zekâ İş Yükleri Buluttan Yerel Veri Merkezlerine Taşınıyor"
 description: "Otonom ajanların yükselişiyle birlikte şirketler, bulut hizmetlerini kiralamak yerine kendi donanımlarına sahip olmayı tercih ediyor."
 category: teknoloji
 date: 2026-11-20T17:50:53.802Z

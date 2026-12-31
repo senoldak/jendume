@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tide, küçük işletmeler için çok kullanıcılı yapay zekâ asistanı Tide Assist'i sundu"
+title: "Tide, Küçük İşletmeler İçin Çok Kullanıcılı Yapay Zekâ Asistanı Tide Assist'i Sundu"
 description: "Birleşik Krallık merkezli finans uygulaması Tide, işletme sahipleri ve çalışanların ortaklaşa kullanabileceği finansal yönetim asistanı Tide Assist'i devreye alıyor."
 category: teknoloji
 date: 2026-12-08T17:50:53.505Z

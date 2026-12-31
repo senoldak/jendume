@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tencent, konuşmaları anında çeviren Hy-SimulMT modelini duyurdu"
+title: "Tencent, Konuşmaları Anında Çeviren Hy-SimulMT Modelini Duyurdu"
 description: "Tencent, Çince ve İngilizce arasında gerçek zamanlı sesli çeviri yapabilen ve insan tercümanlardan daha az hata yapan Hy-SimulMT modelini tanıttı."
 category: yapay-zeka
 date: 2026-11-02T21:51:01.149Z

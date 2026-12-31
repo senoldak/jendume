@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Jensen Huang Senatoda Nvidia çiplerinin kaçırıldığını kabul etti"
+title: "Jensen Huang Senatoda Nvidia Çiplerinin Kaçırıldığını Kabul Etti"
 description: "Nvidia CEO'su Jensen Huang, Senato'da verdiği ifadede şirketin çiplerini içeren bilgisayarların kaçırıldığını kabul etti ve ihracat kısıtlamalarına değindi."
 category: ekonomi
 date: 2026-12-03T17:50:53.622Z

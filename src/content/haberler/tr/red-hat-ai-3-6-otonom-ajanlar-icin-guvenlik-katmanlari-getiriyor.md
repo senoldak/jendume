@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Red Hat AI 3.6 otonom ajanlar için güvenlik katmanları getiriyor"
+title: "Red Hat AI 3.6 Otonom Ajanlar İçin Güvenlik Katmanları Getiriyor"
 description: "Red Hat otonom yapay zekâ ajanlarının güvenli çalışmasını sağlayan yalıtılmış ortamlar ve merkezi yönetim araçları içeren yeni platform sürümünü duyurdu."
 category: teknoloji
 date: 2026-12-08T15:50:58.437Z

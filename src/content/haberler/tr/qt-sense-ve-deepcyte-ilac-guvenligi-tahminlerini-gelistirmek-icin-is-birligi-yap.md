@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "QT Sense ve DeepCyte, ilaç güvenliği tahminlerini geliştirmek için iş birliği yapıyor"
+title: "QT Sense ve DeepCyte, İlaç Güvenliği Tahminlerini Geliştirmek İçin İş Birliği Yapıyor"
 description: "Kuantum algılama teknolojisi ile yapay zekâ tabanlı toksikoloji modelleri, ilaçların hücre üzerindeki etkilerini daha erken ve doğru tespit etmek için birleşiyor."
 category: bilim
 date: 2026-12-08T09:50:52.742Z

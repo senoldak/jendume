@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI çalışanlarını yabancı istihbarat servislerinin bal tuzağı yöntemine karşı uyardı"
+title: "OpenAI Çalışanlarını Yabancı İstihbarat Servislerinin Bal Tuzağı Yöntemine Karşı Uyardı"
 description: "OpenAI, teknolojik sırlarını korumak amacıyla personelini romantik ilişkiler ve yakınlaşma yoluyla bilgi sızdırmaya çalışan casuslara karşı uyardı."
 category: perspektif
 date: 2026-10-17T11:50:53.524Z

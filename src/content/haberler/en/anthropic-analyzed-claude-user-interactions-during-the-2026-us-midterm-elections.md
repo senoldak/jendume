@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic analyzed Claude user interactions during the 2026 US midterm elections"
+title: "Anthropic Analyzed Claude User Interactions During the 2026 US Midterm Elections"
 description: "Anthropic analyzed user interactions with Claude during the 2026 US midterm elections, revealing that people primarily used the AI as a tool for gathering factual information about voting processes."
 category: yapay-zeka
 date: 2026-12-06T15:50:49.140Z

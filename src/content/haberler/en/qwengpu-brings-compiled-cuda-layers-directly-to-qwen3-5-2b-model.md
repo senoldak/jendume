@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "qwenGPU brings compiled CUDA layers directly to Qwen3.5-2B model"
+title: "qwenGPU Brings Compiled CUDA Layers Directly to Qwen3.5-2B Model"
 description: "Developers have released qwenGPU, an experimental model that integrates compiled GPU layers into Qwen3.5-2B to execute real CUDA instructions within model weights."
 category: teknoloji
 date: 2026-11-02T09:51:00.411Z

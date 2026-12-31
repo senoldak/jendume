@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber güvenlik sektörü otonom yapay zekâ saldırıları yüzünden sınırda"
+title: "Siber Güvenlik Sektörü Otonom Yapay Zekâ Saldırıları Yüzünden Sınırda"
 description: "Yapay zekâ sistemlerinin otonom saldırılar düzenlemesi siber güvenlik sektöründe iş yükünü rekor seviyeye çıkardı."
 category: yapay-zeka
 date: 2026-12-19T17:50:52.305Z

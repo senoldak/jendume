@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare gizli anahtarları korumak için Varlock'u bünyesine kattı"
+title: "Cloudflare Gizli Anahtarları Korumak İçin Varlock'u Bünyesine Kattı"
 description: "Cloudflare, yapay zekâ kodlama ajanlarının gizli anahtarlara erişmeden uygulamalarla çalışabilmesini sağlamak amacıyla açık kaynaklı Varlock aracını satın aldı."
 category: teknoloji
 date: 2026-12-02T17:50:59.325Z

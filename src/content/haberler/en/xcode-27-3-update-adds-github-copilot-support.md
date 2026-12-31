@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Xcode 27.3 update adds GitHub Copilot support"
+title: "Xcode 27.3 Update Adds GitHub Copilot Support"
 description: "Apple expands its coding assistant capabilities by integrating GitHub Copilot into the latest Xcode update."
 category: teknoloji
 date: 2026-12-15T05:51:01.236Z

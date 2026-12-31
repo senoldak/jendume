@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude Code increases research project starts but fails to boost paper output"
+title: "Claude Code Increases Research Project Starts but Fails to Boost Paper Output"
 description: "A controlled trial conducted by Anthropic examined the impact of AI-powered coding tools on scientific productivity."
 category: bilim
 date: 2026-12-07T21:50:59.741Z

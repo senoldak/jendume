@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ve Anthropic RSA şifrelemesini kırmış olabilir"
+title: "OpenAI ve Anthropic RSA Şifrelemesini Kırmış Olabilir"
 description: "Kuantum bilişim uzmanı Scott Aaronson, büyük sayıları asal çarpanlarına ayırmanın hızlı bir yolunun bulunmuş olabileceğini duyurdu."
 category: teknoloji
 date: 2026-11-27T03:50:49.308Z

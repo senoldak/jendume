@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI adds iCloud Mail and Calendar support to ChatGPT"
+title: "OpenAI Adds iCloud Mail and Calendar Support to ChatGPT"
 description: "OpenAI has introduced new plugins that allow users to integrate Apple's email and calendar services directly into ChatGPT."
 category: teknoloji
 date: 2026-10-27T21:50:59.920Z

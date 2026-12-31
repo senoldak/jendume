@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GPT-6.2 Astra solves unsolved math theorem using its own novel strategy"
+title: "GPT-6.2 Astra Solves Unsolved Math Theorem Using Its Own Novel Strategy"
 description: "OpenAI's GPT-6.2 Astra produced a zero-human-help proof of Smoktunowicz's gap theorem in Lean, taking the top spot on the Autoform-Hard benchmark."
 category: bilim
 date: 2026-11-23T13:50:50.806Z

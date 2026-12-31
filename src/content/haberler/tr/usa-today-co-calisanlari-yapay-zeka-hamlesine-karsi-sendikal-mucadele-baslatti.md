@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "USA Today Co. çalışanları yapay zekâ hamlesine karşı sendikal mücadele başlattı"
+title: "USA Today Co. Çalışanları Yapay Zekâ Hamlesine Karşı Sendikal Mücadele Başlattı"
 description: "Amerika Birleşik Devletleri'nin en büyük gazete zinciri USA Today Co.'nun yapay zekâ araçlarını ve Palantir ortaklığını hayata geçirmesi gazetecilerin tepkisine yol açtı."
 category: ekonomi
 date: 2026-11-13T13:50:53.011Z

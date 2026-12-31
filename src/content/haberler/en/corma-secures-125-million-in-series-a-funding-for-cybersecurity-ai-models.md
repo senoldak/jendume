@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Corma secures $125 million in Series A funding for cybersecurity AI models"
+title: "Corma Secures $125 Million in Series A Funding for Cybersecurity AI Models"
 description: "The startup developing autonomous agents for cybersecurity has completed its Series A funding round, reaching a valuation of $1 billion."
 category: ekonomi
 date: 2026-11-17T13:50:57.134Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arzında 2 trilyon dolarlık piyasa değerine ulaştı"
+title: "Anthropic Halka Arzında 2 Trilyon Dolarlık Piyasa Değerine Ulaştı"
 description: "Yapay zekâ şirketi Anthropic, hisselerinin borsada işlem görmeye başlamasıyla rekor bir halka arza imza attı ve piyasa değeri 2 trilyon dolara dayandı."
 category: ekonomi
 date: 2026-11-19T21:51:00.183Z

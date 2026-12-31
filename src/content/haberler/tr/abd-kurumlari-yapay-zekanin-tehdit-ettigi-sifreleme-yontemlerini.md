@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD kurumları yapay zekânın tehdit ettiği şifreleme yöntemlerini belirledi"
+title: "ABD Kurumları Yapay Zekânın Tehdit Ettiği Şifreleme Yöntemlerini Belirledi"
 description: "ABD kurumları, yeni yapay zekâ keşiflerinin internet genelinde kullanılan bazı şifreleme yöntemlerini risk altına soktuğunu duyurdu."
 category: teknoloji
 date: 2026-12-31T03:51:00.458Z

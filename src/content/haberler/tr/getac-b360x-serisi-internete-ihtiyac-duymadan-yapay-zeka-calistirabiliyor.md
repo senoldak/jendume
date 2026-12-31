@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Getac B360X serisi internete ihtiyaç duymadan yapay zekâ çalıştırabiliyor"
+title: "Getac B360X Serisi İnternete İhtiyaç Duymadan Yapay Zekâ Çalıştırabiliyor"
 description: "Getac, zorlu saha koşulları için geliştirdiği yeni dayanıklı dizüstü bilgisayarlarında bulut bağlantısı olmadan yerel yapay zekâ işleme kapasitesi sunuyor."
 category: teknoloji
 date: 2026-11-10T11:50:50.385Z

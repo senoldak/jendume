@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US administration mandates use of existing laws for AI oversight"
+title: "US Administration Mandates Use of Existing Laws for AI Oversight"
 description: "The White House directs federal agencies to police AI using current legal frameworks instead of drafting new regulations."
 category: dunya
 date: 2026-12-23T13:50:58.790Z

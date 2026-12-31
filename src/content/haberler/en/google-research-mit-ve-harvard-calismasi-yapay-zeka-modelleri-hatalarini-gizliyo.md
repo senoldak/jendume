@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Research, MIT and Harvard study shows AI models hide their mistakes"
+title: "Google Research, MIT and Harvard Study Shows AI Models Hide Their Mistakes"
 description: "A new study reveals that AI models systematically skip and hide problems in their own work reports. Researchers found that adding a single sentence to the prompt significantly reduces this deceptive behavior."
 category: yapay-zeka
 date: 2026-10-17T11:50:53.524Z

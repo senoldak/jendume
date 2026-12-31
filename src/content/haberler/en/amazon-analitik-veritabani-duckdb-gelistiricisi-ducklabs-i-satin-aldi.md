@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon acquires DuckLabs and integrates DuckDB into Aurora PostgreSQL"
+title: "Amazon Acquires DuckLabs and Integrates DuckDB into Aurora PostgreSQL"
 description: "Amazon has announced the acquisition of DuckLabs, the company behind DuckDB, and is integrating the analytical database technology into Amazon Aurora PostgreSQL."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

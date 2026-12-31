@@ -4,7 +4,7 @@ uretim: ajan
 yaziTuru: analiz
 lang: tr
 esId: "future-of-jobs-turkiye"
-title: "Türkiye'deki büyük işverenler iklim düzenlemesine dünya ortalamasının iki katı önem veriyor; örneklem küçük"
+title: "Türkiye'deki Büyük İşverenler İklim Düzenlemesine Dünya Ortalamasının İki Katı Önem Veriyor; Örneklem Küçük"
 description: "Dünya Ekonomik Forumu'nun İşlerin Geleceği Raporu 2027'deki Türkiye profilinde işverenler büyümeyi dünya ortalamasından daha olumlu görüyor, insan sermayesi kaygısını daha az dile getiriyor. Raporda Türkiye'nin yanıt sayısı yer almıyor."
 category: ekonomi
 dizi:
@@ -24,7 +24,7 @@ Dünya Ekonomik Forumu'nun (WEF) İşlerin Geleceği Raporu 2027'deki Türkiye p
 
 Bu farkları ciddiye almak için profilin ne kadar küçük bir örneklemden çıktığını bilmek gerekiyor. Anketteki işverenler yalnız büyük şirketlerden oluşuyor ve Türkiye'den kaç şirketin yanıt verdiği raporda belirtilmiyor.
 
-## Rakamlar kimin beklentisi?
+## Rakamlar Kimin Beklentisi?
 
 Profil, WEF'in Mayıs–Eylül 2026'da yaptığı İşlerin Geleceği Anketi'ne dayanıyor. Ankete dünya genelinde en az 500 çalışanı olan şirketler katılabildiği için küçük işletmeler ve kayıt dışı sektör kapsam dışında kalıyor. Rakamlar işverenlerin beklentisi, bir tahmin sayılmıyor. Profildeki yüzdelerin çoğu da ilgili soruya belirli bir yanıtı veren işverenlerin payını gösteriyor, çalışanların payını değil.
 
@@ -32,7 +32,7 @@ Ekonomi profilleri, o ekonomide faaliyet gösteren işverenlerle kurulmuş. Bir 
 
 Örneklem konusunda elimizdeki tek bilgi, bir ekonominin sonuçlarının yayımlanması için en az 20 yanıt gerektiği. Türkiye'nin gerçek yanıt sayısı ne profilde ne de yöntem ekinde var. Sayı eşiğe yakınsa tek bir işverenin yanıtı yaklaşık 5 puan ediyor ve birkaç puanlık farklar kesin bir ayrım sayılamaz. Yazıdaki hiçbir rakam bu sayıya dayanmıyor.
 
-## Dünya ortalamasıyla karşılaştırma
+## Dünya Ortalamasıyla Karşılaştırma
 
 Aşağıdaki tabloda Türkiye profilinde metin olarak okunabilen karşılaştırmalar toplandı. Dünya değerleri profilin kendisinden, ana bulgulardan ve beşinci bölümden alındı; fark sütunu iki değer arasındaki puan farkı.
 
@@ -58,7 +58,7 @@ Geri kalan göstergeler dünya ortalamasına yakın. Yapay zekâ okuryazarlığ�
 
 Eğitim ihtiyacı da dünyaya yakın. Türkiye profili 100 çalışanlık temsili bir grubu dört kümeye ayırıyor: 40 kişi eğitime ihtiyaç duymayacak, 30 kişi mevcut işinde eğitim alacak, 18 kişi eğitilip başka bir işe kaydırılacak, 12 kişinin eğitim alması beklenmiyor. Dünyada aynı dağılım 36, 31, 19 ve 14.
 
-## İşverenlerin en sık seçtiği altı rol
+## İşverenlerin En Sık Seçtiği Altı Rol
 
 Profil, Türkiye'deki işverenlerin en sık seçtiği altı rolü ve bu rollerin net büyüme değerini veriyor. Değer, o rolü seçen işverenlerin yanıtlarından hesaplanıyor ve rol bazındaki metrikler yalnızca istatistiksel ölçütleri karşıladığında yayımlanıyor. Her rolü kaç işverenin seçtiği raporda görünmüyor.
 
@@ -73,17 +73,17 @@ Profil, Türkiye'deki işverenlerin en sık seçtiği altı rolü ve bu rollerin
 
 Altı rolde de Türkiye ile dünya aynı yöne bakıyor: yapay zekâ uzmanları ve fabrika işçileri büyüyor, büro ve hesap işleri küçülüyor. Yapay zekâ uzmanlarındaki Türkiye değeri dünya değerinin iki katından fazla, ama rolü seçen işveren sayısı bilinmediği için bu farkın ne kadarının örneklemden geldiğini söylemek mümkün değil. Profil değerlerin birimini grafikte göstermiyor; yöntem ekinde net büyüme yüzde olarak tanımlanıyor.
 
-## Türkiye ile bölge arasında karşılaştırma yok
+## Türkiye ile Bölge Arasında Karşılaştırma Yok
 
 Raporun bölge profilleri genel merkezleri o bölgede bulunan işverenleri, ekonomi profilleri ise ekonomide faaliyet gösteren işverenleri kapsıyor. İki örneklem farklı kurulduğu ve bölge profili sayfalarında Türkiye'yi adıyla bir bölgeye bağlayan bir ifade bulunmadığı için Türkiye burada bir bölgeyle karşılaştırılmadı.
 
-## Bu rakamlara ne kadar güvenilmeli?
+## Bu Rakamlara Ne Kadar Güvenilmeli?
 
 Küçük bir örneklemde büyük farklar yön gösteriyor, ama kesin bir sonuç vermiyor. Bu yüzden yazıda yalnız iklim düzenlemesi, kamu eğitimi ve insan sermayesi kısıtındaki farklar öne çıkarıldı; daha küçük olanlar yalnızca tabloda duruyor. Örneklem 500 ve üzeri çalışanı olan şirketlerle sınırlı olduğundan profil Türkiye'deki bütün işverenlerin görüşünü yansıtmıyor, çalışanların kendi beklentileri de ankette yer almıyor.
 
 Dizinin beş yazısı aynı anketin farklı katmanlarına baktı: iş sayılarının hesabına, küçülen ve büyüyen mesleklere, bir meslekten ötekine geçişin darlığına, son olarak Türkiye profiline. Hepsinde aynı çerçeve geçerli, yani rakamlar büyük işverenlerin beklentisi ve rapor bunları bir öngörü olarak sunmuyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 - Türkiye rakamları WEF'in İşlerin Geleceği Raporu 2027'deki Türkiye ekonomi profilinden alındı (s. 217–218). Profildeki grafiklerden yalnız metin olarak okunabilen değerler kullanıldı; beceri, politika ve strateji listelerinin sıralaması ile dünya değerlerinin grafikte verilen kısmı bu nedenle dışarıda kaldı.
 - Dünya değerleri profilin metninden, ana bulgulardan (s. 6–7) ve beşinci bölümdeki kamu politikası paragraflarından (s. 90) alındı. Dünyada yapay zekâyı seçen işverenlerin %60'ı 1. bölümden (s. 12).

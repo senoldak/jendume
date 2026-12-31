@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta warns that election backlash against data centers could hinder AI expansion"
+title: "Meta Warns That Election Backlash Against Data Centers Could Hinder AI Expansion"
 description: "Meta executives warn that political opposition to data centers during the midterm elections could complicate the expansion of AI infrastructure."
 category: dunya
 date: 2026-11-05T19:50:51.809Z

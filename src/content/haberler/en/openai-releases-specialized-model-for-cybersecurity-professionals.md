@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI releases specialized model for cybersecurity professionals"
+title: "OpenAI Releases Specialized Model for Cybersecurity Professionals"
 description: "OpenAI has launched GPT-6.2 Cyber, a model designed to assist security teams in identifying vulnerabilities and strengthening digital defenses."
 category: yapay-zeka
 date: 2026-12-21T21:50:54.616Z

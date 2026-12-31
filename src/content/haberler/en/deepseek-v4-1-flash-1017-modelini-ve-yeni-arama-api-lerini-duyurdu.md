@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepSeek releases V4.1-Flash-1017 model alongside new search APIs"
+title: "DeepSeek Releases V4.1-Flash-1017 Model Alongside New Search APIs"
 description: "DeepSeek has launched its updated V4.1-Flash-1017 model, featuring strong benchmark scores in coding and agentic tasks, while opening its internal search engine to developers."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

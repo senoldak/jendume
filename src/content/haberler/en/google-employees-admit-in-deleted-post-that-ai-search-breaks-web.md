@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google employees admit in deleted post that AI search breaks web contract"
+title: "Google Employees Admit in Deleted Post That AI Search Breaks Web Contract"
 description: "Two Google Cloud employees stated in a deleted post that AI-powered search engines drastically reduce web traffic and break the traditional search model."
 category: teknoloji
 date: 2026-12-21T11:50:56.615Z

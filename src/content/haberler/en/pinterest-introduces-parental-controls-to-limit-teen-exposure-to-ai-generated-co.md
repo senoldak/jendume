@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pinterest introduces parental controls to limit teen exposure to AI-generated content"
+title: "Pinterest Introduces Parental Controls to Limit Teen Exposure to AI-Generated Content"
 description: "Pinterest has launched a new feature allowing parents to limit the amount of AI-generated content their teen children see."
 category: yapay-zeka
 date: 2026-11-25T03:50:52.113Z

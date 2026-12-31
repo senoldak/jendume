@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center energy demand drives innovation in US power grids"
+title: "Data Center Energy Demand Drives Innovation in US Power Grids"
 description: "The surge in energy demand for AI infrastructure is creating new opportunities for the modernization and efficiency of the US electrical grid."
 category: teknoloji
 date: 2026-10-28T03:52:26.757Z

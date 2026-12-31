@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Booking.com güvenlik lideri yapay zekânın eski yazılım hatalarını saldırıya dönüştürdüğünü açıkladı"
+title: "Booking.com Güvenlik Lideri Yapay Zekânın Eski Yazılım Hatalarını Saldırıya Dönüştürdüğünü Açıkladı"
 description: "Booking.com Güvenlik Şefi Marnie Wilking, yapay zekânın yıllardır fark edilmeyen küçük yazılım hatalarını birleştirerek karmaşık siber saldırılar ve dolandırıcılık yöntemleri oluşturabildiği konusunda uyardı."
 category: perspektif
 date: 2026-11-25T09:51:01.441Z

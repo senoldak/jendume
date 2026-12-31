@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta FAIR beş farklı beyin dalgasını işleyen evrensel model geliştirdi"
+title: "Meta FAIR Beş Farklı Beyin Dalgasını İşleyen Evrensel Model Geliştirdi"
 description: "Meta FAIR ekibi, 113 bin saatten fazla veriyle eğitilen ve beş farklı beyin kaydını tek çatı altında toplayan Universal Brain Model'ı tanıttı."
 category: bilim
 date: 2026-12-10T09:51:28.746Z

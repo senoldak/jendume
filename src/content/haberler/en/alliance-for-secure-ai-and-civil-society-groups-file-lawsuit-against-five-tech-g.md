@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alliance for Secure AI and civil society groups file lawsuit against five tech giants"
+title: "Alliance for Secure AI and Civil Society Groups File Lawsuit Against Five Tech Giants"
 description: "Civil society organizations led by the Alliance for Secure AI have filed a lawsuit in the US against five major tech companies, demanding a halt to the development of more powerful models."
 category: perspektif
 date: 2026-11-13T11:50:51.330Z

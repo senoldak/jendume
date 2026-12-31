@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Geoffrey Hinton warns humanity might have been better off without AI"
+title: "Geoffrey Hinton Warns Humanity Might Have Been Better Off Without AI"
 description: "Nobel-winning computer scientist Geoffrey Hinton warned that AI could trigger major incidents such as power or banking system shutdowns."
 category: perspektif
 date: 2026-11-03T21:50:55.215Z

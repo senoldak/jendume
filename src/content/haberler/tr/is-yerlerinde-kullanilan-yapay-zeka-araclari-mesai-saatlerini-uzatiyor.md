@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş yerlerinde kullanılan yapay zeka araçları mesai saatlerini uzatıyor"
+title: "İş Yerlerinde Kullanılan Yapay Zeka Araçları Mesai Saatlerini Uzatıyor"
 description: "Yapay zeka araçlarını yoğun kullanan beyaz yakalı çalışanların, kullanmayanlara göre günde 90 dakikaya kadar daha fazla çalıştığı ortaya çıktı."
 category: ekonomi
 date: 2026-11-08T15:50:52.205Z

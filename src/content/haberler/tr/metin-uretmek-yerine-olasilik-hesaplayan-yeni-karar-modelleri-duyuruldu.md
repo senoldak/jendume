@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Metin üretmek yerine olasılık hesaplayan yeni karar modelleri duyuruldu"
+title: "Metin Üretmek Yerine Olasılık Hesaplayan Yeni Karar Modelleri Duyuruldu"
 description: "vLLM Semantic Router ekibi, metin üretmek yerine doğrudan olasılık ve skor döndüren Decision 3.0 multimodal karar modelleri serisini açık kaynak olarak yayımladı."
 category: yapay-zeka
 date: 2026-10-13T22:51:05.691Z

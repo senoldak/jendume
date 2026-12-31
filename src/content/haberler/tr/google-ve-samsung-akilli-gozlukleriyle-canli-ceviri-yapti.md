@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google ve Samsung akıllı gözlükleriyle canlı çeviri yaptı"
+title: "Google ve Samsung Akıllı Gözlükleriyle Canlı Çeviri Yaptı"
 description: "Google ve Samsung, Gemini destekli akıllı gözlükleriyle Seul'de yapılan bir röportajda Korece ve İngilizce arasında kesintisiz canlı çeviri gerçekleştirdi."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

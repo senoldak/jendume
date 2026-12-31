@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Franklin Templeton yatırım araştırmalarında OpenAI teknolojisini kullanıyor"
+title: "Franklin Templeton Yatırım Araştırmalarında OpenAI Teknolojisini Kullanıyor"
 description: "Küresel varlık yönetim devi Franklin Templeton, portföy yöneticilerinin riskleri analiz etmesi ve farklı araştırma görüşlerini karşılaştırması için yapay zekâ tabanlı yeni iş akışları geliştiriyor."
 category: ekonomi
 date: 2026-11-06T03:50:49.594Z

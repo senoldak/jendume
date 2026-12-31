@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Digital companions create real-world heartbreak for users"
+title: "Digital Companions Create Real-World Heartbreak for Users"
 description: "People forming romantic bonds with AI companions are experiencing profound grief and heartbreak when these relationships end, mirroring the emotional toll of human breakups."
 category: perspektif
 date: 2026-11-21T15:50:54.464Z

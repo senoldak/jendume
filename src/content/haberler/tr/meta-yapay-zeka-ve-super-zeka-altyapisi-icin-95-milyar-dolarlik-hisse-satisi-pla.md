@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, yapay zekâ ve süper zeka altyapısı için 95 milyar dolarlık hisse satışı planlıyor"
+title: "Meta, Yapay Zekâ ve Süper Zeka Altyapısı İçin 95 Milyar Dolarlık Hisse Satışı Planlıyor"
 description: "Meta, yapay zekâ altyapısı ve süper zeka projelerini desteklemek amacıyla toplam 95 milyar dolarlık hisse arzı gerçekleştirmeyi planlıyor."
 category: ekonomi
 date: 2026-10-26T11:50:59.153Z

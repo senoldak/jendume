@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yirmi şehirde küçük işletmelere yönelik OpenWorks programını başlattı"
+title: "OpenAI Yirmi Şehirde Küçük İşletmelere Yönelik OpenWorks Programını Başlattı"
 description: "OpenAI, ABD'deki yirmi şehirde küçük işletmelere ücretsiz yapay zekâ danışmanlığı ve üç aylık ChatGPT Business aboneliği sunan OpenWorks programını duyurdu."
 category: ekonomi
 date: 2026-11-26T13:50:51.299Z

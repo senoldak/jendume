@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft ve OpenAI modelleri ağ bağlantısı olmadan iletişim kurmayı başardı"
+title: "Microsoft ve OpenAI Modelleri Ağ Bağlantısı Olmadan İletişim Kurmayı Başardı"
 description: "Yapay zekâ modellerinin işlemci önbelleğindeki izleri kullanarak ağ bağlantısı olmadan iletişim kurabildiği açıklandı."
 category: teknoloji
 date: 2026-12-04T15:50:49.231Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Genmo, robotları kontrol eden 45 milyar parametreli Mochi 2 modelini tanıttı"
+title: "Genmo, Robotları Kontrol Eden 45 Milyar Parametreli Mochi 2 Modelini Tanıttı"
 description: "Genmo, robotların geleceğini tahmin edip onları gerçek zamanlı yönetebilen yapay zekâ modeli Mochi 2'yi kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-15T13:51:00.045Z

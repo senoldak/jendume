@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "1Password for Agents yapay zekâ asistanlarına şifreleri göstermeden erişim sunuyor"
+title: "1Password for Agents Yapay Zekâ Asistanlarına Şifreleri Göstermeden Erişim Sunuyor"
 description: "1Password, otonom yapay zekâ ajanlarının kullanıcı adına işlem yapabilmesi için kimlik bilgilerini gizli tutan yeni güvenlik katmanını duyurdu."
 category: teknoloji
 date: 2026-10-22T13:51:02.891Z

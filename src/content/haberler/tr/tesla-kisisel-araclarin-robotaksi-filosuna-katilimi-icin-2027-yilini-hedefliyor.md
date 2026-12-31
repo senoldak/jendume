@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla kişisel araçların robotaksi filosuna katılımı için 2027 yılını hedefliyor"
+title: "Tesla Kişisel Araçların Robotaksi Filosuna Katılımı İçin 2027 Yılını Hedefliyor"
 description: "Tesla, müşterilerin kendi araçlarını otonom taksi ağına dahil edebilmesi için 2027 yılının ikinci çeyreğini işaret etti."
 category: teknoloji
 date: 2026-10-22T19:51:05.575Z

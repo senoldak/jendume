@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI finansal hedeflerini tutturmakta zorlanıyor"
+title: "OpenAI Finansal Hedeflerini Tutturmakta Zorlanıyor"
 description: "Yapay zekâ devi OpenAI, gelir hedeflerinin gerisinde kalması ve yatırımcı güveninin azalması nedeniyle finansal baskılarla karşı karşıya."
 category: ekonomi
 date: 2026-12-21T15:51:01.417Z

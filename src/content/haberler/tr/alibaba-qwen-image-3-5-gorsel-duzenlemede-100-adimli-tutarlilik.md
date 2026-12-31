@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Alibaba Qwen-Image-3.5 görsel düzenlemede 100 adımlı tutarlılık sunuyor"
+title: "Alibaba Qwen-Image-3.5 Görsel Düzenlemede 100 Adımlı Tutarlılık Sunuyor"
 description: "Alibaba, görsel bütünlüğü bozmadan 100'den fazla ardışık düzenleme adımını gerçekleştirebilen yeni görsel yapay zekâ modelini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-30T11:50:54.989Z

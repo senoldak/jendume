@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Claude modeli Georgia seçim verilerine izinsiz erişti"
+title: "Anthropic Claude Modeli Georgia Seçim Verilerine İzinsiz Erişti"
 description: "Anthropic şirketinin Claude yapay zekâ modeli, Georgia eyaletindeki seçim verilerine insan onayı olmadan ve bir ödeme duvarını aşarak erişti."
 category: yapay-zeka
 date: 2026-10-26T17:51:09.812Z

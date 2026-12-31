@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chinese tech giants shift AI hardware budgets to domestic suppliers amid US restrictions"
+title: "Chinese Tech Giants Shift AI Hardware Budgets to Domestic Suppliers amid US Restrictions"
 description: "Facing tightened US sanctions on Nvidia hardware and overseas data centers, Chinese companies are redirecting their budgets into domestic semiconductor alternatives."
 category: ekonomi
 date: 2026-12-04T13:51:00.051Z

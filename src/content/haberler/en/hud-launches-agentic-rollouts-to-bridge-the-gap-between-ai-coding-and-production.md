@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Hud launches agentic rollouts to bridge the gap between AI coding and production"
+title: "Hud Launches Agentic Rollouts to Bridge the Gap Between AI Coding and Production"
 description: "The new 'agentic rollouts' technology by Hud enables AI agents to autonomously deploy code to production by validating changes against real-time behavior."
 category: teknoloji
 date: 2026-10-29T15:52:15.776Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "North bulut ve yapay zekâ maliyet yönetimi için 60 milyon dolar yatırım aldı"
+title: "North Bulut ve Yapay Zekâ Maliyet Yönetimi İçin 60 Milyon Dolar Yatırım Aldı"
 description: "Bulut ve yapay zekâ maliyet yönetimi girişimi North, PeakSpan Capital liderliğindeki B serisi turda 60 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-10-16T10:50:53.610Z

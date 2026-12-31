@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin, yapay zekâ üretimi kısa videoları denetim altına alıyor"
+title: "Çin, Yapay Zekâ Üretimi Kısa Videoları Denetim Altına Alıyor"
 description: "Çin, yapay zekâ tarafından üretilen ve hızla yayılan kısa formlu mikro-dram videolarına karşı geniş çaplı bir temizlik başlattı."
 category: dunya
 date: 2026-12-06T17:50:54.522Z

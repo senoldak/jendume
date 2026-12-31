@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon, TorchNeuron aracıyla yapay zekâ çiplerini PyTorch entegrasyonuna açtı"
+title: "Amazon, TorchNeuron Aracıyla Yapay Zekâ Çiplerini PyTorch Entegrasyonuna Açtı"
 description: "Amazon Web Services, yapay zekâ girişimlerinin uygulamalarını Trainium çiplerine kolayca taşımasını sağlayan TorchNeuron aracını tanıttı."
 category: teknoloji
 date: 2026-10-19T21:50:55.996Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Şirketler yapay zekâ hamlelerinde hız kesiyor: Hatalar ve tükenmişlik fren yaptı"
+title: "Şirketler Yapay Zekâ Hamlelerinde Hız Kesiyor: Hatalar ve Tükenmişlik Fren Yaptı"
 description: "Küresel şirketler aceleyle hayata geçirilen yapay zekâ uygulamalarının yarattığı hatalar, güvenlik riskleri ve kalite kaybı nedeniyle geri adım atmaya başladı."
 category: ekonomi
 date: 2026-10-13T18:52:55.320Z

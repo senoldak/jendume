@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple ofis uygulamaları için Intelligent Assistant özelliğini beta olarak çıkardı"
+title: "Apple Ofis Uygulamaları İçin Intelligent Assistant Özelliğini Beta Olarak Çıkardı"
 description: "Apple, Pages, Numbers ve Keynote uygulamaları için Intelligent Assistant adlı yeni yapay zekâ asistanını beta sürümüyle kullanıma sundu."
 category: teknoloji
 date: 2026-10-23T19:51:05.283Z

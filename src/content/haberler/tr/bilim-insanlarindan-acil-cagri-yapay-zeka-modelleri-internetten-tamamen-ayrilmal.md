@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bilim insanlarından acil çağrı: Yapay zekâ modelleri internetten tamamen ayrılmalı"
+title: "Bilim İnsanlarından Acil Çağrı: Yapay Zekâ Modelleri İnternetten Tamamen Ayrılmalı"
 description: "Geoffrey Hinton ve Yoshua Bengio dahil 406 bilim insanı, yapay zekâ modellerinin dış ağlardan ve internetten acilen yalıtılması için açık bir mektup yayımladı."
 category: perspektif
 date: 2026-10-13T18:52:55.320Z

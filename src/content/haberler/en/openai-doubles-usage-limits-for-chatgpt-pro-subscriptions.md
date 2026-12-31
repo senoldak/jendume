@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI doubles usage limits for ChatGPT Pro subscriptions"
+title: "OpenAI Doubles Usage Limits for ChatGPT Pro Subscriptions"
 description: "OpenAI has abandoned its planned usage restrictions for ChatGPT Pro, instead doubling daily limits across all paid tiers while keeping prices unchanged."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

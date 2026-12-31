@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Vision-restoring chip implanted in first Stargardt disease patient"
+title: "Vision-Restoring Chip Implanted in First Stargardt Disease Patient"
 description: "Science Corporation successfully implanted its PRIMA vision-restoring chip into its first patient with Stargardt disease, an inherited eye condition."
 category: bilim
 date: 2026-10-14T00:50:25.740Z

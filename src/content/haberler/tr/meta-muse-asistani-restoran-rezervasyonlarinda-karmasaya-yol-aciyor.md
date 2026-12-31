@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta Muse asistanı restoran rezervasyonlarında karmaşaya yol açıyor"
+title: "Meta Muse Asistanı Restoran Rezervasyonlarında Karmaşaya Yol Açıyor"
 description: "Meta'nın yeni yapay zekâ asistanı Muse, İngiltere'deki restoranlarda rezervasyon süreçlerini aksatarak işletmecileri zor durumda bırakıyor."
 category: yapay-zeka
 date: 2026-11-28T09:50:53.725Z

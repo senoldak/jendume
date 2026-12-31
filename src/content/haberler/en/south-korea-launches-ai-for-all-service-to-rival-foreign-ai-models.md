@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "South Korea launches AI for All service to rival foreign AI models"
+title: "South Korea Launches AI for All Service to Rival Foreign AI Models"
 description: "South Korea is rolling out a homegrown AI service to reduce reliance on foreign technology and strengthen national AI sovereignty."
 category: teknoloji
 date: 2026-12-14T09:50:51.992Z

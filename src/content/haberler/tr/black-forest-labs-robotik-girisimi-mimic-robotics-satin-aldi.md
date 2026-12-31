@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Black Forest Labs robotik girişimi Mimic Robotics'i satın aldı"
+title: "Black Forest Labs Robotik Girişimi Mimic Robotics'i Satın Aldı"
 description: "Görsel yapay zekâ modelleriyle tanınan Black Forest Labs, Mimic Robotics'i bünyesine katarak kendi robotik bölümünü kurduğunu duyurdu."
 category: teknoloji
 date: 2026-12-10T13:50:52.129Z

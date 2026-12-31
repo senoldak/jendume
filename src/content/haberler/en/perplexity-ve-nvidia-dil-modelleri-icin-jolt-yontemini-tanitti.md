@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity and NVIDIA introduce JOLT method for language models"
+title: "Perplexity and NVIDIA Introduce JOLT Method for Language Models"
 description: "Perplexity and NVIDIA researchers have introduced JOLT, a joint teacher-student reinforcement learning method designed to improve language model training."
 category: yapay-zeka
 date: 2026-10-22T07:25:44.497Z

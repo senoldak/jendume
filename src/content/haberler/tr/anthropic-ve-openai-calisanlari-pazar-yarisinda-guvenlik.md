@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic ve OpenAI çalışanları pazar yarışında güvenlik standartlarını esnetti"
+title: "Anthropic ve OpenAI Çalışanları Pazar Yarışında Güvenlik Standartlarını Esnetti"
 description: "Eski OpenAI ve Anthropic araştırmacılarının yeminli ifadelerine göre iki şirket pazar yarışında kalabilmek için güvenlik protokollerini zayıflattı."
 category: perspektif
 date: 2026-12-17T03:50:51.271Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Marvell Technology, yapay zekâ veri merkezleri için Lumentum'u 115 milyar dolara satın alıyor"
+title: "Marvell Technology, Yapay Zekâ Veri Merkezleri İçin Lumentum'u 115 Milyar Dolara Satın Alıyor"
 description: "Marvell Technology, yapay zekâ veri merkezleri için optik parça üreten Lumentum'u borçlar dahil 115 milyar dolarlık hisse değişimi anlaşmasıyla satın alıyor."
 category: ekonomi
 date: 2026-11-02T13:50:59.479Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Siber saldırılar yapay zekâ ile hızlansa da yöntemler değişmiyor"
+title: "Siber Saldırılar Yapay Zekâ ile Hızlansa da Yöntemler Değişmiyor"
 description: "Yapay zekâ destekli siber saldırılar dünya genelinde rekor seviyelere ulaşırken, saldırganların hâlâ kimlik avı ve zayıf şifreler gibi geleneksel yöntemleri kullandığı görülüyor."
 category: perspektif
 date: 2026-12-25T13:50:54.491Z

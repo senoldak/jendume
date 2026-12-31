@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "UC Berkeley araştırmacıları ani kalp durmasını önceden tahmin eden yapay zekâ modeli geliştirdi"
+title: "UC Berkeley Araştırmacıları Ani Kalp Durmasını Önceden Tahmin Eden Yapay Zekâ Modeli Geliştirdi"
 description: "Araştırmacılar, rutin EKG taramalarındaki gizli sinyalleri tespit ederek ani kalp ölüm riskini geleneksel testlerden daha etkili belirleyen bir yapay zekâ sistemi geliştirdi."
 category: bilim
 date: 2026-11-15T05:50:55.942Z

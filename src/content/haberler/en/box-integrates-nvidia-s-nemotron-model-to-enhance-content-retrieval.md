@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Box integrates Nvidia’s Nemotron model to enhance content retrieval"
+title: "Box Integrates Nvidia’s Nemotron Model to Enhance Content Retrieval"
 description: "Enterprise content platform Box is launching a new AI-powered search feature that enables AI agents to locate and process information within documents more efficiently."
 category: teknoloji
 date: 2026-11-05T15:50:54.353Z

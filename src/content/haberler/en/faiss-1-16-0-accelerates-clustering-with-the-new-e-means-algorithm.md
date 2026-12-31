@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Faiss 1.16.0 accelerates clustering with the new e-means algorithm"
+title: "Faiss 1.16.0 Accelerates Clustering with the New E-Means Algorithm"
 description: "Meta has released the e-means clustering algorithm within Faiss 1.16.0 to significantly speed up data processing tasks."
 category: teknoloji
 date: 2026-11-11T03:50:50.939Z

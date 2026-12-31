@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic releases Claude Duet AI agent for work to general users"
+title: "Anthropic Releases Claude Duet AI Agent for Work to General Users"
 description: "Anthropic has moved its proactive AI agent, Claude Duet, out of research preview, making it available to subscribers across more than 150 countries."
 category: yapay-zeka
 date: 2026-12-11T03:50:51.445Z

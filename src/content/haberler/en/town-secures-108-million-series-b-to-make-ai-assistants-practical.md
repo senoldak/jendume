@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Town secures $108 million Series B to make AI assistants practical"
+title: "Town Secures $108 Million Series B to Make AI Assistants Practical"
 description: "San Francisco-based AI startup Town announced a $108 million Series B funding round at a $1 billion valuation to bring practical AI tools to small businesses."
 category: ekonomi
 date: 2026-10-25T09:50:58.211Z

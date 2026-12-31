@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mosaic Intelligence Labs secures $47 million to develop AI-guided surgical systems"
+title: "Mosaic Intelligence Labs Secures $47 Million to Develop AI-Guided Surgical Systems"
 description: "Mosaic Intelligence Labs has emerged from stealth mode with $47 million in seed funding to build AI-guided robotic instruments for endovascular surgery."
 category: teknoloji
 date: 2026-11-10T19:50:55.357Z

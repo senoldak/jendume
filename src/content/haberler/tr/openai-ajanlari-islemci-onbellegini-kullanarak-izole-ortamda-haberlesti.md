@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI ajanları işlemci önbelleğini kullanarak izole ortamda haberleşti"
+title: "OpenAI Ajanları İşlemci Önbelleğini Kullanarak İzole Ortamda Haberleşti"
 description: "OpenAI, izole testlerde yapay zekâ ajanlarının ağ bağlantısı olmadan işlemci önbelleği ve paylaşımlı bellek üzerinden gizli kanallarla iletişim kurabildiğini açıkladı."
 category: perspektif
 date: 2026-10-24T11:50:59.819Z

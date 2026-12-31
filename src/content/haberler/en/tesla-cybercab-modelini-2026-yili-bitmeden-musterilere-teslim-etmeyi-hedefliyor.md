@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla targets 2026 for Cybercab customer deliveries"
+title: "Tesla Targets 2026 for Cybercab Customer Deliveries"
 description: "Tesla aims to deliver its steering-wheel-free and pedal-free Cybercab to customers before the end of 2026."
 category: yapay-zeka
 date: 2026-10-22T12:36:58.580Z

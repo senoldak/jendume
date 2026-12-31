@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "F-22 Raptor pilotu uçuş sırasında insansız YFQ-44A uçağına komut verdi"
+title: "F-22 Raptor Pilotu Uçuş Sırasında İnsansız YFQ-44A Uçağına Komut Verdi"
 description: "ABD Hava Kuvvetleri, bir F-22 Raptor pilotunun uçuş esnasında insansız YFQ-44A savaş uçağına taktik talimatlar aktardığını duyurdu."
 category: teknoloji
 date: 2026-10-20T21:50:54.756Z

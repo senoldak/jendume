@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya şirketlerinde işten çıkarmalar ve yapay zekâ etkisi"
+title: "Avustralya Şirketlerinde İşten Çıkarmalar ve Yapay Zekâ Etkisi"
 description: "Yapay zekânın iş gücü piyasası üzerindeki etkileri tartışılırken, büyük Avustralya şirketlerinin kararlarında teknolojinin rolü sorgulanıyor."
 category: ekonomi
 date: 2026-11-15T15:50:49.624Z

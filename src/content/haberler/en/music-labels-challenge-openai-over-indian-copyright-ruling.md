@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Music labels challenge OpenAI over Indian copyright ruling"
+title: "Music Labels Challenge OpenAI over Indian Copyright Ruling"
 description: "Sony, Warner, Universal, and T-Series have joined an appeal against a court ruling that legitimized training AI models on copyrighted content."
 category: dunya
 date: 2026-12-20T15:51:07.117Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Claude modeli yazılım kodlarını otomatik olarak doğruladı"
+title: "Anthropic Claude Modeli Yazılım Kodlarını Otomatik Olarak Doğruladı"
 description: "Anthropic ve Theorem ortaklığıyla gerçekleştirilen projede Claude, mevcut yazılım kodlarını matematiksel olarak doğrulayarak otomatik hata tespiti ve düzeltme yaptı."
 category: yapay-zeka
 date: 2026-10-23T11:51:02.167Z

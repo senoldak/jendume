@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google DeepMind robotik ve genetik alanında iki yeni yapay zekâ modelini duyurdu"
+title: "Google DeepMind Robotik ve Genetik Alanında İki Yeni Yapay Zekâ Modelini Duyurdu"
 description: "Google DeepMind, robotların fiziksel dünyada daha yetenekli çalışmasını sağlayan Gemini Robotics 2.5 ve hastalık araştırmalarını hızlandıran AlphaGenome 2 modellerini tanıttı."
 category: teknoloji
 date: 2026-11-11T17:50:49.675Z

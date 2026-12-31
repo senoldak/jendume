@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık ağırlıklı yapay zekâ modelleri kurumsal dünyada hakimiyetini artırıyor"
+title: "Açık Ağırlıklı Yapay Zekâ Modelleri Kurumsal Dünyada Hakimiyetini Artırıyor"
 description: "Şirketler, yüksek maliyetli büyük modeller yerine, daha esnek ve ekonomik olan açık ağırlıklı yapay zekâ modellerine yöneliyor."
 category: teknoloji
 date: 2026-11-25T19:50:51.179Z

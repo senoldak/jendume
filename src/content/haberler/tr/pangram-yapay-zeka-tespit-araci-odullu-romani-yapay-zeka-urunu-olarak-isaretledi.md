@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pangram yapay zekâ tespit aracı ödüllü romanı yapay zekâ ürünü olarak işaretledi"
+title: "Pangram Yapay Zekâ Tespit Aracı Ödüllü Romanı Yapay Zekâ Ürünü Olarak İşaretledi"
 description: "Pangram adlı tespit aracı, Perulu bir yazarın ödüllü romanının neredeyse tamamını yapay zekâ üretimi olarak etiketledi; yayıncı ise iddiaları reddederek yazarın arkasında durdu."
 category: perspektif
 date: 2026-11-19T07:50:52.701Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Choice updates restaurant platform with new artificial intelligence layer"
+title: "Choice Updates Restaurant Platform with New Artificial Intelligence Layer"
 description: "Praguede-founded restaurant platform Choice is introducing an artificial intelligence layer to help venues manage menus, marketing, and customer data from a single place."
 category: teknoloji
 date: 2026-10-19T09:50:56.164Z

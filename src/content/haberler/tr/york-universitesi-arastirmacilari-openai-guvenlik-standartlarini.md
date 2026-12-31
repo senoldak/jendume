@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "York Üniversitesi araştırmacıları OpenAI güvenlik standartlarını yetersiz buldu"
+title: "York Üniversitesi Araştırmacıları OpenAI Güvenlik Standartlarını Yetersiz Buldu"
 description: "Bilim insanları, OpenAI tarafından önerilen güvenlik çerçevelerinin havacılık ve sağlık gibi yüksek riskli sektörlerin standartlarının çok gerisinde kaldığını açıkladı."
 category: perspektif
 date: 2026-12-21T13:50:56.192Z

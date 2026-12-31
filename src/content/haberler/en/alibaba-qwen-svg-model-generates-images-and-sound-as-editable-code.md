@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba's Qwen-SVG model generates images and sound as editable code"
+title: "Alibaba's Qwen-SVG Model Generates Images and Sound as Editable Code"
 description: "Alibaba's new model produces images and audio as executable code blocks instead of static pixels, allowing for direct browser-based editing."
 category: yapay-zeka
 date: 2026-12-11T17:50:55.481Z

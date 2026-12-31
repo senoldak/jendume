@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nasdaq 100 endeksindeki düşüş yapay zekâ pazarında değerleme tartışmalarını tetikledi"
+title: "Nasdaq 100 Endeksindeki Düşüş Yapay Zekâ Pazarında Değerleme Tartışmalarını Tetikledi"
 description: "Teknoloji ağırlıklı Nasdaq 100 endeksindeki yüzde 5,5'lik düşüş, yatırımcıların yapay zekâ yatırımlarının gerçek değerini yeniden sorgulamasına neden oldu."
 category: ekonomi
 date: 2026-10-20T03:50:55.572Z

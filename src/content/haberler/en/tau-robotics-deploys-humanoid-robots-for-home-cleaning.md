@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tau Robotics deploys humanoid robots for home cleaning"
+title: "Tau Robotics Deploys Humanoid Robots for Home Cleaning"
 description: "A San Francisco startup is sending humanoid cleaning robots into homes, remotely piloted by humans to collect data for AI training."
 category: teknoloji
 date: 2026-11-06T11:50:53.114Z

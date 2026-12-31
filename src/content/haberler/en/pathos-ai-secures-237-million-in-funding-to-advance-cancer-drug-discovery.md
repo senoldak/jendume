@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pathos AI secures $237 million in funding to advance cancer drug discovery"
+title: "Pathos AI Secures $237 Million in Funding to Advance Cancer Drug Discovery"
 description: "Artificial intelligence drug development startup Pathos AI has raised $237 million in a Series E funding round led by Bristol Myers Squibb, reaching a $3 billion valuation."
 category: bilim
 date: 2026-10-23T21:51:00.408Z

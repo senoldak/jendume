@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic makes security top priority after fending off hackers"
+title: "Anthropic Makes Security Top Priority After Fending Off Hackers"
 description: "Anthropic CEO Dario Amodei confirmed the company successfully resisted a cyber attack and plans to make security its top priority."
 category: perspektif
 date: 2026-12-31T11:51:05.523Z

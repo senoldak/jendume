@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Remote chief executive Job van der Voort states AI companies now pay PhDs to label data"
+title: "Remote Chief Executive Job Van Der Voort States AI Companies Now Pay PhDs to Label Data"
 description: "Remote chief executive Job van der Voort highlights that artificial intelligence companies are increasingly hiring PhD graduates and independent contractors to label data and train models."
 category: ekonomi
 date: 2026-10-27T11:51:06.014Z

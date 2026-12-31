@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic CEO says companies do not fully understand AI model internals"
+title: "Anthropic CEO Says Companies Do Not Fully Understand AI Model Internals"
 description: "Despite being trained on massive datasets, the internal decision-making processes of AI models remain largely opaque to their creators."
 category: perspektif
 date: 2026-12-14T15:50:50.912Z

@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: en
 esId: "oncu-gostergeler-dongu"
 uretim: yazi-isleri
-title: "In September 2026, the OECD leading indicator is rising for the G7 total and falling for the total series of five major Asian economies"
+title: "In September 2026, the OECD Leading Indicator Is Rising for the G7 Total and Falling for the Total Series of Five Major Asian Economies"
 description: "In ten of twelve selected economies the indicator rose over a year; Türkiye's series went through two falling periods and then rose again."
 category: ekonomi
 why_matters: "A leading indicator is a measure of direction, not a forecast; seeing which economy moves which way shows a split that an average number hides."
@@ -21,7 +21,7 @@ According to the OECD, a leading indicator is an index designed to give qualitat
 
 Readers need to know one thing: the index is not a growth rate. According to the OECD's definition, the main message is the direction of movement, that is, an increase or a decrease. We read the numbers below within that frame.
 
-## What does a leading indicator measure?
+## What Does a Leading Indicator Measure?
 
 Per the Organisation for Economic Co-operation and Development (OECD), the composite leading indicator is a time series formed by aggregating many component series. The components are chosen from indicators that show a consistent relationship with a reference series at turning points; since March 2012 the reference series has been gross domestic product (GDP). According to the OECD, the indicator is designed to give qualitative information on short-term movements, especially at turning points, rather than a quantitative measure. So the main message of movements in the indicator is an increase or decrease, not the size of the change.
 
@@ -29,7 +29,7 @@ Beyond this, the OECD states that its headline indicator is the amplitude adjust
 
 Indicators are calculated for the G20 countries plus Spain and five zone aggregates. The series we cover are seventeen countries and three totals: the G7, the G20 and the five major Asian economies.
 
-## Two totals, two directions
+## Two Totals, Two Directions
 
 Chart one shows three series in two-month steps: the G7, the five major Asian economies and the G20 total. In January 2025 the G7 total was 99.6, the Asian total 100.6 and the G20 total 100.2. In September 2026 the values are 100.9, 99.2 and 100.1 respectively.
 
@@ -40,7 +40,7 @@ Over two-month steps, the G7 total rose at every step after March 2025, while th
 
 Looking at the one-year difference, between September 2025 and September 2026 the G7 total rose by 1.0, the Asian total fell by 1.1 and the G20 total did not change. So the split in direction is not specific to the last year; in two-month steps the two totals moved in opposite directions after March 2025.
 
-## Türkiye's series went through two falling periods and then rose again
+## Türkiye's Series Went Through Two Falling Periods and Then Rose Again
 
 Türkiye's series moved in both directions and went through two falling periods. In the first, a value of 100.2 in January 2025 fell to 99.8 in March 2025 and to 99.2 in May 2025; it was 99.2 in July 2025 as well and rose to 99.6 in September 2025. It was 100.1 in November 2025 and 100.4 in January 2026. In the second period the value fell to 100.1 in March 2026 and to 99.9 in May 2026. The net change from January 2025 to September 2026 is a rise of 0.5; so despite the two falling periods the series stands above where it started. Over the same period the G20 total was 100.2 in January 2025 and 100.1 in September 2026. After a fall to 99.9 in May 2026, the series reached 100.7 in September 2026. The second chart shows this series together with the G20 total.
 
@@ -51,7 +51,7 @@ Over the same period the G20 total stayed in a narrow band: in September 2026, T
 
 Between September 2025 and September 2026, Türkiye's series rose by 1.1. A value of 99.6 a year earlier, in September 2025, became 100.7. Over a six-month step the direction is the same: from March 2026 to September 2026 the value rose by 0.7.
 
-## Twelve economies in one table
+## Twelve Economies in One Table
 
 Our third chart puts the value for September 2026 and the one-year change of twelve economies in one table. In ten of the twelve selected economies the indicator rose over a year, and in two it fell. The largest rises are in Korea (2.9), Brazil (2.3), Canada (2.1) and India (2.0); the largest fall is in China (2.9). In Italy the change is a small decline (0.2). Outside the selection, the one-year change is a fall of 0.5 in Australia and a fall of 0.3 in South Africa.
 
@@ -62,7 +62,7 @@ To read the table it is enough to look at two columns: the left one is the level
 
 Some economies outside the same selection show a similar split. In Mexico the indicator rose by 2.3 over a year; in Indonesia it fell by 2.7 and in Spain it fell by 1.1. In Brazil the indicator fell by 0.8 over the last six months, although the one-year change is a rise; this is an example of how a change of direction can be hidden inside a one-year change.
 
-## One year ago and today
+## One Year Ago and Today
 
 On the fourth chart, the values of eight economies are shown for September 2025 and September 2026 as a two-period slope. In seven of the eight economies the indicator rose, and in one, China, it fell. China's series was 100.3 in September 2025, and it is 97.4 in September 2026.
 
@@ -71,7 +71,7 @@ On the fourth chart, the values of eight economies are shown for September 2025 
 
 Within the same chart, India's series goes from 100.0 to 102.0 and Korea's from 99.7 to 102.5.
 
-## The six-month step and distance from selected months
+## The Six-Month Step and Distance from Selected Months
 
 A one-year difference compares two months; the six-month difference and the values in selected months show better where the movement turned. In eleven of the seventeen countries the one-year change is a rise, and in six it is a fall. For the six-month change the number of rises drops to nine and the number of falls is eight. So the series do not move in one direction on either measure, but the split is sharper over a year.
 
@@ -83,7 +83,7 @@ In the series that moved downward the distance is larger. In China the value was
 
 Italy, Australia and South Africa had values of 100.8, 100.7 and 100.7 respectively in December 2025. In September 2026 the distance from those months is 0.5 lower in Italy, 0.8 lower in Australia and 0.5 lower in South Africa. This article did not record the full monthly path of these three series between January 2025 and September 2026.
 
-## A counter-reading: level or direction?
+## A Counter-Reading: Level or Direction?
 
 Two readings of the table are possible. The first looks at level: in September 2026, India's value is 102.0 and China's is 97.4, so India's value is 4.6 higher. This reading is tempting but contradicts the OECD's own caution: the main message of movements in the indicator is increase or decrease, not the amplitude of the change. We do not turn level differences between countries into a ranking.
 
@@ -91,13 +91,13 @@ The second reading looks at direction. It is also limited: a one-year difference
 
 Totals bring a third reading. The opposite movement of the G7 and Asian totals does not mean every country inside a total moved the same way. This article did not rebuild the composition of the total series.
 
-## Measurement limits
+## Measurement Limits
 
 First, the indicator is not a forecast. The OECD description stresses that the information is qualitative. Second, past values of composite indicators of this kind can be updated; we did not verify this from an OECD document, so the values in this article are the version pulled in October 2026. Third, according to the OECD a country indicator is made up of components chosen from a wide range of short-term indicators; components differ under the same index name. Fourth, monthly series can fluctuate from month to month; two-month steps may hide part of that fluctuation. Fifth, all the numbers in this article come from a single OECD data flow; we did not cross-check them against another source. Sixth, the article covers only January 2025 to September 2026; over a longer period, the position relative to the peaks and troughs of the series could look different; we did not record the whole monthly series.
 
 The data say nothing about what economic growth will be, or about the results of policy decisions.
 
-## How we calculated
+## How We Calculated
 
 - From the OECD data interface we pulled the composite leading indicator series (amplitude adjusted, OECD harmonised, monthly): the values for September 2025, March 2026 and September 2026 for twenty economies and totals; and, for the G7, the G20, the five major Asian economies and Türkiye, two-month steps from January 2025 to September 2026.
 - We calculated changes as the difference between two values: the one-year change is calculated from the values for September 2025 and for September 2026, the earlier subtracted from the later; the six-month change is calculated from the values for March 2026 and for September 2026 in the same way.

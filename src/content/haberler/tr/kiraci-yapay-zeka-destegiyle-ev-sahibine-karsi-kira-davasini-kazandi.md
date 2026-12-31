@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kiracı, yapay zekâ desteğiyle ev sahibine karşı kira davasını kazandı"
+title: "Kiracı, Yapay Zekâ Desteğiyle Ev Sahibine Karşı Kira Davasını Kazandı"
 description: "Londra'da yaşayan bir kiracı, ev sahibinin talep ettiği kira artışına karşı yapay zekâdan destek alarak yasal bir zafer elde etti. Mahkeme, yapay zekâ tarafından hazırlanan argümanları haklı bularak kira indirimine karar verdi."
 category: yapay-zeka
 date: 2026-11-13T21:50:54.301Z

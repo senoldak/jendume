@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon CTO'su Werner Vogels 2027 ve sonrası için yapay zekâ öngörülerini açıkladı"
+title: "Amazon CTO'su Werner Vogels 2027 ve Sonrası İçin Yapay Zekâ Öngörülerini Açıkladı"
 description: "Amazon Baş Teknoloji Sorumlusu Werner Vogels, yapay zekânın geleceğinde insan unsurunun öne çıkacağını belirterek biyolojik bilgi işlem ve otonom güvenlik konularındaki öngörülerini açıkladı."
 category: teknoloji
 date: 2026-11-28T19:50:50.884Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Londra'da yapay zekâ tabanlı polis veri sözleşmesi davası uzlaşıyla kapandı"
+title: "Londra'da Yapay Zekâ Tabanlı Polis Veri Sözleşmesi Davası Uzlaşıyla Kapandı"
 description: "Palantir ve Londra Belediye Başkanı Sadiq Khan, Metropolitan Polisi'nin yapay zekâ destekli istihbarat yazılımı ihalesi nedeniyle mahkemelik oldukları davayı karşılıklı olarak düşürdü."
 category: dunya
 date: 2026-10-14T16:51:03.626Z

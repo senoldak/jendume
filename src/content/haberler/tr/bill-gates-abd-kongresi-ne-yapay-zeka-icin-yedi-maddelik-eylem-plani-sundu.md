@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bill Gates, ABD Kongresi'ne yapay zekâ için yedi maddelik eylem planı sundu"
+title: "Bill Gates, ABD Kongresi'ne Yapay Zekâ İçin Yedi Maddelik Eylem Planı Sundu"
 description: "Microsoft'un kurucu ortağı, yeni yasama döneminde yapay zekâ politikalarının önceliklendirilmesi için somut bir yol haritası önerdi."
 category: dunya
 date: 2026-12-06T15:50:49.140Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çalışanların %25'i yapay zekânın trafik etkisi nedeniyle işten çıkarılıyor"
+title: "Çalışanların %25'i Yapay Zekânın Trafik Etkisi Nedeniyle İşten Çıkarılıyor"
 description: "Yayın kuruluşu, yapay zekânın internet trafiğini sekteye uğratması ve yaşanan düşüşler nedeniyle çalışanlarının yaklaşık %25'ini işten çıkaracağını duyurdu."
 category: ekonomi
 date: 2026-12-02T21:50:54.189Z

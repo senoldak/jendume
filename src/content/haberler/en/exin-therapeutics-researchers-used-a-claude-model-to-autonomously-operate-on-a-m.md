@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Exin Therapeutics researchers used a Claude model to autonomously operate on a mouse brain"
+title: "Exin Therapeutics Researchers Used a Claude Model to Autonomously Operate on a Mouse Brain"
 description: "An AI agent independently selected a gene therapy and performed brain surgery on an epileptic mouse model without human intervention."
 category: bilim
 date: 2026-10-30T19:51:35.637Z

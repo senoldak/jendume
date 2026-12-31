@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Linux çekirdeği yapay zekâ kod etiketleme zorunluluğunu kaldırıyor"
+title: "Linux Çekirdeği Yapay Zekâ Kod Etiketleme Zorunluluğunu Kaldırıyor"
 description: "Linux geliştiricileri, yapay zekâ araçlarıyla yazılan kodlar için zorunlu kılınan Assisted-by etiketini kaldırma kararı aldı."
 category: teknoloji
 date: 2026-10-17T11:50:53.524Z

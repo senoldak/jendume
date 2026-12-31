@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Brox creates AI doctor clones for pharmaceutical market research"
+title: "Brox Creates AI Doctor Clones for Pharmaceutical Market Research"
 description: "Startups are paying physicians to train AI clones of themselves, allowing drug companies to conduct rapid market research at a fraction of the traditional cost."
 category: yapay-zeka
 date: 2026-12-14T11:50:52.777Z

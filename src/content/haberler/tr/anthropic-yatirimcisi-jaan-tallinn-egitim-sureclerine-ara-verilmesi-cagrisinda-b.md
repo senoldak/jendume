@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yatırımcısı Jaan Tallinn, eğitim süreçlerine ara verilmesi çağrısında bulundu"
+title: "Anthropic Yatırımcısı Jaan Tallinn, Eğitim Süreçlerine Ara Verilmesi Çağrısında Bulundu"
 description: "Anthropic'in erken dönem yatırımcılarından Jaan Tallinn, kontrolsüz gelişimin risklerine dikkat çekerek eğitim süreçlerinin durdurulmasını istedi. Şirket ise aynı dönemde Nasdaq-100 endeksine girmeye hazırlanıyor."
 category: yapay-zeka
 date: 2026-12-06T15:50:49.140Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Roze AI forecasts fire risks in buildings using weather prediction models"
+title: "Roze AI Forecasts Fire Risks in Buildings Using Weather Prediction Models"
 description: "A system developed by a former semiconductor engineer analyzes environmental data in buildings to predict fire risks before they occur."
 category: yapay-zeka
 date: 2026-12-23T19:50:58.513Z

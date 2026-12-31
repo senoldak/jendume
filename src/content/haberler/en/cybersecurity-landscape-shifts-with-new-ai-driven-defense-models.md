@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cybersecurity landscape shifts with new AI-driven defense models"
+title: "Cybersecurity Landscape Shifts with New AI-Driven Defense Models"
 description: "Major tech companies are launching specialized AI models to identify and patch critical cybersecurity vulnerabilities."
 category: perspektif
 date: 2026-11-09T15:50:50.985Z

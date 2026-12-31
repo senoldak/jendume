@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google cofounder Sergey Brin says Gemini helps build next versions"
+title: "Google Cofounder Sergey Brin Says Gemini Helps Build Next Versions"
 description: "Google cofounder Sergey Brin stated that newer Gemini models are now helping develop the next iterations of the AI."
 category: yapay-zeka
 date: 2026-10-17T19:50:54.767Z

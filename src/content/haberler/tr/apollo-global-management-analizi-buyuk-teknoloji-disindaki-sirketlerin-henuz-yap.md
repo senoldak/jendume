@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apollo Global Management analizi büyük teknoloji dışındaki şirketlerin henüz yapay zekâdan kâr elde edemediğini gösteriyor"
+title: "Apollo Global Management Analizi Büyük Teknoloji Dışındaki Şirketlerin Henüz Yapay Zekâdan Kâr Elde Edemediğini Gösteriyor"
 description: "Yatırım firması Apollo Global Management tarafından yayınlanan yeni bir analiz, en büyük yedi teknoloji devi dışındaki Amerikan şirketlerinin yapay zekâ yatırımlarından henüz finansal bir getiri sağlayamadığını ortaya koydu."
 category: ekonomi
 date: 2026-10-26T03:50:58.450Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia çipleri Çin uydusunun yapay zekâ eğitiminde kullanıldı"
+title: "Nvidia Çipleri Çin Uydusunun Yapay Zekâ Eğitiminde Kullanıldı"
 description: "Nvidia yapay zekâ çipleri, İran güçlerinin Orta Doğu'daki Amerikan üslerini hedef almasında kullanılan bir Çin uydusunun yapay zekâ modelini eğitmek için kullanıldı."
 category: dunya
 date: 2026-12-03T11:50:50.461Z

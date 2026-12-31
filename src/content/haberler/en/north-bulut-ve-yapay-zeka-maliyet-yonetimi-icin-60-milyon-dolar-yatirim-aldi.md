@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "North secures 60 million dollars for cloud and AI cost management"
+title: "North Secures 60 Million Dollars for Cloud and AI Cost Management"
 description: "Cloud and artificial intelligence cost management startup North has raised 60 million dollars in a Series B funding round led by PeakSpan Capital."
 category: ekonomi
 date: 2026-10-16T10:50:53.610Z

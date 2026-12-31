@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Deliverance AI develops an operating system to keep corporate AI agents under control"
+title: "Deliverance AI Develops an Operating System to Keep Corporate AI Agents Under Control"
 description: "Deliverance AI is introducing an agentic operating system designed to secure corporate AI agents by enforcing strict permissions and maintaining detailed audit trails."
 category: teknoloji
 date: 2026-12-02T09:50:59.395Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic gelirini on ikiye katlasa da milyarlarca dolar zarar açıkladı"
+title: "Anthropic Gelirini On İkiye Katlasa da Milyarlarca Dolar Zarar Açıkladı"
 description: "Yapay zekâ şirketi Anthropic, gelirlerini hızla artırmasına rağmen devasa altyapı yatırımları nedeniyle çeyrek dönemde 23,3 milyar dolar zarar etti."
 category: ekonomi
 date: 2026-11-02T17:51:00.306Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cloudflare, yapay zekâ çıkarım motoru Infire'ı açık kaynaklı hale getirdi"
+title: "Cloudflare, Yapay Zekâ Çıkarım Motoru Infire'ı Açık Kaynaklı Hale Getirdi"
 description: "Cloudflare, Rust tabanlı çıkarım motoru Infire'ı araştırmacılar için açık kaynak olarak yayımladı ve kendi projelerinde SGLang ile vLLM'e odaklanacağını duyurdu."
 category: teknoloji
 date: 2026-12-11T17:50:55.481Z

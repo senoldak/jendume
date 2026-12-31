@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS launches Project C2 to detect complex software bugs"
+title: "AWS Launches Project C2 to Detect Complex Software Bugs"
 description: "Amazon has introduced a new system that uses automated reasoning to identify and fix software bugs often missed by human reviewers and AI coding tools."
 category: teknoloji
 date: 2026-12-01T11:50:54.374Z

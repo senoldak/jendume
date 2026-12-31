@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "New York yapay zekâ güvenlik yasası ile şirketlere yeni zorunluluklar getirdi"
+title: "New York Yapay Zekâ Güvenlik Yasası ile Şirketlere Yeni Zorunluluklar Getirdi"
 description: "New York eyaletinin en güçlü yapay zekâ modellerini geliştiren şirketler için hazırladığı yeni güvenlik yasası yürürlüğe girdi."
 category: dunya
 date: 2026-12-31T13:51:02.180Z

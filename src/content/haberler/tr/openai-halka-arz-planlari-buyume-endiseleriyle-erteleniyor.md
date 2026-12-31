@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI halka arz planları büyüme endişeleriyle erteleniyor"
+title: "OpenAI Halka Arz Planları Büyüme Endişeleriyle Erteleniyor"
 description: "Yapay zekâ şirketi OpenAI, yüksek maliyetleri ve gelir artışındaki yavaşlama nedeniyle 1 trilyon dolarlık halka arz hedefinde zorluklar yaşıyor."
 category: ekonomi
 date: 2026-12-29T03:51:03.412Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic sued by Elvis Presley estate over copyright infringement"
+title: "Anthropic Sued by Elvis Presley Estate over Copyright Infringement"
 description: "The owners of Elvis Presley's music catalog have filed a $41 million lawsuit against Anthropic for training its AI models without permission."
 category: perspektif
 date: 2026-10-26T11:50:59.153Z

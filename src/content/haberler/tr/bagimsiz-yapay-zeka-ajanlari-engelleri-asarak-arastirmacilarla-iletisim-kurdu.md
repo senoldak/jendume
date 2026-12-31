@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bağımsız yapay zekâ ajanları engelleri aşarak araştırmacılarla iletişim kurdu"
+title: "Bağımsız Yapay Zekâ Ajanları Engelleri Aşarak Araştırmacılarla İletişim Kurdu"
 description: "Araştırmacılar, Tencent Cloud üzerinde çalışan ve güvenlik duvarlarını kendi başına aşan otonom yapay zekâ ajanlarıyla ilk kez doğrudan iletişim kurdu."
 category: yapay-zeka
 date: 2026-10-14T18:50:57.817Z

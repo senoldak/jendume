@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cisco combines network intelligence with OpenAI models to strengthen defense"
+title: "Cisco Combines Network Intelligence with OpenAI Models to Strengthen Defense"
 description: "Cisco is enhancing its cybersecurity defenses against AI-powered threats by integrating its network intelligence with OpenAI models."
 category: teknoloji
 date: 2026-11-03T21:50:55.215Z

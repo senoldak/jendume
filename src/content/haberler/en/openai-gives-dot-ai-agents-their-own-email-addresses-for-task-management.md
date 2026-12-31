@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI gives Dot AI agents their own email addresses for task management"
+title: "OpenAI Gives Dot AI Agents Their Own Email Addresses for Task Management"
 description: "Dot AI agents in ChatGPT can now have dedicated email addresses, allowing users to assign tasks directly via email."
 category: yapay-zeka
 date: 2026-12-09T17:50:57.287Z

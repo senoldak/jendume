@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zeni opens its AI accounting platform to external firms"
+title: "Zeni Opens Its AI Accounting Platform to External Firms"
 description: "Accounting firms can now access the autonomous agents previously used internally by Zeni to streamline month-end closing and financial reporting."
 category: ekonomi
 date: 2026-12-09T15:51:06.574Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Quantum processors outperform classical limits in \"magic square\" game"
+title: "Quantum Processors Outperform Classical Limits in \"Magic Square\" Game"
 description: "Quantum contextuality, a feature of quantum mechanics, has been proven in a new experiment, demonstrating that quantum hardware can outperform classical computers."
 category: bilim
 date: 2026-11-19T21:51:00.183Z

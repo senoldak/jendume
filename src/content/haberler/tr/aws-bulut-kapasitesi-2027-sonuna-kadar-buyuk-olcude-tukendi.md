@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AWS bulut kapasitesi 2027 sonuna kadar büyük ölçüde tükendi"
+title: "AWS Bulut Kapasitesi 2027 Sonuna Kadar Büyük Ölçüde Tükendi"
 description: "Amazon'un bulut birimi, yapay zeka modellerine olan yoğun talep nedeniyle 2027 yılına kadar olan kapasitesinin büyük kısmını sattığını açıkladı."
 category: ekonomi
 date: 2026-11-01T09:51:00.812Z

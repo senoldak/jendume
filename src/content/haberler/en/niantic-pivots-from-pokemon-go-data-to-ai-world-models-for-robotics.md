@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Niantic pivots from Pokémon Go data to AI world models for robotics"
+title: "Niantic Pivots from Pokémon Go Data to AI World Models for Robotics"
 description: "Niantic is shifting its environmental scan data from Pokémon Go into world models, helping robots and autonomous vehicles simulate physics and train safely."
 category: yapay-zeka
 date: 2026-11-08T11:50:50.079Z

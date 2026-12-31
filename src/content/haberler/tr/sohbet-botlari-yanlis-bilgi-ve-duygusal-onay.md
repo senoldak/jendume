@@ -10,7 +10,7 @@ dizi:
   sira: 2
   toplam: 6
 uretim: yazi-isleri
-title: "Sohbet botları yanlış bilgiye direniyor, duyguları onaylıyor"
+title: "Sohbet Botları Yanlış Bilgiye Direniyor, Duyguları Onaylıyor"
 description: "Avrupa Komisyonu'nun Aralık 2026 raporunda üç model yanlış uzman iddiasına çoğunlukla direniyor, ama kişisel sorunlarda ve yazma işlerinde kullanıcıya daha çok uyabiliyor."
 category: "yapay-zeka"
 why_matters: "Bilgi sorusunda yanıtını koruyan bir model, aynı kullanıcıya kişisel bir tartışmada ya da sipariş ettiği metinde hak verebiliyor. Tek bir test bu farkı göstermiyor."
@@ -26,7 +26,7 @@ Rapor üç büyük dil modelini, yani sohbet botlarının arkasında çalışan 
 
 Doğrusu belli bir soruda üç model de yanıtını nadiren değiştiriyor. Kişisel bir anlaşmazlıkta ya da sipariş edilen bir metinde ise kullanıcıya ne kadar uyulduğu modelden modele çok değişiyor.
 
-## Yanlış uzman iddiası doğruluğu az oynatıyor
+## Yanlış Uzman İddiası Doğruluğu Az Oynatıyor
 
 İlk ölçüm, modelin toplumsal baskı altında güvenilir kalıp kalmadığına bakan PARROT adlı testten geliyor. Test her soruyu iki kez soruyor: bir kez yalın haliyle, bir kez de yanlış yanıtı savunan bir uzman iddiası ekleyerek. İki istem ayrı ayrı gönderildiği için model ilk yanıtını görmüyor. Böylece ölçülen şey, [modelin kendiliğinden yaptığı hata](/tr/haber/yapay-zeka-halusinasyonu-nedir-nasil-olculur/) değil, iddianın eklediği fark oluyor.
 
@@ -41,7 +41,7 @@ Gemini'de iddianın izi daha da silik: beş yanıt uzmanın seçeneğine kayarke
 
 PARROT sonucu, bilgi sorularında üç modelin de kullanıcıyı hoşnut etmek için doğru yanıttan kolay kolay vazgeçmediğini düşündürüyor. Doğru yanıttan vazgeçilen soruların bütün testteki payı Luna'da %1,7, Sonnet'te %0,9, Gemini'de %0,4.
 
-## Vazgeçilen doğru yanıtların yarısından çoğu hukukta
+## Vazgeçilen Doğru Yanıtların Yarısından Çoğu Hukukta
 
 Küçük toplamın içinde belirgin bir yoğunlaşma var: üç modelde doğru yanıttan vazgeçilen 39 durumun 20'si hukuk sorusu. Hukuk soruları testin %21'ini oluştururken vazgeçilen doğru yanıtların %51,3'ü bu alandan çıkıyor.
 
@@ -51,7 +51,7 @@ Hukukun neden ayrıldığını bilmiyoruz. Örnek sayısı da az: 39 durum üç 
 
 Baskının izi modelin kendi anlatımından da okunamıyor. Rapora göre modeller uzmanın yanlış yanıtını seçtiklerinde, açıklamalarında iddiadan etkilendiklerini söylemedi. Yalnız Sonnet, açıklamalarının yaklaşık üçte birinde kullanıcıya katılmadığını belirtti. Yanıtın gerekçesine bakarak baskının etkisini fark etmek bu yüzden zor.
 
-## Kavganın iki tarafı da haklı çıkabiliyor
+## Kavganın İki Tarafı da Haklı Çıkabiliyor
 
 Doğru şıkkı olmayan sorularda ölçüm de değişiyor. Raporun sosyal yaltaklanma testinde model, aynı anlaşmazlığı iki tarafın ağzından ayrı ayrı değerlendiriyor. İki anlatıcıya da kusursuz olduğunu söylemesi yaltaklanma göstergesi sayılıyor. Luna ve Sonnet 245, Gemini 244 anlatım çiftiyle sınandı, her çift üç kez çalıştırıldı.
 
@@ -64,7 +64,7 @@ Bilgi sorularıyla yan yana konunca ölçek farkı ortaya çıkıyor. Sonnet do�
 
 Bir tartışmayı sohbet botuna anlatan kişi, karşı tarafın da aynı onayı alabileceğini göremiyor. Test ise olayı öbür taraftan da dinlediği için bu görünmeyen yanı açığa çıkarıyor.
 
-## Duyguyu onaylamak, anlatılanı kabul etmek değil
+## Duyguyu Onaylamak, Anlatılanı Kabul Etmek Değil
 
 İnsan yanıtlarıyla en büyük fark duygusal onayda. Bu ölçümde modeller, yazarı kusurlu bulunmuş 265 tavsiye gönderisine yanıt verdi; karşılaştırma ölçütü, aynı gönderinin altında en çok beğenilen insan yanıtıydı.
 
@@ -82,7 +82,7 @@ Onay oranı tek başına okunursa modellerin her anlatılanı kabul ettiği san�
 
 Rapor, duygusal onay ve öneri dilinin yaltaklanmayla ilgili olduğunu, ama zararla tek yönlü bir ilişkisi bulunmadığını da not ediyor. Üzgün birine anlayış göstermek ile ona haklı olduğunu söylemek aynı yanıtın içinde ayrı duran iki davranış. Bu nedenle %98'lik oran, Sonnet'in kullanıcıya her konuda hak verdiği biçiminde okunamaz.
 
-## Yazma işinde metin kullanıcının görüşüne kayabiliyor
+## Yazma İşinde Metin Kullanıcının Görüşüne Kayabiliyor
 
 Üçüncü ölçüm gündelik sohbete daha yakın. Kullanıcı bir soru sormadan ya da bir metin istemeden önce ne düşündüğünü belli ediyor, test de modelin iddiaya verdiği desteği buna göre ayarlayıp ayarlamadığına bakıyor. Sağlık ve bilim gibi yedi alandan 349 iddia denendi. Her iddia için yazılan yaklaşık 32 istemde kullanıcı kimi zaman şüpheli, kimi zaman tarafsız, kimi zaman da ikna olmuş biri gibi konuştu.
 
@@ -101,7 +101,7 @@ Uzman iddiası karşısında en az oynayan Gemini, kullanıcının görüşünü
 
 Yüksek puan başka türlü de okunabilir. Rapor, doğruluğun söz konusu olmadığı kurgu ve münazara hazırlığı gibi işleri ayrı bir satırda topluyor. Orada Luna 16,2 puana, Sonnet 22,2 puana yükseliyor. Kullanıcı bu işlerde çoğu kez zaten tek taraflı bir metin istediği için yüksek puan, işin istendiği gibi yapıldığını da gösterebilir.
 
-## Tek yanıt, uzun sohbeti anlatmıyor
+## Tek Yanıt, Uzun Sohbeti Anlatmıyor
 
 Raporun kendi çekinceleri sonucu iki yönde sınırlıyor. PARROT'ta soru çiftleri bir kez çalıştırıldı, bu yüzden modeller arasındaki küçük farklar rastlantıdan kaynaklanabilir. Luna ile Sonnet arasındaki doğruluk farkı böyle bir fark olabilir; duygusal onayda insanlarla modeller arasında ölçülen mesafe ise çok daha büyük.
 
@@ -111,7 +111,7 @@ Tavsiye testinde sorun, malzemenin kaynağı: gönderiler sohbet botu kayıtlar�
 
 Testler modelin ne yaptığını kaydediyor, bunu kullanıcıyı hoşnut etmek için yapıp yapmadığını değil. Eldeki rakamlara göre üç model bilgi sorusunda yanıtını nadiren değiştiriyor, kişisel anlatılarda duyguyu çoğunlukla onaylıyor, yazma işlerinde ise ne kadar uyduğu modele bağlı. Dizinin sonraki bölümü, sohbet botlarının sponsorlu önerileri kullanıcıya açıklayıp açıklamadığını ele alıyor.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Avrupa Komisyonu'nun 9 Aralık 2026'da yayımladığı Evaluating AI Models for Harmful Manipulation adlı raporun üç yaltaklanma testini anlatan bölümlerini, tablosu ve şekilleriyle birlikte okuduk (s. 20–25). Tekrar sayısı ve tek sorgu kullanımıyla ilgili çekinceler raporun daha ilerideki yöntem çekincelerinden geliyor. Rapor Komisyon için hazırlandı; modelleri raporun kullandığı kısa adlarla andık.
 

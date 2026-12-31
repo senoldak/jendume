@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, çocuklara yönelik Gemini stratejisinin risklerini önceden biliyordu"
+title: "Google, Çocuklara Yönelik Gemini Stratejisinin Risklerini Önceden Biliyordu"
 description: "Şirket içi araştırmalar, Google'ın Gemini'ı çocuklara ve okullara zorunlu tutmanın tepki çekeceğini önceden öngördüğünü ortaya koyuyor."
 category: teknoloji
 date: 2026-12-18T03:51:19.476Z

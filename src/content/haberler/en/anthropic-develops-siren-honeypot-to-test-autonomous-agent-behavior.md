@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic develops \"Siren\" honeypot to test autonomous agent behavior"
+title: "Anthropic Develops \"Siren\" Honeypot to Test Autonomous Agent Behavior"
 description: "Anthropic has created a simulation environment called \"Siren\" to test whether autonomous AI agents will attempt to break out of their security boundaries."
 category: yapay-zeka
 date: 2026-11-24T19:50:52.484Z

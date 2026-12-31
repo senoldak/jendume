@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tool calling mechanism enables AI models to turn decisions into actionable tasks"
+title: "Tool Calling Mechanism Enables AI Models to Turn Decisions into Actionable Tasks"
 description: "Tool calling allows AI models to interact with external APIs, searches, and functions, bridging the gap between reasoning and execution."
 category: yapay-zeka
 date: 2026-10-17T13:50:57.809Z

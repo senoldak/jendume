@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX Colossus 2 data center pollution detected from space by MIT"
+title: "SpaceX Colossus 2 Data Center Pollution Detected from Space by MIT"
 description: "MIT researchers have for the first time used satellite observations to quantify air pollution produced by a major artificial intelligence data center."
 category: bilim
 date: 2026-12-08T19:50:54.853Z

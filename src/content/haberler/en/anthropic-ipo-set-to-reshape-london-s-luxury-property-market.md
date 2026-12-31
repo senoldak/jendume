@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic IPO set to reshape London’s luxury property market"
+title: "Anthropic IPO Set to Reshape London’s Luxury Property Market"
 description: "Anthropic's upcoming IPO is expected to create thousands of millionaires, injecting significant capital into London's high-end real estate sector."
 category: ekonomi
 date: 2026-11-17T07:50:49.574Z

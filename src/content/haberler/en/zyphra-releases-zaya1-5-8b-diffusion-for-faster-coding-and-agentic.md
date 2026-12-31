@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zyphra releases ZAYA1.5-8B-Diffusion for faster coding and agentic tasks"
+title: "Zyphra Releases ZAYA1.5-8B-Diffusion for Faster Coding and Agentic Tasks"
 description: "Zyphra has launched a new open-weight model that generates and verifies text in a single pass, increasing decoding speed by up to 2.1x."
 category: yapay-zeka
 date: 2026-12-11T13:50:51.998Z

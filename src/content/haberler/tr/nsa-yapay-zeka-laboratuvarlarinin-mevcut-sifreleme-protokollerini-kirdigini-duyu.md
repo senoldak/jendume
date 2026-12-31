@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NSA, yapay zekâ laboratuvarlarının mevcut şifreleme protokollerini kırdığını duyurdu"
+title: "NSA, Yapay Zekâ Laboratuvarlarının Mevcut Şifreleme Protokollerini Kırdığını Duyurdu"
 description: "ABD Ulusal Güvenlik Ajansı, yapay zekâ laboratuvarlarının mevcut şifreleme sistemlerini etkileyen kritik keşiflerde bulunduğunu açıklayarak acil önlem çağrısı yaptı."
 category: teknoloji
 date: 2026-12-03T15:50:54.967Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Gazete yönetimi içeriklerini Google yapay zekâ modelleri için lisansladı"
+title: "Gazete Yönetimi İçeriklerini Google Yapay Zekâ Modelleri İçin Lisansladı"
 description: "Bir yayın kuruluşu, gazetecilik içeriklerinin Google'ın yapay zekâ ürünlerinde kullanılması için çok yıllı bir anlaşmaya imza attı."
 category: yapay-zeka
 date: 2026-12-16T15:50:55.660Z

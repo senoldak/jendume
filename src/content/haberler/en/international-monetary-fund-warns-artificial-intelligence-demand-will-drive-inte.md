@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "International Monetary Fund warns artificial intelligence demand will drive interest rate hikes"
+title: "International Monetary Fund Warns Artificial Intelligence Demand Will Drive Interest Rate Hikes"
 description: "International Monetary Fund head Kristalina Georgieva warned that surging demand for artificial intelligence technologies will increase global consumer prices and prompt central banks to adjust interest rates."
 category: ekonomi
 date: 2026-11-20T03:50:53.631Z

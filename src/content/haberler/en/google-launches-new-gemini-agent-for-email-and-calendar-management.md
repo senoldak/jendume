@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google launches new Gemini agent for email and calendar management"
+title: "Google Launches New Gemini Agent for Email and Calendar Management"
 description: "Google has rolled out a new Gemini agent that automates daily tasks and integrates directly with Google's core applications."
 category: yapay-zeka
 date: 2026-12-15T21:50:49.977Z

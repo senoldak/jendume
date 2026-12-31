@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, yapay zekâ ajanları için yeni Scale-In mimarisini duyurdu"
+title: "Nvidia, Yapay Zekâ Ajanları İçin Yeni Scale-In Mimarisini Duyurdu"
 description: "Nvidia, yapay zekâ fabrikalarında otonom ajanların güvenliğini sağlamak amacıyla Scale-In altyapısını tanıttı."
 category: teknoloji
 date: 2026-11-13T03:50:51.222Z

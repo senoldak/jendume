@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Paris Barış Forumu öncesinde imzalanan bildiri yapay zekâ güvenliği için ortak mekanizmalar getiriyor"
+title: "Paris Barış Forumu Öncesinde İmzalanan Bildiri Yapay Zekâ Güvenliği İçin Ortak Mekanizmalar Getiriyor"
 description: "Sekiz ülke ve önde gelen yapay zekâ laboratuvarları, modellerin acil durdurulması ve güvenlik denetimi için Paris bildirisini imzaladı."
 category: dunya
 date: 2026-11-10T13:50:53.026Z

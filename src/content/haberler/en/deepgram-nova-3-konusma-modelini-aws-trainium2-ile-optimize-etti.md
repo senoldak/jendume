@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Deepgram optimizes Nova-3 speech model with AWS Trainium2"
+title: "Deepgram Optimizes Nova-3 Speech Model with AWS Trainium2"
 description: "Deepgram adapted its Nova-3 speech-to-text model for AWS Trainium2 chips, boosting throughput and reducing processing costs."
 category: teknoloji
 date: 2026-10-19T17:50:57.903Z

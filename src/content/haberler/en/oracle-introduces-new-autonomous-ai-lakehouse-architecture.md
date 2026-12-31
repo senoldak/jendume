@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Oracle introduces new Autonomous AI Lakehouse architecture"
+title: "Oracle Introduces New Autonomous AI Lakehouse Architecture"
 description: "Oracle unveiled its Autonomous AI Lakehouse approach to enable AI agents to access enterprise data in real time."
 category: teknoloji
 date: 2026-11-04T21:50:51.597Z

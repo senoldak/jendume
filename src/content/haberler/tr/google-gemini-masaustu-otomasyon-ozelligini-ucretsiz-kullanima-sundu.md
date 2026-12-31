@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Gemini'nin masaüstü otomasyon özelliğini ücretsiz kullanıma sundu"
+title: "Google, Gemini'nin Masaüstü Otomasyon Özelliğini Ücretsiz Kullanıma Sundu"
 description: "Google, Gemini'nin bilgisayar üzerinde tıklama, yazma ve gezinme gibi tekrarlayan işleri yapabilen \"Computer Use\" özelliğini ücretsiz Mac kullanıcılarına açtı."
 category: teknoloji
 date: 2026-12-16T03:50:51.217Z

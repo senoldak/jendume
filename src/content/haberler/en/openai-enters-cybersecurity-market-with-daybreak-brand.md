@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI enters cybersecurity market with Daybreak brand"
+title: "OpenAI Enters Cybersecurity Market with Daybreak Brand"
 description: "OpenAI has introduced two new cybersecurity products under the Daybreak brand, focusing on vulnerability detection and automated patching."
 category: teknoloji
 date: 2026-11-13T15:50:53.241Z

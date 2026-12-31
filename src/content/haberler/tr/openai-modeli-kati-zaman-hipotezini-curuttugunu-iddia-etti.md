@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modeli katı zaman hipotezini çürüttüğünü iddia etti"
+title: "OpenAI Modeli Katı Zaman Hipotezini Çürüttüğünü İddia Etti"
 description: "OpenAI tarafından geliştirilen bir yapay zekâ modeli, bilgisayar biliminde yüzlerce araştırmanın dayandığı katı zaman hipotezini çürüttüğünü duyurdu."
 category: bilim
 date: 2026-10-27T03:50:58.522Z

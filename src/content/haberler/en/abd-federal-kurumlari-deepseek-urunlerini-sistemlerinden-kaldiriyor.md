@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US federal agencies remove DeepSeek products from their systems"
+title: "US Federal Agencies Remove DeepSeek Products from Their Systems"
 description: "The US Department of Homeland Security has ordered civilian federal agencies to remove DeepSeek products from their IT systems over security concerns."
 category: dunya
 date: 2026-10-19T15:51:16.207Z

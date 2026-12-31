@@ -5,7 +5,7 @@ lang: tr
 esId: "the-eu-data-act-gives-users-access-to-connected-device-data"
 kjede: {"runder":{"ceviri":2,"redaksiyon":1},"kontrollert":160,"hentet":0}
 uretim: yazi-isleri
-title: "AB Veri Yasası nedir: bağlı cihaz verisi kullanıcıya açılıyor"
+title: "AB Veri Yasası Nedir: Bağlı Cihaz Verisi Kullanıcıya Açılıyor"
 description: "Yasa 12 Eylül 2025'ten beri uygulanıyor; bulut hizmeti değiştirme ücretleri 12 Ocak 2027'de tamamen kalkıyor, o güne kadar yalnız doğrudan maliyet alınabiliyor."
 category: dunya
 why_matters: "Bağlı bir cihazın ürettiği veri yalnız onu yapan şirketin elinde kalmıyor. AB Veri Yasası bu veriye kullanıcının, başka işletmelerin ve kamu kurumlarının hangi koşulla ve hangi ücretle ulaşacağını belirliyor."
@@ -31,7 +31,7 @@ Yasa, Avrupa Parlamentosu ve Konseyi'nin kabul ettiği bir tüzük. Avrupa Birli
 
 *Kaynak: AB Veri Yasası tüzük metni ve Avrupa Komisyonu açıklama sayfası.*
 
-## Kullanıcı hangi veriye erişebiliyor?
+## Kullanıcı Hangi Veriye Erişebiliyor?
 
 Bağlı ürün, yasa metnine göre, kullanımı ya da çevresi hakkında veri toplayan veya üreten ve bu veriyi bir iletişim hizmeti, fiziksel bağlantı ya da cihaz üzerinden aktarabilen bir eşya. Asıl işlevi başkası adına veri saklamak ya da işlemek olan cihazlar bu tanıma girmiyor. Kullanıcı da bu ürünün sahibi olan, onu kiralayan ya da ona bağlı bir hizmeti alan gerçek veya tüzel kişi.
 
@@ -43,7 +43,7 @@ Veri sahibi, Komisyona göre, ürünün ya da hizmetin ne tür veri üreteceğin
 
 Kullanıcı veriyi bir başkasıyla paylaşmak isterse bunu kendisi yapabiliyor ya da veri sahibinden seçtiği üçüncü tarafa aktarmasını isteyebiliyor. Dijital Piyasalar Yasası'na göre geçit bekçisi (gatekeeper) sayılan şirketler bunun bir istisnası: yasa metnine göre bunlar bu yoldan veri alamıyor.
 
-## Üretici veriyle ne yapabiliyor?
+## Üretici Veriyle Ne Yapabiliyor?
 
 Komisyona göre veri sahibi çoğunlukla bağlı ürünü yapan ya da ilgili hizmeti veren şirket. Bu şirket, ürünün ürettiği kişisel olmayan veriyi kullanıcının onayı olmadan kullanamıyor; yasa metni bunu kullanıcıyla yapılmış bir sözleşme şartına bağlıyor.
 
@@ -53,13 +53,13 @@ Mikro ve küçük şirketler, üretici ya da hizmet sağlayıcı olarak büyük 
 
 Kişisel veri söz konusu olduğunda Genel Veri Koruma Tüzüğü (GDPR) belirleyici. Komisyon, Veri Yasası'nın bu kurallarla tam uyumlu olduğunu söylüyor; kullanıcı, verisi istenen kişinin kendisi değilse kişisel veri ancak rıza gibi geçerli bir hukuki dayanakla paylaşılabiliyor. Yasa metnine göre kullanıcının kendisi verinin ilgili kişisiyse yasanın tanıdığı haklar GDPR'deki erişim ve taşınabilirlik haklarını tamamlıyor; iki düzenleme çatışırsa kişisel verilerin korunmasına ilişkin kurallar geçerli oluyor.
 
-## Başka işletmeler ve kamu kurumları veriyi nasıl alıyor?
+## Başka İşletmeler ve Kamu Kurumları Veriyi Nasıl Alıyor?
 
 Veriyi paylaşmak zorunda olan veri sahibi, veriyi alan işletmeden makul bir karşılık isteyebiliyor. Yasa metnine göre bu karşılık ayrımcı olmayan ve makul olmalı, bir kâr payı da içerebilir. KOBİ'ler ile kâr amacı gütmeyen araştırma kuruluşları için tavan farklı: Komisyona göre bunlardan veriyi sağlamanın maliyetinden fazlası istenemiyor. Komisyon, makul karşılığın nasıl hesaplanacağına dair bir rehber yayımlayacağını açıklıyor.
 
 Kamu kurumlarının talebi iki duruma ayrılıyor. Kamu acil durumunda gereken veriyi, mikro ve küçük işletmeler dışındaki veri sahipleri ücretsiz vermek zorunda. Acil durum dışındaki taleplerde Komisyona göre kamu kurumları yalnız kişisel olmayan veri isteyebiliyor; yasa metnine göre veri sahibi bu taleplerde adil bir karşılık alma hakkına sahip ve bu tür talepler mikro ve küçük işletmelere uygulanmıyor. Aynı veri, birden çok kamu kurumunca bir kereden fazla istenemiyor.
 
-## Bulut hizmetini değiştiren müşteri ne ödüyor?
+## Bulut Hizmetini Değiştiren Müşteri Ne Ödüyor?
 
 Bulut ve benzeri veri işleme hizmetlerinde sağlayıcı değiştirme de yasanın konusu. Değiştirme ücreti, olağan hizmet bedeli ve erken fesih cezası dışında, müşteriden başka bir sağlayıcıya ya da kendi altyapısına geçerken alınan ücret; veri çıkış (egress) ücreti de buna dahil.
 
@@ -69,13 +69,13 @@ Sürecin takvimi de yasada sınırlanmış: değiştirmeyi başlatmak için bild
 
 Yasanın sözleşmelere uygulanan dördüncü bölümünün de kendi takvimi var: bu bölüm 12 Eylül 2025'ten sonra yapılan sözleşmelere uygulanıyor. O tarihte ya da daha önce yapılmış sözleşmelere ise 12 Eylül 2027'den itibaren uygulanacak; sözleşmenin süresiz olması ya da 11 Ocak 2024'ten itibaren en az 10 yıl sürecek olması koşuluyla.
 
-## Neden bu sınırlar konmuş?
+## Neden Bu Sınırlar Konmuş?
 
 Komisyon, yasanın amacını kimin hangi veriyi hangi koşulla kullanabileceğini netleştirmek olarak tanımlıyor. Sınırların gerekçesini de kendisi veriyor. Komisyona göre rakip ürün yasağı, işletmelerin veri üreten ürünlere yatırım yapmaktan caymaması için konmuş. Veri sahiplerinin karşılık isteyebilmesi paylaşmayı özendirmek için öngörülmüş. Aynı verinin birden çok kamu kurumunca tekrar tekrar istenememesinin amacı da işletmelerin yükünü azaltmak.
 
 Komisyon, kendi açıklamasına göre, yasanın uygulamaya girişinden sonraki 3 yıl içinde bir etki değerlendirmesi yapacak; yasa metni bu değerlendirmenin raporu için 12 Eylül 2028 tarihini veriyor.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 Buradaki çerçeve, yasanın bağlı cihaz verisi, işletmeler arası paylaşım, kamu talepleri ve bulut değiştirme üzerine koyduğu kuralları ve bunların başlangıç tarihlerini gösteriyor. Kuralların uygulamada nasıl işlediğini, kaç şirketin veri paylaştığını ya da değiştirme ücretlerinin ne kadar düştüğünü göstermiyor; kullanılan resmî kaynaklar bunlara dair rakam vermiyor.
 

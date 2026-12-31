@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon unveils AI-powered office applications to challenge Microsoft Word and Excel"
+title: "Amazon Unveils AI-Powered Office Applications to Challenge Microsoft Word and Excel"
 description: "Amazon Web Services introduced Quick Docs, Quick Sheets, and Quick Slides, a set of AI-native applications designed to challenge Microsoft's dominance in workplace productivity tools."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

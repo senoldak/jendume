@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oura akıllı halka üreticisi Counsel Health uygulamasını satın aldı"
+title: "Oura Akıllı Halka Üreticisi Counsel Health Uygulamasını Satın Aldı"
 description: "Akıllı halka üreticisi Oura, yapay zekâ odaklı sağlık hizmeti sunan Counsel Health şirketini nakit olarak satın alma işlemini tamamladı."
 category: teknoloji
 date: 2026-12-11T21:50:52.612Z

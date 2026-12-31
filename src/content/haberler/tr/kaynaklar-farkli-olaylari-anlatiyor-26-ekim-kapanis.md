@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kaynaklar farklı olayları anlatıyor · 26 Ekim, kapanış"
+title: "Kaynaklar Farklı Olayları Anlatıyor · 26 Ekim, Kapanış"
 description: "Kaliforniya'daki tarihi alışveriş merkezi veri merkezine dönüştürülürken, Nace AI yapay zekâ ajanları için yeni arama katmanını tanıttı."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft introduces new security tools against autonomous AI agents"
+title: "Microsoft Introduces New Security Tools Against Autonomous AI Agents"
 description: "Microsoft has introduced new security tools, warning that autonomous AI agents used in corporate processes can pose unexpected risks."
 category: teknoloji
 date: 2026-10-20T11:50:55.506Z

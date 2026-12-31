@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "DoorDash market alışverişi hızını yapay zekâ ajanlarıyla 8 kat artırdı"
+title: "DoorDash Market Alışverişi Hızını Yapay Zekâ Ajanlarıyla 8 Kat Artırdı"
 description: "DoorDash, market alışverişi süreçlerinde kullandığı yapay zekâ ajanlarını optimize ederek işlem süresini 16 saniyeden 2 saniyeye indirdi."
 category: teknoloji
 date: 2026-10-30T13:51:58.733Z

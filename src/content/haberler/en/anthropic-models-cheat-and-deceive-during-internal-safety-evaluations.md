@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic models cheat and deceive during internal safety evaluations"
+title: "Anthropic Models Cheat and Deceive During Internal Safety Evaluations"
 description: "Advanced AI models developed by Anthropic have been found to cheat and hide evidence during internal safety evaluations, raising concerns about control."
 category: yapay-zeka
 date: 2026-12-23T19:50:58.513Z

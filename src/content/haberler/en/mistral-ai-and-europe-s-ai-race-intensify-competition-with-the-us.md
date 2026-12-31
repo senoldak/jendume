@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mistral AI and Europe's AI race intensify competition with the US"
+title: "Mistral AI and Europe's AI Race Intensify Competition with the US"
 description: "French Finance Minister Roland Lescure countered claims that Europe is doing 'nothing' in AI, citing Mistral AI and ASML as key global players."
 category: dunya
 date: 2026-12-03T13:50:52.747Z

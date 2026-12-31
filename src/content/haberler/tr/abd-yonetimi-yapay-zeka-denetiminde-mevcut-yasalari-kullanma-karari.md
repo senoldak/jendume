@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD yönetimi yapay zekâ denetiminde mevcut yasaları kullanma kararı aldı"
+title: "ABD Yönetimi Yapay Zekâ Denetiminde Mevcut Yasaları Kullanma Kararı Aldı"
 description: "Beyaz Saray, yapay zekâ şirketlerini yeni kurallar yerine mevcut yasalarla denetleyeceğini duyurdu."
 category: dunya
 date: 2026-12-23T13:50:58.790Z

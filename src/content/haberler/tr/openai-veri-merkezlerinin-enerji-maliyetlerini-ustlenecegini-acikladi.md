@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI veri merkezlerinin enerji maliyetlerini üstleneceğini açıkladı"
+title: "OpenAI Veri Merkezlerinin Enerji Maliyetlerini Üstleneceğini Açıkladı"
 description: "Şirket, veri merkezi projelerinde şeffaflığı artırmak ve yerel toplulukların enerji maliyetlerini korumak için yeni taahhütler yayımladı."
 category: ekonomi
 date: 2026-11-05T11:50:53.328Z

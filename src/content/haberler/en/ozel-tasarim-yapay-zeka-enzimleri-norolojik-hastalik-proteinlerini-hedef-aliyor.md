@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AI-designed enzymes target and cleave neurological disease proteins"
+title: "AI-Designed Enzymes Target and Cleave Neurological Disease Proteins"
 description: "Researchers have used AI-powered protein design tools to create customized enzymes capable of splitting specific proteins in half."
 category: bilim
 date: 2026-10-14T18:50:57.817Z

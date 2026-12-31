@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon alışveriş asistanı Alexa için mesajla sipariş özelliğini duyurdu"
+title: "Amazon Alışveriş Asistanı Alexa İçin Mesajla Sipariş Özelliğini Duyurdu"
 description: "Amazon, yapay zekâ tabanlı alışveriş asistanı Alexa for Shopping için kullanıcıların doğrudan mesaj yoluyla sohbet etmesini sağlayan yeni özelliği ABD'de kullanıma sunuyor."
 category: teknoloji
 date: 2026-11-06T17:50:53.223Z

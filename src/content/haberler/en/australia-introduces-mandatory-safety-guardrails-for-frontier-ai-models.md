@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Australia introduces mandatory safety guardrails for frontier AI models"
+title: "Australia Introduces Mandatory Safety Guardrails for Frontier AI Models"
 description: "The Australian government has announced six mandatory safety guardrails to regulate the most powerful AI models and mitigate potential risks."
 category: dunya
 date: 2026-11-11T17:50:49.675Z

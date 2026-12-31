@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European Union must accelerate artificial intelligence deployment in defense and health"
+title: "European Union Must Accelerate Artificial Intelligence Deployment in Defense and Health"
 description: "EU industrial AI envoy Jim Hagemann Snabe stated that Europe must ramp up technology deployment in key sectors to avoid falling further behind in the global race."
 category: dunya
 date: 2026-11-30T17:50:52.705Z

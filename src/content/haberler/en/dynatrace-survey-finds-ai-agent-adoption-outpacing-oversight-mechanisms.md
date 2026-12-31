@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dynatrace survey finds AI agent adoption outpacing oversight mechanisms"
+title: "Dynatrace Survey Finds AI Agent Adoption Outpacing Oversight Mechanisms"
 description: "While enterprise technology leaders increasingly rely on AI agents for IT operations, the tools to monitor and oversee agent decisions are lagging behind."
 category: teknoloji
 date: 2026-11-19T21:51:00.183Z

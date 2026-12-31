@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Giancarlo Giorgetti compares technology companies' debt strategies to 2008 financial crisis"
+title: "Giancarlo Giorgetti Compares Technology Companies' Debt Strategies to 2008 Financial Crisis"
 description: "Italian Economy Minister Giancarlo Giorgetti warned about the growing debt borrowing by US tech companies for artificial intelligence investments, citing the 2008 crisis."
 category: ekonomi
 date: 2026-12-09T05:50:51.455Z

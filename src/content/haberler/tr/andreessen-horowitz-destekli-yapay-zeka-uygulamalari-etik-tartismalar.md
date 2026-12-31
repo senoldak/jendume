@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Andreessen Horowitz destekli yapay zekâ uygulamaları etik tartışmalar yaratıyor"
+title: "Andreessen Horowitz Destekli Yapay Zekâ Uygulamaları Etik Tartışmalar Yaratıyor"
 description: "Bir araştırma raporu, teknoloji yatırımcısı Andreessen Horowitz'in rızasız cinsel içerik üretebilen uygulamaları desteklediğini ortaya koydu."
 category: perspektif
 date: 2026-12-25T17:50:58.351Z

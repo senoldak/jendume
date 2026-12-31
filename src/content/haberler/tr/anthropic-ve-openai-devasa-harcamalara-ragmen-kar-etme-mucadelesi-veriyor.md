@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic ve OpenAI devasa harcamalara rağmen kâr etme mücadelesi veriyor"
+title: "Anthropic ve OpenAI Devasa Harcamalara Rağmen Kâr Etme Mücadelesi Veriyor"
 description: "Önde gelen yapay zekâ laboratuvarları milyarlarca dolar gelir elde etse de devasa altyapı maliyetleri ve nakit yakma oranlarıyla karşı karşıya."
 category: ekonomi
 date: 2026-10-28T11:51:53.694Z

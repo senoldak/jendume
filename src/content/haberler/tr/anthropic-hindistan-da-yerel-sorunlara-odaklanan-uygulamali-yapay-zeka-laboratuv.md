@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic Hindistan'da yerel sorunlara odaklanan uygulamalı yapay zekâ laboratuvarı kuruyor"
+title: "Anthropic Hindistan'da Yerel Sorunlara Odaklanan Uygulamalı Yapay Zekâ Laboratuvarı Kuruyor"
 description: "Anthropic, Hindistan'da yerel mühendislerle kamu kurumlarını bir araya getirecek uygulamalı bir yapay zekâ laboratuvarı açmaya hazırlanıyor."
 category: yapay-zeka
 date: 2026-12-04T11:50:51.576Z

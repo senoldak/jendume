@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Familiar introduces a method for voice AI models to listen while speaking"
+title: "Familiar Introduces a Method for Voice AI Models to Listen While Speaking"
 description: "A new technique adapts existing text-based AI models to handle interruptions and corrections in real-time during voice conversations."
 category: yapay-zeka
 date: 2026-12-09T13:50:54.221Z

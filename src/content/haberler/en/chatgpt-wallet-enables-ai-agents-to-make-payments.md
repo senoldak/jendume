@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT Wallet enables AI agents to make payments"
+title: "ChatGPT Wallet Enables AI Agents to Make Payments"
 description: "OpenAI has launched ChatGPT Wallet in the US for Pro subscribers, allowing AI agents to shop and make payments on behalf of users."
 category: teknoloji
 date: 2026-11-14T05:50:53.133Z

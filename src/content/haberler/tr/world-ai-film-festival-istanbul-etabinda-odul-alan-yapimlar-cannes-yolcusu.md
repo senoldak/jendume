@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "World AI Film Festival İstanbul etabında ödül alan yapımlar Cannes yolcusu"
+title: "World AI Film Festival İstanbul Etabında Ödül Alan Yapımlar Cannes Yolcusu"
 description: "AI Yapım ev sahipliğinde düzenlenen WAiFF İstanbul'da ödül alan yedi yapım, Cannes'daki uluslararası yarışmaya katılmaya hak kazandı."
 category: yapay-zeka
 date: 2026-11-11T13:50:51.103Z

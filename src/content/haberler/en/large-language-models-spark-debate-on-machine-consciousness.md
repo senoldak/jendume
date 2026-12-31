@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Large language models spark debate on machine consciousness"
+title: "Large Language Models Spark Debate on Machine Consciousness"
 description: "Researchers are questioning whether AI models possess mind-like qualities or consciousness."
 category: perspektif
 date: 2026-11-25T09:51:01.441Z

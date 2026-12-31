@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google DeepMind unveils new advanced robotics and gene prediction AI models"
+title: "Google DeepMind Unveils New Advanced Robotics and Gene Prediction AI Models"
 description: "Google DeepMind has introduced Gemini Robotics 2.5 for enhanced physical robot dexterity and AlphaGenome 2 to accelerate disease research and drug development."
 category: teknoloji
 date: 2026-11-11T17:50:49.675Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude Code geliştiricisi Boris Cherny bütün kod değişimlerini okumuyor"
+title: "Claude Code Geliştiricisi Boris Cherny Bütün Kod Değişimlerini Okumuyor"
 description: "Anthropic'in kodlama aracı Claude Code'un yaratıcısı Boris Cherny, yapay zekâya daha büyük işler verilmesini ve ayrıntılı talimatların azaltılmasını söyledi."
 category: yapay-zeka
 date: 2026-12-27T21:50:54.519Z

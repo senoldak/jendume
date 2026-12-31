@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Riverlane secures $140 million to advance quantum error correction technology"
+title: "Riverlane Secures $140 Million to Advance Quantum Error Correction Technology"
 description: "Riverlane, a startup tackling the error-rate problem in quantum computing, has raised $140 million, pushing its valuation past $1.2 billion with backing from Nvidia and AMD."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

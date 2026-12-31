@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cato Networks yapay zekâ ajanları için yeni güvenlik aracı AgentSense'i tanıttı"
+title: "Cato Networks Yapay Zekâ Ajanları İçin Yeni Güvenlik Aracı AgentSense'i Tanıttı"
 description: "Cato Networks, yapay zekâ ajanlarının yetkileri dahilinde olsa bile zararlı işlemler yapmasını önleyen AgentSense çalışma zamanı özelliğini duyurdu."
 category: teknoloji
 date: 2026-11-26T03:50:52.591Z

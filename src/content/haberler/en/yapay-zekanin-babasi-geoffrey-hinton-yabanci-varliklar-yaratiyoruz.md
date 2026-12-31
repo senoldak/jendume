@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Geoffrey Hinton: ‘We’re creating alien beings’"
+title: "Geoffrey Hinton: ‘We’re Creating Alien Beings’"
 description: "Pioneering computer scientist Geoffrey Hinton warns that humanity has only a few years to adapt to the existential risks posed by advanced artificial intelligence."
 category: perspektif
 date: 2026-10-13T10:50:39.807Z

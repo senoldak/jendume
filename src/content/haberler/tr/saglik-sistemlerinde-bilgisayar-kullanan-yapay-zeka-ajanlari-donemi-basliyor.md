@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sağlık sistemlerinde bilgisayar kullanan yapay zekâ ajanları dönemi başlıyor"
+title: "Sağlık Sistemlerinde Bilgisayar Kullanan Yapay Zekâ Ajanları Dönemi Başlıyor"
 description: "Sağlık profesyonellerinin manuel olarak yürüttüğü karmaşık idari süreçler, yeni nesil yapay zekâ ajanlarıyla otomatikleştiriliyor."
 category: yapay-zeka
 date: 2026-11-16T19:13:24.746Z

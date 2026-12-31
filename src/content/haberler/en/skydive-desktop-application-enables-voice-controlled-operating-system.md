@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Skydive desktop application enables voice-controlled operating system navigation"
+title: "Skydive Desktop Application Enables Voice-Controlled Operating System Navigation"
 description: "OpenAI has launched Skydive, a new desktop application that allows users to control their operating systems using voice commands."
 category: yapay-zeka
 date: 2026-12-15T17:51:02.539Z

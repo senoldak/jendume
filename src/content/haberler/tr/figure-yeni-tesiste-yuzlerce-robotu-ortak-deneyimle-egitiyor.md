@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Figure yeni tesiste yüzlerce robotu ortak deneyimle eğitiyor"
+title: "Figure Yeni Tesiste Yüzlerce Robotu Ortak Deneyimle Eğitiyor"
 description: "Figure, F.03 insansı robotların mutfak işlerini öğrenerek deneyim paylaştığı The Loop araştırma merkezini duyurdu."
 category: teknoloji
 date: 2026-12-26T13:51:00.471Z

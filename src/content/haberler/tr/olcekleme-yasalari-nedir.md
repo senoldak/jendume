@@ -5,7 +5,7 @@ lang: tr
 esId: "scaling-laws-how-model-size-data-and-compute-shape-loss"
 kjede: {"runder":{"grafik":1,"redaksiyon":2},"kontrollert":169,"hentet":0}
 uretim: yazi-isleri
-title: "Ölçekleme yasaları nedir: dil modelinde büyüklük, veri ve kayıp"
+title: "Ölçekleme Yasaları Nedir: Dil Modelinde Büyüklük, Veri ve Kayıp"
 description: "Mart 2022 tarihli makalenin aktarımına göre Ocak 2020 tarihli makale, hesaplama 10 kat artınca modeli 5,5 kat, veriyi 1,8 kat büyütmeyi öneriyordu; Mart 2022 tarihli makale ise ikisinin eşit büyümesi gerektiğini bildirdi. Nisan 2024 tarihli yeniden üretim denemesi, ikinci makalenin bir yöntemindeki tahminleri sorguladı."
 category: yapay-zeka
 why_matters: "Ölçekleme yasaları, sınırlı bir hesaplama bütçesinin model büyüklüğü ile eğitim verisi arasında nasıl bölüneceği sorusuna sayısal cevap verir. Aynı soruya iki makale farklı oranlar buldu ve bu fark, daha küçük ama çok daha fazla veriyle eğitilen bir modelle sınandı."
@@ -22,7 +22,7 @@ Asıl soru, sınırlı bir bütçenin nasıl bölüneceği. Mart 2022 tarihli bi
 
 Üç makale de arXiv'de ön baskı olarak, yani hakem değerlendirmesinden geçmeden paylaşılan makale sürümü olarak yayımlandı. Aşağıda aktarılan bulgular yazarlarına aittir.
 
-## Ölçekleme yasası neyi ölçüyor?
+## Ölçekleme Yasası Neyi Ölçüyor?
 
 Ocak 2020 tarihli makalenin yazarlarına göre kayıp; model büyüklüğü, veri kümesinin büyüklüğü ve eğitimde harcanan hesaplamayla kuvvet yasası biçiminde ölçekleniyor ve bazı eğilimler yedi büyüklük mertebesinden fazlasına yayılıyor. Kuvvet yasasında bir girdi her seferinde aynı oranda büyüdüğünde kayıp da her seferinde sabit bir oranda küçülür; bu oranı bir üs belirler.
 
@@ -30,7 +30,7 @@ Makalede parametre sayısının üssü 0,076; parametre sayısı iki katına ç�
 
 Burada model büyüklüğü, gömme katmanı dışındaki parametrelerin sayısıdır. Yazarlar 768 ile 1,5 milyar parametre arasındaki modelleri, farklı büyüklükteki veri kümeleriyle sınadı.
 
-## İlk makale: bütçe büyüyünce önce model
+## İlk Makale: Bütçe Büyüyünce Önce Model
 
 İlk makalenin önerisi, büyük modellerin örnek başına daha verimli öğrendiği bulgusuna dayanıyor. Yazarlara göre hesaplama açısından en verimli eğitim, çok büyük modelleri görece az veriyle eğitip eğitimi model yakınsamadan çok önce durdurmaktır.
 
@@ -39,7 +39,7 @@ Bu makalede en iyi model büyüklüğü hesaplamanın 0,73 üssüyle büyüyor, 
 ![Nokta grafik: İkinci makalede veri üssü model üssünü geçti: Veri üssü: İlk makale: 0,27, Eş hesaplama: 0,51; Model üssü: İlk makale: 0,73, Eş hesaplama: 0,49.](/grafik/olcekleme-yasalari-nedir/graf-1.svg)
 *Hesaplama bütçesi büyüdükçe en uygun model büyüklüğünün ve token sayısının büyüme üssü. Kaynak: arXiv (Training Compute-Optimal Large Language Models, 2203.15556v1).*
 
-## İkinci makale: model ve veri birlikte büyümeli
+## İkinci Makale: Model ve Veri Birlikte Büyümeli
 
 İkinci makale aynı soruyu doğrudan soruyor: belirli bir hesaplama bütçesinde en uygun model büyüklüğü ve token sayısı ne olmalı? Token, modelin işlediği metin parçasıdır. Yazarlar bu soru için 70 milyon ile 16 milyarı aşan parametre arasında 400'den fazla dil modelini farklı miktarlarda veriyle eğitti. Sonucu üç ayrı yöntemle hesapladılar ve üçü de birbirine yakın çıktı:
 
@@ -56,7 +56,7 @@ Yazarlara göre hesaplama açısından en uygun eğitimde model büyüklüğü i
 
 Makaledeki bir tablo bu kuralı, 1 trilyon parametreli bir model de içinde olmak üzere farklı model büyüklükleri için hesaplıyor. Yazarlara göre eldeki bütçe Gopher'ı eğitmek için harcanan hesaplamanın 250 katından fazla olmadıkça 1 trilyon parametreli bir modelin en uygun model olması olası değil.
 
-## Gopher ve Chinchilla: kural bir modelle sınanıyor
+## Gopher ve Chinchilla: Kural Bir Modelle Sınanıyor
 
 Makale kuralı bir modelle de sınıyor. Yazarlara göre Gopher'ı eğitmek için kullanılan bütçede en uygun model 4 kat küçük olmalı ve 4 kat fazla tokenle eğitilmeliydi; bu bütçe için en uygun büyüklüğün 40 milyar ile 70 milyar parametre arasında olduğunu bildiriyorlar. Gopher 280 milyar parametreye sahipken makalede eğitilen Chinchilla 70 milyar parametreli.
 
@@ -65,11 +65,11 @@ Makale kuralı bir modelle de sınıyor. Yazarlara göre Gopher'ı eğitmek içi
 
 Fark ölçüt kümesinde de görülüyor. Ölçüt kümesi (benchmark), modellerin aynı sorular üzerinde karşılaştırıldığı sınav setidir; sitede [yapay zekâ halüsinasyonunun nasıl ölçüldüğü](/tr/haber/yapay-zeka-halusinasyonu-nedir-nasil-olculur/) de ayrıca anlatıldı. MMLU'da Gopher'ın ortalama doğruluğu %60,0, Chinchilla'nınki %67,6; aradaki fark 7,6 puan.
 
-## Neden modeller az veriyle eğitilmişti?
+## Neden Modeller Az Veriyle Eğitilmişti?
 
 İkinci makalenin yazarlarına göre dönemin büyük dil modelleri belirgin biçimde az eğitilmişti. Yazarlar bunu, eğitim verisi sabit tutulurken dil modellerini büyütmeye odaklanılmasına bağlıyor.
 
-## Nisan 2024: tahminlerden birine itiraz
+## Nisan 2024: Tahminlerden Birine İtiraz
 
 Nisan 2024'te yayımlanan ön baskı, ikinci makalenin üçüncü yöntemini, yani kaybın parametrik modelini yeniden kurmayı deniyor. Yazarlar makalenin bir şeklinden veri noktalarını çıkarıp modeli bu verilere yeniden uydurdu. Bildirdiklerine göre raporlanan tahminler ilk iki yöntemle tutarsız, çıkarılan veriye uymuyor ve güven aralıkları akla yatkın olmayacak kadar dar.
 
@@ -92,7 +92,7 @@ Güven aralıklarında da ayrılık büyük. İkinci makale model büyüme üss�
 
 Ayrılık, parametre başına düşen token sayısı gibi pratik bir oranda da görünüyor. Nisan 2024 ön baskısının yazarlarına göre ikinci makalenin yayımlanan katsayılarından türetilen kural, Chinchilla'nın eğitiminde fiilen kullanılan orandan farklı bir oran öneriyor; kendi oturttukları model ise Chinchilla'nın eğitimindekiyle uyumlu bir en uygun değer gösteriyor.
 
-## Neyi gösteriyor, neyi göstermiyor?
+## Neyi Gösteriyor, Neyi Göstermiyor?
 
 Ölçekleme kuralları, kaybın model büyüklüğü, veri ve hesaplamayla nasıl değiştiğini anlatıyor. Modellerin belirli işlerdeki başarımından burada yalnız MMLU sonucu aktarıldı ve bu sonuç, tek bir ölçüt kümesindeki tek bir karşılaştırmadır.
 

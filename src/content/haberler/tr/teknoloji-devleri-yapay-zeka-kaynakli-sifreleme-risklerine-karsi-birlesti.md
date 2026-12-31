@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Teknoloji devleri yapay zekâ kaynaklı şifreleme risklerine karşı birleşti"
+title: "Teknoloji Devleri Yapay Zekâ Kaynaklı Şifreleme Risklerine Karşı Birleşti"
 description: "OpenAI, Google ve Apple gibi teknoloji devleri, yapay zekânın şifreleme sistemleri üzerindeki olası tehditlerine karşı yeni güvenlik standartlarına geçişi hızlandırıyor."
 category: dunya
 date: 2026-12-04T09:50:53.730Z

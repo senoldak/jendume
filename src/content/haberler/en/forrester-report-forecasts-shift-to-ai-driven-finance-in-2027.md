@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Forrester report forecasts shift to AI-driven finance in 2027"
+title: "Forrester Report Forecasts Shift to AI-Driven Finance in 2027"
 description: "A new Forrester Research report predicts that financial services will transition from digital banking to intelligent finance driven by AI agents."
 category: ekonomi
 date: 2026-11-04T21:50:51.597Z

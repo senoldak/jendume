@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Açık kaynaklı yeni model yazılım geliştirme ve otonom görevlerde iddiasını artırıyor"
+title: "Açık Kaynaklı Yeni Model Yazılım Geliştirme ve Otonom Görevlerde İddiasını Artırıyor"
 description: "Meta, 816 milyar parametreli Muse Spark Open modelini açık kaynak olarak erişime açtı. Yazılım kodlama ve uzun süreli otonom görevler için tasarlanan model, milyondan fazla token bağlam penceresi sunuyor."
 category: teknoloji
 date: 2026-10-15T22:50:58.489Z

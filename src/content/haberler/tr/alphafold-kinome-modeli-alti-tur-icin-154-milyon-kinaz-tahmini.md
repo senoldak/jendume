@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AlphaFold Kinome modeli altı tür için 154 milyon kinaz tahmini yayınladı"
+title: "AlphaFold Kinome Modeli Altı Tür İçin 154 Milyon Kinaz Tahmini Yayınladı"
 description: "Google DeepMind, AlphaFold 3 altyapısını kullanarak geliştirdiği AlphaFold Kinome modelini tanıttı ve altı tür için 154 milyondan fazla kinaz tahmini paylaştı."
 category: bilim
 date: 2026-12-13T11:50:51.701Z

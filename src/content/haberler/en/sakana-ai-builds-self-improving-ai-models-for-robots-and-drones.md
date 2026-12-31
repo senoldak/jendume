@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sakana AI builds self-improving AI models for robots and drones"
+title: "Sakana AI Builds Self-Improving AI Models for Robots and Drones"
 description: "Japan's state research agency NEDO has chosen Tokyo startup Sakana AI to develop self-improving artificial intelligence for physical machines."
 category: teknoloji
 date: 2026-12-25T19:50:56.128Z

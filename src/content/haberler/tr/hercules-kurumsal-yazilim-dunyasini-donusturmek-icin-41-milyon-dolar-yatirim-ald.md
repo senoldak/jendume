@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hercules kurumsal yazılım dünyasını dönüştürmek için 41 milyon dolar yatırım aldı"
+title: "Hercules Kurumsal Yazılım Dünyasını Dönüştürmek İçin 41 Milyon Dolar Yatırım Aldı"
 description: "Amazon'a sattığı Fig girişimiyle tanınan Brendan Falk'un yeni girişimi Hercules, yapay zekâ destekli yazılım geliştirme platformunu büyütmek için 41 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-12-09T17:50:57.287Z

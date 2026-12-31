@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Niantic Spatial unveils Vega to map the physical world with precision"
+title: "Niantic Spatial Unveils Vega to Map the Physical World with Precision"
 description: "Niantic Spatial, a spinout from the creators of Pokémon Go, has introduced Vega, a model designed to map the physical world with high accuracy."
 category: teknoloji
 date: 2026-12-08T17:50:53.505Z

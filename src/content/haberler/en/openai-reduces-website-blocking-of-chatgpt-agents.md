@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI reduces website blocking of ChatGPT agents"
+title: "OpenAI Reduces Website Blocking of ChatGPT Agents"
 description: "OpenAI reports a significant reduction in the blocking of its ChatGPT agents across major websites, facilitating smoother autonomous tasks."
 category: yapay-zeka
 date: 2026-12-16T17:50:57.300Z

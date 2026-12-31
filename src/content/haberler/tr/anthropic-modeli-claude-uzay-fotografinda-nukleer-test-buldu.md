@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic modeli Claude uzay fotoğrafında nükleer test buldu"
+title: "Anthropic Modeli Claude Uzay Fotoğrafında Nükleer Test Buldu"
 description: "Araştırmacılar, Apollo 8 tarafından 1968 yılında çekilen dünyadan görünüm fotoğrafında Çin nükleer testinin izine rastladı."
 category: bilim
 date: 2026-12-25T19:50:56.128Z

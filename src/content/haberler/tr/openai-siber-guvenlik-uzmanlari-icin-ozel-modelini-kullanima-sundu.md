@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, siber güvenlik uzmanları için özel modelini kullanıma sundu"
+title: "OpenAI, Siber Güvenlik Uzmanları İçin Özel Modelini Kullanıma Sundu"
 description: "OpenAI, siber güvenlik profesyonellerinin savunma kapasitesini artırmak amacıyla geliştirdiği GPT-6.2 Cyber modelini Daybreak Red programı kapsamında erişime açtı."
 category: yapay-zeka
 date: 2026-12-21T21:50:54.616Z

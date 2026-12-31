@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Genesis AI secures 500 million dollars to scale Eno robot production"
+title: "Genesis AI Secures 500 Million Dollars to Scale Eno Robot Production"
 description: "Genesis AI has raised 500 million dollars in a Series A funding round to scale production and deployment of its general-purpose robot, Eno."
 category: ekonomi
 date: 2026-11-18T07:51:00.288Z

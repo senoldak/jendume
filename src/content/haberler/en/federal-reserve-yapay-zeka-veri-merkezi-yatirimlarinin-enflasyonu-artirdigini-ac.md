@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Federal Reserve warns that AI data center expansion is driving inflation"
+title: "Federal Reserve Warns That AI Data Center Expansion Is Driving Inflation"
 description: "Massive investments in artificial intelligence data centers are contributing to rising prices and inflationary pressures across the economy."
 category: ekonomi
 date: 2026-10-17T07:50:57.459Z

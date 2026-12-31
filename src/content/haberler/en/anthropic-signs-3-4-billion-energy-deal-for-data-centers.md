@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic signs $3.4 billion energy deal for data centers"
+title: "Anthropic Signs $3.4 Billion Energy Deal for Data Centers"
 description: "Anthropic has signed a massive energy deal with Texas-based OnePWR Solutions to power its AI data centers."
 category: ekonomi
 date: 2026-11-09T21:50:51.242Z

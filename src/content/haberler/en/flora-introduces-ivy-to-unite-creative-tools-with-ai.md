@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Flora introduces Ivy to unite creative tools with AI"
+title: "Flora Introduces Ivy to Unite Creative Tools with AI"
 description: "New York-based startup Flora has launched Ivy, an AI agent that allows designers to manage creative tools like Photoshop and Figma from a single interface."
 category: yapay-zeka
 date: 2026-12-10T17:50:54.840Z

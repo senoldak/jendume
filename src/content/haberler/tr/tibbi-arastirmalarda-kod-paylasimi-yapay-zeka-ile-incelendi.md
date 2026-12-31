@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tıbbi araştırmalarda kod paylaşımı yapay zekâ ile incelendi"
+title: "Tıbbi Araştırmalarda Kod Paylaşımı Yapay Zekâ ile İncelendi"
 description: "MIT ve Dana-Farber araştırmacıları, tıp dünyasındaki klinik tahmin modellerinin şeffaflığını artırmak için yapay zekâdan yararlandı. Yaklaşık 4 bin makaleyi inceleyen ekip, kod paylaşımının yetersiz olduğunu ortaya koydu."
 category: bilim
 date: 2026-11-20T03:50:53.631Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arzı öncesinde teknoloji devlerinin kazancı netleşiyor"
+title: "Anthropic Halka Arzı Öncesinde Teknoloji Devlerinin Kazancı Netleşiyor"
 description: "Anthropic'in halka arz süreci, şirketin 965 milyar dolarlık değerlemesini ve Amazon ile Google gibi teknoloji devlerinin bu süreçten elde edeceği devasa finansal getirileri gözler önüne seriyor."
 category: ekonomi
 date: 2026-10-28T03:52:26.757Z

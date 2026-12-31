@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dazzle AI and Duckbill integrate human workers for complex tasks"
+title: "Dazzle AI and Duckbill Integrate Human Workers for Complex Tasks"
 description: "Advanced artificial intelligence agents excel at web browsing, but they still require human contractors to handle phone calls and complex real-world tasks."
 category: yapay-zeka
 date: 2026-10-31T13:52:04.963Z

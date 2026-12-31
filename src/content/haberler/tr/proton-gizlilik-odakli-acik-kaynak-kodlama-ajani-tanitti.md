@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Proton gizlilik odaklı açık kaynak kodlama ajanı tanıttı"
+title: "Proton Gizlilik Odaklı Açık Kaynak Kodlama Ajanı Tanıttı"
 description: "Proton, yazılım geliştiriciler için gizliliği ön planda tutan açık kaynaklı yeni kodlama ajanı Lumo Code modelini duyurdu."
 category: teknoloji
 date: 2026-12-10T11:51:06.838Z

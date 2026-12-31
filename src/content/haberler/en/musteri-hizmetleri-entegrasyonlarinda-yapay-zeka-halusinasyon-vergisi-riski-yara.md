@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Customer service implementations bring hallucination tax risks for enterprises"
+title: "Customer Service Implementations Bring Hallucination Tax Risks for Enterprises"
 description: "AI-powered customer service tools presenting incorrect information create hidden operational costs and unexpected losses for institutions."
 category: perspektif
 date: 2026-10-19T13:50:58.281Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Ambience Healthcare adds new care tools to hospital AI software"
+title: "Ambience Healthcare Adds New Care Tools to Hospital AI Software"
 description: "Ambience Healthcare has introduced two new features to its hospital AI suite to help care teams prioritize tasks and streamline patient discharges."
 category: teknoloji
 date: 2026-11-18T05:50:49.522Z

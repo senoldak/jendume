@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "HumanLean sistemi yapay zekânın matematiksel kanıtlarını okunabilir kılıyor"
+title: "HumanLean Sistemi Yapay Zekânın Matematiksel Kanıtlarını Okunabilir Kılıyor"
 description: "Yapay zekâ modellerinin ürettiği matematiksel kanıtlar ile akademik makaleler arasındaki tutarsızlıklar, yeni bir sistemle çözülmeye çalışılıyor."
 category: bilim
 date: 2026-12-04T11:50:51.576Z

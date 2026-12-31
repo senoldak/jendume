@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft diagnostic AI system MAI-DxO outperforms physicians in study"
+title: "Microsoft Diagnostic AI System MAI-DxO Outperforms Physicians in Study"
 description: "Microsoft's new diagnostic AI tool, MAI-DxO, achieved higher accuracy rates than generalist physicians in complex medical cases."
 category: bilim
 date: 2026-10-22T19:51:05.575Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft, Salesforce, and Datadog expand control planes to manage autonomous AI agents"
+title: "Microsoft, Salesforce, and Datadog Expand Control Planes to Manage Autonomous AI Agents"
 description: "Tech companies are developing control planes to govern dynamic data access and execution rights for thousands of AI agents in real time."
 category: teknoloji
 date: 2026-12-08T11:50:56.032Z

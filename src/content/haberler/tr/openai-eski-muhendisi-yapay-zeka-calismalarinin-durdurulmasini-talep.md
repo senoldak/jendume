@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI eski mühendisi yapay zekâ çalışmalarının durdurulmasını talep etti"
+title: "OpenAI Eski Mühendisi Yapay Zekâ Çalışmalarının Durdurulmasını Talep Etti"
 description: "OpenAI'dan ayrılan Jasmine Wang, yapay zekâ geliştirme süreçlerinin yıllarca durdurulması gerektiğini savunan bir mektup yayımladı."
 category: perspektif
 date: 2026-12-22T15:51:06.328Z

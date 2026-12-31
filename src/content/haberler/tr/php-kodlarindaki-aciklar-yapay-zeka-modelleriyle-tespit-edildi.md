@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PHP kodlarındaki açıklar yapay zekâ modelleriyle tespit edildi"
+title: "PHP Kodlarındaki Açıklar Yapay Zekâ Modelleriyle Tespit Edildi"
 description: "Yapay zekâ modelleri siber güvenlik alanında hem savunmayı güçlendiriyor hem de kötü niyetli aktörlere yeni açıklar sunuyor."
 category: teknoloji
 date: 2026-10-27T03:50:58.522Z

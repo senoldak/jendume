@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "David Fincher'ın yeni filmi yapay zekâ kullanımıyla eleştirilerin odağında"
+title: "David Fincher'ın Yeni Filmi Yapay Zekâ Kullanımıyla Eleştirilerin Odağında"
 description: "Ünlü yönetmen David Fincher'ın son filmi, yapay zekâ ile üretilen görsellerdeki belirgin hatalar ve teknik kusurlar nedeniyle izleyicilerden tepki topluyor."
 category: perspektif
 date: 2026-11-22T15:50:51.019Z

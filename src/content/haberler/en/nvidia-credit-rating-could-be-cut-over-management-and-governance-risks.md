@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nvidia credit rating could be cut over management and governance risks"
+title: "Nvidia Credit Rating Could Be Cut over Management and Governance Risks"
 description: "S&P Global Ratings placed Nvidia on CreditWatch with negative implications following leadership changes and governance concerns surrounding CEO Jensen Huang."
 category: ekonomi
 date: 2026-11-26T03:50:52.591Z

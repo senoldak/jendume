@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD seçim sonuçları yapay zekâ altyapı yatırımlarını frenliyor"
+title: "ABD Seçim Sonuçları Yapay Zekâ Altyapı Yatırımlarını Frenliyor"
 description: "ABD'deki ara seçimler, veri merkezlerinin kontrolsüz büyümesine karşı çıkan seçmen tepkisiyle yapay zekâ sektöründe yeni bir dönemi işaret ediyor."
 category: dunya
 date: 2026-11-08T13:50:49.374Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude sesli komutlarla görevleri yerine getirmeye başladı"
+title: "Claude Sesli Komutlarla Görevleri Yerine Getirmeye Başladı"
 description: "Anthropic, Claude asistanına sesli komutlarla belge hazırlama, sunum yapma ve e-posta yazma gibi görevleri yönetme yeteneği kazandırdı."
 category: yapay-zeka
 date: 2026-12-17T19:50:50.458Z

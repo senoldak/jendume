@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çinli teknoloji devleri ABD kısıtlamaları sonrası yerli çip üreticilerine yöneliyor"
+title: "Çinli Teknoloji Devleri ABD Kısıtlamaları Sonrası Yerli Çip Üreticilerine Yöneliyor"
 description: "ABD'nin yeni kısıtlamaları nedeniyle Nvidia donanımları ve yurt dışı veri merkezlerine erişimi zorlaşan Çinli şirketler, bütçelerini yerli donanımlara aktarıyor."
 category: ekonomi
 date: 2026-12-04T13:51:00.051Z

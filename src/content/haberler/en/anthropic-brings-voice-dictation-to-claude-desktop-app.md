@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic brings voice dictation to Claude desktop app"
+title: "Anthropic Brings Voice Dictation to Claude Desktop App"
 description: "Anthropic has launched the quick write voice dictation feature in beta for the Claude desktop application."
 category: yapay-zeka
 date: 2026-12-18T05:50:57.039Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Coyotec grows its audience significantly with artificial intelligence radio host"
+title: "Coyotec Grows Its Audience Significantly with Artificial Intelligence Radio Host"
 description: "Los Angeles-based broadcasting station has successfully integrated AI radio cohost Coyotec, driving significant listenership growth among younger demographics."
 category: yapay-zeka
 date: 2026-10-26T09:51:01.440Z

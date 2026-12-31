@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal yapay zekâ sistemlerinde \"hiçbir şey yapmama\" stratejisi verimliliği artırıyor"
+title: "Kurumsal Yapay Zekâ Sistemlerinde \"Hiçbir Şey Yapmama\" Stratejisi Verimliliği Artırıyor"
 description: "Yapay zekâ araçlarının her sürece müdahale etmesi her zaman en iyi sonucu vermiyor; bazen en stratejik karar, sistemin geri çekilmesidir."
 category: perspektif
 date: 2026-11-18T09:50:52.538Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bland, telefon görüşmeleri için geliştirdiği Tofu-1 modelini duyurdu"
+title: "Bland, Telefon Görüşmeleri İçin Geliştirdiği Tofu-1 Modelini Duyurdu"
 description: "San Francisco merkezli ses teknolojileri şirketi Bland, telefon görüşmelerinde doğrudan ses işleme yeteneğine sahip Tofu-1 modelini araştırma önizlemesi olarak tanıttı."
 category: yapay-zeka
 date: 2026-11-15T11:50:52.681Z

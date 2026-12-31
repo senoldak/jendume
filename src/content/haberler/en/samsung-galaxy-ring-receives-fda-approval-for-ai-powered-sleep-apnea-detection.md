@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Samsung Galaxy Ring receives FDA approval for AI-powered sleep apnea detection"
+title: "Samsung Galaxy Ring Receives FDA Approval for AI-Powered Sleep Apnea Detection"
 description: "Samsung's smart ring and watch will now use artificial intelligence to track breathing disruptions during sleep, alerting users to potential sleep apnea risks."
 category: teknoloji
 date: 2026-11-03T15:50:53.072Z

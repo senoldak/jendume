@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, yapay zekâ odaklı yeni çalışma düzenine geçişte gönüllü ayrılık programı sunuyor"
+title: "Microsoft, Yapay Zekâ Odaklı Yeni Çalışma Düzenine Geçişte Gönüllü Ayrılık Programı Sunuyor"
 description: "Microsoft CEO'su Satya Nadella, 60 bin çalışana sunulan gönüllü ayrılık teklifinin, şirketin yapay zekâ merkezli yeni çalışma düzenine geçiş stratejisinin bir parçası olduğunu açıkladı."
 category: ekonomi
 date: 2026-11-19T13:50:53.683Z

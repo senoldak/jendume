@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ özelliklerini reddeden okullarda arama motoru erişimini kapatacak"
+title: "Google Yapay Zekâ Özelliklerini Reddeden Okullarda Arama Motoru Erişimini Kapatacak"
 description: "Google, yapay zekâ araçlarını yasaklayan okullardaki öğrenci hesapları için arama motoru erişimini tamamen kapatacağını açıkladı."
 category: yapay-zeka
 date: 2026-11-03T17:51:01.548Z

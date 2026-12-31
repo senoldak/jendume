@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft, kodlama ve iş süreçleri için yeni modellerini tanıttı"
+title: "Microsoft, Kodlama ve İş Süreçleri İçin Yeni Modellerini Tanıttı"
 description: "Microsoft, Ignite 2026 etkinliğinde tanıttığı yeni modelleriyle hem maliyetleri düşürmeyi hem de dışa bağımlılığı azaltmayı hedefliyor."
 category: teknoloji
 date: 2026-11-18T03:50:52.651Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google faces order to halt Belgium datacentre construction over permits"
+title: "Google Faces Order to Halt Belgium Datacentre Construction over Permits"
 description: "Belgian authorities have ordered Google to halt construction on a large datacentre due to unapproved planning changes."
 category: teknoloji
 date: 2026-11-27T17:50:53.335Z

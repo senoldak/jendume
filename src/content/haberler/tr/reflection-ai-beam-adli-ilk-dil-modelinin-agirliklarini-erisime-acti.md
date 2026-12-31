@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Reflection AI, Beam adlı ilk dil modelinin ağırlıklarını erişime açtı"
+title: "Reflection AI, Beam Adlı İlk Dil Modelinin Ağırlıklarını Erişime Açtı"
 description: "Girişim şirketi Reflection AI, 501 milyar parametreli açık ağırlıklı yeni modeli Beam'i Hugging Face üzerinden paylaştı."
 category: yapay-zeka
 date: 2026-10-16T23:20:56.430Z

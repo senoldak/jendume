@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Romania urges European Union to accelerate adoption of quantum-safe encryption"
+title: "Romania Urges European Union to Accelerate Adoption of Quantum-Safe Encryption"
 description: "Romania's Minister for Digitalisation and AI warns that Europe must speed up its transition to quantum-resistant encryption to counter future computing threats."
 category: dunya
 date: 2026-12-04T11:50:51.576Z

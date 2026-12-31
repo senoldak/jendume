@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Waymo otonom araçları Kaliforniya otoyollarından men edildi"
+title: "Waymo Otonom Araçları Kaliforniya Otoyollarından Men Edildi"
 description: "Kaliforniya Motorlu Taşıtlar Departmanı, Waymo otonom araçlarının eyalet genelindeki otoyollarda sürüş yapmasını yasakladı."
 category: teknoloji
 date: 2026-11-20T05:50:51.530Z

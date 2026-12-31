@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US voters overwhelmingly reject new data center developments in midterm elections"
+title: "US Voters Overwhelmingly Reject New Data Center Developments in Midterm Elections"
 description: "Voters in the 2026 US midterm elections supported nearly all of the 41 ballot measures aimed at restricting or regulating data center expansion."
 category: dunya
 date: 2026-11-05T19:50:51.809Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Phaze raises seed funding to give AI agents remote desktop access"
+title: "Phaze Raises Seed Funding to Give AI Agents Remote Desktop Access"
 description: "Founded by the team behind Parsec, Phaze has secured a seed round led by a16z to provide powerful remote computers for employees and AI agents."
 category: teknoloji
 date: 2026-11-04T19:50:54.161Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Instinct launches direct hotel booking feature with Booking.com and Expedia"
+title: "Instinct Launches Direct Hotel Booking Feature with Booking.com and Expedia"
 description: "Instinct has partnered with Booking.com and Expedia to enable direct hotel bookings for US users, transforming its AI agent into a transactional assistant."
 category: yapay-zeka
 date: 2026-12-14T19:50:54.959Z

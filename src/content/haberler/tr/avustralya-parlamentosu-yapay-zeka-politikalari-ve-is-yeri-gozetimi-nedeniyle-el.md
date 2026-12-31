@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya Parlamentosu yapay zekâ politikaları ve iş yeri gözetimi nedeniyle eleştiriliyor"
+title: "Avustralya Parlamentosu Yapay Zekâ Politikaları ve İş Yeri Gözetimi Nedeniyle Eleştiriliyor"
 description: "Avustralya'da büyük siyasi partiler yapay zekâ alanında uzlaşmaya çalışırken toplumun desteği düşüyor ve iş yerlerindeki yapay zekâ temelli gözetim faaliyetleri endişe yaratıyor."
 category: perspektif
 date: 2026-10-20T19:50:57.434Z

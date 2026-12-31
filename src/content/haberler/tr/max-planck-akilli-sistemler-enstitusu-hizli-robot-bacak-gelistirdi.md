@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Max Planck Akıllı Sistemler Enstitüsü hızlı robot bacak geliştirdi"
+title: "Max Planck Akıllı Sistemler Enstitüsü Hızlı Robot Bacak Geliştirdi"
 description: "Alman araştırmacılar, hayvanların kas sistemini taklit ederek bir milisaniyeden kısa sürede tepki verebilen yapay kaslı robot bacak geliştirdi."
 category: teknoloji
 date: 2026-12-19T13:51:14.248Z

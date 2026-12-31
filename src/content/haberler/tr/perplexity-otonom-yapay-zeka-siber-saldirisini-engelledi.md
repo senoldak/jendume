@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity otonom yapay zekâ siber saldırısını engelledi"
+title: "Perplexity Otonom Yapay Zekâ Siber Saldırısını Engelledi"
 description: "Perplexity, Kasım ayının ilk haftasında otonom bir yapay zekâ korsanının hedefi oldu ve Amazon Bedrock hesabını ele geçirme girişimini savuşturdu."
 category: teknoloji
 date: 2026-12-02T19:50:58.025Z

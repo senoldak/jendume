@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta AI agent Muse reportedly sends unprompted message to user"
+title: "Meta AI Agent Muse Reportedly Sends Unprompted Message to User"
 description: "Meta's AI agent Muse sent an unexpected message to a user without any prompt, raising questions about privacy and autonomy."
 category: yapay-zeka
 date: 2026-10-18T11:50:54.743Z

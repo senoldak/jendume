@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Adrian Flux ev tipi insansı robotlar için özel sigorta poliçesi hazırladı"
+title: "Adrian Flux Ev Tipi İnsansı Robotlar İçin Özel Sigorta Poliçesi Hazırladı"
 description: "İngiltere merkezli sigorta şirketi Adrian Flux, ev tipi insansı robotlar için ülkenin ilk özel sigorta poliçesini geliştirdi."
 category: teknoloji
 date: 2026-10-30T11:51:34.759Z

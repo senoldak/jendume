@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI releases GPT-6.1 Terra with lower prices and computer control"
+title: "OpenAI Releases GPT-6.1 Terra with Lower Prices and Computer Control"
 description: "OpenAI has launched GPT-6.1 Terra, a faster and cheaper AI model designed for routine computer work and office tasks with halved API prices."
 category: yapay-zeka
 date: 2026-10-26T21:50:59.976Z

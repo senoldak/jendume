@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "United Airlines restricts AI agents from booking flights"
+title: "United Airlines Restricts AI Agents from Booking Flights"
 description: "The airline is changing ticketing policies to block AI agents from booking flights due to security risks and regulatory compliance."
 category: teknoloji
 date: 2026-11-11T21:50:56.696Z

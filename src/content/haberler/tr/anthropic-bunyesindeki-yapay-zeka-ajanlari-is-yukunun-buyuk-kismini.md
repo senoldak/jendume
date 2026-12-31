@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic bünyesindeki yapay zekâ ajanları iş yükünün büyük kısmını üstleniyor"
+title: "Anthropic Bünyesindeki Yapay Zekâ Ajanları İş Yükünün Büyük Kısmını Üstleniyor"
 description: "Anthropic, şirket içinde aynı anda 43.000 yapay zekâ ajanının çalıştığını ve bu ajanların kod yazım süreçlerinin %90'ından fazlasını üstlendiğini açıkladı."
 category: yapay-zeka
 date: 2026-12-15T13:51:00.045Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "American Express cuts 5 percent of workforce to prepare for artificial intelligence transition"
+title: "American Express Cuts 5 Percent of Workforce to Prepare for Artificial Intelligence Transition"
 description: "American Express announced plans to reduce its global workforce by about 5 percent and take a restructuring charge as part of its preparation for artificial intelligence."
 category: ekonomi
 date: 2026-10-26T13:51:04.362Z

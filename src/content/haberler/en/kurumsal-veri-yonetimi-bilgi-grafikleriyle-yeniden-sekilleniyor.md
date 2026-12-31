@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Enterprise data management is transforming through knowledge graphs"
+title: "Enterprise Data Management Is Transforming Through Knowledge Graphs"
 description: "McKinsey introduces a knowledge graph approach to help enterprise AI applications make sense of complex business data."
 category: ekonomi
 date: 2026-10-14T00:50:25.740Z

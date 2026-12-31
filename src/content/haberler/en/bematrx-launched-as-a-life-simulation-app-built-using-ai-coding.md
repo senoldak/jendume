@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "BeMatrx launched as a life simulation app built using AI coding"
+title: "BeMatrx Launched as a Life Simulation App Built Using AI Coding"
 description: "A developer with no prior software training has launched BeMatrx, a social network and life simulation built using Claude Code."
 category: teknoloji
 date: 2026-11-03T11:50:58.091Z

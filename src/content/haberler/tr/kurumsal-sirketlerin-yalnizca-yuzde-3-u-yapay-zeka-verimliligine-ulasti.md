@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kurumsal şirketlerin yalnızca yüzde 3'ü yapay zeka verimliliğine ulaştı"
+title: "Kurumsal Şirketlerin Yalnızca Yüzde 3'ü Yapay Zeka Verimliliğine Ulaştı"
 description: "Araştırma verilerine göre, kurumsal şirketlerin çok azı yapay zeka yatırımlarından hedeflenen verimlilik ve maliyet tasarrufu sonuçlarını elde edebildi."
 category: ekonomi
 date: 2026-10-27T17:51:02.057Z

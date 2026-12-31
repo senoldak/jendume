@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA'nın Çin düzenleyicisiyle yaptığı 2020 anlaşmasının detayları ortaya çıktı"
+title: "NVIDIA'nın Çin Düzenleyicisiyle Yaptığı 2020 Anlaşmasının Detayları Ortaya Çıktı"
 description: "NVIDIA'nın Mellanox'u satın alırken Çinli makamlarla yaptığı anlaşmanın gizli maddeleri, CEO Jensen Huang'ın Senato'daki ifadeleriyle çelişkiler barındırdığını gösteriyor."
 category: ekonomi
 date: 2026-12-08T05:50:59.120Z

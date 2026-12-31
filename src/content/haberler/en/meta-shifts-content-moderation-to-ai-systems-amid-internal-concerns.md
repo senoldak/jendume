@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta shifts content moderation to AI systems amid internal concerns"
+title: "Meta Shifts Content Moderation to AI Systems amid Internal Concerns"
 description: "Meta is accelerating its transition to AI-driven content moderation, reducing human staff while facing internal criticism regarding system errors and political bias."
 category: teknoloji
 date: 2026-11-25T07:50:51.398Z

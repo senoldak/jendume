@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chapman University survey reveals public anxiety over artificial intelligence"
+title: "Chapman University Survey Reveals Public Anxiety over Artificial Intelligence"
 description: "The annual Chapman University Survey of American Fears shows that Americans are now more afraid of AI than a loved one getting a terminal illness like cancer."
 category: perspektif
 date: 2026-10-26T19:51:00.942Z

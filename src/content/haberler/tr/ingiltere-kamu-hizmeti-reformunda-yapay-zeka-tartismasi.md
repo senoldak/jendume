@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiltere kamu hizmeti reformunda yapay zekâ tartışması"
+title: "İngiltere Kamu Hizmeti Reformunda Yapay Zekâ Tartışması"
 description: "İngiltere kabine sekreteri kamu hizmetinde yapay zekânın benimsenmesi gerektiğini savunurken, uzmanlar teknolojinin tek başına yeterli olmayacağını vurguluyor."
 category: perspektif
 date: 2026-11-15T17:50:53.819Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anglia Ruskin Üniversitesi araştırmacıları yapay zekâ yönetişimi için yeni bir çerçeve sundu"
+title: "Anglia Ruskin Üniversitesi Araştırmacıları Yapay Zekâ Yönetişimi İçin Yeni Bir Çerçeve Sundu"
 description: "Bilim insanları yapay zekâ tartışmalarını yavaşlatma ikileminden çıkararak Eylem, Erişim, Yetki ve Dağılım başlıklarından oluşan yeni bir model önerdi."
 category: perspektif
 date: 2026-10-30T03:51:42.208Z

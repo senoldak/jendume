@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chinese artificial intelligence models spark security and data privacy concerns in the West"
+title: "Chinese Artificial Intelligence Models Spark Security and Data Privacy Concerns in the West"
 description: "Experts in the UK warn that low-cost Chinese AI models pose significant risks regarding data privacy, political censorship, and national security."
 category: perspektif
 date: 2026-10-17T15:50:56.276Z

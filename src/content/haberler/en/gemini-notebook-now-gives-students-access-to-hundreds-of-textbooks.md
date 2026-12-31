@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini Notebook now gives students access to hundreds of textbooks"
+title: "Gemini Notebook Now Gives Students Access to Hundreds of Textbooks"
 description: "Google has updated Gemini Notebook to provide users and students with free access to hundreds of textbooks from reliable publishers."
 category: teknoloji
 date: 2026-10-30T15:51:54.513Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic güvenlik ve hizalama endişeleriyle yeni model eğitimini erteledi"
+title: "Anthropic Güvenlik ve Hizalama Endişeleriyle Yeni Model Eğitimini Erteledi"
 description: "Anthropic, güvenlik ve hizalama standartlarını iyileştirmek amacıyla yeni yapay zekâ modelinin ön eğitim sürecini altı hafta erteledi."
 category: perspektif
 date: 2026-11-30T17:50:52.705Z

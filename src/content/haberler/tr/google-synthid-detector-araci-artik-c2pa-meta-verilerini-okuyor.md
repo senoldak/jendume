@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google SynthID Detector aracı artık C2PA meta verilerini okuyor"
+title: "Google SynthID Detector Aracı Artık C2PA Meta Verilerini Okuyor"
 description: "Google'ın yapay zekâ içerik doğrulama aracı SynthID Detector, görsel, video ve ses dosyalarındaki C2PA meta verilerini kontrol ederek düzenleme geçmişini gösteriyor."
 category: teknoloji
 date: 2026-12-12T05:50:50.788Z

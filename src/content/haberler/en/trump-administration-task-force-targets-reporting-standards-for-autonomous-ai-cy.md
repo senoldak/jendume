@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Trump administration task force targets reporting standards for autonomous AI cyberattacks"
+title: "Trump Administration Task Force Targets Reporting Standards for Autonomous AI Cyberattacks"
 description: "The Trump administration's AI task force is developing new protocols for reporting autonomous AI cyberattacks and enhancing critical infrastructure security."
 category: dunya
 date: 2026-11-13T09:50:52.256Z

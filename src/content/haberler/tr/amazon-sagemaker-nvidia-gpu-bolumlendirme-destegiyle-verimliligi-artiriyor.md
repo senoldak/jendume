@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon SageMaker, NVIDIA GPU bölümlendirme desteğiyle verimliliği artırıyor"
+title: "Amazon SageMaker, NVIDIA GPU Bölümlendirme Desteğiyle Verimliliği Artırıyor"
 description: "Amazon SageMaker, yapay zekâ modellerinin çalıştırıldığı uç noktalarda NVIDIA'nın çoklu örnekleme teknolojisini kullanıma sunarak donanım kaynaklarının daha verimli paylaşılmasını sağlıyor."
 category: teknoloji
 date: 2026-11-06T19:50:51.853Z

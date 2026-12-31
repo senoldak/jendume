@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AutoArk runs model on iPhone with low memory consumption"
+title: "AutoArk Runs Model on iPhone with Low Memory Consumption"
 description: "At an artificial intelligence engineering gathering in Shanghai, the performance of large models on mobile devices and a practical approach to local ecosystems were showcased."
 category: teknoloji
 date: 2026-11-18T09:50:52.538Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avrupa iş gücünde yapay zekâ kullanım oranı %25'te kaldı"
+title: "Avrupa İş Gücünde Yapay Zekâ Kullanım Oranı %25'te Kaldı"
 description: "Avrupa'da çalışanların %25'i yapay zekâ araçlarını kullanırken bu oran Amerika Birleşik Devletleri'nde %43'e ulaşıyor."
 category: perspektif
 date: 2026-11-22T11:50:54.272Z

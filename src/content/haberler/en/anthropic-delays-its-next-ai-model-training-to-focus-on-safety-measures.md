@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic delays its next AI model training to focus on safety measures"
+title: "Anthropic Delays Its Next AI Model Training to Focus on Safety Measures"
 description: "AI lab Anthropic has delayed the pre-training of its upcoming model by at least six weeks to improve security and model alignment."
 category: perspektif
 date: 2026-11-30T17:50:52.705Z

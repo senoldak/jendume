@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İş piyasası yapay zekâ etkisiyle değişim sinyalleri veriyor"
+title: "İş Piyasası Yapay Zekâ Etkisiyle Değişim Sinyalleri Veriyor"
 description: "Yeni araştırmalar, yapay zekânın giriş seviyesi işlerde işsizliği artırdığını ve işe alım süreçlerini karmaşıklaştırdığını gösteriyor."
 category: ekonomi
 date: 2026-12-23T21:50:54.822Z

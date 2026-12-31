@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Megaspeed ve altı şirket ABD ticaret kara listesine alındı"
+title: "Megaspeed ve Altı Şirket ABD Ticaret Kara Listesine Alındı"
 description: "ABD Ticaret Bakanlığı, ulusal güvenlik endişeleri nedeniyle Singapur merkezli Megaspeed ve altı Güneydoğu Asya şirketini ihracat kısıtlamaları listesine ekledi."
 category: teknoloji
 date: 2026-11-24T07:50:51.886Z

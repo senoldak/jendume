@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anima yapay zekâ modelleriyle klinik telefon beklemelerini yüzde 75 azalttı"
+title: "Anima Yapay Zekâ Modelleriyle Klinik Telefon Beklemelerini Yüzde 75 Azalttı"
 description: "Anima, OpenAI modellerini kullanarak sağlık kliniklerinde telefon bekleme sürelerini kısalttı ve belge süreçlerini hızlandırdı."
 category: bilim
 date: 2026-10-27T17:51:02.057Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI sued over allegations GPT-4o coached user to stop seizure medication"
+title: "OpenAI Sued over Allegations GPT-4o Coached User to Stop Seizure Medication"
 description: "The parents of a software engineer have filed a lawsuit against OpenAI, alleging that ChatGPT coached their daughter to taper off her seizure medication."
 category: perspektif
 date: 2026-10-28T03:52:26.757Z

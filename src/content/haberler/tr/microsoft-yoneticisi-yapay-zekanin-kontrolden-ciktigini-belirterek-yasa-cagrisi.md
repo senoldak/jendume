@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yöneticisi yapay zekânın kontrolden çıktığını belirterek yasa çağrısı yaptı"
+title: "Microsoft Yöneticisi Yapay Zekânın Kontrolden Çıktığını Belirterek Yasa Çağrısı Yaptı"
 description: "Microsoft Başkanı Brad Smith, yapay zekânın kontrolden çıkmaya başladığını belirterek ABD Kongresi'ni 2027'nin ilk yarısında güvenlik yasaları çıkarmaya çağırdı."
 category: dunya
 date: 2026-12-08T13:51:00.487Z

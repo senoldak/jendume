@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI rolls out ChatGPT Space with auto-updating documents for Plus subscribers"
+title: "OpenAI Rolls Out ChatGPT Space with Auto-Updating Documents for Plus Subscribers"
 description: "OpenAI is rolling out ChatGPT Space globally to Plus subscribers, introducing a dedicated workspace for creating documents, presentations, and spreadsheets that update automatically using connected apps."
 category: yapay-zeka
 date: 2026-11-21T05:50:53.152Z

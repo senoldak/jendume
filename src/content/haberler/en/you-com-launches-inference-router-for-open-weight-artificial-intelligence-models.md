@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "You.com launches inference router for open-weight artificial intelligence models"
+title: "You.com Launches Inference Router for Open-Weight Artificial Intelligence Models"
 description: "You.com has introduced a new API service that allows companies to run open-weight artificial intelligence models securely and easily in production."
 category: teknoloji
 date: 2026-10-23T07:51:01.084Z

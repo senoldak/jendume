@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Uber introduces secure AI framework to govern autonomous agents"
+title: "Uber Introduces Secure AI Framework to Govern Autonomous Agents"
 description: "Uber Engineering has developed a comprehensive security framework to govern the lifecycle of autonomous AI agents that dynamically reason over external content."
 category: teknoloji
 date: 2026-11-15T21:50:48.747Z

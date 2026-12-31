@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta FAIR introduces a universal brain model combining five recording methods"
+title: "Meta FAIR Introduces a Universal Brain Model Combining Five Recording Methods"
 description: "Meta FAIR has unveiled the Universal Brain Model, trained on over 113,000 hours of brain data to integrate five distinct neural recording methods into one AI architecture."
 category: bilim
 date: 2026-12-10T09:51:28.746Z

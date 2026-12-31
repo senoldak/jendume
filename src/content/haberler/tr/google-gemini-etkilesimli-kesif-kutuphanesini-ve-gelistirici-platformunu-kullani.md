@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini etkileşimli keşif kütüphanesini ve geliştirici platformunu kullanıma sundu"
+title: "Google Gemini Etkileşimli Keşif Kütüphanesini ve Geliştirici Platformunu Kullanıma Sundu"
 description: "Google, Gemini asistanına karmaşık konuları görselleştiren yeni bir keşif kütüphanesi eklerken, üçüncü taraf uygulamaların entegrasyonunu kolaylaştıran yeni bir platformu da geliştiricilere açtı."
 category: yapay-zeka
 date: 2026-10-29T17:52:11.586Z

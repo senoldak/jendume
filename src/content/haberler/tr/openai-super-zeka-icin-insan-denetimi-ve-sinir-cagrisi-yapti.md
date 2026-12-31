@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI süper zekâ için insan denetimi ve sınır çağrısı yaptı"
+title: "OpenAI Süper Zekâ İçin İnsan Denetimi ve Sınır Çağrısı Yaptı"
 description: "OpenAI yönetimi, yapay zekânın insan yeteneklerini aşma hızına kademeli sınırlar getirilmesi ve geleceğin kontrolünün insanlarda kalması gerektiğini vurguladı."
 category: perspektif
 date: 2026-12-01T09:51:04.218Z

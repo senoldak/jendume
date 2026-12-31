@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Pyramid-JiT image generation model delivers high performance at low cost"
+title: "Pyramid-JiT Image Generation Model Delivers High Performance at Low Cost"
 description: "Developed by Linum, Pyramid-JiT sets a new efficiency standard in image generation with a budget of just $21,000."
 category: yapay-zeka
 date: 2026-11-13T11:50:51.330Z

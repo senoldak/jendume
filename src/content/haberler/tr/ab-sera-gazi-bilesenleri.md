@@ -4,7 +4,7 @@ yaziTuru: analiz
 lang: tr
 esId: "eu-greenhouse-gas-emissions-fell-by-1-849-7-million-tonnes-in-1990-2024-the"
 uretim: yazi-isleri
-title: "AB'nin sera gazı emisyonu 1990–2024 arasında 1.849,7 milyon ton azaldı, ulaştırma kalemi arttı"
+title: "AB'nin Sera Gazı Emisyonu 1990–2024 Arasında 1.849,7 Milyon Ton Azaldı, Ulaştırma Kalemi Arttı"
 description: "Eurostat verisine göre enerji endüstrilerindeki azalış toplam düşüşün %43,2'sini oluşturdu; ulaştırmanın toplam emisyondaki payı %13,9'dan %26,7'ye çıktı."
 category: bilim
 why_matters: "Toplam rakam düşüşün nereden geldiğini söylemez. Sektörlere ayrılınca azalışın büyük bölümünün birkaç kalemde toplandığı ve ulaştırmanın ters yönde hareket ettiği görülür."
@@ -21,7 +21,7 @@ Tek bir rakam, azalışın nereden geldiğini söylemez. Düşüş bütün sekt�
 
 Yazı ipuçlarını sırayla izliyor: hangi kalem ne kadar azaldı, hangisi büyüdü, düşüş hangi yıllarda hızlandı ve bu rakamlar neyi saymıyor.
 
-## Düşüş hangi kalemlerden geldi?
+## Düşüş Hangi Kalemlerden Geldi?
 
 Önce toplamı parçalarına ayırmak gerekiyor. Eurostat, Birleşmiş Milletler (BM) İklim Değişikliği Çerçeve Sözleşmesi'nin ortak raporlama biçimini kullanır; emisyon, gazın atmosfere çıktığı yere göre sınıflanır. 1990–2024 arasındaki değişimi sekiz kalemde toplayınca tablo şöyle çıkıyor.
 
@@ -32,7 +32,7 @@ En çok azalan kalem enerji endüstrileri: 799,4 milyon ton azaldı. Ardından s
 
 Ulaştırma bu listede tek ters yönlü kalem: emisyonu 130,1 milyon ton arttı. Azalan kalemlerin toplam azalışı 1.979,8 milyon ton. Ulaştırmanın artışı bunun bir bölümünü geri alıyor; net azalış 1.849,7 milyon ton. Sekiz kalemin toplamı Eurostat'ın toplam satırıyla tutuyor; yani ayrıştırmada açıkta kalan bir parça yok.
 
-## Enerji endüstrileri: toplam düşüşte en geniş pay
+## Enerji Endüstrileri: Toplam Düşüşte En Geniş Pay
 
 Enerji endüstrilerinin emisyonu 1990'da 1.441,8 milyon tondu, 2024'te 642,4 milyon ton. Bu %55,4'lük bir azalıştır. Kalemin toplam emisyon içindeki payı da %29,6'dan %21,3'e geriledi. Kalemin içinde kamuya elektrik ve ısı üreten tesisler ağır basıyor: bu alt kalem 1.232,1 milyon tondan 520,3 milyon tona indi, yani %57,8 azaldı. Alt kalemin enerji endüstrileri içindeki payı 1990'da %85,5'ti, 2024'te %81,0. Geri kalan parça rafineriler ve benzeri tesislerden oluşuyor.
 
@@ -40,7 +40,7 @@ Azalış doğrusal değil. Enerji endüstrilerinin emisyonu 2000'de 1.304,0 mily
 
 Okurken bir inceliğe dikkat etmek gerekir: kalem elektriği üreten tesislerin emisyonunu sayar, elektriği kullananların emisyonunu değil. Bir hanenin ya da bir fabrikanın tükettiği elektriğin emisyonu, hanenin ya da fabrikanın kalemine değil, elektriğin üretildiği kaleme yazılır. Bu yüzden elektrik kullanımındaki bir değişiklik, kullanan sektörde değil, bu kalemde görünür; tablo yalnızca emisyonun nerede açığa çıktığını söyler.
 
-## Ulaştırma neden ayrı duruyor?
+## Ulaştırma Neden Ayrı Duruyor?
 
 Ulaştırmanın emisyonu 1990'da 674,7 milyon tondu, 2024'te 804,8 milyon ton: %19,3 artış. Kalemin toplam emisyon içindeki payı %13,9'dan %26,7'ye çıktı. Payın yükselişinde iki etki birleşiyor: ulaştırmanın kendi artışı ve toplamın küçülmesi. Ulaştırmanın 2024 yılı emisyonunu 1990 yılı toplamına bölersek pay %16,5 çıkar; geri kalan yükseliş, paydanın küçülmesinden gelir. Karayolu bu kalemin ana parçası: 1990'da 620,6 milyon ton olan karayolu emisyonu 2024'te 767,0 milyon tona yükseldi (%23,6 artış) ve 2024 yılında ulaştırma emisyonunun %95,3'ünü oluşturdu.
 
@@ -55,7 +55,7 @@ Ulaştırmanın seyri düz bir artış da değil. Kalemin değeri 2007 yılında
 
 Bir not: Eurostat'ın tablosunda uluslararası havacılık ve deniz taşımacılığı toplamlara girmiyor, ayrı bellek kalemi satırlarında duruyor. İkisinin toplamı 1990'da 154,8 milyon tondu, 2024'te 257,0 milyon ton oldu. Bu iki kalem yukarıdaki ulaştırma rakamına dahil değil; 2024 yılı toplamları, ulaştırma kaleminin %31,9'una denk geliyor.
 
-## Sanayi, binalar ve tarım: yavaş ama uzun azalış
+## Sanayi, Binalar ve Tarım: Yavaş Ama Uzun Azalış
 
 Geri kalan kalemlerde yön aynı, hikâye daha sessiz. İmalat sanayisinde yakılan yakıtın emisyonu 720,8 milyon tondan 351,6 milyon tona indi (%51,2). Sanayi süreçleri ve ürün kullanımı, yani yakıt yakmadan üretimden ve ürünlerin kullanımından çıkan emisyon, 449,9 milyon tondan 259,9 milyon tona geriledi (%42,2). Diğer yakıt yakma kalemi %39,5 azaldı; bunun içinde konutların yakıtı 450,1 milyon tondan 263,4 milyon tona düştü (%41,5). Konut yakıtı 2024 yılında bu kalemin %61,2'sini oluşturuyor.
 
@@ -68,14 +68,14 @@ Yüzde ile milyon ton aynı sırayı vermiyor. Yakıt kaçakları yüzde olarak 
 
 Sanayi süreçleri ve ürün kullanımı kaleminin içinde de bir istisna saklı. Ozon tabakasına zarar veren maddelerin yerine kullanılan gazların (soğutma, klima, köpük ve benzeri kullanımlar) emisyonu 1990'da 0,0 milyon tondu. 2014'te 90,2 milyon tona çıktı, 2024'te 54,1 milyon tona indi; 2014 yılı değerine göre %40,0 azaldı. Başka bir deyişle bu kalemdeki %42,2'lik düşüşün içinde, 1990 yılında yok sayılacak kadar küçük olan bir parça da büyüdü. Kalem düzeyindeki tablo bunu göstermez. Demir-çelik üretimindeki süreç emisyonu ise 103,9 milyon tondan 53,6 milyon tona indi (%48,4).
 
-## 2024'te toplam nasıl dağılıyor?
+## 2024'te Toplam Nasıl Dağılıyor?
 
 ![Pay grafiği: Ulaştırma emisyonun en büyük parçası: Pay: Enerji endüstrileri: %21,3, Sanayi: %20,3, Ulaştırma: %26,7, Diğer yakıt yakma: %14,5, Tarım: %11,9, Atık ve diğer: %5,4.](/grafik/ab-sera-gazi-bilesenleri/graf-4.svg)
 *Sektörlerin toplam emisyon içindeki payı, 2024 yılında, yüzde. Kaynak: Eurostat.*
 
 Son yılda ulaştırma toplamın %26,7'sini oluşturuyor ve en büyük kalem. Enerji endüstrileri %21,3, sanayi (imalat yakıtı ve süreçler) %20,3, diğer yakıt yakma %14,5, tarım %11,9. Atık, yakıt kaçakları ve dolaylı karbondioksit birlikte %5,4. 1990'da en büyük kalem enerji endüstrileriydi ve toplamın %29,6'sını oluşturuyordu.
 
-## Düşüş hangi yıllarda hızlandı?
+## Düşüş Hangi Yıllarda Hızlandı?
 
 Toplam emisyonu dönemlere bölünce azalışın eşit hızda ilerlemediği görülüyor. Toplam, 1990–2005 arasında yalnızca %6,8 azaldı: 4.866,9 milyon tondan 4.537,1 milyon tona. Sonraki dönemde, 2005–2019 arasında, azalış %21,2 oldu ve toplam 3.574,5 milyon tona indi. Emisyon 2019–2020 arasında %8,2 azaldı; sonra 2020–2021 arasında %5,2 arttı. Toplam, 2019–2024 arasında %15,6 azaldı.
 
@@ -83,7 +83,7 @@ Son yılın toplamı, pandemi dönemindeki 2020 yılı değerinden de %8,0 daha 
 
 Taban yılı da sonucu değiştirir. 2005 yılını taban alırsak toplam %33,5 azalır, 1990 yılını alırsak %38,0 azalır. İkisi de aynı veriden çıkar; aradaki fark, 1990–2005 arasında azalışın yavaş ilerlemesinden gelir. Hangi yılın taban seçildiği, aynı gidişatın daha hızlı ya da daha yavaş görünmesine yol açabilir.
 
-## Karşı okuma: net emisyon ve ormanlar
+## Karşı Okuma: Net Emisyon ve Ormanlar
 
 Toplam emisyonu brüt okuduk: atmosfere çıkan miktar. Eurostat aynı tabloda arazi kullanımı, arazi kullanım değişikliği ve ormancılık kalemini de veriyor. Bu kalem emisyonları ve yutakları, yani ormanın ve toprağın karbon tutmasını birlikte sayar; değer eksiyse kalem net olarak karbon tutuyor demektir.
 
@@ -91,7 +91,7 @@ Kalemin değeri 1990 yılında eksi 258,4 milyon tondu. 2005 yılında eksi 382,
 
 Brüt ve net düşüş birbirine yakın ama aynı şey değil. Aralarındaki fark, ormanlar gibi doğal yutakların yıllık değişimine bağlı. 2005–2024 arasında brüt emisyon 1.519,9 milyon ton azaldı; yutaktaki 151,7 milyon tonluk zayıflama net hesapta bu azalışın bir parçasını geri aldı.
 
-## Envanter neyi saymıyor?
+## Envanter Neyi Saymıyor?
 
 Birincisi, bu bir üretim esaslı envanterdir: emisyon, çıktığı yerde sayılır. İthal edilen malların başka yerde üretilirken yarattığı emisyon bu tabloda yoktur; veri tüketim esaslı bir ölçüm değildir.
 
@@ -105,7 +105,7 @@ Beşincisi, tablo AB toplamıdır. Üye ülkeler arasındaki farklar bu yazını
 
 Tablonun söylediği şey sınırlı ama açık: sekiz ana kalem arasında emisyon yalnızca ulaştırmada arttı (uluslararası taşımacılık ve arazi kullanımı kalemleri bu sekiz kalemin dışındadır ve ayrıca ele alındı); en geniş azalış enerji endüstrilerinde gerçekleşti, ulaştırma ise ters yönde ilerledi. Rakamlar emisyonun nerede ve ne kadar değiştiğini gösteriyor. Neden değiştiğini göstermiyor ve yazı da bunu iddia etmiyor.
 
-## Nasıl hesapladık
+## Nasıl Hesapladık
 
 - Eurostat'ın Kaynak sektörlere göre sera gazı emisyonları (env_air_gge) tablosundan, Avrupa Birliği'nin bugünkü üye ülkelerinin toplamı için, sera gazı toplamını milyon ton olarak çektik. Toplam; arazi kullanımı ve ormancılık ile uluslararası havacılık ve deniz taşımacılığı hariçtir.
 - Her sektör için 1990 yılı ve 2024 yılı değerlerini aldık. Değişimi, son değerden ilk değeri çıkararak hesapladık; yüzde değişimi bu farkı ilk değere bölerek bulduk.

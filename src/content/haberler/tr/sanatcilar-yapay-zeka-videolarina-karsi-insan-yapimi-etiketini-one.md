@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Sanatçılar yapay zekâ videolarına karşı insan yapımı etiketini öne çıkarıyor"
+title: "Sanatçılar Yapay Zekâ Videolarına Karşı İnsan Yapımı Etiketini Öne Çıkarıyor"
 description: "Yapay zekâ üretimi arka plan müzik ve videolarının artması, sanatçıların eserlerinde insan emeğini vurgulamasına yol açıyor."
 category: perspektif
 date: 2026-12-27T11:50:56.597Z

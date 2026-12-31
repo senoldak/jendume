@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Spacefast simplifies the deployment of vibe-coded applications"
+title: "Spacefast Simplifies the Deployment of Vibe-Coded Applications"
 description: "Automattic, the developer behind WordPress, has launched Spacefast, a platform designed to manage the infrastructure for applications coded with AI models."
 category: teknoloji
 date: 2026-11-09T15:50:50.985Z

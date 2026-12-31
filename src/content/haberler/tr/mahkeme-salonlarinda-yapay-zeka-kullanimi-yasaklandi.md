@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mahkeme salonlarında yapay zekâ kullanımı yasaklandı"
+title: "Mahkeme Salonlarında Yapay Zekâ Kullanımı Yasaklandı"
 description: "Bir avukatın duruşma sırasında yapay zekâya aşırı bağımlı kalması, yargıçların mahkeme salonlarında bu teknolojinin kullanımına dair kurallarını yeniden gözden geçirmesine neden oldu."
 category: perspektif
 date: 2026-12-01T17:51:05.276Z

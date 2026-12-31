@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Frontier models are rapidly improving their research and development capabilities"
+title: "Frontier Models Are Rapidly Improving Their Research and Development Capabilities"
 description: "Latest AI models are outperforming human experts in coding and optimization tasks, while their ability to manage complex, long-term processes continues to accelerate."
 category: yapay-zeka
 date: 2026-11-20T19:51:02.484Z

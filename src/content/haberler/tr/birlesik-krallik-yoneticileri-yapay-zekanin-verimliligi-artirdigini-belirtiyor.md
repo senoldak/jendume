@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Birleşik Krallık yöneticileri yapay zekânın verimliliği artırdığını belirtiyor"
+title: "Birleşik Krallık Yöneticileri Yapay Zekânın Verimliliği Artırdığını Belirtiyor"
 description: "Yapılan bir araştırmaya göre Birleşik Krallık'taki CEO'ların yüzde 50'si yapay zekâyı verimlilik artışının en büyük üç faktöründen biri olarak görüyor. Ancak yöneticilerin büyük kısmı maliyetleri ve yatırım getirisini takip etmekte zorlanıyor."
 category: ekonomi
 date: 2026-10-17T09:50:58.218Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT now allows users to book doctor appointments directly"
+title: "ChatGPT Now Allows Users to Book Doctor Appointments Directly"
 description: "ChatGPT has integrated with the healthcare platform Zocdoc, enabling users to schedule doctor appointments without leaving the chat interface."
 category: yapay-zeka
 date: 2026-12-10T19:50:54.121Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI Londra çalışanları 2025 yılında ortalama 2,3 milyon sterlin gelir elde etti"
+title: "OpenAI Londra Çalışanları 2025 Yılında Ortalama 2,3 Milyon Sterlin Gelir Elde Etti"
 description: "OpenAI'ın Londra ofisindeki çalışanların 2025 yılındaki ortalama maaş ve hisse gelirleri yaklaşık 2,3 milyon sterline ulaştı."
 category: ekonomi
 date: 2026-10-17T17:50:57.078Z

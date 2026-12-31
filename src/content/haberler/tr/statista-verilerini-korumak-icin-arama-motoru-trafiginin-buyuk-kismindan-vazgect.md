@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Statista, verilerini korumak için arama motoru trafiğinin büyük kısmından vazgeçti"
+title: "Statista, Verilerini Korumak İçin Arama Motoru Trafiğinin Büyük Kısmından Vazgeçti"
 description: "Şirket, yapay zekâ modellerinin verilerini izinsiz kullanmasını engellemek için içeriklerini kayıt duvarının arkasına taşıdı."
 category: ekonomi
 date: 2026-11-26T13:50:51.299Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mac mini yerel yapay zekâ çalıştırmak isteyenler için ne sunuyor?"
+title: "Mac Mini Yerel Yapay Zekâ Çalıştırmak İsteyenler İçin Ne Sunuyor?"
 description: "Apple'ın Mac mini bilgisayarları, birleşik bellek mimarisi sayesinde yerel yapay zekâ modellerini çalıştırmak için geniş bellek kapasitesi sunuyor. Ancak cihaz, özel grafik kartlarına kıyasla hız ve bellek bant genişliğinde bazı dezavantajlar da barındırıyor."
 category: teknoloji
 date: 2026-11-29T21:50:55.090Z

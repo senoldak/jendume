@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon SageMaker adds NVIDIA GPU partitioning to boost inference efficiency"
+title: "Amazon SageMaker Adds NVIDIA GPU Partitioning to Boost Inference Efficiency"
 description: "Amazon SageMaker now supports NVIDIA Multi-Instance GPU technology, allowing multiple AI models to share a single accelerator with hardware-level isolation."
 category: teknoloji
 date: 2026-11-06T19:50:51.853Z

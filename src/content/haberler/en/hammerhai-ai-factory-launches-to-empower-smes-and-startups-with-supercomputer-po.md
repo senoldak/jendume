@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "HammerHAI AI factory launches to empower SMEs and startups with supercomputer power"
+title: "HammerHAI AI Factory Launches to Empower SMEs and Startups with Supercomputer Power"
 description: "The High-Performance Computing Center Stuttgart is providing European startups and small manufacturers with supercomputer-class GPU access."
 category: teknoloji
 date: 2026-11-21T21:50:48.300Z

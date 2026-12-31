@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave amasses $47 billion debt to fund AI datacenters"
+title: "CoreWeave Amasses $47 Billion Debt to Fund AI Datacenters"
 description: "AI infrastructure provider CoreWeave has taken on $47 billion in debt to build data centers, highlighting financial risks behind the AI computing boom."
 category: ekonomi
 date: 2026-11-21T13:50:50.702Z

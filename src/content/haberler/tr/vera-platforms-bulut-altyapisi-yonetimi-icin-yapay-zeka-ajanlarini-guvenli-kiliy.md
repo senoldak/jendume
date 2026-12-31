@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Vera Platforms bulut altyapısı yönetimi için yapay zeka ajanlarını güvenli kılıyor"
+title: "Vera Platforms Bulut Altyapısı Yönetimi İçin Yapay Zeka Ajanlarını Güvenli Kılıyor"
 description: "Michigan Üniversitesi araştırmacılarının kurduğu Vera Platforms, yapay zeka ajanlarının bulut operasyonlarında güvenle çalışmasını sağlayan simülasyon araçları geliştiriyor."
 category: teknoloji
 date: 2026-10-30T03:51:42.208Z

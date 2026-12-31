@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz dosyasında biyoloji ve ilaç geliştirme hedeflerini açıkladı"
+title: "Anthropic Halka Arz Dosyasında Biyoloji ve İlaç Geliştirme Hedeflerini Açıkladı"
 description: "Anthropic, hazırladığı halka arz dosyasında yapay zekânın biyoloji ve tıp alanındaki ilerlemeleri hızlandıracağını, ancak ilaç geliştirme süreçlerinin uzun ve maliyetli olduğunu belirtti."
 category: ekonomi
 date: 2026-10-27T19:51:01.132Z

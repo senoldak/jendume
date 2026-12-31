@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Otonom ajanların iş bağlamını öğrenmesini sağlayan Uvi 7,5 milyon dolar yatırım aldı"
+title: "Otonom Ajanların İş Bağlamını Öğrenmesini Sağlayan Uvi 7,5 Milyon Dolar Yatırım Aldı"
 description: "Yapay zekâ girişimlerinden Uvi, otonom ajanların şirketlerin iş süreçlerini sıfırdan öğrenme maliyetini sekiz kat düşüren yeni teknolojisi için tohum yatırım turunu tamamladı."
 category: ekonomi
 date: 2026-10-14T12:51:04.391Z

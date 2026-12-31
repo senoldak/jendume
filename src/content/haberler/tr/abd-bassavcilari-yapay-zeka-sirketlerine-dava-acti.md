@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD başsavcıları yapay zekâ şirketlerine dava açtı"
+title: "ABD Başsavcıları Yapay Zekâ Şirketlerine Dava Açtı"
 description: "Dört eyaletin başsavcısı, mevcut yasaların yapay zekâ şirketlerini denetlemek için yeterli olduğunu savunarak teknoloji devlerine karşı dava başlattı."
 category: dunya
 date: 2026-12-16T21:50:56.795Z

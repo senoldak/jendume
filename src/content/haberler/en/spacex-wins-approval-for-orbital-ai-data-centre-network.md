@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX wins approval for orbital AI data centre network"
+title: "SpaceX Wins Approval for Orbital AI Data Centre Network"
 description: "The US FCC has granted SpaceX conditional approval to launch up to 1 million satellites designed to function as AI data centres in orbit."
 category: teknoloji
 date: 2026-11-26T09:50:50.635Z

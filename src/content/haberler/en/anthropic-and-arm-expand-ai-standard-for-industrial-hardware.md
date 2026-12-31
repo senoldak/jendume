@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic and Arm expand AI standard for industrial hardware"
+title: "Anthropic and Arm Expand AI Standard for Industrial Hardware"
 description: "Anthropic and Arm are expanding the Model Hardware Standard to allow artificial intelligence agents to communicate with sensors and robots from different manufacturers."
 category: teknoloji
 date: 2026-12-17T05:50:49.604Z

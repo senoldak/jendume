@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sierra raises $1.75 billion in new funding and doubles valuation to $30 billion"
+title: "Sierra Raises $1.75 Billion in New Funding and Doubles Valuation to $30 Billion"
 description: "AI customer service agent provider Sierra has doubled its valuation to $30 billion following a massive new funding round."
 category: ekonomi
 date: 2026-11-24T03:50:48.950Z

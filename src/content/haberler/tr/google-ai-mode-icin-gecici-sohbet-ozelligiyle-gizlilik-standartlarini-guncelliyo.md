@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, AI Mode için geçici sohbet özelliğiyle gizlilik standartlarını güncelliyor"
+title: "Google, AI Mode İçin Geçici Sohbet Özelliğiyle Gizlilik Standartlarını Güncelliyor"
 description: "Google, yapay zekâ destekli arama deneyimine eklediği Geçici Sohbetler (Temporary Threads) özelliğiyle kullanıcıların geçmişe kaydedilmeyen gizli sohbetler yapmasına olanak tanıyor."
 category: yapay-zeka
 date: 2026-11-19T09:50:58.427Z

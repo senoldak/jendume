@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gojiberry secures $4 million to scale its AI-powered sales prospecting agent"
+title: "Gojiberry Secures $4 Million to Scale Its AI-Powered Sales Prospecting Agent"
 description: "The startup provides an autonomous AI agent designed to handle manual research and outreach for B2B sales teams, aiming to boost efficiency."
 category: ekonomi
 date: 2026-12-09T15:51:06.574Z

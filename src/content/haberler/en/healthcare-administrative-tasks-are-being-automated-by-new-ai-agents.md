@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Healthcare administrative tasks are being automated by new AI agents"
+title: "Healthcare Administrative Tasks Are Being Automated by New AI Agents"
 description: "Healthcare organizations are deploying computer-use AI agents to automate heavy administrative burdens like medical records and insurance processing."
 category: yapay-zeka
 date: 2026-11-17T21:50:49.204Z

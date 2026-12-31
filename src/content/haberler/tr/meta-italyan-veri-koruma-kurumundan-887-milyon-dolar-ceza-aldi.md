@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, İtalyan veri koruma kurumundan 887 milyon dolar ceza aldı"
+title: "Meta, İtalyan Veri Koruma Kurumundan 887 Milyon Dolar Ceza Aldı"
 description: "İtalyan veri koruma otoritesi, Meta'ya kullanıcı fotoğrafları ve videolarına yönelik özel onay alınmadığı gerekçesiyle 805 milyon euro ceza kesti."
 category: dunya
 date: 2026-11-15T17:50:53.819Z

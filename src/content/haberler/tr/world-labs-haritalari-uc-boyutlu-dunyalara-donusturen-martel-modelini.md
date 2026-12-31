@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "World Labs, haritaları üç boyutlu dünyalara dönüştüren Martel modelini tanıttı"
+title: "World Labs, Haritaları Üç Boyutlu Dünyalara Dönüştüren Martel Modelini Tanıttı"
 description: "World Labs tarafından geliştirilen Martel, kuş bakışı haritaları gerçek geometrik yapıya sahip etkileşimli 3D ortamlara dönüştürüyor."
 category: teknoloji
 date: 2026-12-30T21:50:57.860Z

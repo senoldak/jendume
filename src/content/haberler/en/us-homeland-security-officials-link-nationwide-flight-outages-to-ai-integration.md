@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US Homeland Security officials link nationwide flight outages to AI integration"
+title: "US Homeland Security Officials Link Nationwide Flight Outages to AI Integration"
 description: "Following a massive FAA ground stop, high-ranking officials are debating whether AI-powered routing tools are responsible for critical infrastructure failures."
 category: dunya
 date: 2026-11-17T19:50:54.012Z

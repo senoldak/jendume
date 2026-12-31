@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chatbots cause wilderness rescues by providing dangerous route advice"
+title: "Chatbots Cause Wilderness Rescues by Providing Dangerous Route Advice"
 description: "Erroneous route and gear recommendations from AI chatbots are leading to hikers becoming stranded and requiring rescue operations worldwide."
 category: perspektif
 date: 2026-12-13T15:51:03.332Z

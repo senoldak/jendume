@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nod launches as an open-source personal assistant with its own computer"
+title: "Nod Launches as an Open-Source Personal Assistant with Its Own Computer"
 description: "Developed by n8n Labs, Nod operates within an isolated Linux environment and browser, allowing it to autonomously manage applications and execute complex tasks."
 category: yapay-zeka
 date: 2026-12-23T15:50:55.193Z

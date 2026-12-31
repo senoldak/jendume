@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Serval, 3 milyar dolar değerlemeye ulaşarak 150 milyon dolar yatırım aldı"
+title: "Serval, 3 Milyar Dolar Değerlemeye Ulaşarak 150 Milyon Dolar Yatırım Aldı"
 description: "Kurumsal iş süreçlerini yapay zeka ajanlarıyla otomatikleştiren Serval, Sequoia liderliğindeki turda 150 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-10-30T13:51:58.733Z

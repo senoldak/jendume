@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI rolls out Images 2.6 with new GIF creation and editing tools"
+title: "OpenAI Rolls Out Images 2.6 with New GIF Creation and Editing Tools"
 description: "OpenAI has launched Images 2.6 for ChatGPT, allowing users to generate, edit, and animate custom GIFs using text prompts and photos."
 category: teknoloji
 date: 2026-11-15T19:50:55.991Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic şifreleme araştırmalarını kısıtlayan yeni güvenlik filtreleri getirdi"
+title: "Anthropic Şifreleme Araştırmalarını Kısıtlayan Yeni Güvenlik Filtreleri Getirdi"
 description: "Yapay zekâ modellerinin yaygın şifreleme sistemlerinde açıklar bulması üzerine Anthropic ve diğer şirketler kriptografi araştırmalarına kısıtlama getirdi."
 category: perspektif
 date: 2026-12-14T15:50:50.912Z

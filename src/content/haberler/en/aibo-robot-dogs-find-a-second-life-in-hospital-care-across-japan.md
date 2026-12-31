@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Aibo robot dogs find a second life in hospital care across Japan"
+title: "Aibo Robot Dogs Find a Second Life in Hospital Care Across Japan"
 description: "Sony's robotic dog Aibo is being given a second life in hospitals, bringing comfort to patients and staff through a special donation and upgrade program."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

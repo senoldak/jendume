@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PagerDuty mühendislik ekipleri için yeni yapay zekâ ajanı Paige'i tanıttı"
+title: "PagerDuty Mühendislik Ekipleri İçin Yeni Yapay Zekâ Ajanı Paige'i Tanıttı"
 description: "PagerDuty, operasyon ve mühendislik ekipleriyle birlikte çalışmak üzere tasarlanan yapay zekâ ajanı Paige'i ve güncellenen PD Reliability Platform'u duyurdu."
 category: teknoloji
 date: 2026-11-03T13:50:48.538Z

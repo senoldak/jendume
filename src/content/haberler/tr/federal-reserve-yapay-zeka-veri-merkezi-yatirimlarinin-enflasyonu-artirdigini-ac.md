@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Federal Reserve, yapay zekâ veri merkezi yatırımlarının enflasyonu artırdığını açıkladı"
+title: "Federal Reserve, Yapay Zekâ Veri Merkezi Yatırımlarının Enflasyonu Artırdığını Açıkladı"
 description: "Yapay zekâ veri merkezlerine yapılan devasa yatırımlar, enflasyon baskılarını artırarak genel fiyatları yukarı çekiyor."
 category: ekonomi
 date: 2026-10-17T07:50:57.459Z

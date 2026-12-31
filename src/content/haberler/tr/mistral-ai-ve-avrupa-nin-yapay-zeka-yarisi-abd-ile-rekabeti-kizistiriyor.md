@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral AI ve Avrupa'nın yapay zekâ yarışı ABD ile rekabeti kızıştırıyor"
+title: "Mistral AI ve Avrupa'nın Yapay Zekâ Yarışı ABD ile Rekabeti Kızıştırıyor"
 description: "Fransa Ekonomi Bakanı Roland Lescure, Avrupa'nın yapay zekâ yarışında geride kaldığı iddialarına Mistral AI ve ASML gibi devleri örnek göstererek yanıt verdi."
 category: dunya
 date: 2026-12-03T13:50:52.747Z

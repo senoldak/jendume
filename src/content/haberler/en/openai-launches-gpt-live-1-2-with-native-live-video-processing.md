@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI launches GPT-Live-1.2 with native live video processing capabilities"
+title: "OpenAI Launches GPT-Live-1.2 with Native Live Video Processing Capabilities"
 description: "OpenAI introduces GPT-Live-1.2, a new voice model that enables real-time interaction through live camera feeds and screen sharing."
 category: yapay-zeka
 date: 2026-12-18T17:51:00.881Z

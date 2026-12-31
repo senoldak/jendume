@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI perplexity trend break and capability metrics reconciled"
+title: "OpenAI Perplexity Trend Break and Capability Metrics Reconciled"
 description: "Researchers explain the discrepancy between OpenAI model perplexity trend breaks and capability metrics like ECI and MCI."
 category: bilim
 date: 2026-12-06T03:50:53.854Z

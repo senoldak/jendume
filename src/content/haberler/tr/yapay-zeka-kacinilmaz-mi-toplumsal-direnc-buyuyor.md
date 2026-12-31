@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yapay zekâ kaçınılmaz mı? Toplumsal direnç büyüyor"
+title: "Yapay Zekâ Kaçınılmaz mı? Toplumsal Direnç Büyüyor"
 description: "Teknoloji devlerinin yapay zekâyı halka sormadan dayatmasına karşı küresel çapta bir direniş ve demokrasi arayışı yükseliyor."
 category: perspektif
 date: 2026-10-13T14:55:16.237Z

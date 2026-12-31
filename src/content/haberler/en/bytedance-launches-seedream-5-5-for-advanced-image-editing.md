@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ByteDance launches Seedream 5.5 for advanced image editing"
+title: "ByteDance Launches Seedream 5.5 for Advanced Image Editing"
 description: "ByteDance has released Seedream 5.5, an AI image model capable of editing the same picture 100 times without quality loss and creating transparent backgrounds."
 category: yapay-zeka
 date: 2026-11-10T03:50:57.410Z

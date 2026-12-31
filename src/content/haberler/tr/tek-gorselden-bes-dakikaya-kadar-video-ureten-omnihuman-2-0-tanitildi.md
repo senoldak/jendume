@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tek görselden beş dakikaya kadar video üreten OmniHuman 2.0 tanıtıldı"
+title: "Tek Görselden Beş Dakikaya Kadar Video Üreten OmniHuman 2.0 Tanıtıldı"
 description: "TikTok'un çatı şirketi ByteDance, tek bir görsel ve ses kaydından beş dakikaya kadar gerçekçi dijital karakter videoları üretebilen yapay zeka modeli OmniHuman 2.0'ı kullanıma sundu."
 category: yapay-zeka
 date: 2026-10-15T14:51:08.933Z

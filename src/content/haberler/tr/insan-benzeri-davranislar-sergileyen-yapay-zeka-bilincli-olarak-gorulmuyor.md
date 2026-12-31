@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İnsan benzeri davranışlar sergileyen yapay zekâ bilinçli olarak görülmüyor"
+title: "İnsan Benzeri Davranışlar Sergileyen Yapay Zekâ Bilinçli Olarak Görülmüyor"
 description: "Münih Ludwig Maximilian Üniversitesi'nde yürütülen yeni bir araştırma, insanların aynı şekilde davransalar bile yapay zekâ sistemlerine bilinç atfetmekten kaçındığını ortaya koydu."
 category: perspektif
 date: 2026-10-14T06:50:24.996Z

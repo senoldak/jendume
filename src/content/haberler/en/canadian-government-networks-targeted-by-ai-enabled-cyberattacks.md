@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Canadian government networks targeted by AI-enabled cyberattacks"
+title: "Canadian Government Networks Targeted by AI-Enabled Cyberattacks"
 description: "The Canadian government has reported unauthorized network activity linked to AI-enabled tools, prompting service disruptions."
 category: dunya
 date: 2026-12-01T09:51:04.218Z

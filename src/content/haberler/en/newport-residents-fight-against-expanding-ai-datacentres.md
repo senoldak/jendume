@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Newport residents fight against expanding AI datacentres"
+title: "Newport Residents Fight Against Expanding AI Datacentres"
 description: "Massive datacentres built to power energy-hungry AI networks are pitting local residents against corporate giants in Newport, South Wales."
 category: teknoloji
 date: 2026-10-24T11:50:59.819Z

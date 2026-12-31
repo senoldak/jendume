@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reverse Engineer Anything and ArtCraft lead AI software cloning wave"
+title: "Reverse Engineer Anything and ArtCraft Lead AI Software Cloning Wave"
 description: "Developers using AI coding agents are creating free alternatives that recreate the layouts and functions of commercial software like Adobe and Microsoft suites."
 category: teknoloji
 date: 2026-10-17T09:50:58.218Z

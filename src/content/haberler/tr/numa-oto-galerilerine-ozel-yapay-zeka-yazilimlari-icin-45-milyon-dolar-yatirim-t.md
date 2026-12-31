@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Numa oto galerilerine özel yapay zekâ yazılımları için 45 milyon dolar yatırım topladı"
+title: "Numa Oto Galerilerine Özel Yapay Zekâ Yazılımları İçin 45 Milyon Dolar Yatırım Topladı"
 description: "Otomobil bayileri için telefon yanıtlayan, randevu oluşturan ve satış desteği sunan yapay zekâ girişimi Numa, C serisi yatırım turunda 45 milyon dolar kaynak sağladı."
 category: ekonomi
 date: 2026-11-16T19:13:24.746Z

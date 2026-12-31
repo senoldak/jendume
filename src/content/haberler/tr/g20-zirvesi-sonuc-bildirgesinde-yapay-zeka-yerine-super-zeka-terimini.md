@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "G20 zirvesi sonuç bildirgesinde yapay zekâ yerine süper zekâ terimini kabul etti"
+title: "G20 Zirvesi Sonuç Bildirgesinde Yapay Zekâ Yerine Süper Zekâ Terimini Kabul Etti"
 description: "G20 ülkeleri, Miami'deki zirve sonucunda yayımlanan Doral Bildirgesi'nde \"yapay zekâ\" yerine \"süper zekâ\" terimini kullanma kararı aldı."
 category: dunya
 date: 2026-12-16T11:50:53.675Z

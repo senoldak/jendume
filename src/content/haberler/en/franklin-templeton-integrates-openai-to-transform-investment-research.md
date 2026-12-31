@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Franklin Templeton integrates OpenAI to transform investment research"
+title: "Franklin Templeton Integrates OpenAI to Transform Investment Research"
 description: "Global asset management firm Franklin Templeton is developing AI-driven workflows to help portfolio managers compare research views and examine investment risks more effectively."
 category: ekonomi
 date: 2026-11-06T03:50:49.594Z

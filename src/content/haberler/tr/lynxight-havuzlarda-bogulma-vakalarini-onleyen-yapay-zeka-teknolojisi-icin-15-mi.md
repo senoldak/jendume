@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Lynxight, havuzlarda boğulma vakalarını önleyen yapay zekâ teknolojisi için 15 milyon dolar yatırım aldı"
+title: "Lynxight, Havuzlarda Boğulma Vakalarını Önleyen Yapay Zekâ Teknolojisi İçin 15 Milyon Dolar Yatırım Aldı"
 description: "İsrail merkezli Lynxight, mevcut güvenlik kameralarını akıllı gözlem sistemlerine dönüştüren yazılımı için aldığı yeni yatırımla ABD pazarındaki büyümesini hızlandırıyor."
 category: teknoloji
 date: 2026-12-08T15:50:58.437Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "TwIL-8B, matematik ve kodlama odaklı yeni yapay zekâ modeli yayınlandı"
+title: "TwIL-8B, Matematik ve Kodlama Odaklı Yeni Yapay Zekâ Modeli Yayınlandı"
 description: "webAI, matematiksel problemler ve kodlama görevlerinde yüksek performans sunan, verimlilik odaklı yeni akıl yürütme modeli TwIL-8B'yi kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-05T03:50:51.747Z

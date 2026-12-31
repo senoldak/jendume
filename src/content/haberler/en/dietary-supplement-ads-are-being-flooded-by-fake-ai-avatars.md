@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Dietary supplement ads are being flooded by fake AI avatars"
+title: "Dietary Supplement Ads Are Being Flooded by Fake AI Avatars"
 description: "A journalist created hyper-realistic AI avatars in minutes to launch fake social media ads for dietary supplements."
 category: perspektif
 date: 2026-12-05T13:50:52.746Z

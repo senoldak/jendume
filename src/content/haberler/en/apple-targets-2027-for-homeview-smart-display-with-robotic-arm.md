@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Apple targets 2027 for HomeView smart display with robotic arm"
+title: "Apple Targets 2027 for HomeView Smart Display with Robotic Arm"
 description: "Apple is developing a new smart display featuring a 9-inch screen mounted on a robotic arm, aiming to expand its smart home ecosystem."
 category: teknoloji
 date: 2026-12-09T03:50:55.608Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD İç Güvenlik Bakanlığı, havacılık sistemindeki aksaklıkları yapay zekâya bağlıyor"
+title: "ABD İç Güvenlik Bakanlığı, Havacılık Sistemindeki Aksaklıkları Yapay Zekâya Bağlıyor"
 description: "ABD'de yaşanan geniş çaplı uçuş durdurma kararının ardından yetkililer, sistem hatalarının arkasında yapay zekâ araçlarının olabileceğini öne sürdü."
 category: dunya
 date: 2026-11-17T19:50:54.012Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Canada expands AI compute fund to one billion Canadian dollars"
+title: "Canada Expands AI Compute Fund to One Billion Canadian Dollars"
 description: "The Canadian government has added 700 million Canadian dollars to its AI Compute Access Fund, bringing the total to 1 billion."
 category: dunya
 date: 2026-11-26T21:50:49.901Z

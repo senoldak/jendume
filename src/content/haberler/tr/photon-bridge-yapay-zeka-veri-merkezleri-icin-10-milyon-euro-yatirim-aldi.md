@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Photon Bridge yapay zekâ veri merkezleri için 10 milyon euro yatırım aldı"
+title: "Photon Bridge Yapay Zekâ Veri Merkezleri İçin 10 Milyon Euro Yatırım Aldı"
 description: "Eindhoven merkezli Photon Bridge, yapay zekâ veri merkezlerindeki optik bağlantılar için lazer ışık kaynakları geliştirmek üzere 10 milyon euro yatırım topladı."
 category: teknoloji
 date: 2026-10-21T17:50:58.201Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Artex AI hacking tool spreads across global networks"
+title: "Artex AI Hacking Tool Spreads Across Global Networks"
 description: "The open-source penetration testing framework Artex has been adopted in AI-powered cyberattacks targeting companies and government agencies globally."
 category: teknoloji
 date: 2026-11-19T03:50:54.087Z

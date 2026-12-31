@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Curtin University study highlights mental health risks and benefits of AI chatbots"
+title: "Curtin University Study Highlights Mental Health Risks and Benefits of AI Chatbots"
 description: "AI chatbots could help users manage their mental health, but researchers warn they might also reinforce harmful thoughts."
 category: bilim
 date: 2026-10-19T11:50:54.213Z

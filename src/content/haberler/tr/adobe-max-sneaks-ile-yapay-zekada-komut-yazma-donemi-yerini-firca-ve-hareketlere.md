@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Adobe MAX Sneaks ile yapay zekâda komut yazma dönemi yerini fırça ve hareketlere bırakıyor"
+title: "Adobe MAX Sneaks ile Yapay Zekâda Komut Yazma Dönemi Yerini Fırça ve Hareketlere Bırakıyor"
 description: "Adobe, yaratıcı profesyonellerin yapay zekâyı metin komutları yerine doğrudan fırça darbeleri ve sürükleme hareketleriyle kontrol etmesini sağlayan 10 yeni araştırma projesini tanıttı."
 category: yapay-zeka
 date: 2026-11-12T11:50:52.435Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Georgia Tech study shows AI errors in the workplace create heavy verification burden"
+title: "Georgia Tech Study Shows AI Errors in the Workplace Create Heavy Verification Burden"
 description: "The constant need to audit generative AI output is wiping out expected workplace productivity gains, according to new research."
 category: perspektif
 date: 2026-11-21T13:50:50.702Z

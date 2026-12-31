@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Satya Nadella’dan yapay zekâ modelleri için “Acil Durum Freni” çağrısı: Güveni modele değil sisteme kurmak"
+title: "Satya Nadella’dan Yapay Zekâ Modelleri İçin “Acil Durum Freni” Çağrısı: Güveni Modele Değil Sisteme Kurmak"
 description: "Microsoft Üst Yöneticisi Satya Nadella, tüm gelişmiş yapay zekâ modellerinin hata yapabileceği veya ele geçirilebileceği varsayımıyla dıştan denetlenen bir güvenlik mimarisi önerdi."
 category: perspektif
 date: 2026-10-12T14:30:00Z
@@ -15,7 +15,7 @@ Microsoft Yönetim Kurulu Başkanı ve Üst Yöneticisi Satya Nadella, 10 Ekim 2
 
 Nadella’ya göre hem kapalı hem de açık ağırlıklı gelişmiş modeller, kurumların kendi içinden doğabilecek potansiyel birer risk gibi ele alınmalı. Bu yaklaşımda yapay zekâ modeli, görevleri yürüten ve araçlara erişen yazılım katmanından ayrıştırılıyor; böylece güvenlik sınırları modelin kendi kararına bırakılmıyor.
 
-## İnsan kontrolü ve “Acil durum freni”
+## İnsan Kontrolü ve “Acil Durum Freni”
 
 Önerilen mimarinin merkezinde Nadella’nın “acil durum freni” olarak adlandırdığı mekanizma yer alıyor. Yetkili bir insan operatörün, görev yürütmekte olan otonom bir yapay zekâ sistemini istediği anda duraklatabilmesi veya tamamen kapatabilmesi şart koşuluyor.
 

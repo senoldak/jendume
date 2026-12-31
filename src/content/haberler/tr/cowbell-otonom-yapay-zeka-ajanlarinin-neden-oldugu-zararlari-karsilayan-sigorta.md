@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cowbell, otonom yapay zekâ ajanlarının neden olduğu zararları karşılayan sigorta paketini duyurdu"
+title: "Cowbell, Otonom Yapay Zekâ Ajanlarının Neden Olduğu Zararları Karşılayan Sigorta Paketini Duyurdu"
 description: "Küçük ve orta ölçekli işletmeler için geliştirilen yeni sigorta poliçesi, otonom yapay zekâ ajanlarının hatalı işlemleri veya siber saldırılar sonucu oluşan finansal kayıpları güvence altına alıyor."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

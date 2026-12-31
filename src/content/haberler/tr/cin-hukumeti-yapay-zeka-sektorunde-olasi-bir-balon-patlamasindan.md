@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Çin hükümeti yapay zekâ sektöründe olası bir balon patlamasından endişe duyuyor"
+title: "Çin Hükümeti Yapay Zekâ Sektöründe Olası Bir Balon Patlamasından Endişe Duyuyor"
 description: "Çinli yetkililer, ABD merkezli yapay zekâ sektöründe yaşanabilecek bir ekonomik çöküşün, ülkenin üretim ve ihracat kapasitesini ciddi şekilde sarsmasından korkuyor."
 category: ekonomi
 date: 2026-12-14T19:50:54.959Z

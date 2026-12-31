@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Aramco, yapay zeka şirketi HUMAIN'in yüzde 49'luk hissesini devraldı"
+title: "Aramco, Yapay Zeka Şirketi HUMAIN'in Yüzde 49'luk Hissesini Devraldı"
 description: "Suudi petrol şirketi Aramco, yapay zeka şirketi HUMAIN'in yüzde 49'luk hissesini devralma sürecini tamamladı ve şirkete nakit ile dijital varlık aktaracak."
 category: ekonomi
 date: 2026-11-02T05:51:01.881Z

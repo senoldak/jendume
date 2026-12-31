@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IBM, yeni kuantum işlemcisi Nighthawk r3 ile işlem kapasitesini artırıyor"
+title: "IBM, Yeni Kuantum İşlemcisi Nighthawk r3 ile İşlem Kapasitesini Artırıyor"
 description: "IBM, 520 programlanabilir kübit kapasiteli yeni kuantum işlemcisi Nighthawk r3'ü duyurdu. Bu gelişme, kuantum bilgisayarların karmaşık problemleri çözme hızını ve ölçeklenebilirliğini önemli ölçüde artırıyor."
 category: teknoloji
 date: 2026-11-12T09:50:49.333Z

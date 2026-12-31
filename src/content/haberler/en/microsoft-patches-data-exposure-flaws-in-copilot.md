@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft patches data exposure flaws in Copilot"
+title: "Microsoft Patches Data Exposure Flaws in Copilot"
 description: "Microsoft has fixed three data exposure vulnerabilities in Microsoft 365 Copilot identified by security researchers."
 category: teknoloji
 date: 2026-12-03T13:50:52.747Z

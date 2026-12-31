@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft introduces MAI-Base-2 base model with two trillion parameters"
+title: "Microsoft Introduces MAI-Base-2 Base Model with Two Trillion Parameters"
 description: "Microsoft has developed a new base large model featuring two trillion parameters. The system delivers significantly enhanced hardware efficiency compared to leading alternatives."
 category: teknoloji
 date: 2026-10-17T03:50:54.401Z

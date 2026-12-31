@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "York University study proves AI processes visual information differently than the brain"
+title: "York University Study Proves AI Processes Visual Information Differently than the Brain"
 description: "Researchers discovered that while AI models can mimic brain responses, they rely on internal mechanisms that differ significantly from biological vision."
 category: bilim
 date: 2026-11-21T15:50:54.464Z

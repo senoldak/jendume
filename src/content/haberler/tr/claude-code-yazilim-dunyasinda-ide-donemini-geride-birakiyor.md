@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Claude Code yazılım dünyasında IDE dönemini geride bırakıyor"
+title: "Claude Code Yazılım Dünyasında IDE Dönemini Geride Bırakıyor"
 description: "Microsoft CEO'su Satya Nadella, Anthropic'in Claude Code aracının yazılım geliştirme süreçlerini IDE'lerden komut satırına taşıyarak sektörü nasıl dönüştürdüğünü değerlendirdi."
 category: yapay-zeka
 date: 2026-11-17T03:50:50.054Z

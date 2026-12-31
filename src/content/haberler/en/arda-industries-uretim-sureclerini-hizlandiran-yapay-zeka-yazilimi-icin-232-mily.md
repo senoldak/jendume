@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Arda Industries raises $232M for AI-powered manufacturing software"
+title: "Arda Industries Raises $232M for AI-Powered Manufacturing Software"
 description: "Founded by OpenAI's former research chief Bob McGrew, Arda has emerged with $232 million in funding to turn product designs into working assembly lines using AI."
 category: ekonomi
 date: 2026-10-20T21:50:54.756Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google yapay zekâ işlemleri için ML Drift adlı açık kaynaklı motoru duyurdu"
+title: "Google Yapay Zekâ İşlemleri İçin ML Drift Adlı Açık Kaynaklı Motoru Duyurdu"
 description: "Google, farklı grafik işlemciler üzerinde yapay zekâ ve makine öğrenimi modellerini çalıştırmayı hızlandıran ML Drift motorunu açık kaynak olarak yayımladı."
 category: teknoloji
 date: 2026-10-25T17:50:59.053Z

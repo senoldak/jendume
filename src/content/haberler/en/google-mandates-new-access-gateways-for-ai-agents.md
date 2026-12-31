@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google mandates new access gateways for AI agents"
+title: "Google Mandates New Access Gateways for AI Agents"
 description: "Google has made its Workspace Model Context Protocol servers and command-line interface generally available, requiring AI agents to use them instead of standard APIs."
 category: teknoloji
 date: 2026-11-24T21:50:51.499Z

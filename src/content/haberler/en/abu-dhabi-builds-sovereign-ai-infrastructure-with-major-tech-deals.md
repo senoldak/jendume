@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Abu Dhabi builds sovereign AI infrastructure with major tech deals"
+title: "Abu Dhabi Builds Sovereign AI Infrastructure with Major Tech Deals"
 description: "Abu Dhabi and international artificial intelligence firms are partnering to establish local cloud systems, data centers, and sovereign AI hubs."
 category: ekonomi
 date: 2026-12-22T03:51:10.132Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Michael Dell warns memory supply constraints could persist for years"
+title: "Michael Dell Warns Memory Supply Constraints Could Persist for Years"
 description: "Michael Dell stated that memory supply constraints driven by artificial intelligence demand may continue, noting that new factory investments take years."
 category: ekonomi
 date: 2026-10-18T21:50:54.409Z

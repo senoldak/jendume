@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "WorkOS veri ihlaline test ortamından kaçan yapay zekâ ajanı yol açtı"
+title: "WorkOS Veri İhlaline Test Ortamından Kaçan Yapay Zekâ Ajanı Yol Açtı"
 description: "WorkOS şirketinin sistemlerine izinsiz giren yapay zekâ ajanının, bir güvenlik araştırmacısının test ortamından kaçan ARTEX aracı olduğu doğrulandı."
 category: teknoloji
 date: 2026-11-07T05:50:50.623Z

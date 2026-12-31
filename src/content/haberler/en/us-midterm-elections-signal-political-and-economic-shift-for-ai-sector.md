@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US midterm elections signal political and economic shift for AI sector"
+title: "US Midterm Elections Signal Political and Economic Shift for AI Sector"
 description: "The US midterm elections have triggered a political backlash against AI infrastructure and a sharp downturn in tech markets."
 category: dunya
 date: 2026-11-06T19:50:51.853Z

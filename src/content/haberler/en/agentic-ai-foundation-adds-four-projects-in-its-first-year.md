@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Agentic AI Foundation adds four projects in its first year"
+title: "Agentic AI Foundation Adds Four Projects in Its First Year"
 description: "At the AGNTCon + MCPCon event in San Jose, the Agentic AI Foundation added four projects while focusing on agent security and identity standards."
 category: yapay-zeka
 date: 2026-10-27T03:50:58.522Z

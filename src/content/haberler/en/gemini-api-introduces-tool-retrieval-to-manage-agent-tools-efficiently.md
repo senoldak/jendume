@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini API introduces Tool Retrieval to manage agent tools efficiently"
+title: "Gemini API Introduces Tool Retrieval to Manage Agent Tools Efficiently"
 description: "Google launched Tool Retrieval in preview for the Gemini API, enabling AI agents to manage large tool libraries more efficiently by loading schemas on demand."
 category: teknoloji
 date: 2026-11-20T03:50:53.631Z

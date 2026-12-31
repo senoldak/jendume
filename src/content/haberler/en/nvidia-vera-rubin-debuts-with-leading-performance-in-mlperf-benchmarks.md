@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA Vera Rubin debuts with leading performance in MLPerf benchmarks"
+title: "NVIDIA Vera Rubin Debuts with Leading Performance in MLPerf Benchmarks"
 description: "NVIDIA announced that its Vera Rubin platform delivered top performance across training, post-training, and agentic inference in its first MLPerf test results."
 category: teknoloji
 date: 2026-11-16T19:50:52.954Z

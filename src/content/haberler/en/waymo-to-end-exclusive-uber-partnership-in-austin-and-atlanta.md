@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Waymo to end exclusive Uber partnership in Austin and Atlanta"
+title: "Waymo to End Exclusive Uber Partnership in Austin and Atlanta"
 description: "Waymo co-CEO Tekedra Mawakana stated that partnering with Uber was a crapshoot for riders, announcing the end of their exclusive robotaxi deal in Austin and Atlanta by January 2028."
 category: ekonomi
 date: 2026-11-06T13:50:56.034Z

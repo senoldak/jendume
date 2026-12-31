@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Muhammad Zulali, 1994 model Jeep Cherokee'yi ChatGPT ile donattı"
+title: "Muhammad Zulali, 1994 Model Jeep Cherokee'yi ChatGPT ile Donattı"
 description: "YouTuber Muhammad Zulali, 1994 model emektar Jeep Cherokee modelini yapay zekâ entegrasyonuyla akıllı bir araca dönüştürdü."
 category: teknoloji
 date: 2026-12-04T13:51:00.051Z

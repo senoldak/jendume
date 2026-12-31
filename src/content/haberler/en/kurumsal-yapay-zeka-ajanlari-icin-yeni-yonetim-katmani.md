@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "New control layer secures enterprise AI agents"
+title: "New Control Layer Secures Enterprise AI Agents"
 description: "Deliverance AI and HPE partner to offer businesses a sovereign operating system for governing autonomous agents within their own data centers."
 category: ekonomi
 date: 2026-10-13T20:51:04.486Z

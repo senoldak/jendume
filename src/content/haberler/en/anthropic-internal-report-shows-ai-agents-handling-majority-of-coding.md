@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic internal report shows AI agents handling majority of coding tasks"
+title: "Anthropic Internal Report Shows AI Agents Handling Majority of Coding Tasks"
 description: "Anthropic reveals it is running 43,000 AI agents simultaneously, with these agents now authoring over 90% of the company's merged code changes."
 category: yapay-zeka
 date: 2026-12-15T13:51:00.045Z

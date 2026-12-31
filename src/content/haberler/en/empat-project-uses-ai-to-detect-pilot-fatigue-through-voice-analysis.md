@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "EMPAT project uses AI to detect pilot fatigue through voice analysis"
+title: "EMPAT Project Uses AI to Detect Pilot Fatigue Through Voice Analysis"
 description: "A new AI-based system developed in the Czech Republic aims to measure pilots' mental fatigue in real-time by analyzing their speech patterns during flights."
 category: bilim
 date: 2026-12-22T15:51:06.328Z

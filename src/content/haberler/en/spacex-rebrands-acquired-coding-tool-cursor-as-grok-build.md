@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX rebrands acquired coding tool Cursor as Grok Build"
+title: "SpaceX Rebrands Acquired Coding Tool Cursor as Grok Build"
 description: "SpaceX has rebranded the AI coding assistant Cursor to Grok Build following its acquisition in August. The updated tool retains its core agent framework while bringing performance upgrades and expanded model support."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

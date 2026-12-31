@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic reaches its own threshold for AI-accelerated research"
+title: "Anthropic Reaches Its Own Threshold for AI-Accelerated Research"
 description: "Anthropic has officially declared that it has met its own internal threshold for AI-accelerated research, marking a milestone where AI systems are significantly speeding up development."
 category: yapay-zeka
 date: 2026-11-12T17:50:52.116Z

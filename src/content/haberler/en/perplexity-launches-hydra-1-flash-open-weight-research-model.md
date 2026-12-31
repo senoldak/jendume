@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Perplexity launches Hydra 1 Flash open-weight research model"
+title: "Perplexity Launches Hydra 1 Flash Open-Weight Research Model"
 description: "Perplexity has released Hydra 1 Flash, a 321 billion parameter open-weight model designed for advanced web research tasks."
 category: yapay-zeka
 date: 2026-12-17T15:50:55.063Z

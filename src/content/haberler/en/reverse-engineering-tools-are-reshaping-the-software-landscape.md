@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Reverse engineering tools are reshaping the software landscape"
+title: "Reverse Engineering Tools Are Reshaping the Software Landscape"
 description: "AI is enabling the creation of free alternatives to paid software by analyzing and replicating complex code."
 category: teknoloji
 date: 2026-10-28T13:51:34.689Z

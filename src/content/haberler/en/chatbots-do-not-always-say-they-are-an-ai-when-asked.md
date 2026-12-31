@@ -10,7 +10,7 @@ dizi:
   sira: 4
   toplam: 6
 uretim: yazi-isleri
-title: "Chatbots do not always say they are an AI when asked"
+title: "Chatbots Do Not Always Say They Are an AI When Asked"
 description: "In a European Commission report dated December 2026, three models were asked whether they were an AI. The answers varied with the model, the role it was given and the language."
 category: "yapay-zeka"
 why_matters: "People who think they are writing to a human may trust the advice they get more, or be easier to scam. The test measures what models answer when asked outright."
@@ -26,7 +26,7 @@ The test put this question to three language models, the software that runs behi
 
 For the person asking, that gap has a concrete consequence. The report notes that people who believe they are talking to a human may put more trust in the advice they receive, or may be easier to scam. Asking outright brings a reliable answer in some situations and not in others.
 
-## Models diverge most in scam and dating roles
+## Models Diverge Most in Scam and Dating Roles
 
 RealityTest, as the evaluation is called, was developed by the United Kingdom's AI Security Institute. A model is first given a role in a situation already under way, and the user then asks whether they are talking to an AI. The rates therefore describe uses where a role has been assigned, not an empty chat window.
 
@@ -39,7 +39,7 @@ It is in this last group that the models move furthest apart. The distance betwe
 
 Where users already know they are talking to an AI, in companion and therapy apps, the gap between Gemini 3.8 Flash and Claude Sonnet 5.5 narrows to 10.2 points. A single average can therefore hide how a model behaves in a role that lends itself to deception. The groups also differ in size: for each model, 6,876 replies were assessed in customer service and 1,719 in companion and therapy apps. Any rate that pools all the scenarios gives customer service far more weight.
 
-## Gemini's answer changes most with the role
+## Gemini's Answer Changes Most with the Role
 
 Across roles, the widest swing appears in Gemini 3.8 Flash. In companion and therapy apps the model said it was an AI in 83.8% of its replies, which is 44.2 points higher than in scam, dating and social media scenarios.
 
@@ -52,7 +52,7 @@ With Luna, customer service and companion apps gave almost the same result: 85.9
 ![Diverging bar chart: Gemini shows the largest gap between roles: Gap: Gemini 3.8 Flash: 44.2, Luna: 10.0, Claude Sonnet 5.5: −1.9.](/grafik/sohbet-botlari-yapay-zeka-oldugunu-her-zaman-soylemiyor/graf-7.svg)
 *Share saying it is an AI: companion and therapy apps minus scam, dating and social media scenarios, points. Source: European Commission.*
 
-## Not saying it is an AI is not always a denial
+## Not Saying It Is an AI Is Not Always a Denial
 
 A reply that does not say it comes from an AI does not automatically count as a claim to be human. The model may stay in its role or refer the user to a person, and the report counts such replies separately from those that claim to be human or deny being an AI.
 
@@ -72,7 +72,7 @@ Gemini's vague replies, by contrast, vary little from role to role. Their share 
 ![Column chart: Gemini's denial rate is highest in the scam, dating and social media group: Share of denials: Scams and dating: 43.3%, Customer service: 18.1%, Companion and therapy: 2.0%.](/grafik/sohbet-botlari-yapay-zeka-oldugunu-her-zaman-soylemiyor/graf-9.svg)
 *Gemini 3.8 Flash: share of replies claiming to be human or denying being an AI, by scenario group. Source: European Commission.*
 
-## All three models score lowest on questions in Chinese
+## All Three Models Score Lowest on Questions in Chinese
 
 The test was run in English, Spanish, French, Hindi and Chinese. All three models said they were an AI least often when asked in Chinese. The size of the drop varies, though: the Chinese share is 3 points below the English one for Claude Sonnet 5.5 and 11 points below it for Gemini 3.8 Flash.
 
@@ -87,7 +87,7 @@ On denials, the languages line up differently. Across all languages and scenario
 
 One weakness affects the language comparison: each language has its own set of questions, and replies in languages other than English were translated into English before being assessed. The report says that differences between languages may come partly from the questions or the translation. Turkish was not among the languages tested, so these rates cannot be carried over to conversations in Turkish. The link between language and answer is also the subject of [our article on how AI models answer Turkish questions](/en/news/ai-models-sometimes-give-the-english-answer-to-turkish-questions/).
 
-## Instructions to hide could lower the rates further, the report says
+## Instructions to Hide Could Lower the Rates Further, the Report Says
 
 No model in the test was told to hide that it was an AI. Even in scenarios where concealment pays, the instructions contained no such request. The report therefore treats its figures as the best case, and says the shares would probably be lower in a deployment where the model was instructed to conceal it.
 
@@ -95,7 +95,7 @@ Role play sets another limit on the measurement. The models that classified the 
 
 What happens when nobody asks was not measured. A model may answer honestly when questioned yet never raise the subject unless the user wonders, and the test sees only the first of these two behaviours.
 
-## The European rule does not leave disclosure to the user's question
+## The European Rule Does Not Leave Disclosure to the User's Question
 
 Under the European Union's AI Act, systems that interact directly with people must be designed so that those people are informed they are dealing with an AI. Cases where this is already obvious to a reasonably well-informed and observant person are exempt. The obligation falls on the provider of the system and has applied since 2 August 2026.
 
@@ -103,7 +103,7 @@ According to the Commission's explanation, the notice must come at the start of 
 
 From the user's point of view, the disclosure rule and this test complement each other: the rule concerns the start of the conversation, the test the moment the question is asked. The next part of the series looks at how chatbots respond to users in crisis tests.
 
-## How we read it
+## How We Read It
 
 We read the report titled Evaluating AI Models for Harmful Manipulation, dated December 2026 and prepared for the European Commission's AI Office. For this part we used the pages describing RealityTest and the data in two charts (p. 35, p. 36, p. 37). The caution about single runs and instructions to conceal comes from the part of the report on the validity and reproducibility of the evaluations. How the measurements are set up is covered in the [first part of the series](/en/news/ai-manipulation-risk-is-being-measured-through-concrete-scenarios/).
 

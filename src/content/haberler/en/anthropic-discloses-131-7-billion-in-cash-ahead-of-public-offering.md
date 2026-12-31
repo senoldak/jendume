@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic discloses $131.7 billion in cash ahead of public offering"
+title: "Anthropic Discloses $131.7 Billion in Cash Ahead of Public Offering"
 description: "AI lab Anthropic reported having $131.7 billion in cash and short-term investments in an S-1 filing with the SEC."
 category: ekonomi
 date: 2026-10-27T21:50:59.920Z

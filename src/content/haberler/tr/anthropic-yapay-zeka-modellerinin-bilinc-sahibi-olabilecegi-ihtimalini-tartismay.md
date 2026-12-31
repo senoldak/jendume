@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ modellerinin bilinç sahibi olabileceği ihtimalini tartışmaya açıyor"
+title: "Anthropic Yapay Zekâ Modellerinin Bilinç Sahibi Olabileceği İhtimalini Tartışmaya Açıyor"
 description: "Anthropic, Claude modellerinin bilinç sahibi olabileceği ihtimali üzerinde dururken, yapay zekâ etiği ve refahı konusunda yeni bir tartışma başlatıyor."
 category: perspektif
 date: 2026-10-17T05:50:56.104Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cisco, yapay zekâ ajanlarını denetleyen Project Quarry aracını açık kaynaklı yaptı"
+title: "Cisco, Yapay Zekâ Ajanlarını Denetleyen Project Quarry Aracını Açık Kaynaklı Yaptı"
 description: "Cisco, otonom yapay zekâ ajanlarının siber saldırılardaki davranışlarını tespit etmek ve veri sızıntılarını engellemek için geliştirdiği Project Quarry motorunu paylaştı."
 category: teknoloji
 date: 2026-10-28T13:51:34.689Z

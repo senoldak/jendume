@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "University of Colorado at Boulder araştırmacıları derin kopya videoları tespit eden yeni bir sistem geliştirdi"
+title: "University of Colorado at Boulder Araştırmacıları Derin Kopya Videoları Tespit Eden Yeni Bir Sistem Geliştirdi"
 description: "Araştırmacılar, video konferanslarda kullanılan yapay zekâ ürünü derin kopyaları çok daha az işlem gücüyle tespit edebilen yeni bir yöntem geliştirdi."
 category: bilim
 date: 2026-10-23T17:51:01.150Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Law enforcement agencies grapple with generative AI security risks"
+title: "Law Enforcement Agencies Grapple with Generative AI Security Risks"
 description: "US security authorities are sounding the alarm as bad actors increasingly use chatbots to plan attacks and anti-tech extremists target AI infrastructure."
 category: perspektif
 date: 2026-10-14T10:51:03.326Z

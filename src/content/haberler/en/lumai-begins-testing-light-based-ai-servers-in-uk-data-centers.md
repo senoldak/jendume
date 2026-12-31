@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Lumai begins testing light-based AI servers in UK data centers"
+title: "Lumai Begins Testing Light-Based AI Servers in UK Data Centers"
 description: "An Oxford-based startup is testing new server technology that uses light beams to perform AI calculations, aiming to drastically reduce energy consumption in data centers."
 category: teknoloji
 date: 2026-11-03T17:51:01.548Z

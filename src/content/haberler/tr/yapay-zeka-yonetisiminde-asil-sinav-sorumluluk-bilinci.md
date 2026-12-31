@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Şirketlerin asıl sınavı: Otomasyonda insan sorumluluğu"
+title: "Şirketlerin Asıl Sınavı: Otomasyonda İnsan Sorumluluğu"
 description: "Şirketler yapay zekâ yatırımlarına ağırlık verirken, süreçlerin denetimini ve insan sorumluluğunu yeniden tanımlamakta zorlanıyor."
 category: perspektif
 date: 2026-10-13T06:50:27.543Z

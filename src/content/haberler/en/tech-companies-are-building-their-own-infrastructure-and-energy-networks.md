@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tech companies are building their own infrastructure and energy networks"
+title: "Tech Companies Are Building Their Own Infrastructure and Energy Networks"
 description: "The rapid rise of artificial intelligence is pushing tech giants to bypass traditional power grids and telecommunications by building their own energy generation and optical networks."
 category: teknoloji
 date: 2026-10-24T13:51:01.006Z

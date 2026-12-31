@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Karpathy: Laboratuvardaki gerçek ile halkın gördüğü arasındaki uçurum büyüyor"
+title: "Karpathy: Laboratuvardaki Gerçek ile Halkın Gördüğü Arasındaki Uçurum Büyüyor"
 description: "Anthropic kurucu ortaklarından Andrej Karpathy, yapay zekânın halkın gördüğü yüzü ile laboratuvarlardaki kapasitesi arasında devasa bir uçurum olduğunu belirtti."
 category: yapay-zeka
 date: 2026-10-13T10:50:39.807Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Familiar, sesli yapay zekâ modellerinin konuşurken dinlemesini sağlayan yeni bir yöntem geliştirdi"
+title: "Familiar, Sesli Yapay Zekâ Modellerinin Konuşurken Dinlemesini Sağlayan Yeni Bir Yöntem Geliştirdi"
 description: "Mevcut metin tabanlı yapay zekâ modellerini, konuşma sırasında gelen düzeltmeleri anında algılayıp yanıtını değiştirebilecek şekilde uyarlayan yeni bir teknik duyuruldu."
 category: yapay-zeka
 date: 2026-12-09T13:50:54.221Z

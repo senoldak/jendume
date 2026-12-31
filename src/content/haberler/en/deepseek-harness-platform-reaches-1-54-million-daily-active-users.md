@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "DeepSeek Harness platform reaches 1.54 million daily active users"
+title: "DeepSeek Harness Platform Reaches 1.54 Million Daily Active Users"
 description: "DeepSeek's autonomous agent platform Harness has seen rapid adoption, growing its user base more than fivefold since its August launch."
 category: yapay-zeka
 date: 2026-11-09T11:50:51.003Z

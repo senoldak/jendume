@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Plato yapay zekâ ajanları için sanal iş yerleri kurmak üzere 16 milyon dolar yatırım aldı"
+title: "Plato Yapay Zekâ Ajanları İçin Sanal İş Yerleri Kurmak Üzere 16 Milyon Dolar Yatırım Aldı"
 description: "San Francisco merkezli girişim Plato, yapay zekâ ajanlarının gerçek işleri simülasyon ortamında öğrenebilmesi için 16 milyon dolar Seri A yatırım topladı."
 category: ekonomi
 date: 2026-10-28T17:51:38.873Z

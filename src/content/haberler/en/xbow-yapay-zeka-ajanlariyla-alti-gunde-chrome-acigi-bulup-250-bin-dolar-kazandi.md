@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "XBOW builds $250,000 Chrome exploit in six days using AI agents"
+title: "XBOW Builds $250,000 Chrome Exploit in Six Days Using AI Agents"
 description: "Security firm XBOW used OpenAI models and AI agents to build a reward-winning Chrome exploit chain in just six days."
 category: teknoloji
 date: 2026-10-17T15:50:56.276Z

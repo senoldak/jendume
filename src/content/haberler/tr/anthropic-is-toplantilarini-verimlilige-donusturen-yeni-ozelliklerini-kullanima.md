@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic, iş toplantılarını verimliliğe dönüştüren yeni özelliklerini kullanıma sundu"
+title: "Anthropic, İş Toplantılarını Verimliliğe Dönüştüren Yeni Özelliklerini Kullanıma Sundu"
 description: "Video konferanslara bir katılımcı gibi dahil olan yeni asistan özellikleri, toplantı esnasında not almayı, plan oluşturmayı ve veri analizini otomatikleştiriyor."
 category: yapay-zeka
 date: 2026-11-10T17:50:51.161Z

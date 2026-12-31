@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT advertising system hits $1 billion annualized revenue run rate"
+title: "ChatGPT Advertising System Hits $1 Billion Annualized Revenue Run Rate"
 description: "OpenAI has launched a conversational ad stack that has quickly scaled to significant commercial success."
 category: ekonomi
 date: 2026-12-07T19:50:54.691Z

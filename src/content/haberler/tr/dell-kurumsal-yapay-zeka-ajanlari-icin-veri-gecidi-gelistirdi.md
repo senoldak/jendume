@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Dell, kurumsal yapay zekâ ajanları için veri geçidi geliştirdi"
+title: "Dell, Kurumsal Yapay Zekâ Ajanları İçin Veri Geçidi Geliştirdi"
 description: "Dell Technologies, yapay zekâ ajanlarının veri erişimini ve doğruluk oranlarını artırmak amacıyla yeni bir veri geçidi çözümü tanıttı."
 category: teknoloji
 date: 2026-11-17T21:50:49.204Z

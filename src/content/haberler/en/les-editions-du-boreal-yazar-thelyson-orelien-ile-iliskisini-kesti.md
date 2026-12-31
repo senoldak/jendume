@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Les Éditions du Boréal ends relationship with novelist Thélyson Orélien"
+title: "Les Éditions Du Boréal Ends Relationship with Novelist Thélyson Orélien"
 description: "Canadian publisher Boréal has ended its relationship with author Thélyson Orélien following confirmation that artificial intelligence was used in his novel."
 category: perspektif
 date: 2026-10-22T03:50:54.679Z

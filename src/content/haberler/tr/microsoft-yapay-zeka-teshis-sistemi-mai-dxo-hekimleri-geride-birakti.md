@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft yapay zekâ teşhis sistemi MAI-DxO hekimleri geride bıraktı"
+title: "Microsoft Yapay Zekâ Teşhis Sistemi MAI-DxO Hekimleri Geride Bıraktı"
 description: "Microsoft'un yeni yapay zekâ teşhis aracı MAI-DxO, karmaşık vakalarda genel tıp hekimlerinden daha yüksek başarı oranı gösterdi."
 category: bilim
 date: 2026-10-22T19:51:05.575Z

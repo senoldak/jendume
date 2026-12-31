@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Zeni, muhasebe otomasyon platformunu diğer firmaların kullanımına açıyor"
+title: "Zeni, Muhasebe Otomasyon Platformunu Diğer Firmaların Kullanımına Açıyor"
 description: "Muhasebe süreçlerini hızlandırmak için geliştirilen otonom ajanlar, artık dışarıdaki muhasebe firmaları tarafından da kullanılabilecek."
 category: ekonomi
 date: 2026-12-09T15:51:06.574Z

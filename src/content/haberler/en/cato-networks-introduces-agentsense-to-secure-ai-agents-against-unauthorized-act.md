@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cato Networks introduces AgentSense to secure AI agents against unauthorized actions"
+title: "Cato Networks Introduces AgentSense to Secure AI Agents Against Unauthorized Actions"
 description: "Cato Networks has launched AgentSense, a new runtime capability designed to prevent AI agents from taking harmful actions even with proper permissions."
 category: teknoloji
 date: 2026-11-26T03:50:52.591Z

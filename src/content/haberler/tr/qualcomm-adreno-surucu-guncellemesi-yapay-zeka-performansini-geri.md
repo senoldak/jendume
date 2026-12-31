@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Qualcomm Adreno sürücü güncellemesi yapay zekâ performansını geri kazandırdı"
+title: "Qualcomm Adreno Sürücü Güncellemesi Yapay Zekâ Performansını Geri Kazandırdı"
 description: "Qualcomm, Adreno grafik sürücüsü ve GenieX yazılımı için yayınladığı güncellemelerle yerel yapay zekâ modellerinin çalışma hızını optimize etti."
 category: teknoloji
 date: 2026-12-23T09:51:09.085Z

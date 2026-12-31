@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz için S-1 belgesini ABD borsasına sundu"
+title: "Anthropic Halka Arz İçin S-1 Belgesini ABD Borsasına Sundu"
 description: "Yapay zekâ şirketi Anthropic, halka arz süreci kapsamında finansal verilerini ve olası riskleri içeren S-1 belgesini paylaştı."
 category: ekonomi
 date: 2026-10-27T05:51:02.005Z

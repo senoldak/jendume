@@ -10,7 +10,7 @@ dizi:
   sira: 1
   toplam: 4
 uretim: yazi-isleri
-title: "Amerikalıların yapay zekâ kaygısı en çok çevre konusunda arttı"
+title: "Amerikalıların Yapay Zekâ Kaygısı En Çok Çevre Konusunda Arttı"
 description: "Pew Research Center'ın Aralık 2026 raporuna göre yapay zekânın çevreye zarar vereceğini düşünen Amerikalıların payı iki yılda %25'ten %52'ye çıktı."
 category: "yapay-zeka"
 why_matters: "Olumsuz beklenti neredeyse her alanda arttı, ama aynı ölçüde değil. Alan alan bakınca kaygının nerede hızlandığı, nerede zaten yüksek olduğu ve nerede olumlu beklentinin ağır bastığı görülüyor."
@@ -29,7 +29,7 @@ Tek bir yapay zekâ kaygısından söz etmek bu yüzden zor: aynı teknoloji, so
 ![Dağılım grafik: Olumsuz beklenti en çok çevrede arttı: Başlangıçtaki olumsuz pay: Çevre: %25, Okul eğitimi: %34, Sanat ve eğlence: %39, Ekonomi: %31, Kişisel ilişkiler: %47, İşlerin yapılışı: %36, Sağlık hizmeti: %19, Haberler: %51; Puan artışı: Çevre: 27 puan, Okul eğitimi: 17 puan, Sanat ve eğlence: 13 puan, Ekonomi: 13 puan, Kişisel ilişkiler: 9 puan, İşlerin yapılışı: 8 puan, Sağlık hizmeti: 6 puan, Haberler: 3 puan.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-1.svg)
 *Olumsuz etki bekleyen ABD yetişkinlerinin payı (%) ve 2024–2026 arasındaki artışı (puan). Kaynak: Pew Research Center.*
 
-## Çevre, listenin altından üst sıralara çıktı
+## Çevre, Listenin Altından Üst Sıralara Çıktı
 
 2024'te çevreden daha az olumsuz görülen tek alan sağlık hizmetiydi. Ekonomi, okul eğitimi ve işlerin yapılışı için olumsuz etki bekleyenler, çevre için bekleyenlerden kalabalıktı. Ekim 2026'da ekonomi ve işlerin yapılışı çevrenin gerisinde kaldı; okul eğitimi %51 ile çevreye çok yakın, sanat ve eğlence de çevreyle aynı düzeyde.
 
@@ -40,7 +40,7 @@ Burada ele alınan alanlar içinde 2024'te olumsuz payın en yüksek olduğu ala
 ![Sıralama grafik: Çevre, olumsuz beklenti sıralamasında yukarı çıktı: Kişisel ilişkiler: 2024 yılında %47, 2026 yılında %56; Haberler: 2024 yılında %51, 2026 yılında %54; Çevre: 2024 yılında %25, 2026 yılında %52; Okul eğitimi: 2024 yılında %34, 2026 yılında %51; Ekonomi: 2024 yılında %31, 2026 yılında %44; Sağlık hizmeti: 2024 yılında %19, 2026 yılında %25.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-2.svg)
 *Gösterilen alanlar arasında, olumsuz etki bekleyen ABD yetişkinlerinin payına göre sıra. Kaynak: Pew Research Center.*
 
-## Çevrede artışın çoğu “çok olumsuz” yanıtından geldi
+## Çevrede Artışın Çoğu “Çok Olumsuz” Yanıtından Geldi
 
 Pew'un olumsuz payı iki yanıtın toplamı: “çok olumsuz” ve “biraz olumsuz”. Çevrede asıl hareket birincisinde. 2024'te %11 olan çok olumsuz etki bekleyenlerin payı 2026'da %32 oldu. Sorulan alanların hiçbirinde 2026'da bu yanıtı verenler çevredekinden kalabalık değil; toplam olumsuz payın en yüksek olduğu kişisel ilişkilerde bile oran %27.
 
@@ -51,7 +51,7 @@ Yayımlanan paylar kimin hangi yanıttan hangisine geçtiğini göstermiyor; kar
 ![Tablo: Çevrede olumsuz beklenti yanıtların yarısını geçti: 2024 yılında: Olumsuz: %25, Eşit: %25, Olumlu: %20, Emin değil: %30; 2026 yılında: Olumsuz: %52, Eşit: %17, Olumlu: %13, Emin değil: %17.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-3.svg)
 *Yapay zekânın çevreye etkisine dair ABD yetişkinlerinin yanıtları, yüzde. Kaynak: Pew Research Center.*
 
-## Okul eğitiminde de olumsuz görenler yarıya ulaştı
+## Okul Eğitiminde de Olumsuz Görenler Yarıya Ulaştı
 
 İkinci büyük artış, anaokulundan lisenin sonuna kadar uzanan okul eğitiminde: olumsuz etki bekleyenlerin payı 2024'te %34'tü, 2026'da %51'e çıktı. Çevrede olduğu gibi burada da sert yanıt güçlendi: “çok olumsuz” diyenler 11 puan arttı. İki alan aynı yöne gidiyor, ama çevrede hem toplam olumsuz pay hem de en sert yanıt daha hızlı büyüdü.
 
@@ -63,7 +63,7 @@ Ekonomi sorusunda sert ve ılımlı yanıtlar daha dengeli dağılıyor. “Çok
 
 İşlerin yapılışında da 2026'daki olumsuz pay ekonomiyle aynı, %44, ama artış daha küçük: 8 puan. İnsanların en az kararsız kaldığı alan da burası: “emin değilim” diyenler yalnız %8. Pew'un sorusu işin nasıl yapılacağına dair beklentiyi ölçüyor; [genç istihdamı](/tr/haber/yapay-zeka-genc-istihdami-genc-payi/) gibi işin kimde kalacağıyla ilgili konular bu sorunun dışında.
 
-## Kişisel ilişkilerde ve haberlerde kaygı baştan yüksekti
+## Kişisel İlişkilerde ve Haberlerde Kaygı Baştan Yüksekti
 
 En yüksek olumsuz pay kişisel ilişkilerde, en büyük artış ise çevrede. Yapay zekânın insanlar arasındaki ilişkileri olumsuz etkileyeceğini düşünenlerin payı 2024'te %47'ydi, 2026'da %56 oldu. Olumlu etki bekleyenler ise %7'de kalıyor; sorulan alanlar içinde bundan düşüğü yok. “Emin değilim” diyenlerin payı %16 ile çevredekine yakın.
 
@@ -72,7 +72,7 @@ En yüksek olumsuz pay kişisel ilişkilerde, en büyük artış ise çevrede. Y
 ![Isı tablosu: Çok olumsuz yanıtı en yüksek payı çevrede aldı: Çevre: Olumlu: %13, Çok olumsuz: %32, Emin değil: %17; Kişisel ilişkiler: Olumlu: %7, Çok olumsuz: %27, Emin değil: %16; Haberler: Olumlu: %10, Çok olumsuz: %29, Emin değil: %12; Okul eğitimi: Olumlu: %17, Çok olumsuz: %27, Emin değil: %12; Sağlık hizmeti: Olumlu: %40, Çok olumsuz: %12, Emin değil: %10.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-4.svg)
 *Gösterilen alanlarda ABD yetişkinlerinin yanıt payları, 2026, yüzde. Kaynak: Pew Research Center.*
 
-## Sağlık hizmetinde olumlu bekleyenler hâlâ önde
+## Sağlık Hizmetinde Olumlu Bekleyenler Hâlâ Önde
 
 Sağlık hizmetinde olumlu etki bekleyenler 2026'da olumsuz bekleyenlerin 15 puan önünde. Yetişkinlerin %40'ı yapay zekânın bu alana olumlu etki yapacağını düşünüyor, %25'i olumsuz. Sorulan öteki alanların hiçbirinde olumlu yanıtlar olumsuzları geçmiyor; olumlu payın ikinci en yüksek olduğu iş alanında bile oran %21.
 
@@ -85,7 +85,7 @@ Sağlık, bu nedenle genel eğilimin dışında değil, ama başka bir noktada d
 ![Eğim grafiği: Sağlıkta olumlu bekleyenler hâlâ olumsuz bekleyenlerden fazla: 2024 yılında: Olumlu: %44, Olumsuz: %19; 2026 yılında: Olumlu: %40, Olumsuz: %25.](/grafik/amerikalilarin-yapay-zeka-kaygisi-cevrede-artti/graf-5.svg)
 *Yapay zekânın sağlık hizmetine etkisini olumlu ya da olumsuz bekleyen ABD yetişkinleri, yüzde. Kaynak: Pew Research Center.*
 
-## Veri merkezi anketi de aynı yönü gösteriyor, nedeni göstermiyor
+## Veri Merkezi Anketi de Aynı Yönü Gösteriyor, Nedeni Göstermiyor
 
 Rapor, çevre kaygısındaki artışın nedenini açıklamıyor, yalnız kimlerde yoğunlaştığını söylüyor: Pew'a göre çevre ve eğitim kaygısındaki yükselişi genç yetişkinler sürüklüyor.
 
@@ -93,7 +93,7 @@ Pew'un 2026'da yaptığı başka bir araştırma veri merkezlerini konu alıyord
 
 İki sonuç yan yana konabilir, ama birbirine eklenemez. Sorular farklı, anketler ayrı ve karşılaştırmaların kapsadığı süre aynı değil: veri merkezi karşılaştırması aynı yılın içinde kalıyor, yapay zekâ karşılaştırması 2024'e uzanıyor. Ağustos 2026'da tamamlanan veri merkezi anketini 10.548 kişi yanıtladı; yapay zekâ anketinin örneklemi bundan küçük. Veri merkezleri hakkındaki görüşün yapay zekâ hakkındaki görüşü değiştirdiğini söyleyen bir bulgu da yok.
 
-## Beklentiyi ölçen yanıtlar zararın kanıtı değil
+## Beklentiyi Ölçen Yanıtlar Zararın Kanıtı Değil
 
 Çevre için olumsuz etki bekleyenlerin artması, yapay zekânın çevreye verdiği zararın aynı ölçüde arttığını göstermez. Çevresel bir ölçüm yapmayan anket, insanlara gelecek yirmi yıl için ne beklediklerini soruyor. “Olumsuz etki” sözünden ne anlaşılacağı da yanıtlayana bırakılmış.
 
@@ -101,7 +101,7 @@ Alanlar arasındaki küçük farklara fazla anlam yüklememek gerekiyor. Kişise
 
 İki anket, bir başlangıç ve bir bitiş noktası veriyor; aradaki aylarda görüşün düzenli mi yoksa sıçramayla mı değiştiği görünmüyor. Çevredeki artış bu belirsizliğe rağmen büyük; ne kadarının kalıcı olduğunu ise ancak aynı sorunun yeniden sorulması gösterebilir. Gençlerle yaşlıların yapay zekânın etkisini nasıl farklı gördüğü, sonraki bölümün konusu.
 
-## Nasıl okuduk
+## Nasıl Okuduk
 
 Okuduğumuz belge, Pew Research Center'ın Aralık 2026'da yayımladığı, Amerikalıların yapay zekâya bakışını konu alan rapor. Ana bulguyu s. 3'ten, anketin yöntemini s. 15'ten, yanıtların ayrıntılı dökümünü s. 24–25'teki tablolardan aldık. Alanların 2024'teki ve 2026'daki paylarını raporun internet sayfasındaki grafikten okuduk. Raporun sorduğu alanlardan ikisi, sitenin konu ilkelerinin dışında kaldığı için metinde ve grafiklerde yok; Pew bunlardan birindeki değişimi istatistiksel olarak anlamlı bulmuyor. Sorulan alanlar arasında yaptığımız karşılaştırmalar, bu iki alan hesaba katıldığında da geçerli.
 

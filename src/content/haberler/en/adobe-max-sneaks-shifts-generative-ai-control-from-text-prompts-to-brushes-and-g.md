@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Adobe MAX Sneaks shifts generative AI control from text prompts to brushes and gestures"
+title: "Adobe MAX Sneaks Shifts Generative AI Control from Text Prompts to Brushes and Gestures"
 description: "Adobe has unveiled 10 research projects that allow creators to guide generative AI using direct actions like brushing and dragging instead of typing complex text prompts."
 category: yapay-zeka
 date: 2026-11-12T11:50:52.435Z

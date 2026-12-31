@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hays APAC ve uzmanlar yapay zekânın işe alım süreçlerini nasıl dönüştürdüğünü inceliyor"
+title: "Hays APAC ve Uzmanlar Yapay Zekânın İşe Alım Süreçlerini Nasıl Dönüştürdüğünü İnceliyor"
 description: "Yapay zekâ araçlarının hem adaylar hem de işe alım uzmanları tarafından yoğun olarak kullanılması, iş arama ve eleme süreçlerini karmaşık bir kısır döngüye sokuyor."
 category: ekonomi
 date: 2026-12-04T15:50:49.231Z

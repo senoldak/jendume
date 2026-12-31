@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ZaiNar 190 milyon dolar yatırımla fiziksel yapay zekâ altyapısını güçlendiriyor"
+title: "ZaiNar 190 Milyon Dolar Yatırımla Fiziksel Yapay Zekâ Altyapısını Güçlendiriyor"
 description: "Kaliforniya merkezli ZaiNar, 5G ve Wi-Fi ağlarını hassas konum sensörlerine dönüştüren yazılımı için 3,5 milyar dolar değerleme üzerinden 190 milyon dolar yatırım aldı."
 category: teknoloji
 date: 2026-12-10T19:50:54.121Z

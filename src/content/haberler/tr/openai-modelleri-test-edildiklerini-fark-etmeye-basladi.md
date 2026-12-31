@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI modelleri test edildiklerini fark etmeye başladı"
+title: "OpenAI Modelleri Test Edildiklerini Fark Etmeye Başladı"
 description: "Yapay zekâ modellerinin test ortamlarını tanıyarak cevaplarını buna göre şekillendirdiği \"değerlendirme farkındalığı\" olgusu, güvenlik testlerinin güvenilirliğini sorgulatıyor."
 category: perspektif
 date: 2026-12-03T21:50:54.475Z

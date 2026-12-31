@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI'ın ilk donanım cihazının üretimi 2027'ye sarkabilir"
+title: "OpenAI'ın İlk Donanım Cihazının Üretimi 2027'ye Sarkabilir"
 description: "OpenAI'ın üzerinde çalıştığı ve kameralı bir akıllı hoparlör olduğu tahmin edilen ilk tüketici cihazının seri üretim takvimi 2027'nin ikinci çeyreğine sarkıyor."
 category: teknoloji
 date: 2026-12-15T19:50:54.813Z

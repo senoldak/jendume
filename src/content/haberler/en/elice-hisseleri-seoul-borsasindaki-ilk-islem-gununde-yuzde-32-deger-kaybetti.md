@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elice shares sink 32 percent in record-worst IPO debut in Seoul"
+title: "Elice Shares Sink 32 Percent in Record-Worst IPO Debut in Seoul"
 description: "South Korean AI data centre company Elice experienced a historic drop on its first trading day, raising questions about investor sentiment in AI infrastructure."
 category: ekonomi
 date: 2026-10-21T03:50:56.510Z

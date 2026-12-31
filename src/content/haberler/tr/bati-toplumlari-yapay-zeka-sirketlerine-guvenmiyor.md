@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Batı toplumları yapay zekâ şirketlerine güvenmiyor"
+title: "Batı Toplumları Yapay Zekâ Şirketlerine Güvenmiyor"
 description: "Altı ülkede yapılan geniş kapsamlı bir kamuoyu araştırması, halkın büyük çoğunluğunun yapay zekâ gelişiminin yavaşlatılmasını ve daha sıkı denetlenmesini istediğini ortaya koydu."
 category: perspektif
 date: 2026-12-26T15:50:54.333Z

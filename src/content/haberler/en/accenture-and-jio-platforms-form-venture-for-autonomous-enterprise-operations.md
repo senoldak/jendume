@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Accenture and Jio Platforms form venture for autonomous enterprise operations"
+title: "Accenture and Jio Platforms Form Venture for Autonomous Enterprise Operations"
 description: "Global consulting giant Accenture and India's Jio Platforms have launched a $480 million AI venture targeting the U.S. and European markets."
 category: ekonomi
 date: 2026-12-02T13:50:51.924Z

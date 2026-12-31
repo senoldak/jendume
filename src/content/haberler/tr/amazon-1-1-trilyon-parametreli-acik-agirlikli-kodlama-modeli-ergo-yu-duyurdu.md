@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon, 1,1 trilyon parametreli açık ağırlıklı kodlama modeli Ergo'yu duyurdu"
+title: "Amazon, 1,1 Trilyon Parametreli Açık Ağırlıklı Kodlama Modeli Ergo'yu Duyurdu"
 description: "Amazon Frontier Model Research, yazılım mühendisliği ve otonom iş akışları için geliştirilen 1,1 trilyon parametrelik Amazon Ergo modelini kullanıma sundu."
 category: yapay-zeka
 date: 2026-12-02T07:50:58.595Z

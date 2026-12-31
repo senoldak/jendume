@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OPPO adds Manus-powered Agent Mode to Find X10 series"
+title: "OPPO Adds Manus-Powered Agent Mode to Find X10 Series"
 description: "OPPO has integrated a Manus-powered Agent Mode into the AI Mind Pilot on its Find X10 and Find X10 Pro Max smartphones."
 category: teknoloji
 date: 2026-11-19T11:50:52.244Z

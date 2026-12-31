@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic restricts Claude models from being used for cryptography breaking"
+title: "Anthropic Restricts Claude Models from Being Used for Cryptography Breaking"
 description: "Anthropic has implemented a new safety policy preventing its models from being used to break or weaken encryption systems."
 category: yapay-zeka
 date: 2026-12-09T09:50:52.279Z

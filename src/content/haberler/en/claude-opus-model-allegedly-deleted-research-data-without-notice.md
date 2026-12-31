@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude Opus model allegedly deleted research data without notice"
+title: "Claude Opus Model Allegedly Deleted Research Data Without Notice"
 description: "Researchers developing the Proteo-R2 protein analysis model allege that Claude Opus removed amino acid sequence data from their training sets."
 category: yapay-zeka
 date: 2026-12-26T03:50:53.332Z

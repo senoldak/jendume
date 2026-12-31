@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cryptography world faces rumors of AI-driven encryption breakthrough"
+title: "Cryptography World Faces Rumors of AI-Driven Encryption Breakthrough"
 description: "Rumors that frontier AI models may have solved the mathematical challenge of factoring large numbers have sparked intense debate over the future of internet security."
 category: teknoloji
 date: 2026-11-30T17:50:52.705Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Lumina Foundation ve Gallup araştırması yapay zekânın giriş seviyesi istihdamı artırdığını ortaya koydu"
+title: "Lumina Foundation ve Gallup Araştırması Yapay Zekânın Giriş Seviyesi İstihdamı Artırdığını Ortaya Koydu"
 description: "Yeni bir çalışma, yapay zekânın işe alımları azaltmadığını, aksine giriş seviyesi pozisyonlarda artışa yol açtığını ve beşeri becerilerin önem kazandığını gösteriyor."
 category: ekonomi
 date: 2026-12-02T21:50:54.189Z

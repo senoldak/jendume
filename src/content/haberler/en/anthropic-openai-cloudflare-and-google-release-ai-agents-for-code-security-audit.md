@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic, OpenAI, Cloudflare and Google release AI agents for code security auditing"
+title: "Anthropic, OpenAI, Cloudflare and Google Release AI Agents for Code Security Auditing"
 description: "Four major technology labs have introduced multi-agent AI tools designed to hunt, validate, and patch security vulnerabilities in source code."
 category: teknoloji
 date: 2026-10-30T19:51:35.637Z

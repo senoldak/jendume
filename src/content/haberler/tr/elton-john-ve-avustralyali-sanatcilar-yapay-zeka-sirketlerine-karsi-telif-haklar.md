@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Elton John ve Avustralyalı sanatçılar yapay zekâ şirketlerine karşı telif haklarını savunuyor"
+title: "Elton John ve Avustralyalı Sanatçılar Yapay Zekâ Şirketlerine Karşı Telif Haklarını Savunuyor"
 description: "Elton John, 2026 Aria Ödülleri'nde sanatçıların eserlerinin izinsiz kullanılmasını önlemek amacıyla başlatılan yeni kampanyaya destek verdi."
 category: dunya
 date: 2026-11-18T09:50:52.538Z

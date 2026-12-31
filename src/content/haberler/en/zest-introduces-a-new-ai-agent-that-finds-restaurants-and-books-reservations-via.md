@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zest introduces a new AI agent that finds restaurants and books reservations via text"
+title: "Zest Introduces a New AI Agent That Finds Restaurants and Books Reservations via Text"
 description: "Restaurant discovery app Zest has launched an AI-powered concierge that allows users to find dining spots and book tables directly through text messages."
 category: teknoloji
 date: 2026-10-30T17:51:49.117Z

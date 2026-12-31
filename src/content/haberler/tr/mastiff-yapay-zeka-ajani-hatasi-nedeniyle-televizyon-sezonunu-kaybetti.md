@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mastiff'in televizyon sezonunu yapay zekâ ajanı nedeniyle kaybettiği öne sürüldü"
+title: "Mastiff'in Televizyon Sezonunu Yapay Zekâ Ajanı Nedeniyle Kaybettiği Öne Sürüldü"
 description: "İsveç yapımı reality yarışması The Challenge Sverige, sunucu sunucusunda yaşanan yapay zekâ kaynaklı olduğu öne sürülen bir veri silme olayının ardından ertelendi."
 category: yapay-zeka
 date: 2026-10-17T05:50:56.104Z

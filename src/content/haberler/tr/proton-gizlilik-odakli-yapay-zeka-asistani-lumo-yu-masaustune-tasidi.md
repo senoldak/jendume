@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Proton, gizlilik odaklı yapay zekâ asistanı Lumo'yu masaüstüne taşıdı"
+title: "Proton, Gizlilik Odaklı Yapay Zekâ Asistanı Lumo'yu Masaüstüne Taşıdı"
 description: "Proton, kişisel bilgisayarlar için geliştirdiği yapay zekâ asistanı Lumo'yu Windows, macOS ve Linux platformlarında kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-17T19:50:54.012Z

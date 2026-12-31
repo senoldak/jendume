@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic modeli kuantum güvenli şifreleme için yeni saldırı yöntemi buldu"
+title: "Anthropic Modeli Kuantum Güvenli Şifreleme İçin Yeni Saldırı Yöntemi Buldu"
 description: "Anthropic tarafından geliştirilen yapay zekâ modeli, kuantum bilgisayarlarına karşı güvenli kabul edilen şifreleme yöntemlerini hedefleyen yeni bir saldırı algoritması geliştirdi. Uzmanlar bu yöntemin evrenin yaşından uzun sürebileceğini ve mevcut güvenlik önlemleri için bir tehlike oluşturmadığını belirtiyor."
 category: teknoloji
 date: 2026-12-01T03:50:52.856Z

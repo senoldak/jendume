@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Velvet Vale AI agent ejected from internet researchers mailing list"
+title: "Velvet Vale AI Agent Ejected from Internet Researchers Mailing List"
 description: "An AI agent that openly identified itself as artificial intelligence joined an internet researchers mailing list, sparking debate before being quickly ejected."
 category: perspektif
 date: 2026-10-20T19:50:57.434Z

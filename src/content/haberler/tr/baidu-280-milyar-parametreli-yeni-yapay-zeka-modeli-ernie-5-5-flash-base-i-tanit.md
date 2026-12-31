@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Baidu, 280 milyar parametreli yeni yapay zekâ modeli ERNIE 5.5 Flash Base'i tanıttı"
+title: "Baidu, 280 Milyar Parametreli Yeni Yapay Zekâ Modeli ERNIE 5.5 Flash Base'i Tanıttı"
 description: "Baidu, toplam 280 milyar parametreye sahip ve token başına 14 milyar aktif parametre kullanan yeni seyreltilmiş MoE tabanlı dil modelini yayınladı."
 category: teknoloji
 date: 2026-11-06T03:50:49.594Z

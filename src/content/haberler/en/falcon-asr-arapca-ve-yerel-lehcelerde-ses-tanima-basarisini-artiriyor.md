@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Falcon-ASR brings advanced speech recognition to Arabic and local dialects"
+title: "Falcon-ASR Brings Advanced Speech Recognition to Arabic and Local Dialects"
 description: "The Technology Innovation Institute (TII) in Abu Dhabi has released Falcon-ASR, a 1.6-billion parameter speech recognition model tailored for Arabic and local dialects."
 category: yapay-zeka
 date: 2026-10-13T20:51:04.486Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Gemini modelleri şifreleme sistemlerini zayıflatmaya karşı korunuyor"
+title: "Google Gemini Modelleri Şifreleme Sistemlerini Zayıflatmaya Karşı Korunuyor"
 description: "Google, yapay zekâ modeli Gemini'ın yaygın şifreleme sistemlerini kırmak veya zayıflatmak için kullanılmasını önleyecek yeni güvenlik önlemleri getiriyor."
 category: teknoloji
 date: 2026-12-27T19:50:58.042Z

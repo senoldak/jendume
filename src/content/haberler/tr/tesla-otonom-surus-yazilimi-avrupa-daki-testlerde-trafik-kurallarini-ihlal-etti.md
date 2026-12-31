@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Tesla otonom sürüş yazılımı Avrupa'daki testlerde trafik kurallarını ihlal etti"
+title: "Tesla Otonom Sürüş Yazılımı Avrupa'daki Testlerde Trafik Kurallarını İhlal Etti"
 description: "Johanna.be tarafından yapılan testler, Tesla'nın Full Self-Driving yazılımının hız sınırlarını aştığını ve bisiklet yollarında hatalı manevralar yaptığını ortaya koydu."
 category: teknoloji
 date: 2026-11-14T17:50:51.807Z

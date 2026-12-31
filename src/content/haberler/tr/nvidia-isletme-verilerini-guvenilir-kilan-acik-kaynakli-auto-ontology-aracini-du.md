@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA işletme verilerini güvenilir kılan açık kaynaklı Auto Ontology aracını duyurdu"
+title: "NVIDIA İşletme Verilerini Güvenilir Kılan Açık Kaynaklı Auto Ontology Aracını Duyurdu"
 description: "NVIDIA, yapay zekâ ajanlarının veri ambarlarında doğru SQL sorguları yazmasını sağlayan açık kaynaklı Auto Ontology kütüphanesini yayımladı."
 category: teknoloji
 date: 2026-11-02T09:51:00.411Z

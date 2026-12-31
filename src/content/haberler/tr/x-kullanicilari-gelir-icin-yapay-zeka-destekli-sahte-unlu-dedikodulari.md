@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "X kullanıcıları gelir için yapay zekâ destekli sahte ünlü dedikoduları üretiyor"
+title: "X Kullanıcıları Gelir İçin Yapay Zekâ Destekli Sahte Ünlü Dedikoduları Üretiyor"
 description: "Sosyal medya kullanıcıları, yapay zekâ araçlarıyla ürettikleri kurgusal ünlü içerikleriyle etkileşim algoritmalarını manipüle edip gelir elde etmeye çalışıyor."
 category: yapay-zeka
 date: 2026-12-17T11:50:55.518Z

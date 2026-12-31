@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon launches TorchNeuron tool to bring AI apps to Trainium chips"
+title: "Amazon Launches TorchNeuron Tool to Bring AI Apps to Trainium Chips"
 description: "Amazon Web Services has released TorchNeuron, a new tool allowing AI startups to easily port their applications to Amazon's Trainium chips."
 category: teknoloji
 date: 2026-10-19T21:50:55.996Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Clark raises $11 million for AI agents automating corporate audit workflows"
+title: "Clark Raises $11 Million for AI Agents Automating Corporate Audit Workflows"
 description: "New York startup Clark launched 'Clerks,' autonomous AI employees designed to review documents and conduct tests for CPA firms."
 category: ekonomi
 date: 2026-11-02T17:51:00.306Z

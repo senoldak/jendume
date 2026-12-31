@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nebius 40 milyar dolarlık yatırım planıyla zorlu bir sınav veriyor"
+title: "Nebius 40 Milyar Dolarlık Yatırım Planıyla Zorlu Bir Sınav Veriyor"
 description: "Yapay zekâ altyapısı sağlayan Nebius, devasa yatırım planlarına rağmen veri merkezi inşaatlarındaki gecikmeler ve finansal risklerle karşı karşıya."
 category: ekonomi
 date: 2026-11-12T21:50:50.960Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Watch yeni özellikleri ile çevredeki konuşmaları kaydediyor"
+title: "Apple Watch Yeni Özellikleri ile Çevredeki Konuşmaları Kaydediyor"
 description: "Apple Watch modellerine eklenen yeni özellikler, çevredeki konuşmaları kaydedip Siri yapay zekâsı ile özetliyor."
 category: teknoloji
 date: 2026-12-05T17:50:53.100Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "ChatGPT, Gemini and Perplexity keep recommending scam websites to shoppers"
+title: "ChatGPT, Gemini and Perplexity Keep Recommending Scam Websites to Shoppers"
 description: "A new study reveals that leading AI chatbots including ChatGPT, Gemini, and Perplexity frequently recommend risky, fraudulent shopping websites to users."
 category: perspektif
 date: 2026-11-14T19:50:50.670Z

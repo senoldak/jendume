@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SpaceX seeks air permit for massive fuel cell system at Starmind data center"
+title: "SpaceX Seeks Air Permit for Massive Fuel Cell System at Starmind Data Center"
 description: "SpaceX has applied for an air permit to power its Starmind AI data center in Texas using a 4.3-gigawatt Bloom Energy fuel-cell installation."
 category: teknoloji
 date: 2026-12-01T21:50:52.612Z

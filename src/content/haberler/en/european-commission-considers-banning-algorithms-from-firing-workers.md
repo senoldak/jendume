@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "European Commission considers banning algorithms from firing workers · 10 December, midday"
+title: "European Commission Considers Banning Algorithms from Firing Workers · 10 December, Midday"
 description: "The European Commission is preparing to ban companies from using artificial intelligence tools to dismiss workers without responsible human oversight."
 category: dunya
 date: 2026-12-10T17:50:54.840Z

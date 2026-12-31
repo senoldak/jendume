@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Homebase yeni yapay zekâ asistanıyla vardiya yönetimini otomatikleştiriyor"
+title: "Homebase Yeni Yapay Zekâ Asistanıyla Vardiya Yönetimini Otomatikleştiriyor"
 description: "Saatlik çalışan ekipler için yazılımlar geliştiren Homebase, boş kalan vardiyaları dolduran ve idari işleri yöneten yeni yapay zekâ asistanını tanıttı."
 category: teknoloji
 date: 2026-10-20T17:50:55.962Z

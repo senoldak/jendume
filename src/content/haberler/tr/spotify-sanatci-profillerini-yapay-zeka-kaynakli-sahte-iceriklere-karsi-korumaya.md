@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Spotify sanatçı profillerini yapay zekâ kaynaklı sahte içeriklere karşı korumaya alıyor"
+title: "Spotify Sanatçı Profillerini Yapay Zekâ Kaynaklı Sahte İçeriklere Karşı Korumaya Alıyor"
 description: "Spotify, sanatçıların kendi adlarına yüklenen müzikleri denetlemelerine ve yapay zekâ ile üretilmiş sahte içerikleri profillerinden temizlemelerine olanak tanıyan yeni bir koruma aracını kullanıma sundu."
 category: yapay-zeka
 date: 2026-11-17T19:50:54.012Z

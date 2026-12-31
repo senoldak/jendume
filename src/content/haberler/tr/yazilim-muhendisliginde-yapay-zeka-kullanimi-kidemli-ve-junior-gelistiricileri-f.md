@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Yazılım mühendisliğinde yapay zekâ kullanımı kıdemli ve junior geliştiricileri farklı etkiliyor"
+title: "Yazılım Mühendisliğinde Yapay Zekâ Kullanımı Kıdemli ve Junior Geliştiricileri Farklı Etkiliyor"
 description: "Yazılım dünyasında yapay zekâ kod yazma süreçlerini hızlandırırken, junior geliştiricilerin yetişmesi ve deneyim kazanması konusunda soru işaretleri yaratıyor."
 category: teknoloji
 date: 2026-10-30T11:51:34.759Z

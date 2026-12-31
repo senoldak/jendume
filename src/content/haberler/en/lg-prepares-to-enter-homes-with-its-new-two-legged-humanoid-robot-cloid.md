@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "LG prepares to enter homes with its new two-legged humanoid robot CLOiD"
+title: "LG Prepares to Enter Homes with Its New Two-Legged Humanoid Robot CLOiD"
 description: "Moving beyond wheeled designs, LG is set to unveil its new two-legged humanoid robot at the CES 2027 exhibition."
 category: teknoloji
 date: 2026-12-03T13:50:52.747Z

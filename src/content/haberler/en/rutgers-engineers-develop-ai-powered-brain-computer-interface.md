@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Rutgers engineers develop AI-powered brain-computer interface"
+title: "Rutgers Engineers Develop AI-Powered Brain-Computer Interface"
 description: "Engineers at Rutgers University have developed a noninvasive brain-computer interface leveraging artificial intelligence to translate brain activity into communication much faster."
 category: bilim
 date: 2026-11-20T21:50:51.541Z

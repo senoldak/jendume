@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA and Microsoft launch Model Risk Bench for artificial intelligence safety"
+title: "NVIDIA and Microsoft Launch Model Risk Bench for Artificial Intelligence Safety"
 description: "NVIDIA, in collaboration with Microsoft and a broad ecosystem, introduced a suite of tools to help developers assess and mitigate risks in AI models."
 category: perspektif
 date: 2026-12-01T11:50:54.374Z

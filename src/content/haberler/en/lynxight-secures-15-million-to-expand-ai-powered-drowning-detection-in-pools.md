@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Lynxight secures $15 million to expand AI-powered drowning detection in pools"
+title: "Lynxight Secures $15 Million to Expand AI-Powered Drowning Detection in Pools"
 description: "Israel-based Lynxight has raised new funding to scale its software that transforms standard security cameras into intelligent drowning detection systems, with a focus on the US market."
 category: teknoloji
 date: 2026-12-08T15:50:58.437Z

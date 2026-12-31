@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Box, içerik arama sistemini Nvidia'nın Nemotron modeliyle güçlendiriyor"
+title: "Box, İçerik Arama Sistemini Nvidia'nın Nemotron Modeliyle Güçlendiriyor"
 description: "Kurumsal içerik platformu Box, yapay zekâ ajanlarının belgeler içindeki bilgileri daha hızlı ve hatasız bulmasını sağlayan yeni bir arama özelliğini duyurdu."
 category: teknoloji
 date: 2026-11-05T15:50:54.353Z

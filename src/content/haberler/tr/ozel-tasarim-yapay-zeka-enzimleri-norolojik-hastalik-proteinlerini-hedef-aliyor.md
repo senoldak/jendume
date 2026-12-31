@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Özel tasarım yapay zekâ enzimleri nörolojik hastalık proteinlerini hedef alıyor"
+title: "Özel Tasarım Yapay Zekâ Enzimleri Nörolojik Hastalık Proteinlerini Hedef Alıyor"
 description: "Araştırmacılar, yapay zekâ tabanlı protein tasarım araçlarını kullanarak belirli proteinleri ortadan ikiye bölebilen özel enzimler geliştirdi."
 category: bilim
 date: 2026-10-14T18:50:57.817Z

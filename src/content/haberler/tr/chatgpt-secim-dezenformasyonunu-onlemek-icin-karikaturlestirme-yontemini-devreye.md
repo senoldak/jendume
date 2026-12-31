@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ChatGPT seçim dezenformasyonunu önlemek için karikatürleştirme yöntemini devreye soktu"
+title: "ChatGPT Seçim Dezenformasyonunu Önlemek İçin Karikatürleştirme Yöntemini Devreye Soktu"
 description: "OpenAI, ChatGPT üzerinden oluşturulabilecek siyasi deepfake görselleri engellemek için yeni bir güvenlik önlemi getirdi ve fotogerçekçi talepleri otomatik olarak çizgi filme dönüştürüyor."
 category: perspektif
 date: 2026-10-27T17:51:02.057Z

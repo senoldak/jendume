@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Astra and Codex AI tools help discover new exoplanet candidates"
+title: "Astra and Codex AI Tools Help Discover New Exoplanet Candidates"
 description: "Two amateur astronomers used AI tools to examine public telescope data, identifying potential exoplanet signals and submitting their findings for professional review."
 category: bilim
 date: 2026-11-24T21:50:51.499Z

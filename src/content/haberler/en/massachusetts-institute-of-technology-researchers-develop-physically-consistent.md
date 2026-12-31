@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Massachusetts Institute of Technology researchers develop physically consistent AI models for chaotic systems"
+title: "Massachusetts Institute of Technology Researchers Develop Physically Consistent AI Models for Chaotic Systems"
 description: "Researchers at the Massachusetts Institute of Technology have developed a new approach to ensure machine learning models of complex chaotic systems remain within realistic physical bounds."
 category: bilim
 date: 2026-11-24T03:50:48.950Z

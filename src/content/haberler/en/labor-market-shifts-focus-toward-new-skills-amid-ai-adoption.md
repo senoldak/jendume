@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Labor market shifts focus toward new skills amid AI adoption"
+title: "Labor Market Shifts Focus Toward New Skills amid AI Adoption"
 description: "Artificial intelligence is fundamentally reshaping job descriptions and educational choices in the US, with employers prioritizing human-centric skills."
 category: ekonomi
 date: 2026-12-15T15:50:53.045Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Arama kişisel bilgi ajanına dönüştürülüyor"
+title: "Google Arama Kişisel Bilgi Ajanına Dönüştürülüyor"
 description: "Google, Arama hizmetini kullanıcıların kişisel bağlamını tanıyan ve eylem gerçekleştirebilen bir asistana dönüştürüyor."
 category: yapay-zeka
 date: 2026-12-01T21:50:52.612Z

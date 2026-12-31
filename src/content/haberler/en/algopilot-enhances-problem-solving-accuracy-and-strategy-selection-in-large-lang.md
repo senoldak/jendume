@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AlgoPilot enhances problem-solving accuracy and strategy selection in large language models"
+title: "AlgoPilot Enhances Problem-Solving Accuracy and Strategy Selection in Large Language Models"
 description: "Researchers have developed AlgoPilot, a reasoning system that helps large language models select the best problem-solving strategy and engineering tools."
 category: bilim
 date: 2026-12-10T05:50:50.623Z

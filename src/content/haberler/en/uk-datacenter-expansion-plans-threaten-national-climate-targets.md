@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK datacenter expansion plans threaten national climate targets"
+title: "UK Datacenter Expansion Plans Threaten National Climate Targets"
 description: "Plans for 140 new datacenters in the UK could consume over half of the nation's electricity, raising concerns about meeting net-zero climate goals."
 category: teknoloji
 date: 2026-12-04T07:50:49.798Z

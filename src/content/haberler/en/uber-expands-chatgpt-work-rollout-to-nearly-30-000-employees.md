@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Uber expands ChatGPT Work rollout to nearly 30,000 employees"
+title: "Uber Expands ChatGPT Work Rollout to Nearly 30,000 Employees"
 description: "Following a pilot program with 1,000 participants, Uber is expanding the use of ChatGPT Work to approximately 30,000 employees globally."
 category: ekonomi
 date: 2026-10-22T21:50:57.813Z

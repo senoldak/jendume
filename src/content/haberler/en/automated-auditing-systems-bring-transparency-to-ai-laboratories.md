@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Automated auditing systems bring transparency to AI laboratories"
+title: "Automated Auditing Systems Bring Transparency to AI Laboratories"
 description: "Researchers have developed a new method using trusted AI agents to securely audit the internal operations of AI laboratories."
 category: perspektif
 date: 2026-12-17T19:50:50.458Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ford ve Robert Half verileri yapay zekanın insan denetimine ihtiyacı olduğunu gösteriyor"
+title: "Ford ve Robert Half Verileri Yapay Zekanın İnsan Denetimine İhtiyacı Olduğunu Gösteriyor"
 description: "Yapay zekâ araçlarının eksik kalması nedeniyle şirketler deneyimli personellere yeniden yöneliyor, ancak bu durum maaş artışlarına aynı ölçüde yansımıyor."
 category: ekonomi
 date: 2026-11-08T21:50:49.935Z

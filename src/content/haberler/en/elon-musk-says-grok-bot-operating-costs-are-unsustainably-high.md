@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elon Musk says Grok Bot operating costs are unsustainably high"
+title: "Elon Musk Says Grok Bot Operating Costs Are Unsustainably High"
 description: "Elon Musk stated that the costs of running SpaceX's Grok Bot were unsustainably high relative to revenue, explaining why users ran out of weekly usage early."
 category: teknoloji
 date: 2026-11-02T15:51:02.238Z

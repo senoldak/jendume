@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SpaceX Super Intelligence, Grok ve Cursor'u tek pakette birleştirdi"
+title: "SpaceX Super Intelligence, Grok ve Cursor'u Tek Pakette Birleştirdi"
 description: "SpaceX Super Intelligence, X Premium, Grok ve Cursor hizmetlerini tek bir üyelik planı altında topladı."
 category: teknoloji
 date: 2026-10-13T20:51:04.486Z

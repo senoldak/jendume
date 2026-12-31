@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Humyn Labs robotik eğitim verisi için 47 milyon dolar yatırım aldı"
+title: "Humyn Labs Robotik Eğitim Verisi İçin 47 Milyon Dolar Yatırım Aldı"
 description: "Hindistan merkezli girişim, robotların fiziksel dünyada eğitilmesi için gereken verileri toplamak üzere 47 milyon dolarlık Seri A yatırımını tamamladı."
 category: ekonomi
 date: 2026-11-18T11:50:50.424Z

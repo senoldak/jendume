@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Iowa and Ohio voters prioritize AI safety over global race"
+title: "Iowa and Ohio Voters Prioritize AI Safety over Global Race"
 description: "A new public opinion survey reveals that voters prioritize safety measures over the urgency of winning the global AI race."
 category: dunya
 date: 2026-10-30T13:51:58.733Z

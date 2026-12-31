@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Cohere, 7 milyar Kanada doları hedefli yatırım turuyla rekor kırdı"
+title: "Cohere, 7 Milyar Kanada Doları Hedefli Yatırım Turuyla Rekor Kırdı"
 description: "Toronto merkezli yapay zekâ şirketi Cohere, Kanada teknoloji tarihindeki en büyük özel finansman turunu başlatarak değerlemesini 35,7 milyar Kanada dolarına taşımayı hedefliyor."
 category: ekonomi
 date: 2026-10-29T19:51:47.673Z

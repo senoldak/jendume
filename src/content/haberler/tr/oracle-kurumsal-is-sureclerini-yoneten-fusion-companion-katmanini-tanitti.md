@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Oracle kurumsal iş süreçlerini yöneten Fusion Companion katmanını tanıttı"
+title: "Oracle Kurumsal İş Süreçlerini Yöneten Fusion Companion Katmanını Tanıttı"
 description: "Oracle, çalışanların harici yapay zeka asistanları üzerinden kurumsal görevler başlatmasını sağlayan Fusion Companion'ı duyurdu."
 category: teknoloji
 date: 2026-10-27T13:51:00.538Z

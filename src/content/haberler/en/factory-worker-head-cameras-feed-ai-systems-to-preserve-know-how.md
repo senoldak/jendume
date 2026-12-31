@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Factory worker head cameras feed AI systems to preserve know-how"
+title: "Factory Worker Head Cameras Feed AI Systems to Preserve Know-How"
 description: "Factory workers are using head-mounted cameras to record their daily tasks, allowing AI systems to create interactive digital guides and boost production output."
 category: teknoloji
 date: 2026-12-15T13:51:00.045Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD seçimlerinde veri merkezi karşıtı tasarılar seçmenlerden büyük destek gördü"
+title: "ABD Seçimlerinde Veri Merkezi Karşıtı Tasarılar Seçmenlerden Büyük Destek Gördü"
 description: "2026 ABD ara seçimlerinde, veri merkezlerinin genişlemesine karşı sunulan 41 yasa tasarısının neredeyse tamamı seçmenler tarafından kabul edildi."
 category: dunya
 date: 2026-11-05T19:50:51.809Z

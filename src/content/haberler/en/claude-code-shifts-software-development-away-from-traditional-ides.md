@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Claude Code shifts software development away from traditional IDEs"
+title: "Claude Code Shifts Software Development Away from Traditional IDEs"
 description: "Microsoft CEO Satya Nadella discusses how Anthropic's Claude Code transformed software development by shifting workflows from IDEs to the command line."
 category: yapay-zeka
 date: 2026-11-17T03:50:50.054Z

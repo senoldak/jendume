@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Nscale faces investor pushback on its IPO valuation"
+title: "Nscale Faces Investor Pushback on Its IPO Valuation"
 description: "British AI cloud company Nscale is facing pushback from investors regarding its targeted 30 billion dollar valuation for its planned New York listing."
 category: ekonomi
 date: 2026-10-19T11:50:54.213Z

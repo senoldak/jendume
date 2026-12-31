@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "David Ellison yapay zekânın sinemada CGI'dan daha büyük bir dönüşüm yaratacağını öngörüyor"
+title: "David Ellison Yapay Zekânın Sinemada CGI'dan Daha Büyük Bir Dönüşüm Yaratacağını Öngörüyor"
 description: "Paramount Skydance yöneticisi David Ellison, yapay zekânın film yapım süreçlerinde CGI teknolojisinden çok daha kapsamlı bir değişim başlatabileceğini ifade etti."
 category: teknoloji
 date: 2026-11-10T07:50:55.211Z

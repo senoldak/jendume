@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Trump yönetimi yapay zekâ destekli siber saldırıları raporlama standartlarını tartışıyor"
+title: "Trump Yönetimi Yapay Zekâ Destekli Siber Saldırıları Raporlama Standartlarını Tartışıyor"
 description: "Trump'ın yapay zekâ görev gücü, otonom sistemlerin gerçekleştirdiği siber saldırıların raporlanması ve kritik altyapı güvenliği için yeni standartlar üzerinde çalışıyor."
 category: dunya
 date: 2026-11-13T09:50:52.256Z

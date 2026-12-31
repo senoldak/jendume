@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Rivian launches D2 robotaxi and new driving assistant"
+title: "Rivian Launches D2 Robotaxi and New Driving Assistant"
 description: "Rivian has introduced its new autonomous D2 robotaxi along with the Point to Point driving assistant."
 category: teknoloji
 date: 2026-12-10T11:51:06.838Z

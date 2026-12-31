@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI funds AI training for 25,000 young people in the UK"
+title: "OpenAI Funds AI Training for 25,000 Young People in the UK"
 description: "OpenAI is partnering with The King’s Trust to provide AI skills training to 25,000 young people who are currently not in education, employment, or training."
 category: ekonomi
 date: 2026-11-16T13:50:53.047Z

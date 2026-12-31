@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Human experience outperforms artificial intelligence in product innovation research"
+title: "Human Experience Outperforms Artificial Intelligence in Product Innovation Research"
 description: "A Georgia State University study reveals that while AI excels at technical tasks, human crowdsourcing remains superior for solving everyday user frustrations."
 category: yapay-zeka
 date: 2026-12-04T15:50:49.231Z

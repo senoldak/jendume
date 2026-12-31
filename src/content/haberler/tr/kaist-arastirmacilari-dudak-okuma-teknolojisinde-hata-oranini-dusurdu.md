@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "KAIST araştırmacıları dudak okuma teknolojisinde hata oranını düşürdü"
+title: "KAIST Araştırmacıları Dudak Okuma Teknolojisinde Hata Oranını Düşürdü"
 description: "Geliştirilen difüzyon tabanlı model, dudak hareketlerini analiz ederken hata oranını azaltıyor."
 category: bilim
 date: 2026-11-29T17:50:54.910Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SoftBank faces multi-billion dollar loss on AI data center energy infrastructure bet"
+title: "SoftBank Faces Multi-Billion Dollar Loss on AI Data Center Energy Infrastructure Bet"
 description: "A massive investment in natural gas power plants to fuel AI data centers has resulted in significant financial losses for SoftBank due to over-ordering."
 category: ekonomi
 date: 2026-11-12T17:50:52.116Z

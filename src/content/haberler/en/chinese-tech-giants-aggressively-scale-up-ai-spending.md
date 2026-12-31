@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chinese tech giants aggressively scale up AI spending"
+title: "Chinese Tech Giants Aggressively Scale Up AI Spending"
 description: "China's leading tech firms are pouring billions into AI infrastructure, but revenue from these labs remains significantly low compared to spending."
 category: ekonomi
 date: 2026-11-21T17:50:54.453Z

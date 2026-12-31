@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ambience Healthcare hastane yapay zekâ yazılımına iki yeni araç ekledi"
+title: "Ambience Healthcare Hastane Yapay Zekâ Yazılımına İki Yeni Araç Ekledi"
 description: "Ambience Healthcare, hastane ekiplerinin iş yükünü hafifletmek ve taburculuk süreçlerini hızlandırmak için yapay zekâ yazılımına iki yeni araç ekledi."
 category: teknoloji
 date: 2026-11-18T05:50:49.522Z

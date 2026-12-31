@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Axon Draft One polis raporu yazma aracı hataları ve riskleri tartışılıyor"
+title: "Axon Draft One Polis Raporu Yazma Aracı Hataları ve Riskleri Tartışılıyor"
 description: "Yapay zekâ destekli polis raporu yazma araçları ABD ve dünyada kullanılmaya başlandı, ancak uzmanlar hatalar ve doğruluk riskleri konusunda uyarıyor."
 category: perspektif
 date: 2026-12-03T19:50:53.303Z

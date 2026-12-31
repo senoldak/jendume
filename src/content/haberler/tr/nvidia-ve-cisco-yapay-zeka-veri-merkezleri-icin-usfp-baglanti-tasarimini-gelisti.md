@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "NVIDIA ve Cisco yapay zekâ veri merkezleri için USFP bağlantı tasarımını geliştirdi"
+title: "NVIDIA ve Cisco Yapay Zekâ Veri Merkezleri İçin USFP Bağlantı Tasarımını Geliştirdi"
 description: "NVIDIA ve Cisco, yapay zekâ veri merkezlerinde veri trafiğini yönetmek üzere hat başına 400 Gbps kapasite hedefleyen USFP optik modül tasarımını açıkladı."
 category: teknoloji
 date: 2026-10-18T15:50:56.641Z

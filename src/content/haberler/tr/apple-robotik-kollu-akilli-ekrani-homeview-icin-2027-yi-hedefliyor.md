@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, robotik kollu akıllı ekranı HomeView için 2027'yi hedefliyor"
+title: "Apple, Robotik Kollu Akıllı Ekranı HomeView İçin 2027'yi Hedefliyor"
 description: "Apple, ev otomasyonu ekosistemini genişletmek amacıyla robotik bir kol üzerine yerleştirilmiş 9 inçlik hareketli bir akıllı ekran geliştiriyor."
 category: teknoloji
 date: 2026-12-09T03:50:55.608Z

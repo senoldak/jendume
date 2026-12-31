@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Elon Musk leaks credit card details while promoting Grok AI assistant, leading to online prank backlash"
+title: "Elon Musk Leaks Credit Card Details While Promoting Grok AI Assistant, Leading to Online Prank Backlash"
 description: "Elon Musk showcased his Grok AI assistant's shopping capabilities by sharing an unredacted screenshot, which internet users quickly exploited."
 category: teknoloji
 date: 2026-10-17T07:50:57.459Z

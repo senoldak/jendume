@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Ground Truth projesi seçmen görüşmelerini yapay zekâ ile analiz ediyor"
+title: "Ground Truth Projesi Seçmen Görüşmelerini Yapay Zekâ ile Analiz Ediyor"
 description: "ABD'deki siyasi kampanyalar, seçmenlerle yapılan uzun sohbetleri anlamlandırmak için büyük dil modellerinden yararlanıyor."
 category: dunya
 date: 2026-10-19T11:50:54.213Z

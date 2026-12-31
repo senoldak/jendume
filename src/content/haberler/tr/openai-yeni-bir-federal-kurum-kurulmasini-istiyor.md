@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI yeni bir federal kurum kurulmasını istiyor"
+title: "OpenAI Yeni Bir Federal Kurum Kurulmasını İstiyor"
 description: "OpenAI yöneticisi Sam Altman, dünyanın en güçlü yapay zekâ sistemlerini denetlemek üzere yeni bir ABD federal kurumunun kurulmasını önerdi."
 category: dunya
 date: 2026-12-24T11:50:52.911Z

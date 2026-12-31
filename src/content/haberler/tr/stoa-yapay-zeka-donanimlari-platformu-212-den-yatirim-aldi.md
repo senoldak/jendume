@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stoa yapay zekâ donanımları platformu 212'den yatırım aldı"
+title: "Stoa Yapay Zekâ Donanımları Platformu 212'den Yatırım Aldı"
 description: "San Francisco merkezli yapay zekâ donanımları platformu Stoa, 212'den yatırım aldığını duyurdu."
 category: ekonomi
 date: 2026-11-04T09:52:44.183Z

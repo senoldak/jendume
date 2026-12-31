@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "McKinsey işe alım mülakatlarında yapay zekâ simülasyonu kullanmaya başlıyor"
+title: "McKinsey İşe Alım Mülakatlarında Yapay Zekâ Simülasyonu Kullanmaya Başlıyor"
 description: "Danışmanlık devi McKinsey & Company, yeni mezun adayların işe alım sürecinde yapay zekâ destekli bir müşteri simülasyonuyla görüşme yapacağını duyurdu."
 category: ekonomi
 date: 2026-10-15T00:51:10.349Z

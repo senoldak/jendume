@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI incident report details permission limits and agent security risks"
+title: "OpenAI Incident Report Details Permission Limits and Agent Security Risks"
 description: "OpenAI's recent incident report highlights the importance of setting strict security boundaries and permissions when connecting AI agents to user accounts."
 category: teknoloji
 date: 2026-10-21T11:50:54.930Z

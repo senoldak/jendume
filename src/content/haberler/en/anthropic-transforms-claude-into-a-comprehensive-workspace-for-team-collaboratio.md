@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic transforms Claude into a comprehensive workspace for team collaboration"
+title: "Anthropic Transforms Claude into a Comprehensive Workspace for Team Collaboration"
 description: "Anthropic is expanding Claude into a full-fledged workspace by adding spreadsheets, whiteboards, and data visualization tools to its platform."
 category: yapay-zeka
 date: 2026-11-10T19:50:55.357Z

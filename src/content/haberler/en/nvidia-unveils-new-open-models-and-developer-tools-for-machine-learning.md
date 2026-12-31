@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "NVIDIA unveils new open models and developer tools for machine learning"
+title: "NVIDIA Unveils New Open Models and Developer Tools for Machine Learning"
 description: "At the NeurIPS conference, NVIDIA introduced new open models and tools designed to help researchers tackle data shortages and accelerate AI development."
 category: teknoloji
 date: 2026-12-08T03:50:54.008Z

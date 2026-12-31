@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "US open records systems face severe strain from automated public data requests"
+title: "US Open Records Systems Face Severe Strain from Automated Public Data Requests"
 description: "AI-powered startups and automated tools are flooding US public offices with record requests, overwhelming local government workloads."
 category: teknoloji
 date: 2026-11-25T11:50:54.976Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Avustralya hükümeti iş yerlerinde yapay zekâ kullanımı için rehber yayımladı"
+title: "Avustralya Hükümeti İş Yerlerinde Yapay Zekâ Kullanımı İçin Rehber Yayımladı"
 description: "Hükümet, şirketlerin yapay zekâya geçiş sürecinde çalışan haklarını koruması ve şeffaf iletişim kurması için yeni bir rehber hazırladı."
 category: ekonomi
 date: 2026-11-12T07:50:52.101Z

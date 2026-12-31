@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "RapidCanvas secures 29 million dollars in Series B funding for enterprise AI"
+title: "RapidCanvas Secures 29 Million Dollars in Series B Funding for Enterprise AI"
 description: "RapidCanvas has raised 29 million dollars in a Series B funding round to scale its enterprise AI application platform."
 category: ekonomi
 date: 2026-10-16T23:20:56.430Z

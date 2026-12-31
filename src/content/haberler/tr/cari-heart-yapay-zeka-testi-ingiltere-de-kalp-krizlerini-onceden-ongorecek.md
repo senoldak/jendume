@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "CaRi-Heart yapay zekâ testi İngiltere'de kalp krizlerini önceden öngörecek"
+title: "CaRi-Heart Yapay Zekâ Testi İngiltere'de Kalp Krizlerini Önceden Öngörecek"
 description: "İngiltere'de hastalar, kalp krizlerini on yıl öncesinden tahmin edebilen yapay zekâ destekli CaRi-Heart testinden faydalanmaya başlayacak."
 category: bilim
 date: 2026-12-02T07:50:58.595Z

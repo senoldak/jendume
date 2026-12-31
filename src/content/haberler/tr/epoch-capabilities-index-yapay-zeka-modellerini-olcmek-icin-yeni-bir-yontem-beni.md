@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Epoch Capabilities Index, yapay zekâ modellerini ölçmek için yeni bir yöntem benimsedi"
+title: "Epoch Capabilities Index, Yapay Zekâ Modellerini Ölçmek İçin Yeni Bir Yöntem Benimsedi"
 description: "Yapay zekâ modellerinin yeteneklerini takip eden Epoch Capabilities Index, daha kesin ve güvenilir sonuçlar için istatistiksel bir modelleme yöntemine geçti."
 category: yapay-zeka
 date: 2026-11-04T21:50:51.597Z

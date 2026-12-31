@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft CEO'su Satya Nadella yapay zekânın insanlığa etkisini sorguluyor"
+title: "Microsoft CEO'su Satya Nadella Yapay Zekânın İnsanlığa Etkisini Sorguluyor"
 description: "Microsoft CEO'su Satya Nadella, yapay zekâ yarışının gelecekteki başarılardan ziyade bugünkü insan hayatını iyileştirmeye odaklanması gerektiğini vurguladı."
 category: perspektif
 date: 2026-12-28T18:00:54.637Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sandia National Laboratories uses AI to predict new alloy properties"
+title: "Sandia National Laboratories Uses AI to Predict New Alloy Properties"
 description: "Researchers have developed an AI model that predicts the performance of complex metal alloys using electron fingerprints, requiring significantly less training data."
 category: bilim
 date: 2026-11-18T21:50:51.394Z

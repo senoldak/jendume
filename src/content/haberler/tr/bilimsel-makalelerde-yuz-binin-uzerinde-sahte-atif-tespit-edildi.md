@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bilimsel makalelerde yüz binin üzerinde sahte atıf tespit edildi"
+title: "Bilimsel Makalelerde Yüz Binin Üzerinde Sahte Atıf Tespit Edildi"
 description: "Yapay zekâ modellerinin ürettiği sahte kaynaklar bilimsel literatürü doldururken, hakem denetim süreçleri bu hataların neredeyse yarısını gözden kaçırıyor."
 category: bilim
 date: 2026-12-26T11:50:58.744Z

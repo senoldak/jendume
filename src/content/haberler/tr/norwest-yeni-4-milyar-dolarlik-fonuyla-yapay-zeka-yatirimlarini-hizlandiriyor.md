@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Norwest yeni 4 milyar dolarlık fonuyla yapay zekâ yatırımlarını hızlandırıyor"
+title: "Norwest Yeni 4 Milyar Dolarlık Fonuyla Yapay Zekâ Yatırımlarını Hızlandırıyor"
 description: "Küresel yatırım şirketi Norwest, tarihindeki en büyük fonu olan 18. fonunu duyurarak yapay zekâ tabanlı girişimlere odaklanacağını açıkladı."
 category: ekonomi
 date: 2026-11-12T15:50:50.111Z

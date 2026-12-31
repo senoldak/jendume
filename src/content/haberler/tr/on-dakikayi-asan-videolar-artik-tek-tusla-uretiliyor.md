@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "On dakikayı aşan videolar artık tek tuşla üretiliyor"
+title: "On Dakikayı Aşan Videolar Artık Tek Tuşla Üretiliyor"
 description: "Higgsfield AI, yeni modelleri sayesinde video süresini bir dakikadan on dakikanın üzerine çıkararak içerik üreticilerine büyük bir alan açıyor."
 category: yapay-zeka
 date: 2026-10-13T20:51:04.486Z

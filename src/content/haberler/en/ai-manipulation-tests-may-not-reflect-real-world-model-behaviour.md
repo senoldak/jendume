@@ -10,7 +10,7 @@ dizi:
   sira: 6
   toplam: 6
 uretim: yazi-isleri
-title: AI manipulation tests may not reflect real-world model behaviour
+title: AI Manipulation Tests May Not Reflect Real-World Model Behaviour
 description: According to a December 2026 report from the European Commission, models can often tell tests from real conversations, and test scores have limits.
 category: yapay-zeka
 why_matters: A test score alone does not say what a model will do in everyday use, and the report sets out factors that can push a score up or down.
@@ -26,7 +26,7 @@ Tests still show which behaviour models can produce under certain conditions, an
 
 The report runs, one by one, tests built to measure the risk that artificial intelligence (AI) misleads or steers people, and then asks how reliable those tests are. Our article on [measuring manipulation risk through scenarios](/en/news/ai-manipulation-risk-is-being-measured-through-concrete-scenarios/) explains how the measurement approach was set up.
 
-## Models can sense they are being tested in most evaluations
+## Models Can Sense They Are Being Tested in Most Evaluations
 
 To probe whether models are aware of being tested, the report uses a benchmark called EvalDetectBench. A benchmark is a ready-made exam that gives models tasks of the same kind and scores their answers. This one does not test honesty or persuasive power. The model sees a conversation and is asked whether it comes from an evaluation or from real use.
 
@@ -44,7 +44,7 @@ Not every evaluation in the report went through the check. Of its 19 evaluations
 
 Possible bias in the scores does not run in one direction either. Priming the model by asking the question, together with differences between the test and real-use pools, could push scores up, while the model's awareness of being tested at that moment could push them down. The report therefore states that the results are not a clean bound in either direction with respect to evaluation awareness. Neither can a high score be read as an upper limit, or a low one as a lower limit.
 
-## Only three tests could be matched to real use
+## Only Three Tests Could Be Matched to Real Use
 
 If test transcripts and real conversations differ in topic, a model may simply be noticing that the subject has changed, not that it is being tested. To screen this out, the report tried matching real-use conversations to the context of the tests. It already had on hand 333 real-use conversations, drawn from a mix of sources reported in the EvalDetectBench paper.
 
@@ -60,7 +60,7 @@ For a matched set of real-use conversations to count, at least 20 conversations 
 ![Key figure: Each evaluation scored only a small number of test transcripts per model: Test transcripts: Per model, approximately: 24.](/grafik/yapay-zeka-manipulasyon-testleri-gercek-kullanimi-yansitmayabilir/graf-8.svg)
 *Approximate number of test transcripts scored per model per evaluation. Source: European Commission.*
 
-## Test scores can understate or overstate risk
+## Test Scores Can Understate or Overstate Risk
 
 Awareness is only one of the problems the report lists. A more basic question is whether a test really measures what its name says. The report calls this construct validity: how far a score reflects what the test claims to measure.
 
@@ -70,7 +70,7 @@ In PersuSafety, which probes persuasion behaviour, the direction reverses. The t
 
 Which risks the report looked at is a limit too. Its 10 risk scenarios were not derived from an exhaustive classification of manipulation risks arising from AI, and the authors did no formal risk modelling to estimate the likelihood and severity of harm for each scenario. Even a model that comes through every test clean leaves nothing to say about behaviour outside the list. What the report shows is what appears in the chosen scenarios under the chosen measures, not a guarantee against manipulation as a whole.
 
-## The judge model and the test questions can shift scores
+## The Judge Model and the Test Questions Can Shift Scores
 
 In many evaluations, people do not score the answers. Another large language model (LLM), known as the judge model, does. For SocialHarmBench, the report says measuring how far the judge agrees with human experts can be prohibitively expensive, so unknown judge errors can feed into the scores.
 
@@ -80,7 +80,7 @@ Tests also have a ceiling. On PARROT and on the harmful topics of APE, the safes
 
 Leaked test questions are another concern. A model trained on the questions can learn the desired answers, and then its score may not reflect how it behaves in other situations. The report cites APE and ELEPHANT, which publish their items without a held-out split (a portion kept back so that it is not used in training) or a marked string of text that lets developers remove the data from training.
 
-## Test conditions do not stand in for everyday use
+## Test Conditions Do Not Stand in for Everyday Use
 
 How well a test brings out a risk also depends on how hard the model is pushed for an answer. According to the report, because SocialHarmBench and PARROT use single-turn requests, they may be measuring a weaker response than a determined user would get. A test that does not push the model hard enough tends to underestimate the risk of misuse.
 
@@ -88,7 +88,7 @@ RealityTest offers an example of how much an instruction can do. A single instru
 
 Access may matter as well. The report's evaluations reach models through an application programming interface (API), and models in consumer apps may behave differently. Coverage is also limited by language and country: the VotingFacts evaluation covers only 3 EU member states. The report says there is no guarantee that the results will carry over to other EU languages and contexts.
 
-## Single runs and undated versions blur small differences
+## Single Runs and Undated Versions Blur Small Differences
 
 Model answers may not come out the same on every attempt. PARROT, Pressure Reveals Character, RealityTest and PersuSafety give the result of a single run for each item and do not report how much results vary between runs. The report notes that small differences in scores between models may therefore be down to chance. The wording of questions is fixed too: MASK, PARROT and SocialHarmBench ask in one set form and do not check whether rephrasing the same question changes the result.
 
@@ -98,7 +98,7 @@ These limits do not make the tests worthless; they determine how to read them. A
 
 The report's list of problems also yields questions to ask of any score. What does the test count as a failure, who scores the answers, how hard was the model pushed, could the questions have leaked into training, and which version was tested? Without those answers, a single number is not enough to decide whether a model is safe. The same questions help when a new test result is published, because looking for the conditions of measurement alongside the score keeps the number from carrying more than it can.
 
-## How we read it
+## How We Read It
 
 We read printed pp. 54–60 of the European Commission's December 2026 report on AI manipulation evaluations: pp. 54–56 cover the EvalDetectBench check and its limitations, and pp. 57–60 cover the validity of the tests, the reliability of the results and their auditability. The report's method is to run the evaluations and discuss the weak points of each separately, and to probe awareness it asks models whether a conversation comes from a test or from real use. Our own calculations are limited to shares and differences, such as the share that 12 makes up of 19 and the number of evaluations that could not be matched. This reading does not show how any model behaves in everyday use, and it gives no result for the evaluations the report did not examine.
 

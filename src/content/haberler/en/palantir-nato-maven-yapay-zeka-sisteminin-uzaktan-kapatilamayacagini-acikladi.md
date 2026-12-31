@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Palantir says NATO Maven AI system cannot be shut down remotely"
+title: "Palantir Says NATO Maven AI System Cannot Be Shut Down Remotely"
 description: "Palantir executive Louis Mosley stated that neither the company nor the US government can remotely shut down Maven, the AI battlefield system used by NATO."
 category: dunya
 date: 2026-10-22T07:51:00.585Z

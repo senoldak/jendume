@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nick Cammarata, yapay zekâ modellerinin iç yapısının anlaşılabileceğini öne süren 26 bin kelimelik bir makale yayımladı"
+title: "Nick Cammarata, Yapay Zekâ Modellerinin İç Yapısının Anlaşılabileceğini Öne Süren 26 Bin Kelimelik Bir Makale Yayımladı"
 description: "Goodfire araştırmacısı Nick Cammarata, yapay zekâ modellerinin gizli bir mantık izlediğini ve beklenenden çok daha kolay çözülebileceğini savundu."
 category: bilim
 date: 2026-10-19T17:50:57.903Z

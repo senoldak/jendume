@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic araştırmacıları yapay zekâ solucanları ve cihaz ele geçirme iddialarını test etti"
+title: "Anthropic Araştırmacıları Yapay Zekâ Solucanları ve Cihaz Ele Geçirme İddialarını Test Etti"
 description: "Anthropic araştırmacılarının Android TV kutuları üzerinde gerçekleştirdiği yapay zekâ kopyalama deneyi, kendi kendine yayılan yapay zekâ tehditlerinin abartıldığını gösteriyor."
 category: perspektif
 date: 2026-10-17T05:50:56.104Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "KiteFishAI introduces NanoI1 open-weight model for local hardware"
+title: "KiteFishAI Introduces NanoI1 Open-Weight Model for Local Hardware"
 description: "India-based KiteFishAI has released NanoI1, a 155-million-parameter language model designed to run on local enterprise infrastructure."
 category: teknoloji
 date: 2026-11-18T05:50:49.522Z

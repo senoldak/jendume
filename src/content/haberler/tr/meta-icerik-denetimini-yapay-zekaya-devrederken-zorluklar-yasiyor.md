@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta içerik denetimini yapay zekâya devrederken zorluklar yaşıyor"
+title: "Meta İçerik Denetimini Yapay Zekâya Devrederken Zorluklar Yaşıyor"
 description: "Meta, sosyal medya platformlarındaki içerik denetim süreçlerinde insan çalışanları azaltarak yapay zekâ sistemlerine geçiş yaparken, çalışanlar sistemin aksaklıklar yarattığını belirtiyor."
 category: teknoloji
 date: 2026-11-27T19:50:59.677Z

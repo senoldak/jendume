@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic blocks Claude Code from replicating existing video games"
+title: "Anthropic Blocks Claude Code from Replicating Existing Video Games"
 description: "Anthropic has introduced a new rule in Claude Code that prevents the AI model from recreating existing video games, even if names are changed."
 category: yapay-zeka
 date: 2026-11-01T03:50:58.761Z

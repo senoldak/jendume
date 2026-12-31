@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Spotify yapay zekâ odaklı stratejisi kapsamında iş gücünü yeniden yapılandırıyor"
+title: "Spotify Yapay Zekâ Odaklı Stratejisi Kapsamında İş Gücünü Yeniden Yapılandırıyor"
 description: "Müzik platformu Spotify, yapay zekâ odaklı dönüşüm stratejisi ve operasyonel verimlilik hedefleri doğrultusunda çalışan sayısında %5 oranında azaltmaya gidiyor."
 category: ekonomi
 date: 2026-12-09T15:51:06.574Z

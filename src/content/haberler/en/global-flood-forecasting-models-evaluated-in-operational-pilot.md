@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Global flood forecasting models evaluated in operational pilot"
+title: "Global Flood Forecasting Models Evaluated in Operational Pilot"
 description: "Global machine learning flood forecasts were evaluated alongside national operational systems in a pilot study with the World Meteorological Organization and four countries."
 category: bilim
 date: 2026-12-09T03:50:55.608Z

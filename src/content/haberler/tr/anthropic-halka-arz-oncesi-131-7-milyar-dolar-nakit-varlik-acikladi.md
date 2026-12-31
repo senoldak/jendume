@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic halka arz öncesi 131,7 milyar dolar nakit varlık açıkladı"
+title: "Anthropic Halka Arz Öncesi 131,7 Milyar Dolar Nakit Varlık Açıkladı"
 description: "Yapay zekâ şirketi Anthropic, SEC'e yaptığı S-1 başvurusunda 131,7 milyar dolar nakit ve kısa vadeli yatırıma sahip olduğunu duyurdu."
 category: ekonomi
 date: 2026-10-27T21:50:59.920Z

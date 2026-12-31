@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Veeam launches new security and data recovery platform for AI agents"
+title: "Veeam Launches New Security and Data Recovery Platform for AI Agents"
 description: "Veeam Software has introduced its Intelligent ResOps platform to help organizations track and reverse data modifications made by autonomous AI agents."
 category: teknoloji
 date: 2026-10-16T20:50:53.081Z

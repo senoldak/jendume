@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "IBM Consulting siber güvenlik lideri şirketlere yapay zekâ tehditleri karşısında başarısızlığı kabullenme çağrısı yaptı"
+title: "IBM Consulting Siber Güvenlik Lideri Şirketlere Yapay Zekâ Tehditleri Karşısında Başarısızlığı Kabullenme Çağrısı Yaptı"
 description: "IBM Consulting siber güvenlik yöneticisi Mark Hughes, yapay zekânın saldırıları makine hızına çıkardığını ancak şirketlerin insan hızında açık kapattığını belirtti."
 category: teknoloji
 date: 2026-11-25T05:50:52.498Z

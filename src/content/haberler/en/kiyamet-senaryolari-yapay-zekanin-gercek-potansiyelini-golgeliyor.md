@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Doomsday warnings are overshadowing the true potential of technology"
+title: "Doomsday Warnings Are Overshadowing the True Potential of Technology"
 description: "Cerebras CEO Andrew Feldman argues that constant apocalyptic narratives pushed by tech leaders obscure the massive health and societal benefits that advanced computing can deliver."
 category: perspektif
 date: 2026-10-13T22:51:05.691Z

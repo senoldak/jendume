@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "STMicroelectronics raises quarterly forecast on AI data centre demand"
+title: "STMicroelectronics Raises Quarterly Forecast on AI Data Centre Demand"
 description: "Franco-Italian chipmaker STMicroelectronics expects fourth-quarter revenue of $4.15 billion, driven by surging demand from AI data centres and satellite makers."
 category: ekonomi
 date: 2026-10-30T15:51:54.513Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "McKinsey yapay zekâ harcamalarını kontrol altına almaya çalışıyor"
+title: "McKinsey Yapay Zekâ Harcamalarını Kontrol Altına Almaya Çalışıyor"
 description: "Danışmanlık devi McKinsey, yapay zekâ token kullanımındaki hızlı artış ve yükselen maliyetler nedeniyle çalışanlarının harcamalarını incelemeye aldı."
 category: ekonomi
 date: 2026-12-26T17:50:56.706Z

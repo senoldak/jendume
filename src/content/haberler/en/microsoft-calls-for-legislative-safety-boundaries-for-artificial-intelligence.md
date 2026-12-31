@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft calls for legislative safety boundaries for artificial intelligence"
+title: "Microsoft Calls for Legislative Safety Boundaries for Artificial Intelligence"
 description: "Microsoft has urged the US Congress to enact comprehensive AI safety legislation by 2027 to address the risks of uncontrolled technological advancement."
 category: dunya
 date: 2026-12-09T11:50:54.108Z

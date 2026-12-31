@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Amazon urges software engineers to be pickier about artificial intelligence use"
+title: "Amazon Urges Software Engineers to Be Pickier About Artificial Intelligence Use"
 description: "Amazon released AI usage guidelines for software engineers, discouraging employees from excessive token consumption."
 category: teknoloji
 date: 2026-10-27T19:51:01.132Z

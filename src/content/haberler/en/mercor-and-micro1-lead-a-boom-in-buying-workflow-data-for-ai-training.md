@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mercor and Micro1 lead a boom in buying workflow data for AI training"
+title: "Mercor and Micro1 Lead a Boom in Buying Workflow Data for AI Training"
 description: "AI labs and startups are spending billions of dollars to acquire corporate emails, documents, and workflow data to train more advanced models."
 category: ekonomi
 date: 2026-11-06T17:50:53.223Z

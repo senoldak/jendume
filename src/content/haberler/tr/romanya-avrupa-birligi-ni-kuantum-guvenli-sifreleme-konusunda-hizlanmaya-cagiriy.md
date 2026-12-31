@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Romanya, Avrupa Birliği'ni kuantum güvenli şifreleme konusunda hızlanmaya çağırıyor"
+title: "Romanya, Avrupa Birliği'ni Kuantum Güvenli Şifreleme Konusunda Hızlanmaya Çağırıyor"
 description: "Romanya Dijitalleşme ve Yapay Zekâ Bakanı, kuantum bilgisayarların oluşturduğu risklere karşı Avrupa'nın şifreleme standartlarını güncelleme sürecini hızlandırması gerektiğini belirtti."
 category: dunya
 date: 2026-12-04T11:50:51.576Z

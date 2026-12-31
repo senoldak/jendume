@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Perplexity Mac uygulaması Codex ve Claude Code projelerini aktarıyor"
+title: "Perplexity Mac Uygulaması Codex ve Claude Code Projelerini Aktarıyor"
 description: "Perplexity, Mac uygulamasına getirdiği yeni özellik sayesinde kullanıcıların Codex ve Claude Code projelerini, becerilerini ve talimat dosyalarını doğrudan kendi sistemine aktarmasına imkân tanıyor."
 category: teknoloji
 date: 2026-12-20T07:50:53.875Z

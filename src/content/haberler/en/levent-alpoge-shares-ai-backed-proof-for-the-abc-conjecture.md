@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Levent Alpöge shares AI-backed proof for the ABC conjecture"
+title: "Levent Alpöge Shares AI-Backed Proof for the ABC Conjecture"
 description: "Anthropic researcher Levent Alpöge and colleagues released AI-assisted proof files and Lean verifications for the 41-year-old ABC conjecture."
 category: bilim
 date: 2026-12-21T11:50:56.615Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, Android uygulamasına telefon kontrolü ve asistan özellikleri getiriyor"
+title: "OpenAI, Android Uygulamasına Telefon Kontrolü ve Asistan Özellikleri Getiriyor"
 description: "ChatGPT Android uygulaması için geliştirilen yeni sürüm kodları, uygulamanın telefon araması yapma, SMS gönderme ve medya kontrolü gibi derin sistem yetenekleri kazanacağını ortaya koydu."
 category: teknoloji
 date: 2026-11-30T09:50:52.696Z

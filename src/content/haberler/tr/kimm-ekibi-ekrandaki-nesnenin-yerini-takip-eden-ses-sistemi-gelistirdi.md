@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "KIMM ekibi ekrandaki nesnenin yerini takip eden ses sistemi geliştirdi"
+title: "KIMM Ekibi Ekrandaki Nesnenin Yerini Takip Eden Ses Sistemi Geliştirdi"
 description: "Güney Kore'deki KIMM araştırmacıları, sesi ekranda görünen nesnenin bulunduğu noktadan çıkaran ve yapay zekâ kullanan yeni bir prototip geliştirdi."
 category: teknoloji
 date: 2026-10-20T03:50:55.572Z

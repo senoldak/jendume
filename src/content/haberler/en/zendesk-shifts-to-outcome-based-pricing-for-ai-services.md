@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Zendesk shifts to outcome-based pricing for AI services"
+title: "Zendesk Shifts to Outcome-Based Pricing for AI Services"
 description: "The customer service platform is moving away from per-seat pricing to a model where businesses pay for each problem solved by AI."
 category: teknoloji
 date: 2026-11-11T03:50:50.939Z

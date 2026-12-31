@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Choice restoran platformunu yapay zekâ katmanıyla güncelliyor"
+title: "Choice Restoran Platformunu Yapay Zekâ Katmanıyla Güncelliyor"
 description: "Prag merkezli restoran platformu Choice, işletmelerin menü yönetimi, pazarlama ve müşteri verilerini tek elden yönetmesini sağlayacak yapay zekâ katmanını duyurdu."
 category: teknoloji
 date: 2026-10-19T09:50:56.164Z

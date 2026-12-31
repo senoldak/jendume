@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google Research büyük dil modelleri için uyku aşamasını tanıttı"
+title: "Google Research Büyük Dil Modelleri İçin Uyku Aşamasını Tanıttı"
 description: "Google Research, büyük dil modellerinin sürekli öğrenmesini sağlayan ve felaket unutmayı önleyen yeni bir uyku çerçevesi geliştirdi."
 category: yapay-zeka
 date: 2026-10-27T17:51:02.057Z

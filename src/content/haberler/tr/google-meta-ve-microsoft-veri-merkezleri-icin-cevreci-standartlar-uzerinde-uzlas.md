@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Meta ve Microsoft veri merkezleri için çevreci standartlar üzerinde uzlaşıyor"
+title: "Google, Meta ve Microsoft Veri Merkezleri İçin Çevreci Standartlar Üzerinde Uzlaşıyor"
 description: "Teknoloji devleri ve çevre örgütleri, yapay zekâ altyapısının çevresel etkilerini sınırlamak amacıyla ortak bir çerçeve oluşturmak için masaya oturdu."
 category: teknoloji
 date: 2026-11-05T19:50:51.809Z

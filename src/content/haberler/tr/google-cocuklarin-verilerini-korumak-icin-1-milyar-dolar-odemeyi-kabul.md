@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, çocukların verilerini korumak için 1 milyar dolar ödemeyi kabul etti"
+title: "Google, Çocukların Verilerini Korumak İçin 1 Milyar Dolar Ödemeyi Kabul Etti"
 description: "Google, 13 yaş altı çocuklara yönelik veri ihlalleri ve yapay zekâ kullanımı nedeniyle FTC ile rekor bir uzlaşmaya vardı."
 category: dunya
 date: 2026-12-16T17:50:57.300Z

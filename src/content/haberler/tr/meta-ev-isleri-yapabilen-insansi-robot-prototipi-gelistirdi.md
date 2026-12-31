@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta ev işleri yapabilen insansı robot prototipi geliştirdi"
+title: "Meta Ev İşleri Yapabilen İnsansı Robot Prototipi Geliştirdi"
 description: "Meta, Çinli robotik şirketi Fourier ile iş birliği yaparak ev işlerinde insanlara yardımcı olmayı amaçlayan insansı bir robot prototipi üretti."
 category: teknoloji
 date: 2026-11-01T17:50:58.361Z

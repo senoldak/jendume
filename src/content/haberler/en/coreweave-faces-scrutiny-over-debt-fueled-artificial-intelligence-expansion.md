@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave faces scrutiny over debt-fueled artificial intelligence expansion"
+title: "CoreWeave Faces Scrutiny over Debt-Fueled Artificial Intelligence Expansion"
 description: "The specialized cloud provider CoreWeave is under investor pressure as its massive debt levels, used to fund AI data center infrastructure, raise concerns about financial stability."
 category: ekonomi
 date: 2026-11-10T15:50:54.454Z

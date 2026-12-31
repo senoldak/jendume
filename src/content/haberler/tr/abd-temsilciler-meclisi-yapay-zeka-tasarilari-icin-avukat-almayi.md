@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD Temsilciler Meclisi yapay zekâ tasarıları için avukat almayı planlıyor"
+title: "ABD Temsilciler Meclisi Yapay Zekâ Tasarıları İçin Avukat Almayı Planlıyor"
 description: "Yapay zekâ araçlarıyla hazırlanan tasarıların artması ve hukuki inceleme yükünün büyümesi üzerine ABD Temsilciler Meclisi kadrosunu genişletmeye hazırlanıyor."
 category: dunya
 date: 2026-12-26T15:50:54.333Z

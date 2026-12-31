@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "SAP negotiates purchase of business planning software startup Pigment"
+title: "SAP Negotiates Purchase of Business Planning Software Startup Pigment"
 description: "Software giant SAP is expanding its artificial intelligence capabilities by holding private talks to buy business planning startup Pigment."
 category: ekonomi
 date: 2026-12-22T07:50:54.913Z

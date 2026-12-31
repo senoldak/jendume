@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "VitVio ameliyathaneleri dijitalleştiren sistemini Meksika'ya taşıyor"
+title: "VitVio Ameliyathaneleri Dijitalleştiren Sistemini Meksika'ya Taşıyor"
 description: "Londra merkezli girişim VitVio, ameliyathanelerdeki iş akışını optimize eden Vetro sistemini Meksika'daki bir hastanede kullanıma sunuyor."
 category: teknoloji
 date: 2026-10-29T13:51:56.560Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Pliant B2B ödeme altyapısını yapay zekâ ajanlarına açmak için 80 milyon dolar yatırım aldı"
+title: "Pliant B2B Ödeme Altyapısını Yapay Zekâ Ajanlarına Açmak İçin 80 Milyon Dolar Yatırım Aldı"
 description: "Berlin merkezli fintech şirketi Pliant, kurumsal ödeme altyapısını yapay zekâ ajanlarına açmak amacıyla C Serisi turda 80 milyon dolar yatırım topladı."
 category: ekonomi
 date: 2026-11-04T19:50:54.161Z

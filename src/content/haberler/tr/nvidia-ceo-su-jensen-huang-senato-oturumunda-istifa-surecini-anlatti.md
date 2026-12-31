@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia CEO'su Jensen Huang Senato oturumunda istifa sürecini anlattı"
+title: "Nvidia CEO'su Jensen Huang Senato Oturumunda İstifa Sürecini Anlattı"
 description: "Nvidia CEO'su Jensen Huang, Senato Bankacılık Komitesi'nde verdiği ifadede şirket kurallarını ihlal ettiği için istifa ettiğini açıkladı."
 category: ekonomi
 date: 2026-12-03T19:50:53.303Z

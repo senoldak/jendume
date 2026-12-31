@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "OpenAI, bilgisayar kullanımını hızlandıran Skydive özelliğini kullanıma sundu"
+title: "OpenAI, Bilgisayar Kullanımını Hızlandıran Skydive Özelliğini Kullanıma Sundu"
 description: "OpenAI, ChatGPT'nin bilgisayar ekranını gerçek zamanlı olarak işleyip komutları yerine getirmesini sağlayan Skydive özelliğini duyurdu."
 category: yapay-zeka
 date: 2026-12-14T19:50:54.959Z

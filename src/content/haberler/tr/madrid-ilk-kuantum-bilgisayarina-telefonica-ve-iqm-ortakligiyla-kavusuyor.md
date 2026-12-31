@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Madrid ilk kuantum bilgisayarına Telefónica ve IQM ortaklığıyla kavuşuyor"
+title: "Madrid İlk Kuantum Bilgisayarına Telefónica ve IQM Ortaklığıyla Kavuşuyor"
 description: "Telefónica ve IQM Quantum Computers, 2026 yılının sonundan önce Madrid Politeknik Üniversitesi'ne 5 kubitlik bir IQM Spark kuantum bilgisayarı kurulacağını duyurdu."
 category: teknoloji
 date: 2026-10-23T11:51:02.167Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Constitutional democracy as an essential ingredient for AI safety"
+title: "Constitutional Democracy as an Essential Ingredient for AI Safety"
 description: "In the age of artificial intelligence, safety requires more than technical guardrails; safeguarding democracy and political freedom is vital."
 category: perspektif
 date: 2026-10-13T16:56:53.981Z

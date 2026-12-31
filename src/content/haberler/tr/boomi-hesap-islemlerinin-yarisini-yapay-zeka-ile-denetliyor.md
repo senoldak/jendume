@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Boomi hesap işlemlerinin yarısını yapay zekâ ile denetliyor"
+title: "Boomi Hesap İşlemlerinin Yarısını Yapay Zekâ ile Denetliyor"
 description: "Veri entegrasyon şirketi Boomi, hesap yönetim işlemlerinin yarısının yapay zekâ tarafından denetlendiğini açıkladı."
 category: ekonomi
 date: 2026-10-22T09:51:00.926Z

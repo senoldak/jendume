@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google Chrome brings Gemini integration to autofill feature"
+title: "Google Chrome Brings Gemini Integration to Autofill Feature"
 description: "Google Chrome is updating its autofill feature with Gemini integration, using Gmail data to fill forms faster."
 category: teknoloji
 date: 2026-10-29T11:52:11.682Z

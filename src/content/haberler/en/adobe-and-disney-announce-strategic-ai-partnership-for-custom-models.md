@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Adobe and Disney announce strategic AI partnership for custom models"
+title: "Adobe and Disney Announce Strategic AI Partnership for Custom Models"
 description: "Disney and Adobe have entered a multi-year strategic alliance to develop custom AI models for the entertainment giant's studios, theme parks, and sports operations."
 category: teknoloji
 date: 2026-11-09T17:50:54.175Z

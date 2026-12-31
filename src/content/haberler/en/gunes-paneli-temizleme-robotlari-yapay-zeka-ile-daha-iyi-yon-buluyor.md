@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Solar panel cleaning robots improve navigation with artificial intelligence"
+title: "Solar Panel Cleaning Robots Improve Navigation with Artificial Intelligence"
 description: "Researchers have developed a new dataset to enhance the AI models that guide panel cleaning robots through heavy dirt and glare."
 category: teknoloji
 date: 2026-10-17T09:50:58.218Z

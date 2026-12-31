@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Chinese AI companies struggle to monetize models"
+title: "Chinese AI Companies Struggle to Monetize Models"
 description: "The revenue gap between US and Chinese AI firms is widening due to fundamental differences in their business strategies."
 category: ekonomi
 date: 2026-11-12T17:50:52.116Z

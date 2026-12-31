@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google and MIT research analyzes AI adoption across scientific disciplines"
+title: "Google and MIT Research Analyzes AI Adoption Across Scientific Disciplines"
 description: "Google, Google DeepMind, and MIT FutureTech have released a comprehensive study detailing how AI is reshaping scientific research."
 category: bilim
 date: 2026-12-15T15:50:53.045Z

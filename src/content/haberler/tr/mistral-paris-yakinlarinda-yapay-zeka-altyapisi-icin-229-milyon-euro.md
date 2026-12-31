@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mistral Paris yakınlarında yapay zekâ altyapısı için 229 milyon euro borç aldı"
+title: "Mistral Paris Yakınlarında Yapay Zekâ Altyapısı İçin 229 Milyon Euro Borç Aldı"
 description: "Avrupalı yapay zekâ girişimi Mistral, Paris yakınlarında hesaplama kapasitesini artırmak amacıyla altı bankadan 229 milyon euro finansman sağladı."
 category: ekonomi
 date: 2026-12-15T11:50:54.824Z

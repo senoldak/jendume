@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Eski yazılımlar yapay zekâ ile baştan yazılıyor"
+title: "Eski Yazılımlar Yapay Zekâ ile Baştan Yazılıyor"
 description: "BotMan AI, bilgi grafikleri kullanarak eski yazılım sistemlerini yeni mimarilere otonom bir şekilde taşıyan yeni bir yaklaşım geliştirdi."
 category: teknoloji
 date: 2026-10-13T22:51:05.691Z

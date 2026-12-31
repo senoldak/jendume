@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Thermosphr, binaların enerji tüketimini yöneten yapay zekâ sistemi için 9 milyon euro yatırım aldı"
+title: "Thermosphr, Binaların Enerji Tüketimini Yöneten Yapay Zekâ Sistemi İçin 9 Milyon Euro Yatırım Aldı"
 description: "Berlin merkezli girişim, ticari binaların enerji yönetimini otomatikleştiren sistemiyle enerji tüketimini %30 oranında düşürmeyi hedefliyor."
 category: teknoloji
 date: 2026-12-02T09:50:59.395Z

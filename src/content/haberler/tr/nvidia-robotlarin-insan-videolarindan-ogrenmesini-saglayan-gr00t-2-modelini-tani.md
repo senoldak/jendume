@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia, robotların insan videolarından öğrenmesini sağlayan GR00T 2 modelini tanıttı"
+title: "Nvidia, Robotların İnsan Videolarından Öğrenmesini Sağlayan GR00T 2 Modelini Tanıttı"
 description: "Nvidia, robotların hassas el becerileri kazanmasını sağlayan açık kaynaklı yeni yapay zekâ modeli GR00T 2'yi duyurdu."
 category: teknoloji
 date: 2026-11-09T15:50:50.985Z

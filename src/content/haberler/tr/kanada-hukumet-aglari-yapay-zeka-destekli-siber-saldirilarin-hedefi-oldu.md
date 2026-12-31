@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Kanada hükümet ağları yapay zekâ destekli siber saldırıların hedefi oldu"
+title: "Kanada Hükümet Ağları Yapay Zekâ Destekli Siber Saldırıların Hedefi Oldu"
 description: "Kanada hükümeti, ağlarında tespit edilen yetkisiz erişimlerin yapay zekâ destekli araçlar tarafından gerçekleştirildiğini duyurdu."
 category: dunya
 date: 2026-12-01T09:51:04.218Z

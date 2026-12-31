@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "HackerOne and software teams struggle with surge in AI-generated bug reports"
+title: "HackerOne and Software Teams Struggle with Surge in AI-Generated Bug Reports"
 description: "As AI models improve, cybersecurity researchers are using these tools to identify and report software vulnerabilities, creating a massive workload for maintainers."
 category: perspektif
 date: 2026-12-20T15:51:07.117Z

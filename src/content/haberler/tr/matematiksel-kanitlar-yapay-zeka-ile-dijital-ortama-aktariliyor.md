@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Matematiksel kanıtlar yapay zekâ ile dijital ortama aktarılıyor"
+title: "Matematiksel Kanıtlar Yapay Zekâ ile Dijital Ortama Aktarılıyor"
 description: "Yapay zekâ sistemleri, insanlık tarihinin en uzun matematiksel kanıtlarını başarıyla doğrulayarak matematiğin dijitalleşmesinde yeni bir dönem başlattı."
 category: bilim
 date: 2026-11-18T13:50:57.193Z

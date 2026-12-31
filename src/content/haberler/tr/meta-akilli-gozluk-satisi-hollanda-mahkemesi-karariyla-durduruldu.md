@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta akıllı gözlük satışı Hollanda mahkemesi kararıyla durduruldu"
+title: "Meta Akıllı Gözlük Satışı Hollanda Mahkemesi Kararıyla Durduruldu"
 description: "Hollanda mahkemesi, gizlilik riskleri nedeniyle Meta akıllı gözlüklerinin satışını yasakladı ve yapay zekâ eğitimi için veri kullanımını durdurdu."
 category: perspektif
 date: 2026-12-25T15:50:53.429Z

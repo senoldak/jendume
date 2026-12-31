@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Hollywood yönetmenleri storyboard süreçlerinde yapay zekâya geçiyor"
+title: "Hollywood Yönetmenleri Storyboard Süreçlerinde Yapay Zekâya Geçiyor"
 description: "James Cameron, Martin Scorsese ve Steven Soderbergh gibi dev isimler, filmlerin görsel taslaklarını hazırlamak için yapay zekâ araçlarını kullanmaya başladı."
 category: perspektif
 date: 2026-11-10T13:50:53.026Z

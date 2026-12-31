@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Salesforce ve AWS otonom yapay zekâ ajanlarını birleştiriyor"
+title: "Salesforce ve AWS Otonom Yapay Zekâ Ajanlarını Birleştiriyor"
 description: "Salesforce ve Amazon Web Services, kurumsal verileri ve yapay zekâ ajanlarını tek bir çalışma alanında buluşturan yeni bir entegrasyon duyurdu."
 category: teknoloji
 date: 2026-11-30T19:50:52.133Z

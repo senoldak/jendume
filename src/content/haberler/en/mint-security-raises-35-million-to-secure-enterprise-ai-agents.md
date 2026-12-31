@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mint Security raises $35 million to secure enterprise AI agents"
+title: "Mint Security Raises $35 Million to Secure Enterprise AI Agents"
 description: "Mint Security has secured $35 million in funding to help companies monitor and secure their autonomous AI agents."
 category: ekonomi
 date: 2026-12-01T17:51:05.276Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "AgentPhone, yapay zekâ ajanlarına özel telefon numaraları sağlamak için 4,5 milyon dolar topladı"
+title: "AgentPhone, Yapay Zekâ Ajanlarına Özel Telefon Numaraları Sağlamak İçin 4,5 Milyon Dolar Topladı"
 description: "Yapay zekâ ajanlarının insan müdahalesi olmadan telefon görüşmeleri yapmasını sağlayan altyapı girişimi, yeni yatırımını duyurdu."
 category: teknoloji
 date: 2026-12-09T15:51:06.574Z

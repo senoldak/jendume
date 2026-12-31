@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "MoEngage transforms 400 internal APIs into agent tools via AgentCore Gateway"
+title: "MoEngage Transforms 400 Internal APIs into Agent Tools via AgentCore Gateway"
 description: "Customer engagement platform MoEngage utilized Amazon Bedrock AgentCore Gateway to securely expose hundreds of private APIs to AI agents without public internet exposure."
 category: teknoloji
 date: 2026-10-29T17:52:11.586Z

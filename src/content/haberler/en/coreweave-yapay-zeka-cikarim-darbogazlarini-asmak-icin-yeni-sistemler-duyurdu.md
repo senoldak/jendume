@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "CoreWeave targets AI inference bottlenecks with full-stack optimization"
+title: "CoreWeave Targets AI Inference Bottlenecks with Full-Stack Optimization"
 description: "Cloud provider CoreWeave has introduced new full-stack optimizations and a dedicated platform to address the growing demand for faster and cheaper AI inference workloads."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

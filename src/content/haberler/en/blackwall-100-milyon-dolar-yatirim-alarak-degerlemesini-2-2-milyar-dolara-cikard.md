@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Blackwall raises 100 million dollars and quadruples valuation to 2.2 billion dollars"
+title: "Blackwall Raises 100 Million Dollars and Quadruples Valuation to 2.2 Billion Dollars"
 description: "Estonian cybersecurity company Blackwall has quadrupled its valuation to 2.2 billion dollars following a new funding round."
 category: ekonomi
 date: 2026-10-20T17:50:55.962Z

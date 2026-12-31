@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Grand Theft Auto VI kodları yapay zekâ ile bilgisayara uyarlandı"
+title: "Grand Theft Auto VI Kodları Yapay Zekâ ile Bilgisayara Uyarlandı"
 description: "Yapay zekâ kodlama araçları, konsol oyunlarının bilgisayar versiyonlarına uyarlanma sürecini hızlandırarak oyun sektörünün geleneksel iş modellerini sarsıyor."
 category: teknoloji
 date: 2026-11-27T15:50:49.872Z

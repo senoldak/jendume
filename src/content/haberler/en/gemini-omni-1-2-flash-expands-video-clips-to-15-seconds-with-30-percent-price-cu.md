@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Gemini Omni 1.2 Flash expands video clips to 15 seconds with 30 percent price cut"
+title: "Gemini Omni 1.2 Flash Expands Video Clips to 15 Seconds with 30 Percent Price Cut"
 description: "Google has updated its video generation model, extending clip duration to 15 seconds and reducing costs by 30 percent."
 category: teknoloji
 date: 2026-11-05T19:50:51.809Z

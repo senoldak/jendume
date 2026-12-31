@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Fortinet introduces new security service to protect enterprise AI usage"
+title: "Fortinet Introduces New Security Service to Protect Enterprise AI Usage"
 description: "Fortinet has announced a new security service integrated into existing firewall infrastructure to make enterprise artificial intelligence usage secure."
 category: teknoloji
 date: 2026-10-29T21:51:39.618Z

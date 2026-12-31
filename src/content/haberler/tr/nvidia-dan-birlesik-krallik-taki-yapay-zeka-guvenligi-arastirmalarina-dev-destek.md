@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nvidia'dan Birleşik Krallık'taki yapay zekâ güvenliği araştırmalarına dev destek"
+title: "Nvidia'dan Birleşik Krallık'taki Yapay Zekâ Güvenliği Araştırmalarına Dev Destek"
 description: "Dünyanın en değerli şirketi Nvidia, yapay zekâ güvenlik araştırmalarını desteklemek amacıyla Birleşik Krallık'a beş yıl sürecek 250 milyon dolarlık bilgi işlem gücü bağışlıyor."
 category: dunya
 date: 2026-10-14T10:51:03.326Z

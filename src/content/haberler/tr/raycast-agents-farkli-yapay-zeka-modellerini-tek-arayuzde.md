@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Raycast Agents farklı yapay zekâ modellerini tek arayüzde birleştiriyor"
+title: "Raycast Agents Farklı Yapay Zekâ Modellerini Tek Arayüzde Birleştiriyor"
 description: "Raycast, farklı yapay zekâ modelleri arasında geçiş yapmayı sağlayan yeni uygulamasıyla geliştiricilerin iş akışını kolaylaştırıyor."
 category: teknoloji
 date: 2026-12-19T11:50:58.405Z

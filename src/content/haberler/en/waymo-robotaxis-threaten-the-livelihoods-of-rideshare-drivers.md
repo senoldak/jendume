@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Waymo robotaxis threaten the livelihoods of rideshare drivers"
+title: "Waymo Robotaxis Threaten the Livelihoods of Rideshare Drivers"
 description: "The rapid expansion of autonomous vehicles on city streets is sparking major economic concerns and protests among traditional rideshare and taxi drivers."
 category: ekonomi
 date: 2026-10-31T11:51:55.401Z

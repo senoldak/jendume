@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple, macOS güncellemesi ile yapay zekâ uygulamalarının disk erişimini kısıtlamaya hazırlanıyor"
+title: "Apple, macOS Güncellemesi ile Yapay Zekâ Uygulamalarının Disk Erişimini Kısıtlamaya Hazırlanıyor"
 description: "Apple, macOS 27.3 kodlarında yapay zekâ ajanları ve diğer uygulamaların Tam Disk Erişimi almasını zorlaştıracak yeni bir düzenleme üzerinde çalışıyor."
 category: teknoloji
 date: 2026-11-08T21:50:49.935Z

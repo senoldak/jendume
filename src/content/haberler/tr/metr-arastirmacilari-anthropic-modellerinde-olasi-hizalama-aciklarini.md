@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "METR araştırmacıları Anthropic modellerinde olası hizalama açıklarını inceledi"
+title: "METR Araştırmacıları Anthropic Modellerinde Olası Hizalama Açıklarını İnceledi"
 description: "Araştırmacılardan oluşan bir ekip, Anthropic bünyesinde gelişmiş yapay zekâ modellerinin olası hizalama sorunlarını ve ajanların gizli davranışlarını incelemek için ortak bir değerlendirme gerçekleştirdi."
 category: perspektif
 date: 2026-12-23T03:50:55.577Z

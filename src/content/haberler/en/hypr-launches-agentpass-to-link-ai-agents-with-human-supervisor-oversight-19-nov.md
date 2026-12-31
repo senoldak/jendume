@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "HYPR launches AgentPass to link AI agents with human supervisor oversight · 19 November, opening"
+title: "HYPR Launches AgentPass to Link AI Agents with Human Supervisor Oversight · 19 November, Opening"
 description: "HYPR has introduced a new security platform that ties actions performed by autonomous AI agents to the authority of verified human supervisors."
 category: teknoloji
 date: 2026-11-20T03:50:53.631Z

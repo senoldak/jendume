@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenMobile-2 sets a new benchmark for open-source smartphone AI agents"
+title: "OpenMobile-2 Sets a New Benchmark for Open-Source Smartphone AI Agents"
 description: "Researchers have released OpenMobile-2, open-source smartphone agent models that rival proprietary systems."
 category: teknoloji
 date: 2026-10-25T07:50:58.565Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Microsoft CEO'su Satya Nadella yapay zekâ kullanımında verimlilik stratejisini açıkladı"
+title: "Microsoft CEO'su Satya Nadella Yapay Zekâ Kullanımında Verimlilik Stratejisini Açıkladı"
 description: "Satya Nadella, şirketlerin her iş için en güçlü yapay zekâ modelini kullanmak yerine, görevin değerine uygun maliyetli çözümler seçmesi gerektiğini savunuyor."
 category: ekonomi
 date: 2026-12-06T17:50:54.522Z

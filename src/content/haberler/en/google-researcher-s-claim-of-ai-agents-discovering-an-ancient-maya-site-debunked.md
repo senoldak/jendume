@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google researcher's claim of AI agents discovering an ancient Maya site debunked"
+title: "Google Researcher's Claim of AI Agents Discovering an Ancient Maya Site Debunked"
 description: "A Google AI researcher claimed his autonomous agents found an unrecorded Maya site in Mexico, but archaeologists revealed the location was already mapped years ago."
 category: perspektif
 date: 2026-11-13T19:50:51.882Z

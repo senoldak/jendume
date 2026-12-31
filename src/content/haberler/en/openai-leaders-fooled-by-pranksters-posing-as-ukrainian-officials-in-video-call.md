@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI leaders fooled by pranksters posing as Ukrainian officials in video call"
+title: "OpenAI Leaders Fooled by Pranksters Posing as Ukrainian Officials in Video Call"
 description: "Top national security and strategic initiative leaders at OpenAI were tricked by Russian pranksters posing as Ukrainian government officials."
 category: perspektif
 date: 2026-11-13T17:50:54.274Z

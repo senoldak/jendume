@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Publisher licenses journalism for Google AI models"
+title: "Publisher Licenses Journalism for Google AI Models"
 description: "A publishing organization has entered into a multiyear agreement allowing Google to utilize its journalism within the tech company's AI products."
 category: yapay-zeka
 date: 2026-12-16T15:50:55.660Z

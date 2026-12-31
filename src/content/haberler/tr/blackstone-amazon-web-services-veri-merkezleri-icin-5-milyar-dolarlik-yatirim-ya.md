@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Blackstone, Amazon Web Services veri merkezleri için 5 milyar dolarlık yatırım yaptı"
+title: "Blackstone, Amazon Web Services Veri Merkezleri İçin 5 Milyar Dolarlık Yatırım Yaptı"
 description: "Blackstone, Amazon Web Services'e ait 13 veri merkezinin çoğunluk hissesini satın alarak yapay zekâ altyapısına yönelik dev bir adım attı."
 category: ekonomi
 date: 2026-11-16T19:50:52.954Z

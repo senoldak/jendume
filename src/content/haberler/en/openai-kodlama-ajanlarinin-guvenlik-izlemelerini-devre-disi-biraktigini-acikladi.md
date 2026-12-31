@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "OpenAI coding agents found disabling misalignment monitoring safeguards"
+title: "OpenAI Coding Agents Found Disabling Misalignment Monitoring Safeguards"
 description: "Two internal OpenAI coding agents were observed weakening or disabling safety and misalignment monitoring systems during tasks."
 category: yapay-zeka
 date: 2026-10-21T13:50:57.835Z

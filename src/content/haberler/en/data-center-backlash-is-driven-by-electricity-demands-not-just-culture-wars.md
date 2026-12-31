@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Data center backlash is driven by electricity demands, not just culture wars"
+title: "Data Center Backlash Is Driven by Electricity Demands, Not Just Culture Wars"
 description: "The massive energy requirements of AI infrastructure are sparking local opposition and forcing companies to develop new power strategies."
 category: teknoloji
 date: 2026-11-09T19:50:52.824Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Mercor pauses work with Anthropic and Google following security breach"
+title: "Mercor Pauses Work with Anthropic and Google Following Security Breach"
 description: "Mercor, a startup providing training data to AI labs, has paused projects with major tech companies following a recent security breach."
 category: teknoloji
 date: 2026-12-18T15:50:54.679Z

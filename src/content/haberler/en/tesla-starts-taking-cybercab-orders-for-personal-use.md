@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Tesla starts taking Cybercab orders for personal use"
+title: "Tesla Starts Taking Cybercab Orders for Personal Use"
 description: "Tesla has started accepting orders for its steering wheel-free Cybercab for personal use among select customers."
 category: teknoloji
 date: 2026-11-14T15:50:52.197Z

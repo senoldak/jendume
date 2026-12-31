@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Agentic AI workloads are shifting from public cloud to on-premises infrastructure"
+title: "Agentic AI Workloads Are Shifting from Public Cloud to On-Premises Infrastructure"
 description: "As agentic AI adoption grows, enterprises are moving away from renting cloud services in favor of owning their own computing hardware."
 category: teknoloji
 date: 2026-11-20T17:50:53.802Z

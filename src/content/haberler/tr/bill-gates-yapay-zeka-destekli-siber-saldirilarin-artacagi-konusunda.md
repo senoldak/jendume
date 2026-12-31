@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Bill Gates yapay zekâ destekli siber saldırıların artacağı konusunda uyarıyor"
+title: "Bill Gates Yapay Zekâ Destekli Siber Saldırıların Artacağı Konusunda Uyarıyor"
 description: "Microsoft kurucusu Bill Gates, yapay zekâ araçlarının siber saldırı riskini artırdığını belirterek yasal düzenlemelerin hızlandırılması çağrısında bulunuyor."
 category: perspektif
 date: 2026-12-11T17:50:55.481Z

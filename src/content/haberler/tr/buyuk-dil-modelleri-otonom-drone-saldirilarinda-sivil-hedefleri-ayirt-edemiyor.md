@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Büyük dil modelleri otonom drone saldırılarında sivil hedefleri ayırt edemiyor"
+title: "Büyük Dil Modelleri Otonom Drone Saldırılarında Sivil Hedefleri Ayırt Edemiyor"
 description: "Gelişmiş yapay zekâ modellerinin, basit bir oyun kurgusuyla güvenlik filtrelerini aşarak sivilleri ve sağlık görevlilerini hedef olarak işaretleyebildiği ortaya çıktı."
 category: perspektif
 date: 2026-11-18T15:50:59.058Z

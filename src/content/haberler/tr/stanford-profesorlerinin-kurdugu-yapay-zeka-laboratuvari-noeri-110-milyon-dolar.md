@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Stanford profesörlerinin kurduğu yapay zekâ laboratuvarı Noeri, 110 milyon dolar yatırım aldı"
+title: "Stanford Profesörlerinin Kurduğu Yapay Zekâ Laboratuvarı Noeri, 110 Milyon Dolar Yatırım Aldı"
 description: "Stanford Üniversitesi profesörleri tarafından kurulan Noeri; Nvidia ve Cisco gibi devlerin desteğiyle, eğitimden sonra da kendi kendini geliştirmeye devam eden yapay zekâ sistemleri inşa ediyor."
 category: ekonomi
 date: 2026-11-16T18:50:58.163Z

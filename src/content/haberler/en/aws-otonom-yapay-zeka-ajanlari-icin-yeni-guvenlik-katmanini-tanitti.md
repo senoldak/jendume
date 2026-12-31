@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "AWS introduces new security framework for autonomous AI agents"
+title: "AWS Introduces New Security Framework for Autonomous AI Agents"
 description: "Amazon Web Services announced a new security approach designed to help enterprises grant more autonomy to AI agents while maintaining strict control."
 category: teknoloji
 date: 2026-10-17T05:50:56.104Z

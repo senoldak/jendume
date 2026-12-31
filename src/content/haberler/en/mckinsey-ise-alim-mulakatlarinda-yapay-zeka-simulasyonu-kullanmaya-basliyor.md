@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "McKinsey introduces AI client simulation for job interviews"
+title: "McKinsey Introduces AI Client Simulation for Job Interviews"
 description: "Consulting firm McKinsey & Company is implementing a 10-minute AI client simulation for entry-level candidates as part of its hiring process."
 category: ekonomi
 date: 2026-10-15T00:51:10.349Z

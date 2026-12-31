@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Paul Christiano yapay zekâ kaynaklı risklerin bir yıl içinde ölümcül olabileceğini savundu"
+title: "Paul Christiano Yapay Zekâ Kaynaklı Risklerin Bir Yıl İçinde Ölümcül Olabileceğini Savundu"
 description: "OpenAI Vakfı Yönetim Kurulu üyesi Paul Christiano, yapay zekâ sistemlerinin hızlı gelişiminin insanlık için varoluşsal bir tehdit oluşturabileceği konusunda uyarılarda bulundu."
 category: perspektif
 date: 2026-11-17T03:50:50.054Z

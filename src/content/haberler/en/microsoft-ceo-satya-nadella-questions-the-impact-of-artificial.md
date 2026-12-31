@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Microsoft CEO Satya Nadella questions the impact of artificial intelligence"
+title: "Microsoft CEO Satya Nadella Questions the Impact of Artificial Intelligence"
 description: "Microsoft CEO Satya Nadella argues that the AI race should focus on improving the lives of people living rather than just pursuing future achievements."
 category: perspektif
 date: 2026-12-28T18:00:54.637Z

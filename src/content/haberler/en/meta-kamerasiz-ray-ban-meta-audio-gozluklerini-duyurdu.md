@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta introduces camera-free Ray-Ban Meta Audio smart glasses"
+title: "Meta Introduces Camera-Free Ray-Ban Meta Audio Smart Glasses"
 description: "Meta has launched its new camera-free Ray-Ban Meta Audio glasses, integrating an AI assistant and audio features for everyday convenience."
 category: teknoloji
 date: 2026-10-18T11:50:54.743Z

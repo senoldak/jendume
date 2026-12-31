@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meizu introduces AI Cube as a new AI-focused device"
+title: "Meizu Introduces AI Cube as a New AI-Focused Device"
 description: "Meizu is preparing to introduce AI Cube, a new square-screened device designed as an alternative to traditional smartphones with a focus on AI interactions."
 category: teknoloji
 date: 2026-12-28T18:00:54.637Z

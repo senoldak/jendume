@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Nick Clegg çocukların yapay zekâ sohbet botlarından korunması gerektiğini söyledi"
+title: "Nick Clegg Çocukların Yapay Zekâ Sohbet Botlarından Korunması Gerektiğini Söyledi"
 description: "Eski başbakan yardımcısı Nick Clegg, çocukların ve savunmasız kişilerin yapay zekâ sohbet botlarını canlı bir varlık sanarak kandırılabileceği konusunda uyardı."
 category: perspektif
 date: 2026-12-08T19:50:54.853Z

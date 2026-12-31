@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Molecule.one and Google use autonomous AI lab to drive chemistry discovery"
+title: "Molecule.one and Google Use Autonomous AI Lab to Drive Chemistry Discovery"
 description: "An AI team developed by Molecule.one and Google has successfully identified a promising chemistry area and conducted automated lab experiments."
 category: bilim
 date: 2026-11-30T17:50:52.705Z

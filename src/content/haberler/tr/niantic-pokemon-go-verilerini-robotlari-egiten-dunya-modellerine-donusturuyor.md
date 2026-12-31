@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Niantic, Pokémon Go verilerini robotları eğiten dünya modellerine dönüştürüyor"
+title: "Niantic, Pokémon Go Verilerini Robotları Eğiten Dünya Modellerine Dönüştürüyor"
 description: "Pokémon Go oyununun arkasındaki Niantic, topladığı çevre verilerini robotların ve otonom araçların fizik kurallarını öğrenmesini sağlayan dünya modellerine uyarlıyor."
 category: yapay-zeka
 date: 2026-11-08T11:50:50.079Z

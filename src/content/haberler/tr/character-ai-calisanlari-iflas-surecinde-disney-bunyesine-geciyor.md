@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Character.AI çalışanları iflas sürecinde Disney bünyesine geçiyor"
+title: "Character.AI Çalışanları İflas Sürecinde Disney Bünyesine Geçiyor"
 description: "İflas korumasına başvuran Character.AI ile anlaşan Disney, en az 60 çalışana iş teklifinde bulundu ve çalışanların büyük bölümü bu teklifi kabul etti."
 category: ekonomi
 date: 2026-10-19T13:50:58.281Z

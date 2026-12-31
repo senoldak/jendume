@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Stanford and UC Berkeley researchers introduce TokenGate to speed up long-context AI prefill by up to 11.3x"
+title: "Stanford and UC Berkeley Researchers Introduce TokenGate to Speed Up Long-Context AI Prefill by up to 11.3x"
 description: "Stanford and UC Berkeley researchers have released TokenGate, a new module that significantly accelerates long-context prefill times and reduces memory usage in large language models."
 category: yapay-zeka
 date: 2026-10-25T13:50:57.227Z

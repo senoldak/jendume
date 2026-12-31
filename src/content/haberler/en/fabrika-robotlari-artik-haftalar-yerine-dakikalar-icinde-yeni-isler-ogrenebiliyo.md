@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Factory robots can now learn new tasks in minutes instead of weeks"
+title: "Factory Robots Can Now Learn New Tasks in Minutes Instead of Weeks"
 description: "Industrial Next introduces AI-driven robotic stations designed to reconfigure production lines in minutes rather than weeks."
 category: teknoloji
 date: 2026-10-14T00:50:25.740Z

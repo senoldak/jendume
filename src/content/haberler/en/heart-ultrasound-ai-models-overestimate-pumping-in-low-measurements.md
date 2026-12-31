@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Heart ultrasound AI models overestimate pumping in low measurements"
+title: "Heart Ultrasound AI Models Overestimate Pumping in Low Measurements"
 description: "Researchers at Rice University and Houston Methodist found that two AI models tended to overestimate heart pumping when reference measurements were low."
 category: bilim
 date: 2026-12-22T03:51:10.132Z

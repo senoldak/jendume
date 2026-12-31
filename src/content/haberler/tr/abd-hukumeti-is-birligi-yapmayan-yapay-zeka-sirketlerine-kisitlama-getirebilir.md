@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "ABD hükümeti iş birliği yapmayan yapay zekâ şirketlerine kısıtlama getirebilir"
+title: "ABD Hükümeti İş Birliği Yapmayan Yapay Zekâ Şirketlerine Kısıtlama Getirebilir"
 description: "Pentagon teknoloji sorumlusu Emil Michael, kurallara uymayan yapay zekâ laboratuvarlarına karşı ihracat kısıtlamalarının kullanılabileceğini belirtti."
 category: dunya
 date: 2026-10-19T15:51:16.207Z

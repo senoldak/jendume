@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Google, Microsoft, Anthropic ve OpenAI yeni tarama standardını destekliyor"
+title: "Google, Microsoft, Anthropic ve OpenAI Yeni Tarama Standardını Destekliyor"
 description: "Google, Microsoft, Anthropic ve OpenAI, web sitelerinin yapay zekâ eğitim verilerini tek bir hamleyle engellemesini sağlayacak yeni bir standart için güç birliği yapıyor."
 category: teknoloji
 date: 2026-10-31T03:51:33.047Z

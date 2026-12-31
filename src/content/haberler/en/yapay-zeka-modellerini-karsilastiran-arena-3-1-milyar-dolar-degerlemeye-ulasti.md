@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Model evaluation platform Arena reaches $3.1 billion valuation"
+title: "Model Evaluation Platform Arena Reaches $3.1 Billion Valuation"
 description: "Arena, a platform that evaluates AI model performance and safety, has raised $200 million, bringing its valuation to $3.1 billion."
 category: ekonomi
 date: 2026-10-13T00:50:25.537Z

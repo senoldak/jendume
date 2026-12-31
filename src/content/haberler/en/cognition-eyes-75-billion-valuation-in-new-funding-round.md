@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cognition eyes $75 billion valuation in new funding round"
+title: "Cognition Eyes $75 Billion Valuation in New Funding Round"
 description: "Cognition, the AI-powered software development platform, is in talks to raise new funding at a $75 billion valuation."
 category: ekonomi
 date: 2026-11-23T21:50:49.839Z

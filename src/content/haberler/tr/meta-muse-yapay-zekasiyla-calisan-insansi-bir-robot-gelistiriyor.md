@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Meta, Muse yapay zekâsıyla çalışan insansı bir robot geliştiriyor"
+title: "Meta, Muse Yapay Zekâsıyla Çalışan İnsansı Bir Robot Geliştiriyor"
 description: "Meta'nın ev işlerine yardımcı olması ve insan mimiklerini taklit etmesi için tasarlanan yeni insansı robotu Muse sızdırıldı."
 category: teknoloji
 date: 2026-11-03T15:50:53.072Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic hisseleri halka arz sonrası piyasa dalgalanmalarıyla değer kaybetti"
+title: "Anthropic Hisseleri Halka Arz Sonrası Piyasa Dalgalanmalarıyla Değer Kaybetti"
 description: "Yapay zekâ şirketi Anthropic, borsadaki ikinci gününde %10'un üzerinde değer kaybetti. Şirketin halka arzı, küresel piyasalardaki genel satış baskısı ve yatırımcı endişeleriyle karşılaştı."
 category: ekonomi
 date: 2026-11-20T13:50:56.879Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic IPO pitches a business model where AI builds its own successors"
+title: "Anthropic IPO Pitches a Business Model Where AI Builds Its Own Successors"
 description: "Anthropic's IPO invites investors to bet on a business model where AI systems increasingly build their own successors."
 category: ekonomi
 date: 2026-11-18T11:50:50.424Z

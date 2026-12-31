@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "UK Home Office used refugee children's images for AI age verification testing"
+title: "UK Home Office Used Refugee Children's Images for AI Age Verification Testing"
 description: "The UK government used images of refugee children without consent to test an AI system designed for age verification."
 category: dunya
 date: 2026-12-18T09:50:55.256Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Skyfall AI, mühendislik tasarımı yapan SKY-001 modelini duyurdu"
+title: "Skyfall AI, Mühendislik Tasarımı Yapan SKY-001 Modelini Duyurdu"
 description: "Skyfall AI, fiziksel ürünleri parçalarına ayırarak ve montaj adımlarıyla tasarlayan yeni yapay zekâ modeli SKY-001'i tanıttı."
 category: yapay-zeka
 date: 2026-10-27T05:51:02.005Z

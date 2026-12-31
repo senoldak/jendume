@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "İngiliz dış istihbarat teşkilatı başkanı yapay zekâ modelleri için bağımsız test çağrısı yaptı"
+title: "İngiliz Dış İstihbarat Teşkilatı Başkanı Yapay Zekâ Modelleri İçin Bağımsız Test Çağrısı Yaptı"
 description: "İngiliz dış istihbarat teşkilatının başkanı, yapay zekâ laboratuvarlarından modellerini piyasaya sürmeden önce bağımsız testlere açmalarını ve Çin ile kriz hatları kurulmasını istedi."
 category: perspektif
 date: 2026-12-05T17:50:53.100Z

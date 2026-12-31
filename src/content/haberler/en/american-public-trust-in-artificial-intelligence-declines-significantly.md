@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "American public trust in artificial intelligence declines significantly"
+title: "American Public Trust in Artificial Intelligence Declines Significantly"
 description: "As of December 2026, research indicates that public sentiment toward artificial intelligence has shifted significantly toward negativity over the past two years."
 category: perspektif
 date: 2026-12-09T19:51:04.273Z

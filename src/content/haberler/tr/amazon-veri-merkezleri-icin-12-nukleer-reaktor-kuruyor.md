@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Amazon veri merkezleri için 12 nükleer reaktör kuruyor"
+title: "Amazon Veri Merkezleri İçin 12 Nükleer Reaktör Kuruyor"
 description: "Amazon, yapay zekâ veri merkezlerinin enerji ihtiyacını karşılamak için X-Energy ile anlaşarak 12 küçük modüler nükleer reaktör inşa etme kararı aldı."
 category: teknoloji
 date: 2026-12-24T07:50:55.123Z

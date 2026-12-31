@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "PaperCut baskı sunucuları yapay zekâ destekli saldırılarla karşı karşıya"
+title: "PaperCut Baskı Sunucuları Yapay Zekâ Destekli Saldırılarla Karşı Karşıya"
 description: "PaperCut, baskı sunucularına yönelik yapay zekâ destekli siber saldırılar nedeniyle kullanıcılarını sunucularını internetten izole etmeleri konusunda uyardı."
 category: teknoloji
 date: 2026-12-25T17:50:58.351Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Apple Intelligence modellerinin iPhone cihazlarındaki depolama alanı yükü belli oldu"
+title: "Apple Intelligence Modellerinin iPhone Cihazlarındaki Depolama Alanı Yükü Belli Oldu"
 description: "Apple Intelligence güncellemelerinin iPhone cihazlarında 16 GB'a kadar depolama alanı kapladığı ve bu alanın nasıl geri kazanılabileceği ortaya çıktı."
 category: teknoloji
 date: 2026-11-22T17:50:58.115Z

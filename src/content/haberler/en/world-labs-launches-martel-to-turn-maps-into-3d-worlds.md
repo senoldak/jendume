@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "World Labs launches Martel to turn maps into 3D worlds"
+title: "World Labs Launches Martel to Turn Maps into 3D Worlds"
 description: "World Labs introduces Martel, a model that transforms top-down maps into interactive 3D environments with real geometric structure."
 category: teknoloji
 date: 2026-12-30T21:50:57.860Z

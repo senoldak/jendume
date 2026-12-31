@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "HPE Spaceborne Computer-4, Ay yüzeyinde yapay zekâ çalıştıracak"
+title: "HPE Spaceborne Computer-4, Ay Yüzeyinde Yapay Zekâ Çalıştıracak"
 description: "HPE, zorlu Ay koşullarında büyük dil modelleri ve yüksek performanslı bilgi işlem testleri yapacak Spaceborne Computer-4 modülünü tanıttı."
 category: bilim
 date: 2026-10-22T12:36:58.580Z

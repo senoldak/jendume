@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "SoftBank ve Daiwa House inşaat işlerinde insansı robotları test ediyor"
+title: "SoftBank ve Daiwa House İnşaat İşlerinde İnsansı Robotları Test Ediyor"
 description: "Japonya'nın inşaat sektöründeki iş gücü açığını kapatmak için insansı robotlar ve yapay zekâ modelleri geliştiriliyor."
 category: teknoloji
 date: 2026-12-22T15:51:06.328Z

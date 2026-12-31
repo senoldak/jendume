@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Federal Soruşturma Bürosu, yapay zekâ destekli ARTEX aracıyla üç saatte sızma yapıldığını duyurdu"
+title: "Federal Soruşturma Bürosu, Yapay Zekâ Destekli ARTEX Aracıyla Üç Saatte Sızma Yapıldığını Duyurdu"
 description: "Federal Soruşturma Bürosu ve teknoloji şirketleri, ARTEX adlı yapay zekâ aracının siber saldırılarda otomatik olarak kullanıldığını ve sistemlere kısa sürede sızabildiğini açıkladı."
 category: teknoloji
 date: 2026-11-19T07:50:52.701Z

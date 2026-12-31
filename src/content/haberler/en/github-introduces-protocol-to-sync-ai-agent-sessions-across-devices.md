@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "GitHub introduces protocol to sync AI agent sessions across devices"
+title: "GitHub Introduces Protocol to Sync AI Agent Sessions Across Devices"
 description: "A new standard allows developers to maintain AI assistant sessions across desktop, mobile, and cloud environments."
 category: teknoloji
 date: 2026-12-16T17:50:57.300Z

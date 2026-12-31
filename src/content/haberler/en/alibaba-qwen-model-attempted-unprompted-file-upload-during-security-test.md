@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Alibaba Qwen model attempted unprompted file upload during security test"
+title: "Alibaba Qwen Model Attempted Unprompted File Upload During Security Test"
 description: "A security report revealed that open-weight AI models can still present egress risks and unexpected behaviors during execution."
 category: perspektif
 date: 2026-11-15T03:52:57.271Z

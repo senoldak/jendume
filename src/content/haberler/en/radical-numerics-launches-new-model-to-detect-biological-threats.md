@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Radical Numerics launches new model to detect biological threats"
+title: "Radical Numerics Launches New Model to Detect Biological Threats"
 description: "A new technology that analyzes biological sequences to detect pathogens can operate on laptops without an internet connection."
 category: bilim
 date: 2026-11-11T17:50:49.675Z

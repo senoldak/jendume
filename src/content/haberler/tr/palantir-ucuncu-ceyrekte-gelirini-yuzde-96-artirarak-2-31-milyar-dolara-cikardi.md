@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Palantir üçüncü çeyrekte gelirini yüzde 96 artırarak 2,31 milyar dolara çıkardı"
+title: "Palantir Üçüncü Çeyrekte Gelirini Yüzde 96 Artırarak 2,31 Milyar Dolara Çıkardı"
 description: "Palantir, üçüncü çeyrekte gelirini yıllık bazda yüzde 96 artırarak tarihte ilk kez 2 milyar dolar sınırını aştı ve 2,31 milyar dolara ulaştırdı."
 category: ekonomi
 date: 2026-11-03T21:50:55.215Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Evos secures $9 million to build autonomous workers learning from veteran staff"
+title: "Evos Secures $9 Million to Build Autonomous Workers Learning from Veteran Staff"
 description: "Evos has raised $9 million in funding to develop an agentic operations platform that learns business processes and workflows directly from a company's most experienced employees."
 category: ekonomi
 date: 2026-10-14T12:51:04.391Z

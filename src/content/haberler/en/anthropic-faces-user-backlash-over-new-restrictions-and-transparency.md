@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Anthropic faces user backlash over new restrictions and transparency concerns"
+title: "Anthropic Faces User Backlash over New Restrictions and Transparency Concerns"
 description: "Anthropic is facing a user boycott following new restrictions on Claude models and revelations about past transparency issues."
 category: perspektif
 date: 2026-12-22T03:51:10.132Z

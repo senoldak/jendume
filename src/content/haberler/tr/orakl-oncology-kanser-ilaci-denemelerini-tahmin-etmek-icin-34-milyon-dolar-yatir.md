@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Orakl Oncology kanser ilacı denemelerini tahmin etmek için 34 milyon dolar yatırım aldı"
+title: "Orakl Oncology Kanser İlacı Denemelerini Tahmin Etmek İçin 34 Milyon Dolar Yatırım Aldı"
 description: "Paris merkezli girişim, geliştirdiği yapay zekâ teknolojisiyle kanser ilaçlarının klinik deneylerdeki başarısını önceden tahmin ederek ilaç geliştirme sürecini hızlandırmayı hedefliyor."
 category: bilim
 date: 2026-11-12T17:50:52.116Z

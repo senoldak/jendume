@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Araç çağırma mekanizması yapay zekâ modellerinin kararlarını eyleme dönüştürüyor"
+title: "Araç Çağırma Mekanizması Yapay Zekâ Modellerinin Kararlarını Eyleme Dönüştürüyor"
 description: "Araç çağırma mekanizması, yapay zekâ modellerinin harici API'ler, aramalar ve fonksiyonlarla etkileşime geçmesini sağlayarak kararları eyleme dönüştürüyor."
 category: yapay-zeka
 date: 2026-10-17T13:50:57.809Z

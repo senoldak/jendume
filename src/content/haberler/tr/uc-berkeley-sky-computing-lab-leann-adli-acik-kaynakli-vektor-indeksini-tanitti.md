@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "UC Berkeley Sky Computing Lab, LEANN adlı açık kaynaklı vektör indeksini tanıttı"
+title: "UC Berkeley Sky Computing Lab, LEANN Adlı Açık Kaynaklı Vektör İndeksini Tanıttı"
 description: "UC Berkeley araştırmacılarının geliştirdiği açık kaynaklı LEANN vektör indeksi, RAG sistemlerinde depolama ihtiyacını devasa ölçüde azaltarak kişisel verilerle dizüstü bilgisayarlarda arama yapılmasını sağlıyor."
 category: teknoloji
 date: 2026-10-28T03:52:26.757Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Cloudflare open-sources its Rust-based AI inference engine Infire"
+title: "Cloudflare Open-Sources Its Rust-Based AI Inference Engine Infire"
 description: "Cloudflare has released its Rust-based inference engine Infire as an open-source research reference, shifting focus to SGLang and vLLM for future deployments."
 category: teknoloji
 date: 2026-12-11T17:50:55.481Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Sakana AI introduces HilbNets to unify geometric deep learning"
+title: "Sakana AI Introduces HilbNets to Unify Geometric Deep Learning"
 description: "Sakana AI has released HilbNets, a geometric deep learning framework developed in joint research with University of Pennsylvania, Northeastern, Harvard, and Brown."
 category: bilim
 date: 2026-12-05T17:50:53.100Z

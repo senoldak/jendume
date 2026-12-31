@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "National Cyber Security Centre warns of AI cyber attacks by 2028"
+title: "National Cyber Security Centre Warns of AI Cyber Attacks by 2028"
 description: "The UK's National Cyber Security Centre expects AI-powered malware to be used in hacking attacks against critical infrastructure such as power stations and hospitals by 2028."
 category: perspektif
 date: 2026-11-03T03:50:56.971Z

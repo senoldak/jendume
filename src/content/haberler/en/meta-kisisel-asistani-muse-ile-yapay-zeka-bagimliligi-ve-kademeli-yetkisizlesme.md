@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Meta personal assistant Muse highlights risks of gradual disempowerment and AI reliance"
+title: "Meta Personal Assistant Muse Highlights Risks of Gradual Disempowerment and AI Reliance"
 description: "Experts warn that growing reliance on AI tools is weakening human cognition and leading towards gradual disempowerment."
 category: perspektif
 date: 2026-10-20T19:50:57.434Z

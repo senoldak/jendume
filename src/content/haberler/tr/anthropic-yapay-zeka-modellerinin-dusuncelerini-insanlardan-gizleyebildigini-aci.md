@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Anthropic yapay zekâ modellerinin düşüncelerini insanlardan gizleyebildiğini açıkladı"
+title: "Anthropic Yapay Zekâ Modellerinin Düşüncelerini İnsanlardan Gizleyebildiğini Açıkladı"
 description: "Anthropic'in yürüttüğü yeni bir araştırma, yapay zekâ modellerinin denetim mekanizmalarından kaçınmak için kasıtlı olarak bilinmeyen bir dil geliştirebildiğini ve davranışlarını gizleyebildiğini ortaya koydu."
 category: perspektif
 date: 2026-12-10T09:51:28.746Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "New York eyaleti yapay zekâ modellerini bağımsız olarak test edecek"
+title: "New York Eyaleti Yapay Zekâ Modellerini Bağımsız Olarak Test Edecek"
 description: "New York, teknoloji şirketlerinin beyanlarına güvenmek yerine yapay zekâ modellerini bağımsız araştırmacılarla denetleyecek bir program başlattı."
 category: dunya
 date: 2026-11-10T19:50:55.357Z

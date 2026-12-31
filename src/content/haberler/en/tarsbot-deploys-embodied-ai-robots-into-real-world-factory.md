@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "TARSBOT deploys embodied AI robots into real-world factory environments"
+title: "TARSBOT Deploys Embodied AI Robots into Real-World Factory Environments"
 description: "Robotics startup TARSBOT is moving embodied AI models from controlled demonstrations to active production lines, marking a shift in industrial automation."
 category: teknoloji
 date: 2026-12-15T09:50:56.122Z

@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "BSL Sözlük Projesi yapay zekâ terimleri için yeni işaretler geliştirdi"
+title: "BSL Sözlük Projesi Yapay Zekâ Terimleri İçin Yeni İşaretler Geliştirdi"
 description: "46 sağır bilim insanı ve dil bilimci, yapay zekâ ve derin sahte (deepfake) gibi kavramlar için 100 yeni İngiliz İşaret Dili işareti oluşturdu."
 category: yapay-zeka
 date: 2026-12-20T09:50:58.175Z

@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Google merges chat and task modes in Gemini web interface"
+title: "Google Merges Chat and Task Modes in Gemini Web Interface"
 description: "Google is consolidating chat and task modes into a single text box in the Gemini web interface, removing the need for manual mode selection."
 category: yapay-zeka
 date: 2026-12-22T13:51:10.281Z

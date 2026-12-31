@@ -1,6 +1,6 @@
 ---
 lang: tr
-title: "Mizan Türkçe hukuk modeli Hugging Face üzerinde erişime açıldı"
+title: "Mizan Türkçe Hukuk Modeli Hugging Face Üzerinde Erişime Açıldı"
 description: "Alican Kiraz tarafından geliştirilen Mizan-27B-Turkish-Legal-Decision-Model, Türkçe hukuk metinlerindeki soruları sınıflandırarak seçeneklere olasılık atıyor."
 category: yapay-zeka
 date: 2026-10-31T17:51:40.651Z
