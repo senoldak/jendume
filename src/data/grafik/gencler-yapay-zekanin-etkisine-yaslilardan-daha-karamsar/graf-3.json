@@ -1,0 +1,117 @@
+{
+ "tittel": "Ekonomi dışındaki alanlarda olumsuz beklenti yaş ilerledikçe azalıyor",
+ "under": "Yaş grubuna göre olumsuz etki bekleyen ABD’li yetişkinler, yüzde, 2026",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Çevre",
+   "punkter": [
+    {
+     "x": "18–29",
+     "y": 74
+    },
+    {
+     "x": "30–49",
+     "y": 55
+    },
+    {
+     "x": "50–64",
+     "y": 47
+    },
+    {
+     "x": "65+",
+     "y": 35
+    }
+   ]
+  },
+  {
+   "navn": "Sanat ve eğlence",
+   "punkter": [
+    {
+     "x": "18–29",
+     "y": 69
+    },
+    {
+     "x": "30–49",
+     "y": 55
+    },
+    {
+     "x": "50–64",
+     "y": 47
+    },
+    {
+     "x": "65+",
+     "y": 40
+    }
+   ]
+  },
+  {
+   "navn": "Okul eğitimi",
+   "punkter": [
+    {
+     "x": "18–29",
+     "y": 64
+    },
+    {
+     "x": "30–49",
+     "y": 55
+    },
+    {
+     "x": "50–64",
+     "y": 43
+    },
+    {
+     "x": "65+",
+     "y": 41
+    }
+   ]
+  },
+  {
+   "navn": "İlişkiler",
+   "punkter": [
+    {
+     "x": "18–29",
+     "y": 65
+    },
+    {
+     "x": "30–49",
+     "y": 60
+    },
+    {
+     "x": "50–64",
+     "y": 55
+    },
+    {
+     "x": "65+",
+     "y": 44
+    }
+   ]
+  },
+  {
+   "navn": "Ekonomi",
+   "punkter": [
+    {
+     "x": "18–29",
+     "y": 46
+    },
+    {
+     "x": "30–49",
+     "y": 50
+    },
+    {
+     "x": "50–64",
+     "y": 42
+    },
+    {
+     "x": "65+",
+     "y": 36
+    }
+   ]
+  }
+ ]
+}

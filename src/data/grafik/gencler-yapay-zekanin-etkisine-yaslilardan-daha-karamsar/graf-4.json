@@ -1,0 +1,69 @@
+{
+ "tittel": "Büyük zarar beklentisi gençlerde yükseldi, yaşlılarda neredeyse aynı kaldı",
+ "under": "Yapay zekânın insanlara büyük zarar vermesini çok ya da aşırı olası görenler ve emin olmayanlar, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Büyük zarar, genç",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 31
+    },
+    {
+     "x": "2026",
+     "y": 45
+    }
+   ]
+  },
+  {
+   "navn": "Büyük zarar, yaşlı",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 34
+    },
+    {
+     "x": "2026",
+     "y": 35
+    }
+   ]
+  },
+  {
+   "navn": "Emin değil, genç",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 10
+    },
+    {
+     "x": "2026",
+     "y": 9
+    }
+   ]
+  },
+  {
+   "navn": "Emin değil, yaşlı",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 20
+    },
+    {
+     "x": "2026",
+     "y": 14
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Büyük zarar, genç"
+  ]
+ }
+}

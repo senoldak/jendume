@@ -1,0 +1,58 @@
+{
+ "tittel": "Genç yetişkinler ile yaşlılar en çok çevre konusunda ayrışıyor",
+ "under": "ABD’de en genç ve en yaşlı yetişkinlerin olumsuz beklenti payları arasındaki fark, puan, Ekim 2026",
+ "enhet": "ABD’de en genç ve en yaşlı yetişkinlerin olumsuz beklenti payları arasındaki fark, puan, Ekim 2026",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Yaş farkı",
+   "punkter": [
+    {
+     "x": "Çevre",
+     "y": 39
+    },
+    {
+     "x": "Sanat ve eğlence",
+     "y": 29
+    },
+    {
+     "x": "Okul eğitimi",
+     "y": 23
+    },
+    {
+     "x": "Kişisel ilişkiler",
+     "y": 21
+    },
+    {
+     "x": "Ceza adaleti",
+     "y": 17
+    },
+    {
+     "x": "Haberler",
+     "y": 17
+    },
+    {
+     "x": "İşlerin yapılışı",
+     "y": 12
+    },
+    {
+     "x": "Sağlık hizmeti",
+     "y": 11
+    },
+    {
+     "x": "Ekonomi",
+     "y": 10
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Çevre"
+  ]
+ }
+}

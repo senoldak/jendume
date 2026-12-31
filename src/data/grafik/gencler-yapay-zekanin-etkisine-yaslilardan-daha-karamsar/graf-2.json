@@ -1,0 +1,93 @@
+{
+ "tittel": "Olumsuz beklenti gençlerde yaşlılardakinden daha hızlı yükseldi",
+ "under": "Alana ve yaş grubuna göre yapay zekânın etkisini olumsuz bekleyen ABD’li yetişkinler, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "Çevre, genç",
+     "y": 27
+    },
+    {
+     "x": "Çevre, yaşlı",
+     "y": 24
+    },
+    {
+     "x": "Okul, genç",
+     "y": 35
+    },
+    {
+     "x": "Okul, yaşlı",
+     "y": 27
+    },
+    {
+     "x": "Sanat, genç",
+     "y": 47
+    },
+    {
+     "x": "Sanat, yaşlı",
+     "y": 32
+    },
+    {
+     "x": "İlişkiler, genç",
+     "y": 48
+    },
+    {
+     "x": "İlişkiler, yaşlı",
+     "y": 39
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "2026",
+   "punkter": [
+    {
+     "x": "Çevre, genç",
+     "y": 74
+    },
+    {
+     "x": "Çevre, yaşlı",
+     "y": 35
+    },
+    {
+     "x": "Okul, genç",
+     "y": 64
+    },
+    {
+     "x": "Okul, yaşlı",
+     "y": 41
+    },
+    {
+     "x": "Sanat, genç",
+     "y": 69
+    },
+    {
+     "x": "Sanat, yaşlı",
+     "y": 40
+    },
+    {
+     "x": "İlişkiler, genç",
+     "y": 65
+    },
+    {
+     "x": "İlişkiler, yaşlı",
+     "y": 44
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Çevre, genç"
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "tittel": "Younger and older adults are furthest apart on the environment",
+ "under": "Gap in negative expectations between the youngest and oldest US adults, points, October 2026",
+ "enhet": "Gap in negative expectations between the youngest and oldest US adults, points, October 2026",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "Age gap",
+   "punkter": [
+    {
+     "x": "Environment",
+     "y": 39
+    },
+    {
+     "x": "Arts and entertainment",
+     "y": 29
+    },
+    {
+     "x": "School education",
+     "y": 23
+    },
+    {
+     "x": "Personal relationships",
+     "y": 21
+    },
+    {
+     "x": "Justice system",
+     "y": 17
+    },
+    {
+     "x": "News",
+     "y": 17
+    },
+    {
+     "x": "How people do jobs",
+     "y": 12
+    },
+    {
+     "x": "Medical care",
+     "y": 11
+    },
+    {
+     "x": "Economy",
+     "y": 10
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Environment"
+  ]
+ }
+}

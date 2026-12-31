@@ -1,0 +1,93 @@
+{
+ "tittel": "Negative expectations rose faster among younger than older adults",
+ "under": "US adults expecting a negative impact from AI, by area and age group, percent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "Environment, young",
+     "y": 27
+    },
+    {
+     "x": "Environment, older",
+     "y": 24
+    },
+    {
+     "x": "Schools, young",
+     "y": 35
+    },
+    {
+     "x": "Schools, older",
+     "y": 27
+    },
+    {
+     "x": "Arts, young",
+     "y": 47
+    },
+    {
+     "x": "Arts, older",
+     "y": 32
+    },
+    {
+     "x": "Relationships, young",
+     "y": 48
+    },
+    {
+     "x": "Relationships, older",
+     "y": 39
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "2026",
+   "punkter": [
+    {
+     "x": "Environment, young",
+     "y": 74
+    },
+    {
+     "x": "Environment, older",
+     "y": 35
+    },
+    {
+     "x": "Schools, young",
+     "y": 64
+    },
+    {
+     "x": "Schools, older",
+     "y": 41
+    },
+    {
+     "x": "Arts, young",
+     "y": 69
+    },
+    {
+     "x": "Arts, older",
+     "y": 40
+    },
+    {
+     "x": "Relationships, young",
+     "y": 65
+    },
+    {
+     "x": "Relationships, older",
+     "y": 44
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Environment, young"
+  ]
+ }
+}

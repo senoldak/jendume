@@ -1,0 +1,69 @@
+{
+ "tittel": "Expectation of major harm rose among the young and barely moved among the old",
+ "under": "Share saying AI is extremely or very likely to cause major harm to humans, and share not sure, percent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Major harm, young",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 31
+    },
+    {
+     "x": "2026",
+     "y": 45
+    }
+   ]
+  },
+  {
+   "navn": "Major harm, older",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 34
+    },
+    {
+     "x": "2026",
+     "y": 35
+    }
+   ]
+  },
+  {
+   "navn": "Not sure, young",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 10
+    },
+    {
+     "x": "2026",
+     "y": 9
+    }
+   ]
+  },
+  {
+   "navn": "Not sure, older",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 20
+    },
+    {
+     "x": "2026",
+     "y": 14
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Major harm, young"
+  ]
+ }
+}
