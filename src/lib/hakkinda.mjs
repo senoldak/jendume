@@ -32,6 +32,8 @@ export const HAKKINDA = {
     imza: '— Şenol Dak',
   },
   en: {
+    // How the name is said in English; same spelling as on ferden.dev.
+    okunus: 'sheh-nol dahk',
     kisisel: { etiket: 'My personal page', adres: 'https://ferden.dev/en/' },
     bolumler: [
       {
