@@ -1,0 +1,38 @@
+{
+ "tittel": "Çok olumsuz yanıtlar artarken kararsız yanıtlar azaldı",
+ "under": "Yanıt paylarındaki değişim, Şubat 2026 ile Ekim 2026 arası, puan",
+ "enhet": "Yanıt paylarındaki değişim, Şubat 2026 ile Ekim 2026 arası, puan",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Değişim",
+   "punkter": [
+    {
+     "x": "Toplum: çok olumsuz",
+     "y": 4
+    },
+    {
+     "x": "Kişi: çok olumsuz",
+     "y": 3
+    },
+    {
+     "x": "Toplum: emin değil",
+     "y": -4
+    },
+    {
+     "x": "Kişi: emin değil",
+     "y": -4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Toplum: çok olumsuz"
+  ]
+ }
+}

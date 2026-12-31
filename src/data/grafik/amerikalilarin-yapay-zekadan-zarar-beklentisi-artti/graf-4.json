@@ -1,0 +1,90 @@
+{
+ "tittel": "Büyük zararı yüksek olasılık sayanların payı yükseldi",
+ "under": "Yapay zekânın insanlara büyük zarar verme olasılığı, yanıt payı, yüzde; soru iki ankette farklı düzende soruldu",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Son derece olası",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 15
+    },
+    {
+     "x": "Eki 2026",
+     "y": 19
+    }
+   ]
+  },
+  {
+   "navn": "Çok olası",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 20
+    },
+    {
+     "x": "Eki 2026",
+     "y": 23
+    }
+   ]
+  },
+  {
+   "navn": "Biraz olası",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 32
+    },
+    {
+     "x": "Eki 2026",
+     "y": 32
+    }
+   ]
+  },
+  {
+   "navn": "Pek olası değil",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 15
+    },
+    {
+     "x": "Eki 2026",
+     "y": 13
+    }
+   ]
+  },
+  {
+   "navn": "Hiç olası değil",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 3
+    },
+    {
+     "x": "Eki 2026",
+     "y": 2
+    }
+   ]
+  },
+  {
+   "navn": "Emin değil",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 14
+    },
+    {
+     "x": "Eki 2026",
+     "y": 11
+    }
+   ]
+  }
+ ]
+}

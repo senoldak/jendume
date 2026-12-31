@@ -1,0 +1,38 @@
+{
+ "tittel": "Very negative answers rose as unsure answers fell",
+ "under": "Change in answer shares, February 2026 to October 2026, points",
+ "enhet": "Change in answer shares, February 2026 to October 2026, points",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "avvik",
+ "serier": [
+  {
+   "navn": "Change",
+   "punkter": [
+    {
+     "x": "Society: very negative",
+     "y": 4
+    },
+    {
+     "x": "Self: very negative",
+     "y": 3
+    },
+    {
+     "x": "Society: not sure",
+     "y": -4
+    },
+    {
+     "x": "Self: not sure",
+     "y": -4
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Society: very negative"
+  ]
+ }
+}

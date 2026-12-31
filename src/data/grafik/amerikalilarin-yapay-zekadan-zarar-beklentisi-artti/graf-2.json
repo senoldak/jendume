@@ -1,0 +1,61 @@
+{
+ "tittel": "Olumsuz yanıt toplum sorusunda kişisel sorudakinden yaygın",
+ "under": "Yapay zekânın etkisine ilişkin yanıtların payı, Ekim 2026, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Topluma",
+   "punkter": [
+    {
+     "x": "Olumsuz",
+     "y": 45
+    },
+    {
+     "x": "Eşit",
+     "y": 30
+    },
+    {
+     "x": "Olumlu",
+     "y": 15
+    },
+    {
+     "x": "Emin değil",
+     "y": 9
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Kişiye",
+   "punkter": [
+    {
+     "x": "Olumsuz",
+     "y": 36
+    },
+    {
+     "x": "Eşit",
+     "y": 28
+    },
+    {
+     "x": "Olumlu",
+     "y": 21
+    },
+    {
+     "x": "Emin değil",
+     "y": 15
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Olumsuz"
+  ]
+ }
+}

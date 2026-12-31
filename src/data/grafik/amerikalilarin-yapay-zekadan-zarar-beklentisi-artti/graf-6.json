@@ -1,0 +1,61 @@
+{
+ "tittel": "Negative answers are more common for society than for oneself",
+ "under": "Share of answers on the impact of AI, October 2026, percent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Society",
+   "punkter": [
+    {
+     "x": "Negative",
+     "y": 45
+    },
+    {
+     "x": "Equal",
+     "y": 30
+    },
+    {
+     "x": "Positive",
+     "y": 15
+    },
+    {
+     "x": "Not sure",
+     "y": 9
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "Self",
+   "punkter": [
+    {
+     "x": "Negative",
+     "y": 36
+    },
+    {
+     "x": "Equal",
+     "y": 28
+    },
+    {
+     "x": "Positive",
+     "y": 21
+    },
+    {
+     "x": "Not sure",
+     "y": 15
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Negative"
+  ]
+ }
+}

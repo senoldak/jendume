@@ -1,0 +1,90 @@
+{
+ "tittel": "More people now see major harm as highly likely",
+ "under": "Likelihood of AI causing major harm to humans, share of answers, percent; the question was asked in a different setup in each survey",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Extremely likely",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 15
+    },
+    {
+     "x": "Oct 2026",
+     "y": 19
+    }
+   ]
+  },
+  {
+   "navn": "Very likely",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 20
+    },
+    {
+     "x": "Oct 2026",
+     "y": 23
+    }
+   ]
+  },
+  {
+   "navn": "Somewhat likely",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 32
+    },
+    {
+     "x": "Oct 2026",
+     "y": 32
+    }
+   ]
+  },
+  {
+   "navn": "Not too likely",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 15
+    },
+    {
+     "x": "Oct 2026",
+     "y": 13
+    }
+   ]
+  },
+  {
+   "navn": "Not at all likely",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 3
+    },
+    {
+     "x": "Oct 2026",
+     "y": 2
+    }
+   ]
+  },
+  {
+   "navn": "Not sure",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 14
+    },
+    {
+     "x": "Oct 2026",
+     "y": 11
+    }
+   ]
+  }
+ ]
+}

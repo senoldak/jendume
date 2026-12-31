@@ -1,0 +1,41 @@
+{
+ "tittel": "Negative expectations grew for both society and individuals",
+ "under": "Share of US adults expecting a negative impact from AI, percent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "On society",
+   "punkter": [
+    {
+     "x": "Feb 2026",
+     "y": 40
+    },
+    {
+     "x": "Oct 2026",
+     "y": 45
+    }
+   ]
+  },
+  {
+   "navn": "On them",
+   "punkter": [
+    {
+     "x": "Feb 2026",
+     "y": 31
+    },
+    {
+     "x": "Oct 2026",
+     "y": 36
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "merke": "kare"
+ }
+}

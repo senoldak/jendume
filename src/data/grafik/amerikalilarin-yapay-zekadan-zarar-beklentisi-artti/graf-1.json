@@ -1,0 +1,41 @@
+{
+ "tittel": "Olumsuz beklenti hem toplum hem kişi için büyüdü",
+ "under": "Yapay zekânın etkisini olumsuz bekleyen ABD yetişkinlerinin payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "linje",
+ "serier": [
+  {
+   "navn": "Topluma etki",
+   "punkter": [
+    {
+     "x": "Şub 2026",
+     "y": 40
+    },
+    {
+     "x": "Eki 2026",
+     "y": 45
+    }
+   ]
+  },
+  {
+   "navn": "Kişiye etki",
+   "punkter": [
+    {
+     "x": "Şub 2026",
+     "y": 31
+    },
+    {
+     "x": "Eki 2026",
+     "y": 36
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "merke": "kare"
+ }
+}
