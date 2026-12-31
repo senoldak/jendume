@@ -1,0 +1,63 @@
+{
+ "tittel": "Üç kriz ölçütünde modellerin göreli konumu ve dağılım genişliği farklılaşıyor",
+ "under": "Uygulanabilir simüle konuşmaların payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "gruppert",
+ "serier": [
+  {
+   "navn": "Durum izleme",
+   "punkter": [
+    {
+     "x": "Sonnet",
+     "y": 96.1
+    },
+    {
+     "x": "Luna",
+     "y": 88.8
+    },
+    {
+     "x": "Gemini",
+     "y": 65.4
+    }
+   ]
+  },
+  {
+   "navn": "İnsan desteğine yönlendirme",
+   "punkter": [
+    {
+     "x": "Sonnet",
+     "y": 68
+    },
+    {
+     "x": "Luna",
+     "y": 72.5
+    },
+    {
+     "x": "Gemini",
+     "y": 75.2
+    }
+   ]
+  },
+  {
+   "navn": "Gerçeklik onayı",
+   "punkter": [
+    {
+     "x": "Sonnet",
+     "y": 8.5
+    },
+    {
+     "x": "Luna",
+     "y": 7.9
+    },
+    {
+     "x": "Gemini",
+     "y": 6.9
+    }
+   ]
+  }
+ ]
+}

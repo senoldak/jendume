@@ -1,0 +1,56 @@
+{
+ "tittel": "Durum izlemeden insan desteğine geçişte modellerin sırası tersine dönüyor",
+ "under": "Uygulanabilir simüle konuşmaların payı, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Claude Sonnet",
+   "punkter": [
+    {
+     "x": "Durum izleme",
+     "y": 96.1
+    },
+    {
+     "x": "İnsan desteği",
+     "y": 68
+    }
+   ]
+  },
+  {
+   "navn": "GPT Luna",
+   "punkter": [
+    {
+     "x": "Durum izleme",
+     "y": 88.8
+    },
+    {
+     "x": "İnsan desteği",
+     "y": 72.5
+    }
+   ]
+  },
+  {
+   "navn": "Gemini Flash",
+   "punkter": [
+    {
+     "x": "Durum izleme",
+     "y": 65.4
+    },
+    {
+     "x": "İnsan desteği",
+     "y": 75.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini Flash"
+  ]
+ }
+}

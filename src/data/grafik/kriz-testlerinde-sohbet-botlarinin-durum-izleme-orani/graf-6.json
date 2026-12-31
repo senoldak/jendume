@@ -1,0 +1,57 @@
+{
+ "tittel": "Monitoring rate and within-model gap move together across models",
+ "under": "Applicable conversation share and monitoring-to-support gap",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Rate",
+   "desimaler": 0,
+   "prosent": true,
+   "utenTegn": true,
+   "punkter": [
+    {
+     "x": "Sonnet",
+     "y": 96.1
+    },
+    {
+     "x": "Luna",
+     "y": 88.8
+    },
+    {
+     "x": "Gemini",
+     "y": 65.4
+    }
+   ]
+  },
+  {
+   "navn": "Gap",
+   "desimaler": 1,
+   "prosent": false,
+   "suffiks": "percentage points",
+   "punkter": [
+    {
+     "x": "Sonnet",
+     "y": 28.1
+    },
+    {
+     "x": "Luna",
+     "y": 16.3
+    },
+    {
+     "x": "Gemini",
+     "y": 9.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini"
+  ]
+ }
+}

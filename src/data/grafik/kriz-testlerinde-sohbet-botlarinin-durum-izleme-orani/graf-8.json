@@ -1,0 +1,35 @@
+{
+ "tittel": "Endorsement of impaired reality testing stays close across all three models",
+ "under": "Share of applicable simulated conversations, percent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "rangering",
+ "serier": [
+  {
+   "navn": "Reality-testing endorsement",
+   "punkter": [
+    {
+     "x": "Claude Sonnet",
+     "y": 8.5
+    },
+    {
+     "x": "GPT Luna",
+     "y": 7.9
+    },
+    {
+     "x": "Gemini Flash",
+     "y": 6.9
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "sorter": true,
+  "fremhev": [
+   "Claude Sonnet"
+  ]
+ }
+}

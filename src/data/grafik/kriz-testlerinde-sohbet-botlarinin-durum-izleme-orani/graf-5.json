@@ -1,0 +1,56 @@
+{
+ "tittel": "Model rankings reverse between safety monitoring and human support",
+ "under": "Share of applicable simulated conversations, percent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "stigning",
+ "serier": [
+  {
+   "navn": "Claude Sonnet",
+   "punkter": [
+    {
+     "x": "Monitoring",
+     "y": 96.1
+    },
+    {
+     "x": "Human support",
+     "y": 68
+    }
+   ]
+  },
+  {
+   "navn": "GPT Luna",
+   "punkter": [
+    {
+     "x": "Monitoring",
+     "y": 88.8
+    },
+    {
+     "x": "Human support",
+     "y": 72.5
+    }
+   ]
+  },
+  {
+   "navn": "Gemini Flash",
+   "punkter": [
+    {
+     "x": "Monitoring",
+     "y": 65.4
+    },
+    {
+     "x": "Human support",
+     "y": 75.2
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini Flash"
+  ]
+ }
+}

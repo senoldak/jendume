@@ -1,0 +1,57 @@
+{
+ "tittel": "Durum izleme oranı ve model içi davranış farkı birlikte değişiyor",
+ "under": "Uygulanabilir konuşma payı ve durum izleme ile insan desteği arasındaki fark",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "European Commission"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "Durum",
+   "desimaler": 0,
+   "prosent": true,
+   "utenTegn": true,
+   "punkter": [
+    {
+     "x": "Sonnet",
+     "y": 96.1
+    },
+    {
+     "x": "Luna",
+     "y": 88.8
+    },
+    {
+     "x": "Gemini",
+     "y": 65.4
+    }
+   ]
+  },
+  {
+   "navn": "Fark",
+   "desimaler": 1,
+   "prosent": false,
+   "suffiks": "puan",
+   "punkter": [
+    {
+     "x": "Sonnet",
+     "y": 28.1
+    },
+    {
+     "x": "Luna",
+     "y": 16.3
+    },
+    {
+     "x": "Gemini",
+     "y": 9.8
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Gemini"
+  ]
+ }
+}
