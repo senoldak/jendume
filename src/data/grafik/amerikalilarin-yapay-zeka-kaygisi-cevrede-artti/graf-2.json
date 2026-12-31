@@ -1,0 +1,95 @@
+{
+ "tittel": "Çevre, olumsuz beklenti sıralamasında yukarı çıktı",
+ "under": "Gösterilen alanlar arasında, olumsuz etki bekleyen ABD yetişkinlerinin payına göre sıra",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "plassering",
+ "serier": [
+  {
+   "navn": "Kişisel ilişkiler",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 47
+    },
+    {
+     "x": "2026",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "navn": "Haberler",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 51
+    },
+    {
+     "x": "2026",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "navn": "Çevre",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 25
+    },
+    {
+     "x": "2026",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "navn": "Okul eğitimi",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 34
+    },
+    {
+     "x": "2026",
+     "y": 51
+    }
+   ]
+  },
+  {
+   "navn": "Ekonomi",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 31
+    },
+    {
+     "x": "2026",
+     "y": 44
+    }
+   ]
+  },
+  {
+   "navn": "Sağlık hizmeti",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 19
+    },
+    {
+     "x": "2026",
+     "y": 25
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Çevre"
+  ]
+ }
+}

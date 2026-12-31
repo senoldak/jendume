@@ -1,0 +1,95 @@
+{
+ "tittel": "The environment moved up the ranking of negative expectations",
+ "under": "Rank among the areas shown, by share of US adults expecting a negative impact",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "plassering",
+ "serier": [
+  {
+   "navn": "Relationships",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 47
+    },
+    {
+     "x": "2026",
+     "y": 56
+    }
+   ]
+  },
+  {
+   "navn": "News",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 51
+    },
+    {
+     "x": "2026",
+     "y": 54
+    }
+   ]
+  },
+  {
+   "navn": "Environment",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 25
+    },
+    {
+     "x": "2026",
+     "y": 52
+    }
+   ]
+  },
+  {
+   "navn": "School education",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 34
+    },
+    {
+     "x": "2026",
+     "y": 51
+    }
+   ]
+  },
+  {
+   "navn": "Economy",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 31
+    },
+    {
+     "x": "2026",
+     "y": 44
+    }
+   ]
+  },
+  {
+   "navn": "Medical care",
+   "punkter": [
+    {
+     "x": "2024",
+     "y": 19
+    },
+    {
+     "x": "2026",
+     "y": 25
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Environment"
+  ]
+ }
+}

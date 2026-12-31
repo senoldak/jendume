@@ -1,0 +1,97 @@
+{
+ "tittel": "Çok olumsuz yanıtı en yüksek payı çevrede aldı",
+ "under": "Gösterilen alanlarda ABD yetişkinlerinin yanıt payları, 2026, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Çevre",
+   "punkter": [
+    {
+     "x": "Olumlu",
+     "y": 13
+    },
+    {
+     "x": "Çok olumsuz",
+     "y": 32
+    },
+    {
+     "x": "Emin değil",
+     "y": 17
+    }
+   ]
+  },
+  {
+   "navn": "Kişisel ilişkiler",
+   "punkter": [
+    {
+     "x": "Olumlu",
+     "y": 7
+    },
+    {
+     "x": "Çok olumsuz",
+     "y": 27
+    },
+    {
+     "x": "Emin değil",
+     "y": 16
+    }
+   ]
+  },
+  {
+   "navn": "Haberler",
+   "punkter": [
+    {
+     "x": "Olumlu",
+     "y": 10
+    },
+    {
+     "x": "Çok olumsuz",
+     "y": 29
+    },
+    {
+     "x": "Emin değil",
+     "y": 12
+    }
+   ]
+  },
+  {
+   "navn": "Okul eğitimi",
+   "punkter": [
+    {
+     "x": "Olumlu",
+     "y": 17
+    },
+    {
+     "x": "Çok olumsuz",
+     "y": 27
+    },
+    {
+     "x": "Emin değil",
+     "y": 12
+    }
+   ]
+  },
+  {
+   "navn": "Sağlık hizmeti",
+   "punkter": [
+    {
+     "x": "Olumlu",
+     "y": 40
+    },
+    {
+     "x": "Çok olumsuz",
+     "y": 12
+    },
+    {
+     "x": "Emin değil",
+     "y": 10
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "tittel": "Çevrede olumsuz beklenti yanıtların yarısını geçti",
+ "under": "Yapay zekânın çevreye etkisine dair ABD yetişkinlerinin yanıtları, yüzde",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "Olumsuz",
+     "y": 25
+    },
+    {
+     "x": "Eşit",
+     "y": 25
+    },
+    {
+     "x": "Olumlu",
+     "y": 20
+    },
+    {
+     "x": "Emin değil",
+     "y": 30
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "2026",
+   "punkter": [
+    {
+     "x": "Olumsuz",
+     "y": 52
+    },
+    {
+     "x": "Eşit",
+     "y": 17
+    },
+    {
+     "x": "Olumlu",
+     "y": 13
+    },
+    {
+     "x": "Emin değil",
+     "y": 17
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Olumsuz"
+  ]
+ }
+}

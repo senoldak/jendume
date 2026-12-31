@@ -1,0 +1,79 @@
+{
+ "tittel": "Negative expectations rose most on the environment",
+ "under": "Share of US adults expecting a negative impact (%) and its rise, 2024–2026 (points)",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "spredning",
+ "serier": [
+  {
+   "navn": "Negative expectations rose most on the environment",
+   "punkter": [
+    {
+     "x": 25,
+     "y": 27,
+     "navn": "Environment"
+    },
+    {
+     "x": 34,
+     "y": 17,
+     "navn": "School education"
+    },
+    {
+     "x": 39,
+     "y": 13,
+     "navn": "Arts"
+    },
+    {
+     "x": 31,
+     "y": 13,
+     "navn": "Economy"
+    },
+    {
+     "x": 47,
+     "y": 9,
+     "navn": "Relationships"
+    },
+    {
+     "x": 36,
+     "y": 8,
+     "navn": "Jobs"
+    },
+    {
+     "x": 19,
+     "y": 6,
+     "navn": "Medical care"
+    },
+    {
+     "x": 51,
+     "y": 3,
+     "navn": "News"
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "akser": [
+   {
+    "navn": "Starting negative share",
+    "desimaler": 0,
+    "prosent": true
+   },
+   {
+    "navn": "Rise in points",
+    "desimaler": 0,
+    "prosent": false,
+    "suffiks": "percentage points"
+   }
+  ],
+  "fremhev": [
+   "Environment",
+   "School education",
+   "Relationships",
+   "Medical care",
+   "News"
+  ]
+ }
+}

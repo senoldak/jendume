@@ -1,0 +1,97 @@
+{
+ "tittel": "The very negative answer drew its largest share on the environment",
+ "under": "Answer shares among US adults in the areas shown, 2026, percent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "varmekart",
+ "serier": [
+  {
+   "navn": "Environment",
+   "punkter": [
+    {
+     "x": "Positive",
+     "y": 13
+    },
+    {
+     "x": "Very negative",
+     "y": 32
+    },
+    {
+     "x": "Not sure",
+     "y": 17
+    }
+   ]
+  },
+  {
+   "navn": "Relationships",
+   "punkter": [
+    {
+     "x": "Positive",
+     "y": 7
+    },
+    {
+     "x": "Very negative",
+     "y": 27
+    },
+    {
+     "x": "Not sure",
+     "y": 16
+    }
+   ]
+  },
+  {
+   "navn": "News",
+   "punkter": [
+    {
+     "x": "Positive",
+     "y": 10
+    },
+    {
+     "x": "Very negative",
+     "y": 29
+    },
+    {
+     "x": "Not sure",
+     "y": 12
+    }
+   ]
+  },
+  {
+   "navn": "School education",
+   "punkter": [
+    {
+     "x": "Positive",
+     "y": 17
+    },
+    {
+     "x": "Very negative",
+     "y": 27
+    },
+    {
+     "x": "Not sure",
+     "y": 12
+    }
+   ]
+  },
+  {
+   "navn": "Medical care",
+   "punkter": [
+    {
+     "x": "Positive",
+     "y": 40
+    },
+    {
+     "x": "Very negative",
+     "y": 12
+    },
+    {
+     "x": "Not sure",
+     "y": 10
+    }
+   ]
+  }
+ ]
+}

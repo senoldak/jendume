@@ -1,0 +1,79 @@
+{
+ "tittel": "Olumsuz beklenti en çok çevrede arttı",
+ "under": "Olumsuz etki bekleyen ABD yetişkinlerinin payı (%) ve 2024–2026 arasındaki artışı (puan)",
+ "enhet": "",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "spredning",
+ "serier": [
+  {
+   "navn": "Olumsuz beklenti en çok çevrede arttı",
+   "punkter": [
+    {
+     "x": 25,
+     "y": 27,
+     "navn": "Çevre"
+    },
+    {
+     "x": 34,
+     "y": 17,
+     "navn": "Okul eğitimi"
+    },
+    {
+     "x": 39,
+     "y": 13,
+     "navn": "Sanat ve eğlence"
+    },
+    {
+     "x": 31,
+     "y": 13,
+     "navn": "Ekonomi"
+    },
+    {
+     "x": 47,
+     "y": 9,
+     "navn": "Kişisel ilişkiler"
+    },
+    {
+     "x": 36,
+     "y": 8,
+     "navn": "İşlerin yapılışı"
+    },
+    {
+     "x": 19,
+     "y": 6,
+     "navn": "Sağlık hizmeti"
+    },
+    {
+     "x": 51,
+     "y": 3,
+     "navn": "Haberler"
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "akser": [
+   {
+    "navn": "Başlangıçtaki olumsuz pay",
+    "desimaler": 0,
+    "prosent": true
+   },
+   {
+    "navn": "Puan artışı",
+    "desimaler": 0,
+    "prosent": false,
+    "suffiks": "puan"
+   }
+  ],
+  "fremhev": [
+   "Çevre",
+   "Okul eğitimi",
+   "Kişisel ilişkiler",
+   "Sağlık hizmeti",
+   "Haberler"
+  ]
+ }
+}

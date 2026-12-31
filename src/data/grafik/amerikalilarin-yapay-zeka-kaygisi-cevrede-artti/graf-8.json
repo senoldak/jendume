@@ -1,0 +1,61 @@
+{
+ "tittel": "Negative expectations on the environment passed half of all answers",
+ "under": "Answers from US adults on the impact of AI on the environment, percent",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "minitabell",
+ "serier": [
+  {
+   "navn": "2024",
+   "punkter": [
+    {
+     "x": "Negative",
+     "y": 25
+    },
+    {
+     "x": "Equal",
+     "y": 25
+    },
+    {
+     "x": "Positive",
+     "y": 20
+    },
+    {
+     "x": "Not sure",
+     "y": 30
+    }
+   ],
+   "prosent": true
+  },
+  {
+   "navn": "2026",
+   "punkter": [
+    {
+     "x": "Negative",
+     "y": 52
+    },
+    {
+     "x": "Equal",
+     "y": 17
+    },
+    {
+     "x": "Positive",
+     "y": 13
+    },
+    {
+     "x": "Not sure",
+     "y": 17
+    }
+   ],
+   "prosent": true
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Negative"
+  ]
+ }
+}
