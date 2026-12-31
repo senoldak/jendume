@@ -1,0 +1,38 @@
+{
+ "tittel": "The reward model is less accurate on labelers held out from training",
+ "under": "Agreement among labelers and prediction accuracy of the reward model, per cent",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Rate",
+   "punkter": [
+    {
+     "x": "Agreement: data labelers",
+     "y": 72.6
+    },
+    {
+     "x": "Agreement: separate group",
+     "y": 77.3
+    },
+    {
+     "x": "Accuracy: training labelers",
+     "y": 72.4
+    },
+    {
+     "x": "Accuracy: held-out labelers",
+     "y": 69.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Accuracy: held-out labelers"
+  ]
+ }
+}

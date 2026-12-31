@@ -1,0 +1,38 @@
+{
+ "tittel": "Ödül modeli, eğitim dışında tutulan etiketleyicilerin tercihini daha düşük doğrulukla tahmin ediyor",
+ "under": "Etiketleyicilerin birbiriyle uyuşması ve ödül modelinin tahmin doğruluğu, yüzde",
+ "enhet": "prosent",
+ "desimaler": 1,
+ "kilde": {
+  "navn": "arXiv"
+ },
+ "form": "etikettsoyle",
+ "serier": [
+  {
+   "navn": "Oran",
+   "punkter": [
+    {
+     "x": "Uyuşma: veri hazırlayanlar",
+     "y": 72.6
+    },
+    {
+     "x": "Uyuşma: ayrı ekip",
+     "y": 77.3
+    },
+    {
+     "x": "Doğruluk: eğitimdekiler",
+     "y": 72.4
+    },
+    {
+     "x": "Doğruluk: eğitim dışındakiler",
+     "y": 69.6
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Doğruluk: eğitim dışındakiler"
+  ]
+ }
+}

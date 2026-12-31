@@ -1,0 +1,42 @@
+{
+ "tittel": "InstructGPT eğitiminde müşteri istemleri sonraki adımlarda ağır basıyor",
+ "under": "Eğitim kümesindeki istem sayısı, adıma ve istemin kaynağına göre",
+ "enhet": "Eğitim kümesindeki istem sayısı, adıma ve istemin kaynağına göre",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "arXiv"
+ },
+ "form": "sylinder",
+ "serier": [
+  {
+   "navn": "İstem",
+   "punkter": [
+    {
+     "x": "Örnek yanıt: etiketleyici",
+     "y": 11295
+    },
+    {
+     "x": "Örnek yanıt: müşteri",
+     "y": 1430
+    },
+    {
+     "x": "Ödül modeli: etiketleyici",
+     "y": 6623
+    },
+    {
+     "x": "Ödül modeli: müşteri",
+     "y": 26584
+    },
+    {
+     "x": "Pekiştirmeli öğrenme: müşteri",
+     "y": 31144
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "fremhev": [
+   "Pekiştirmeli öğrenme: müşteri"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "tittel": "Pretraining updates narrow the score loss on two language tests but do not close it",
+ "under": "F1 score, large base GPT model and its PPO and PPO-ptx versions, zero-shot",
+ "enhet": "F1 score, large base GPT model and its PPO and PPO-ptx versions, zero-shot",
+ "desimaler": 2,
+ "kilde": {
+  "navn": "arXiv"
+ },
+ "form": "gruppert",
+ "serier": [
+  {
+   "navn": "SQuADv2",
+   "punkter": [
+    {
+     "x": "GPT",
+     "y": 64.3
+    },
+    {
+     "x": "PPO",
+     "y": 43.68
+    },
+    {
+     "x": "PPO-ptx",
+     "y": 59.85
+    }
+   ]
+  },
+  {
+   "navn": "DROP",
+   "punkter": [
+    {
+     "x": "GPT",
+     "y": 27.53
+    },
+    {
+     "x": "PPO",
+     "y": 13.08
+    },
+    {
+     "x": "PPO-ptx",
+     "y": 15.23
+    }
+   ]
+  }
+ ]
+}
