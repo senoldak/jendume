@@ -1,0 +1,46 @@
+{
+ "tittel": "Those wanting more control consistently outnumber the comfortable",
+ "under": "Attitudes to control over AI use in their own life, percent of US adults",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "flate",
+ "serier": [
+  {
+   "navn": "Want more control",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 55
+    },
+    {
+     "x": "Jun 2025",
+     "y": 61
+    },
+    {
+     "x": "Oct 2026",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "navn": "Comfortable",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 19
+    },
+    {
+     "x": "Jun 2025",
+     "y": 17
+    },
+    {
+     "x": "Oct 2026",
+     "y": 23
+    }
+   ]
+  }
+ ]
+}

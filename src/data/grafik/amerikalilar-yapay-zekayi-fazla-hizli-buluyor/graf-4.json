@@ -1,0 +1,33 @@
+{
+ "tittel": "Kontrolü yok ya da çok az diyenler azaldı",
+ "under": "Hiç ya da çok az kontrolü olduğunu söyleyen ABD'li yetişkinlerin yüzdesi",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "prikksoyle",
+ "serier": [
+  {
+   "navn": "Hiç ya da çok az",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 59
+    },
+    {
+     "x": "Haz 2025",
+     "y": 57
+    },
+    {
+     "x": "Eki 2026",
+     "y": 51
+    }
+   ]
+  }
+ ],
+ "valg": {
+  "bakgrunn": true,
+  "prikk": 5
+ }
+}

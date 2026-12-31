@@ -1,0 +1,33 @@
+{
+ "tittel": "Amerikalıların çoğu yapay zekâyı fazla hızlı buluyor",
+ "under": "Yapay zekânın ilerleme hızına ilişkin yanıtlar, ABD'li yetişkinlerin yüzdesi, Ekim 2026",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "Ekim 2026",
+   "punkter": [
+    {
+     "x": "Fazla hızlı",
+     "y": 72
+    },
+    {
+     "x": "Doğru hızda",
+     "y": 15
+    },
+    {
+     "x": "Fazla yavaş",
+     "y": 2
+    },
+    {
+     "x": "Emin değil",
+     "y": 11
+    }
+   ]
+  }
+ ]
+}

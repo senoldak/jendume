@@ -1,0 +1,46 @@
+{
+ "tittel": "Daha fazla kontrol isteyenler rahat olanlardan hep kalabalık",
+ "under": "Yapay zekânın kendi hayatındaki kullanımında kontrol isteği, ABD'li yetişkinlerin yüzdesi",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "flate",
+ "serier": [
+  {
+   "navn": "Daha fazla kontrol",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 55
+    },
+    {
+     "x": "Haz 2025",
+     "y": 61
+    },
+    {
+     "x": "Eki 2026",
+     "y": 60
+    }
+   ]
+  },
+  {
+   "navn": "Düzeyden rahat",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 19
+    },
+    {
+     "x": "Haz 2025",
+     "y": 17
+    },
+    {
+     "x": "Eki 2026",
+     "y": 23
+    }
+   ]
+  }
+ ]
+}

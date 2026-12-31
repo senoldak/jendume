@@ -1,0 +1,97 @@
+{
+ "tittel": "Çok az kontrolü olduğunu söyleyenlerin payı geriledi",
+ "under": "Yapay zekânın hayatında kullanılması üzerindeki kontrol, ABD'li yetişkinlerin yüzdesi",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "stabletflate",
+ "serier": [
+  {
+   "navn": "Hiç",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 18
+    },
+    {
+     "x": "Haz 2025",
+     "y": 17
+    },
+    {
+     "x": "Eki 2026",
+     "y": 15
+    }
+   ]
+  },
+  {
+   "navn": "Çok az",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 41
+    },
+    {
+     "x": "Haz 2025",
+     "y": 40
+    },
+    {
+     "x": "Eki 2026",
+     "y": 36
+    }
+   ]
+  },
+  {
+   "navn": "Bir miktar",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 27
+    },
+    {
+     "x": "Haz 2025",
+     "y": 30
+    },
+    {
+     "x": "Eki 2026",
+     "y": 31
+    }
+   ]
+  },
+  {
+   "navn": "Epey",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 9
+    },
+    {
+     "x": "Haz 2025",
+     "y": 9
+    },
+    {
+     "x": "Eki 2026",
+     "y": 13
+    }
+   ]
+  },
+  {
+   "navn": "Çok",
+   "punkter": [
+    {
+     "x": "Ağu 2024",
+     "y": 5
+    },
+    {
+     "x": "Haz 2025",
+     "y": 4
+    },
+    {
+     "x": "Eki 2026",
+     "y": 5
+    }
+   ]
+  }
+ ]
+}

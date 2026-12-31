@@ -1,0 +1,97 @@
+{
+ "tittel": "The share saying they have not much control fell",
+ "under": "Control over whether AI is used in their life, percent of US adults",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "stabletflate",
+ "serier": [
+  {
+   "navn": "None",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 18
+    },
+    {
+     "x": "Jun 2025",
+     "y": 17
+    },
+    {
+     "x": "Oct 2026",
+     "y": 15
+    }
+   ]
+  },
+  {
+   "navn": "Not too much",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 41
+    },
+    {
+     "x": "Jun 2025",
+     "y": 40
+    },
+    {
+     "x": "Oct 2026",
+     "y": 36
+    }
+   ]
+  },
+  {
+   "navn": "Some",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 27
+    },
+    {
+     "x": "Jun 2025",
+     "y": 30
+    },
+    {
+     "x": "Oct 2026",
+     "y": 31
+    }
+   ]
+  },
+  {
+   "navn": "Quite a bit",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 9
+    },
+    {
+     "x": "Jun 2025",
+     "y": 9
+    },
+    {
+     "x": "Oct 2026",
+     "y": 13
+    }
+   ]
+  },
+  {
+   "navn": "A great deal",
+   "punkter": [
+    {
+     "x": "Aug 2024",
+     "y": 5
+    },
+    {
+     "x": "Jun 2025",
+     "y": 4
+    },
+    {
+     "x": "Oct 2026",
+     "y": 5
+    }
+   ]
+  }
+ ]
+}

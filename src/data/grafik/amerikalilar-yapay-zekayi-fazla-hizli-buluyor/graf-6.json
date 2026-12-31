@@ -1,0 +1,33 @@
+{
+ "tittel": "Most Americans think AI is advancing too quickly",
+ "under": "Views on the pace of AI, percent of US adults, October 2026",
+ "enhet": "prosent",
+ "desimaler": 0,
+ "kilde": {
+  "navn": "Pew Research Center"
+ },
+ "form": "rutenett",
+ "serier": [
+  {
+   "navn": "October 2026",
+   "punkter": [
+    {
+     "x": "Too quickly",
+     "y": 72
+    },
+    {
+     "x": "Right pace",
+     "y": 15
+    },
+    {
+     "x": "Too slowly",
+     "y": 2
+    },
+    {
+     "x": "Not sure",
+     "y": 11
+    }
+   ]
+  }
+ ]
+}
