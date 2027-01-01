@@ -8655,8 +8655,8 @@
     "ke82007:1909536246db6441": "2027-01-01T03:50:53.324Z",
     "k2e841d:9e52602bf234dba3": "2027-01-01T03:50:53.324Z",
     "ke82007:39c6efae6074f011": "2027-01-01T03:50:53.324Z",
-    "ke82007:6cfa3e08ded004cb": "2027-01-01T03:50:53.324Z",
-    "k2d427e:849dec712f679403": "2027-01-01T03:50:53.324Z",
+    "ke82007:6cfa3e08ded004cb": "2027-01-01T09:50:55.822Z",
+    "k2d427e:849dec712f679403": "2027-01-01T09:50:55.822Z",
     "ke82007:61b33bb5b338d819": "2027-01-01T03:50:53.324Z",
     "k38ef42:03e8d9bced22d5ec": "2027-01-01T05:51:02.233Z",
     "k38ef42:07e643c2d0351054": "2027-01-01T05:51:02.233Z",
@@ -8681,7 +8681,19 @@
     "k38ef42:acee0298fad86113": "2027-01-01T07:51:02.068Z",
     "kfdedb4:73cb84ce1377055a": "2027-01-01T07:51:02.068Z",
     "kad5125:348d77fae3de72cc": "2027-01-01T07:51:02.068Z",
-    "kd9a613:c516ad6eba3937e0": "2027-01-01T07:51:02.068Z"
+    "kd9a613:c516ad6eba3937e0": "2027-01-01T07:51:02.068Z",
+    "k2d427e:64b7597bc348c8f0": "2027-01-01T09:50:55.822Z",
+    "kad5125:e30b2f47cd7b3721": "2027-01-01T09:50:55.822Z",
+    "k38ef42:256e9b21584cbe5a": "2027-01-01T09:50:55.822Z",
+    "k38ef42:a23306c6c134c1b0": "2027-01-01T09:50:55.822Z",
+    "k38ef42:6d0e4b409bd5d7db": "2027-01-01T09:50:55.822Z",
+    "k38ef42:a7dfb0ec41a0a1ff": "2027-01-01T09:50:55.822Z",
+    "k38ef42:cfa38998409ba533": "2027-01-01T09:50:55.822Z",
+    "k38ef42:4a0fdf72a6a6f5ca": "2027-01-01T09:50:55.822Z",
+    "kad5125:ae0333f5c613d6a7": "2027-01-01T09:50:55.822Z",
+    "k38ef42:b41bd20bbeeb1750": "2027-01-01T09:50:55.822Z",
+    "k09feb3:e958e1f09d56412c": "2027-01-01T09:50:55.822Z",
+    "k09feb3:edf6e1351c783572": "2027-01-01T09:50:55.822Z"
   },
   "hatalar": {
     "kd9a613:6a07097c5decbbe9": {
@@ -20935,7 +20947,23 @@
     "k38ef42:67c4356c5f097381|k38ef42:7e994492384419b5": "2027-01-01T07:51:02.068Z",
     "k38ef42:0f1438fe0d282454|k38ef42:38b1668c92c8d60a": "2027-01-01T07:51:02.068Z",
     "k38ef42:0f1438fe0d282454|kfdedb4:73cb84ce1377055a": "2027-01-01T07:51:02.068Z",
-    "k38ef42:38b1668c92c8d60a|kfdedb4:73cb84ce1377055a": "2027-01-01T07:51:02.068Z"
+    "k38ef42:38b1668c92c8d60a|kfdedb4:73cb84ce1377055a": "2027-01-01T07:51:02.068Z",
+    "haber:anthropic-claude-mac-uygulamasi-sohbet-basliklarini-dis-firmaya|k09feb3:edf6e1351c783572": "2027-01-01T09:50:55.822Z",
+    "haber:abu-dhabi-yerel-yapay-zeka-altyapisi-icin-milyar-dolarlik-hamleler|kad5125:e30b2f47cd7b3721": "2027-01-01T09:50:55.822Z",
+    "haber:anthropic-biyoloji-arastirmalari-icin-100-milyon-dolarlik-fon-destegi|kad5125:e30b2f47cd7b3721": "2027-01-01T09:50:55.822Z",
+    "haber:openai-samsung-galaxy-telefonlar-icin-yeni-sesli-uyandirma-komutu|k38ef42:6d0e4b409bd5d7db": "2027-01-01T09:50:55.822Z",
+    "haber:samsung-galaxy-telefonlar-sesli-komutla-chatgpt-dogrudan-calistiracak|k38ef42:6d0e4b409bd5d7db": "2027-01-01T09:50:55.822Z",
+    "haber:anthropic-biyoloji-arastirmalari-icin-100-milyon-dolarlik-fon-destegi|k09feb3:edf6e1351c783572": "2027-01-01T09:50:55.822Z",
+    "haber:anthropic-claude-icin-anayasa-guncellemesiyle-yeni-davranis-kurallari|k09feb3:edf6e1351c783572": "2027-01-01T09:50:55.822Z",
+    "haber:amazon-bedrock-openai-modelleri-icin-yonetilen-ajan-hizmetini-baslatti|k09feb3:e958e1f09d56412c": "2027-01-01T09:50:55.822Z",
+    "haber:chatgpt-pazarlama-eklentisi-canva-ve-hubspot-ile-entegre-calisiyor|k09feb3:e958e1f09d56412c": "2027-01-01T09:50:55.822Z",
+    "haber:muzik-sirketleri-openai-hindistan-telif-kararina-itiraz-ediyor|k09feb3:e958e1f09d56412c": "2027-01-01T09:50:55.822Z",
+    "haber:abd-komur-santralleri-yapay-zeka-veri-merkezleri-icin-acik-tutuluyor|kad5125:e30b2f47cd7b3721": "2027-01-01T09:50:55.822Z",
+    "haber:openai-codex-cloud-uzerinden-iphone-uygulamalari-icin-canli-on-izleme|k38ef42:4a0fdf72a6a6f5ca": "2027-01-01T09:50:55.822Z",
+    "haber:dizustu-bilgisayarlar-artik-en-gelismis-yapay-zeka-modellerini|kad5125:ae0333f5c613d6a7": "2027-01-01T09:50:55.822Z",
+    "haber:motorola-boyna-takilabilen-yeni-yapay-zeka-cihazi-moto-ai-pin|kad5125:ae0333f5c613d6a7": "2027-01-01T09:50:55.822Z",
+    "haber:openai-samsung-galaxy-telefonlar-icin-yeni-sesli-uyandirma-komutu|kad5125:ae0333f5c613d6a7": "2027-01-01T09:50:55.822Z",
+    "k38ef42:6d0e4b409bd5d7db|kad5125:ae0333f5c613d6a7": "2027-01-01T09:50:55.822Z"
   },
   "ayni": {
     "k2e841d:ecd78b4b44d4f72d|kd4ca61:115839a19366be23": "2026-12-02T11:50:53.203Z",
@@ -29555,6 +29583,83 @@
       "surum": 3,
       "kaynak": "karar",
       "zaman": "2027-01-01T07:51:02.068Z"
+    },
+    "k09feb3:e958e1f09d56412c": {
+      "puan": 75,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "kad5125:e30b2f47cd7b3721": {
+      "puan": 7,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "k38ef42:256e9b21584cbe5a": {
+      "puan": 4,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "k38ef42:a23306c6c134c1b0": {
+      "puan": 1,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "k38ef42:6d0e4b409bd5d7db": {
+      "puan": 1,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "k38ef42:a7dfb0ec41a0a1ff": {
+      "puan": 8,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "k38ef42:cfa38998409ba533": {
+      "puan": 1,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "k38ef42:4a0fdf72a6a6f5ca": {
+      "puan": 4,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "k09feb3:edf6e1351c783572": {
+      "puan": 70,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "kad5125:ae0333f5c613d6a7": {
+      "puan": 3,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
+    },
+    "k38ef42:b41bd20bbeeb1750": {
+      "puan": 1,
+      "olcek": 100,
+      "surum": 3,
+      "kaynak": "karar",
+      "zaman": "2027-01-01T09:50:55.822Z"
     }
   },
   "yayinlanan": {
@@ -29713,49 +29818,18 @@
     "starcloud-uzayda-yapay-zeka-veri-merkezi-icin-onay-aldi": {
       "zaman": "2027-01-01T03:50:53.324Z",
       "basliklarSifreli": "v1.TuYtuioCSstLHMPc.lBKL8wchGD9BGzZBd8LCs7C0v1DYwpnSZ4j20PfsVWlokCYYME5iDaFpKf80hjcjiEiawL/vIq608ZK3/uDu+Dr43wQrAFsXUGCToQ=="
+    },
+    "openai-masaustu-uygulamasi-gizlilik-ayarlarina-ragmen-yerel-kodlari": {
+      "zaman": "2027-01-01T09:50:55.822Z",
+      "basliklarSifreli": "v1.9R01LOB9Fyq8/SFN.3MXgO3+bFV8WpF539rRVkGRp8RnaV2Y/eGFvPXDZ6K77OdwiRtOi6PuzzzWNLWF+3sgwIBuU1PAa+cxUIZ6bRxC4Rp36unbPVO11SPiBZWEth7WdIhjUasArYIjdGoeopSegQhqGoPg="
+    },
+    "anthropic-claude-verilerinin-sift-ile-paylasildigini-acikladi": {
+      "zaman": "2027-01-01T09:50:55.822Z",
+      "basliklarSifreli": "v1.jdJHJYkTUjkk1IVi.HZ9Lvvi2kkuEWOmfpGng2NwtIXEDcSDAmRxa10qM7Woi1nyHRcYvdkvGNlC22cABdPM2fnXp4qEp27iz3IiBXgjX1IoDElohxC62eX9e8k3HgcXMYcMBe0vdhEuhdd7msDrSB1I+Tg=="
     }
   },
-  "havuz": [
-    {
-      "id": "ke82007:6cfa3e08ded004cb",
-      "kategori": "ekonomi",
-      "havuzaGirdi": "2027-01-01T03:50:53.324Z",
-      "sifreli": "v1.10UBxJXv33k0/mgX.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"
-    }
-  ],
+  "havuz": [],
   "taranan": {
-    "k621881:baeffc7e26ecc341": "2026-12-02T09:00:00.000Z",
-    "k4f0fb7:886e5e4d96043b0a": "2026-12-02T09:29:12.000Z",
-    "k4f0fb7:e1589304dc6726ad": "2026-12-02T08:37:37.000Z",
-    "kaec085:ef674b7e254560b2": "2026-12-02T08:38:21.000Z",
-    "k39cb2c:ff19c2a84217af64": "2026-12-02T09:25:00.000Z",
-    "k36ff38:04799c57dfc714bf": "2026-12-02T09:44:03.000Z",
-    "kea595f:70c33dc91f9dd92c": "2026-12-02T08:26:05.000Z",
-    "kea595f:f7a8edcd28e378a1": "2026-12-02T08:02:20.000Z",
-    "k78637d:fa9a3e1298a34be7": "2026-12-02T08:05:39.000Z",
-    "k38ef42:42e9011f5c1375c3": "2026-12-02T09:38:00.000Z",
-    "k38ef42:83f6bce6c727b9eb": "2026-12-02T09:30:00.000Z",
-    "k38ef42:9d837fb912b2a9b8": "2026-12-02T09:20:00.000Z",
-    "k38ef42:1f816fa1944c8021": "2026-12-02T09:15:00.000Z",
-    "k38ef42:a3d8b03ca464885a": "2026-12-02T09:10:00.000Z",
-    "k38ef42:59620eeef731b20d": "2026-12-02T09:00:00.000Z",
-    "k38ef42:55b4a894c4682fa6": "2026-12-02T08:39:00.000Z",
-    "k38ef42:271291f23b47a70e": "2026-12-02T08:30:00.000Z",
-    "k38ef42:c6cff99591fc6879": "2026-12-02T08:00:00.000Z",
-    "kad5125:987764812059cdb1": "2026-12-02T09:33:55.000Z",
-    "kad5125:ec7356d1146723cd": "2026-12-02T09:00:10.000Z",
-    "kad5125:91387dedad9f7e93": "2026-12-02T08:16:37.000Z",
-    "kad5125:303c0ede06fe2b5b": "2026-12-02T08:00:29.000Z",
-    "k2d427e:c7a3f97f5ad2e6ec": "2026-12-02T09:22:02.000Z",
-    "kfdedb4:eb08b0ff3d64f994": "2026-12-02T09:30:00.000Z",
-    "k74f74a:cf3cf717f8ecf715": "2026-12-02T09:39:12.000Z",
-    "k74f74a:975006ea09296d75": "2026-12-02T09:29:26.000Z",
-    "k74f74a:c1e77145d9bf7fb7": "2026-12-02T09:00:42.000Z",
-    "k74f74a:308329b7d1f984e4": "2026-12-02T08:32:05.000Z",
-    "k74f74a:cbf93e9a0bb14fb8": "2026-12-02T08:16:58.000Z",
-    "k74f74a:d4358ac3ab714ca7": "2026-12-02T08:00:14.000Z",
-    "k2e841d:2bbb452b19370c7f": "2026-12-02T09:00:00.000Z",
-    "ke6dccd:916c7a538fc4423e": "2026-12-02T09:00:00.000Z",
     "k621881:d3c4b415b451377a": "2026-12-02T11:00:00.000Z",
     "k621881:a7abacfc7bfdc08d": "2026-12-02T10:00:00.000Z",
     "k4f0fb7:e38af00816ff7b1d": "2026-12-02T11:31:56.000Z",
@@ -29783,7 +29857,6 @@
     "k2d427e:4a8e07e842a05b0b": "2026-12-02T10:00:00.000Z",
     "k74f74a:1222b56ac5818c61": "2026-12-02T10:48:39.000Z",
     "k74f74a:fef07646a2eb97a3": "2026-12-02T10:15:05.000Z",
-    "k74f74a:1a09c267f5c42cde": "2026-12-02T09:47:28.000Z",
     "k2e841d:ecd78b4b44d4f72d": "2026-12-02T10:44:40.000Z",
     "kd4ca61:b9c0bd05e4709d35": "2026-12-02T11:22:25.000Z",
     "kd4ca61:115839a19366be23": "2026-12-02T11:34:16.000Z",
@@ -30114,7 +30187,6 @@
     "k38ef42:f58bbec5ad14c4eb": "2026-12-03T05:00:00.000Z",
     "kad5125:bd0708a792686ad5": "2026-12-03T05:17:53.000Z",
     "kd4ca61:3ebb77e4a40f1737": "2026-12-03T03:51:36.000Z",
-    "openai:https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-02T08:00:00.000Z",
     "hf-blog:https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T05:01:31.000Z",
     "kd9a613:5a391e902a53b756": "2026-12-03T06:24:45.000Z",
     "kd9a613:391d549feec0cef9": "2026-12-03T06:00:44.000Z",
@@ -30530,7 +30602,6 @@
     "kd9a613:d3fa188d614b8736": "2026-12-04T09:02:39.000Z",
     "kaec085:bf12a6d0756c0c25": "2026-12-04T08:17:08.000Z",
     "k39cb2c:b320f8dfd881f5a0": "2026-12-04T08:13:00.000Z",
-    "k39cb2c:a971232f1ec47783": "2026-12-02T09:00:00.000Z",
     "kea595f:37fed6eaeaa3227a": "2026-12-04T09:14:36.000Z",
     "k78637d:eb0214750ef31976": "2026-12-04T09:22:00.000Z",
     "k12b4a6:d15e8936efb4bc69": "2026-12-04T09:23:00.000Z",
@@ -38401,6 +38472,18 @@
     "k38ef42:acee0298fad86113": "2027-01-01T06:42:00.000Z",
     "kad5125:176d01041c910693": "2027-01-01T07:00:03.000Z",
     "kad5125:348d77fae3de72cc": "2027-01-01T06:00:52.000Z",
-    "kfdedb4:73cb84ce1377055a": "2027-01-01T06:30:00.000Z"
+    "kfdedb4:73cb84ce1377055a": "2027-01-01T06:30:00.000Z",
+    "k09feb3:e958e1f09d56412c": "2027-01-01T09:01:47.000Z",
+    "k09feb3:edf6e1351c783572": "2027-01-01T08:01:11.000Z",
+    "k38ef42:256e9b21584cbe5a": "2027-01-01T08:55:00.000Z",
+    "k38ef42:a23306c6c134c1b0": "2027-01-01T08:46:00.000Z",
+    "k38ef42:6d0e4b409bd5d7db": "2027-01-01T08:37:00.000Z",
+    "k38ef42:a7dfb0ec41a0a1ff": "2027-01-01T08:26:00.000Z",
+    "k38ef42:cfa38998409ba533": "2027-01-01T08:16:00.000Z",
+    "k38ef42:4a0fdf72a6a6f5ca": "2027-01-01T08:08:00.000Z",
+    "k38ef42:b41bd20bbeeb1750": "2027-01-01T07:57:00.000Z",
+    "kad5125:e30b2f47cd7b3721": "2027-01-01T09:00:51.000Z",
+    "kad5125:ae0333f5c613d6a7": "2027-01-01T08:00:10.000Z",
+    "k2d427e:64b7597bc348c8f0": "2027-01-01T07:55:04.000Z"
   }
 }
